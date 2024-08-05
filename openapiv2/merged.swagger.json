@@ -4797,65 +4797,8 @@
 				"operationId": "Openapi_SyndromeSearch",
 				"parameters": [
 					{
-						"format": "int64",
 						"in": "query",
-						"name": "id",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "证候ID",
-						"in": "query",
-						"name": "syndrome_id",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "编码",
-						"in": "query",
-						"name": "code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "名称",
-						"in": "query",
-						"name": "name",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "类型编码",
-						"in": "query",
-						"name": "type_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "类型名称",
-						"in": "query",
-						"name": "type",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "别名",
-						"in": "query",
-						"name": "alias",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "创建时间",
-						"in": "query",
-						"name": "create_time",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "更新时间",
-						"in": "query",
-						"name": "update_time",
+						"name": "search_body",
 						"required": false,
 						"type": "string"
 					}

@@ -1793,7 +1793,7 @@ var (
 )
 
 func request_Openapi_SyndromeSearch_0(ctx context.Context, marshaler runtime.Marshaler, client OpenapiClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq syndrome.Syndrome
+	var protoReq syndrome.SearchRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -1809,7 +1809,7 @@ func request_Openapi_SyndromeSearch_0(ctx context.Context, marshaler runtime.Mar
 }
 
 func local_request_Openapi_SyndromeSearch_0(ctx context.Context, marshaler runtime.Marshaler, server OpenapiServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq syndrome.Syndrome
+	var protoReq syndrome.SearchRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {

@@ -126,7 +126,7 @@ type OpenapiClient interface {
 	// 保存外治方案
 	MedicalAdviceUpdate(ctx context.Context, in *medicaladvice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*medicaladvice.CreateUpdateResponse, error)
 	// 证候字典搜索
-	SyndromeSearch(ctx context.Context, in *syndrome.Syndrome, opts ...grpc.CallOption) (*syndrome.ListResponse, error)
+	SyndromeSearch(ctx context.Context, in *syndrome.SearchRequest, opts ...grpc.CallOption) (*syndrome.ListResponse, error)
 	// 诊断字典搜索
 	MedicineDiagnosisSearch(ctx context.Context, in *medicine_diagnosis.SearchRequest, opts ...grpc.CallOption) (*medicine_diagnosis.ListResponse, error)
 }
@@ -526,7 +526,7 @@ func (c *openapiClient) MedicalAdviceUpdate(ctx context.Context, in *medicaladvi
 	return out, nil
 }
 
-func (c *openapiClient) SyndromeSearch(ctx context.Context, in *syndrome.Syndrome, opts ...grpc.CallOption) (*syndrome.ListResponse, error) {
+func (c *openapiClient) SyndromeSearch(ctx context.Context, in *syndrome.SearchRequest, opts ...grpc.CallOption) (*syndrome.ListResponse, error) {
 	out := new(syndrome.ListResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/SyndromeSearch", in, out, opts...)
 	if err != nil {
@@ -636,7 +636,7 @@ type OpenapiServer interface {
 	// 保存外治方案
 	MedicalAdviceUpdate(context.Context, *medicaladvice.ExternalTreatmentMedicalAdviceDetail) (*medicaladvice.CreateUpdateResponse, error)
 	// 证候字典搜索
-	SyndromeSearch(context.Context, *syndrome.Syndrome) (*syndrome.ListResponse, error)
+	SyndromeSearch(context.Context, *syndrome.SearchRequest) (*syndrome.ListResponse, error)
 	// 诊断字典搜索
 	MedicineDiagnosisSearch(context.Context, *medicine_diagnosis.SearchRequest) (*medicine_diagnosis.ListResponse, error)
 	mustEmbedUnimplementedOpenapiServer()
@@ -775,7 +775,7 @@ func (UnimplementedOpenapiServer) CreatePrescription(context.Context, *CreatePre
 func (UnimplementedOpenapiServer) MedicalAdviceUpdate(context.Context, *medicaladvice.ExternalTreatmentMedicalAdviceDetail) (*medicaladvice.CreateUpdateResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MedicalAdviceUpdate not implemented")
 }
-func (UnimplementedOpenapiServer) SyndromeSearch(context.Context, *syndrome.Syndrome) (*syndrome.ListResponse, error) {
+func (UnimplementedOpenapiServer) SyndromeSearch(context.Context, *syndrome.SearchRequest) (*syndrome.ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SyndromeSearch not implemented")
 }
 func (UnimplementedOpenapiServer) MedicineDiagnosisSearch(context.Context, *medicine_diagnosis.SearchRequest) (*medicine_diagnosis.ListResponse, error) {
@@ -1569,7 +1569,7 @@ func _Openapi_MedicalAdviceUpdate_Handler(srv interface{}, ctx context.Context, 
 }
 
 func _Openapi_SyndromeSearch_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(syndrome.Syndrome)
+	in := new(syndrome.SearchRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -1581,7 +1581,7 @@ func _Openapi_SyndromeSearch_Handler(srv interface{}, ctx context.Context, dec f
 		FullMethod: "/openapi.v1.Openapi/SyndromeSearch",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenapiServer).SyndromeSearch(ctx, req.(*syndrome.Syndrome))
+		return srv.(OpenapiServer).SyndromeSearch(ctx, req.(*syndrome.SearchRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

@@ -14790,7 +14790,7 @@ public final class OpenapiV1Class {
       "odeRequest\022\016\n\006app_id\030\001 \001(\t\022\016\n\006secret\030\002 \001" +
       "(\t\022\020\n\010identity\030\003 \001(\t\"B\n\034GenAuthorization" +
       "CodeResponse\022\014\n\004code\030\001 \001(\t\022\024\n\014redirect_u" +
-      "ri\030\002 \001(\t2\3012\n\007Openapi\022V\n\004Auth\022\027.openapi.v" +
+      "ri\030\002 \001(\t2\3062\n\007Openapi\022V\n\004Auth\022\027.openapi.v" +
       "1.AuthRequest\032\030.openapi.v1.AuthResponse\"" +
       "\033\202\323\344\223\002\025\"\020/openapi/v1/auth:\001*\022\202\001\n\013GetAuth" +
       "Code\022\'.openapi.v1.GenAuthorizationCodeRe" +
@@ -14945,15 +14945,16 @@ public final class OpenapiV1Class {
       "date\022,.thallo.ExternalTreatmentMedicalAd" +
       "viceDetail\032\034.thallo.CreateUpdateResponse" +
       "\"+\202\323\344\223\002%\" /openapi/v1/medicalAdvice/upda" +
-      "te:\001*\022o\n\016SyndromeSearch\022\031.apollo.syndrom" +
-      "e.Syndrome\032\035.apollo.syndrome.ListRespons" +
-      "e\"#\202\323\344\223\002\035\022\033/openapi/v1/syndrome/search\022\233" +
-      "\001\n\027MedicineDiagnosisSearch\022(.apollo.medi" +
-      "cine_diagnosis.SearchRequest\032\'.apollo.me" +
-      "dicine_diagnosis.ListResponse\"-\202\323\344\223\002\'\022%/" +
-      "openapi/v1/medicine_diagnosis/searchBI\n\t" +
-      "openapiV1B\016OpenapiV1ClassZ,gitlab.yzygs." +
-      "com/physician/idl/go/openapi/v1b\006proto3"
+      "te:\001*\022t\n\016SyndromeSearch\022\036.apollo.syndrom" +
+      "e.SearchRequest\032\035.apollo.syndrome.ListRe" +
+      "sponse\"#\202\323\344\223\002\035\022\033/openapi/v1/syndrome/sea" +
+      "rch\022\233\001\n\027MedicineDiagnosisSearch\022(.apollo" +
+      ".medicine_diagnosis.SearchRequest\032\'.apol" +
+      "lo.medicine_diagnosis.ListResponse\"-\202\323\344\223" +
+      "\002\'\022%/openapi/v1/medicine_diagnosis/searc" +
+      "hBI\n\topenapiV1B\016OpenapiV1ClassZ,gitlab.y" +
+      "zygs.com/physician/idl/go/openapi/v1b\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

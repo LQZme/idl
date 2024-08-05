@@ -1348,27 +1348,27 @@ public final class OpenapiGrpc {
     return getMedicalAdviceUpdateMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.syndrome.SyndromeOuterClass.Syndrome,
+  private static volatile io.grpc.MethodDescriptor<apollo.syndrome.SyndromeOuterClass.SearchRequest,
       apollo.syndrome.SyndromeOuterClass.ListResponse> getSyndromeSearchMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "SyndromeSearch",
-      requestType = apollo.syndrome.SyndromeOuterClass.Syndrome.class,
+      requestType = apollo.syndrome.SyndromeOuterClass.SearchRequest.class,
       responseType = apollo.syndrome.SyndromeOuterClass.ListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.syndrome.SyndromeOuterClass.Syndrome,
+  public static io.grpc.MethodDescriptor<apollo.syndrome.SyndromeOuterClass.SearchRequest,
       apollo.syndrome.SyndromeOuterClass.ListResponse> getSyndromeSearchMethod() {
-    io.grpc.MethodDescriptor<apollo.syndrome.SyndromeOuterClass.Syndrome, apollo.syndrome.SyndromeOuterClass.ListResponse> getSyndromeSearchMethod;
+    io.grpc.MethodDescriptor<apollo.syndrome.SyndromeOuterClass.SearchRequest, apollo.syndrome.SyndromeOuterClass.ListResponse> getSyndromeSearchMethod;
     if ((getSyndromeSearchMethod = OpenapiGrpc.getSyndromeSearchMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getSyndromeSearchMethod = OpenapiGrpc.getSyndromeSearchMethod) == null) {
           OpenapiGrpc.getSyndromeSearchMethod = getSyndromeSearchMethod =
-              io.grpc.MethodDescriptor.<apollo.syndrome.SyndromeOuterClass.Syndrome, apollo.syndrome.SyndromeOuterClass.ListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.syndrome.SyndromeOuterClass.SearchRequest, apollo.syndrome.SyndromeOuterClass.ListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SyndromeSearch"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.syndrome.SyndromeOuterClass.Syndrome.getDefaultInstance()))
+                  apollo.syndrome.SyndromeOuterClass.SearchRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.syndrome.SyndromeOuterClass.ListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("SyndromeSearch"))
@@ -1892,7 +1892,7 @@ public final class OpenapiGrpc {
      * 证候字典搜索
      * </pre>
      */
-    public void syndromeSearch(apollo.syndrome.SyndromeOuterClass.Syndrome request,
+    public void syndromeSearch(apollo.syndrome.SyndromeOuterClass.SearchRequest request,
         io.grpc.stub.StreamObserver<apollo.syndrome.SyndromeOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSyndromeSearchMethod(), responseObserver);
     }
@@ -2214,7 +2214,7 @@ public final class OpenapiGrpc {
             getSyndromeSearchMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.syndrome.SyndromeOuterClass.Syndrome,
+                apollo.syndrome.SyndromeOuterClass.SearchRequest,
                 apollo.syndrome.SyndromeOuterClass.ListResponse>(
                   this, METHODID_SYNDROME_SEARCH)))
           .addMethod(
@@ -2719,7 +2719,7 @@ public final class OpenapiGrpc {
      * 证候字典搜索
      * </pre>
      */
-    public void syndromeSearch(apollo.syndrome.SyndromeOuterClass.Syndrome request,
+    public void syndromeSearch(apollo.syndrome.SyndromeOuterClass.SearchRequest request,
         io.grpc.stub.StreamObserver<apollo.syndrome.SyndromeOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getSyndromeSearchMethod(), getCallOptions()), request, responseObserver);
@@ -3185,7 +3185,7 @@ public final class OpenapiGrpc {
      * 证候字典搜索
      * </pre>
      */
-    public apollo.syndrome.SyndromeOuterClass.ListResponse syndromeSearch(apollo.syndrome.SyndromeOuterClass.Syndrome request) {
+    public apollo.syndrome.SyndromeOuterClass.ListResponse syndromeSearch(apollo.syndrome.SyndromeOuterClass.SearchRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getSyndromeSearchMethod(), getCallOptions(), request);
     }
@@ -3693,7 +3693,7 @@ public final class OpenapiGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.syndrome.SyndromeOuterClass.ListResponse> syndromeSearch(
-        apollo.syndrome.SyndromeOuterClass.Syndrome request) {
+        apollo.syndrome.SyndromeOuterClass.SearchRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getSyndromeSearchMethod(), getCallOptions()), request);
     }
@@ -3946,7 +3946,7 @@ public final class OpenapiGrpc {
               (io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.CreateUpdateResponse>) responseObserver);
           break;
         case METHODID_SYNDROME_SEARCH:
-          serviceImpl.syndromeSearch((apollo.syndrome.SyndromeOuterClass.Syndrome) request,
+          serviceImpl.syndromeSearch((apollo.syndrome.SyndromeOuterClass.SearchRequest) request,
               (io.grpc.stub.StreamObserver<apollo.syndrome.SyndromeOuterClass.ListResponse>) responseObserver);
           break;
         case METHODID_MEDICINE_DIAGNOSIS_SEARCH:
