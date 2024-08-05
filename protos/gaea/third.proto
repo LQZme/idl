@@ -15,7 +15,7 @@ service ThirdService{
   rpc createOrUpdate(MedicamentStoreBatchAddRequest) returns(google.protobuf.Empty) {};
 }
 
-message MedicamentStoreBatchAddRequest{
+message MedicamentStoreFromOutsideRequest{
   //入库类型
   optional string type = 1;
   //入库药房code
@@ -29,14 +29,14 @@ message MedicamentStoreBatchAddRequest{
   //制单人
   optional string preparer = 6;
   // 集合列表
-  repeated MedicamentStoreDetailAddRequest detailList = 7;
+  repeated MedicamentDetailRequest detailList = 7;
   // 医疗机构组织机构代码
   string medicalOrganizationCode = 8;
   // 医疗机构组织机构名称
   optional string medicalOrganizationName = 9;
 }
 
-message MedicamentStoreDetailAddRequest{
+message MedicamentDetailRequest{
   //药品code
   string medicamentCode = 1;
   //药品name
