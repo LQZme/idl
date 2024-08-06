@@ -1582,7 +1582,7 @@ var file_openapi_v1_openapi_proto_rawDesc = []byte{
 	0x69, 0x2f, 0x76, 0x31, 0x2f, 0x63, 0x68, 0x61, 0x72, 0x67, 0x65, 0x3a, 0x01, 0x2a, 0x12, 0x78,
 	0x0a, 0x14, 0x47, 0x65, 0x74, 0x54, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x42, 0x79, 0x54, 0x68,
 	0x69, 0x72, 0x64, 0x49, 0x64, 0x73, 0x12, 0x1a, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65,
-	0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x74, 0x68, 0x69, 0x72, 0x64, 0x52, 0x65, 0x71, 0x75, 0x65,
+	0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x54, 0x68, 0x69, 0x72, 0x64, 0x52, 0x65, 0x71, 0x75, 0x65,
 	0x73, 0x74, 0x1a, 0x1f, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61,
 	0x6c, 0x2e, 0x4c, 0x69, 0x73, 0x74, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x52, 0x65, 0x71, 0x75,
 	0x65, 0x73, 0x74, 0x22, 0x23, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x1d, 0x22, 0x18, 0x2f, 0x6f, 0x70,
@@ -1681,7 +1681,7 @@ var file_openapi_v1_openapi_proto_goTypes = []interface{}{
 	(*syndrome.SearchRequest)(nil),                                        // 54: apollo.syndrome.SearchRequest
 	(*medicine_diagnosis.SearchRequest)(nil),                              // 55: apollo.medicine_diagnosis.SearchRequest
 	(*data.TCharge)(nil),                                                  // 56: data.medical.TCharge
-	(*data.ThirdRequest)(nil),                                             // 57: data.medical.thirdRequest
+	(*data.ThirdRequest)(nil),                                             // 57: data.medical.ThirdRequest
 	(*data.RefundsRequest)(nil),                                           // 58: data.medical.RefundsRequest
 	(*data.ListChargeRequest)(nil),                                        // 59: data.medical.ListChargeRequest
 	(*data.CreateTMedicalRecordUserInfoResponse)(nil),                     // 60: data.medical.CreateTMedicalRecordUserInfoResponse
@@ -1767,7 +1767,7 @@ var file_openapi_v1_openapi_proto_depIdxs = []int32{
 	54, // 48: openapi.v1.Openapi.SyndromeSearch:input_type -> apollo.syndrome.SearchRequest
 	55, // 49: openapi.v1.Openapi.MedicineDiagnosisSearch:input_type -> apollo.medicine_diagnosis.SearchRequest
 	56, // 50: openapi.v1.Openapi.ChargeCreateTCharge:input_type -> data.medical.TCharge
-	57, // 51: openapi.v1.Openapi.GetTChargeByThirdIds:input_type -> data.medical.thirdRequest
+	57, // 51: openapi.v1.Openapi.GetTChargeByThirdIds:input_type -> data.medical.ThirdRequest
 	58, // 52: openapi.v1.Openapi.RefundsTCharge:input_type -> data.medical.RefundsRequest
 	59, // 53: openapi.v1.Openapi.PaymentTCharge:input_type -> data.medical.ListChargeRequest
 	1,  // 54: openapi.v1.Openapi.Auth:output_type -> openapi.v1.AuthResponse

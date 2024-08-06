@@ -253,7 +253,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/medicalthirdRequest"
+              "$ref": "#/definitions/medicalThirdRequest"
             }
           }
         ],
@@ -6406,6 +6406,23 @@
         }
       }
     },
+    "medicalThirdRequest": {
+      "type": "object",
+      "properties": {
+        "thirdIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "三方业务id"
+        },
+        "type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "订单类型 1 外治 2 处方 3检查"
+        }
+      }
+    },
     "medicalUpdateTMedicalRecordOutpatientResponse": {
       "type": "object",
       "properties": {
@@ -6693,23 +6710,6 @@
         "patient": {
           "$ref": "#/definitions/patientPatient",
           "title": "患者信息"
-        }
-      }
-    },
-    "medicalthirdRequest": {
-      "type": "object",
-      "properties": {
-        "thirdIds": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "title": "三方业务id"
-        },
-        "type": {
-          "type": "integer",
-          "format": "int32",
-          "title": "订单类型 1 外治 2 处方 3检查"
         }
       }
     },

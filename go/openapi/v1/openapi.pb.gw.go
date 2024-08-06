@@ -1929,7 +1929,7 @@ func local_request_Openapi_ChargeCreateTCharge_0(ctx context.Context, marshaler 
 }
 
 func request_Openapi_GetTChargeByThirdIds_0(ctx context.Context, marshaler runtime.Marshaler, client OpenapiClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq data.thirdRequest
+	var protoReq data.ThirdRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -1946,7 +1946,7 @@ func request_Openapi_GetTChargeByThirdIds_0(ctx context.Context, marshaler runti
 }
 
 func local_request_Openapi_GetTChargeByThirdIds_0(ctx context.Context, marshaler runtime.Marshaler, server OpenapiServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq data.thirdRequest
+	var protoReq data.ThirdRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

@@ -14662,7 +14662,7 @@ public final class OpenapiV1Class {
       "eCreateTCharge\022\025.data.medical.TCharge\032\034." +
       "data.medical.ChargeResponse\"\035\202\323\344\223\002\027\"\022/op" +
       "enapi/v1/charge:\001*\022x\n\024GetTChargeByThirdI" +
-      "ds\022\032.data.medical.thirdRequest\032\037.data.me" +
+      "ds\022\032.data.medical.ThirdRequest\032\037.data.me" +
       "dical.ListChargeRequest\"#\202\323\344\223\002\035\"\030/openap" +
       "i/v1/charge/third:\001*\022p\n\016RefundsTCharge\022\034" +
       ".data.medical.RefundsRequest\032\034.data.medi" +

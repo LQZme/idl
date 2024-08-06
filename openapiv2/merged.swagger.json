@@ -2540,7 +2540,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/medicalthirdRequest"
+							"$ref": "#/definitions/medicalThirdRequest"
 						}
 					}
 				],
@@ -6772,7 +6772,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/medicalthirdRequest"
+							"$ref": "#/definitions/medicalThirdRequest"
 						}
 					}
 				],
@@ -44132,6 +44132,23 @@
 			},
 			"type": "object"
 		},
+		"medicalThirdRequest": {
+			"properties": {
+				"thirdIds": {
+					"items": {
+						"type": "string"
+					},
+					"title": "三方业务id",
+					"type": "array"
+				},
+				"type": {
+					"format": "int32",
+					"title": "订单类型 1 外治 2 处方 3检查",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"medicalUpdateBatchTInfraredCheckRequest": {
 			"properties": {
 				"checkId": {
@@ -47670,23 +47687,6 @@
 			"properties": {
 				"data": {
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"medicalthirdRequest": {
-			"properties": {
-				"thirdIds": {
-					"items": {
-						"type": "string"
-					},
-					"title": "三方业务id",
-					"type": "array"
-				},
-				"type": {
-					"format": "int32",
-					"title": "订单类型 1 外治 2 处方 3检查",
-					"type": "integer"
 				}
 			},
 			"type": "object"
