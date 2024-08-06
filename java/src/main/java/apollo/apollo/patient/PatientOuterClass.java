@@ -39355,20 +39355,10 @@ public final class PatientOuterClass {
      *手机号是否相同
      * </pre>
      *
-     * <code>string is_same_phone = 1;</code>
+     * <code>bool is_same_phone = 1;</code>
      * @return The isSamePhone.
      */
-    java.lang.String getIsSamePhone();
-    /**
-     * <pre>
-     *手机号是否相同
-     * </pre>
-     *
-     * <code>string is_same_phone = 1;</code>
-     * @return The bytes for isSamePhone.
-     */
-    com.google.protobuf.ByteString
-        getIsSamePhoneBytes();
+    boolean getIsSamePhone();
 
     /**
      * <pre>
@@ -39430,7 +39420,6 @@ public final class PatientOuterClass {
       super(builder);
     }
     private VerifyReportPatientPhoneResponse() {
-      isSamePhone_ = "";
       reportPhone_ = "";
     }
 
@@ -39455,50 +39444,18 @@ public final class PatientOuterClass {
     }
 
     public static final int IS_SAME_PHONE_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object isSamePhone_ = "";
+    private boolean isSamePhone_ = false;
     /**
      * <pre>
      *手机号是否相同
      * </pre>
      *
-     * <code>string is_same_phone = 1;</code>
+     * <code>bool is_same_phone = 1;</code>
      * @return The isSamePhone.
      */
     @java.lang.Override
-    public java.lang.String getIsSamePhone() {
-      java.lang.Object ref = isSamePhone_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        isSamePhone_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *手机号是否相同
-     * </pre>
-     *
-     * <code>string is_same_phone = 1;</code>
-     * @return The bytes for isSamePhone.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getIsSamePhoneBytes() {
-      java.lang.Object ref = isSamePhone_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        isSamePhone_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public boolean getIsSamePhone() {
+      return isSamePhone_;
     }
 
     public static final int REPORT_PHONE_FIELD_NUMBER = 2;
@@ -39600,8 +39557,8 @@ public final class PatientOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(isSamePhone_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, isSamePhone_);
+      if (isSamePhone_ != false) {
+        output.writeBool(1, isSamePhone_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportPhone_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, reportPhone_);
@@ -39618,8 +39575,9 @@ public final class PatientOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(isSamePhone_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, isSamePhone_);
+      if (isSamePhone_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, isSamePhone_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportPhone_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, reportPhone_);
@@ -39643,8 +39601,8 @@ public final class PatientOuterClass {
       }
       apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse other = (apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse) obj;
 
-      if (!getIsSamePhone()
-          .equals(other.getIsSamePhone())) return false;
+      if (getIsSamePhone()
+          != other.getIsSamePhone()) return false;
       if (!getReportPhone()
           .equals(other.getReportPhone())) return false;
       if (hasVerifyInfo() != other.hasVerifyInfo()) return false;
@@ -39664,7 +39622,8 @@ public final class PatientOuterClass {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + IS_SAME_PHONE_FIELD_NUMBER;
-      hash = (53 * hash) + getIsSamePhone().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsSamePhone());
       hash = (37 * hash) + REPORT_PHONE_FIELD_NUMBER;
       hash = (53 * hash) + getReportPhone().hashCode();
       if (hasVerifyInfo()) {
@@ -39802,7 +39761,7 @@ public final class PatientOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isSamePhone_ = "";
+        isSamePhone_ = false;
         reportPhone_ = "";
         verifyInfo_ = null;
         if (verifyInfoBuilder_ != null) {
@@ -39899,10 +39858,8 @@ public final class PatientOuterClass {
 
       public Builder mergeFrom(apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse other) {
         if (other == apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse.getDefaultInstance()) return this;
-        if (!other.getIsSamePhone().isEmpty()) {
-          isSamePhone_ = other.isSamePhone_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getIsSamePhone() != false) {
+          setIsSamePhone(other.getIsSamePhone());
         }
         if (!other.getReportPhone().isEmpty()) {
           reportPhone_ = other.reportPhone_;
@@ -39938,11 +39895,11 @@ public final class PatientOuterClass {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                isSamePhone_ = input.readStringRequireUtf8();
+              case 8: {
+                isSamePhone_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 8
               case 18: {
                 reportPhone_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -39972,60 +39929,30 @@ public final class PatientOuterClass {
       }
       private int bitField0_;
 
-      private java.lang.Object isSamePhone_ = "";
+      private boolean isSamePhone_ ;
       /**
        * <pre>
        *手机号是否相同
        * </pre>
        *
-       * <code>string is_same_phone = 1;</code>
+       * <code>bool is_same_phone = 1;</code>
        * @return The isSamePhone.
        */
-      public java.lang.String getIsSamePhone() {
-        java.lang.Object ref = isSamePhone_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          isSamePhone_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public boolean getIsSamePhone() {
+        return isSamePhone_;
       }
       /**
        * <pre>
        *手机号是否相同
        * </pre>
        *
-       * <code>string is_same_phone = 1;</code>
-       * @return The bytes for isSamePhone.
-       */
-      public com.google.protobuf.ByteString
-          getIsSamePhoneBytes() {
-        java.lang.Object ref = isSamePhone_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          isSamePhone_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *手机号是否相同
-       * </pre>
-       *
-       * <code>string is_same_phone = 1;</code>
+       * <code>bool is_same_phone = 1;</code>
        * @param value The isSamePhone to set.
        * @return This builder for chaining.
        */
-      public Builder setIsSamePhone(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setIsSamePhone(boolean value) {
+
         isSamePhone_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -40036,30 +39963,12 @@ public final class PatientOuterClass {
        *手机号是否相同
        * </pre>
        *
-       * <code>string is_same_phone = 1;</code>
+       * <code>bool is_same_phone = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsSamePhone() {
-        isSamePhone_ = getDefaultInstance().getIsSamePhone();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *手机号是否相同
-       * </pre>
-       *
-       * <code>string is_same_phone = 1;</code>
-       * @param value The bytes for isSamePhone to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsSamePhoneBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        isSamePhone_ = value;
-        bitField0_ |= 0x00000001;
+        isSamePhone_ = false;
         onChanged();
         return this;
       }
@@ -40595,7 +40504,7 @@ public final class PatientOuterClass {
       "rifyReportPatientPhoneRequest\022\022\n\npatient" +
       "_id\030\001 \001(\t\022\024\n\014report_phone\030\002 \001(\t\"\227\001\n Veri" +
       "fyReportPatientPhoneResponse\022\025\n\ris_same_" +
-      "phone\030\001 \001(\t\022\024\n\014report_phone\030\002 \001(\t\022F\n\013ver" +
+      "phone\030\001 \001(\010\022\024\n\014report_phone\030\002 \001(\t\022F\n\013ver" +
       "ify_info\030\003 \001(\01321.apollo.patient.VerifyPa" +
       "tientRelationshipResponse2\365\002\n\016PatientSer" +
       "vice\022B\n\014CreateUpdate\022\027.apollo.patient.Pa" +

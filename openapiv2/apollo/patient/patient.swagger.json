@@ -817,7 +817,7 @@
       "type": "object",
       "properties": {
         "is_same_phone": {
-          "type": "string",
+          "type": "boolean",
           "title": "手机号是否相同"
         },
         "report_phone": {

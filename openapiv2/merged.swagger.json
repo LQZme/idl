@@ -46763,7 +46763,7 @@
 			"properties": {
 				"is_same_phone": {
 					"title": "手机号是否相同",
-					"type": "string"
+					"type": "boolean"
 				},
 				"report_phone": {
 					"title": "报告患者手机号",
