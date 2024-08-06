@@ -384,6 +384,29 @@ service Openapi{
       body: "*"
     };
   };
+
+  //通过三方id批量查询缴费单
+  rpc GetTChargeByThirdIds(data.medical.ThirdRequest) returns (data.medical.ListChargeRequest) {
+    option (google.api.http) = {
+      post: "/openapi/v1/charge/third"
+      body: "*"
+    };
+  };
+
+  //取消/退费
+  rpc RefundsTCharge(data.medical.RefundsRequest) returns (data.medical.ChargeResponse){
+    option (google.api.http) = {
+      get: "/openapi/v1/charge/refunds"
+    };
+  }
+
+  // 批量缴费
+  rpc PaymentTCharge(data.medical.ListChargeRequest) returns (data.medical.ChargeResponse) {
+    option (google.api.http) = {
+      put: "/openapi/v1/charge/payment"
+      body: "*"
+    };
+  };
 }
 
 
@@ -487,7 +510,7 @@ message ExternalTreatmentChargeParam {
   string medicalOrganizationName = 3; //医疗机构组织机构名称
   string outpatientNumber = 4; //门急诊号
   string patientId = 5; //患者id
-  ExternalTreatmentChargeList list = 6; //外治医嘱列表
+  repeated ExternalTreatmentChargeList list = 6; //外治医嘱列表
 }
 
 message ExternalTreatmentChargeList {

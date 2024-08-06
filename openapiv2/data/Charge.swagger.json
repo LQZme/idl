@@ -239,7 +239,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/medicalthirdRequest"
+              "$ref": "#/definitions/medicalThirdRequest"
             }
           }
         ],
@@ -554,23 +554,7 @@
         }
       }
     },
-    "medicalpageList": {
-      "type": "object",
-      "properties": {
-        "outpatientItems": {
-          "$ref": "#/definitions/medicalOutpatientItem",
-          "title": "病历"
-        },
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/medicalTCharge"
-          }
-        }
-      }
-    },
-    "medicalthirdRequest": {
+    "medicalThirdRequest": {
       "type": "object",
       "properties": {
         "thirdIds": {
@@ -584,6 +568,22 @@
           "type": "integer",
           "format": "int32",
           "title": "订单类型 1 外治 2 处方 3检查"
+        }
+      }
+    },
+    "medicalpageList": {
+      "type": "object",
+      "properties": {
+        "outpatientItems": {
+          "$ref": "#/definitions/medicalOutpatientItem",
+          "title": "病历"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTCharge"
+          }
         }
       }
     },

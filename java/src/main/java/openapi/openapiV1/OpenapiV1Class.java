@@ -14493,7 +14493,7 @@ public final class OpenapiV1Class {
       "rdOutpatientChinesePrescriptionRequest\"." +
       "\n\033GenAuthorizationCodeRequest\022\017\n\007account" +
       "\030\001 \001(\t\"B\n\034GenAuthorizationCodeResponse\022\014" +
-      "\n\004code\030\001 \001(\t\022\024\n\014redirect_uri\030\002 \001(\t2\2554\n\007O" +
+      "\n\004code\030\001 \001(\t\022\024\n\014redirect_uri\030\002 \001(\t2\2217\n\007O" +
       "penapi\022V\n\004Auth\022\027.openapi.v1.AuthRequest\032" +
       "\030.openapi.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/open" +
       "api/v1/auth:\001*\022\202\001\n\013GetAuthCode\022\'.openapi" +
@@ -14661,9 +14661,18 @@ public final class OpenapiV1Class {
       "pi/v1/medicine_diagnosis/search\022i\n\023Charg" +
       "eCreateTCharge\022\025.data.medical.TCharge\032\034." +
       "data.medical.ChargeResponse\"\035\202\323\344\223\002\027\"\022/op" +
-      "enapi/v1/charge:\001*BI\n\topenapiV1B\016Openapi" +
-      "V1ClassZ,gitlab.yzygs.com/physician/idl/" +
-      "go/openapi/v1b\006proto3"
+      "enapi/v1/charge:\001*\022x\n\024GetTChargeByThirdI" +
+      "ds\022\032.data.medical.ThirdRequest\032\037.data.me" +
+      "dical.ListChargeRequest\"#\202\323\344\223\002\035\"\030/openap" +
+      "i/v1/charge/third:\001*\022p\n\016RefundsTCharge\022\034" +
+      ".data.medical.RefundsRequest\032\034.data.medi" +
+      "cal.ChargeResponse\"\"\202\323\344\223\002\034\022\032/openapi/v1/" +
+      "charge/refunds\022v\n\016PaymentTCharge\022\037.data." +
+      "medical.ListChargeRequest\032\034.data.medical" +
+      ".ChargeResponse\"%\202\323\344\223\002\037\032\032/openapi/v1/cha" +
+      "rge/payment:\001*BI\n\topenapiV1B\016OpenapiV1Cl" +
+      "assZ,gitlab.yzygs.com/physician/idl/go/o" +
+      "penapi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

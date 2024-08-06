@@ -235,27 +235,27 @@ public final class ChargeServiceGrpc {
     return getOutputTChargeMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<data.medical.Charge.thirdRequest,
+  private static volatile io.grpc.MethodDescriptor<data.medical.Charge.ThirdRequest,
       data.medical.Charge.ListChargeRequest> getGetTChargeByThirdIdsMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetTChargeByThirdIds",
-      requestType = data.medical.Charge.thirdRequest.class,
+      requestType = data.medical.Charge.ThirdRequest.class,
       responseType = data.medical.Charge.ListChargeRequest.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<data.medical.Charge.thirdRequest,
+  public static io.grpc.MethodDescriptor<data.medical.Charge.ThirdRequest,
       data.medical.Charge.ListChargeRequest> getGetTChargeByThirdIdsMethod() {
-    io.grpc.MethodDescriptor<data.medical.Charge.thirdRequest, data.medical.Charge.ListChargeRequest> getGetTChargeByThirdIdsMethod;
+    io.grpc.MethodDescriptor<data.medical.Charge.ThirdRequest, data.medical.Charge.ListChargeRequest> getGetTChargeByThirdIdsMethod;
     if ((getGetTChargeByThirdIdsMethod = ChargeServiceGrpc.getGetTChargeByThirdIdsMethod) == null) {
       synchronized (ChargeServiceGrpc.class) {
         if ((getGetTChargeByThirdIdsMethod = ChargeServiceGrpc.getGetTChargeByThirdIdsMethod) == null) {
           ChargeServiceGrpc.getGetTChargeByThirdIdsMethod = getGetTChargeByThirdIdsMethod =
-              io.grpc.MethodDescriptor.<data.medical.Charge.thirdRequest, data.medical.Charge.ListChargeRequest>newBuilder()
+              io.grpc.MethodDescriptor.<data.medical.Charge.ThirdRequest, data.medical.Charge.ListChargeRequest>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTChargeByThirdIds"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.Charge.thirdRequest.getDefaultInstance()))
+                  data.medical.Charge.ThirdRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   data.medical.Charge.ListChargeRequest.getDefaultInstance()))
               .setSchemaDescriptor(new ChargeServiceMethodDescriptorSupplier("GetTChargeByThirdIds"))
@@ -392,7 +392,7 @@ public final class ChargeServiceGrpc {
      *通过三方id批量查询缴费单
      * </pre>
      */
-    public void getTChargeByThirdIds(data.medical.Charge.thirdRequest request,
+    public void getTChargeByThirdIds(data.medical.Charge.ThirdRequest request,
         io.grpc.stub.StreamObserver<data.medical.Charge.ListChargeRequest> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTChargeByThirdIdsMethod(), responseObserver);
     }
@@ -452,7 +452,7 @@ public final class ChargeServiceGrpc {
             getGetTChargeByThirdIdsMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                data.medical.Charge.thirdRequest,
+                data.medical.Charge.ThirdRequest,
                 data.medical.Charge.ListChargeRequest>(
                   this, METHODID_GET_TCHARGE_BY_THIRD_IDS)))
           .build();
@@ -558,7 +558,7 @@ public final class ChargeServiceGrpc {
      *通过三方id批量查询缴费单
      * </pre>
      */
-    public void getTChargeByThirdIds(data.medical.Charge.thirdRequest request,
+    public void getTChargeByThirdIds(data.medical.Charge.ThirdRequest request,
         io.grpc.stub.StreamObserver<data.medical.Charge.ListChargeRequest> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetTChargeByThirdIdsMethod(), getCallOptions()), request, responseObserver);
@@ -657,7 +657,7 @@ public final class ChargeServiceGrpc {
      *通过三方id批量查询缴费单
      * </pre>
      */
-    public data.medical.Charge.ListChargeRequest getTChargeByThirdIds(data.medical.Charge.thirdRequest request) {
+    public data.medical.Charge.ListChargeRequest getTChargeByThirdIds(data.medical.Charge.ThirdRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetTChargeByThirdIdsMethod(), getCallOptions(), request);
     }
@@ -763,7 +763,7 @@ public final class ChargeServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.Charge.ListChargeRequest> getTChargeByThirdIds(
-        data.medical.Charge.thirdRequest request) {
+        data.medical.Charge.ThirdRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetTChargeByThirdIdsMethod(), getCallOptions()), request);
     }
@@ -824,7 +824,7 @@ public final class ChargeServiceGrpc {
               (io.grpc.stub.StreamObserver<data.medical.Charge.OutputResponse>) responseObserver);
           break;
         case METHODID_GET_TCHARGE_BY_THIRD_IDS:
-          serviceImpl.getTChargeByThirdIds((data.medical.Charge.thirdRequest) request,
+          serviceImpl.getTChargeByThirdIds((data.medical.Charge.ThirdRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.Charge.ListChargeRequest>) responseObserver);
           break;
         default:
