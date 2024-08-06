@@ -3636,6 +3636,7 @@
 						}
 					}
 				},
+				"summary": "获取认证code",
 				"tags": [
 					"Openapi"
 				]

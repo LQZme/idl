@@ -1500,6 +1500,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *获取认证code
+     * </pre>
      */
     public void getAuthCode(openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest request,
         io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse> responseObserver) {
@@ -2302,6 +2305,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *获取认证code
+     * </pre>
      */
     public void getAuthCode(openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest request,
         io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse> responseObserver) {
@@ -2821,6 +2827,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *获取认证code
+     * </pre>
      */
     public openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse getAuthCode(openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -3296,6 +3305,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *获取认证code
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse> getAuthCode(
         openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest request) {

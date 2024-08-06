@@ -1229,6 +1229,7 @@
     },
     "/openapi/v1/oidc/code": {
       "post": {
+        "summary": "获取认证code",
         "operationId": "Openapi_GetAuthCode",
         "responses": {
           "200": {

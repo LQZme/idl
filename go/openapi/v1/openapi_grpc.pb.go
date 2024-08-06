@@ -40,6 +40,7 @@ const _ = grpc.SupportPackageIsVersion7
 type OpenapiClient interface {
 	// 认证
 	Auth(ctx context.Context, in *AuthRequest, opts ...grpc.CallOption) (*AuthResponse, error)
+	// 获取认证code
 	GetAuthCode(ctx context.Context, in *GenAuthorizationCodeRequest, opts ...grpc.CallOption) (*GenAuthorizationCodeResponse, error)
 	// 创建机构
 	CreateOrganization(ctx context.Context, in *CreateOrganizationReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
@@ -561,6 +562,7 @@ func (c *openapiClient) ChargeCreateTCharge(ctx context.Context, in *data.TCharg
 type OpenapiServer interface {
 	// 认证
 	Auth(context.Context, *AuthRequest) (*AuthResponse, error)
+	// 获取认证code
 	GetAuthCode(context.Context, *GenAuthorizationCodeRequest) (*GenAuthorizationCodeResponse, error)
 	// 创建机构
 	CreateOrganization(context.Context, *CreateOrganizationReq) (*emptypb.Empty, error)
