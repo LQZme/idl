@@ -68,6 +68,14 @@ service PatientRelationshipService {
     };
   };
 
+  // 校验报告患者手机号是否存在
+  rpc VerifyReportPatientPhone(VerifyReportPatientPhoneRequest) returns(VerifyReportPatientPhoneResponse) {
+    option (google.api.http) = {
+      get: "/v1/patient/relationship/verify/report_phone"
+    };
+  };
+
+
 }
 
 message PatientRelationshipInfo {
@@ -308,4 +316,15 @@ message AddInfo {
   string id_card = 6; // 证件号
   string id_card_type = 7; //证件号类型
   string patient_id = 8; //患者id
+}
+
+message VerifyReportPatientPhoneRequest{
+  string patient_id = 1; //报告患者id
+  string report_phone = 2; //报告患者手机号
+}
+
+message VerifyReportPatientPhoneResponse{
+  string is_same_phone = 1;//手机号是否相同
+  string report_phone = 2;//报告患者手机号
+  VerifyPatientRelationshipResponse verify_info = 3; //校验信息
 }
