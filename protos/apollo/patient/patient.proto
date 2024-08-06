@@ -293,7 +293,7 @@ message VerifyPatientRelationshipRequest{
 
 
 message VerifyPatientRelationshipResponse{
-  int64 status = 1; //患者合并状态： 1：已合并 2：未合并 3：新增
+  int64 status = 1; //患者合并状态： 1：已合并/已存在 2：未合并 3：新增/不存在
   string his_patient_id = 2;//历史患者id
   AddInfo add_info = 3;//新增信息
   MergeInfo merge_info = 4;//合并信息
