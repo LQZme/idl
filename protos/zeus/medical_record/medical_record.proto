@@ -105,9 +105,9 @@ message ExternalTreatmentInfo {
   //门急诊号
   string outpatientNumber = 4;
   //患者id
-  string patientId = 4;
+  string patientId = 5;
   //西医诊断编码ICD-10
-  string westernDiseaseCoding = 5;
+  string westernDiseaseCoding = 16;
   //中医病名代码GB/T15657
   string tmcDiseaseCode = 6;
   //中医症候代码GB/T15657
