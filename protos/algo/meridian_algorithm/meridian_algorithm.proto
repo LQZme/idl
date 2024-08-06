@@ -20,7 +20,6 @@ message Data {
   string original_data = 8; //原始数据
 }
 
-
 message Sensorgram {
   string mid_value = 1;
   repeated SensorData  left_hand = 2;

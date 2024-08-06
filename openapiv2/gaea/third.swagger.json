@@ -17,7 +17,7 @@
   ],
   "paths": {},
   "definitions": {
-    "gaeaMedicamentStoreDetailAddRequest": {
+    "gaeaMedicamentDetailRequest": {
       "type": "object",
       "properties": {
         "medicamentCode": {

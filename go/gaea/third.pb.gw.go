@@ -32,7 +32,7 @@ var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
 func request_ThirdService_CreateOrUpdate_0(ctx context.Context, marshaler runtime.Marshaler, client ThirdServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq MedicamentStoreBatchAddRequest
+	var protoReq MedicamentStoreFromOutsideRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -49,7 +49,7 @@ func request_ThirdService_CreateOrUpdate_0(ctx context.Context, marshaler runtim
 }
 
 func local_request_ThirdService_CreateOrUpdate_0(ctx context.Context, marshaler runtime.Marshaler, server ThirdServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq MedicamentStoreBatchAddRequest
+	var protoReq MedicamentStoreFromOutsideRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

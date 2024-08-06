@@ -15,9 +15,12 @@ import "data/TInfraredCheck.proto";
 import "data/TAlgoRecord.proto";
 import "data/TInfraredMedicalReport.proto";
 import "data/TMedicalRecordInspect.proto";
+import "data/Charge.proto";
 import "data/TMedicalRecordOutpatientChinesePrescription.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
 import "apollo/medical_record/medical_record.proto";
+import "apollo/syndrome/syndrome.proto";
+import "apollo/medicine_diagnosis/medicine_diagnosis.proto";
 import "apollo/external_treatment_execution_plan/external_treatment_execution_plan.proto";
 import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
 import "zeus/medical_record/medical_record.proto";
@@ -33,6 +36,7 @@ import "thallo/plantype/plantype.proto";
 import "thallo/medicaladvice/MedicalAdviceService.proto";
 import "thallo/order/OrderService.proto";
 import "gaea/medicament_store.proto";
+import "gaea/third.proto";
 
 
 service Openapi{
@@ -43,6 +47,15 @@ service Openapi{
       body: "*"
     };
   };
+
+  //获取认证code
+  rpc GetAuthCode(GenAuthorizationCodeRequest) returns (GenAuthorizationCodeResponse){
+    option (google.api.http) = {
+      post: "/openapi/v1/oidc/code"
+      body: "*"
+    };
+  };
+
 
   //创建机构
   rpc CreateOrganization(CreateOrganizationReq) returns (google.protobuf.Empty) {
@@ -261,13 +274,6 @@ service Openapi{
       put: "/openapi/v1/external_treatment_plan/cancel/{code}"
     };
   };
-//  // 创建外治订单
-//  rpc ExternalTreatmentExecPlanCreate(apollo.external_treatment_execution_plan.CreateRequest) returns(apollo.external_treatment_execution_plan.ExternalTreatmentOrder) {
-//    option (google.api.http) = {
-//      post: "/openapi/v1/external_treatment_execution_plan"
-//      body: "*"
-//    };
-//  };
 
   // 作废外治外治执行记录
   rpc ExternalTreatmentExecPlanCancel(thallo.InvalidRequest) returns(google.protobuf.Empty) {
@@ -276,6 +282,12 @@ service Openapi{
       body: "*"
     };
   };
+  //根据外治类型检索
+  rpc ExternalTreatmentPlanListByType(thallo.ExternalTreatmentPlanListByTypeRequest) returns(thallo.ExternalTreatmentPlanListByTypeResponse){
+    option (google.api.http) = {
+      get: "/openapi/v1/external_treatment_plan/list_by_type"
+    };
+  }
   // 根据报告id获取报告结构化数据 //todo 包装报告平台的接口，返回string
   rpc MedicalReportDetail(data.medical.GetDetailRequest) returns (MedicalReportDetailResp) {
     option (google.api.http) = {
@@ -319,9 +331,9 @@ service Openapi{
   };
 
   // 第三方药品入库
-  rpc CreateOrUpdate(gaea.MedicamentStoreBatchAddRequest) returns (google.protobuf.Empty) {
+  rpc CreateOrUpdate(gaea.MedicamentStoreFromOutsideRequest) returns (google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/openapi/v1/drug"
+      post: "/openapi/v1/drug/update"
       body: "*"
     };
   };
@@ -341,7 +353,32 @@ service Openapi{
       body: "*"
     };
   };
+
+
+  // 证候字典搜索
+  rpc SyndromeSearch(apollo.syndrome.SearchRequest) returns(apollo.syndrome.ListResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/syndrome/search"
+    };
+  };
+
+  // 诊断字典搜索
+  rpc MedicineDiagnosisSearch(apollo.medicine_diagnosis.SearchRequest) returns(apollo.medicine_diagnosis.ListResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/medicine_diagnosis/search"
+    };
+  };
+
+  // 创建收费单
+  rpc ChargeCreateTCharge(data.medical.TCharge) returns(data.medical.ChargeResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/charge"
+      body: "*"
+    };
+  };
 }
+
+
 //认证请求
 message AuthRequest{
   string ak = 1;//ID服务颁发的ak
@@ -425,4 +462,13 @@ message CreatePrescriptionRequest {
   // 门诊流水号
   string outpatientNo = 8;
   repeated data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest items = 9;
+}
+
+message GenAuthorizationCodeRequest {
+  string account = 1;
+}
+
+message GenAuthorizationCodeResponse {
+  string code = 1;
+  string redirect_uri = 2;
 }

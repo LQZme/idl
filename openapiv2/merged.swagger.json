@@ -2425,6 +2425,39 @@
 				]
 			}
 		},
+		"/openapi/v1/charge": {
+			"post": {
+				"operationId": "Openapi_ChargeCreateTCharge",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalTCharge"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建收费单",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/check": {
 			"post": {
 				"operationId": "Openapi_CreatePatientCheck",
@@ -2858,7 +2891,7 @@
 				]
 			}
 		},
-		"/openapi/v1/drug": {
+		"/openapi/v1/drug/update": {
 			"post": {
 				"operationId": "Openapi_CreateOrUpdate",
 				"parameters": [
@@ -2867,7 +2900,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/gaeaMedicamentStoreBatchAddRequest"
+							"$ref": "#/definitions/gaeaMedicamentStoreFromOutsideRequest"
 						}
 					}
 				],
@@ -3271,6 +3304,53 @@
 				]
 			}
 		},
+		"/openapi/v1/external_treatment_plan/list_by_type": {
+			"get": {
+				"operationId": "Openapi_ExternalTreatmentPlanListByType",
+				"parameters": [
+					{
+						"description": "类型",
+						"format": "int32",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "编码",
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "关键词检索",
+						"in": "query",
+						"name": "searchBody",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentPlanListByTypeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据外治类型检索",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/external_treatment_plan/mechanism": {
 			"get": {
 				"operationId": "OpenApiService_ExternalTreatmentPlanMechanism",
@@ -3485,6 +3565,78 @@
 					}
 				},
 				"summary": "保存外治方案",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/medicine_diagnosis/search": {
+			"get": {
+				"operationId": "Openapi_MedicineDiagnosisSearch",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "诊断类型",
+						"format": "int64",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/apollomedicine_diagnosisListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "诊断字典搜索",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/oidc/code": {
+			"post": {
+				"operationId": "Openapi_GetAuthCode",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1GenAuthorizationCodeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1GenAuthorizationCodeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取认证code",
 				"tags": [
 					"Openapi"
 				]
@@ -4578,6 +4730,40 @@
 				]
 			}
 		},
+		"/openapi/v1/prescription": {
+			"post": {
+				"operationId": "Openapi_CreatePrescription",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1CreatePrescriptionRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建饮片、颗粒等处方信息",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/report/detail/{report_id}": {
 			"get": {
 				"operationId": "Openapi_MedicalReportDetail",
@@ -4635,6 +4821,37 @@
 					}
 				},
 				"summary": "根据报告id获取报告pdf string",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/syndrome/search": {
+			"get": {
+				"operationId": "Openapi_SyndromeSearch",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/apollosyndromeListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "证候字典搜索",
 				"tags": [
 					"Openapi"
 				]
@@ -24989,6 +25206,22 @@
 			},
 			"type": "object"
 		},
+		"apollomedicine_diagnosisListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicine_diagnosisMedicineDiagnosis",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"apolloprescriptionDrugInfo": {
 			"properties": {
 				"center_drug_id": {
@@ -25053,6 +25286,60 @@
 					"type": "array"
 				}
 			},
+			"type": "object"
+		},
+		"apollosyndromeListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/apollosyndromeSyndrome",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apollosyndromeSyndrome": {
+			"properties": {
+				"alias": {
+					"title": "别名",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"syndrome_id": {
+					"title": "证候ID",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型名称",
+					"type": "string"
+				},
+				"type_code": {
+					"title": "类型编码",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "证候字典表",
 			"type": "object"
 		},
 		"apollosystem_rbacRole": {
@@ -32127,6 +32414,59 @@
 			},
 			"type": "object"
 		},
+		"gaeaMedicamentDetailRequest": {
+			"properties": {
+				"batchNo": {
+					"title": "批次号",
+					"type": "string"
+				},
+				"expirationDate": {
+					"title": "有效期至",
+					"type": "string"
+				},
+				"medicamentCode": {
+					"title": "药品code",
+					"type": "string"
+				},
+				"medicamentName": {
+					"title": "药品name",
+					"type": "string"
+				},
+				"originPlace": {
+					"title": "产地",
+					"type": "string"
+				},
+				"producer": {
+					"title": "生产厂家",
+					"type": "string"
+				},
+				"productionDate": {
+					"title": "生产日期",
+					"type": "string"
+				},
+				"totalBuyingPrice": {
+					"title": "进价总额",
+					"type": "string"
+				},
+				"totalQuantity": {
+					"title": "数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				},
+				"unitBuyingPrice": {
+					"title": "单位进价",
+					"type": "string"
+				},
+				"unitSalePrice": {
+					"title": "单位售价",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaMedicamentInfo": {
 			"properties": {
 				"medicamentCode": {
@@ -32744,6 +33084,51 @@
 				},
 				"unitSalePrice": {
 					"title": "单位售价",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentStoreFromOutsideRequest": {
+			"properties": {
+				"creator": {
+					"title": "入库人",
+					"type": "string"
+				},
+				"departmentCode": {
+					"title": "入库药房code",
+					"type": "string"
+				},
+				"departmentName": {
+					"title": "入库药房name",
+					"type": "string"
+				},
+				"detailList": {
+					"items": {
+						"$ref": "#/definitions/gaeaMedicamentDetailRequest",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				},
+				"medicalOrganizationCode": {
+					"title": "医疗机构组织机构代码",
+					"type": "string"
+				},
+				"medicalOrganizationName": {
+					"title": "医疗机构组织机构名称",
+					"type": "string"
+				},
+				"preparer": {
+					"title": "制单人",
+					"type": "string"
+				},
+				"storeBatchNo": {
+					"title": "入库单号",
+					"type": "string"
+				},
+				"type": {
+					"title": "入库类型",
 					"type": "string"
 				}
 			},
@@ -55399,6 +55784,69 @@
 				},
 				"parent_code": {
 					"title": "需要创建的组织的上级code",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1CreatePrescriptionRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"medicalOrganizationCode": {
+					"title": "医疗机构组织机构代码WS218-2002",
+					"type": "string"
+				},
+				"method": {
+					"title": "治则治法GB/T16751.3",
+					"type": "string"
+				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
+				"outpatientNumber": {
+					"title": "门急诊号",
+					"type": "string"
+				},
+				"patientId": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"tmcDiseaseCode": {
+					"title": "中医病名代码GB/T15657",
+					"type": "string"
+				},
+				"tmcSymptomsCode": {
+					"title": "中医症候代码GB/T15657",
+					"type": "string"
+				},
+				"westernDiseaseCoding": {
+					"title": "西医诊断编码ICD-10",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1GenAuthorizationCodeRequest": {
+			"properties": {
+				"account": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1GenAuthorizationCodeResponse": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"redirect_uri": {
 					"type": "string"
 				}
 			},

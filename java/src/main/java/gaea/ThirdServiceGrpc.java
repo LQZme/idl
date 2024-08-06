@@ -15,27 +15,27 @@ public final class ThirdServiceGrpc {
   public static final String SERVICE_NAME = "gaea.ThirdService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<gaea.MedicamentStore.MedicamentStoreBatchAddRequest,
+  private static volatile io.grpc.MethodDescriptor<gaea.GaeaThirdService.MedicamentStoreFromOutsideRequest,
       com.google.protobuf.Empty> getCreateOrUpdateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "createOrUpdate",
-      requestType = gaea.MedicamentStore.MedicamentStoreBatchAddRequest.class,
+      requestType = gaea.GaeaThirdService.MedicamentStoreFromOutsideRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<gaea.MedicamentStore.MedicamentStoreBatchAddRequest,
+  public static io.grpc.MethodDescriptor<gaea.GaeaThirdService.MedicamentStoreFromOutsideRequest,
       com.google.protobuf.Empty> getCreateOrUpdateMethod() {
-    io.grpc.MethodDescriptor<gaea.MedicamentStore.MedicamentStoreBatchAddRequest, com.google.protobuf.Empty> getCreateOrUpdateMethod;
+    io.grpc.MethodDescriptor<gaea.GaeaThirdService.MedicamentStoreFromOutsideRequest, com.google.protobuf.Empty> getCreateOrUpdateMethod;
     if ((getCreateOrUpdateMethod = ThirdServiceGrpc.getCreateOrUpdateMethod) == null) {
       synchronized (ThirdServiceGrpc.class) {
         if ((getCreateOrUpdateMethod = ThirdServiceGrpc.getCreateOrUpdateMethod) == null) {
           ThirdServiceGrpc.getCreateOrUpdateMethod = getCreateOrUpdateMethod =
-              io.grpc.MethodDescriptor.<gaea.MedicamentStore.MedicamentStoreBatchAddRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<gaea.GaeaThirdService.MedicamentStoreFromOutsideRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "createOrUpdate"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  gaea.MedicamentStore.MedicamentStoreBatchAddRequest.getDefaultInstance()))
+                  gaea.GaeaThirdService.MedicamentStoreFromOutsideRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new ThirdServiceMethodDescriptorSupplier("createOrUpdate"))
@@ -99,7 +99,7 @@ public final class ThirdServiceGrpc {
      *对接三方完成药品入库
      * </pre>
      */
-    public void createOrUpdate(gaea.MedicamentStore.MedicamentStoreBatchAddRequest request,
+    public void createOrUpdate(gaea.GaeaThirdService.MedicamentStoreFromOutsideRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateOrUpdateMethod(), responseObserver);
     }
@@ -110,7 +110,7 @@ public final class ThirdServiceGrpc {
             getCreateOrUpdateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                gaea.MedicamentStore.MedicamentStoreBatchAddRequest,
+                gaea.GaeaThirdService.MedicamentStoreFromOutsideRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_CREATE_OR_UPDATE)))
           .build();
@@ -136,7 +136,7 @@ public final class ThirdServiceGrpc {
      *对接三方完成药品入库
      * </pre>
      */
-    public void createOrUpdate(gaea.MedicamentStore.MedicamentStoreBatchAddRequest request,
+    public void createOrUpdate(gaea.GaeaThirdService.MedicamentStoreFromOutsideRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateOrUpdateMethod(), getCallOptions()), request, responseObserver);
@@ -162,7 +162,7 @@ public final class ThirdServiceGrpc {
      *对接三方完成药品入库
      * </pre>
      */
-    public com.google.protobuf.Empty createOrUpdate(gaea.MedicamentStore.MedicamentStoreBatchAddRequest request) {
+    public com.google.protobuf.Empty createOrUpdate(gaea.GaeaThirdService.MedicamentStoreFromOutsideRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateOrUpdateMethod(), getCallOptions(), request);
     }
@@ -188,7 +188,7 @@ public final class ThirdServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createOrUpdate(
-        gaea.MedicamentStore.MedicamentStoreBatchAddRequest request) {
+        gaea.GaeaThirdService.MedicamentStoreFromOutsideRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateOrUpdateMethod(), getCallOptions()), request);
     }
@@ -214,7 +214,7 @@ public final class ThirdServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_CREATE_OR_UPDATE:
-          serviceImpl.createOrUpdate((gaea.MedicamentStore.MedicamentStoreBatchAddRequest) request,
+          serviceImpl.createOrUpdate((gaea.GaeaThirdService.MedicamentStoreFromOutsideRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
