@@ -378,7 +378,7 @@ service Openapi{
   };
 
   //通过三方id批量查询缴费单
-  rpc GetTChargeByThirdIds(data.medical.thirdRequest) returns (data.medical.ListChargeRequest) {
+  rpc GetTChargeByThirdIds(data.medical.ThirdRequest) returns (data.medical.ListChargeRequest) {
     option (google.api.http) = {
       post: "/openapi/v1/charge/third"
       body: "*"
