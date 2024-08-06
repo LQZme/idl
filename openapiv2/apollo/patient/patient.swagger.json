@@ -788,7 +788,7 @@
         "status": {
           "type": "string",
           "format": "int64",
-          "title": "患者合并状态： 1：已合并 2：未合并 3：新增"
+          "title": "患者合并状态： 1：已合并/已存在 2：未合并 3：新增/不存在"
         },
         "his_patient_id": {
           "type": "string",

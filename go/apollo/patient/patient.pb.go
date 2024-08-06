@@ -1920,7 +1920,7 @@ type VerifyPatientRelationshipResponse struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Status       int64      `protobuf:"varint,1,opt,name=status,proto3" json:"status,omitempty"`                                  //患者合并状态： 1：已合并 2：未合并 3：新增
+	Status       int64      `protobuf:"varint,1,opt,name=status,proto3" json:"status,omitempty"`                                  //患者合并状态： 1：已合并/已存在 2：未合并 3：新增/不存在
 	HisPatientId string     `protobuf:"bytes,2,opt,name=his_patient_id,json=hisPatientId,proto3" json:"his_patient_id,omitempty"` //历史患者id
 	AddInfo      *AddInfo   `protobuf:"bytes,3,opt,name=add_info,json=addInfo,proto3" json:"add_info,omitempty"`                  //新增信息
 	MergeInfo    *MergeInfo `protobuf:"bytes,4,opt,name=merge_info,json=mergeInfo,proto3" json:"merge_info,omitempty"`            //合并信息

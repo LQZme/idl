@@ -34297,7 +34297,7 @@ public final class PatientOuterClass {
 
     /**
      * <pre>
-     *患者合并状态： 1：已合并 2：未合并 3：新增
+     *患者合并状态： 1：已合并/已存在 2：未合并 3：新增/不存在
      * </pre>
      *
      * <code>int64 status = 1;</code>
@@ -34419,7 +34419,7 @@ public final class PatientOuterClass {
     private long status_ = 0L;
     /**
      * <pre>
-     *患者合并状态： 1：已合并 2：未合并 3：新增
+     *患者合并状态： 1：已合并/已存在 2：未合并 3：新增/不存在
      * </pre>
      *
      * <code>int64 status = 1;</code>
@@ -34978,7 +34978,7 @@ public final class PatientOuterClass {
       private long status_ ;
       /**
        * <pre>
-       *患者合并状态： 1：已合并 2：未合并 3：新增
+       *患者合并状态： 1：已合并/已存在 2：未合并 3：新增/不存在
        * </pre>
        *
        * <code>int64 status = 1;</code>
@@ -34990,7 +34990,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       *患者合并状态： 1：已合并 2：未合并 3：新增
+       *患者合并状态： 1：已合并/已存在 2：未合并 3：新增/不存在
        * </pre>
        *
        * <code>int64 status = 1;</code>
@@ -35006,7 +35006,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       *患者合并状态： 1：已合并 2：未合并 3：新增
+       *患者合并状态： 1：已合并/已存在 2：未合并 3：新增/不存在
        * </pre>
        *
        * <code>int64 status = 1;</code>
