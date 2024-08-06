@@ -2068,6 +2068,8 @@ func (m *VerifyPatientRelationshipResponse) validate(all bool) error {
 
 	// no validation rules for Status
 
+	// no validation rules for HisPatientId
+
 	if all {
 		switch v := interface{}(m.GetAddInfo()).(type) {
 		case interface{ ValidateAll() error }:

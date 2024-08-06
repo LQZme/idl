@@ -17972,7 +17972,7 @@
 				]
 			}
 		},
-		"/v1/patient/relationship/verify/patient_relationship": {
+		"/v1/patient/relationship/verify_patient": {
 			"get": {
 				"operationId": "PatientRelationshipService_VerifyPatientRelationship",
 				"parameters": [
@@ -46694,6 +46694,10 @@
 				"add_info": {
 					"$ref": "#/definitions/patientAddInfo",
 					"title": "新增信息"
+				},
+				"his_patient_id": {
+					"title": "历史患者id",
+					"type": "string"
 				},
 				"merge_info": {
 					"$ref": "#/definitions/patientMergeInfo",

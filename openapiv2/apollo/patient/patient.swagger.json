@@ -215,7 +215,7 @@
         ]
       }
     },
-    "/v1/patient/relationship/verify/patient_relationship": {
+    "/v1/patient/relationship/verify_patient": {
       "get": {
         "summary": "校验就诊人是否已存在",
         "operationId": "PatientRelationshipService_VerifyPatientRelationship",
@@ -750,6 +750,10 @@
           "type": "string",
           "format": "int64",
           "title": "患者合并状态： 1：已合并 2：未合并 3：新增"
+        },
+        "his_patient_id": {
+          "type": "string",
+          "title": "历史患者id"
         },
         "add_info": {
           "$ref": "#/definitions/patientAddInfo",

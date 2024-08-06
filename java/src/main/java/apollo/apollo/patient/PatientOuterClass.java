@@ -34307,10 +34307,30 @@ public final class PatientOuterClass {
 
     /**
      * <pre>
+     *历史患者id
+     * </pre>
+     *
+     * <code>string his_patient_id = 2;</code>
+     * @return The hisPatientId.
+     */
+    java.lang.String getHisPatientId();
+    /**
+     * <pre>
+     *历史患者id
+     * </pre>
+     *
+     * <code>string his_patient_id = 2;</code>
+     * @return The bytes for hisPatientId.
+     */
+    com.google.protobuf.ByteString
+        getHisPatientIdBytes();
+
+    /**
+     * <pre>
      *新增信息
      * </pre>
      *
-     * <code>.apollo.patient.AddInfo add_info = 2;</code>
+     * <code>.apollo.patient.AddInfo add_info = 3;</code>
      * @return Whether the addInfo field is set.
      */
     boolean hasAddInfo();
@@ -34319,7 +34339,7 @@ public final class PatientOuterClass {
      *新增信息
      * </pre>
      *
-     * <code>.apollo.patient.AddInfo add_info = 2;</code>
+     * <code>.apollo.patient.AddInfo add_info = 3;</code>
      * @return The addInfo.
      */
     apollo.patient.PatientOuterClass.AddInfo getAddInfo();
@@ -34328,7 +34348,7 @@ public final class PatientOuterClass {
      *新增信息
      * </pre>
      *
-     * <code>.apollo.patient.AddInfo add_info = 2;</code>
+     * <code>.apollo.patient.AddInfo add_info = 3;</code>
      */
     apollo.patient.PatientOuterClass.AddInfoOrBuilder getAddInfoOrBuilder();
 
@@ -34337,7 +34357,7 @@ public final class PatientOuterClass {
      *合并信息
      * </pre>
      *
-     * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+     * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
      * @return Whether the mergeInfo field is set.
      */
     boolean hasMergeInfo();
@@ -34346,7 +34366,7 @@ public final class PatientOuterClass {
      *合并信息
      * </pre>
      *
-     * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+     * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
      * @return The mergeInfo.
      */
     apollo.patient.PatientOuterClass.MergeInfo getMergeInfo();
@@ -34355,7 +34375,7 @@ public final class PatientOuterClass {
      *合并信息
      * </pre>
      *
-     * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+     * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
      */
     apollo.patient.PatientOuterClass.MergeInfoOrBuilder getMergeInfoOrBuilder();
   }
@@ -34372,6 +34392,7 @@ public final class PatientOuterClass {
       super(builder);
     }
     private VerifyPatientRelationshipResponse() {
+      hisPatientId_ = "";
     }
 
     @java.lang.Override
@@ -34409,14 +34430,61 @@ public final class PatientOuterClass {
       return status_;
     }
 
-    public static final int ADD_INFO_FIELD_NUMBER = 2;
+    public static final int HIS_PATIENT_ID_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object hisPatientId_ = "";
+    /**
+     * <pre>
+     *历史患者id
+     * </pre>
+     *
+     * <code>string his_patient_id = 2;</code>
+     * @return The hisPatientId.
+     */
+    @java.lang.Override
+    public java.lang.String getHisPatientId() {
+      java.lang.Object ref = hisPatientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hisPatientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *历史患者id
+     * </pre>
+     *
+     * <code>string his_patient_id = 2;</code>
+     * @return The bytes for hisPatientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHisPatientIdBytes() {
+      java.lang.Object ref = hisPatientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hisPatientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ADD_INFO_FIELD_NUMBER = 3;
     private apollo.patient.PatientOuterClass.AddInfo addInfo_;
     /**
      * <pre>
      *新增信息
      * </pre>
      *
-     * <code>.apollo.patient.AddInfo add_info = 2;</code>
+     * <code>.apollo.patient.AddInfo add_info = 3;</code>
      * @return Whether the addInfo field is set.
      */
     @java.lang.Override
@@ -34428,7 +34496,7 @@ public final class PatientOuterClass {
      *新增信息
      * </pre>
      *
-     * <code>.apollo.patient.AddInfo add_info = 2;</code>
+     * <code>.apollo.patient.AddInfo add_info = 3;</code>
      * @return The addInfo.
      */
     @java.lang.Override
@@ -34440,21 +34508,21 @@ public final class PatientOuterClass {
      *新增信息
      * </pre>
      *
-     * <code>.apollo.patient.AddInfo add_info = 2;</code>
+     * <code>.apollo.patient.AddInfo add_info = 3;</code>
      */
     @java.lang.Override
     public apollo.patient.PatientOuterClass.AddInfoOrBuilder getAddInfoOrBuilder() {
       return addInfo_ == null ? apollo.patient.PatientOuterClass.AddInfo.getDefaultInstance() : addInfo_;
     }
 
-    public static final int MERGE_INFO_FIELD_NUMBER = 3;
+    public static final int MERGE_INFO_FIELD_NUMBER = 4;
     private apollo.patient.PatientOuterClass.MergeInfo mergeInfo_;
     /**
      * <pre>
      *合并信息
      * </pre>
      *
-     * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+     * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
      * @return Whether the mergeInfo field is set.
      */
     @java.lang.Override
@@ -34466,7 +34534,7 @@ public final class PatientOuterClass {
      *合并信息
      * </pre>
      *
-     * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+     * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
      * @return The mergeInfo.
      */
     @java.lang.Override
@@ -34478,7 +34546,7 @@ public final class PatientOuterClass {
      *合并信息
      * </pre>
      *
-     * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+     * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
      */
     @java.lang.Override
     public apollo.patient.PatientOuterClass.MergeInfoOrBuilder getMergeInfoOrBuilder() {
@@ -34502,11 +34570,14 @@ public final class PatientOuterClass {
       if (status_ != 0L) {
         output.writeInt64(1, status_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hisPatientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, hisPatientId_);
+      }
       if (addInfo_ != null) {
-        output.writeMessage(2, getAddInfo());
+        output.writeMessage(3, getAddInfo());
       }
       if (mergeInfo_ != null) {
-        output.writeMessage(3, getMergeInfo());
+        output.writeMessage(4, getMergeInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -34521,13 +34592,16 @@ public final class PatientOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, status_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hisPatientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, hisPatientId_);
+      }
       if (addInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getAddInfo());
+          .computeMessageSize(3, getAddInfo());
       }
       if (mergeInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getMergeInfo());
+          .computeMessageSize(4, getMergeInfo());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -34546,6 +34620,8 @@ public final class PatientOuterClass {
 
       if (getStatus()
           != other.getStatus()) return false;
+      if (!getHisPatientId()
+          .equals(other.getHisPatientId())) return false;
       if (hasAddInfo() != other.hasAddInfo()) return false;
       if (hasAddInfo()) {
         if (!getAddInfo()
@@ -34570,6 +34646,8 @@ public final class PatientOuterClass {
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getStatus());
+      hash = (37 * hash) + HIS_PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getHisPatientId().hashCode();
       if (hasAddInfo()) {
         hash = (37 * hash) + ADD_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getAddInfo().hashCode();
@@ -34710,6 +34788,7 @@ public final class PatientOuterClass {
         super.clear();
         bitField0_ = 0;
         status_ = 0L;
+        hisPatientId_ = "";
         addInfo_ = null;
         if (addInfoBuilder_ != null) {
           addInfoBuilder_.dispose();
@@ -34757,11 +34836,14 @@ public final class PatientOuterClass {
           result.status_ = status_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.hisPatientId_ = hisPatientId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.addInfo_ = addInfoBuilder_ == null
               ? addInfo_
               : addInfoBuilder_.build();
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.mergeInfo_ = mergeInfoBuilder_ == null
               ? mergeInfo_
               : mergeInfoBuilder_.build();
@@ -34815,6 +34897,11 @@ public final class PatientOuterClass {
         if (other.getStatus() != 0L) {
           setStatus(other.getStatus());
         }
+        if (!other.getHisPatientId().isEmpty()) {
+          hisPatientId_ = other.hisPatientId_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         if (other.hasAddInfo()) {
           mergeAddInfo(other.getAddInfo());
         }
@@ -34853,19 +34940,24 @@ public final class PatientOuterClass {
                 break;
               } // case 8
               case 18: {
-                input.readMessage(
-                    getAddInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
+                hisPatientId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
                 input.readMessage(
-                    getMergeInfoFieldBuilder().getBuilder(),
+                    getAddInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                input.readMessage(
+                    getMergeInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -34927,6 +35019,98 @@ public final class PatientOuterClass {
         return this;
       }
 
+      private java.lang.Object hisPatientId_ = "";
+      /**
+       * <pre>
+       *历史患者id
+       * </pre>
+       *
+       * <code>string his_patient_id = 2;</code>
+       * @return The hisPatientId.
+       */
+      public java.lang.String getHisPatientId() {
+        java.lang.Object ref = hisPatientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hisPatientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *历史患者id
+       * </pre>
+       *
+       * <code>string his_patient_id = 2;</code>
+       * @return The bytes for hisPatientId.
+       */
+      public com.google.protobuf.ByteString
+          getHisPatientIdBytes() {
+        java.lang.Object ref = hisPatientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hisPatientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *历史患者id
+       * </pre>
+       *
+       * <code>string his_patient_id = 2;</code>
+       * @param value The hisPatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHisPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        hisPatientId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *历史患者id
+       * </pre>
+       *
+       * <code>string his_patient_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHisPatientId() {
+        hisPatientId_ = getDefaultInstance().getHisPatientId();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *历史患者id
+       * </pre>
+       *
+       * <code>string his_patient_id = 2;</code>
+       * @param value The bytes for hisPatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHisPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        hisPatientId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
       private apollo.patient.PatientOuterClass.AddInfo addInfo_;
       private com.google.protobuf.SingleFieldBuilderV3<
           apollo.patient.PatientOuterClass.AddInfo, apollo.patient.PatientOuterClass.AddInfo.Builder, apollo.patient.PatientOuterClass.AddInfoOrBuilder> addInfoBuilder_;
@@ -34935,18 +35119,18 @@ public final class PatientOuterClass {
        *新增信息
        * </pre>
        *
-       * <code>.apollo.patient.AddInfo add_info = 2;</code>
+       * <code>.apollo.patient.AddInfo add_info = 3;</code>
        * @return Whether the addInfo field is set.
        */
       public boolean hasAddInfo() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <pre>
        *新增信息
        * </pre>
        *
-       * <code>.apollo.patient.AddInfo add_info = 2;</code>
+       * <code>.apollo.patient.AddInfo add_info = 3;</code>
        * @return The addInfo.
        */
       public apollo.patient.PatientOuterClass.AddInfo getAddInfo() {
@@ -34961,7 +35145,7 @@ public final class PatientOuterClass {
        *新增信息
        * </pre>
        *
-       * <code>.apollo.patient.AddInfo add_info = 2;</code>
+       * <code>.apollo.patient.AddInfo add_info = 3;</code>
        */
       public Builder setAddInfo(apollo.patient.PatientOuterClass.AddInfo value) {
         if (addInfoBuilder_ == null) {
@@ -34972,7 +35156,7 @@ public final class PatientOuterClass {
         } else {
           addInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -34981,7 +35165,7 @@ public final class PatientOuterClass {
        *新增信息
        * </pre>
        *
-       * <code>.apollo.patient.AddInfo add_info = 2;</code>
+       * <code>.apollo.patient.AddInfo add_info = 3;</code>
        */
       public Builder setAddInfo(
           apollo.patient.PatientOuterClass.AddInfo.Builder builderForValue) {
@@ -34990,7 +35174,7 @@ public final class PatientOuterClass {
         } else {
           addInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -34999,11 +35183,11 @@ public final class PatientOuterClass {
        *新增信息
        * </pre>
        *
-       * <code>.apollo.patient.AddInfo add_info = 2;</code>
+       * <code>.apollo.patient.AddInfo add_info = 3;</code>
        */
       public Builder mergeAddInfo(apollo.patient.PatientOuterClass.AddInfo value) {
         if (addInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             addInfo_ != null &&
             addInfo_ != apollo.patient.PatientOuterClass.AddInfo.getDefaultInstance()) {
             getAddInfoBuilder().mergeFrom(value);
@@ -35013,7 +35197,7 @@ public final class PatientOuterClass {
         } else {
           addInfoBuilder_.mergeFrom(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -35022,10 +35206,10 @@ public final class PatientOuterClass {
        *新增信息
        * </pre>
        *
-       * <code>.apollo.patient.AddInfo add_info = 2;</code>
+       * <code>.apollo.patient.AddInfo add_info = 3;</code>
        */
       public Builder clearAddInfo() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         addInfo_ = null;
         if (addInfoBuilder_ != null) {
           addInfoBuilder_.dispose();
@@ -35039,10 +35223,10 @@ public final class PatientOuterClass {
        *新增信息
        * </pre>
        *
-       * <code>.apollo.patient.AddInfo add_info = 2;</code>
+       * <code>.apollo.patient.AddInfo add_info = 3;</code>
        */
       public apollo.patient.PatientOuterClass.AddInfo.Builder getAddInfoBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return getAddInfoFieldBuilder().getBuilder();
       }
@@ -35051,7 +35235,7 @@ public final class PatientOuterClass {
        *新增信息
        * </pre>
        *
-       * <code>.apollo.patient.AddInfo add_info = 2;</code>
+       * <code>.apollo.patient.AddInfo add_info = 3;</code>
        */
       public apollo.patient.PatientOuterClass.AddInfoOrBuilder getAddInfoOrBuilder() {
         if (addInfoBuilder_ != null) {
@@ -35066,7 +35250,7 @@ public final class PatientOuterClass {
        *新增信息
        * </pre>
        *
-       * <code>.apollo.patient.AddInfo add_info = 2;</code>
+       * <code>.apollo.patient.AddInfo add_info = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           apollo.patient.PatientOuterClass.AddInfo, apollo.patient.PatientOuterClass.AddInfo.Builder, apollo.patient.PatientOuterClass.AddInfoOrBuilder> 
@@ -35090,18 +35274,18 @@ public final class PatientOuterClass {
        *合并信息
        * </pre>
        *
-       * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+       * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
        * @return Whether the mergeInfo field is set.
        */
       public boolean hasMergeInfo() {
-        return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
        * <pre>
        *合并信息
        * </pre>
        *
-       * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+       * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
        * @return The mergeInfo.
        */
       public apollo.patient.PatientOuterClass.MergeInfo getMergeInfo() {
@@ -35116,7 +35300,7 @@ public final class PatientOuterClass {
        *合并信息
        * </pre>
        *
-       * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+       * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
        */
       public Builder setMergeInfo(apollo.patient.PatientOuterClass.MergeInfo value) {
         if (mergeInfoBuilder_ == null) {
@@ -35127,7 +35311,7 @@ public final class PatientOuterClass {
         } else {
           mergeInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -35136,7 +35320,7 @@ public final class PatientOuterClass {
        *合并信息
        * </pre>
        *
-       * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+       * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
        */
       public Builder setMergeInfo(
           apollo.patient.PatientOuterClass.MergeInfo.Builder builderForValue) {
@@ -35145,7 +35329,7 @@ public final class PatientOuterClass {
         } else {
           mergeInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -35154,11 +35338,11 @@ public final class PatientOuterClass {
        *合并信息
        * </pre>
        *
-       * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+       * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
        */
       public Builder mergeMergeInfo(apollo.patient.PatientOuterClass.MergeInfo value) {
         if (mergeInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             mergeInfo_ != null &&
             mergeInfo_ != apollo.patient.PatientOuterClass.MergeInfo.getDefaultInstance()) {
             getMergeInfoBuilder().mergeFrom(value);
@@ -35168,7 +35352,7 @@ public final class PatientOuterClass {
         } else {
           mergeInfoBuilder_.mergeFrom(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -35177,10 +35361,10 @@ public final class PatientOuterClass {
        *合并信息
        * </pre>
        *
-       * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+       * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
        */
       public Builder clearMergeInfo() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         mergeInfo_ = null;
         if (mergeInfoBuilder_ != null) {
           mergeInfoBuilder_.dispose();
@@ -35194,10 +35378,10 @@ public final class PatientOuterClass {
        *合并信息
        * </pre>
        *
-       * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+       * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
        */
       public apollo.patient.PatientOuterClass.MergeInfo.Builder getMergeInfoBuilder() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return getMergeInfoFieldBuilder().getBuilder();
       }
@@ -35206,7 +35390,7 @@ public final class PatientOuterClass {
        *合并信息
        * </pre>
        *
-       * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+       * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
        */
       public apollo.patient.PatientOuterClass.MergeInfoOrBuilder getMergeInfoOrBuilder() {
         if (mergeInfoBuilder_ != null) {
@@ -35221,7 +35405,7 @@ public final class PatientOuterClass {
        *合并信息
        * </pre>
        *
-       * <code>.apollo.patient.MergeInfo merge_info = 3;</code>
+       * <code>.apollo.patient.MergeInfo merge_info = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           apollo.patient.PatientOuterClass.MergeInfo, apollo.patient.PatientOuterClass.MergeInfo.Builder, apollo.patient.PatientOuterClass.MergeInfoOrBuilder> 
@@ -38585,53 +38769,53 @@ public final class PatientOuterClass {
       "\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006ge" +
       "nder\030\004 \001(\003\022\020\n\010birthday\030\005 \001(\t\022\017\n\007id_card\030" +
       "\006 \001(\t\022\024\n\014id_card_type\030\007 \001(\t\022\022\n\npatient_i" +
-      "d\030\010 \001(\t\022\017\n\007open_id\030\t \001(\t\"\215\001\n!VerifyPatie" +
-      "ntRelationshipResponse\022\016\n\006status\030\001 \001(\003\022)" +
-      "\n\010add_info\030\002 \001(\0132\027.apollo.patient.AddInf" +
-      "o\022-\n\nmerge_info\030\003 \001(\0132\031.apollo.patient.M" +
-      "ergeInfo\"\271\001\n\tMergeInfo\022\027\n\017main_patient_i" +
-      "d\030\001 \001(\t\022\022\n\npatient_id\030\002 \001(\t\022\031\n\021is_update" +
-      "_patient\030\003 \001(\010\022\021\n\told_phone\030\004 \001(\t\022\021\n\tnew" +
-      "_phone\030\005 \001(\t\022>\n\013update_info\030\006 \001(\0132).apol" +
-      "lo.patient.UpdateRelationshipRequest\"\203\001\n" +
-      "\007AddInfo\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n" +
-      "\006gender\030\004 \001(\003\022\020\n\010birthday\030\005 \001(\t\022\017\n\007id_ca" +
-      "rd\030\006 \001(\t\022\024\n\014id_card_type\030\007 \001(\t\022\022\n\npatien" +
-      "t_id\030\010 \001(\t2\365\002\n\016PatientService\022B\n\014CreateU" +
-      "pdate\022\027.apollo.patient.Patient\032\027.apollo." +
-      "patient.Patient\"\000\022V\n\004List\022\033.apollo.patie" +
-      "nt.ListRequest\032\034.apollo.patient.ListResp" +
-      "onse\"\023\202\323\344\223\002\r\022\013/v1/patient\022<\n\003Get\022\032.apoll" +
-      "o.patient.GetRequest\032\027.apollo.patient.Pa" +
-      "tient\"\000\022\210\001\n\033CreateUpdatePatientArchives\022" +
-      "2.apollo.patient.CreateUpdatePatientArch" +
-      "ivesRequest\0323.apollo.patient.CreateUpdat" +
-      "ePatientArchivesResponse\"\0002\356\006\n\032PatientRe" +
-      "lationshipService\022M\n\014CreateUpdate\022#.apol" +
-      "lo.patient.PatientRelationship\032\026.google." +
-      "protobuf.Empty\"\000\022\203\001\n\031CreatePatientRelati" +
-      "onship\022).apollo.patient.CreateRelationsh" +
-      "ipRequest\032\026.google.protobuf.Empty\"#\202\323\344\223\002" +
-      "\035\"\030/v1/patient/relationship:\001*\022\203\001\n\031Updat" +
-      "ePatientRelationship\022).apollo.patient.Up" +
-      "dateRelationshipRequest\032\026.google.protobu" +
-      "f.Empty\"#\202\323\344\223\002\035\032\030/v1/patient/relationshi" +
-      "p:\001*\022\234\001\n\027ListPatientRelationship\022..apoll" +
-      "o.patient.ListPatientRelationshipRequest" +
-      "\032/.apollo.patient.ListPatientRelationshi" +
-      "pResponse\" \202\323\344\223\002\032\022\030/v1/patient/relations" +
-      "hip\022\224\001\n\022VerifyPhoneBinding\022).apollo.pati" +
-      "ent.VerifyPhoneBindingRequest\032*.apollo.p" +
-      "atient.VerifyPhoneBindingResponse\"\'\202\323\344\223\002" +
-      "!\022\037/v1/patient/relationship/verify\022\276\001\n\031V" +
-      "erifyPatientRelationship\0220.apollo.patien" +
-      "t.VerifyPatientRelationshipRequest\0321.apo" +
-      "llo.patient.VerifyPatientRelationshipRes" +
-      "ponse\"<\202\323\344\223\0026\0224/v1/patient/relationship/" +
-      "verify/patient_relationshipBU\n\016apollo.pa" +
-      "tientB\021PatientOuterClassZ0gitlab.yzygs.c" +
-      "om/physician/idl/go/apollo/patientb\006prot" +
-      "o3"
+      "d\030\010 \001(\t\022\017\n\007open_id\030\t \001(\t\"\245\001\n!VerifyPatie" +
+      "ntRelationshipResponse\022\016\n\006status\030\001 \001(\003\022\026" +
+      "\n\016his_patient_id\030\002 \001(\t\022)\n\010add_info\030\003 \001(\013" +
+      "2\027.apollo.patient.AddInfo\022-\n\nmerge_info\030" +
+      "\004 \001(\0132\031.apollo.patient.MergeInfo\"\271\001\n\tMer" +
+      "geInfo\022\027\n\017main_patient_id\030\001 \001(\t\022\022\n\npatie" +
+      "nt_id\030\002 \001(\t\022\031\n\021is_update_patient\030\003 \001(\010\022\021" +
+      "\n\told_phone\030\004 \001(\t\022\021\n\tnew_phone\030\005 \001(\t\022>\n\013" +
+      "update_info\030\006 \001(\0132).apollo.patient.Updat" +
+      "eRelationshipRequest\"\203\001\n\007AddInfo\022\014\n\004name" +
+      "\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\020\n" +
+      "\010birthday\030\005 \001(\t\022\017\n\007id_card\030\006 \001(\t\022\024\n\014id_c" +
+      "ard_type\030\007 \001(\t\022\022\n\npatient_id\030\010 \001(\t2\365\002\n\016P" +
+      "atientService\022B\n\014CreateUpdate\022\027.apollo.p" +
+      "atient.Patient\032\027.apollo.patient.Patient\"" +
+      "\000\022V\n\004List\022\033.apollo.patient.ListRequest\032\034" +
+      ".apollo.patient.ListResponse\"\023\202\323\344\223\002\r\022\013/v" +
+      "1/patient\022<\n\003Get\022\032.apollo.patient.GetReq" +
+      "uest\032\027.apollo.patient.Patient\"\000\022\210\001\n\033Crea" +
+      "teUpdatePatientArchives\0222.apollo.patient" +
+      ".CreateUpdatePatientArchivesRequest\0323.ap" +
+      "ollo.patient.CreateUpdatePatientArchives" +
+      "Response\"\0002\341\006\n\032PatientRelationshipServic" +
+      "e\022M\n\014CreateUpdate\022#.apollo.patient.Patie" +
+      "ntRelationship\032\026.google.protobuf.Empty\"\000" +
+      "\022\203\001\n\031CreatePatientRelationship\022).apollo." +
+      "patient.CreateRelationshipRequest\032\026.goog" +
+      "le.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/patient/r" +
+      "elationship:\001*\022\203\001\n\031UpdatePatientRelation" +
+      "ship\022).apollo.patient.UpdateRelationship" +
+      "Request\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\032" +
+      "\030/v1/patient/relationship:\001*\022\234\001\n\027ListPat" +
+      "ientRelationship\022..apollo.patient.ListPa" +
+      "tientRelationshipRequest\032/.apollo.patien" +
+      "t.ListPatientRelationshipResponse\" \202\323\344\223\002" +
+      "\032\022\030/v1/patient/relationship\022\224\001\n\022VerifyPh" +
+      "oneBinding\022).apollo.patient.VerifyPhoneB" +
+      "indingRequest\032*.apollo.patient.VerifyPho" +
+      "neBindingResponse\"\'\202\323\344\223\002!\022\037/v1/patient/r" +
+      "elationship/verify\022\261\001\n\031VerifyPatientRela" +
+      "tionship\0220.apollo.patient.VerifyPatientR" +
+      "elationshipRequest\0321.apollo.patient.Veri" +
+      "fyPatientRelationshipResponse\"/\202\323\344\223\002)\022\'/" +
+      "v1/patient/relationship/verify_patientBU" +
+      "\n\016apollo.patientB\021PatientOuterClassZ0git" +
+      "lab.yzygs.com/physician/idl/go/apollo/pa" +
+      "tientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -38741,7 +38925,7 @@ public final class PatientOuterClass {
     internal_static_apollo_patient_VerifyPatientRelationshipResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_VerifyPatientRelationshipResponse_descriptor,
-        new java.lang.String[] { "Status", "AddInfo", "MergeInfo", });
+        new java.lang.String[] { "Status", "HisPatientId", "AddInfo", "MergeInfo", });
     internal_static_apollo_patient_MergeInfo_descriptor =
       getDescriptor().getMessageTypes().get(17);
     internal_static_apollo_patient_MergeInfo_fieldAccessorTable = new
