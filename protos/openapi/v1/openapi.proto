@@ -376,6 +376,14 @@ service Openapi{
       body: "*"
     };
   };
+
+  // 同步外治缴费
+  rpc SyncExternalTreatmentCharge(ExternalTreatmentChargeParam) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/openapi/v1/externalTreatment/charge"
+      body: "*"
+    };
+  };
 }
 
 
@@ -471,4 +479,29 @@ message GenAuthorizationCodeRequest {
 message GenAuthorizationCodeResponse {
   string code = 1;
   string redirect_uri = 2;
+}
+
+message ExternalTreatmentChargeParam {
+  string outpatientNo = 1; //门诊流水号
+  string medicalOrganizationCode = 2; //医疗机构组织机构代码
+  string medicalOrganizationName = 3; //医疗机构组织机构名称
+  string outpatientNumber = 4; //门急诊号
+  string patientId = 5; //患者id
+  ExternalTreatmentChargeList list = 6; //外治医嘱列表
+}
+
+message ExternalTreatmentChargeList {
+  string electronicNumber = 1; //唯一标识
+  string medicalDepartmentName = 2; //科室名称
+  string medicalDepartmentId = 3; //科室id
+  string remark = 4;//备注
+  int32 paymentStatus = 6;//缴费状态(1 未收费、2 已收费、3 已退费、4 已取消）
+  float retailAmount = 7;//应收金额
+  float receivableAmount = 8;//实收金额
+  float discountAmount = 9;//折让金额
+  string paymentDate = 10;//缴费日期
+  string doctorCode = 11;//开单医生 code
+  string doctorName = 12;//开单医生 name
+  string cashierCode = 13;//收费者 code
+  string cashierName = 14;//收费者 name
 }
