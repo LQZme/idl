@@ -418,6 +418,37 @@ public final class OpenapiGrpc {
     return getMedicalRecordFileMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord,
+      com.google.protobuf.Empty> getUpdateMedicalRecordMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UpdateMedicalRecord",
+      requestType = apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord,
+      com.google.protobuf.Empty> getUpdateMedicalRecordMethod() {
+    io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord, com.google.protobuf.Empty> getUpdateMedicalRecordMethod;
+    if ((getUpdateMedicalRecordMethod = OpenapiGrpc.getUpdateMedicalRecordMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getUpdateMedicalRecordMethod = OpenapiGrpc.getUpdateMedicalRecordMethod) == null) {
+          OpenapiGrpc.getUpdateMedicalRecordMethod = getUpdateMedicalRecordMethod =
+              io.grpc.MethodDescriptor.<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateMedicalRecord"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("UpdateMedicalRecord"))
+              .build();
+        }
+      }
+    }
+    return getUpdateMedicalRecordMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest,
       apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> getCheckTypeFromMechanismMethod;
 
@@ -1621,6 +1652,16 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 更新病历（素问）
+     * </pre>
+     */
+    public void updateMedicalRecord(apollo.medical_record.MedicalRecordOuterClass.MedicalRecord request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateMedicalRecordMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *检查
      *根据机构号获取支持的检查类型
      * </pre>
@@ -2045,6 +2086,13 @@ public final class OpenapiGrpc {
                 com.google.protobuf.Empty>(
                   this, METHODID_MEDICAL_RECORD_FILE)))
           .addMethod(
+            getUpdateMedicalRecordMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.medical_record.MedicalRecordOuterClass.MedicalRecord,
+                com.google.protobuf.Empty>(
+                  this, METHODID_UPDATE_MEDICAL_RECORD)))
+          .addMethod(
             getCheckTypeFromMechanismMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -2434,6 +2482,17 @@ public final class OpenapiGrpc {
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getMedicalRecordFileMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 更新病历（素问）
+     * </pre>
+     */
+    public void updateMedicalRecord(apollo.medical_record.MedicalRecordOuterClass.MedicalRecord request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateMedicalRecordMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -2948,6 +3007,16 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 更新病历（素问）
+     * </pre>
+     */
+    public com.google.protobuf.Empty updateMedicalRecord(apollo.medical_record.MedicalRecordOuterClass.MedicalRecord request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUpdateMedicalRecordMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      *检查
      *根据机构号获取支持的检查类型
      * </pre>
@@ -3438,6 +3507,17 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 更新病历（素问）
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> updateMedicalRecord(
+        apollo.medical_record.MedicalRecordOuterClass.MedicalRecord request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUpdateMedicalRecordMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *检查
      *根据机构号获取支持的检查类型
      * </pre>
@@ -3815,39 +3895,40 @@ public final class OpenapiGrpc {
   private static final int METHODID_PATIENT_MEDICAL_RECORD_GET = 10;
   private static final int METHODID_PATIENT_MEDICAL_RECORD_LIST = 11;
   private static final int METHODID_MEDICAL_RECORD_FILE = 12;
-  private static final int METHODID_CHECK_TYPE_FROM_MECHANISM = 13;
-  private static final int METHODID_CHECK_REPORT_FROM_MECHANISM = 14;
-  private static final int METHODID_CREATE_PATIENT_CHECK = 15;
-  private static final int METHODID_CANCEL_PATIENT_CHECK = 16;
-  private static final int METHODID_CHECK_INFO = 17;
-  private static final int METHODID_CHECK_LIST = 18;
-  private static final int METHODID_QUERY_ENABLE_DEVICE_MODEL_BY_TYPE = 19;
-  private static final int METHODID_GET_LIST = 20;
-  private static final int METHODID_INFRARED_IMAGE = 21;
-  private static final int METHODID_TPATIENT_IMAGE = 22;
-  private static final int METHODID_GET_TALGO_RECORD = 23;
-  private static final int METHODID_GET_INFRARED_DETECTION_REPORT_BY_OUTPATIENT_NO = 24;
-  private static final int METHODID_GET_TALGO_RECORD_DATA = 25;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 26;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 27;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 28;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 29;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 30;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 31;
-  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL = 32;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST_BY_TYPE = 33;
-  private static final int METHODID_MEDICAL_REPORT_DETAIL = 34;
-  private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 35;
-  private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 36;
-  private static final int METHODID_UNBIND_DEVICE = 37;
-  private static final int METHODID_UPDATE_DEVICE = 38;
-  private static final int METHODID_GET_MECHANISM_INFO = 39;
-  private static final int METHODID_CREATE_OR_UPDATE = 40;
-  private static final int METHODID_CREATE_PRESCRIPTION = 41;
-  private static final int METHODID_MEDICAL_ADVICE_UPDATE = 42;
-  private static final int METHODID_SYNDROME_SEARCH = 43;
-  private static final int METHODID_MEDICINE_DIAGNOSIS_SEARCH = 44;
-  private static final int METHODID_CHARGE_CREATE_TCHARGE = 45;
+  private static final int METHODID_UPDATE_MEDICAL_RECORD = 13;
+  private static final int METHODID_CHECK_TYPE_FROM_MECHANISM = 14;
+  private static final int METHODID_CHECK_REPORT_FROM_MECHANISM = 15;
+  private static final int METHODID_CREATE_PATIENT_CHECK = 16;
+  private static final int METHODID_CANCEL_PATIENT_CHECK = 17;
+  private static final int METHODID_CHECK_INFO = 18;
+  private static final int METHODID_CHECK_LIST = 19;
+  private static final int METHODID_QUERY_ENABLE_DEVICE_MODEL_BY_TYPE = 20;
+  private static final int METHODID_GET_LIST = 21;
+  private static final int METHODID_INFRARED_IMAGE = 22;
+  private static final int METHODID_TPATIENT_IMAGE = 23;
+  private static final int METHODID_GET_TALGO_RECORD = 24;
+  private static final int METHODID_GET_INFRARED_DETECTION_REPORT_BY_OUTPATIENT_NO = 25;
+  private static final int METHODID_GET_TALGO_RECORD_DATA = 26;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 27;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 28;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 29;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 30;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 31;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 32;
+  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL = 33;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST_BY_TYPE = 34;
+  private static final int METHODID_MEDICAL_REPORT_DETAIL = 35;
+  private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 36;
+  private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 37;
+  private static final int METHODID_UNBIND_DEVICE = 38;
+  private static final int METHODID_UPDATE_DEVICE = 39;
+  private static final int METHODID_GET_MECHANISM_INFO = 40;
+  private static final int METHODID_CREATE_OR_UPDATE = 41;
+  private static final int METHODID_CREATE_PRESCRIPTION = 42;
+  private static final int METHODID_MEDICAL_ADVICE_UPDATE = 43;
+  private static final int METHODID_SYNDROME_SEARCH = 44;
+  private static final int METHODID_MEDICINE_DIAGNOSIS_SEARCH = 45;
+  private static final int METHODID_CHARGE_CREATE_TCHARGE = 46;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -3916,6 +3997,10 @@ public final class OpenapiGrpc {
           break;
         case METHODID_MEDICAL_RECORD_FILE:
           serviceImpl.medicalRecordFile((zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_UPDATE_MEDICAL_RECORD:
+          serviceImpl.updateMedicalRecord((apollo.medical_record.MedicalRecordOuterClass.MedicalRecord) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_CHECK_TYPE_FROM_MECHANISM:
@@ -4124,6 +4209,7 @@ public final class OpenapiGrpc {
               .addMethod(getPatientMedicalRecordGetMethod())
               .addMethod(getPatientMedicalRecordListMethod())
               .addMethod(getMedicalRecordFileMethod())
+              .addMethod(getUpdateMedicalRecordMethod())
               .addMethod(getCheckTypeFromMechanismMethod())
               .addMethod(getCheckReportFromMechanismMethod())
               .addMethod(getCreatePatientCheckMethod())

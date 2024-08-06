@@ -1188,6 +1188,40 @@
         ]
       }
     },
+    "/openapi/v1/medical_record": {
+      "put": {
+        "summary": "更新病历（素问）",
+        "operationId": "Openapi_UpdateMedicalRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medical_recordMedicalRecord"
+            }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/medicine_diagnosis/search": {
       "get": {
         "summary": "诊断字典搜索",

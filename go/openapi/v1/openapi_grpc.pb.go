@@ -64,6 +64,8 @@ type OpenapiClient interface {
 	PatientMedicalRecordList(ctx context.Context, in *data.QueryTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*data.ListMedicalRecordOutpatientResponse, error)
 	// 病例归档
 	MedicalRecordFile(ctx context.Context, in *medical_record.UpdateMedicalRecordRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 更新病历（素问）
+	UpdateMedicalRecord(ctx context.Context, in *medical_record1.MedicalRecord, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 检查
 	// 根据机构号获取支持的检查类型
 	CheckTypeFromMechanism(ctx context.Context, in *mechanism_config.MechanismConfigListRequest, opts ...grpc.CallOption) (*mechanism_config.MechanismConfigListResponse, error)
@@ -253,6 +255,15 @@ func (c *openapiClient) PatientMedicalRecordList(ctx context.Context, in *data.Q
 func (c *openapiClient) MedicalRecordFile(ctx context.Context, in *medical_record.UpdateMedicalRecordRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/MedicalRecordFile", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) UpdateMedicalRecord(ctx context.Context, in *medical_record1.MedicalRecord, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/UpdateMedicalRecord", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -586,6 +597,8 @@ type OpenapiServer interface {
 	PatientMedicalRecordList(context.Context, *data.QueryTMedicalRecordOutpatientRequest) (*data.ListMedicalRecordOutpatientResponse, error)
 	// 病例归档
 	MedicalRecordFile(context.Context, *medical_record.UpdateMedicalRecordRequest) (*emptypb.Empty, error)
+	// 更新病历（素问）
+	UpdateMedicalRecord(context.Context, *medical_record1.MedicalRecord) (*emptypb.Empty, error)
 	// 检查
 	// 根据机构号获取支持的检查类型
 	CheckTypeFromMechanism(context.Context, *mechanism_config.MechanismConfigListRequest) (*mechanism_config.MechanismConfigListResponse, error)
@@ -699,6 +712,9 @@ func (UnimplementedOpenapiServer) PatientMedicalRecordList(context.Context, *dat
 }
 func (UnimplementedOpenapiServer) MedicalRecordFile(context.Context, *medical_record.UpdateMedicalRecordRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MedicalRecordFile not implemented")
+}
+func (UnimplementedOpenapiServer) UpdateMedicalRecord(context.Context, *medical_record1.MedicalRecord) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateMedicalRecord not implemented")
 }
 func (UnimplementedOpenapiServer) CheckTypeFromMechanism(context.Context, *mechanism_config.MechanismConfigListRequest) (*mechanism_config.MechanismConfigListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CheckTypeFromMechanism not implemented")
@@ -1042,6 +1058,24 @@ func _Openapi_MedicalRecordFile_Handler(srv interface{}, ctx context.Context, de
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OpenapiServer).MedicalRecordFile(ctx, req.(*medical_record.UpdateMedicalRecordRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_UpdateMedicalRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(medical_record1.MedicalRecord)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).UpdateMedicalRecord(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/UpdateMedicalRecord",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).UpdateMedicalRecord(ctx, req.(*medical_record1.MedicalRecord))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -1698,6 +1732,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "MedicalRecordFile",
 			Handler:    _Openapi_MedicalRecordFile_Handler,
+		},
+		{
+			MethodName: "UpdateMedicalRecord",
+			Handler:    _Openapi_UpdateMedicalRecord_Handler,
 		},
 		{
 			MethodName: "CheckTypeFromMechanism",

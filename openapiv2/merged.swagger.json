@@ -3570,6 +3570,40 @@
 				]
 			}
 		},
+		"/openapi/v1/medical_record": {
+			"put": {
+				"operationId": "Openapi_UpdateMedicalRecord",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medical_recordMedicalRecord"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新病历（素问）",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/medicine_diagnosis/search": {
 			"get": {
 				"operationId": "Openapi_MedicineDiagnosisSearch",
