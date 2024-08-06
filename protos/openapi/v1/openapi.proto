@@ -124,6 +124,14 @@ service Openapi{
     };
   };
 
+  // 更新病历（素问）
+  rpc UpdateMedicalRecord(apollo.medical_record.MedicalRecord) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/openapi/v1/medical_record"
+      body:"*"
+    };
+  }
+
   //检查
   //根据机构号获取支持的检查类型
   rpc CheckTypeFromMechanism(apollo.mechanism_config.MechanismConfigListRequest) returns (apollo.mechanism_config.MechanismConfigListResponse) {
