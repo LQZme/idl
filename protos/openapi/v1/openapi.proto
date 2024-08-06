@@ -48,6 +48,7 @@ service Openapi{
     };
   };
 
+  //获取认证code
   rpc GetAuthCode(GenAuthorizationCodeRequest) returns (GenAuthorizationCodeResponse){
     option (google.api.http) = {
       post: "/openapi/v1/oidc/code"
