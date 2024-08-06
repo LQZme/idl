@@ -17972,6 +17972,45 @@
 				]
 			}
 		},
+		"/v1/patient/relationship/verify/report_phone": {
+			"get": {
+				"operationId": "PatientRelationshipService_VerifyReportPatientPhone",
+				"parameters": [
+					{
+						"description": "报告患者id",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "报告患者手机号",
+						"in": "query",
+						"name": "report_phone",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/patientVerifyReportPatientPhoneResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "校验报告患者手机号是否存在",
+				"tags": [
+					"PatientRelationshipService"
+				]
+			}
+		},
 		"/v1/patient/relationship/verify_patient": {
 			"get": {
 				"operationId": "PatientRelationshipService_VerifyPatientRelationship",
@@ -46716,6 +46755,23 @@
 				"verify_status": {
 					"title": "验证状态",
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"patientVerifyReportPatientPhoneResponse": {
+			"properties": {
+				"is_same_phone": {
+					"title": "手机号是否相同",
+					"type": "string"
+				},
+				"report_phone": {
+					"title": "报告患者手机号",
+					"type": "string"
+				},
+				"verify_info": {
+					"$ref": "#/definitions/patientVerifyPatientRelationshipResponse",
+					"title": "校验信息"
 				}
 			},
 			"type": "object"
