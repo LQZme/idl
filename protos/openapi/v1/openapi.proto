@@ -527,4 +527,5 @@ message ExternalTreatmentChargeList {
   string doctorName = 12;//开单医生 name
   string cashierCode = 13;//收费者 code
   string cashierName = 14;//收费者 name
+  int32 paymentSource = 15;//支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
 }
