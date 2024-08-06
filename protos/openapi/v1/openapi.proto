@@ -15,6 +15,7 @@ import "data/TInfraredCheck.proto";
 import "data/TAlgoRecord.proto";
 import "data/TInfraredMedicalReport.proto";
 import "data/TMedicalRecordInspect.proto";
+import "data/Charge.proto";
 import "data/TMedicalRecordOutpatientChinesePrescription.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
 import "apollo/medical_record/medical_record.proto";
@@ -356,6 +357,14 @@ service Openapi{
   rpc MedicineDiagnosisSearch(apollo.medicine_diagnosis.SearchRequest) returns(apollo.medicine_diagnosis.ListResponse) {
     option (google.api.http) = {
       get: "/openapi/v1/medicine_diagnosis/search"
+    };
+  };
+
+  // 创建收费单
+  rpc ChargeCreateTCharge(data.medical.TCharge) returns(data.medical.ChargeResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/charge"
+      body: "*"
     };
   };
 }
