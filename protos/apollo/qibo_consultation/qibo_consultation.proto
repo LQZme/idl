@@ -119,8 +119,8 @@ message item {
 }
 
 message TreatmentRecommendResponse {
-  repeated Recommend similar_medical_recommend = 1;
-  repeated Recommend ai_recommend = 2;
+  repeated Recommend ai_recommend = 1;
+  repeated Recommend similar_medical_recommend = 2;
   repeated string summary = 3;
   repeated Recommend teaching_material = 4;
 }
