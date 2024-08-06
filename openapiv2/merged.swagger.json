@@ -2425,6 +2425,39 @@
 				]
 			}
 		},
+		"/openapi/v1/charge": {
+			"post": {
+				"operationId": "Openapi_ChargeCreateTCharge",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalTCharge"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建收费单",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/check": {
 			"post": {
 				"operationId": "Openapi_CreatePatientCheck",

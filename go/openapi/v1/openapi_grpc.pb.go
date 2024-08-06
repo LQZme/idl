@@ -129,6 +129,8 @@ type OpenapiClient interface {
 	SyndromeSearch(ctx context.Context, in *syndrome.SearchRequest, opts ...grpc.CallOption) (*syndrome.ListResponse, error)
 	// 诊断字典搜索
 	MedicineDiagnosisSearch(ctx context.Context, in *medicine_diagnosis.SearchRequest, opts ...grpc.CallOption) (*medicine_diagnosis.ListResponse, error)
+	// 创建收费单
+	ChargeCreateTCharge(ctx context.Context, in *data.TCharge, opts ...grpc.CallOption) (*data.ChargeResponse, error)
 }
 
 type openapiClient struct {
@@ -544,6 +546,15 @@ func (c *openapiClient) MedicineDiagnosisSearch(ctx context.Context, in *medicin
 	return out, nil
 }
 
+func (c *openapiClient) ChargeCreateTCharge(ctx context.Context, in *data.TCharge, opts ...grpc.CallOption) (*data.ChargeResponse, error) {
+	out := new(data.ChargeResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ChargeCreateTCharge", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OpenapiServer is the server API for Openapi service.
 // All implementations must embed UnimplementedOpenapiServer
 // for forward compatibility
@@ -639,6 +650,8 @@ type OpenapiServer interface {
 	SyndromeSearch(context.Context, *syndrome.SearchRequest) (*syndrome.ListResponse, error)
 	// 诊断字典搜索
 	MedicineDiagnosisSearch(context.Context, *medicine_diagnosis.SearchRequest) (*medicine_diagnosis.ListResponse, error)
+	// 创建收费单
+	ChargeCreateTCharge(context.Context, *data.TCharge) (*data.ChargeResponse, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -780,6 +793,9 @@ func (UnimplementedOpenapiServer) SyndromeSearch(context.Context, *syndrome.Sear
 }
 func (UnimplementedOpenapiServer) MedicineDiagnosisSearch(context.Context, *medicine_diagnosis.SearchRequest) (*medicine_diagnosis.ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MedicineDiagnosisSearch not implemented")
+}
+func (UnimplementedOpenapiServer) ChargeCreateTCharge(context.Context, *data.TCharge) (*data.ChargeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ChargeCreateTCharge not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -1604,6 +1620,24 @@ func _Openapi_MedicineDiagnosisSearch_Handler(srv interface{}, ctx context.Conte
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_ChargeCreateTCharge_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.TCharge)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).ChargeCreateTCharge(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/ChargeCreateTCharge",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).ChargeCreateTCharge(ctx, req.(*data.TCharge))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Openapi_ServiceDesc is the grpc.ServiceDesc for Openapi service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -1790,6 +1824,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "MedicineDiagnosisSearch",
 			Handler:    _Openapi_MedicineDiagnosisSearch_Handler,
+		},
+		{
+			MethodName: "ChargeCreateTCharge",
+			Handler:    _Openapi_ChargeCreateTCharge_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -1410,6 +1410,37 @@ public final class OpenapiGrpc {
     return getMedicineDiagnosisSearchMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.Charge.TCharge,
+      data.medical.Charge.ChargeResponse> getChargeCreateTChargeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ChargeCreateTCharge",
+      requestType = data.medical.Charge.TCharge.class,
+      responseType = data.medical.Charge.ChargeResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.Charge.TCharge,
+      data.medical.Charge.ChargeResponse> getChargeCreateTChargeMethod() {
+    io.grpc.MethodDescriptor<data.medical.Charge.TCharge, data.medical.Charge.ChargeResponse> getChargeCreateTChargeMethod;
+    if ((getChargeCreateTChargeMethod = OpenapiGrpc.getChargeCreateTChargeMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getChargeCreateTChargeMethod = OpenapiGrpc.getChargeCreateTChargeMethod) == null) {
+          OpenapiGrpc.getChargeCreateTChargeMethod = getChargeCreateTChargeMethod =
+              io.grpc.MethodDescriptor.<data.medical.Charge.TCharge, data.medical.Charge.ChargeResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ChargeCreateTCharge"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.Charge.TCharge.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.Charge.ChargeResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ChargeCreateTCharge"))
+              .build();
+        }
+      }
+    }
+    return getChargeCreateTChargeMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -1907,6 +1938,16 @@ public final class OpenapiGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMedicineDiagnosisSearchMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 创建收费单
+     * </pre>
+     */
+    public void chargeCreateTCharge(data.medical.Charge.TCharge request,
+        io.grpc.stub.StreamObserver<data.medical.Charge.ChargeResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getChargeCreateTChargeMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -2224,6 +2265,13 @@ public final class OpenapiGrpc {
                 apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest,
                 apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse>(
                   this, METHODID_MEDICINE_DIAGNOSIS_SEARCH)))
+          .addMethod(
+            getChargeCreateTChargeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.Charge.TCharge,
+                data.medical.Charge.ChargeResponse>(
+                  this, METHODID_CHARGE_CREATE_TCHARGE)))
           .build();
     }
   }
@@ -2735,6 +2783,17 @@ public final class OpenapiGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getMedicineDiagnosisSearchMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 创建收费单
+     * </pre>
+     */
+    public void chargeCreateTCharge(data.medical.Charge.TCharge request,
+        io.grpc.stub.StreamObserver<data.medical.Charge.ChargeResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getChargeCreateTChargeMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -3198,6 +3257,16 @@ public final class OpenapiGrpc {
     public apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse medicineDiagnosisSearch(apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getMedicineDiagnosisSearchMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 创建收费单
+     * </pre>
+     */
+    public data.medical.Charge.ChargeResponse chargeCreateTCharge(data.medical.Charge.TCharge request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getChargeCreateTChargeMethod(), getCallOptions(), request);
     }
   }
 
@@ -3708,6 +3777,17 @@ public final class OpenapiGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getMedicineDiagnosisSearchMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 创建收费单
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.Charge.ChargeResponse> chargeCreateTCharge(
+        data.medical.Charge.TCharge request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getChargeCreateTChargeMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_AUTH = 0;
@@ -3755,6 +3835,7 @@ public final class OpenapiGrpc {
   private static final int METHODID_MEDICAL_ADVICE_UPDATE = 42;
   private static final int METHODID_SYNDROME_SEARCH = 43;
   private static final int METHODID_MEDICINE_DIAGNOSIS_SEARCH = 44;
+  private static final int METHODID_CHARGE_CREATE_TCHARGE = 45;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -3953,6 +4034,10 @@ public final class OpenapiGrpc {
           serviceImpl.medicineDiagnosisSearch((apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.SearchRequest) request,
               (io.grpc.stub.StreamObserver<apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse>) responseObserver);
           break;
+        case METHODID_CHARGE_CREATE_TCHARGE:
+          serviceImpl.chargeCreateTCharge((data.medical.Charge.TCharge) request,
+              (io.grpc.stub.StreamObserver<data.medical.Charge.ChargeResponse>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -4059,6 +4144,7 @@ public final class OpenapiGrpc {
               .addMethod(getMedicalAdviceUpdateMethod())
               .addMethod(getSyndromeSearchMethod())
               .addMethod(getMedicineDiagnosisSearchMethod())
+              .addMethod(getChargeCreateTChargeMethod())
               .build();
         }
       }
