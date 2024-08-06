@@ -324,7 +324,7 @@ message VerifyReportPatientPhoneRequest{
 }
 
 message VerifyReportPatientPhoneResponse{
-  string is_same_phone = 1;//手机号是否相同
+  bool is_same_phone = 1;//手机号是否相同
   string report_phone = 2;//报告患者手机号
   VerifyPatientRelationshipResponse verify_info = 3; //校验信息
 }
