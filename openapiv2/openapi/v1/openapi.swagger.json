@@ -8122,6 +8122,11 @@
         "cashierName": {
           "type": "string",
           "title": "收费者 name"
+        },
+        "paymentSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费"
         }
       }
     },

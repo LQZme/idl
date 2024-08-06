@@ -1980,6 +1980,8 @@ func (m *ExternalTreatmentChargeList) validate(all bool) error {
 
 	// no validation rules for CashierName
 
+	// no validation rules for PaymentSource
+
 	if len(errors) > 0 {
 		return ExternalTreatmentChargeListMultiError(errors)
 	}
