@@ -447,9 +447,7 @@ message CreatePrescriptionRequest {
 }
 
 message GenAuthorizationCodeRequest {
-  string app_id = 1;
-  string secret = 2;
-  string identity = 3;
+  string account = 1;
 }
 
 message GenAuthorizationCodeResponse {
