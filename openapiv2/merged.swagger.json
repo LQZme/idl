@@ -55834,13 +55834,7 @@
 		},
 		"v1GenAuthorizationCodeRequest": {
 			"properties": {
-				"app_id": {
-					"type": "string"
-				},
-				"identity": {
-					"type": "string"
-				},
-				"secret": {
+				"account": {
 					"type": "string"
 				}
 			},

@@ -1595,11 +1595,7 @@ func (m *GenAuthorizationCodeRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for AppId
-
-	// no validation rules for Secret
-
-	// no validation rules for Identity
+	// no validation rules for Account
 
 	if len(errors) > 0 {
 		return GenAuthorizationCodeRequestMultiError(errors)

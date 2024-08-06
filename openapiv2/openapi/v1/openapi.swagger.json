@@ -7862,13 +7862,7 @@
     "v1GenAuthorizationCodeRequest": {
       "type": "object",
       "properties": {
-        "app_id": {
-          "type": "string"
-        },
-        "secret": {
-          "type": "string"
-        },
-        "identity": {
+        "account": {
           "type": "string"
         }
       }
