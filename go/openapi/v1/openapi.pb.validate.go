@@ -1784,3 +1784,279 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = GenAuthorizationCodeResponseValidationError{}
+
+// Validate checks the field values on ExternalTreatmentChargeParam with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalTreatmentChargeParam) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalTreatmentChargeParam with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ExternalTreatmentChargeParamMultiError, or nil if none found.
+func (m *ExternalTreatmentChargeParam) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalTreatmentChargeParam) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for OutpatientNo
+
+	// no validation rules for MedicalOrganizationCode
+
+	// no validation rules for MedicalOrganizationName
+
+	// no validation rules for OutpatientNumber
+
+	// no validation rules for PatientId
+
+	for idx, item := range m.GetList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ExternalTreatmentChargeParamValidationError{
+						field:  fmt.Sprintf("List[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ExternalTreatmentChargeParamValidationError{
+						field:  fmt.Sprintf("List[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ExternalTreatmentChargeParamValidationError{
+					field:  fmt.Sprintf("List[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ExternalTreatmentChargeParamMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalTreatmentChargeParamMultiError is an error wrapping multiple
+// validation errors returned by ExternalTreatmentChargeParam.ValidateAll() if
+// the designated constraints aren't met.
+type ExternalTreatmentChargeParamMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalTreatmentChargeParamMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalTreatmentChargeParamMultiError) AllErrors() []error { return m }
+
+// ExternalTreatmentChargeParamValidationError is the validation error returned
+// by ExternalTreatmentChargeParam.Validate if the designated constraints
+// aren't met.
+type ExternalTreatmentChargeParamValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalTreatmentChargeParamValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalTreatmentChargeParamValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalTreatmentChargeParamValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalTreatmentChargeParamValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalTreatmentChargeParamValidationError) ErrorName() string {
+	return "ExternalTreatmentChargeParamValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalTreatmentChargeParamValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalTreatmentChargeParam.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalTreatmentChargeParamValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalTreatmentChargeParamValidationError{}
+
+// Validate checks the field values on ExternalTreatmentChargeList with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalTreatmentChargeList) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalTreatmentChargeList with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ExternalTreatmentChargeListMultiError, or nil if none found.
+func (m *ExternalTreatmentChargeList) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalTreatmentChargeList) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ElectronicNumber
+
+	// no validation rules for MedicalDepartmentName
+
+	// no validation rules for MedicalDepartmentId
+
+	// no validation rules for Remark
+
+	// no validation rules for PaymentStatus
+
+	// no validation rules for RetailAmount
+
+	// no validation rules for ReceivableAmount
+
+	// no validation rules for DiscountAmount
+
+	// no validation rules for PaymentDate
+
+	// no validation rules for DoctorCode
+
+	// no validation rules for DoctorName
+
+	// no validation rules for CashierCode
+
+	// no validation rules for CashierName
+
+	if len(errors) > 0 {
+		return ExternalTreatmentChargeListMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalTreatmentChargeListMultiError is an error wrapping multiple
+// validation errors returned by ExternalTreatmentChargeList.ValidateAll() if
+// the designated constraints aren't met.
+type ExternalTreatmentChargeListMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalTreatmentChargeListMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalTreatmentChargeListMultiError) AllErrors() []error { return m }
+
+// ExternalTreatmentChargeListValidationError is the validation error returned
+// by ExternalTreatmentChargeList.Validate if the designated constraints
+// aren't met.
+type ExternalTreatmentChargeListValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalTreatmentChargeListValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalTreatmentChargeListValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalTreatmentChargeListValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalTreatmentChargeListValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalTreatmentChargeListValidationError) ErrorName() string {
+	return "ExternalTreatmentChargeListValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalTreatmentChargeListValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalTreatmentChargeList.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalTreatmentChargeListValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalTreatmentChargeListValidationError{}

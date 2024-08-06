@@ -1472,6 +1472,37 @@ public final class OpenapiGrpc {
     return getChargeCreateTChargeMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.ExternalTreatmentChargeParam,
+      com.google.protobuf.Empty> getSyncExternalTreatmentChargeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "SyncExternalTreatmentCharge",
+      requestType = openapiV1.OpenapiV1Class.ExternalTreatmentChargeParam.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.ExternalTreatmentChargeParam,
+      com.google.protobuf.Empty> getSyncExternalTreatmentChargeMethod() {
+    io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.ExternalTreatmentChargeParam, com.google.protobuf.Empty> getSyncExternalTreatmentChargeMethod;
+    if ((getSyncExternalTreatmentChargeMethod = OpenapiGrpc.getSyncExternalTreatmentChargeMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getSyncExternalTreatmentChargeMethod = OpenapiGrpc.getSyncExternalTreatmentChargeMethod) == null) {
+          OpenapiGrpc.getSyncExternalTreatmentChargeMethod = getSyncExternalTreatmentChargeMethod =
+              io.grpc.MethodDescriptor.<openapiV1.OpenapiV1Class.ExternalTreatmentChargeParam, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SyncExternalTreatmentCharge"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.ExternalTreatmentChargeParam.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("SyncExternalTreatmentCharge"))
+              .build();
+        }
+      }
+    }
+    return getSyncExternalTreatmentChargeMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<data.medical.Charge.ThirdRequest,
       data.medical.Charge.ListChargeRequest> getGetTChargeByThirdIdsMethod;
 
@@ -2087,6 +2118,16 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 同步外治缴费
+     * </pre>
+     */
+    public void syncExternalTreatmentCharge(openapiV1.OpenapiV1Class.ExternalTreatmentChargeParam request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSyncExternalTreatmentChargeMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *通过三方id批量查询缴费单
      * </pre>
      */
@@ -2446,6 +2487,13 @@ public final class OpenapiGrpc {
                 data.medical.Charge.TCharge,
                 data.medical.Charge.ChargeResponse>(
                   this, METHODID_CHARGE_CREATE_TCHARGE)))
+          .addMethod(
+            getSyncExternalTreatmentChargeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                openapiV1.OpenapiV1Class.ExternalTreatmentChargeParam,
+                com.google.protobuf.Empty>(
+                  this, METHODID_SYNC_EXTERNAL_TREATMENT_CHARGE)))
           .addMethod(
             getGetTChargeByThirdIdsMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -3006,6 +3054,17 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 同步外治缴费
+     * </pre>
+     */
+    public void syncExternalTreatmentCharge(openapiV1.OpenapiV1Class.ExternalTreatmentChargeParam request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSyncExternalTreatmentChargeMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      *通过三方id批量查询缴费单
      * </pre>
      */
@@ -3522,6 +3581,16 @@ public final class OpenapiGrpc {
     public data.medical.Charge.ChargeResponse chargeCreateTCharge(data.medical.Charge.TCharge request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getChargeCreateTChargeMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 同步外治缴费
+     * </pre>
+     */
+    public com.google.protobuf.Empty syncExternalTreatmentCharge(openapiV1.OpenapiV1Class.ExternalTreatmentChargeParam request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSyncExternalTreatmentChargeMethod(), getCallOptions(), request);
     }
 
     /**
@@ -4090,6 +4159,17 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 同步外治缴费
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> syncExternalTreatmentCharge(
+        openapiV1.OpenapiV1Class.ExternalTreatmentChargeParam request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSyncExternalTreatmentChargeMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *通过三方id批量查询缴费单
      * </pre>
      */
@@ -4169,9 +4249,10 @@ public final class OpenapiGrpc {
   private static final int METHODID_SYNDROME_SEARCH = 44;
   private static final int METHODID_MEDICINE_DIAGNOSIS_SEARCH = 45;
   private static final int METHODID_CHARGE_CREATE_TCHARGE = 46;
-  private static final int METHODID_GET_TCHARGE_BY_THIRD_IDS = 47;
-  private static final int METHODID_REFUNDS_TCHARGE = 48;
-  private static final int METHODID_PAYMENT_TCHARGE = 49;
+  private static final int METHODID_SYNC_EXTERNAL_TREATMENT_CHARGE = 47;
+  private static final int METHODID_GET_TCHARGE_BY_THIRD_IDS = 48;
+  private static final int METHODID_REFUNDS_TCHARGE = 49;
+  private static final int METHODID_PAYMENT_TCHARGE = 50;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -4378,6 +4459,10 @@ public final class OpenapiGrpc {
           serviceImpl.chargeCreateTCharge((data.medical.Charge.TCharge) request,
               (io.grpc.stub.StreamObserver<data.medical.Charge.ChargeResponse>) responseObserver);
           break;
+        case METHODID_SYNC_EXTERNAL_TREATMENT_CHARGE:
+          serviceImpl.syncExternalTreatmentCharge((openapiV1.OpenapiV1Class.ExternalTreatmentChargeParam) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
         case METHODID_GET_TCHARGE_BY_THIRD_IDS:
           serviceImpl.getTChargeByThirdIds((data.medical.Charge.ThirdRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.Charge.ListChargeRequest>) responseObserver);
@@ -4498,6 +4583,7 @@ public final class OpenapiGrpc {
               .addMethod(getSyndromeSearchMethod())
               .addMethod(getMedicineDiagnosisSearchMethod())
               .addMethod(getChargeCreateTChargeMethod())
+              .addMethod(getSyncExternalTreatmentChargeMethod())
               .addMethod(getGetTChargeByThirdIdsMethod())
               .addMethod(getRefundsTChargeMethod())
               .addMethod(getPaymentTChargeMethod())

@@ -134,6 +134,8 @@ type OpenapiClient interface {
 	MedicineDiagnosisSearch(ctx context.Context, in *medicine_diagnosis.SearchRequest, opts ...grpc.CallOption) (*medicine_diagnosis.ListResponse, error)
 	// 创建收费单
 	ChargeCreateTCharge(ctx context.Context, in *data.TCharge, opts ...grpc.CallOption) (*data.ChargeResponse, error)
+	// 同步外治缴费
+	SyncExternalTreatmentCharge(ctx context.Context, in *ExternalTreatmentChargeParam, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 通过三方id批量查询缴费单
 	GetTChargeByThirdIds(ctx context.Context, in *data.ThirdRequest, opts ...grpc.CallOption) (*data.ListChargeRequest, error)
 	// 取消/退费
@@ -573,6 +575,15 @@ func (c *openapiClient) ChargeCreateTCharge(ctx context.Context, in *data.TCharg
 	return out, nil
 }
 
+func (c *openapiClient) SyncExternalTreatmentCharge(ctx context.Context, in *ExternalTreatmentChargeParam, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/SyncExternalTreatmentCharge", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *openapiClient) GetTChargeByThirdIds(ctx context.Context, in *data.ThirdRequest, opts ...grpc.CallOption) (*data.ListChargeRequest, error) {
 	out := new(data.ListChargeRequest)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetTChargeByThirdIds", in, out, opts...)
@@ -700,6 +711,8 @@ type OpenapiServer interface {
 	MedicineDiagnosisSearch(context.Context, *medicine_diagnosis.SearchRequest) (*medicine_diagnosis.ListResponse, error)
 	// 创建收费单
 	ChargeCreateTCharge(context.Context, *data.TCharge) (*data.ChargeResponse, error)
+	// 同步外治缴费
+	SyncExternalTreatmentCharge(context.Context, *ExternalTreatmentChargeParam) (*emptypb.Empty, error)
 	// 通过三方id批量查询缴费单
 	GetTChargeByThirdIds(context.Context, *data.ThirdRequest) (*data.ListChargeRequest, error)
 	// 取消/退费
@@ -853,6 +866,9 @@ func (UnimplementedOpenapiServer) MedicineDiagnosisSearch(context.Context, *medi
 }
 func (UnimplementedOpenapiServer) ChargeCreateTCharge(context.Context, *data.TCharge) (*data.ChargeResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChargeCreateTCharge not implemented")
+}
+func (UnimplementedOpenapiServer) SyncExternalTreatmentCharge(context.Context, *ExternalTreatmentChargeParam) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SyncExternalTreatmentCharge not implemented")
 }
 func (UnimplementedOpenapiServer) GetTChargeByThirdIds(context.Context, *data.ThirdRequest) (*data.ListChargeRequest, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetTChargeByThirdIds not implemented")
@@ -1722,6 +1738,24 @@ func _Openapi_ChargeCreateTCharge_Handler(srv interface{}, ctx context.Context, 
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_SyncExternalTreatmentCharge_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ExternalTreatmentChargeParam)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).SyncExternalTreatmentCharge(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/SyncExternalTreatmentCharge",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).SyncExternalTreatmentCharge(ctx, req.(*ExternalTreatmentChargeParam))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Openapi_GetTChargeByThirdIds_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(data.ThirdRequest)
 	if err := dec(in); err != nil {
@@ -1970,6 +2004,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ChargeCreateTCharge",
 			Handler:    _Openapi_ChargeCreateTCharge_Handler,
+		},
+		{
+			MethodName: "SyncExternalTreatmentCharge",
+			Handler:    _Openapi_SyncExternalTreatmentCharge_Handler,
 		},
 		{
 			MethodName: "GetTChargeByThirdIds",

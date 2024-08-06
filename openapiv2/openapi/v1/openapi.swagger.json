@@ -729,6 +729,40 @@
         ]
       }
     },
+    "/openapi/v1/externalTreatment/charge": {
+      "post": {
+        "summary": "同步外治缴费",
+        "operationId": "Openapi_SyncExternalTreatmentCharge",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/v1ExternalTreatmentChargeParam"
+            }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/external_treatment_execution_plan/record/invalid": {
       "post": {
         "summary": "作废外治外治执行记录",
@@ -8027,6 +8061,100 @@
             "type": "object",
             "$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest"
           }
+        }
+      }
+    },
+    "v1ExternalTreatmentChargeList": {
+      "type": "object",
+      "properties": {
+        "electronicNumber": {
+          "type": "string",
+          "title": "唯一标识"
+        },
+        "medicalDepartmentName": {
+          "type": "string",
+          "title": "科室名称"
+        },
+        "medicalDepartmentId": {
+          "type": "string",
+          "title": "科室id"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "paymentStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "缴费状态(1 未收费、2 已收费、3 已退费、4 已取消）"
+        },
+        "retailAmount": {
+          "type": "number",
+          "format": "float",
+          "title": "应收金额"
+        },
+        "receivableAmount": {
+          "type": "number",
+          "format": "float",
+          "title": "实收金额"
+        },
+        "discountAmount": {
+          "type": "number",
+          "format": "float",
+          "title": "折让金额"
+        },
+        "paymentDate": {
+          "type": "string",
+          "title": "缴费日期"
+        },
+        "doctorCode": {
+          "type": "string",
+          "title": "开单医生 code"
+        },
+        "doctorName": {
+          "type": "string",
+          "title": "开单医生 name"
+        },
+        "cashierCode": {
+          "type": "string",
+          "title": "收费者 code"
+        },
+        "cashierName": {
+          "type": "string",
+          "title": "收费者 name"
+        }
+      }
+    },
+    "v1ExternalTreatmentChargeParam": {
+      "type": "object",
+      "properties": {
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "医疗机构组织机构代码"
+        },
+        "medicalOrganizationName": {
+          "type": "string",
+          "title": "医疗机构组织机构名称"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门急诊号"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1ExternalTreatmentChargeList"
+          },
+          "title": "外治医嘱列表"
         }
       }
     },
