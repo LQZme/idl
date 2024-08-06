@@ -2458,6 +2458,112 @@
 				]
 			}
 		},
+		"/openapi/v1/charge/payment": {
+			"put": {
+				"operationId": "Openapi_PaymentTCharge",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalListChargeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量缴费",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/charge/refunds": {
+			"get": {
+				"operationId": "Openapi_RefundsTCharge",
+				"parameters": [
+					{
+						"description": "订单id",
+						"in": "query",
+						"name": "orderId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "1 2退款",
+						"format": "int32",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "取消/退费",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/charge/third": {
+			"post": {
+				"operationId": "Openapi_GetTChargeByThirdIds",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalthirdRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalListChargeRequest"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过三方id批量查询缴费单",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/check": {
 			"post": {
 				"operationId": "Openapi_CreatePatientCheck",

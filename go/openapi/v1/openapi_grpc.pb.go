@@ -134,6 +134,12 @@ type OpenapiClient interface {
 	MedicineDiagnosisSearch(ctx context.Context, in *medicine_diagnosis.SearchRequest, opts ...grpc.CallOption) (*medicine_diagnosis.ListResponse, error)
 	// 创建收费单
 	ChargeCreateTCharge(ctx context.Context, in *data.TCharge, opts ...grpc.CallOption) (*data.ChargeResponse, error)
+	// 通过三方id批量查询缴费单
+	GetTChargeByThirdIds(ctx context.Context, in *data.ThirdRequest, opts ...grpc.CallOption) (*data.ListChargeRequest, error)
+	// 取消/退费
+	RefundsTCharge(ctx context.Context, in *data.RefundsRequest, opts ...grpc.CallOption) (*data.ChargeResponse, error)
+	// 批量缴费
+	PaymentTCharge(ctx context.Context, in *data.ListChargeRequest, opts ...grpc.CallOption) (*data.ChargeResponse, error)
 }
 
 type openapiClient struct {
@@ -567,6 +573,33 @@ func (c *openapiClient) ChargeCreateTCharge(ctx context.Context, in *data.TCharg
 	return out, nil
 }
 
+func (c *openapiClient) GetTChargeByThirdIds(ctx context.Context, in *data.ThirdRequest, opts ...grpc.CallOption) (*data.ListChargeRequest, error) {
+	out := new(data.ListChargeRequest)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetTChargeByThirdIds", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) RefundsTCharge(ctx context.Context, in *data.RefundsRequest, opts ...grpc.CallOption) (*data.ChargeResponse, error) {
+	out := new(data.ChargeResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/RefundsTCharge", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) PaymentTCharge(ctx context.Context, in *data.ListChargeRequest, opts ...grpc.CallOption) (*data.ChargeResponse, error) {
+	out := new(data.ChargeResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/PaymentTCharge", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OpenapiServer is the server API for Openapi service.
 // All implementations must embed UnimplementedOpenapiServer
 // for forward compatibility
@@ -667,6 +700,12 @@ type OpenapiServer interface {
 	MedicineDiagnosisSearch(context.Context, *medicine_diagnosis.SearchRequest) (*medicine_diagnosis.ListResponse, error)
 	// 创建收费单
 	ChargeCreateTCharge(context.Context, *data.TCharge) (*data.ChargeResponse, error)
+	// 通过三方id批量查询缴费单
+	GetTChargeByThirdIds(context.Context, *data.ThirdRequest) (*data.ListChargeRequest, error)
+	// 取消/退费
+	RefundsTCharge(context.Context, *data.RefundsRequest) (*data.ChargeResponse, error)
+	// 批量缴费
+	PaymentTCharge(context.Context, *data.ListChargeRequest) (*data.ChargeResponse, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -814,6 +853,15 @@ func (UnimplementedOpenapiServer) MedicineDiagnosisSearch(context.Context, *medi
 }
 func (UnimplementedOpenapiServer) ChargeCreateTCharge(context.Context, *data.TCharge) (*data.ChargeResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChargeCreateTCharge not implemented")
+}
+func (UnimplementedOpenapiServer) GetTChargeByThirdIds(context.Context, *data.ThirdRequest) (*data.ListChargeRequest, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTChargeByThirdIds not implemented")
+}
+func (UnimplementedOpenapiServer) RefundsTCharge(context.Context, *data.RefundsRequest) (*data.ChargeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method RefundsTCharge not implemented")
+}
+func (UnimplementedOpenapiServer) PaymentTCharge(context.Context, *data.ListChargeRequest) (*data.ChargeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method PaymentTCharge not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -1674,6 +1722,60 @@ func _Openapi_ChargeCreateTCharge_Handler(srv interface{}, ctx context.Context, 
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_GetTChargeByThirdIds_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.ThirdRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).GetTChargeByThirdIds(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/GetTChargeByThirdIds",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).GetTChargeByThirdIds(ctx, req.(*data.ThirdRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_RefundsTCharge_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.RefundsRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).RefundsTCharge(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/RefundsTCharge",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).RefundsTCharge(ctx, req.(*data.RefundsRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_PaymentTCharge_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.ListChargeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).PaymentTCharge(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/PaymentTCharge",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).PaymentTCharge(ctx, req.(*data.ListChargeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Openapi_ServiceDesc is the grpc.ServiceDesc for Openapi service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -1868,6 +1970,18 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ChargeCreateTCharge",
 			Handler:    _Openapi_ChargeCreateTCharge_Handler,
+		},
+		{
+			MethodName: "GetTChargeByThirdIds",
+			Handler:    _Openapi_GetTChargeByThirdIds_Handler,
+		},
+		{
+			MethodName: "RefundsTCharge",
+			Handler:    _Openapi_RefundsTCharge_Handler,
+		},
+		{
+			MethodName: "PaymentTCharge",
+			Handler:    _Openapi_PaymentTCharge_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

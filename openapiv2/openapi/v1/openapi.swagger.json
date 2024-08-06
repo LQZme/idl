@@ -156,6 +156,112 @@
         ]
       }
     },
+    "/openapi/v1/charge/payment": {
+      "put": {
+        "summary": "批量缴费",
+        "operationId": "Openapi_PaymentTCharge",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalChargeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalListChargeRequest"
+            }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
+    "/openapi/v1/charge/refunds": {
+      "get": {
+        "summary": "取消/退费",
+        "operationId": "Openapi_RefundsTCharge",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalChargeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "orderId",
+            "description": "订单id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "description": "1 2退款",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
+    "/openapi/v1/charge/third": {
+      "post": {
+        "summary": "通过三方id批量查询缴费单",
+        "operationId": "Openapi_GetTChargeByThirdIds",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListChargeRequest"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalthirdRequest"
+            }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/check": {
       "post": {
         "summary": "开立检查",
@@ -5165,6 +5271,19 @@
       },
       "title": "报告主体"
     },
+    "medicalListChargeRequest": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTCharge"
+          },
+          "title": "list"
+        }
+      }
+    },
     "medicalListInfraredCheckResponse": {
       "type": "object",
       "properties": {
@@ -6574,6 +6693,23 @@
         "patient": {
           "$ref": "#/definitions/patientPatient",
           "title": "患者信息"
+        }
+      }
+    },
+    "medicalthirdRequest": {
+      "type": "object",
+      "properties": {
+        "thirdIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "三方业务id"
+        },
+        "type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "订单类型 1 外治 2 处方 3检查"
         }
       }
     },

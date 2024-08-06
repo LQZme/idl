@@ -1160,8 +1160,8 @@ var file_openapi_v1_openapi_proto_rawDesc = []byte{
 	0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x12, 0x12, 0x0a, 0x04, 0x63, 0x6f, 0x64, 0x65, 0x18,
 	0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x63, 0x6f, 0x64, 0x65, 0x12, 0x21, 0x0a, 0x0c, 0x72,
 	0x65, 0x64, 0x69, 0x72, 0x65, 0x63, 0x74, 0x5f, 0x75, 0x72, 0x69, 0x18, 0x02, 0x20, 0x01, 0x28,
-	0x09, 0x52, 0x0b, 0x72, 0x65, 0x64, 0x69, 0x72, 0x65, 0x63, 0x74, 0x55, 0x72, 0x69, 0x32, 0xad,
-	0x34, 0x0a, 0x07, 0x4f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x12, 0x56, 0x0a, 0x04, 0x41, 0x75,
+	0x09, 0x52, 0x0b, 0x72, 0x65, 0x64, 0x69, 0x72, 0x65, 0x63, 0x74, 0x55, 0x72, 0x69, 0x32, 0x91,
+	0x37, 0x0a, 0x07, 0x4f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x12, 0x56, 0x0a, 0x04, 0x41, 0x75,
 	0x74, 0x68, 0x12, 0x17, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x2e, 0x76, 0x31, 0x2e,
 	0x41, 0x75, 0x74, 0x68, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x18, 0x2e, 0x6f, 0x70,
 	0x65, 0x6e, 0x61, 0x70, 0x69, 0x2e, 0x76, 0x31, 0x2e, 0x41, 0x75, 0x74, 0x68, 0x52, 0x65, 0x73,
@@ -1579,13 +1579,35 @@ var file_openapi_v1_openapi_proto_rawDesc = []byte{
 	0x65, 0x1a, 0x1c, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c,
 	0x2e, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22,
 	0x1d, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x17, 0x22, 0x12, 0x2f, 0x6f, 0x70, 0x65, 0x6e, 0x61, 0x70,
-	0x69, 0x2f, 0x76, 0x31, 0x2f, 0x63, 0x68, 0x61, 0x72, 0x67, 0x65, 0x3a, 0x01, 0x2a, 0x42, 0x49,
-	0x0a, 0x09, 0x6f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x56, 0x31, 0x42, 0x0e, 0x4f, 0x70, 0x65,
-	0x6e, 0x61, 0x70, 0x69, 0x56, 0x31, 0x43, 0x6c, 0x61, 0x73, 0x73, 0x5a, 0x2c, 0x67, 0x69, 0x74,
-	0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68,
-	0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x6f,
-	0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x2f, 0x76, 0x31, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f,
-	0x33,
+	0x69, 0x2f, 0x76, 0x31, 0x2f, 0x63, 0x68, 0x61, 0x72, 0x67, 0x65, 0x3a, 0x01, 0x2a, 0x12, 0x78,
+	0x0a, 0x14, 0x47, 0x65, 0x74, 0x54, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x42, 0x79, 0x54, 0x68,
+	0x69, 0x72, 0x64, 0x49, 0x64, 0x73, 0x12, 0x1a, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65,
+	0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x74, 0x68, 0x69, 0x72, 0x64, 0x52, 0x65, 0x71, 0x75, 0x65,
+	0x73, 0x74, 0x1a, 0x1f, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61,
+	0x6c, 0x2e, 0x4c, 0x69, 0x73, 0x74, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x52, 0x65, 0x71, 0x75,
+	0x65, 0x73, 0x74, 0x22, 0x23, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x1d, 0x22, 0x18, 0x2f, 0x6f, 0x70,
+	0x65, 0x6e, 0x61, 0x70, 0x69, 0x2f, 0x76, 0x31, 0x2f, 0x63, 0x68, 0x61, 0x72, 0x67, 0x65, 0x2f,
+	0x74, 0x68, 0x69, 0x72, 0x64, 0x3a, 0x01, 0x2a, 0x12, 0x70, 0x0a, 0x0e, 0x52, 0x65, 0x66, 0x75,
+	0x6e, 0x64, 0x73, 0x54, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x12, 0x1c, 0x2e, 0x64, 0x61, 0x74,
+	0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x52, 0x65, 0x66, 0x75, 0x6e, 0x64,
+	0x73, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x1c, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e,
+	0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x52, 0x65,
+	0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x22, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x1c, 0x12, 0x1a,
+	0x2f, 0x6f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x2f, 0x76, 0x31, 0x2f, 0x63, 0x68, 0x61, 0x72,
+	0x67, 0x65, 0x2f, 0x72, 0x65, 0x66, 0x75, 0x6e, 0x64, 0x73, 0x12, 0x76, 0x0a, 0x0e, 0x50, 0x61,
+	0x79, 0x6d, 0x65, 0x6e, 0x74, 0x54, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x12, 0x1f, 0x2e, 0x64,
+	0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x4c, 0x69, 0x73, 0x74,
+	0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x1c, 0x2e,
+	0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x43, 0x68, 0x61,
+	0x72, 0x67, 0x65, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x25, 0x82, 0xd3, 0xe4,
+	0x93, 0x02, 0x1f, 0x1a, 0x1a, 0x2f, 0x6f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x2f, 0x76, 0x31,
+	0x2f, 0x63, 0x68, 0x61, 0x72, 0x67, 0x65, 0x2f, 0x70, 0x61, 0x79, 0x6d, 0x65, 0x6e, 0x74, 0x3a,
+	0x01, 0x2a, 0x42, 0x49, 0x0a, 0x09, 0x6f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x56, 0x31, 0x42,
+	0x0e, 0x4f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x56, 0x31, 0x43, 0x6c, 0x61, 0x73, 0x73, 0x5a,
+	0x2c, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f,
+	0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f,
+	0x67, 0x6f, 0x2f, 0x6f, 0x70, 0x65, 0x6e, 0x61, 0x70, 0x69, 0x2f, 0x76, 0x31, 0x62, 0x06, 0x70,
+	0x72, 0x6f, 0x74, 0x6f, 0x33,
 }
 
 var (
@@ -1659,36 +1681,39 @@ var file_openapi_v1_openapi_proto_goTypes = []interface{}{
 	(*syndrome.SearchRequest)(nil),                                        // 54: apollo.syndrome.SearchRequest
 	(*medicine_diagnosis.SearchRequest)(nil),                              // 55: apollo.medicine_diagnosis.SearchRequest
 	(*data.TCharge)(nil),                                                  // 56: data.medical.TCharge
-	(*data.CreateTMedicalRecordUserInfoResponse)(nil),                     // 57: data.medical.CreateTMedicalRecordUserInfoResponse
-	(*data.UpdateTMedicalRecordUserInfoResponse)(nil),                     // 58: data.medical.UpdateTMedicalRecordUserInfoResponse
-	(*data.TMedicalRecordUserInfo)(nil),                                   // 59: data.medical.TMedicalRecordUserInfo
-	(*data.ListMedicalRecordUserInfoResponse)(nil),                        // 60: data.medical.ListMedicalRecordUserInfoResponse
-	(*data.CreateTMedicalRecordOutpatientResponse)(nil),                   // 61: data.medical.CreateTMedicalRecordOutpatientResponse
-	(*data.UpdateTMedicalRecordOutpatientResponse)(nil),                   // 62: data.medical.UpdateTMedicalRecordOutpatientResponse
-	(*data.TMedicalRecordOutpatient)(nil),                                 // 63: data.medical.TMedicalRecordOutpatient
-	(*data.ListMedicalRecordOutpatientResponse)(nil),                      // 64: data.medical.ListMedicalRecordOutpatientResponse
-	(*mechanism_config.MechanismConfigListResponse)(nil),                  // 65: apollo.mechanism_config.MechanismConfigListResponse
-	(*report.ListResponse)(nil),                                           // 66: apollo.report.ListResponse
-	(*data.CreateTMedicalRecordInspectResponse)(nil),                      // 67: data.medical.CreateTMedicalRecordInspectResponse
-	(*device.CheckIdStatusResponse)(nil),                                  // 68: device.CheckIdStatusResponse
-	(*device.CheckRecordVo)(nil),                                          // 69: device.CheckRecordVo
-	(*device.CheckInfoListVoPageResponse)(nil),                            // 70: device.CheckInfoListVoPageResponse
-	(*device.QueryDeviceModelByTypeResponse)(nil),                         // 71: device.QueryDeviceModelByTypeResponse
-	(*data.GetListResponse)(nil),                                          // 72: data.medical.GetListResponse
-	(*data.ListInfraredCheckResponse)(nil),                                // 73: data.medical.ListInfraredCheckResponse
-	(*data.TPatientImage)(nil),                                            // 74: data.medical.TPatientImage
-	(*data.TAlgoRecord)(nil),                                              // 75: data.medical.TAlgoRecord
-	(*plantype.ExternalTreatmentPlanTypeResp)(nil),                        // 76: thallo.ExternalTreatmentPlanTypeResp
-	(*medicaladvice.SearchPlanResponse)(nil),                              // 77: thallo.SearchPlanResponse
-	(*plan.ListPlanResponse)(nil),                                         // 78: thallo.ListPlanResponse
-	(*openapi.ExternalTreatmentPlanListByTypeResponse)(nil),               // 79: thallo.ExternalTreatmentPlanListByTypeResponse
-	(*device.UnBindResponse)(nil),                                         // 80: device.UnBindResponse
-	(*device.UpdateDeviceResponse)(nil),                                   // 81: device.UpdateDeviceResponse
-	(*mechanism_info.MechanismInfoItem)(nil),                              // 82: apollo.mechanism_info.MechanismInfoItem
-	(*medicaladvice.CreateUpdateResponse)(nil),                            // 83: thallo.CreateUpdateResponse
-	(*syndrome.ListResponse)(nil),                                         // 84: apollo.syndrome.ListResponse
-	(*medicine_diagnosis.ListResponse)(nil),                               // 85: apollo.medicine_diagnosis.ListResponse
-	(*data.ChargeResponse)(nil),                                           // 86: data.medical.ChargeResponse
+	(*data.ThirdRequest)(nil),                                             // 57: data.medical.thirdRequest
+	(*data.RefundsRequest)(nil),                                           // 58: data.medical.RefundsRequest
+	(*data.ListChargeRequest)(nil),                                        // 59: data.medical.ListChargeRequest
+	(*data.CreateTMedicalRecordUserInfoResponse)(nil),                     // 60: data.medical.CreateTMedicalRecordUserInfoResponse
+	(*data.UpdateTMedicalRecordUserInfoResponse)(nil),                     // 61: data.medical.UpdateTMedicalRecordUserInfoResponse
+	(*data.TMedicalRecordUserInfo)(nil),                                   // 62: data.medical.TMedicalRecordUserInfo
+	(*data.ListMedicalRecordUserInfoResponse)(nil),                        // 63: data.medical.ListMedicalRecordUserInfoResponse
+	(*data.CreateTMedicalRecordOutpatientResponse)(nil),                   // 64: data.medical.CreateTMedicalRecordOutpatientResponse
+	(*data.UpdateTMedicalRecordOutpatientResponse)(nil),                   // 65: data.medical.UpdateTMedicalRecordOutpatientResponse
+	(*data.TMedicalRecordOutpatient)(nil),                                 // 66: data.medical.TMedicalRecordOutpatient
+	(*data.ListMedicalRecordOutpatientResponse)(nil),                      // 67: data.medical.ListMedicalRecordOutpatientResponse
+	(*mechanism_config.MechanismConfigListResponse)(nil),                  // 68: apollo.mechanism_config.MechanismConfigListResponse
+	(*report.ListResponse)(nil),                                           // 69: apollo.report.ListResponse
+	(*data.CreateTMedicalRecordInspectResponse)(nil),                      // 70: data.medical.CreateTMedicalRecordInspectResponse
+	(*device.CheckIdStatusResponse)(nil),                                  // 71: device.CheckIdStatusResponse
+	(*device.CheckRecordVo)(nil),                                          // 72: device.CheckRecordVo
+	(*device.CheckInfoListVoPageResponse)(nil),                            // 73: device.CheckInfoListVoPageResponse
+	(*device.QueryDeviceModelByTypeResponse)(nil),                         // 74: device.QueryDeviceModelByTypeResponse
+	(*data.GetListResponse)(nil),                                          // 75: data.medical.GetListResponse
+	(*data.ListInfraredCheckResponse)(nil),                                // 76: data.medical.ListInfraredCheckResponse
+	(*data.TPatientImage)(nil),                                            // 77: data.medical.TPatientImage
+	(*data.TAlgoRecord)(nil),                                              // 78: data.medical.TAlgoRecord
+	(*plantype.ExternalTreatmentPlanTypeResp)(nil),                        // 79: thallo.ExternalTreatmentPlanTypeResp
+	(*medicaladvice.SearchPlanResponse)(nil),                              // 80: thallo.SearchPlanResponse
+	(*plan.ListPlanResponse)(nil),                                         // 81: thallo.ListPlanResponse
+	(*openapi.ExternalTreatmentPlanListByTypeResponse)(nil),               // 82: thallo.ExternalTreatmentPlanListByTypeResponse
+	(*device.UnBindResponse)(nil),                                         // 83: device.UnBindResponse
+	(*device.UpdateDeviceResponse)(nil),                                   // 84: device.UpdateDeviceResponse
+	(*mechanism_info.MechanismInfoItem)(nil),                              // 85: apollo.mechanism_info.MechanismInfoItem
+	(*medicaladvice.CreateUpdateResponse)(nil),                            // 86: thallo.CreateUpdateResponse
+	(*syndrome.ListResponse)(nil),                                         // 87: apollo.syndrome.ListResponse
+	(*medicine_diagnosis.ListResponse)(nil),                               // 88: apollo.medicine_diagnosis.ListResponse
+	(*data.ChargeResponse)(nil),                                           // 89: data.medical.ChargeResponse
 }
 var file_openapi_v1_openapi_proto_depIdxs = []int32{
 	5,  // 0: openapi.v1.InfraredDetectionReportListResp.report:type_name -> openapi.v1.InfraredDetection
@@ -1742,55 +1767,61 @@ var file_openapi_v1_openapi_proto_depIdxs = []int32{
 	54, // 48: openapi.v1.Openapi.SyndromeSearch:input_type -> apollo.syndrome.SearchRequest
 	55, // 49: openapi.v1.Openapi.MedicineDiagnosisSearch:input_type -> apollo.medicine_diagnosis.SearchRequest
 	56, // 50: openapi.v1.Openapi.ChargeCreateTCharge:input_type -> data.medical.TCharge
-	1,  // 51: openapi.v1.Openapi.Auth:output_type -> openapi.v1.AuthResponse
-	14, // 52: openapi.v1.Openapi.GetAuthCode:output_type -> openapi.v1.GenAuthorizationCodeResponse
-	40, // 53: openapi.v1.Openapi.CreateOrganization:output_type -> google.protobuf.Empty
-	40, // 54: openapi.v1.Openapi.UpdateOrganizationName:output_type -> google.protobuf.Empty
-	57, // 55: openapi.v1.Openapi.PatientCreate:output_type -> data.medical.CreateTMedicalRecordUserInfoResponse
-	58, // 56: openapi.v1.Openapi.PatientUpdate:output_type -> data.medical.UpdateTMedicalRecordUserInfoResponse
-	59, // 57: openapi.v1.Openapi.PatientGet:output_type -> data.medical.TMedicalRecordUserInfo
-	60, // 58: openapi.v1.Openapi.PatientList:output_type -> data.medical.ListMedicalRecordUserInfoResponse
-	61, // 59: openapi.v1.Openapi.PatientMedicalRecordCreate:output_type -> data.medical.CreateTMedicalRecordOutpatientResponse
-	62, // 60: openapi.v1.Openapi.PatientMedicalRecordUpdate:output_type -> data.medical.UpdateTMedicalRecordOutpatientResponse
-	63, // 61: openapi.v1.Openapi.PatientMedicalRecordGet:output_type -> data.medical.TMedicalRecordOutpatient
-	64, // 62: openapi.v1.Openapi.PatientMedicalRecordList:output_type -> data.medical.ListMedicalRecordOutpatientResponse
-	40, // 63: openapi.v1.Openapi.MedicalRecordFile:output_type -> google.protobuf.Empty
-	40, // 64: openapi.v1.Openapi.UpdateMedicalRecord:output_type -> google.protobuf.Empty
-	65, // 65: openapi.v1.Openapi.CheckTypeFromMechanism:output_type -> apollo.mechanism_config.MechanismConfigListResponse
-	66, // 66: openapi.v1.Openapi.CheckReportFromMechanism:output_type -> apollo.report.ListResponse
-	67, // 67: openapi.v1.Openapi.CreatePatientCheck:output_type -> data.medical.CreateTMedicalRecordInspectResponse
-	68, // 68: openapi.v1.Openapi.CancelPatientCheck:output_type -> device.CheckIdStatusResponse
-	69, // 69: openapi.v1.Openapi.CheckInfo:output_type -> device.CheckRecordVo
-	70, // 70: openapi.v1.Openapi.CheckList:output_type -> device.CheckInfoListVoPageResponse
-	71, // 71: openapi.v1.Openapi.QueryEnableDeviceModelByType:output_type -> device.QueryDeviceModelByTypeResponse
-	72, // 72: openapi.v1.Openapi.GetList:output_type -> data.medical.GetListResponse
-	73, // 73: openapi.v1.Openapi.InfraredImage:output_type -> data.medical.ListInfraredCheckResponse
-	74, // 74: openapi.v1.Openapi.TPatientImage:output_type -> data.medical.TPatientImage
-	75, // 75: openapi.v1.Openapi.GetTAlgoRecord:output_type -> data.medical.TAlgoRecord
-	4,  // 76: openapi.v1.Openapi.GetInfraredDetectionReportByOutpatientNo:output_type -> openapi.v1.InfraredDetectionReportListResp
-	8,  // 77: openapi.v1.Openapi.GetTAlgoRecordData:output_type -> openapi.v1.GetTAlgoRecordDataResp
-	76, // 78: openapi.v1.Openapi.ExternalTreatmentPlanTypeGet:output_type -> thallo.ExternalTreatmentPlanTypeResp
-	77, // 79: openapi.v1.Openapi.ExternalTreatmentPlanMechanism:output_type -> thallo.SearchPlanResponse
-	78, // 80: openapi.v1.Openapi.ExternalTreatmentPlanList:output_type -> thallo.ListPlanResponse
-	78, // 81: openapi.v1.Openapi.ExternalTreatmentPlanInfo:output_type -> thallo.ListPlanResponse
-	44, // 82: openapi.v1.Openapi.ExternalTreatmentPlanCreate:output_type -> thallo.ExternalTreatmentPlan
-	40, // 83: openapi.v1.Openapi.ExternalTreatmentPlanCancel:output_type -> google.protobuf.Empty
-	40, // 84: openapi.v1.Openapi.ExternalTreatmentExecPlanCancel:output_type -> google.protobuf.Empty
-	79, // 85: openapi.v1.Openapi.ExternalTreatmentPlanListByType:output_type -> thallo.ExternalTreatmentPlanListByTypeResponse
-	9,  // 86: openapi.v1.Openapi.MedicalReportDetail:output_type -> openapi.v1.MedicalReportDetailResp
-	6,  // 87: openapi.v1.Openapi.InfraredMedicalReportPdf:output_type -> openapi.v1.InfraredMedicalReportPdfResponse
-	11, // 88: openapi.v1.Openapi.AddDeviceAndBindMechanism:output_type -> openapi.v1.AddDeviceAndBindMechanismResponse
-	80, // 89: openapi.v1.Openapi.UnbindDevice:output_type -> device.UnBindResponse
-	81, // 90: openapi.v1.Openapi.UpdateDevice:output_type -> device.UpdateDeviceResponse
-	82, // 91: openapi.v1.Openapi.GetMechanismInfo:output_type -> apollo.mechanism_info.MechanismInfoItem
-	40, // 92: openapi.v1.Openapi.CreateOrUpdate:output_type -> google.protobuf.Empty
-	40, // 93: openapi.v1.Openapi.CreatePrescription:output_type -> google.protobuf.Empty
-	83, // 94: openapi.v1.Openapi.MedicalAdviceUpdate:output_type -> thallo.CreateUpdateResponse
-	84, // 95: openapi.v1.Openapi.SyndromeSearch:output_type -> apollo.syndrome.ListResponse
-	85, // 96: openapi.v1.Openapi.MedicineDiagnosisSearch:output_type -> apollo.medicine_diagnosis.ListResponse
-	86, // 97: openapi.v1.Openapi.ChargeCreateTCharge:output_type -> data.medical.ChargeResponse
-	51, // [51:98] is the sub-list for method output_type
-	4,  // [4:51] is the sub-list for method input_type
+	57, // 51: openapi.v1.Openapi.GetTChargeByThirdIds:input_type -> data.medical.thirdRequest
+	58, // 52: openapi.v1.Openapi.RefundsTCharge:input_type -> data.medical.RefundsRequest
+	59, // 53: openapi.v1.Openapi.PaymentTCharge:input_type -> data.medical.ListChargeRequest
+	1,  // 54: openapi.v1.Openapi.Auth:output_type -> openapi.v1.AuthResponse
+	14, // 55: openapi.v1.Openapi.GetAuthCode:output_type -> openapi.v1.GenAuthorizationCodeResponse
+	40, // 56: openapi.v1.Openapi.CreateOrganization:output_type -> google.protobuf.Empty
+	40, // 57: openapi.v1.Openapi.UpdateOrganizationName:output_type -> google.protobuf.Empty
+	60, // 58: openapi.v1.Openapi.PatientCreate:output_type -> data.medical.CreateTMedicalRecordUserInfoResponse
+	61, // 59: openapi.v1.Openapi.PatientUpdate:output_type -> data.medical.UpdateTMedicalRecordUserInfoResponse
+	62, // 60: openapi.v1.Openapi.PatientGet:output_type -> data.medical.TMedicalRecordUserInfo
+	63, // 61: openapi.v1.Openapi.PatientList:output_type -> data.medical.ListMedicalRecordUserInfoResponse
+	64, // 62: openapi.v1.Openapi.PatientMedicalRecordCreate:output_type -> data.medical.CreateTMedicalRecordOutpatientResponse
+	65, // 63: openapi.v1.Openapi.PatientMedicalRecordUpdate:output_type -> data.medical.UpdateTMedicalRecordOutpatientResponse
+	66, // 64: openapi.v1.Openapi.PatientMedicalRecordGet:output_type -> data.medical.TMedicalRecordOutpatient
+	67, // 65: openapi.v1.Openapi.PatientMedicalRecordList:output_type -> data.medical.ListMedicalRecordOutpatientResponse
+	40, // 66: openapi.v1.Openapi.MedicalRecordFile:output_type -> google.protobuf.Empty
+	40, // 67: openapi.v1.Openapi.UpdateMedicalRecord:output_type -> google.protobuf.Empty
+	68, // 68: openapi.v1.Openapi.CheckTypeFromMechanism:output_type -> apollo.mechanism_config.MechanismConfigListResponse
+	69, // 69: openapi.v1.Openapi.CheckReportFromMechanism:output_type -> apollo.report.ListResponse
+	70, // 70: openapi.v1.Openapi.CreatePatientCheck:output_type -> data.medical.CreateTMedicalRecordInspectResponse
+	71, // 71: openapi.v1.Openapi.CancelPatientCheck:output_type -> device.CheckIdStatusResponse
+	72, // 72: openapi.v1.Openapi.CheckInfo:output_type -> device.CheckRecordVo
+	73, // 73: openapi.v1.Openapi.CheckList:output_type -> device.CheckInfoListVoPageResponse
+	74, // 74: openapi.v1.Openapi.QueryEnableDeviceModelByType:output_type -> device.QueryDeviceModelByTypeResponse
+	75, // 75: openapi.v1.Openapi.GetList:output_type -> data.medical.GetListResponse
+	76, // 76: openapi.v1.Openapi.InfraredImage:output_type -> data.medical.ListInfraredCheckResponse
+	77, // 77: openapi.v1.Openapi.TPatientImage:output_type -> data.medical.TPatientImage
+	78, // 78: openapi.v1.Openapi.GetTAlgoRecord:output_type -> data.medical.TAlgoRecord
+	4,  // 79: openapi.v1.Openapi.GetInfraredDetectionReportByOutpatientNo:output_type -> openapi.v1.InfraredDetectionReportListResp
+	8,  // 80: openapi.v1.Openapi.GetTAlgoRecordData:output_type -> openapi.v1.GetTAlgoRecordDataResp
+	79, // 81: openapi.v1.Openapi.ExternalTreatmentPlanTypeGet:output_type -> thallo.ExternalTreatmentPlanTypeResp
+	80, // 82: openapi.v1.Openapi.ExternalTreatmentPlanMechanism:output_type -> thallo.SearchPlanResponse
+	81, // 83: openapi.v1.Openapi.ExternalTreatmentPlanList:output_type -> thallo.ListPlanResponse
+	81, // 84: openapi.v1.Openapi.ExternalTreatmentPlanInfo:output_type -> thallo.ListPlanResponse
+	44, // 85: openapi.v1.Openapi.ExternalTreatmentPlanCreate:output_type -> thallo.ExternalTreatmentPlan
+	40, // 86: openapi.v1.Openapi.ExternalTreatmentPlanCancel:output_type -> google.protobuf.Empty
+	40, // 87: openapi.v1.Openapi.ExternalTreatmentExecPlanCancel:output_type -> google.protobuf.Empty
+	82, // 88: openapi.v1.Openapi.ExternalTreatmentPlanListByType:output_type -> thallo.ExternalTreatmentPlanListByTypeResponse
+	9,  // 89: openapi.v1.Openapi.MedicalReportDetail:output_type -> openapi.v1.MedicalReportDetailResp
+	6,  // 90: openapi.v1.Openapi.InfraredMedicalReportPdf:output_type -> openapi.v1.InfraredMedicalReportPdfResponse
+	11, // 91: openapi.v1.Openapi.AddDeviceAndBindMechanism:output_type -> openapi.v1.AddDeviceAndBindMechanismResponse
+	83, // 92: openapi.v1.Openapi.UnbindDevice:output_type -> device.UnBindResponse
+	84, // 93: openapi.v1.Openapi.UpdateDevice:output_type -> device.UpdateDeviceResponse
+	85, // 94: openapi.v1.Openapi.GetMechanismInfo:output_type -> apollo.mechanism_info.MechanismInfoItem
+	40, // 95: openapi.v1.Openapi.CreateOrUpdate:output_type -> google.protobuf.Empty
+	40, // 96: openapi.v1.Openapi.CreatePrescription:output_type -> google.protobuf.Empty
+	86, // 97: openapi.v1.Openapi.MedicalAdviceUpdate:output_type -> thallo.CreateUpdateResponse
+	87, // 98: openapi.v1.Openapi.SyndromeSearch:output_type -> apollo.syndrome.ListResponse
+	88, // 99: openapi.v1.Openapi.MedicineDiagnosisSearch:output_type -> apollo.medicine_diagnosis.ListResponse
+	89, // 100: openapi.v1.Openapi.ChargeCreateTCharge:output_type -> data.medical.ChargeResponse
+	59, // 101: openapi.v1.Openapi.GetTChargeByThirdIds:output_type -> data.medical.ListChargeRequest
+	89, // 102: openapi.v1.Openapi.RefundsTCharge:output_type -> data.medical.ChargeResponse
+	89, // 103: openapi.v1.Openapi.PaymentTCharge:output_type -> data.medical.ChargeResponse
+	54, // [54:104] is the sub-list for method output_type
+	4,  // [4:54] is the sub-list for method input_type
 	4,  // [4:4] is the sub-list for extension type_name
 	4,  // [4:4] is the sub-list for extension extendee
 	0,  // [0:4] is the sub-list for field type_name
