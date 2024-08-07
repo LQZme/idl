@@ -1,0 +1,953 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/open_consultation/open_consultation.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "OpenConsultationService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/open_consultation/diagnosis": {
+      "post": {
+        "summary": "诊断",
+        "operationId": "OpenConsultationService_Diagnosis",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/open_consultationDiagnosisResp"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/open_consultationProcessReq"
+            }
+          }
+        ],
+        "tags": [
+          "OpenConsultationService"
+        ]
+      }
+    },
+    "/v1/open_consultation/generate_medical_record": {
+      "post": {
+        "summary": "生成电子病历",
+        "operationId": "OpenConsultationService_GenerateMedicalRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/open_consultationGenerateMedicalRecordResp"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/open_consultationProcessReq"
+            }
+          }
+        ],
+        "tags": [
+          "OpenConsultationService"
+        ]
+      }
+    },
+    "/v1/open_consultation/process": {
+      "post": {
+        "summary": "过程",
+        "operationId": "OpenConsultationService_Process",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/open_consultationProcessResp"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/open_consultationProcessReq"
+            }
+          }
+        ],
+        "tags": [
+          "OpenConsultationService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "open_consultationAiMedicalRecord": {
+      "type": "object",
+      "properties": {
+        "main_suit": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "disease_history": {
+          "type": "string",
+          "title": "现病史"
+        },
+        "previous_history": {
+          "type": "string",
+          "title": "既往史"
+        },
+        "tongue": {
+          "type": "string",
+          "title": "舌诊"
+        },
+        "pulse": {
+          "type": "string",
+          "title": "脉诊"
+        },
+        "four_diagnostic": {
+          "type": "string",
+          "title": "中医四诊"
+        },
+        "physical_examination": {
+          "type": "string",
+          "title": "体格检查"
+        },
+        "auxiliary_inspection": {
+          "type": "string",
+          "title": "辅助检查"
+        }
+      }
+    },
+    "open_consultationAiRecommend": {
+      "type": "object",
+      "properties": {
+        "symptom": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationSymptom"
+          }
+        },
+        "chinese_disease_name": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationChineseDiseaseName"
+          }
+        },
+        "western_disease_name": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationWesternDiseaseName"
+          }
+        },
+        "treatment": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "provenance": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "prescription_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationPrescriptionInfo"
+          }
+        },
+        "display_prescription_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationDisplayPrescriptionInfo"
+          }
+        },
+        "coding": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          }
+        }
+      }
+    },
+    "open_consultationBaseInformation": {
+      "type": "object",
+      "properties": {
+        "height": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "weight": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "sex": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "age": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
+    },
+    "open_consultationCheckData": {
+      "type": "object",
+      "properties": {
+        "tongue": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "舌"
+        },
+        "pulse": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "脉"
+        },
+        "heart_rate": {
+          "type": "number",
+          "format": "double",
+          "title": "心率"
+        },
+        "blood_pressure": {
+          "type": "number",
+          "format": "double",
+          "title": "血压"
+        },
+        "infrared": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "红外"
+        },
+        "longitude": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "经络"
+        },
+        "face_diagnose": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "面诊"
+        },
+        "psychology": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "心理"
+        }
+      }
+    },
+    "open_consultationChineseDiseaseName": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        }
+      }
+    },
+    "open_consultationData": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "value": {
+          "type": "number",
+          "format": "float"
+        },
+        "units": {
+          "type": "string"
+        }
+      }
+    },
+    "open_consultationDiagnosisMessage": {
+      "type": "object",
+      "properties": {
+        "similar_medical_recommend": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationSimilarMedicalRecommend"
+          }
+        },
+        "ai_recommend": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationAiRecommend"
+          }
+        },
+        "teaching_material": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationTeachingMaterial"
+          }
+        },
+        "summary": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "open_consultationDiagnosisResp": {
+      "type": "object",
+      "properties": {
+        "resp_one": {
+          "$ref": "#/definitions/open_consultationRespOne"
+        },
+        "resp_two": {
+          "$ref": "#/definitions/open_consultationProcessResp"
+        }
+      }
+    },
+    "open_consultationDisplayPrescriptionInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "data": {
+          "type": "string"
+        }
+      }
+    },
+    "open_consultationGenerateMedicalRecordResp": {
+      "type": "object",
+      "properties": {
+        "resp_one": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationRecord"
+          }
+        },
+        "resp_two": {
+          "$ref": "#/definitions/open_consultationProcessResp"
+        }
+      }
+    },
+    "open_consultationMedicalHistory": {
+      "type": "object",
+      "properties": {
+        "time": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历日期"
+        },
+        "main_suit": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "disease_history": {
+          "type": "string",
+          "title": "现病史"
+        },
+        "tongue": {
+          "type": "string",
+          "title": "舌诊"
+        },
+        "pulse": {
+          "type": "string",
+          "title": "脉诊"
+        },
+        "physical_examination": {
+          "type": "string",
+          "title": "体格检查"
+        },
+        "auxiliary_inspection": {
+          "type": "string",
+          "title": "辅助检查"
+        },
+        "chinese_disease_name": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "western_disease_name": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "symptom": {
+          "type": "string",
+          "title": "证型"
+        },
+        "treatment": {
+          "type": "string",
+          "title": "治法"
+        }
+      }
+    },
+    "open_consultationMessage": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "title": "new: 起始触发标志  process:问诊过程标记， end:问诊结束标记"
+        },
+        "question": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "用户的输入"
+        },
+        "flag": {
+          "type": "string",
+          "title": "标记用户的输入是否是有效信息，默认传入空字符串"
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "int64",
+          "title": "时间戳"
+        },
+        "userid": {
+          "type": "string",
+          "title": "用户id"
+        },
+        "role": {
+          "type": "string",
+          "title": "角色  传入默认值:user"
+        },
+        "message_id": {
+          "type": "string",
+          "title": "信息id"
+        }
+      }
+    },
+    "open_consultationOtherName": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        }
+      }
+    },
+    "open_consultationPrescriptionInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationData"
+          }
+        },
+        "usage": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "open_consultationProcessReq": {
+      "type": "object",
+      "properties": {
+        "base_information": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationBaseInformation"
+          },
+          "title": "基础信息"
+        },
+        "business": {
+          "type": "string",
+          "title": "业务标识'可填 IH(互联网医院), RQ(居民) QB(岐伯)"
+        },
+        "check_data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationCheckData"
+          },
+          "title": "病人之前的病历信息"
+        },
+        "medical_history": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationMedicalHistory"
+          }
+        },
+        "ai_medical_record": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationAiMedicalRecord"
+          },
+          "title": "存放依据当前患者的问诊信息生成的ai电子病历信息，问诊过程传入默认值空[],只有进行诊断时，将电子病历信息传入。"
+        },
+        "message": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationMessage"
+          }
+        }
+      }
+    },
+    "open_consultationProcessResp": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "title": "接收用户端输入的process或者是end; process(问诊过程标记)，end(结束问诊标记)"
+        },
+        "question": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "本次对话用户输入"
+        },
+        "record": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "本次对话ai输出"
+        },
+        "flag": {
+          "type": "string",
+          "title": "标记本次对话中用户的输入是否有效，可填false,inquire,answer,    false:用户输入无效，inquire：有效数据，意图是问诊，answer:有效数据，意图是问答"
+        },
+        "timestamp": {
+          "type": "integer",
+          "format": "int32",
+          "title": "时间戳"
+        },
+        "userid": {
+          "type": "string",
+          "title": "用户id"
+        },
+        "message_id": {
+          "type": "string",
+          "title": "信息id"
+        },
+        "role": {
+          "type": "string",
+          "title": "ai角色   默认返回值ai"
+        },
+        "ai_diagnostic_result": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "大模型自己判断结束问诊，返回诊断结果"
+        },
+        "electronic_medical_record": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "大模型自己判断结束问诊返回电子病历"
+        }
+      }
+    },
+    "open_consultationRecord": {
+      "type": "object",
+      "properties": {
+        "main_suit": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "disease_history": {
+          "type": "string",
+          "title": "现病史"
+        },
+        "tongue": {
+          "type": "string",
+          "title": "舌诊"
+        },
+        "pulse": {
+          "type": "string",
+          "title": "脉诊"
+        },
+        "physical_examination": {
+          "type": "string",
+          "title": "体格检查"
+        },
+        "auxiliary_inspection": {
+          "type": "string",
+          "title": "辅助检查"
+        }
+      }
+    },
+    "open_consultationRespOne": {
+      "type": "object",
+      "properties": {
+        "base_information": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationBaseInformation"
+          }
+        },
+        "business": {
+          "type": "string"
+        },
+        "medical_history": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationMedicalHistory"
+          }
+        },
+        "check_data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationCheckData"
+          }
+        },
+        "ai_medical_record": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "message": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationDiagnosisMessage"
+          }
+        }
+      }
+    },
+    "open_consultationSimilarMedicalRecommend": {
+      "type": "object",
+      "properties": {
+        "coding": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "medical_records": {
+          "type": "string"
+        },
+        "symptom": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationSymptom"
+          }
+        },
+        "western_disease_name": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationWesternDiseaseName"
+          }
+        },
+        "chinese_disease_name": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationChineseDiseaseName"
+          }
+        },
+        "treatment": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "provenance": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "doctor_advice": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "prescription_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationPrescriptionInfo"
+          }
+        },
+        "display_prescription_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationDisplayPrescriptionInfo"
+          }
+        },
+        "report": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "chinese_patent_medicine": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "external_treatment": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "diet_therapy": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "score": {
+          "type": "number",
+          "format": "float"
+        },
+        "main_suit": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "disease_symptom": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "coated_tongue": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tongue_quality": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pulse_pattern": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "main_suit_text": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "present_illness_history_text": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "open_consultationSymptom": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        }
+      }
+    },
+    "open_consultationTeachingMaterial": {
+      "type": "object",
+      "properties": {
+        "coding": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "symptom_presentation": {
+          "type": "string"
+        },
+        "symptom": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationSymptom"
+          }
+        },
+        "western_disease_name": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "chinese_disease_name": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationChineseDiseaseName"
+          }
+        },
+        "other_name": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationOtherName"
+          }
+        },
+        "treatment": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "provenance": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "prescription_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationPrescriptionInfo"
+          }
+        },
+        "display_prescription_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationDisplayPrescriptionInfo"
+          }
+        },
+        "add_sub": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "open_consultationWesternDiseaseName": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
