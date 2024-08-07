@@ -1038,6 +1038,37 @@ public final class OpenapiGrpc {
     return getExternalTreatmentPlanCancelMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
+      com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentEmpower",
+      requestType = thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
+      com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate, com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod;
+    if ((getExternalTreatmentEmpowerMethod = OpenapiGrpc.getExternalTreatmentEmpowerMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getExternalTreatmentEmpowerMethod = OpenapiGrpc.getExternalTreatmentEmpowerMethod) == null) {
+          OpenapiGrpc.getExternalTreatmentEmpowerMethod = getExternalTreatmentEmpowerMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentEmpower"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentEmpower"))
+              .build();
+        }
+      }
+    }
+    return getExternalTreatmentEmpowerMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.InvalidRequest,
       com.google.protobuf.Empty> getExternalTreatmentExecPlanCancelMethod;
 
@@ -1978,6 +2009,16 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     *授权外治方案
+     * </pre>
+     */
+    public void externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentEmpowerMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 作废外治外治执行记录
      * </pre>
      */
@@ -2389,6 +2430,13 @@ public final class OpenapiGrpc {
                 thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq,
                 com.google.protobuf.Empty>(
                   this, METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL)))
+          .addMethod(
+            getExternalTreatmentEmpowerMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
+                com.google.protobuf.Empty>(
+                  this, METHODID_EXTERNAL_TREATMENT_EMPOWER)))
           .addMethod(
             getExternalTreatmentExecPlanCancelMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -2896,6 +2944,17 @@ public final class OpenapiGrpc {
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanCancelMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *授权外治方案
+     * </pre>
+     */
+    public void externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getExternalTreatmentEmpowerMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -3441,6 +3500,16 @@ public final class OpenapiGrpc {
     public com.google.protobuf.Empty externalTreatmentPlanCancel(thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentPlanCancelMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *授权外治方案
+     * </pre>
+     */
+    public com.google.protobuf.Empty externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getExternalTreatmentEmpowerMethod(), getCallOptions(), request);
     }
 
     /**
@@ -4005,6 +4074,17 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     *授权外治方案
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> externalTreatmentEmpower(
+        thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getExternalTreatmentEmpowerMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 作废外治外治执行记录
      * </pre>
      */
@@ -4235,24 +4315,25 @@ public final class OpenapiGrpc {
   private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 30;
   private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 31;
   private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 32;
-  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL = 33;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST_BY_TYPE = 34;
-  private static final int METHODID_MEDICAL_REPORT_DETAIL = 35;
-  private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 36;
-  private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 37;
-  private static final int METHODID_UNBIND_DEVICE = 38;
-  private static final int METHODID_UPDATE_DEVICE = 39;
-  private static final int METHODID_GET_MECHANISM_INFO = 40;
-  private static final int METHODID_CREATE_OR_UPDATE = 41;
-  private static final int METHODID_CREATE_PRESCRIPTION = 42;
-  private static final int METHODID_MEDICAL_ADVICE_UPDATE = 43;
-  private static final int METHODID_SYNDROME_SEARCH = 44;
-  private static final int METHODID_MEDICINE_DIAGNOSIS_SEARCH = 45;
-  private static final int METHODID_CHARGE_CREATE_TCHARGE = 46;
-  private static final int METHODID_SYNC_EXTERNAL_TREATMENT_CHARGE = 47;
-  private static final int METHODID_GET_TCHARGE_BY_THIRD_IDS = 48;
-  private static final int METHODID_REFUNDS_TCHARGE = 49;
-  private static final int METHODID_PAYMENT_TCHARGE = 50;
+  private static final int METHODID_EXTERNAL_TREATMENT_EMPOWER = 33;
+  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL = 34;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST_BY_TYPE = 35;
+  private static final int METHODID_MEDICAL_REPORT_DETAIL = 36;
+  private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 37;
+  private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 38;
+  private static final int METHODID_UNBIND_DEVICE = 39;
+  private static final int METHODID_UPDATE_DEVICE = 40;
+  private static final int METHODID_GET_MECHANISM_INFO = 41;
+  private static final int METHODID_CREATE_OR_UPDATE = 42;
+  private static final int METHODID_CREATE_PRESCRIPTION = 43;
+  private static final int METHODID_MEDICAL_ADVICE_UPDATE = 44;
+  private static final int METHODID_SYNDROME_SEARCH = 45;
+  private static final int METHODID_MEDICINE_DIAGNOSIS_SEARCH = 46;
+  private static final int METHODID_CHARGE_CREATE_TCHARGE = 47;
+  private static final int METHODID_SYNC_EXTERNAL_TREATMENT_CHARGE = 48;
+  private static final int METHODID_GET_TCHARGE_BY_THIRD_IDS = 49;
+  private static final int METHODID_REFUNDS_TCHARGE = 50;
+  private static final int METHODID_PAYMENT_TCHARGE = 51;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -4401,6 +4482,10 @@ public final class OpenapiGrpc {
           break;
         case METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL:
           serviceImpl.externalTreatmentPlanCancel((thallo.ThalloOpenApi.ExternalTreatmentPlanCancelReq) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_EXTERNAL_TREATMENT_EMPOWER:
+          serviceImpl.externalTreatmentEmpower((thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL:
@@ -4569,6 +4654,7 @@ public final class OpenapiGrpc {
               .addMethod(getExternalTreatmentPlanInfoMethod())
               .addMethod(getExternalTreatmentPlanCreateMethod())
               .addMethod(getExternalTreatmentPlanCancelMethod())
+              .addMethod(getExternalTreatmentEmpowerMethod())
               .addMethod(getExternalTreatmentExecPlanCancelMethod())
               .addMethod(getExternalTreatmentPlanListByTypeMethod())
               .addMethod(getMedicalReportDetailMethod())

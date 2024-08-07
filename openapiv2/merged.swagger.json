@@ -3552,6 +3552,81 @@
 				]
 			}
 		},
+		"/openapi/v1/external_treatment_plan_allocation": {
+			"put": {
+				"operationId": "Openapi_ExternalTreatmentEmpower",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "机构代码",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构名称",
+						"in": "query",
+						"name": "mechanism_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "创建者",
+						"in": "query",
+						"name": "creator",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "创建时间",
+						"in": "query",
+						"name": "create_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "更新者",
+						"in": "query",
+						"name": "updater",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构地址",
+						"in": "query",
+						"name": "update_time",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "授权外治方案",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/infrared/check/{checkId}": {
 			"get": {
 				"operationId": "Openapi_InfraredImage",

@@ -1170,6 +1170,81 @@
         ]
       }
     },
+    "/openapi/v1/external_treatment_plan_allocation": {
+      "put": {
+        "summary": "授权外治方案",
+        "operationId": "Openapi_ExternalTreatmentEmpower",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构代码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_name",
+            "description": "机构名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "creator",
+            "description": "创建者",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "create_time",
+            "description": "创建时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "updater",
+            "description": "更新者",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "update_time",
+            "description": "机构地址",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/infrared/check/{checkId}": {
       "get": {
         "summary": "根据检查号红外检查原始图像数据",
@@ -7640,6 +7715,34 @@
         }
       },
       "title": "自定义操作列表"
+    },
+    "thalloMechanismConsumable": {
+      "type": "object",
+      "properties": {
+        "consumable_id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "关联耗材id"
+        },
+        "consumable_name": {
+          "type": "string",
+          "title": "关联耗材名称"
+        }
+      }
+    },
+    "thalloMechanismType": {
+      "type": "object",
+      "properties": {
+        "plan_type_id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "关联外治分类id"
+        },
+        "plan_type_name": {
+          "type": "string",
+          "title": "外治分类名称"
+        }
+      }
     },
     "thalloMoxibustionStep": {
       "type": "object",

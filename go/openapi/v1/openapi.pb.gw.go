@@ -24,6 +24,7 @@ import (
 	"gitlab.yzygs.com/physician/idl/go/data"
 	"gitlab.yzygs.com/physician/idl/go/device"
 	"gitlab.yzygs.com/physician/idl/go/gaea"
+	"gitlab.yzygs.com/physician/idl/go/thallo/external_authorize"
 	"gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	"gitlab.yzygs.com/physician/idl/go/thallo/openapi"
 	"gitlab.yzygs.com/physician/idl/go/thallo/order"
@@ -1404,6 +1405,42 @@ func local_request_Openapi_ExternalTreatmentPlanCancel_0(ctx context.Context, ma
 	}
 
 	msg, err := server.ExternalTreatmentPlanCancel(ctx, &protoReq)
+	return msg, metadata, err
+
+}
+
+var (
+	filter_Openapi_ExternalTreatmentEmpower_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
+func request_Openapi_ExternalTreatmentEmpower_0(ctx context.Context, marshaler runtime.Marshaler, client OpenapiClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq external_authorize.AuthorizeCreate
+	var metadata runtime.ServerMetadata
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_Openapi_ExternalTreatmentEmpower_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := client.ExternalTreatmentEmpower(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	return msg, metadata, err
+
+}
+
+func local_request_Openapi_ExternalTreatmentEmpower_0(ctx context.Context, marshaler runtime.Marshaler, server OpenapiServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq external_authorize.AuthorizeCreate
+	var metadata runtime.ServerMetadata
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_Openapi_ExternalTreatmentEmpower_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := server.ExternalTreatmentEmpower(ctx, &protoReq)
 	return msg, metadata, err
 
 }
@@ -2897,6 +2934,31 @@ func RegisterOpenapiHandlerServer(ctx context.Context, mux *runtime.ServeMux, se
 
 	})
 
+	mux.Handle("PUT", pattern_Openapi_ExternalTreatmentEmpower_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		var stream runtime.ServerTransportStream
+		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/openapi.v1.Openapi/ExternalTreatmentEmpower", runtime.WithHTTPPathPattern("/openapi/v1/external_treatment_plan_allocation"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := local_request_Openapi_ExternalTreatmentEmpower_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_Openapi_ExternalTreatmentEmpower_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
 	mux.Handle("POST", pattern_Openapi_ExternalTreatmentExecPlanCancel_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
@@ -4114,6 +4176,28 @@ func RegisterOpenapiHandlerClient(ctx context.Context, mux *runtime.ServeMux, cl
 
 	})
 
+	mux.Handle("PUT", pattern_Openapi_ExternalTreatmentEmpower_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/openapi.v1.Openapi/ExternalTreatmentEmpower", runtime.WithHTTPPathPattern("/openapi/v1/external_treatment_plan_allocation"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := request_Openapi_ExternalTreatmentEmpower_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_Openapi_ExternalTreatmentEmpower_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
 	mux.Handle("POST", pattern_Openapi_ExternalTreatmentExecPlanCancel_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
@@ -4580,6 +4664,8 @@ var (
 
 	pattern_Openapi_ExternalTreatmentPlanCancel_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4}, []string{"openapi", "v1", "external_treatment_plan", "cancel", "code"}, ""))
 
+	pattern_Openapi_ExternalTreatmentEmpower_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"openapi", "v1", "external_treatment_plan_allocation"}, ""))
+
 	pattern_Openapi_ExternalTreatmentExecPlanCancel_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4}, []string{"openapi", "v1", "external_treatment_execution_plan", "record", "invalid"}, ""))
 
 	pattern_Openapi_ExternalTreatmentPlanListByType_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"openapi", "v1", "external_treatment_plan", "list_by_type"}, ""))
@@ -4683,6 +4769,8 @@ var (
 	forward_Openapi_ExternalTreatmentPlanCreate_0 = runtime.ForwardResponseMessage
 
 	forward_Openapi_ExternalTreatmentPlanCancel_0 = runtime.ForwardResponseMessage
+
+	forward_Openapi_ExternalTreatmentEmpower_0 = runtime.ForwardResponseMessage
 
 	forward_Openapi_ExternalTreatmentExecPlanCancel_0 = runtime.ForwardResponseMessage
 
