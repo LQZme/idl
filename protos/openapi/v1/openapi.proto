@@ -32,6 +32,7 @@ import "apollo/mechanism_config/mechanism_config.proto";
 import "apollo/mechanism_info/mechanism_info.proto";
 import "thallo/openapi/openApi.proto";
 import "thallo/plan/plan.proto";
+import "thallo/external_authorize/external_authorize.proto";
 import "thallo/plantype/plantype.proto";
 import "thallo/medicaladvice/MedicalAdviceService.proto";
 import "thallo/order/OrderService.proto";
@@ -272,6 +273,12 @@ service Openapi{
   rpc ExternalTreatmentPlanCancel(thallo.ExternalTreatmentPlanCancelReq) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/openapi/v1/external_treatment_plan/cancel/{code}"
+    };
+  };
+  //授权外治方案
+  rpc ExternalTreatmentEmpower(thallo.AuthorizeCreate) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/openapi/v1/external_treatment_plan_allocation"
     };
   };
 
