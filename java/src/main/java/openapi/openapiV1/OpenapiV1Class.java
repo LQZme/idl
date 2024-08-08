@@ -18980,7 +18980,7 @@ public final class OpenapiV1Class {
       "tobuf.Empty\"9\202\323\344\223\0023\0321/openapi/v1/externa" +
       "l_treatment_plan/cancel/{code}\022\206\001\n\030Exter" +
       "nalTreatmentEmpower\022\027.thallo.AuthorizeCr" +
-      "eate\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\032./o" +
+      "eate\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\"./o" +
       "penapi/v1/external_treatment_plan_alloca" +
       "tion:\001*\022\232\001\n\037ExternalTreatmentExecPlanCan" +
       "cel\022\026.thallo.InvalidRequest\032\026.google.pro" +

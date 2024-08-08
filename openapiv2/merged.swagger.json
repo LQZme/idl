@@ -3553,7 +3553,7 @@
 			}
 		},
 		"/openapi/v1/external_treatment_plan_allocation": {
-			"put": {
+			"post": {
 				"operationId": "Openapi_ExternalTreatmentEmpower",
 				"parameters": [
 					{
