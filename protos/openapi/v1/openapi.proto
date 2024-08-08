@@ -279,6 +279,7 @@ service Openapi{
   rpc ExternalTreatmentEmpower(thallo.AuthorizeCreate) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/openapi/v1/external_treatment_plan_allocation"
+      body: "*"
     };
   };
 
