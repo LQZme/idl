@@ -88,6 +88,21 @@ service PrescriptionService {
   rpc PrescriptionCheck(PrescriptionNoRequest) returns(PrescriptionCheckResponse) {
 
   };
+
+  // 收藏处方
+  rpc CollectPrescription(CollectPrescriptionRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/prescription/collected"
+      body: "*"
+    };
+  };
+  
+  // 获取已收藏的处方
+  rpc GetCollectedPrescription(GetCollectedPrescriptionRequest) returns(GetCollectedPrescriptionResponse) {
+    option (google.api.http) = {
+      get: "/v1/prescription/collected"
+    };
+  };
 }
 
 message DeletePrescriptionRequest {
@@ -484,4 +499,35 @@ message SwitchPrescriptionTypeRequest {
 
 message SwitchPrescriptionTypeResponse {
   repeated SwitchPrescriptionTypeDrug drugs = 5;
+}
+
+message CollectPrescriptionRequest {
+  string doctor_id = 1; // 医生（唯一标识）
+  string name = 2; // 处方名称
+  string machining_type = 3; // 加工类型, 中药服法id
+  int64 dosage_total = 4; // 总剂数
+  int64 daily_dosage = 5; // 每日剂数
+  int64 daily_frequency = 6; // 分几次服用
+  string desc = 7; // 处方说明
+  repeated DrugInfo drugs = 8; // 药材信息
+}
+
+message GetCollectedPrescriptionRequest {
+  string doctor_id = 1; // 医生（唯一标识）
+}
+
+message GetCollectedPrescriptionResponse {
+  repeated CollectedPrescriptionInfo items = 1; // 收藏处方列表
+}
+
+message CollectedPrescriptionInfo {
+  string doctor_id = 1; // 医生（唯一标识）
+  string name = 2; // 处方名称
+  string machining_type = 3; // 加工类型, 中药服法id
+  int64 dosage_total = 4; // 总剂数
+  int64 daily_dosage = 5; // 每日剂数
+  int64 daily_frequency = 6; // 分几次服用
+  string desc = 7; // 处方说明
+  repeated DrugInfo drugs = 8; // 药材信息
+  string create_time = 10; // 收藏时间
 }
