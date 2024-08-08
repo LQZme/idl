@@ -590,6 +590,11 @@
           "type": "string",
           "title": "处方说明"
         },
+        "prescription_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "处方类型"
+        },
         "drugs": {
           "type": "array",
           "items": {
@@ -641,6 +646,11 @@
             "$ref": "#/definitions/gaeaDrugInfo"
           },
           "title": "药材信息"
+        },
+        "prescription_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "处方类型"
         },
         "create_time": {
           "type": "string",

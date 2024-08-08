@@ -32242,6 +32242,11 @@
 				"name": {
 					"title": "处方名称",
 					"type": "string"
+				},
+				"prescription_type": {
+					"format": "int32",
+					"title": "处方类型",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -32290,6 +32295,11 @@
 				"name": {
 					"title": "处方名称",
 					"type": "string"
+				},
+				"prescription_type": {
+					"format": "int32",
+					"title": "处方类型",
+					"type": "integer"
 				}
 			},
 			"type": "object"
