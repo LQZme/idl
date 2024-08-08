@@ -356,6 +356,68 @@ public final class PrescriptionServiceGrpc {
     return getPrescriptionCheckMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.CollectPrescriptionRequest,
+      com.google.protobuf.Empty> getCollectPrescriptionMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CollectPrescription",
+      requestType = gaea.GaeaPrescription.CollectPrescriptionRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.GaeaPrescription.CollectPrescriptionRequest,
+      com.google.protobuf.Empty> getCollectPrescriptionMethod() {
+    io.grpc.MethodDescriptor<gaea.GaeaPrescription.CollectPrescriptionRequest, com.google.protobuf.Empty> getCollectPrescriptionMethod;
+    if ((getCollectPrescriptionMethod = PrescriptionServiceGrpc.getCollectPrescriptionMethod) == null) {
+      synchronized (PrescriptionServiceGrpc.class) {
+        if ((getCollectPrescriptionMethod = PrescriptionServiceGrpc.getCollectPrescriptionMethod) == null) {
+          PrescriptionServiceGrpc.getCollectPrescriptionMethod = getCollectPrescriptionMethod =
+              io.grpc.MethodDescriptor.<gaea.GaeaPrescription.CollectPrescriptionRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CollectPrescription"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.GaeaPrescription.CollectPrescriptionRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("CollectPrescription"))
+              .build();
+        }
+      }
+    }
+    return getCollectPrescriptionMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.GetCollectedPrescriptionRequest,
+      gaea.GaeaPrescription.GetCollectedPrescriptionResponse> getGetCollectedPrescriptionMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetCollectedPrescription",
+      requestType = gaea.GaeaPrescription.GetCollectedPrescriptionRequest.class,
+      responseType = gaea.GaeaPrescription.GetCollectedPrescriptionResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.GaeaPrescription.GetCollectedPrescriptionRequest,
+      gaea.GaeaPrescription.GetCollectedPrescriptionResponse> getGetCollectedPrescriptionMethod() {
+    io.grpc.MethodDescriptor<gaea.GaeaPrescription.GetCollectedPrescriptionRequest, gaea.GaeaPrescription.GetCollectedPrescriptionResponse> getGetCollectedPrescriptionMethod;
+    if ((getGetCollectedPrescriptionMethod = PrescriptionServiceGrpc.getGetCollectedPrescriptionMethod) == null) {
+      synchronized (PrescriptionServiceGrpc.class) {
+        if ((getGetCollectedPrescriptionMethod = PrescriptionServiceGrpc.getGetCollectedPrescriptionMethod) == null) {
+          PrescriptionServiceGrpc.getGetCollectedPrescriptionMethod = getGetCollectedPrescriptionMethod =
+              io.grpc.MethodDescriptor.<gaea.GaeaPrescription.GetCollectedPrescriptionRequest, gaea.GaeaPrescription.GetCollectedPrescriptionResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetCollectedPrescription"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.GaeaPrescription.GetCollectedPrescriptionRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.GaeaPrescription.GetCollectedPrescriptionResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("GetCollectedPrescription"))
+              .build();
+        }
+      }
+    }
+    return getGetCollectedPrescriptionMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -514,6 +576,26 @@ public final class PrescriptionServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPrescriptionCheckMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 收藏处方
+     * </pre>
+     */
+    public void collectPrescription(gaea.GaeaPrescription.CollectPrescriptionRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCollectPrescriptionMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取已收藏的处方
+     * </pre>
+     */
+    public void getCollectedPrescription(gaea.GaeaPrescription.GetCollectedPrescriptionRequest request,
+        io.grpc.stub.StreamObserver<gaea.GaeaPrescription.GetCollectedPrescriptionResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetCollectedPrescriptionMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -593,6 +675,20 @@ public final class PrescriptionServiceGrpc {
                 gaea.GaeaPrescription.PrescriptionNoRequest,
                 gaea.GaeaPrescription.PrescriptionCheckResponse>(
                   this, METHODID_PRESCRIPTION_CHECK)))
+          .addMethod(
+            getCollectPrescriptionMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.GaeaPrescription.CollectPrescriptionRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_COLLECT_PRESCRIPTION)))
+          .addMethod(
+            getGetCollectedPrescriptionMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.GaeaPrescription.GetCollectedPrescriptionRequest,
+                gaea.GaeaPrescription.GetCollectedPrescriptionResponse>(
+                  this, METHODID_GET_COLLECTED_PRESCRIPTION)))
           .build();
     }
   }
@@ -731,6 +827,28 @@ public final class PrescriptionServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getPrescriptionCheckMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 收藏处方
+     * </pre>
+     */
+    public void collectPrescription(gaea.GaeaPrescription.CollectPrescriptionRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCollectPrescriptionMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取已收藏的处方
+     * </pre>
+     */
+    public void getCollectedPrescription(gaea.GaeaPrescription.GetCollectedPrescriptionRequest request,
+        io.grpc.stub.StreamObserver<gaea.GaeaPrescription.GetCollectedPrescriptionResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetCollectedPrescriptionMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -855,6 +973,26 @@ public final class PrescriptionServiceGrpc {
     public gaea.GaeaPrescription.PrescriptionCheckResponse prescriptionCheck(gaea.GaeaPrescription.PrescriptionNoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getPrescriptionCheckMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 收藏处方
+     * </pre>
+     */
+    public com.google.protobuf.Empty collectPrescription(gaea.GaeaPrescription.CollectPrescriptionRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCollectPrescriptionMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取已收藏的处方
+     * </pre>
+     */
+    public gaea.GaeaPrescription.GetCollectedPrescriptionResponse getCollectedPrescription(gaea.GaeaPrescription.GetCollectedPrescriptionRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetCollectedPrescriptionMethod(), getCallOptions(), request);
     }
   }
 
@@ -992,6 +1130,28 @@ public final class PrescriptionServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getPrescriptionCheckMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 收藏处方
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> collectPrescription(
+        gaea.GaeaPrescription.CollectPrescriptionRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCollectPrescriptionMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 获取已收藏的处方
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.GaeaPrescription.GetCollectedPrescriptionResponse> getCollectedPrescription(
+        gaea.GaeaPrescription.GetCollectedPrescriptionRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetCollectedPrescriptionMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE_UPDATE = 0;
@@ -1005,6 +1165,8 @@ public final class PrescriptionServiceGrpc {
   private static final int METHODID_GET_PAYMENT_ORDER_PRINT_DATA = 8;
   private static final int METHODID_SWITCH_PRESCRIPTION_TYPE = 9;
   private static final int METHODID_PRESCRIPTION_CHECK = 10;
+  private static final int METHODID_COLLECT_PRESCRIPTION = 11;
+  private static final int METHODID_GET_COLLECTED_PRESCRIPTION = 12;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1066,6 +1228,14 @@ public final class PrescriptionServiceGrpc {
         case METHODID_PRESCRIPTION_CHECK:
           serviceImpl.prescriptionCheck((gaea.GaeaPrescription.PrescriptionNoRequest) request,
               (io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionCheckResponse>) responseObserver);
+          break;
+        case METHODID_COLLECT_PRESCRIPTION:
+          serviceImpl.collectPrescription((gaea.GaeaPrescription.CollectPrescriptionRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_GET_COLLECTED_PRESCRIPTION:
+          serviceImpl.getCollectedPrescription((gaea.GaeaPrescription.GetCollectedPrescriptionRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.GaeaPrescription.GetCollectedPrescriptionResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -1139,6 +1309,8 @@ public final class PrescriptionServiceGrpc {
               .addMethod(getGetPaymentOrderPrintDataMethod())
               .addMethod(getSwitchPrescriptionTypeMethod())
               .addMethod(getPrescriptionCheckMethod())
+              .addMethod(getCollectPrescriptionMethod())
+              .addMethod(getGetCollectedPrescriptionMethod())
               .build();
         }
       }

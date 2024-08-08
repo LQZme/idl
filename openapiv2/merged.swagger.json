@@ -19588,7 +19588,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/prescriptionGetCollectedPrescriptionResponse"
+							"$ref": "#/definitions/gaeaGetCollectedPrescriptionResponse"
 						}
 					},
 					"default": {
@@ -19611,7 +19611,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/prescriptionCollectPrescriptionRequest"
+							"$ref": "#/definitions/gaeaCollectPrescriptionRequest"
 						}
 					}
 				],
@@ -25430,6 +25430,98 @@
 			},
 			"type": "object"
 		},
+		"apolloprescriptionCollectPrescriptionRequest": {
+			"properties": {
+				"daily_dosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"daily_frequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"doctor_id": {
+					"title": "医生（唯一标识）",
+					"type": "string"
+				},
+				"dosage_total": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/apolloprescriptionDrugInfo",
+						"type": "object"
+					},
+					"title": "药材信息",
+					"type": "array"
+				},
+				"machining_type": {
+					"title": "加工类型, 中药服法id",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloprescriptionCollectedPrescriptionInfo": {
+			"properties": {
+				"create_time": {
+					"title": "收藏时间",
+					"type": "string"
+				},
+				"daily_dosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"daily_frequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"doctor_id": {
+					"title": "医生（唯一标识）",
+					"type": "string"
+				},
+				"dosage_total": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/apolloprescriptionDrugInfo",
+						"type": "object"
+					},
+					"title": "药材信息",
+					"type": "array"
+				},
+				"machining_type": {
+					"title": "加工类型, 中药服法id",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"apolloprescriptionDrugInfo": {
 			"properties": {
 				"center_drug_id": {
@@ -25482,6 +25574,19 @@
 				}
 			},
 			"title": "处方药材信息表（关联表）",
+			"type": "object"
+		},
+		"apolloprescriptionGetCollectedPrescriptionResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/apolloprescriptionCollectedPrescriptionInfo",
+						"type": "object"
+					},
+					"title": "收藏处方列表",
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"apolloreportListResponse": {
@@ -32097,6 +32202,98 @@
 			},
 			"type": "object"
 		},
+		"gaeaCollectPrescriptionRequest": {
+			"properties": {
+				"daily_dosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"daily_frequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"doctor_id": {
+					"title": "医生（唯一标识）",
+					"type": "string"
+				},
+				"dosage_total": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaDrugInfo",
+						"type": "object"
+					},
+					"title": "药材信息",
+					"type": "array"
+				},
+				"machining_type": {
+					"title": "加工类型, 中药服法id",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaCollectedPrescriptionInfo": {
+			"properties": {
+				"create_time": {
+					"title": "收藏时间",
+					"type": "string"
+				},
+				"daily_dosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"daily_frequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"doctor_id": {
+					"title": "医生（唯一标识）",
+					"type": "string"
+				},
+				"dosage_total": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaDrugInfo",
+						"type": "object"
+					},
+					"title": "药材信息",
+					"type": "array"
+				},
+				"machining_type": {
+					"title": "加工类型, 中药服法id",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaConfigResponse": {
 			"properties": {
 				"medicamentCode": {
@@ -32289,6 +32486,19 @@
 				"flag": {
 					"title": "状态",
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaGetCollectedPrescriptionResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaCollectedPrescriptionInfo",
+						"type": "object"
+					},
+					"title": "收藏处方列表",
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -50732,98 +50942,6 @@
 			},
 			"type": "object"
 		},
-		"prescriptionCollectPrescriptionRequest": {
-			"properties": {
-				"daily_dosage": {
-					"format": "int64",
-					"title": "每日剂数",
-					"type": "string"
-				},
-				"daily_frequency": {
-					"format": "int64",
-					"title": "分几次服用",
-					"type": "string"
-				},
-				"desc": {
-					"title": "处方说明",
-					"type": "string"
-				},
-				"doctor_id": {
-					"title": "医生（唯一标识）",
-					"type": "string"
-				},
-				"dosage_total": {
-					"format": "int64",
-					"title": "总剂数",
-					"type": "string"
-				},
-				"drugs": {
-					"items": {
-						"$ref": "#/definitions/apolloprescriptionDrugInfo",
-						"type": "object"
-					},
-					"title": "药材信息",
-					"type": "array"
-				},
-				"machining_type": {
-					"title": "加工类型, 中药服法id",
-					"type": "string"
-				},
-				"name": {
-					"title": "处方名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"prescriptionCollectedPrescriptionInfo": {
-			"properties": {
-				"create_time": {
-					"title": "收藏时间",
-					"type": "string"
-				},
-				"daily_dosage": {
-					"format": "int64",
-					"title": "每日剂数",
-					"type": "string"
-				},
-				"daily_frequency": {
-					"format": "int64",
-					"title": "分几次服用",
-					"type": "string"
-				},
-				"desc": {
-					"title": "处方说明",
-					"type": "string"
-				},
-				"doctor_id": {
-					"title": "医生（唯一标识）",
-					"type": "string"
-				},
-				"dosage_total": {
-					"format": "int64",
-					"title": "总剂数",
-					"type": "string"
-				},
-				"drugs": {
-					"items": {
-						"$ref": "#/definitions/apolloprescriptionDrugInfo",
-						"type": "object"
-					},
-					"title": "药材信息",
-					"type": "array"
-				},
-				"machining_type": {
-					"title": "加工类型, 中药服法id",
-					"type": "string"
-				},
-				"name": {
-					"title": "处方名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"prescriptionCompatibilityInfo": {
 			"properties": {
 				"attribute": {
@@ -50840,19 +50958,6 @@
 				},
 				"second_drug_name": {
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"prescriptionGetCollectedPrescriptionResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/prescriptionCollectedPrescriptionInfo",
-						"type": "object"
-					},
-					"title": "收藏处方列表",
-					"type": "array"
 				}
 			},
 			"type": "object"
