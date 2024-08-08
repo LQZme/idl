@@ -3557,53 +3557,12 @@
 				"operationId": "Openapi_ExternalTreatmentEmpower",
 				"parameters": [
 					{
-						"format": "int32",
-						"in": "query",
-						"name": "id",
-						"required": false,
-						"type": "integer"
-					},
-					{
-						"description": "机构代码",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "机构名称",
-						"in": "query",
-						"name": "mechanism_name",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "创建者",
-						"in": "query",
-						"name": "creator",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "创建时间",
-						"in": "query",
-						"name": "create_time",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "更新者",
-						"in": "query",
-						"name": "updater",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "机构地址",
-						"in": "query",
-						"name": "update_time",
-						"required": false,
-						"type": "string"
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloAuthorizeCreate"
+						}
 					}
 				],
 				"responses": {

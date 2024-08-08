@@ -1191,53 +1191,12 @@
         },
         "parameters": [
           {
-            "name": "id",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
-            "name": "mechanism_code",
-            "description": "机构代码",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "mechanism_name",
-            "description": "机构名称",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "creator",
-            "description": "创建者",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "create_time",
-            "description": "创建时间",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "updater",
-            "description": "更新者",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "update_time",
-            "description": "机构地址",
-            "in": "query",
-            "required": false,
-            "type": "string"
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloAuthorizeCreate"
+            }
           }
         ],
         "tags": [
@@ -7004,6 +6963,55 @@
             "type": "object",
             "$ref": "#/definitions/protobufAny"
           }
+        }
+      }
+    },
+    "thalloAuthorizeCreate": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构代码"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建者"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新者"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "机构地址"
+        },
+        "type_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloMechanismType"
+          },
+          "title": "方案类型列表"
+        },
+        "consumable_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloMechanismConsumable"
+          },
+          "title": "方案耗材列表"
         }
       }
     },
