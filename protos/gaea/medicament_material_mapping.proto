@@ -1,0 +1,143 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "MedicamentMaterialMapping";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service MedicamentMaterialMappingService{
+
+  // 新建
+  rpc Create(MappingAddRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/medicament/mapping/save"
+      body: "*"
+    };
+  };
+
+  // 更新
+  rpc Update(MappingUpdateRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/medicament/mapping/update"
+      body: "*"
+    };
+  };
+
+  // 删除
+  rpc Delete(MappingDeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/medicament/mapping/delete"
+    };
+  };
+
+  // 分页
+  rpc Page(MappingPageRequest) returns(MappingPageResponse) {
+    option (google.api.http) = {
+      get: "/v1/medicament/mapping/page"
+    };
+  };
+}
+
+message MappingAddRequest{
+  //药品类型
+  int32 sourceType = 1;
+  //药品code
+  optional string sourceCode = 2;
+  //药品名称
+  optional string sourceName = 3;
+  //药品含量
+  optional string sourceQuantity = 4;
+  //药品单位
+  optional string sourceUnit = 5;
+  //比例
+  optional string rate = 6;
+  //映射药品类型
+  int32 targetType = 7;
+  //映射药品code
+  optional string targetCode = 8;
+  //映射药品名称
+  optional string targetName = 9;
+  //映射药品总量
+  optional string targetQuantity = 10;
+  //映射药品单位
+  optional string targetUnit = 11;
+}
+
+message MappingUpdateRequest{
+  //药品类型
+  int32 sourceType = 1;
+  //药品code
+  optional string sourceCode = 2;
+  //药品名称
+  optional string sourceName = 3;
+  //药品含量
+  optional string sourceQuantity = 4;
+  //药品单位
+  optional string sourceUnit = 5;
+  //比例
+  optional string rate = 6;
+  //映射药品类型
+  int32 targetType = 7;
+  //映射药品code
+  optional string targetCode = 8;
+  //映射药品名称
+  optional string targetName = 9;
+  //映射药品总量
+  optional string targetQuantity = 10;
+  //映射药品单位
+  optional string targetUnit = 11;
+  //id
+  int32 id = 12;
+}
+
+message MappingDeleteRequest{
+
+  int32 id = 1;
+}
+
+message MappingPageRequest{
+  int32 page = 1;
+  int32 page_size = 2;
+  optional string name = 3;
+}
+
+message MappingPageResponse{
+  // 总数
+  int32 total = 1;
+  // 集合列表
+  repeated MappingPageResponseList items = 2;
+
+  message MappingPageResponseList{
+    //药品类型
+    int32 sourceType = 1;
+    //药品code
+    optional string sourceCode = 2;
+    //药品名称
+    optional string sourceName = 3;
+    //药品含量
+    optional string sourceQuantity = 4;
+    //药品单位
+    optional string sourceUnit = 5;
+    //比例
+    optional string rate = 6;
+    //映射药品类型
+    int32 targetType = 7;
+    //映射药品code
+    optional string targetCode = 8;
+    //映射药品名称
+    optional string targetName = 9;
+    //映射药品总量
+    optional string targetQuantity = 10;
+    //映射药品单位
+    optional string targetUnit = 11;
+    //id
+    int32 id = 12;
+    //药品类型
+    optional string sourceTypeName = 13;
+    //药品类型
+    optional string targetTypeName = 14;
+  }
+}

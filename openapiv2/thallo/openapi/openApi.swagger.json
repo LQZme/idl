@@ -348,6 +348,53 @@
         ]
       }
     },
+    "/openapi/v1/external_treatment_plan/listByType": {
+      "get": {
+        "summary": "根据外治类型检索",
+        "operationId": "OpenApiService_ExternalTreatmentPlanListByType",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloExternalTreatmentPlanListByTypeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "type",
+            "description": "类型",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "code",
+            "description": "编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "searchBody",
+            "description": "关键词检索",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "OpenApiService"
+        ]
+      }
+    },
     "/openapi/v1/external_treatment_plan/mechanism": {
       "get": {
         "summary": "获取机构支持的外治方案列表",
@@ -482,6 +529,29 @@
         }
       },
       "title": "自定义操作列表"
+    },
+    "thalloEquipment": {
+      "type": "object",
+      "properties": {
+        "plan_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "设备类型"
+        },
+        "name": {
+          "type": "string",
+          "title": "设备名称"
+        },
+        "model": {
+          "type": "string",
+          "title": "设备型号"
+        },
+        "sn": {
+          "type": "string",
+          "title": "设备序列号"
+        }
+      },
+      "title": "设备信息 v1.4.1"
     },
     "thalloExternalTreatmentOrder": {
       "type": "object",
@@ -792,6 +862,26 @@
             "$ref": "#/definitions/thalloPainInfo"
           },
           "title": "九象疼痛调理方案（新增）"
+        },
+        "equipment_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloEquipment"
+          },
+          "title": "设备列表"
+        }
+      }
+    },
+    "thalloExternalTreatmentPlanListByTypeResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloExternalTreatmentPlan"
+          }
         }
       }
     },

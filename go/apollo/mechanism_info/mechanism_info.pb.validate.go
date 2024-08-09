@@ -61,6 +61,16 @@ func (m *GetMechanismInfoParams) validate(all bool) error {
 
 	// no validation rules for Name
 
+	// no validation rules for Tel
+
+	// no validation rules for MechanismNature
+
+	// no validation rules for MechanismType
+
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
 	if len(errors) > 0 {
 		return GetMechanismInfoParamsMultiError(errors)
 	}
@@ -197,6 +207,8 @@ func (m *GetMechanismInfoResponse) validate(all bool) error {
 
 	}
 
+	// no validation rules for Total
+
 	if len(errors) > 0 {
 		return GetMechanismInfoResponseMultiError(errors)
 	}
@@ -277,6 +289,172 @@ var _ interface {
 	ErrorName() string
 } = GetMechanismInfoResponseValidationError{}
 
+// Validate checks the field values on MechanismInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MechanismInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MechanismInfo with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MechanismInfoMultiError, or
+// nil if none found.
+func (m *MechanismInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MechanismInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for MechanismName
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismType
+
+	// no validation rules for Appointment
+
+	// no validation rules for Tel
+
+	// no validation rules for Address
+
+	// no validation rules for MechanismNature
+
+	// no validation rules for Introduction
+
+	// no validation rules for Img
+
+	// no validation rules for BusinessLicense
+
+	// no validation rules for MedicalLicense
+
+	// no validation rules for TaxRegistrationCertificate
+
+	// no validation rules for FireProtectionCertificate
+
+	// no validation rules for HealthLicense
+
+	// no validation rules for CreditCode
+
+	// no validation rules for LegalPerson
+
+	// no validation rules for LegalPersonId
+
+	// no validation rules for LegalPersonTel
+
+	// no validation rules for BedNum
+
+	// no validation rules for Area
+
+	// no validation rules for Level
+
+	// no validation rules for His
+
+	// no validation rules for Manufacturer
+
+	// no validation rules for OnlineAppointment
+
+	// no validation rules for PlatformServiceAgreement
+
+	// no validation rules for PrivacyPolicy
+
+	// no validation rules for HospitalizationNotice
+
+	// no validation rules for Creator
+
+	// no validation rules for CreateTime
+
+	// no validation rules for Updater
+
+	// no validation rules for UpdateTime
+
+	// no validation rules for Superior
+
+	if len(errors) > 0 {
+		return MechanismInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// MechanismInfoMultiError is an error wrapping multiple validation errors
+// returned by MechanismInfo.ValidateAll() if the designated constraints
+// aren't met.
+type MechanismInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MechanismInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MechanismInfoMultiError) AllErrors() []error { return m }
+
+// MechanismInfoValidationError is the validation error returned by
+// MechanismInfo.Validate if the designated constraints aren't met.
+type MechanismInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MechanismInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MechanismInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MechanismInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MechanismInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MechanismInfoValidationError) ErrorName() string { return "MechanismInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MechanismInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMechanismInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MechanismInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MechanismInfoValidationError{}
+
 // Validate checks the field values on MechanismInfoItem with the rules defined
 // in the proto definition for this message. If any rules are violated, the
 // first error encountered is returned, or nil if there are no violations.
@@ -309,6 +487,40 @@ func (m *MechanismInfoItem) validate(all bool) error {
 
 	// no validation rules for Appointment
 
+	// no validation rules for Tel
+
+	// no validation rules for Address
+
+	// no validation rules for MechanismNature
+
+	// no validation rules for Introduction
+
+	// no validation rules for CreditCode
+
+	// no validation rules for LegalPerson
+
+	// no validation rules for LegalPersonId
+
+	// no validation rules for LegalPersonTel
+
+	// no validation rules for BedNum
+
+	// no validation rules for Area
+
+	// no validation rules for Level
+
+	// no validation rules for His
+
+	// no validation rules for Manufacturer
+
+	// no validation rules for OnlineAppointment
+
+	// no validation rules for PlatformServiceAgreement
+
+	// no validation rules for PrivacyPolicy
+
+	// no validation rules for HospitalizationNotice
+
 	// no validation rules for Creator
 
 	// no validation rules for CreateTime
@@ -316,6 +528,8 @@ func (m *MechanismInfoItem) validate(all bool) error {
 	// no validation rules for Updater
 
 	// no validation rules for UpdateTime
+
+	// no validation rules for Superior
 
 	if len(errors) > 0 {
 		return MechanismInfoItemMultiError(errors)
@@ -396,3 +610,253 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MechanismInfoItemValidationError{}
+
+// Validate checks the field values on QueryMechanismInfoParams with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *QueryMechanismInfoParams) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on QueryMechanismInfoParams with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// QueryMechanismInfoParamsMultiError, or nil if none found.
+func (m *QueryMechanismInfoParams) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *QueryMechanismInfoParams) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return QueryMechanismInfoParamsMultiError(errors)
+	}
+
+	return nil
+}
+
+// QueryMechanismInfoParamsMultiError is an error wrapping multiple validation
+// errors returned by QueryMechanismInfoParams.ValidateAll() if the designated
+// constraints aren't met.
+type QueryMechanismInfoParamsMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m QueryMechanismInfoParamsMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m QueryMechanismInfoParamsMultiError) AllErrors() []error { return m }
+
+// QueryMechanismInfoParamsValidationError is the validation error returned by
+// QueryMechanismInfoParams.Validate if the designated constraints aren't met.
+type QueryMechanismInfoParamsValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e QueryMechanismInfoParamsValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e QueryMechanismInfoParamsValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e QueryMechanismInfoParamsValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e QueryMechanismInfoParamsValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e QueryMechanismInfoParamsValidationError) ErrorName() string {
+	return "QueryMechanismInfoParamsValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e QueryMechanismInfoParamsValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sQueryMechanismInfoParams.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = QueryMechanismInfoParamsValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = QueryMechanismInfoParamsValidationError{}
+
+// Validate checks the field values on SaveMechanismInfoParams with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SaveMechanismInfoParams) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SaveMechanismInfoParams with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SaveMechanismInfoParamsMultiError, or nil if none found.
+func (m *SaveMechanismInfoParams) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SaveMechanismInfoParams) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismName
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismType
+
+	// no validation rules for Appointment
+
+	// no validation rules for Tel
+
+	// no validation rules for Address
+
+	// no validation rules for MechanismNature
+
+	// no validation rules for Introduction
+
+	// no validation rules for CreditCode
+
+	// no validation rules for LegalPerson
+
+	// no validation rules for LegalPersonId
+
+	// no validation rules for LegalPersonTel
+
+	// no validation rules for BedNum
+
+	// no validation rules for Area
+
+	// no validation rules for Level
+
+	// no validation rules for His
+
+	// no validation rules for Manufacturer
+
+	// no validation rules for OnlineAppointment
+
+	// no validation rules for PlatformServiceAgreement
+
+	// no validation rules for PrivacyPolicy
+
+	// no validation rules for HospitalizationNotice
+
+	// no validation rules for Superior
+
+	if len(errors) > 0 {
+		return SaveMechanismInfoParamsMultiError(errors)
+	}
+
+	return nil
+}
+
+// SaveMechanismInfoParamsMultiError is an error wrapping multiple validation
+// errors returned by SaveMechanismInfoParams.ValidateAll() if the designated
+// constraints aren't met.
+type SaveMechanismInfoParamsMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SaveMechanismInfoParamsMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SaveMechanismInfoParamsMultiError) AllErrors() []error { return m }
+
+// SaveMechanismInfoParamsValidationError is the validation error returned by
+// SaveMechanismInfoParams.Validate if the designated constraints aren't met.
+type SaveMechanismInfoParamsValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SaveMechanismInfoParamsValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SaveMechanismInfoParamsValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SaveMechanismInfoParamsValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SaveMechanismInfoParamsValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SaveMechanismInfoParamsValidationError) ErrorName() string {
+	return "SaveMechanismInfoParamsValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SaveMechanismInfoParamsValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSaveMechanismInfoParams.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SaveMechanismInfoParamsValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SaveMechanismInfoParamsValidationError{}

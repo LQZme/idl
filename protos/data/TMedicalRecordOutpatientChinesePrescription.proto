@@ -133,6 +133,8 @@ message TMedicalRecordOutpatientChinesePrescription {
   string tmcDecoctionMethodName = 46;
   //药品加工名称
   string tmcUseMethodName = 47;
+  //是否代煎
+  int32 isAgent = 48;
 }
 
 
@@ -240,6 +242,8 @@ message CreateTMedicalRecordOutpatientChinesePrescriptionRequest {
   string tmcDecoctionMethodName = 44;
   //药品加工名称
   string tmcUseMethodName = 45;
+  //是否代煎
+  int32 isAgent = 46;
 
 }
 
@@ -345,6 +349,8 @@ message UpdateTMedicalRecordOutpatientChinesePrescriptionRequest {
   string tmcDecoctionMethodName = 44;
   //药品加工名称
   string tmcUseMethodName = 45;
+  //是否代煎
+  int32 isAgent = 46;
 }
 
 message UpdateTMedicalRecordOutpatientChinesePrescriptionResponse {

@@ -3997,6 +3997,26 @@ public final class MeridianAlgorithmClass {
      */
     com.google.protobuf.ByteString
         getValueBytes();
+
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 3;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 3;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
   }
   /**
    * Protobuf type {@code meridian_algorithm.SensorData}
@@ -4013,6 +4033,7 @@ public final class MeridianAlgorithmClass {
     private SensorData() {
       source_ = "";
       value_ = "";
+      code_ = "";
     }
 
     @java.lang.Override
@@ -4129,6 +4150,53 @@ public final class MeridianAlgorithmClass {
       }
     }
 
+    public static final int CODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 3;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 3;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4149,6 +4217,9 @@ public final class MeridianAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, value_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, code_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -4163,6 +4234,9 @@ public final class MeridianAlgorithmClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, value_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, code_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4183,6 +4257,8 @@ public final class MeridianAlgorithmClass {
           .equals(other.getSource())) return false;
       if (!getValue()
           .equals(other.getValue())) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4198,6 +4274,8 @@ public final class MeridianAlgorithmClass {
       hash = (53 * hash) + getSource().hashCode();
       hash = (37 * hash) + VALUE_FIELD_NUMBER;
       hash = (53 * hash) + getValue().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4331,6 +4409,7 @@ public final class MeridianAlgorithmClass {
         bitField0_ = 0;
         source_ = "";
         value_ = "";
+        code_ = "";
         return this;
       }
 
@@ -4369,6 +4448,9 @@ public final class MeridianAlgorithmClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.value_ = value_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.code_ = code_;
         }
       }
 
@@ -4426,6 +4508,11 @@ public final class MeridianAlgorithmClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -4462,6 +4549,11 @@ public final class MeridianAlgorithmClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 26: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4659,6 +4751,98 @@ public final class MeridianAlgorithmClass {
         checkByteStringIsUtf8(value);
         value_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object code_ = "";
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 3;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 3;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 3;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 3;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -7979,19 +8163,19 @@ public final class MeridianAlgorithmClass {
       "\001(\t\"\206\001\n\nSensorgram\022\021\n\tmid_value\030\001 \001(\t\0221\n" +
       "\tleft_hand\030\002 \003(\0132\036.meridian_algorithm.Se" +
       "nsorData\0222\n\nright_hand\030\003 \003(\0132\036.meridian_" +
-      "algorithm.SensorData\"+\n\nSensorData\022\016\n\006so" +
-      "urce\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\"{\n\010Balanced\022\024\n" +
-      "\014project_name\030\001 \001(\t\022\024\n\014result_value\030\002 \001(" +
-      "\t\022\026\n\016referencerange\030\003 \001(\t\022\022\n\nresult_way\030" +
-      "\004 \001(\t\022\027\n\017result_analysis\030\005 \001(\t\"H\n\010Analys" +
-      "is\022\020\n\010describe\030\001 \001(\t\022\030\n\020disease_location" +
-      "\030\002 \001(\t\022\020\n\010meridian\030\003 \003(\t\"u\n\nMainIssues\022\025" +
-      "\n\rmeridian_name\030\001 \001(\t\022\016\n\006nature\030\002 \001(\t\022\035\n" +
-      "\025unbalanced_particular\030\003 \001(\t\022\020\n\010etiology" +
-      "\030\004 \001(\t\022\017\n\007symptom\030\005 \001(\tBg\n\022meridian_algo" +
-      "rithmB\026MeridianAlgorithmClassZ9gitlab.yz" +
-      "ygs.com/physician/idl/go/algo/meridian_a" +
-      "lgorithmb\006proto3"
+      "algorithm.SensorData\"9\n\nSensorData\022\016\n\006so" +
+      "urce\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\022\014\n\004code\030\003 \001(\t\"" +
+      "{\n\010Balanced\022\024\n\014project_name\030\001 \001(\t\022\024\n\014res" +
+      "ult_value\030\002 \001(\t\022\026\n\016referencerange\030\003 \001(\t\022" +
+      "\022\n\nresult_way\030\004 \001(\t\022\027\n\017result_analysis\030\005" +
+      " \001(\t\"H\n\010Analysis\022\020\n\010describe\030\001 \001(\t\022\030\n\020di" +
+      "sease_location\030\002 \001(\t\022\020\n\010meridian\030\003 \003(\t\"u" +
+      "\n\nMainIssues\022\025\n\rmeridian_name\030\001 \001(\t\022\016\n\006n" +
+      "ature\030\002 \001(\t\022\035\n\025unbalanced_particular\030\003 \001" +
+      "(\t\022\020\n\010etiology\030\004 \001(\t\022\017\n\007symptom\030\005 \001(\tBg\n" +
+      "\022meridian_algorithmB\026MeridianAlgorithmCl" +
+      "assZ9gitlab.yzygs.com/physician/idl/go/a" +
+      "lgo/meridian_algorithmb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8014,7 +8198,7 @@ public final class MeridianAlgorithmClass {
     internal_static_meridian_algorithm_SensorData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_meridian_algorithm_SensorData_descriptor,
-        new java.lang.String[] { "Source", "Value", });
+        new java.lang.String[] { "Source", "Value", "Code", });
     internal_static_meridian_algorithm_Balanced_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_meridian_algorithm_Balanced_fieldAccessorTable = new

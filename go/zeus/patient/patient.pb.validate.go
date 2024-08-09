@@ -1836,6 +1836,8 @@ func (m *ChinesePrescription) validate(all bool) error {
 
 	// no validation rules for TmcUseMethodName
 
+	// no validation rules for IsAgent
+
 	if len(errors) > 0 {
 		return ChinesePrescriptionMultiError(errors)
 	}

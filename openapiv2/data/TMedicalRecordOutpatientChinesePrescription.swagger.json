@@ -346,6 +346,11 @@
         "tmcUseMethodName": {
           "type": "string",
           "title": "药品加工名称"
+        },
+        "isAgent": {
+          "type": "integer",
+          "format": "int32",
+          "title": "是否代煎"
         }
       }
     },
@@ -606,6 +611,11 @@
         "tmcUseMethodName": {
           "type": "string",
           "title": "药品加工名称"
+        },
+        "isAgent": {
+          "type": "integer",
+          "format": "int32",
+          "title": "是否代煎"
         }
       }
     },
@@ -807,6 +817,11 @@
         "tmcUseMethodName": {
           "type": "string",
           "title": "药品加工名称"
+        },
+        "isAgent": {
+          "type": "integer",
+          "format": "int32",
+          "title": "是否代煎"
         }
       }
     },

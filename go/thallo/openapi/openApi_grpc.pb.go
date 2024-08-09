@@ -29,6 +29,8 @@ const _ = grpc.SupportPackageIsVersion7
 type OpenApiServiceClient interface {
 	// 获取全部外治类型
 	ExternalTreatmentPlanTypeGet(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*plantype.ExternalTreatmentPlanTypeResp, error)
+	// 根据外治类型检索
+	ExternalTreatmentPlanListByType(ctx context.Context, in *ExternalTreatmentPlanListByTypeRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlanListByTypeResponse, error)
 	// 获取机构支持的外治方案列表
 	ExternalTreatmentPlanMechanism(ctx context.Context, in *medicaladvice.SearchPlanRequest, opts ...grpc.CallOption) (*medicaladvice.SearchPlanResponse, error)
 	// 搜索外治方案
@@ -56,6 +58,15 @@ func NewOpenApiServiceClient(cc grpc.ClientConnInterface) OpenApiServiceClient {
 func (c *openApiServiceClient) ExternalTreatmentPlanTypeGet(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*plantype.ExternalTreatmentPlanTypeResp, error) {
 	out := new(plantype.ExternalTreatmentPlanTypeResp)
 	err := c.cc.Invoke(ctx, "/thallo.OpenApiService/ExternalTreatmentPlanTypeGet", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openApiServiceClient) ExternalTreatmentPlanListByType(ctx context.Context, in *ExternalTreatmentPlanListByTypeRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlanListByTypeResponse, error) {
+	out := new(ExternalTreatmentPlanListByTypeResponse)
+	err := c.cc.Invoke(ctx, "/thallo.OpenApiService/ExternalTreatmentPlanListByType", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -131,6 +142,8 @@ func (c *openApiServiceClient) ExternalTreatmentExecPlanCancel(ctx context.Conte
 type OpenApiServiceServer interface {
 	// 获取全部外治类型
 	ExternalTreatmentPlanTypeGet(context.Context, *emptypb.Empty) (*plantype.ExternalTreatmentPlanTypeResp, error)
+	// 根据外治类型检索
+	ExternalTreatmentPlanListByType(context.Context, *ExternalTreatmentPlanListByTypeRequest) (*ExternalTreatmentPlanListByTypeResponse, error)
 	// 获取机构支持的外治方案列表
 	ExternalTreatmentPlanMechanism(context.Context, *medicaladvice.SearchPlanRequest) (*medicaladvice.SearchPlanResponse, error)
 	// 搜索外治方案
@@ -154,6 +167,9 @@ type UnimplementedOpenApiServiceServer struct {
 
 func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanTypeGet(context.Context, *emptypb.Empty) (*plantype.ExternalTreatmentPlanTypeResp, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanTypeGet not implemented")
+}
+func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanListByType(context.Context, *ExternalTreatmentPlanListByTypeRequest) (*ExternalTreatmentPlanListByTypeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanListByType not implemented")
 }
 func (UnimplementedOpenApiServiceServer) ExternalTreatmentPlanMechanism(context.Context, *medicaladvice.SearchPlanRequest) (*medicaladvice.SearchPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanMechanism not implemented")
@@ -203,6 +219,24 @@ func _OpenApiService_ExternalTreatmentPlanTypeGet_Handler(srv interface{}, ctx c
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OpenApiServiceServer).ExternalTreatmentPlanTypeGet(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _OpenApiService_ExternalTreatmentPlanListByType_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ExternalTreatmentPlanListByTypeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenApiServiceServer).ExternalTreatmentPlanListByType(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.OpenApiService/ExternalTreatmentPlanListByType",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenApiServiceServer).ExternalTreatmentPlanListByType(ctx, req.(*ExternalTreatmentPlanListByTypeRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -343,6 +377,10 @@ var OpenApiService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ExternalTreatmentPlanTypeGet",
 			Handler:    _OpenApiService_ExternalTreatmentPlanTypeGet_Handler,
+		},
+		{
+			MethodName: "ExternalTreatmentPlanListByType",
+			Handler:    _OpenApiService_ExternalTreatmentPlanListByType_Handler,
 		},
 		{
 			MethodName: "ExternalTreatmentPlanMechanism",

@@ -1,0 +1,64 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "GaeaThirdService";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+
+service ThirdService{
+
+  //对接三方完成药品入库
+  rpc createOrUpdate(MedicamentStoreFromOutsideRequest) returns(google.protobuf.Empty) {};
+}
+
+message MedicamentStoreFromOutsideRequest{
+  //入库类型
+  optional string type = 1;
+  //入库药房code
+  optional string departmentCode = 2;
+  //入库药房name
+  optional string departmentName = 3;
+  //入库单号
+  optional string storeBatchNo = 4;
+  //入库人
+  optional string creator = 5;
+  //制单人
+  optional string preparer = 6;
+  // 集合列表
+  repeated MedicamentDetailRequest detailList = 7;
+  // 医疗机构组织机构代码
+  string medicalOrganizationCode = 8;
+  // 医疗机构组织机构名称
+  optional string medicalOrganizationName = 9;
+}
+
+message MedicamentDetailRequest{
+  //药品code
+  string medicamentCode = 1;
+  //药品name
+  string medicamentName = 2;
+  //批次号
+  string batchNo = 3;
+  //生产厂家
+  string producer = 4;
+  //单位
+  string unit = 5;
+  //产地
+  string originPlace = 6;
+  //数量
+  string totalQuantity = 7;
+  //单位进价
+  string unitBuyingPrice = 8;
+  //进价总额
+  string totalBuyingPrice = 9;
+  //单位售价
+  string unitSalePrice = 10;
+  //生产日期
+  string productionDate = 11;
+  //有效期至
+  string expirationDate = 12;
+}

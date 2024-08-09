@@ -223,6 +223,43 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "tel",
+            "description": "联系电话",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_nature",
+            "description": "机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "mechanism_type",
+            "description": "机构类型 1: 医疗",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
           }
         ],
         "tags": [
@@ -912,6 +949,10 @@
             "type": "object",
             "$ref": "#/definitions/mechanism_infoMechanismInfoItem"
           }
+        },
+        "total": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },
@@ -940,6 +981,121 @@
           "format": "int64",
           "title": "机构类型 1: 能预约； -1 不能预约"
         },
+        "tel": {
+          "type": "string",
+          "title": "联系电话"
+        },
+        "address": {
+          "type": "string",
+          "title": "机构地址"
+        },
+        "mechanism_nature": {
+          "type": "string",
+          "format": "int64",
+          "title": "机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它"
+        },
+        "introduction": {
+          "type": "string",
+          "title": "机构介绍"
+        },
+        "img": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "机构图片"
+        },
+        "business_license": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "营业执照"
+        },
+        "medical_license": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "医疗许可证"
+        },
+        "tax_registration_certificate": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "税务登记证"
+        },
+        "fire_protection_certificate": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "消防许可证"
+        },
+        "health_license": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "卫生许可证"
+        },
+        "credit_code": {
+          "type": "string",
+          "title": "统一社会信用码"
+        },
+        "legal_person": {
+          "type": "string",
+          "title": "法人代表"
+        },
+        "legal_person_id": {
+          "type": "string",
+          "title": "法人代表身份证号"
+        },
+        "legal_person_tel": {
+          "type": "string",
+          "title": "法人代表联系电话"
+        },
+        "bed_num": {
+          "type": "string",
+          "format": "int64",
+          "title": "床位数"
+        },
+        "area": {
+          "type": "string",
+          "title": "占地面积"
+        },
+        "level": {
+          "type": "string",
+          "format": "int64",
+          "title": "机构等级"
+        },
+        "his": {
+          "type": "string",
+          "format": "int64",
+          "title": "是否对接his"
+        },
+        "manufacturer": {
+          "type": "string",
+          "title": "厂商名称"
+        },
+        "online_appointment": {
+          "type": "string",
+          "format": "int64",
+          "title": "线上预约"
+        },
+        "platform_service_agreement": {
+          "type": "string",
+          "title": "平台服务协议"
+        },
+        "privacy_policy": {
+          "type": "string",
+          "title": "隐私政策"
+        },
+        "hospitalization_notice": {
+          "type": "string",
+          "title": "入院须知"
+        },
         "creator": {
           "type": "string"
         },
@@ -951,6 +1107,10 @@
         },
         "update_time": {
           "type": "string"
+        },
+        "superior": {
+          "type": "string",
+          "title": "上级机构"
         }
       }
     },

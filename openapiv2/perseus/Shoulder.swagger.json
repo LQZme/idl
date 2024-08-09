@@ -678,6 +678,29 @@
       },
       "title": "自定义操作列表"
     },
+    "thalloEquipment": {
+      "type": "object",
+      "properties": {
+        "plan_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "设备类型"
+        },
+        "name": {
+          "type": "string",
+          "title": "设备名称"
+        },
+        "model": {
+          "type": "string",
+          "title": "设备型号"
+        },
+        "sn": {
+          "type": "string",
+          "title": "设备序列号"
+        }
+      },
+      "title": "设备信息 v1.4.1"
+    },
     "thalloExternalTreatmentPlan": {
       "type": "object",
       "properties": {
@@ -926,6 +949,14 @@
             "$ref": "#/definitions/thalloPainInfo"
           },
           "title": "九象疼痛调理方案（新增）"
+        },
+        "equipment_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloEquipment"
+          },
+          "title": "设备列表"
         }
       }
     },

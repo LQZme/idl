@@ -10,29 +10,66 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "data/TMedicalRecordUserInfo.proto";
 import "data/TMedicalRecordOutpatient.proto";
+import "data/TPatientImage.proto";
 import "data/TInfraredCheck.proto";
 import "data/TAlgoRecord.proto";
 import "data/TInfraredMedicalReport.proto";
 import "data/TMedicalRecordInspect.proto";
+import "data/Charge.proto";
+import "data/TMedicalRecordOutpatientChinesePrescription.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
 import "apollo/medical_record/medical_record.proto";
+import "apollo/syndrome/syndrome.proto";
+import "apollo/medicine_diagnosis/medicine_diagnosis.proto";
 import "apollo/external_treatment_execution_plan/external_treatment_execution_plan.proto";
 import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
 import "zeus/medical_record/medical_record.proto";
 import "apollo/report/report.proto";
 import "device/check.proto";
+import "device/deviceModel.proto";
+import "device/device.proto";
 import "apollo/mechanism_config/mechanism_config.proto";
+import "apollo/mechanism_info/mechanism_info.proto";
 import "thallo/openapi/openApi.proto";
 import "thallo/plan/plan.proto";
+import "thallo/external_authorize/external_authorize.proto";
 import "thallo/plantype/plantype.proto";
 import "thallo/medicaladvice/MedicalAdviceService.proto";
 import "thallo/order/OrderService.proto";
+import "gaea/medicament_store.proto";
+import "gaea/third.proto";
+
 
 service Openapi{
   //认证
   rpc Auth(AuthRequest) returns (AuthResponse){
     option (google.api.http) = {
       post: "/openapi/v1/auth"
+      body: "*"
+    };
+  };
+
+  //获取认证code
+  rpc GetAuthCode(GenAuthorizationCodeRequest) returns (GenAuthorizationCodeResponse){
+    option (google.api.http) = {
+      post: "/openapi/v1/oidc/code"
+      body: "*"
+    };
+  };
+
+
+  //创建机构
+  rpc CreateOrganization(CreateOrganizationReq) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/openapi/v1/organization"
+      body: "*"
+    };
+  };
+
+  //修改机构名称
+  rpc UpdateOrganizationName(UpdateOrganizationNameReq) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/openapi/v1/organization"
       body: "*"
     };
   };
@@ -101,6 +138,14 @@ service Openapi{
     };
   };
 
+  // 更新病历（素问）
+  rpc UpdateMedicalRecord(apollo.medical_record.MedicalRecord) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/openapi/v1/medical_record"
+      body:"*"
+    };
+  }
+
   //检查
   //根据机构号获取支持的检查类型
   rpc CheckTypeFromMechanism(apollo.mechanism_config.MechanismConfigListRequest) returns (apollo.mechanism_config.MechanismConfigListResponse) {
@@ -145,6 +190,13 @@ service Openapi{
     };
   };
 
+  // 通过设备类型查询设备型号信息
+  rpc QueryEnableDeviceModelByType(device.QueryDeviceModelByTypeRequest) returns (device.QueryDeviceModelByTypeResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/device/enable_list"
+    };
+  }
+
   //根据检查号获取检查生成的报告列表
   rpc GetList(data.medical.GetListRequest) returns (data.medical.GetListResponse) {
     option (google.api.http) = {
@@ -155,6 +207,12 @@ service Openapi{
   rpc InfraredImage(data.medical.GetTInfraredCheckRequest) returns (data.medical.ListInfraredCheckResponse) {
     option (google.api.http) = {
       get: "/openapi/v1/infrared/check/{checkId}"
+    };
+  }
+  //根据检查号获取舌面脉原始图像数据
+  rpc TPatientImage(data.medical.GetTPatientImageRequest) returns (data.medical.TPatientImage) {
+    option (google.api.http) = {
+      get: "/openapi/v1/patient/image/{checkId}"
     };
   }
 
@@ -217,13 +275,13 @@ service Openapi{
       put: "/openapi/v1/external_treatment_plan/cancel/{code}"
     };
   };
-//  // 创建外治订单
-//  rpc ExternalTreatmentExecPlanCreate(apollo.external_treatment_execution_plan.CreateRequest) returns(apollo.external_treatment_execution_plan.ExternalTreatmentOrder) {
-//    option (google.api.http) = {
-//      post: "/openapi/v1/external_treatment_execution_plan"
-//      body: "*"
-//    };
-//  };
+  //授权外治方案
+  rpc ExternalTreatmentEmpower(thallo.AuthorizeCreate) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/openapi/v1/external_treatment_plan_allocation"
+      body: "*"
+    };
+  };
 
   // 作废外治外治执行记录
   rpc ExternalTreatmentExecPlanCancel(thallo.InvalidRequest) returns(google.protobuf.Empty) {
@@ -232,6 +290,12 @@ service Openapi{
       body: "*"
     };
   };
+  //根据外治类型检索
+  rpc ExternalTreatmentPlanListByType(thallo.ExternalTreatmentPlanListByTypeRequest) returns(thallo.ExternalTreatmentPlanListByTypeResponse){
+    option (google.api.http) = {
+      get: "/openapi/v1/external_treatment_plan/list_by_type"
+    };
+  }
   // 根据报告id获取报告结构化数据 //todo 包装报告平台的接口，返回string
   rpc MedicalReportDetail(data.medical.GetDetailRequest) returns (MedicalReportDetailResp) {
     option (google.api.http) = {
@@ -244,7 +308,116 @@ service Openapi{
       get: "/openapi/v1/report/pdf/{report_id}"
     };
   };
+
+  // 添加设备并绑定机构
+  rpc AddDeviceAndBindMechanism(AddDeviceAndBindMechanismRequest) returns (AddDeviceAndBindMechanismResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/device/create_bind"
+      body: "*"
+    };
+  };
+  // 解除绑定
+  rpc UnbindDevice(device.UnBindRequest) returns (device.UnBindResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/device/unbind"
+      body: "*"
+    };
+  };
+  // 更新设备信息
+  rpc UpdateDevice(device.UpdateDeviceRequest) returns (device.UpdateDeviceResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/device/update"
+      body: "*"
+    };
+  };
+
+  // 获取机构信息
+  rpc GetMechanismInfo(apollo.mechanism_info.QueryMechanismInfoParams) returns (apollo.mechanism_info.MechanismInfoItem) {
+    option (google.api.http) = {
+      get: "/openapi/v1/mechanism/info"
+    };
+  };
+
+  // 第三方药品入库
+  rpc CreateOrUpdate(gaea.MedicamentStoreFromOutsideRequest) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/openapi/v1/drug/update"
+      body: "*"
+    };
+  };
+
+  // 创建饮片、颗粒等处方信息
+  rpc CreatePrescription(CreatePrescriptionRequest) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/openapi/v1/prescription"
+      body: "*"
+    };
+  }
+
+  // 保存外治方案
+  rpc MedicalAdviceUpdate(thallo.ExternalTreatmentMedicalAdviceDetail) returns (thallo.CreateUpdateResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/medicalAdvice/update"
+      body: "*"
+    };
+  };
+
+
+  // 证候字典搜索
+  rpc SyndromeSearch(apollo.syndrome.SearchRequest) returns(apollo.syndrome.ListResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/syndrome/search"
+    };
+  };
+
+  // 诊断字典搜索
+  rpc MedicineDiagnosisSearch(apollo.medicine_diagnosis.SearchRequest) returns(apollo.medicine_diagnosis.ListResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/medicine_diagnosis/search"
+    };
+  };
+
+  // 创建收费单
+  rpc ChargeCreateTCharge(data.medical.TCharge) returns(data.medical.ChargeResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/charge"
+      body: "*"
+    };
+  };
+
+  // 同步外治缴费
+  rpc SyncExternalTreatmentCharge(ExternalTreatmentChargeParam) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/openapi/v1/externalTreatment/charge"
+      body: "*"
+    };
+  };
+
+  //通过三方id批量查询缴费单
+  rpc GetTChargeByThirdIds(data.medical.ThirdRequest) returns (data.medical.ListChargeRequest) {
+    option (google.api.http) = {
+      post: "/openapi/v1/charge/third"
+      body: "*"
+    };
+  };
+
+  //取消/退费
+  rpc RefundsTCharge(data.medical.RefundsRequest) returns (data.medical.ChargeResponse){
+    option (google.api.http) = {
+      get: "/openapi/v1/charge/refunds"
+    };
+  }
+
+  // 批量缴费
+  rpc PaymentTCharge(data.medical.ListChargeRequest) returns (data.medical.ChargeResponse) {
+    option (google.api.http) = {
+      put: "/openapi/v1/charge/payment"
+      body: "*"
+    };
+  };
 }
+
+
 //认证请求
 message AuthRequest{
   string ak = 1;//ID服务颁发的ak
@@ -254,6 +427,17 @@ message AuthRequest{
 message AuthResponse{
   string token = 1;//认证token，加入http请求的Authorization中，Authorization: Bearer ${token}
   float expired_time = 2;//token有效时长
+}
+
+message CreateOrganizationReq {
+  string code = 1; // 待创建组织的code
+  string name = 2; // 待创建组织的名称
+  string parent_code = 3; // 需要创建的组织的上级code
+}
+
+message UpdateOrganizationNameReq {
+  string code = 1; // 待创建组织的code
+  string name = 2; // 待创建组织的名称
 }
 
 message InfraredDetectionReportListResp {
@@ -280,4 +464,76 @@ message GetTAlgoRecordDataResp {
 
 message MedicalReportDetailResp {
   string report_detail_data = 1; //报告数据
+}
+
+message AddDeviceAndBindMechanismRequest{
+  string sn = 1;  // 设备编码
+  string deviceName = 2;  // 设备名称
+  optional string model = 3;  // 型号
+  optional int32 type = 4;  // 设备类型 1:检查
+  optional string productionNo = 5;  // 生产编号
+  optional string softwareVersion = 6;  // 软件版本
+  optional string hardwareVersion = 7;  // 硬件版本
+  optional string modelCode = 8;  // 设备型号
+  string mechanismCode = 13;  // 机构编码
+  string mechanismName = 14;  // 机构名称
+}
+
+message AddDeviceAndBindMechanismResponse{
+  bool flag = 1;
+}
+
+message CreatePrescriptionRequest {
+  //医疗机构组织机构代码WS218-2002
+  string medicalOrganizationCode = 1;
+  //门急诊号
+  string outpatientNumber = 2;
+  //患者id
+  string patientId = 3;
+  //西医诊断编码ICD-10
+  string westernDiseaseCoding = 4;
+  //中医病名代码GB/T15657
+  string tmcDiseaseCode = 5;
+  //中医症候代码GB/T15657
+  string tmcSymptomsCode = 6;
+  //治则治法GB/T16751.3
+  string method = 7;
+  // 门诊流水号
+  string outpatientNo = 8;
+  repeated data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest items = 9;
+}
+
+message GenAuthorizationCodeRequest {
+  string account = 1;
+}
+
+message GenAuthorizationCodeResponse {
+  string code = 1;
+  string redirect_uri = 2;
+}
+
+message ExternalTreatmentChargeParam {
+  string outpatientNo = 1; //门诊流水号
+  string medicalOrganizationCode = 2; //医疗机构组织机构代码
+  string medicalOrganizationName = 3; //医疗机构组织机构名称
+  string outpatientNumber = 4; //门急诊号
+  string patientId = 5; //患者id
+  repeated ExternalTreatmentChargeList list = 6; //外治医嘱列表
+}
+
+message ExternalTreatmentChargeList {
+  string electronicNumber = 1; //唯一标识
+  string medicalDepartmentName = 2; //科室名称
+  string medicalDepartmentId = 3; //科室id
+  string remark = 4;//备注
+  int32 paymentStatus = 6;//缴费状态(1 未收费、2 已收费、3 已退费、4 已取消）
+  float retailAmount = 7;//应收金额
+  float receivableAmount = 8;//实收金额
+  float discountAmount = 9;//折让金额
+  string paymentDate = 10;//缴费日期
+  string doctorCode = 11;//开单医生 code
+  string doctorName = 12;//开单医生 name
+  string cashierCode = 13;//收费者 code
+  string cashierName = 14;//收费者 name
+  int32 paymentSource = 15;//支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
 }

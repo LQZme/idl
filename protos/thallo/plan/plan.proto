@@ -50,7 +50,7 @@ service PlanService {
   };
 
   // 启用、停用
-  rpc ChangeStatus(ChangePlanStatusRequest) returns(google.protobuf.Empty){
+  rpc ChangeStatus(ChangePlanStatusRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/v1/external_treatment_plan/{code}"
       body: "*"
@@ -58,7 +58,7 @@ service PlanService {
   };
 
   // 批量启用、停用
-  rpc BatchChangeStatus(BatchChangePlanStatusRequest) returns(google.protobuf.Empty){
+  rpc BatchChangeStatus(BatchChangePlanStatusRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/v1/external_treatment_plan/batch/update"
       body: "*"
@@ -88,7 +88,16 @@ service PlanService {
   };
 
   // 获取启用的方案详情
-  rpc GetEnablePlanList(GetEnablePlanListRequest) returns (GetEnablePlanListResponse){};
+  rpc GetEnablePlanList(GetEnablePlanListRequest) returns (GetEnablePlanListResponse) {};
+
+  // 获取启用的方案详情(查询其他信息拼装)
+  rpc GetEnablePlanListWithGrpcInfo(GetEnablePlanListWithGrpcInfoRequest) returns (GetEnablePlanListResponse) {};
+
+  // 根据 disease_code 和 syndrome_code 获取外治方案
+  rpc GetPlansToAssistedConsultation(GetPlansToAssistedConsultationRequest) returns (GetPlansToAssistedConsultationResponse) {};
+
+  // 根据 disease_name 和 syndrome_name 获取外治方案
+  rpc GetPlansToQiBoConsultation(GetPlansToQiBoConsultationRequest) returns (GetPlansToAssistedConsultationResponse) {};
 }
 
 message GetAcupointListRequest{
@@ -122,6 +131,14 @@ message GetEnablePlanListRequest {
   //编码
   repeated string planCodeList = 1;
 }
+
+message GetEnablePlanListWithGrpcInfoRequest {
+  // 机构code
+  string mechanism_code = 1;
+  //编码
+  repeated string planCodeList = 2;
+}
+
 
 message GetEnablePlanListResponse {
   // 方案列表
@@ -239,7 +256,9 @@ message ExternalTreatmentPlan {
   repeated FiveSStep regulate_steps = 34; // 九象5S特色调理操作列表
   repeated CustomStep custom_steps = 36; // 自定义操作列表
   repeated PainInfo pain_list = 51; // 九象疼痛调理方案（新增）
+  repeated Equipment equipment_list = 60; // 设备列表
 }
+
 
 // 自定义操作列表
 message CustomStep {
@@ -382,6 +401,14 @@ message PainInfo {
   repeated PainInfoContent contents = 2; // 服务内容
 }
 
+// 设备信息 v1.4.1
+message Equipment {
+  int32 plan_type = 1; // 设备类型
+  string name = 2; // 设备名称
+  string model = 3; // 设备型号
+  string sn = 4;  // 设备序列号
+}
+
 // 九象疼痛调理方案（新增） - 服务内容
 message PainInfoContent {
   string content = 1; // 服务内容
@@ -421,3 +448,28 @@ message ListPlanResponse {
   repeated ExternalTreatmentPlan items = 2;
 }
 
+message ConsultationQueryItem{
+  // 疾病编码
+  string disease_code = 1;
+  // 辩证分类代码
+  string dialectical_classification_code = 2;
+}
+
+message GetPlansToAssistedConsultationRequest {
+  repeated ConsultationQueryItem items = 1;
+}
+
+message ConsultationQiBoQueryItem{
+  // 疾病名称
+  string disease_name = 1;
+  // 辩证分类名称
+  string dialectical_classification_name = 2;
+}
+
+message GetPlansToQiBoConsultationRequest{
+  repeated ConsultationQiBoQueryItem items = 1;
+}
+
+message GetPlansToAssistedConsultationResponse {
+  repeated ExternalTreatmentPlan items = 1;
+}

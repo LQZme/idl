@@ -166,6 +166,39 @@
           "MechanismModelConfigService"
         ]
       }
+    },
+    "/v1/system_config/{mechanism_code}": {
+      "delete": {
+        "summary": "删除机构配置",
+        "operationId": "MechanismModelConfigService_DeleteMechanismModelConfig",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MechanismModelConfigService"
+        ]
+      }
     }
   },
   "definitions": {
