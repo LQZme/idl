@@ -1,0 +1,142 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/multiple_symptoms/multiple_symptoms.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MultipleSymptomsService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/symptoms/tree": {
+      "get": {
+        "summary": "获取所有病症的树行结构",
+        "operationId": "MultipleSymptomsService_GetDiseaseTree",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/multiple_symptomsDiseaseTreeResp"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "MultipleSymptomsService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "multiple_symptomsDiseaseNode": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        },
+        "position": {
+          "type": "string"
+        },
+        "sequence": {
+          "type": "string",
+          "format": "int64"
+        },
+        "parent_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "gender": {
+          "type": "string",
+          "title": "性别范围（F：女性，M：男性，N：通用）"
+        }
+      }
+    },
+    "multiple_symptomsDiseaseTreeResp": {
+      "type": "object",
+      "properties": {
+        "tree": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/multiple_symptomsTreeNode"
+          }
+        }
+      }
+    },
+    "multiple_symptomsGetSymptomsElementScoreResp": {
+      "type": "object",
+      "properties": {
+        "score": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number",
+            "format": "float"
+          }
+        }
+      }
+    },
+    "multiple_symptomsTreeNode": {
+      "type": "object",
+      "properties": {
+        "node": {
+          "$ref": "#/definitions/multiple_symptomsDiseaseNode"
+        },
+        "child": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/multiple_symptomsTreeNode"
+          }
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,625 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "perseus/MechanismOptInfo.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MechanismOptInfoService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/mechanism/menu/list": {
+      "get": {
+        "summary": "二级菜单下拉列表",
+        "operationId": "MechanismOptInfoService_mechanismMenuList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusMechanismMenuListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanismId",
+            "description": "机构id",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "MechanismOptInfoService"
+        ]
+      }
+    },
+    "/v1/mechanism/menu/modify": {
+      "post": {
+        "summary": "机构菜单批量保存",
+        "operationId": "MechanismOptInfoService_mechanismMenuModify",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/perseusmechanismMenuModifyBody"
+            }
+          }
+        ],
+        "tags": [
+          "MechanismOptInfoService"
+        ]
+      }
+    },
+    "/v1/mechanism/menu/opt/modify": {
+      "post": {
+        "summary": "模块配置-编辑",
+        "operationId": "MechanismOptInfoService_mechanismMenuOptModify",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/perseusmechanismMenuOptModifyBody"
+            }
+          }
+        ],
+        "tags": [
+          "MechanismOptInfoService"
+        ]
+      }
+    },
+    "/v1/mechanism/menu/opt/page": {
+      "get": {
+        "summary": "模块配置-编辑详情-分页",
+        "operationId": "MechanismOptInfoService_mechanismMenuOptPage",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusMechanismMenuOptInfoPageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanismId",
+            "description": "机构编码",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "mechanismMenuId",
+            "description": "二级菜单编码(非必填)",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "param",
+            "description": "模块操作项检索内容",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "pageNo",
+            "description": "页码",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "pageSize",
+            "description": "页量",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "MechanismOptInfoService"
+        ]
+      }
+    },
+    "/v1/mechanism/menu/page": {
+      "get": {
+        "summary": "机构菜单分页",
+        "operationId": "MechanismOptInfoService_mechanismMenuPage",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusMechanismMenuInfoPageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanismId",
+            "description": "机构id",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "pageNo",
+            "description": "页码",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "pageSize",
+            "description": "页量",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "MechanismOptInfoService"
+        ]
+      }
+    },
+    "/v1/mechanism/opt/init": {
+      "get": {
+        "summary": "机构模块初始化",
+        "operationId": "MechanismOptInfoService_init",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanismCode",
+            "description": "机构编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanismName",
+            "description": "机构名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "userId",
+            "description": "操作人",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "userName",
+            "description": "操作人名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MechanismOptInfoService"
+        ]
+      }
+    },
+    "/v1/mechanism/opt/page": {
+      "get": {
+        "summary": "机构模块分页",
+        "operationId": "MechanismOptInfoService_mechanismOptPage",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusMechanismOptInfoPageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanismCode",
+            "description": "机构编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "pageNo",
+            "description": "页码",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "pageSize",
+            "description": "页量",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "MechanismOptInfoService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "perseusMechanismMenuInfoPageResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数量"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusMechanismMenuInfoPageResponseResult"
+          },
+          "title": "分页数据"
+        }
+      }
+    },
+    "perseusMechanismMenuInfoPageResponseResult": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "id"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "parentName": {
+          "type": "string",
+          "title": "父节点名称"
+        },
+        "enableStatus": {
+          "type": "string",
+          "title": "显示状态 1：显示 0:不显示"
+        }
+      }
+    },
+    "perseusMechanismMenuListResponse": {
+      "type": "object",
+      "properties": {
+        "menuList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusMechanismMenuListResponseResult"
+          },
+          "title": "菜单集合"
+        }
+      }
+    },
+    "perseusMechanismMenuListResponseResult": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "菜单id"
+        },
+        "name": {
+          "type": "string",
+          "title": "菜单名称"
+        }
+      }
+    },
+    "perseusMechanismMenuOptInfoPageResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数量"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusMechanismMenuOptInfoPageResponseResult"
+          },
+          "title": "分页数据"
+        }
+      }
+    },
+    "perseusMechanismMenuOptInfoPageResponseResult": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "操作模块数据id"
+        },
+        "mechanismMenuCode": {
+          "type": "string",
+          "title": "二级菜单编码"
+        },
+        "mechanismMenuName": {
+          "type": "string",
+          "title": "二级菜单名称"
+        },
+        "code": {
+          "type": "string",
+          "title": "操作模块编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "操作模块名称"
+        },
+        "parentId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "父级节点编码"
+        },
+        "parentCode": {
+          "type": "string",
+          "title": "父级节点编码"
+        },
+        "parentName": {
+          "type": "string",
+          "title": "父级节点米名称"
+        },
+        "authCode": {
+          "type": "string",
+          "title": "授权码"
+        },
+        "configType": {
+          "type": "string",
+          "title": "配置类型"
+        },
+        "configValue": {
+          "type": "string",
+          "title": "配置内容(0:显示 1：不显示)"
+        }
+      }
+    },
+    "perseusMechanismOptInfoPageResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数量"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusMechanismOptInfoPageResponseResult"
+          },
+          "title": "分页数据"
+        }
+      }
+    },
+    "perseusMechanismOptInfoPageResponseResult": {
+      "type": "object",
+      "properties": {
+        "mechanismId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "机构id"
+        },
+        "mechanismCode": {
+          "type": "string",
+          "title": "机构编码"
+        },
+        "mechanismName": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "mechanismMenuOptName": {
+          "type": "string",
+          "title": "机构模块操作项名称"
+        },
+        "updaterName": {
+          "type": "string",
+          "title": "更新人"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
+    "perseusmechanismMenuModifyBody": {
+      "type": "object",
+      "properties": {
+        "modifyList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusmechanismMenuModifyList"
+          },
+          "title": "批量保存集合"
+        }
+      }
+    },
+    "perseusmechanismMenuModifyList": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "操作模块数据id"
+        },
+        "enableStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "配置内容 1：显示 0:不显示"
+        },
+        "userId": {
+          "type": "string",
+          "title": "操作人"
+        },
+        "userName": {
+          "type": "string",
+          "title": "操作人名称"
+        }
+      }
+    },
+    "perseusmechanismMenuOptModifyBody": {
+      "type": "object",
+      "properties": {
+        "modifyList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusmechanismMenuOptModifyList"
+          },
+          "title": "批量保存集合"
+        }
+      }
+    },
+    "perseusmechanismMenuOptModifyList": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "操作模块数据id"
+        },
+        "configValue": {
+          "type": "string",
+          "title": "配置内容"
+        },
+        "userId": {
+          "type": "string",
+          "title": "操作人"
+        },
+        "userName": {
+          "type": "string",
+          "title": "操作人名称"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

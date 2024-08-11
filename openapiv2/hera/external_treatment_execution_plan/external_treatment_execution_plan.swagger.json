@@ -1,0 +1,282 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "hera/external_treatment_execution_plan/external_treatment_execution_plan.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "OverExternalTreatmentExecutionPlanService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/over/external_treatment_execution_plan": {
+      "get": {
+        "summary": "获取列表",
+        "operationId": "OverExternalTreatmentExecutionPlanService_List",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "order_no",
+            "description": "订单编号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "description": "姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "phone",
+            "description": "手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "start_time",
+            "description": "开始时间（下单时间）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "end_time",
+            "description": "结束时间（下单时间）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "OverExternalTreatmentExecutionPlanService"
+        ]
+      }
+    },
+    "/v1/over/external_treatment_execution_plan/{id}": {
+      "get": {
+        "summary": "获取详情",
+        "operationId": "OverExternalTreatmentExecutionPlanService_Get",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/apolloexternal_treatment_execution_planOrderDetail"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "OverExternalTreatmentExecutionPlanService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "apolloexternal_treatment_execution_planExternalTreatmentOrder": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "order_no": {
+          "type": "string",
+          "title": "订单编号（his接入）"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "1男 2女"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "diagnosis": {
+          "type": "string",
+          "title": "诊断（取自问诊病历的中医诊断）"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1正常 2已完成 3全作废"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "开方医生"
+        },
+        "medical_advice_time": {
+          "type": "string",
+          "title": "医嘱开立时间"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注（取自问诊病历外治医嘱）"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        }
+      },
+      "title": "外治订单表"
+    },
+    "apolloexternal_treatment_execution_planExternalTreatmentOrderProjectDetail": {
+      "type": "object",
+      "properties": {
+        "plan_code": {
+          "type": "string",
+          "title": "项目编码"
+        },
+        "plan_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "total_times": {
+          "type": "string",
+          "format": "int64",
+          "title": "总次数"
+        },
+        "surplus_times": {
+          "type": "string",
+          "format": "int64",
+          "title": "剩余次数"
+        }
+      }
+    },
+    "apolloexternal_treatment_execution_planOrderDetail": {
+      "type": "object",
+      "properties": {
+        "basic": {
+          "$ref": "#/definitions/apolloexternal_treatment_execution_planExternalTreatmentOrder",
+          "title": "基本信息"
+        },
+        "projects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/apolloexternal_treatment_execution_planExternalTreatmentOrderProjectDetail"
+          },
+          "title": "该订单下的项目详情"
+        }
+      }
+    },
+    "external_treatment_execution_planListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/apolloexternal_treatment_execution_planOrderDetail"
+          },
+          "title": "外治订单详情列表"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

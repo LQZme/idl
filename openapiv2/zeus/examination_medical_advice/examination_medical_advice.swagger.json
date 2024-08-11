@@ -1,0 +1,318 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "zeus/examination_medical_advice/examination_medical_advice.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "ExaminationMedicalAdviceService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/examination_medical_advice": {
+      "post": {
+        "summary": "创建/更新",
+        "operationId": "ExaminationMedicalAdviceService_CreateUpdate",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/examination_medical_adviceCreateResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/examination_medical_adviceCreateRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ExaminationMedicalAdviceService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "examination_medical_adviceCreateRequest": {
+      "type": "object",
+      "properties": {
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "phone": {
+          "type": "string",
+          "title": "病历手机号"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
+          }
+        }
+      }
+    },
+    "examination_medical_adviceCreateResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdviceResult"
+          }
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
+    "examination_medical_adviceExaminationMedicalAdvice": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "examination_code": {
+          "type": "string",
+          "title": "检查项目编码"
+        },
+        "examination_name": {
+          "type": "string",
+          "title": "检查项目名称"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "次数"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "part": {
+          "type": "string",
+          "description": "检查部位",
+          "title": "int64 price = 6; // 单价（分）\n int64 total_price = 7; // 总价（分）"
+        },
+        "department_code": {
+          "type": "string",
+          "title": "执行科室编码"
+        },
+        "department": {
+          "type": "string",
+          "title": "执行科室名称"
+        },
+        "disease_condition_summary": {
+          "type": "string",
+          "title": "病情摘要"
+        },
+        "purpose": {
+          "type": "string",
+          "title": "目的"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "examination_no": {
+          "type": "string",
+          "title": "检查单号"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "病历流水号"
+        },
+        "apply_doctor": {
+          "type": "string",
+          "title": "申请医生"
+        },
+        "apply_department": {
+          "type": "string",
+          "title": "申请科室"
+        },
+        "InspectSource": {
+          "type": "integer",
+          "format": "int32",
+          "description": "检查来源 1  快速问诊 2 病历开诊",
+          "title": "string western_medicine_diagnosis = 23; // 西医诊断\n string chinese_medicine_diagnosis = 24; // 中医诊断"
+        }
+      },
+      "title": "检查项目医嘱表"
+    },
+    "examination_medical_adviceExaminationMedicalAdviceResult": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "examination_code": {
+          "type": "string",
+          "title": "检查项目编码"
+        },
+        "examination_name": {
+          "type": "string",
+          "title": "检查项目名称"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "次数"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "part": {
+          "type": "string",
+          "description": "检查部位",
+          "title": "int64 price = 6; // 单价（分）\n int64 total_price = 7; // 总价（分）"
+        },
+        "department_code": {
+          "type": "string",
+          "title": "执行科室编码"
+        },
+        "department": {
+          "type": "string",
+          "title": "执行科室名称"
+        },
+        "disease_condition_summary": {
+          "type": "string",
+          "title": "病情摘要"
+        },
+        "purpose": {
+          "type": "string",
+          "title": "目的"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "examination_no": {
+          "type": "string",
+          "title": "检查单号"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "病历流水号"
+        },
+        "apply_doctor": {
+          "type": "string",
+          "title": "申请医生"
+        },
+        "apply_department": {
+          "type": "string",
+          "title": "申请科室"
+        },
+        "InspectSource": {
+          "type": "integer",
+          "format": "int32",
+          "description": "检查来源 1  快速问诊 2 病历开诊",
+          "title": "string western_medicine_diagnosis = 23; // 西医诊断\n string chinese_medicine_diagnosis = 24; // 中医诊断"
+        },
+        "check_price": {
+          "type": "number",
+          "format": "double",
+          "title": "检查价格"
+        },
+        "cure_minute": {
+          "type": "string",
+          "format": "int64",
+          "title": "治疗分钟"
+        },
+        "service_remark": {
+          "type": "string",
+          "title": "服务描述"
+        },
+        "charge_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "收费状态"
+        },
+        "check_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查状态"
+        }
+      },
+      "title": "检查项目医嘱结构"
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

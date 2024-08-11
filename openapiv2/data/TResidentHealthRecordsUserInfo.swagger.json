@@ -1,0 +1,803 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "data/TResidentHealthRecordsUserInfo.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "ResidentHealthRecordsUserInfoService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/resident/health/info": {
+      "post": {
+        "summary": "添加居民健康档案个人基本信息",
+        "operationId": "ResidentHealthRecordsUserInfoService_CreateTResidentHealthRecordsUserInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTResidentHealthRecordsUserInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTResidentHealthRecordsUserInfoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ResidentHealthRecordsUserInfoService"
+        ]
+      },
+      "put": {
+        "summary": "更新居民健康档案个人基本信息",
+        "operationId": "ResidentHealthRecordsUserInfoService_UpdateTResidentHealthRecordsUserInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTResidentHealthRecordsUserInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTResidentHealthRecordsUserInfoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ResidentHealthRecordsUserInfoService"
+        ]
+      }
+    },
+    "/v1/resident/health/info/{id}": {
+      "get": {
+        "summary": "通过主键id获取居民健康档案个人基本信息",
+        "operationId": "ResidentHealthRecordsUserInfoService_GetTResidentHealthRecordsUserInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalTResidentHealthRecordsUserInfo"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ResidentHealthRecordsUserInfoService"
+        ]
+      }
+    },
+    "/v1/resident/health/list": {
+      "post": {
+        "summary": "分页居民健康档案个人基本信息",
+        "operationId": "ResidentHealthRecordsUserInfoService_QueryTResidentHealthRecordsUserInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListResidentHealthRecordsUserInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalQueryTResidentHealthRecordsUserInfoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ResidentHealthRecordsUserInfoService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "medicalCreateTResidentHealthRecordsUserInfoRequest": {
+      "type": "object",
+      "properties": {
+        "healthCode": {
+          "type": "string",
+          "title": "居民健康档案编号"
+        },
+        "userName": {
+          "type": "string",
+          "title": "本人姓名"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别代码GB/T2261"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
+        },
+        "idCardCode": {
+          "type": "string",
+          "title": "身份证类别代码CV02.01.101"
+        },
+        "idCard": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "companyName": {
+          "type": "string",
+          "title": "工作单位名称"
+        },
+        "phone": {
+          "type": "string",
+          "title": "本人电话"
+        },
+        "contactName": {
+          "type": "string",
+          "title": "联系人姓名"
+        },
+        "contactPhone": {
+          "type": "string",
+          "title": "联系人电话"
+        },
+        "isDomicile": {
+          "type": "integer",
+          "format": "int32",
+          "title": "常驻地址户籍标志"
+        },
+        "nation": {
+          "type": "string",
+          "title": "民族GB/T3304"
+        },
+        "abo": {
+          "type": "string",
+          "title": "ABO血型代码"
+        },
+        "rh": {
+          "type": "string",
+          "title": "RH血型代码"
+        },
+        "educationCode": {
+          "type": "string",
+          "title": "学历代码GB/T4658"
+        },
+        "careerCode": {
+          "type": "string",
+          "title": "职业类别代码GB/T6565"
+        },
+        "marriageCode": {
+          "type": "string",
+          "title": "婚姻状况代码GB/T2261.2"
+        },
+        "paymentCode": {
+          "type": "string",
+          "title": "医疗费用支付方式代码CV07.10.003"
+        },
+        "isAllergy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "药物过敏史标志"
+        },
+        "allergySource": {
+          "type": "string",
+          "title": "药物过敏原CV05.01.038"
+        },
+        "riskFactorsCode": {
+          "type": "string",
+          "title": "环境危险因素暴露类别代码CV03.00.301"
+        },
+        "diseaseHistoryCode": {
+          "type": "string",
+          "title": "既往患病种类代码CV02.10.005"
+        },
+        "diseaseHistoryDate": {
+          "type": "string",
+          "title": "既往患病确诊日期"
+        },
+        "isProcedureHistory": {
+          "type": "integer",
+          "format": "int32",
+          "title": "手术史标志"
+        },
+        "procedureHistory": {
+          "type": "string",
+          "title": "手术史"
+        },
+        "procedureDate": {
+          "type": "string",
+          "title": "手术操作日期时间"
+        },
+        "isTrauma": {
+          "type": "integer",
+          "format": "int32",
+          "title": "外伤史标志"
+        },
+        "traumaName": {
+          "type": "string",
+          "title": "外伤名称"
+        },
+        "traumaDate": {
+          "type": "string",
+          "title": "外伤发生日期时间"
+        },
+        "isTransfusion": {
+          "type": "integer",
+          "format": "int32",
+          "title": "输血史标志"
+        },
+        "transfusionReason": {
+          "type": "string",
+          "title": "输血原因"
+        },
+        "transfusionDate": {
+          "type": "string",
+          "title": "输血日期时间"
+        },
+        "familyDiseasesCode": {
+          "type": "string",
+          "title": "家族性疾病名称代码CV02.10.005"
+        },
+        "relationshipCode": {
+          "type": "string",
+          "title": "患者与本人关系GB/T4761"
+        },
+        "geneticDiseasesHistory": {
+          "type": "string",
+          "title": "遗传性疾病史"
+        },
+        "diseaseSituationCode": {
+          "type": "string",
+          "title": "残疾情况代码CV05.10.001"
+        },
+        "isKitchenExhaust": {
+          "type": "integer",
+          "format": "int32",
+          "title": "家庭厨房排风设施标识"
+        },
+        "kitchenExhaustCode": {
+          "type": "string",
+          "title": "家庭厨房排风设施类别代码CV03.00.302"
+        },
+        "fuelCode": {
+          "type": "string",
+          "title": "家庭燃料类型类别代码CV03.00.303"
+        },
+        "potableWaterCode": {
+          "type": "string",
+          "title": "家庭饮水的类别代码CV03.00.115"
+        },
+        "toiletCode": {
+          "type": "string",
+          "title": "家庭厕所类别代码CV03.00.304"
+        },
+        "livestockCode": {
+          "type": "string",
+          "title": "1 单设 2室内 3室外"
+        }
+      }
+    },
+    "medicalCreateTResidentHealthRecordsUserInfoResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "添加结果"
+        }
+      }
+    },
+    "medicalListResidentHealthRecordsUserInfoResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTResidentHealthRecordsUserInfo"
+          },
+          "title": "list"
+        },
+        "count": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "medicalQueryTResidentHealthRecordsUserInfoRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "startTime": {
+          "type": "string",
+          "title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "pageNum": {
+          "type": "integer",
+          "format": "int32",
+          "title": "页数"
+        },
+        "pageSize": {
+          "type": "integer",
+          "format": "int32",
+          "title": "条数"
+        }
+      }
+    },
+    "medicalTResidentHealthRecordsUserInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "healthCode": {
+          "type": "string",
+          "title": "居民健康档案编号"
+        },
+        "userName": {
+          "type": "string",
+          "title": "本人姓名"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别代码GB/T2261"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
+        },
+        "idCardCode": {
+          "type": "string",
+          "title": "身份证类别代码CV02.01.101"
+        },
+        "idCard": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "companyName": {
+          "type": "string",
+          "title": "工作单位名称"
+        },
+        "phone": {
+          "type": "string",
+          "title": "本人电话"
+        },
+        "contactName": {
+          "type": "string",
+          "title": "联系人姓名"
+        },
+        "contactPhone": {
+          "type": "string",
+          "title": "联系人电话"
+        },
+        "isDomicile": {
+          "type": "integer",
+          "format": "int32",
+          "title": "常驻地址户籍标志"
+        },
+        "nation": {
+          "type": "string",
+          "title": "民族GB/T3304"
+        },
+        "abo": {
+          "type": "string",
+          "title": "ABO血型代码"
+        },
+        "rh": {
+          "type": "string",
+          "title": "RH血型代码"
+        },
+        "educationCode": {
+          "type": "string",
+          "title": "学历代码GB/T4658"
+        },
+        "careerCode": {
+          "type": "string",
+          "title": "职业类别代码GB/T6565"
+        },
+        "marriageCode": {
+          "type": "string",
+          "title": "婚姻状况代码GB/T2261.2"
+        },
+        "paymentCode": {
+          "type": "string",
+          "title": "医疗费用支付方式代码CV07.10.003"
+        },
+        "isAllergy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "药物过敏史标志"
+        },
+        "allergySource": {
+          "type": "string",
+          "title": "药物过敏原CV05.01.038"
+        },
+        "riskFactorsCode": {
+          "type": "string",
+          "title": "环境危险因素暴露类别代码CV03.00.301"
+        },
+        "diseaseHistoryCode": {
+          "type": "string",
+          "title": "既往患病种类代码CV02.10.005"
+        },
+        "diseaseHistoryDate": {
+          "type": "string",
+          "title": "既往患病确诊日期"
+        },
+        "isProcedureHistory": {
+          "type": "integer",
+          "format": "int32",
+          "title": "手术史标志"
+        },
+        "procedureHistory": {
+          "type": "string",
+          "title": "手术史"
+        },
+        "procedureDate": {
+          "type": "string",
+          "title": "手术操作日期时间"
+        },
+        "isTrauma": {
+          "type": "integer",
+          "format": "int32",
+          "title": "外伤史标志"
+        },
+        "traumaName": {
+          "type": "string",
+          "title": "外伤名称"
+        },
+        "traumaDate": {
+          "type": "string",
+          "title": "外伤发生日期时间"
+        },
+        "isTransfusion": {
+          "type": "integer",
+          "format": "int32",
+          "title": "输血史标志"
+        },
+        "transfusionReason": {
+          "type": "string",
+          "title": "输血原因"
+        },
+        "transfusionDate": {
+          "type": "string",
+          "title": "输血日期时间"
+        },
+        "familyDiseasesCode": {
+          "type": "string",
+          "title": "家族性疾病名称代码CV02.10.005"
+        },
+        "relationshipCode": {
+          "type": "string",
+          "title": "患者与本人关系GB/T4761"
+        },
+        "geneticDiseasesHistory": {
+          "type": "string",
+          "title": "遗传性疾病史"
+        },
+        "diseaseSituationCode": {
+          "type": "string",
+          "title": "残疾情况代码CV05.10.001"
+        },
+        "isKitchenExhaust": {
+          "type": "integer",
+          "format": "int32",
+          "title": "家庭厨房排风设施标识"
+        },
+        "kitchenExhaustCode": {
+          "type": "string",
+          "title": "家庭厨房排风设施类别代码CV03.00.302"
+        },
+        "fuelCode": {
+          "type": "string",
+          "title": "家庭燃料类型类别代码CV03.00.303"
+        },
+        "potableWaterCode": {
+          "type": "string",
+          "title": "家庭饮水的类别代码CV03.00.115"
+        },
+        "toiletCode": {
+          "type": "string",
+          "title": "家庭厕所类别代码CV03.00.304"
+        },
+        "livestockCode": {
+          "type": "string",
+          "title": "1 单设 2室内 3室外"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
+    "medicalUpdateTResidentHealthRecordsUserInfoRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "healthCode": {
+          "type": "string",
+          "title": "居民健康档案编号"
+        },
+        "userName": {
+          "type": "string",
+          "title": "本人姓名"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别代码GB/T2261"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
+        },
+        "idCardCode": {
+          "type": "string",
+          "title": "身份证类别代码CV02.01.101"
+        },
+        "idCard": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "companyName": {
+          "type": "string",
+          "title": "工作单位名称"
+        },
+        "phone": {
+          "type": "string",
+          "title": "本人电话"
+        },
+        "contactName": {
+          "type": "string",
+          "title": "联系人姓名"
+        },
+        "contactPhone": {
+          "type": "string",
+          "title": "联系人电话"
+        },
+        "isDomicile": {
+          "type": "integer",
+          "format": "int32",
+          "title": "常驻地址户籍标志"
+        },
+        "nation": {
+          "type": "string",
+          "title": "民族GB/T3304"
+        },
+        "abo": {
+          "type": "string",
+          "title": "ABO血型代码"
+        },
+        "rh": {
+          "type": "string",
+          "title": "RH血型代码"
+        },
+        "educationCode": {
+          "type": "string",
+          "title": "学历代码GB/T4658"
+        },
+        "careerCode": {
+          "type": "string",
+          "title": "职业类别代码GB/T6565"
+        },
+        "marriageCode": {
+          "type": "string",
+          "title": "婚姻状况代码GB/T2261.2"
+        },
+        "paymentCode": {
+          "type": "string",
+          "title": "医疗费用支付方式代码CV07.10.003"
+        },
+        "isAllergy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "药物过敏史标志"
+        },
+        "allergySource": {
+          "type": "string",
+          "title": "药物过敏原CV05.01.038"
+        },
+        "riskFactorsCode": {
+          "type": "string",
+          "title": "环境危险因素暴露类别代码CV03.00.301"
+        },
+        "diseaseHistoryCode": {
+          "type": "string",
+          "title": "既往患病种类代码CV02.10.005"
+        },
+        "diseaseHistoryDate": {
+          "type": "string",
+          "title": "既往患病确诊日期"
+        },
+        "isProcedureHistory": {
+          "type": "integer",
+          "format": "int32",
+          "title": "手术史标志"
+        },
+        "procedureHistory": {
+          "type": "string",
+          "title": "手术史"
+        },
+        "procedureDate": {
+          "type": "string",
+          "title": "手术操作日期时间"
+        },
+        "isTrauma": {
+          "type": "integer",
+          "format": "int32",
+          "title": "外伤史标志"
+        },
+        "traumaName": {
+          "type": "string",
+          "title": "外伤名称"
+        },
+        "traumaDate": {
+          "type": "string",
+          "title": "外伤发生日期时间"
+        },
+        "isTransfusion": {
+          "type": "integer",
+          "format": "int32",
+          "title": "输血史标志"
+        },
+        "transfusionReason": {
+          "type": "string",
+          "title": "输血原因"
+        },
+        "transfusionDate": {
+          "type": "string",
+          "title": "输血日期时间"
+        },
+        "familyDiseasesCode": {
+          "type": "string",
+          "title": "家族性疾病名称代码CV02.10.005"
+        },
+        "relationshipCode": {
+          "type": "string",
+          "title": "患者与本人关系GB/T4761"
+        },
+        "geneticDiseasesHistory": {
+          "type": "string",
+          "title": "遗传性疾病史"
+        },
+        "diseaseSituationCode": {
+          "type": "string",
+          "title": "残疾情况代码CV05.10.001"
+        },
+        "isKitchenExhaust": {
+          "type": "integer",
+          "format": "int32",
+          "title": "家庭厨房排风设施标识"
+        },
+        "kitchenExhaustCode": {
+          "type": "string",
+          "title": "家庭厨房排风设施类别代码CV03.00.302"
+        },
+        "fuelCode": {
+          "type": "string",
+          "title": "家庭燃料类型类别代码CV03.00.303"
+        },
+        "potableWaterCode": {
+          "type": "string",
+          "title": "家庭饮水的类别代码CV03.00.115"
+        },
+        "toiletCode": {
+          "type": "string",
+          "title": "家庭厕所类别代码CV03.00.304"
+        },
+        "livestockCode": {
+          "type": "string",
+          "title": "1 单设 2室内 3室外"
+        }
+      }
+    },
+    "medicalUpdateTResidentHealthRecordsUserInfoResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "更新结果"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

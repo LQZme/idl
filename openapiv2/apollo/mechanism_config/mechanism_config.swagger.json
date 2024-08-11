@@ -1,0 +1,594 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/mechanism_config/mechanism_config.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MechanismConfigService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/global_config_change": {
+      "put": {
+        "summary": "全局机构配置项启用、停用",
+        "operationId": "MechanismConfigService_GlobalConfig",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MechanismConfigService"
+        ]
+      }
+    },
+    "/v1/global_config_list": {
+      "get": {
+        "summary": "获取全局配置列表",
+        "operationId": "MechanismConfigService_GlobalConfigList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mechanism_configGlobalMechanismConfigResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_name",
+            "description": "项目名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "operator",
+            "description": "操作人",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MechanismConfigService"
+        ]
+      }
+    },
+    "/v1/mechanism_authorize_change/{mechanism_code}": {
+      "put": {
+        "summary": "授权机构启用停用",
+        "operationId": "MechanismConfigService_MechanismAuthorizeChangeStatus",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "type": "string",
+                  "format": "int64",
+                  "title": "状态 1启用 -1停用"
+                },
+                "operator": {
+                  "type": "string",
+                  "title": "操作人"
+                }
+              }
+            }
+          }
+        ],
+        "tags": [
+          "MechanismConfigService"
+        ]
+      }
+    },
+    "/v1/mechanism_authorize_list": {
+      "get": {
+        "summary": "获取机构配置授权列表",
+        "operationId": "MechanismConfigService_MechanismAuthorizeList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mechanism_configMechanismAuthorizeListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MechanismConfigService"
+        ]
+      }
+    },
+    "/v1/mechanism_config/{mechanism_code}": {
+      "get": {
+        "summary": "前端使用机构配置",
+        "operationId": "MechanismConfigService_MechanismConfigList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mechanism_configMechanismConfigListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "config_code",
+            "description": "配置唯一标识",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MechanismConfigService"
+        ]
+      }
+    },
+    "/v1/mechanism_config_change": {
+      "put": {
+        "summary": "机构配置项启用、停用",
+        "operationId": "MechanismConfigService_AuthorizeMechanism",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mechanism_configAuthorizeMechanismRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MechanismConfigService"
+        ]
+      }
+    },
+    "/v1/mechanism_config_list": {
+      "get": {
+        "summary": "获取机构配置项",
+        "operationId": "MechanismConfigService_GetMechanismConfig",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mechanism_configGetMechanismConfigResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MechanismConfigService"
+        ]
+      }
+    },
+    "/v1/relevance_report": {
+      "put": {
+        "summary": "机构配置管理报告",
+        "operationId": "MechanismConfigService_RelevanceReport",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mechanism_configRelevanceReportRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MechanismConfigService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "mechanism_configAuthorizeGlobalConfigRequest": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigRequestNested"
+          }
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
+        }
+      }
+    },
+    "mechanism_configAuthorizeGlobalConfigRequestNested": {
+      "type": "object",
+      "properties": {
+        "dict_type": {
+          "type": "string",
+          "title": "字典类型  'check' 检查"
+        },
+        "dict_name": {
+          "type": "string",
+          "title": "字典名称"
+        },
+        "config_items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configConfigItems"
+          },
+          "title": "配置列表"
+        }
+      }
+    },
+    "mechanism_configAuthorizeMechanismRequest": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configAuthorizeMechanismRequestNested"
+          }
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
+        }
+      }
+    },
+    "mechanism_configAuthorizeMechanismRequestNested": {
+      "type": "object",
+      "properties": {
+        "config_items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configConfigItems"
+          },
+          "title": "配置列表"
+        }
+      }
+    },
+    "mechanism_configConfigItems": {
+      "type": "object",
+      "properties": {
+        "config_code": {
+          "type": "string",
+          "title": "配置唯一标识"
+        },
+        "config_type": {
+          "type": "string",
+          "title": "配置类型 'switch','select','text'"
+        },
+        "config_name": {
+          "type": "string",
+          "title": "配置名称"
+        },
+        "config_value": {
+          "type": "string",
+          "title": "配置值"
+        },
+        "dict_type": {
+          "type": "string",
+          "title": "字典类型  'check' 检查"
+        },
+        "dict_name": {
+          "type": "string",
+          "title": "字典名称"
+        },
+        "report_versions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configReportVersion"
+          },
+          "title": "关联报告 = 4;"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "id"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
+        },
+        "operation_time": {
+          "type": "string",
+          "title": "操作时间"
+        }
+      }
+    },
+    "mechanism_configGetMechanismConfigResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configConfigItems"
+          }
+        }
+      }
+    },
+    "mechanism_configGlobalMechanismConfigResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configConfigItems"
+          }
+        }
+      }
+    },
+    "mechanism_configMechanismAuthorizeItems": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1开启 -1停用"
+        },
+        "config_item": {
+          "type": "string",
+          "title": "配置项列表"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
+        },
+        "operation_time": {
+          "type": "string",
+          "title": "操作时间"
+        }
+      }
+    },
+    "mechanism_configMechanismAuthorizeListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configMechanismAuthorizeItems"
+          }
+        }
+      }
+    },
+    "mechanism_configMechanismConfigListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configConfigItems"
+          }
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        }
+      }
+    },
+    "mechanism_configRelevanceReportRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "配置id"
+        },
+        "report_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "关联报告"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
+        }
+      }
+    },
+    "mechanism_configReportVersion": {
+      "type": "object",
+      "properties": {
+        "report_version_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "报告id"
+        },
+        "report_version": {
+          "type": "string",
+          "title": "报告版本"
+        },
+        "report_name": {
+          "type": "string",
+          "title": "报告名称"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
