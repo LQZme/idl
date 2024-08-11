@@ -9087,51 +9087,51 @@ public final class QiboConsultationClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-     */
-    java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> 
-        getAiRecommendList();
-    /**
-     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-     */
-    apollo.qibo_consultation.QiboConsultationClass.Recommend getAiRecommend(int index);
-    /**
-     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-     */
-    int getAiRecommendCount();
-    /**
-     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-     */
-    java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
-        getAiRecommendOrBuilderList();
-    /**
-     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-     */
-    apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder getAiRecommendOrBuilder(
-        int index);
-
-    /**
-     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
      */
     java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> 
         getSimilarMedicalRecommendList();
     /**
-     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
      */
     apollo.qibo_consultation.QiboConsultationClass.Recommend getSimilarMedicalRecommend(int index);
     /**
-     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
      */
     int getSimilarMedicalRecommendCount();
     /**
-     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
      */
     java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
         getSimilarMedicalRecommendOrBuilderList();
     /**
-     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
      */
     apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder getSimilarMedicalRecommendOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+     */
+    java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> 
+        getAiRecommendList();
+    /**
+     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+     */
+    apollo.qibo_consultation.QiboConsultationClass.Recommend getAiRecommend(int index);
+    /**
+     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+     */
+    int getAiRecommendCount();
+    /**
+     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+     */
+    java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
+        getAiRecommendOrBuilderList();
+    /**
+     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+     */
+    apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder getAiRecommendOrBuilder(
         int index);
 
     /**
@@ -9196,8 +9196,8 @@ public final class QiboConsultationClass {
       super(builder);
     }
     private TreatmentRecommendResponse() {
-      aiRecommend_ = java.util.Collections.emptyList();
       similarMedicalRecommend_ = java.util.Collections.emptyList();
+      aiRecommend_ = java.util.Collections.emptyList();
       summary_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       teachingMaterial_ = java.util.Collections.emptyList();
@@ -9223,59 +9223,18 @@ public final class QiboConsultationClass {
               apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse.class, apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse.Builder.class);
     }
 
-    public static final int AI_RECOMMEND_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> aiRecommend_;
-    /**
-     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> getAiRecommendList() {
-      return aiRecommend_;
-    }
-    /**
-     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
-        getAiRecommendOrBuilderList() {
-      return aiRecommend_;
-    }
-    /**
-     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-     */
-    @java.lang.Override
-    public int getAiRecommendCount() {
-      return aiRecommend_.size();
-    }
-    /**
-     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-     */
-    @java.lang.Override
-    public apollo.qibo_consultation.QiboConsultationClass.Recommend getAiRecommend(int index) {
-      return aiRecommend_.get(index);
-    }
-    /**
-     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-     */
-    @java.lang.Override
-    public apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder getAiRecommendOrBuilder(
-        int index) {
-      return aiRecommend_.get(index);
-    }
-
-    public static final int SIMILAR_MEDICAL_RECOMMEND_FIELD_NUMBER = 2;
+    public static final int SIMILAR_MEDICAL_RECOMMEND_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> similarMedicalRecommend_;
     /**
-     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
      */
     @java.lang.Override
     public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> getSimilarMedicalRecommendList() {
       return similarMedicalRecommend_;
     }
     /**
-     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
@@ -9283,26 +9242,67 @@ public final class QiboConsultationClass {
       return similarMedicalRecommend_;
     }
     /**
-     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
      */
     @java.lang.Override
     public int getSimilarMedicalRecommendCount() {
       return similarMedicalRecommend_.size();
     }
     /**
-     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
      */
     @java.lang.Override
     public apollo.qibo_consultation.QiboConsultationClass.Recommend getSimilarMedicalRecommend(int index) {
       return similarMedicalRecommend_.get(index);
     }
     /**
-     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+     * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
      */
     @java.lang.Override
     public apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder getSimilarMedicalRecommendOrBuilder(
         int index) {
       return similarMedicalRecommend_.get(index);
+    }
+
+    public static final int AI_RECOMMEND_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> aiRecommend_;
+    /**
+     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> getAiRecommendList() {
+      return aiRecommend_;
+    }
+    /**
+     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
+        getAiRecommendOrBuilderList() {
+      return aiRecommend_;
+    }
+    /**
+     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+     */
+    @java.lang.Override
+    public int getAiRecommendCount() {
+      return aiRecommend_.size();
+    }
+    /**
+     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+     */
+    @java.lang.Override
+    public apollo.qibo_consultation.QiboConsultationClass.Recommend getAiRecommend(int index) {
+      return aiRecommend_.get(index);
+    }
+    /**
+     * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+     */
+    @java.lang.Override
+    public apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder getAiRecommendOrBuilder(
+        int index) {
+      return aiRecommend_.get(index);
     }
 
     public static final int SUMMARY_FIELD_NUMBER = 3;
@@ -9397,11 +9397,11 @@ public final class QiboConsultationClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < aiRecommend_.size(); i++) {
-        output.writeMessage(1, aiRecommend_.get(i));
-      }
       for (int i = 0; i < similarMedicalRecommend_.size(); i++) {
-        output.writeMessage(2, similarMedicalRecommend_.get(i));
+        output.writeMessage(1, similarMedicalRecommend_.get(i));
+      }
+      for (int i = 0; i < aiRecommend_.size(); i++) {
+        output.writeMessage(2, aiRecommend_.get(i));
       }
       for (int i = 0; i < summary_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, summary_.getRaw(i));
@@ -9418,13 +9418,13 @@ public final class QiboConsultationClass {
       if (size != -1) return size;
 
       size = 0;
-      for (int i = 0; i < aiRecommend_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, aiRecommend_.get(i));
-      }
       for (int i = 0; i < similarMedicalRecommend_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, similarMedicalRecommend_.get(i));
+          .computeMessageSize(1, similarMedicalRecommend_.get(i));
+      }
+      for (int i = 0; i < aiRecommend_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, aiRecommend_.get(i));
       }
       {
         int dataSize = 0;
@@ -9453,10 +9453,10 @@ public final class QiboConsultationClass {
       }
       apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse other = (apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse) obj;
 
-      if (!getAiRecommendList()
-          .equals(other.getAiRecommendList())) return false;
       if (!getSimilarMedicalRecommendList()
           .equals(other.getSimilarMedicalRecommendList())) return false;
+      if (!getAiRecommendList()
+          .equals(other.getAiRecommendList())) return false;
       if (!getSummaryList()
           .equals(other.getSummaryList())) return false;
       if (!getTeachingMaterialList()
@@ -9472,13 +9472,13 @@ public final class QiboConsultationClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getAiRecommendCount() > 0) {
-        hash = (37 * hash) + AI_RECOMMEND_FIELD_NUMBER;
-        hash = (53 * hash) + getAiRecommendList().hashCode();
-      }
       if (getSimilarMedicalRecommendCount() > 0) {
         hash = (37 * hash) + SIMILAR_MEDICAL_RECOMMEND_FIELD_NUMBER;
         hash = (53 * hash) + getSimilarMedicalRecommendList().hashCode();
+      }
+      if (getAiRecommendCount() > 0) {
+        hash = (37 * hash) + AI_RECOMMEND_FIELD_NUMBER;
+        hash = (53 * hash) + getAiRecommendList().hashCode();
       }
       if (getSummaryCount() > 0) {
         hash = (37 * hash) + SUMMARY_FIELD_NUMBER;
@@ -9619,18 +9619,18 @@ public final class QiboConsultationClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (aiRecommendBuilder_ == null) {
-          aiRecommend_ = java.util.Collections.emptyList();
-        } else {
-          aiRecommend_ = null;
-          aiRecommendBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
         if (similarMedicalRecommendBuilder_ == null) {
           similarMedicalRecommend_ = java.util.Collections.emptyList();
         } else {
           similarMedicalRecommend_ = null;
           similarMedicalRecommendBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        if (aiRecommendBuilder_ == null) {
+          aiRecommend_ = java.util.Collections.emptyList();
+        } else {
+          aiRecommend_ = null;
+          aiRecommendBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
         summary_ =
@@ -9675,23 +9675,23 @@ public final class QiboConsultationClass {
       }
 
       private void buildPartialRepeatedFields(apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse result) {
-        if (aiRecommendBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            aiRecommend_ = java.util.Collections.unmodifiableList(aiRecommend_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.aiRecommend_ = aiRecommend_;
-        } else {
-          result.aiRecommend_ = aiRecommendBuilder_.build();
-        }
         if (similarMedicalRecommendBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             similarMedicalRecommend_ = java.util.Collections.unmodifiableList(similarMedicalRecommend_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.similarMedicalRecommend_ = similarMedicalRecommend_;
         } else {
           result.similarMedicalRecommend_ = similarMedicalRecommendBuilder_.build();
+        }
+        if (aiRecommendBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            aiRecommend_ = java.util.Collections.unmodifiableList(aiRecommend_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.aiRecommend_ = aiRecommend_;
+        } else {
+          result.aiRecommend_ = aiRecommendBuilder_.build();
         }
         if (teachingMaterialBuilder_ == null) {
           if (((bitField0_ & 0x00000008) != 0)) {
@@ -9756,37 +9756,11 @@ public final class QiboConsultationClass {
 
       public Builder mergeFrom(apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse other) {
         if (other == apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse.getDefaultInstance()) return this;
-        if (aiRecommendBuilder_ == null) {
-          if (!other.aiRecommend_.isEmpty()) {
-            if (aiRecommend_.isEmpty()) {
-              aiRecommend_ = other.aiRecommend_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureAiRecommendIsMutable();
-              aiRecommend_.addAll(other.aiRecommend_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.aiRecommend_.isEmpty()) {
-            if (aiRecommendBuilder_.isEmpty()) {
-              aiRecommendBuilder_.dispose();
-              aiRecommendBuilder_ = null;
-              aiRecommend_ = other.aiRecommend_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              aiRecommendBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getAiRecommendFieldBuilder() : null;
-            } else {
-              aiRecommendBuilder_.addAllMessages(other.aiRecommend_);
-            }
-          }
-        }
         if (similarMedicalRecommendBuilder_ == null) {
           if (!other.similarMedicalRecommend_.isEmpty()) {
             if (similarMedicalRecommend_.isEmpty()) {
               similarMedicalRecommend_ = other.similarMedicalRecommend_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureSimilarMedicalRecommendIsMutable();
               similarMedicalRecommend_.addAll(other.similarMedicalRecommend_);
@@ -9799,12 +9773,38 @@ public final class QiboConsultationClass {
               similarMedicalRecommendBuilder_.dispose();
               similarMedicalRecommendBuilder_ = null;
               similarMedicalRecommend_ = other.similarMedicalRecommend_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               similarMedicalRecommendBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getSimilarMedicalRecommendFieldBuilder() : null;
             } else {
               similarMedicalRecommendBuilder_.addAllMessages(other.similarMedicalRecommend_);
+            }
+          }
+        }
+        if (aiRecommendBuilder_ == null) {
+          if (!other.aiRecommend_.isEmpty()) {
+            if (aiRecommend_.isEmpty()) {
+              aiRecommend_ = other.aiRecommend_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureAiRecommendIsMutable();
+              aiRecommend_.addAll(other.aiRecommend_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.aiRecommend_.isEmpty()) {
+            if (aiRecommendBuilder_.isEmpty()) {
+              aiRecommendBuilder_.dispose();
+              aiRecommendBuilder_ = null;
+              aiRecommend_ = other.aiRecommend_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              aiRecommendBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getAiRecommendFieldBuilder() : null;
+            } else {
+              aiRecommendBuilder_.addAllMessages(other.aiRecommend_);
             }
           }
         }
@@ -9875,11 +9875,11 @@ public final class QiboConsultationClass {
                     input.readMessage(
                         apollo.qibo_consultation.QiboConsultationClass.Recommend.parser(),
                         extensionRegistry);
-                if (aiRecommendBuilder_ == null) {
-                  ensureAiRecommendIsMutable();
-                  aiRecommend_.add(m);
+                if (similarMedicalRecommendBuilder_ == null) {
+                  ensureSimilarMedicalRecommendIsMutable();
+                  similarMedicalRecommend_.add(m);
                 } else {
-                  aiRecommendBuilder_.addMessage(m);
+                  similarMedicalRecommendBuilder_.addMessage(m);
                 }
                 break;
               } // case 10
@@ -9888,11 +9888,11 @@ public final class QiboConsultationClass {
                     input.readMessage(
                         apollo.qibo_consultation.QiboConsultationClass.Recommend.parser(),
                         extensionRegistry);
-                if (similarMedicalRecommendBuilder_ == null) {
-                  ensureSimilarMedicalRecommendIsMutable();
-                  similarMedicalRecommend_.add(m);
+                if (aiRecommendBuilder_ == null) {
+                  ensureAiRecommendIsMutable();
+                  aiRecommend_.add(m);
                 } else {
-                  similarMedicalRecommendBuilder_.addMessage(m);
+                  aiRecommendBuilder_.addMessage(m);
                 }
                 break;
               } // case 18
@@ -9932,252 +9932,12 @@ public final class QiboConsultationClass {
       }
       private int bitField0_;
 
-      private java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> aiRecommend_ =
-        java.util.Collections.emptyList();
-      private void ensureAiRecommendIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          aiRecommend_ = new java.util.ArrayList<apollo.qibo_consultation.QiboConsultationClass.Recommend>(aiRecommend_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.qibo_consultation.QiboConsultationClass.Recommend, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder, apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> aiRecommendBuilder_;
-
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> getAiRecommendList() {
-        if (aiRecommendBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(aiRecommend_);
-        } else {
-          return aiRecommendBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public int getAiRecommendCount() {
-        if (aiRecommendBuilder_ == null) {
-          return aiRecommend_.size();
-        } else {
-          return aiRecommendBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public apollo.qibo_consultation.QiboConsultationClass.Recommend getAiRecommend(int index) {
-        if (aiRecommendBuilder_ == null) {
-          return aiRecommend_.get(index);
-        } else {
-          return aiRecommendBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public Builder setAiRecommend(
-          int index, apollo.qibo_consultation.QiboConsultationClass.Recommend value) {
-        if (aiRecommendBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureAiRecommendIsMutable();
-          aiRecommend_.set(index, value);
-          onChanged();
-        } else {
-          aiRecommendBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public Builder setAiRecommend(
-          int index, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder builderForValue) {
-        if (aiRecommendBuilder_ == null) {
-          ensureAiRecommendIsMutable();
-          aiRecommend_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          aiRecommendBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public Builder addAiRecommend(apollo.qibo_consultation.QiboConsultationClass.Recommend value) {
-        if (aiRecommendBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureAiRecommendIsMutable();
-          aiRecommend_.add(value);
-          onChanged();
-        } else {
-          aiRecommendBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public Builder addAiRecommend(
-          int index, apollo.qibo_consultation.QiboConsultationClass.Recommend value) {
-        if (aiRecommendBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureAiRecommendIsMutable();
-          aiRecommend_.add(index, value);
-          onChanged();
-        } else {
-          aiRecommendBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public Builder addAiRecommend(
-          apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder builderForValue) {
-        if (aiRecommendBuilder_ == null) {
-          ensureAiRecommendIsMutable();
-          aiRecommend_.add(builderForValue.build());
-          onChanged();
-        } else {
-          aiRecommendBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public Builder addAiRecommend(
-          int index, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder builderForValue) {
-        if (aiRecommendBuilder_ == null) {
-          ensureAiRecommendIsMutable();
-          aiRecommend_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          aiRecommendBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public Builder addAllAiRecommend(
-          java.lang.Iterable<? extends apollo.qibo_consultation.QiboConsultationClass.Recommend> values) {
-        if (aiRecommendBuilder_ == null) {
-          ensureAiRecommendIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, aiRecommend_);
-          onChanged();
-        } else {
-          aiRecommendBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public Builder clearAiRecommend() {
-        if (aiRecommendBuilder_ == null) {
-          aiRecommend_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          aiRecommendBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public Builder removeAiRecommend(int index) {
-        if (aiRecommendBuilder_ == null) {
-          ensureAiRecommendIsMutable();
-          aiRecommend_.remove(index);
-          onChanged();
-        } else {
-          aiRecommendBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder getAiRecommendBuilder(
-          int index) {
-        return getAiRecommendFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder getAiRecommendOrBuilder(
-          int index) {
-        if (aiRecommendBuilder_ == null) {
-          return aiRecommend_.get(index);  } else {
-          return aiRecommendBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
-           getAiRecommendOrBuilderList() {
-        if (aiRecommendBuilder_ != null) {
-          return aiRecommendBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(aiRecommend_);
-        }
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder addAiRecommendBuilder() {
-        return getAiRecommendFieldBuilder().addBuilder(
-            apollo.qibo_consultation.QiboConsultationClass.Recommend.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder addAiRecommendBuilder(
-          int index) {
-        return getAiRecommendFieldBuilder().addBuilder(
-            index, apollo.qibo_consultation.QiboConsultationClass.Recommend.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 1;</code>
-       */
-      public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder> 
-           getAiRecommendBuilderList() {
-        return getAiRecommendFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.qibo_consultation.QiboConsultationClass.Recommend, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder, apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
-          getAiRecommendFieldBuilder() {
-        if (aiRecommendBuilder_ == null) {
-          aiRecommendBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.qibo_consultation.QiboConsultationClass.Recommend, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder, apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder>(
-                  aiRecommend_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          aiRecommend_ = null;
-        }
-        return aiRecommendBuilder_;
-      }
-
       private java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> similarMedicalRecommend_ =
         java.util.Collections.emptyList();
       private void ensureSimilarMedicalRecommendIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           similarMedicalRecommend_ = new java.util.ArrayList<apollo.qibo_consultation.QiboConsultationClass.Recommend>(similarMedicalRecommend_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -10185,7 +9945,7 @@ public final class QiboConsultationClass {
           apollo.qibo_consultation.QiboConsultationClass.Recommend, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder, apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> similarMedicalRecommendBuilder_;
 
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> getSimilarMedicalRecommendList() {
         if (similarMedicalRecommendBuilder_ == null) {
@@ -10195,7 +9955,7 @@ public final class QiboConsultationClass {
         }
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public int getSimilarMedicalRecommendCount() {
         if (similarMedicalRecommendBuilder_ == null) {
@@ -10205,7 +9965,7 @@ public final class QiboConsultationClass {
         }
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public apollo.qibo_consultation.QiboConsultationClass.Recommend getSimilarMedicalRecommend(int index) {
         if (similarMedicalRecommendBuilder_ == null) {
@@ -10215,7 +9975,7 @@ public final class QiboConsultationClass {
         }
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public Builder setSimilarMedicalRecommend(
           int index, apollo.qibo_consultation.QiboConsultationClass.Recommend value) {
@@ -10232,7 +9992,7 @@ public final class QiboConsultationClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public Builder setSimilarMedicalRecommend(
           int index, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder builderForValue) {
@@ -10246,7 +10006,7 @@ public final class QiboConsultationClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public Builder addSimilarMedicalRecommend(apollo.qibo_consultation.QiboConsultationClass.Recommend value) {
         if (similarMedicalRecommendBuilder_ == null) {
@@ -10262,7 +10022,7 @@ public final class QiboConsultationClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public Builder addSimilarMedicalRecommend(
           int index, apollo.qibo_consultation.QiboConsultationClass.Recommend value) {
@@ -10279,7 +10039,7 @@ public final class QiboConsultationClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public Builder addSimilarMedicalRecommend(
           apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder builderForValue) {
@@ -10293,7 +10053,7 @@ public final class QiboConsultationClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public Builder addSimilarMedicalRecommend(
           int index, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder builderForValue) {
@@ -10307,7 +10067,7 @@ public final class QiboConsultationClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public Builder addAllSimilarMedicalRecommend(
           java.lang.Iterable<? extends apollo.qibo_consultation.QiboConsultationClass.Recommend> values) {
@@ -10322,12 +10082,12 @@ public final class QiboConsultationClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public Builder clearSimilarMedicalRecommend() {
         if (similarMedicalRecommendBuilder_ == null) {
           similarMedicalRecommend_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           similarMedicalRecommendBuilder_.clear();
@@ -10335,7 +10095,7 @@ public final class QiboConsultationClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public Builder removeSimilarMedicalRecommend(int index) {
         if (similarMedicalRecommendBuilder_ == null) {
@@ -10348,14 +10108,14 @@ public final class QiboConsultationClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder getSimilarMedicalRecommendBuilder(
           int index) {
         return getSimilarMedicalRecommendFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder getSimilarMedicalRecommendOrBuilder(
           int index) {
@@ -10365,7 +10125,7 @@ public final class QiboConsultationClass {
         }
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
            getSimilarMedicalRecommendOrBuilderList() {
@@ -10376,14 +10136,14 @@ public final class QiboConsultationClass {
         }
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder addSimilarMedicalRecommendBuilder() {
         return getSimilarMedicalRecommendFieldBuilder().addBuilder(
             apollo.qibo_consultation.QiboConsultationClass.Recommend.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder addSimilarMedicalRecommendBuilder(
           int index) {
@@ -10391,7 +10151,7 @@ public final class QiboConsultationClass {
             index, apollo.qibo_consultation.QiboConsultationClass.Recommend.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 2;</code>
+       * <code>repeated .apollo.qibo_consultation.Recommend similar_medical_recommend = 1;</code>
        */
       public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder> 
            getSimilarMedicalRecommendBuilderList() {
@@ -10404,12 +10164,252 @@ public final class QiboConsultationClass {
           similarMedicalRecommendBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.qibo_consultation.QiboConsultationClass.Recommend, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder, apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder>(
                   similarMedicalRecommend_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           similarMedicalRecommend_ = null;
         }
         return similarMedicalRecommendBuilder_;
+      }
+
+      private java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> aiRecommend_ =
+        java.util.Collections.emptyList();
+      private void ensureAiRecommendIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          aiRecommend_ = new java.util.ArrayList<apollo.qibo_consultation.QiboConsultationClass.Recommend>(aiRecommend_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.qibo_consultation.QiboConsultationClass.Recommend, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder, apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> aiRecommendBuilder_;
+
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> getAiRecommendList() {
+        if (aiRecommendBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(aiRecommend_);
+        } else {
+          return aiRecommendBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public int getAiRecommendCount() {
+        if (aiRecommendBuilder_ == null) {
+          return aiRecommend_.size();
+        } else {
+          return aiRecommendBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Recommend getAiRecommend(int index) {
+        if (aiRecommendBuilder_ == null) {
+          return aiRecommend_.get(index);
+        } else {
+          return aiRecommendBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public Builder setAiRecommend(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Recommend value) {
+        if (aiRecommendBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAiRecommendIsMutable();
+          aiRecommend_.set(index, value);
+          onChanged();
+        } else {
+          aiRecommendBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public Builder setAiRecommend(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder builderForValue) {
+        if (aiRecommendBuilder_ == null) {
+          ensureAiRecommendIsMutable();
+          aiRecommend_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          aiRecommendBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public Builder addAiRecommend(apollo.qibo_consultation.QiboConsultationClass.Recommend value) {
+        if (aiRecommendBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAiRecommendIsMutable();
+          aiRecommend_.add(value);
+          onChanged();
+        } else {
+          aiRecommendBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public Builder addAiRecommend(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Recommend value) {
+        if (aiRecommendBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAiRecommendIsMutable();
+          aiRecommend_.add(index, value);
+          onChanged();
+        } else {
+          aiRecommendBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public Builder addAiRecommend(
+          apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder builderForValue) {
+        if (aiRecommendBuilder_ == null) {
+          ensureAiRecommendIsMutable();
+          aiRecommend_.add(builderForValue.build());
+          onChanged();
+        } else {
+          aiRecommendBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public Builder addAiRecommend(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder builderForValue) {
+        if (aiRecommendBuilder_ == null) {
+          ensureAiRecommendIsMutable();
+          aiRecommend_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          aiRecommendBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public Builder addAllAiRecommend(
+          java.lang.Iterable<? extends apollo.qibo_consultation.QiboConsultationClass.Recommend> values) {
+        if (aiRecommendBuilder_ == null) {
+          ensureAiRecommendIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, aiRecommend_);
+          onChanged();
+        } else {
+          aiRecommendBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public Builder clearAiRecommend() {
+        if (aiRecommendBuilder_ == null) {
+          aiRecommend_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          aiRecommendBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public Builder removeAiRecommend(int index) {
+        if (aiRecommendBuilder_ == null) {
+          ensureAiRecommendIsMutable();
+          aiRecommend_.remove(index);
+          onChanged();
+        } else {
+          aiRecommendBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder getAiRecommendBuilder(
+          int index) {
+        return getAiRecommendFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder getAiRecommendOrBuilder(
+          int index) {
+        if (aiRecommendBuilder_ == null) {
+          return aiRecommend_.get(index);  } else {
+          return aiRecommendBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
+           getAiRecommendOrBuilderList() {
+        if (aiRecommendBuilder_ != null) {
+          return aiRecommendBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(aiRecommend_);
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder addAiRecommendBuilder() {
+        return getAiRecommendFieldBuilder().addBuilder(
+            apollo.qibo_consultation.QiboConsultationClass.Recommend.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder addAiRecommendBuilder(
+          int index) {
+        return getAiRecommendFieldBuilder().addBuilder(
+            index, apollo.qibo_consultation.QiboConsultationClass.Recommend.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Recommend ai_recommend = 2;</code>
+       */
+      public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder> 
+           getAiRecommendBuilderList() {
+        return getAiRecommendFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.qibo_consultation.QiboConsultationClass.Recommend, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder, apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
+          getAiRecommendFieldBuilder() {
+        if (aiRecommendBuilder_ == null) {
+          aiRecommendBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.qibo_consultation.QiboConsultationClass.Recommend, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder, apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder>(
+                  aiRecommend_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          aiRecommend_ = null;
+        }
+        return aiRecommendBuilder_;
       }
 
       private com.google.protobuf.LazyStringArrayList summary_ =
@@ -11574,24 +11574,24 @@ public final class QiboConsultationClass {
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
-    java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> 
+    java.util.List<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> 
         getExternalTreatsList();
     /**
      * <pre>
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
-    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan getExternalTreats(int index);
+    thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan getExternalTreats(int index);
     /**
      * <pre>
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
     int getExternalTreatsCount();
     /**
@@ -11599,18 +11599,18 @@ public final class QiboConsultationClass {
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
-    java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> 
+    java.util.List<? extends thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder> 
         getExternalTreatsOrBuilderList();
     /**
      * <pre>
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
-    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder getExternalTreatsOrBuilder(
+    thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder getExternalTreatsOrBuilder(
         int index);
 
     /**
@@ -12715,16 +12715,16 @@ public final class QiboConsultationClass {
 
     public static final int EXTERNAL_TREATS_FIELD_NUMBER = 19;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> externalTreats_;
+    private java.util.List<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> externalTreats_;
     /**
      * <pre>
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getExternalTreatsList() {
+    public java.util.List<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> getExternalTreatsList() {
       return externalTreats_;
     }
     /**
@@ -12732,10 +12732,10 @@ public final class QiboConsultationClass {
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> 
+    public java.util.List<? extends thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder> 
         getExternalTreatsOrBuilderList() {
       return externalTreats_;
     }
@@ -12744,7 +12744,7 @@ public final class QiboConsultationClass {
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
     @java.lang.Override
     public int getExternalTreatsCount() {
@@ -12755,10 +12755,10 @@ public final class QiboConsultationClass {
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
     @java.lang.Override
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan getExternalTreats(int index) {
+    public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan getExternalTreats(int index) {
       return externalTreats_.get(index);
     }
     /**
@@ -12766,10 +12766,10 @@ public final class QiboConsultationClass {
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
     @java.lang.Override
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder getExternalTreatsOrBuilder(
+    public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder getExternalTreatsOrBuilder(
         int index) {
       return externalTreats_.get(index);
     }
@@ -14073,9 +14073,9 @@ public final class QiboConsultationClass {
                 break;
               } // case 146
               case 154: {
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan m =
+                thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan m =
                     input.readMessage(
-                        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.parser(),
+                        thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.parser(),
                         extensionRegistry);
                 if (externalTreatsBuilder_ == null) {
                   ensureExternalTreatsIsMutable();
@@ -17605,26 +17605,26 @@ public final class QiboConsultationClass {
         return this;
       }
 
-      private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> externalTreats_ =
+      private java.util.List<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> externalTreats_ =
         java.util.Collections.emptyList();
       private void ensureExternalTreatsIsMutable() {
         if (!((bitField0_ & 0x00100000) != 0)) {
-          externalTreats_ = new java.util.ArrayList<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan>(externalTreats_);
+          externalTreats_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan>(externalTreats_);
           bitField0_ |= 0x00100000;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> externalTreatsBuilder_;
+          thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder> externalTreatsBuilder_;
 
       /**
        * <pre>
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getExternalTreatsList() {
+      public java.util.List<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> getExternalTreatsList() {
         if (externalTreatsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(externalTreats_);
         } else {
@@ -17636,7 +17636,7 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public int getExternalTreatsCount() {
         if (externalTreatsBuilder_ == null) {
@@ -17650,9 +17650,9 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan getExternalTreats(int index) {
+      public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan getExternalTreats(int index) {
         if (externalTreatsBuilder_ == null) {
           return externalTreats_.get(index);
         } else {
@@ -17664,10 +17664,10 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder setExternalTreats(
-          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan value) {
+          int index, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan value) {
         if (externalTreatsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -17685,10 +17685,10 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder setExternalTreats(
-          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder builderForValue) {
+          int index, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder builderForValue) {
         if (externalTreatsBuilder_ == null) {
           ensureExternalTreatsIsMutable();
           externalTreats_.set(index, builderForValue.build());
@@ -17703,9 +17703,9 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public Builder addExternalTreats(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan value) {
+      public Builder addExternalTreats(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan value) {
         if (externalTreatsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -17723,10 +17723,10 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder addExternalTreats(
-          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan value) {
+          int index, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan value) {
         if (externalTreatsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -17744,10 +17744,10 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder addExternalTreats(
-          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder builderForValue) {
+          thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder builderForValue) {
         if (externalTreatsBuilder_ == null) {
           ensureExternalTreatsIsMutable();
           externalTreats_.add(builderForValue.build());
@@ -17762,10 +17762,10 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder addExternalTreats(
-          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder builderForValue) {
+          int index, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder builderForValue) {
         if (externalTreatsBuilder_ == null) {
           ensureExternalTreatsIsMutable();
           externalTreats_.add(index, builderForValue.build());
@@ -17780,10 +17780,10 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder addAllExternalTreats(
-          java.lang.Iterable<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> values) {
+          java.lang.Iterable<? extends thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> values) {
         if (externalTreatsBuilder_ == null) {
           ensureExternalTreatsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -17799,7 +17799,7 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder clearExternalTreats() {
         if (externalTreatsBuilder_ == null) {
@@ -17816,7 +17816,7 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder removeExternalTreats(int index) {
         if (externalTreatsBuilder_ == null) {
@@ -17833,9 +17833,9 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder getExternalTreatsBuilder(
+      public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder getExternalTreatsBuilder(
           int index) {
         return getExternalTreatsFieldBuilder().getBuilder(index);
       }
@@ -17844,9 +17844,9 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder getExternalTreatsOrBuilder(
+      public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder getExternalTreatsOrBuilder(
           int index) {
         if (externalTreatsBuilder_ == null) {
           return externalTreats_.get(index);  } else {
@@ -17858,9 +17858,9 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> 
+      public java.util.List<? extends thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder> 
            getExternalTreatsOrBuilderList() {
         if (externalTreatsBuilder_ != null) {
           return externalTreatsBuilder_.getMessageOrBuilderList();
@@ -17873,41 +17873,41 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder addExternalTreatsBuilder() {
+      public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder addExternalTreatsBuilder() {
         return getExternalTreatsFieldBuilder().addBuilder(
-            apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.getDefaultInstance());
+            thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.getDefaultInstance());
       }
       /**
        * <pre>
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder addExternalTreatsBuilder(
+      public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder addExternalTreatsBuilder(
           int index) {
         return getExternalTreatsFieldBuilder().addBuilder(
-            index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.getDefaultInstance());
+            index, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.getDefaultInstance());
       }
       /**
        * <pre>
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder> 
+      public java.util.List<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder> 
            getExternalTreatsBuilderList() {
         return getExternalTreatsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> 
+          thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder> 
           getExternalTreatsFieldBuilder() {
         if (externalTreatsBuilder_ == null) {
           externalTreatsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder>(
+              thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder>(
                   externalTreats_,
                   ((bitField0_ & 0x00100000) != 0),
                   getParentForChildren(),
@@ -30747,55 +30747,55 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "ogle/api/annotations.proto\0328apollo/assis" +
       "ted_consultation/assisted_consultation.p" +
       "roto\032<apollo/external_treatment_plan/ext" +
-      "ernal_treatment_plan.proto\"\"\n\017MainSuitRe" +
-      "quest\022\017\n\007keyword\030\001 \001(\t\"I\n\020MainSuitRespon" +
-      "se\0225\n\005items\030\001 \003(\0132&.apollo.qibo_consulta" +
-      "tion.MainSuitItem\"*\n\014MainSuitItem\022\014\n\004nam" +
-      "e\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\"\200\003\n\023ConsultationRe" +
-      "quest\0221\n\tmain_suit\030\001 \003(\0132\036.apollo.qibo_c" +
-      "onsultation.item\022.\n\006status\030\002 \003(\0132\036.apoll" +
-      "o.qibo_consultation.item\0228\n\020operation_st" +
-      "atus\030\003 \003(\0132\036.apollo.qibo_consultation.it" +
-      "em\022\013\n\003sex\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\017\n\007content\030" +
-      "\006 \003(\t\022\016\n\006tongue\030\007 \003(\t\022\r\n\005pulse\030\010 \003(\t\022\024\n\014" +
-      "ai_recommend\030\t \001(\010\022$\n\034main_suit_free_inp" +
-      "ut_content\030\n \003(\t\022\037\n\027main_suit_input_keyw" +
-      "ord\030\013 \003(\t\022%\n\035present_history_input_keywo" +
-      "rd\030\014 \003(\t\"S\n\024ConsultationResponse\022-\n\005item" +
-      "s\030\001 \003(\0132\036.apollo.qibo_consultation.item\022" +
-      "\014\n\004mark\030\002 \001(\t\"\221\002\n\004item\022\n\n\002id\030\001 \001(\t\022\014\n\004na" +
-      "me\030\002 \001(\t\0228\n\020attribute_select\030\003 \003(\0132\036.apo" +
-      "llo.qibo_consultation.item\022\020\n\010position\030\004" +
-      " \001(\003\022\021\n\toperation\030\005 \001(\003\0222\n\nsubject_to\030\006 " +
-      "\003(\0132\036.apollo.qibo_consultation.item\022/\n\007c" +
-      "ontent\030\007 \003(\0132\036.apollo.qibo_consultation." +
-      "item\022\016\n\006source\030\010 \001(\003\022\013\n\003sex\030\t \001(\t\022\016\n\006sin" +
-      "gle\030\n \001(\t\"\360\001\n\032TreatmentRecommendResponse" +
-      "\0229\n\014ai_recommend\030\001 \003(\0132#.apollo.qibo_con" +
-      "sultation.Recommend\022F\n\031similar_medical_r" +
-      "ecommend\030\002 \003(\0132#.apollo.qibo_consultatio" +
-      "n.Recommend\022\017\n\007summary\030\003 \003(\t\022>\n\021teaching" +
-      "_material\030\004 \003(\0132#.apollo.qibo_consultati" +
-      "on.Recommend\"\246\006\n\tRecommend\022\027\n\017medical_re" +
-      "cords\030\001 \001(\t\0228\n\007symptom\030\002 \003(\0132\'.apollo.qi" +
-      "bo_consultation.DiagnosisItem\022E\n\024chinese" +
-      "_disease_name\030\003 \003(\0132\'.apollo.qibo_consul" +
-      "tation.DiagnosisItem\022E\n\024western_disease_" +
-      "name\030\004 \003(\0132\'.apollo.qibo_consultation.Di" +
-      "agnosisItem\022\021\n\ttreatment\030\005 \003(\t\022\016\n\006report" +
-      "\030\006 \003(\t\022\022\n\nprovenance\030\007 \003(\t\022\025\n\rdoctor_adv" +
-      "ice\030\010 \003(\t\022\037\n\027chinese_patent_medicine\030\t \003" +
-      "(\t\022\032\n\022external_treatment\030\n \003(\t\022\024\n\014diet_t" +
-      "herapy\030\013 \003(\t\022B\n\021prescription_info\030\014 \003(\0132" +
-      "\'.apollo.qibo_consultation.DiagnosisItem" +
-      "\022T\n\031display_prescription_info\030\026 \003(\01321.ap" +
-      "ollo.qibo_consultation.DisplayPrescripti" +
-      "onInfo\022\r\n\005score\030\r \001(\002\022\021\n\tmain_suit\030\016 \003(\t" +
-      "\022\027\n\017disease_symptom\030\017 \003(\t\022\025\n\rcoated_tong" +
-      "ue\030\020 \003(\t\022\026\n\016tongue_quality\030\021 \003(\t\022\025\n\rpuls" +
-      "e_pattern\030\022 \003(\t\022\016\n\006coding\030\024 \003(\003\022N\n\017exter" +
-      "nal_treats\030\023 \003(\01325.apollo.external_treat" +
-      "ment_plan.ExternalTreatmentPlan\022\034\n\024sympt" +
+      "ernal_treatment_plan.proto\032\026thallo/plan/" +
+      "plan.proto\"\"\n\017MainSuitRequest\022\017\n\007keyword" +
+      "\030\001 \001(\t\"I\n\020MainSuitResponse\0225\n\005items\030\001 \003(" +
+      "\0132&.apollo.qibo_consultation.MainSuitIte" +
+      "m\"*\n\014MainSuitItem\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030" +
+      "\002 \001(\t\"\200\003\n\023ConsultationRequest\0221\n\tmain_su" +
+      "it\030\001 \003(\0132\036.apollo.qibo_consultation.item" +
+      "\022.\n\006status\030\002 \003(\0132\036.apollo.qibo_consultat" +
+      "ion.item\0228\n\020operation_status\030\003 \003(\0132\036.apo" +
+      "llo.qibo_consultation.item\022\013\n\003sex\030\004 \001(\003\022" +
+      "\013\n\003age\030\005 \001(\003\022\017\n\007content\030\006 \003(\t\022\016\n\006tongue\030" +
+      "\007 \003(\t\022\r\n\005pulse\030\010 \003(\t\022\024\n\014ai_recommend\030\t \001" +
+      "(\010\022$\n\034main_suit_free_input_content\030\n \003(\t" +
+      "\022\037\n\027main_suit_input_keyword\030\013 \003(\t\022%\n\035pre" +
+      "sent_history_input_keyword\030\014 \003(\t\"S\n\024Cons" +
+      "ultationResponse\022-\n\005items\030\001 \003(\0132\036.apollo" +
+      ".qibo_consultation.item\022\014\n\004mark\030\002 \001(\t\"\221\002" +
+      "\n\004item\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\0228\n\020attr" +
+      "ibute_select\030\003 \003(\0132\036.apollo.qibo_consult" +
+      "ation.item\022\020\n\010position\030\004 \001(\003\022\021\n\toperatio" +
+      "n\030\005 \001(\003\0222\n\nsubject_to\030\006 \003(\0132\036.apollo.qib" +
+      "o_consultation.item\022/\n\007content\030\007 \003(\0132\036.a" +
+      "pollo.qibo_consultation.item\022\016\n\006source\030\010" +
+      " \001(\003\022\013\n\003sex\030\t \001(\t\022\016\n\006single\030\n \001(\t\"\360\001\n\032Tr" +
+      "eatmentRecommendResponse\022F\n\031similar_medi" +
+      "cal_recommend\030\001 \003(\0132#.apollo.qibo_consul" +
+      "tation.Recommend\0229\n\014ai_recommend\030\002 \003(\0132#" +
+      ".apollo.qibo_consultation.Recommend\022\017\n\007s" +
+      "ummary\030\003 \003(\t\022>\n\021teaching_material\030\004 \003(\0132" +
+      "#.apollo.qibo_consultation.Recommend\"\216\006\n" +
+      "\tRecommend\022\027\n\017medical_records\030\001 \001(\t\0228\n\007s" +
+      "ymptom\030\002 \003(\0132\'.apollo.qibo_consultation." +
+      "DiagnosisItem\022E\n\024chinese_disease_name\030\003 " +
+      "\003(\0132\'.apollo.qibo_consultation.Diagnosis" +
+      "Item\022E\n\024western_disease_name\030\004 \003(\0132\'.apo" +
+      "llo.qibo_consultation.DiagnosisItem\022\021\n\tt" +
+      "reatment\030\005 \003(\t\022\016\n\006report\030\006 \003(\t\022\022\n\nproven" +
+      "ance\030\007 \003(\t\022\025\n\rdoctor_advice\030\010 \003(\t\022\037\n\027chi" +
+      "nese_patent_medicine\030\t \003(\t\022\032\n\022external_t" +
+      "reatment\030\n \003(\t\022\024\n\014diet_therapy\030\013 \003(\t\022B\n\021" +
+      "prescription_info\030\014 \003(\0132\'.apollo.qibo_co" +
+      "nsultation.DiagnosisItem\022T\n\031display_pres" +
+      "cription_info\030\026 \003(\01321.apollo.qibo_consul" +
+      "tation.DisplayPrescriptionInfo\022\r\n\005score\030" +
+      "\r \001(\002\022\021\n\tmain_suit\030\016 \003(\t\022\027\n\017disease_symp" +
+      "tom\030\017 \003(\t\022\025\n\rcoated_tongue\030\020 \003(\t\022\026\n\016tong" +
+      "ue_quality\030\021 \003(\t\022\025\n\rpulse_pattern\030\022 \003(\t\022" +
+      "\016\n\006coding\030\024 \003(\003\0226\n\017external_treats\030\023 \003(\013" +
+      "2\035.thallo.ExternalTreatmentPlan\022\034\n\024sympt" +
       "om_presentation\030\025 \001(\t\"5\n\027DisplayPrescrip" +
       "tionInfo\022\014\n\004name\030\001 \001(\t\022\014\n\004data\030\002 \001(\t\"\320\001\n" +
       "\rDiagnosisItem\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t" +
@@ -30872,6 +30872,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
           com.google.api.AnnotationsProto.getDescriptor(),
           apollo.assisted_consultation.AssistedConsultationOuterClass.getDescriptor(),
           apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor(),
+          thallo.ThalloExternalTreatmentPlan.getDescriptor(),
         });
     internal_static_apollo_qibo_consultation_MainSuitRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -30914,7 +30915,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
     internal_static_apollo_qibo_consultation_TreatmentRecommendResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_TreatmentRecommendResponse_descriptor,
-        new java.lang.String[] { "AiRecommend", "SimilarMedicalRecommend", "Summary", "TeachingMaterial", });
+        new java.lang.String[] { "SimilarMedicalRecommend", "AiRecommend", "Summary", "TeachingMaterial", });
     internal_static_apollo_qibo_consultation_Recommend_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_qibo_consultation_Recommend_fieldAccessorTable = new
@@ -31007,6 +31008,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
     com.google.api.AnnotationsProto.getDescriptor();
     apollo.assisted_consultation.AssistedConsultationOuterClass.getDescriptor();
     apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor();
+    thallo.ThalloExternalTreatmentPlan.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

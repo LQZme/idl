@@ -462,6 +462,8 @@ func (m *SensorData) validate(all bool) error {
 
 	// no validation rules for Value
 
+	// no validation rules for Code
+
 	if len(errors) > 0 {
 		return SensorDataMultiError(errors)
 	}

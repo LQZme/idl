@@ -345,6 +345,39 @@
 				]
 			}
 		},
+		"/device-manage/select-device-list": {
+			"post": {
+				"operationId": "DeviceService_selectDeviceList",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceSelectDeviceListRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceSelectDeviceListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取通用设备列表信息",
+				"tags": [
+					"DeviceService"
+				]
+			}
+		},
 		"/device-manage/service-count": {
 			"get": {
 				"operationId": "DeviceService_QueryServiceNumByTimeRange",
@@ -451,6 +484,39 @@
 				]
 			}
 		},
+		"/device-manage/update": {
+			"post": {
+				"operationId": "DeviceService_UpdateDevice",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceUpdateDeviceRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceUpdateDeviceResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新设备信息",
+				"tags": [
+					"DeviceService"
+				]
+			}
+		},
 		"/device-manage/usage-history": {
 			"post": {
 				"operationId": "DeviceService_QueryDeviceLog",
@@ -484,6 +550,204 @@
 				]
 			}
 		},
+		"/device-model/create_or_update": {
+			"post": {
+				"operationId": "DeviceModelService_CreateOrUpdateDeviceModel",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceCreateDeviceModelRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCreateDeviceModelResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "新建或更新设备型号信息",
+				"tags": [
+					"DeviceModelService"
+				]
+			}
+		},
+		"/device-model/page": {
+			"post": {
+				"operationId": "DeviceModelService_QueryDeviceModelPage",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceQueryDeviceModelPageRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceQueryDeviceModelPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "设备型号管理分页列表",
+				"tags": [
+					"DeviceModelService"
+				]
+			}
+		},
+		"/device-model/query-by-type": {
+			"post": {
+				"operationId": "DeviceModelService_QueryDeviceModelByType",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceQueryDeviceModelByTypeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceQueryDeviceModelByTypeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过设备类型查询设备型号信息",
+				"tags": [
+					"DeviceModelService"
+				]
+			}
+		},
+		"/device-model/queryEnableListByType": {
+			"get": {
+				"operationId": "DeviceModelService_QueryEnableDeviceModelByType",
+				"parameters": [
+					{
+						"description": "设备类型",
+						"format": "int32",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceQueryDeviceModelByTypeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过设备类型查询设备型号信息",
+				"tags": [
+					"DeviceModelService"
+				]
+			}
+		},
+		"/device-model/query_by_plan_type": {
+			"post": {
+				"operationId": "DeviceModelService_QueryDeviceByPlanType",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceQueryDeviceByPlanTypeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceQueryDeviceByPlanTypeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过外治方案code获取支持的设备信息",
+				"tags": [
+					"DeviceModelService"
+				]
+			}
+		},
+		"/device-model/update-status": {
+			"post": {
+				"operationId": "DeviceModelService_UpdateDeviceModelStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceUpdateDeviceModelStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceUpdateDeviceModelStatusResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新设备型号状态",
+				"tags": [
+					"DeviceModelService"
+				]
+			}
+		},
 		"/infrared-check/UpdateContentByCheckId": {
 			"post": {
 				"operationId": "CheckService_UpdateContentByCheckId",
@@ -512,6 +776,39 @@
 					}
 				},
 				"summary": "根据检查id修改检查内容",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
+		"/infrared-check/clinicCheck/batchUpdateCheckInfo": {
+			"post": {
+				"operationId": "CheckService_BatchUpdateCheckInfo",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceBatchUpdateCheckInfoRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceBatchUpdateCheckInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据检查ids批量更新检查信息某些字段接口",
 				"tags": [
 					"CheckService"
 				]
@@ -578,6 +875,105 @@
 					}
 				},
 				"summary": "根据checkIds批量获取检查列表信息",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
+		"/infrared-check/clinicCheck/getCheckListByParams": {
+			"post": {
+				"operationId": "CheckService_GetCheckListByParams",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceCheckParamsRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckListVoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据条件查询除了已取消状态的所有检查",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
+		"/infrared-check/clinicCheck/getConstitutionCheckListByConstitutionPatientId": {
+			"post": {
+				"operationId": "CheckService_GetConstitutionCheckListByConstitutionPatientId",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceConstitutionPatientIdRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceConstitutionCheckListVoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据体质患者记录id查询相应的检查列表",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
+		"/infrared-check/clinicCheck/getConstitutionPatientListByParams": {
+			"post": {
+				"operationId": "CheckService_GetConstitutionPatientListByParams",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceConstitutionPatientRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceConstitutionPatientListVoPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据条件查询已发布体质健康报告的患者列表",
 				"tags": [
 					"CheckService"
 				]
@@ -2029,6 +2425,145 @@
 				]
 			}
 		},
+		"/openapi/v1/charge": {
+			"post": {
+				"operationId": "Openapi_ChargeCreateTCharge",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalTCharge"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建收费单",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/charge/payment": {
+			"put": {
+				"operationId": "Openapi_PaymentTCharge",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalListChargeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量缴费",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/charge/refunds": {
+			"get": {
+				"operationId": "Openapi_RefundsTCharge",
+				"parameters": [
+					{
+						"description": "订单id",
+						"in": "query",
+						"name": "orderId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "1 2退款",
+						"format": "int32",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "取消/退费",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/charge/third": {
+			"post": {
+				"operationId": "Openapi_GetTChargeByThirdIds",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalThirdRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalListChargeRequest"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过三方id批量查询缴费单",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/check": {
 			"post": {
 				"operationId": "Openapi_CreatePatientCheck",
@@ -2325,6 +2860,206 @@
 					}
 				},
 				"summary": "根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/device/create_bind": {
+			"post": {
+				"operationId": "Openapi_AddDeviceAndBindMechanism",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1AddDeviceAndBindMechanismRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1AddDeviceAndBindMechanismResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "添加设备并绑定机构",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/device/enable_list": {
+			"get": {
+				"operationId": "Openapi_QueryEnableDeviceModelByType",
+				"parameters": [
+					{
+						"description": "设备类型",
+						"format": "int32",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceQueryDeviceModelByTypeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过设备类型查询设备型号信息",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/device/unbind": {
+			"post": {
+				"operationId": "Openapi_UnbindDevice",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceUnBindRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceUnBindResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "解除绑定",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/device/update": {
+			"post": {
+				"operationId": "Openapi_UpdateDevice",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceUpdateDeviceRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceUpdateDeviceResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新设备信息",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/drug/update": {
+			"post": {
+				"operationId": "Openapi_CreateOrUpdate",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicamentStoreFromOutsideRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "第三方药品入库",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/externalTreatment/charge": {
+			"post": {
+				"operationId": "Openapi_SyncExternalTreatmentCharge",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1ExternalTreatmentChargeParam"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "同步外治缴费",
 				"tags": [
 					"Openapi"
 				]
@@ -2662,6 +3397,100 @@
 				]
 			}
 		},
+		"/openapi/v1/external_treatment_plan/listByType": {
+			"get": {
+				"operationId": "OpenApiService_ExternalTreatmentPlanListByType",
+				"parameters": [
+					{
+						"description": "类型",
+						"format": "int32",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "编码",
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "关键词检索",
+						"in": "query",
+						"name": "searchBody",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentPlanListByTypeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据外治类型检索",
+				"tags": [
+					"OpenApiService"
+				]
+			}
+		},
+		"/openapi/v1/external_treatment_plan/list_by_type": {
+			"get": {
+				"operationId": "Openapi_ExternalTreatmentPlanListByType",
+				"parameters": [
+					{
+						"description": "类型",
+						"format": "int32",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "编码",
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "关键词检索",
+						"in": "query",
+						"name": "searchBody",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentPlanListByTypeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据外治类型检索",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/external_treatment_plan/mechanism": {
 			"get": {
 				"operationId": "OpenApiService_ExternalTreatmentPlanMechanism",
@@ -2720,6 +3549,40 @@
 				"summary": "获取全部外治类型",
 				"tags": [
 					"OpenApiService"
+				]
+			}
+		},
+		"/openapi/v1/external_treatment_plan_allocation": {
+			"post": {
+				"operationId": "Openapi_ExternalTreatmentEmpower",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloAuthorizeCreate"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "授权外治方案",
+				"tags": [
+					"Openapi"
 				]
 			}
 		},
@@ -2812,6 +3675,242 @@
 					}
 				},
 				"summary": "根据检查号获取检查生成的报告列表",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/mechanism/info": {
+			"get": {
+				"operationId": "Openapi_GetMechanismInfo",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanism_infoMechanismInfoItem"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构信息",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/medicalAdvice/update": {
+			"post": {
+				"operationId": "Openapi_MedicalAdviceUpdate",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloCreateUpdateResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存外治方案",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/medical_record": {
+			"put": {
+				"operationId": "Openapi_UpdateMedicalRecord",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medical_recordMedicalRecord"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新病历（素问）",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/medicine_diagnosis/search": {
+			"get": {
+				"operationId": "Openapi_MedicineDiagnosisSearch",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "诊断类型",
+						"format": "int64",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/apollomedicine_diagnosisListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "诊断字典搜索",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/oidc/code": {
+			"post": {
+				"operationId": "Openapi_GetAuthCode",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1GenAuthorizationCodeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1GenAuthorizationCodeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取认证code",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/organization": {
+			"post": {
+				"operationId": "Openapi_CreateOrganization",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1CreateOrganizationReq"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建机构",
+				"tags": [
+					"Openapi"
+				]
+			},
+			"put": {
+				"operationId": "Openapi_UpdateOrganizationName",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1UpdateOrganizationNameReq"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "修改机构名称",
 				"tags": [
 					"Openapi"
 				]
@@ -2940,6 +4039,38 @@
 					}
 				},
 				"summary": "创建患者主索引",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/patient/image/{checkId}": {
+			"get": {
+				"operationId": "Openapi_TPatientImage",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "path",
+						"name": "checkId",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalTPatientImage"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据检查号获取舌面脉原始图像数据",
 				"tags": [
 					"Openapi"
 				]
@@ -3807,6 +4938,40 @@
 				]
 			}
 		},
+		"/openapi/v1/prescription": {
+			"post": {
+				"operationId": "Openapi_CreatePrescription",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1CreatePrescriptionRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建饮片、颗粒等处方信息",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/report/detail/{report_id}": {
 			"get": {
 				"operationId": "Openapi_MedicalReportDetail",
@@ -3864,6 +5029,37 @@
 					}
 				},
 				"summary": "根据报告id获取报告pdf string",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/syndrome/search": {
+			"get": {
+				"operationId": "Openapi_SyndromeSearch",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/apollosyndromeListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "证候字典搜索",
 				"tags": [
 					"Openapi"
 				]
@@ -5655,7 +6851,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/medicalthirdRequest"
+							"$ref": "#/definitions/medicalThirdRequest"
 						}
 					}
 				],
@@ -13329,6 +14525,43 @@
 						"name": "name",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "联系电话",
+						"in": "query",
+						"name": "tel",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它",
+						"format": "int64",
+						"in": "query",
+						"name": "mechanism_nature",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构类型 1: 医疗",
+						"format": "int64",
+						"in": "query",
+						"name": "mechanism_type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -13856,7 +15089,7 @@
 		},
 		"/v1/mechanism_info": {
 			"get": {
-				"operationId": "MechanismInfo_GetMechanismInfo",
+				"operationId": "MechanismInfoService_GetMechanismInfo",
 				"parameters": [
 					{
 						"format": "int64",
@@ -13868,6 +15101,43 @@
 					{
 						"in": "query",
 						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "联系电话",
+						"in": "query",
+						"name": "tel",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它",
+						"format": "int64",
+						"in": "query",
+						"name": "mechanism_nature",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构类型 1: 医疗",
+						"format": "int64",
+						"in": "query",
+						"name": "mechanism_type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
 						"required": false,
 						"type": "string"
 					}
@@ -13886,8 +15156,72 @@
 						}
 					}
 				},
+				"summary": "获取机构信息列表",
 				"tags": [
-					"MechanismInfo"
+					"MechanismInfoService"
+				]
+			},
+			"post": {
+				"operationId": "MechanismInfoService_SaveMechanismInfo",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mechanism_infoSaveMechanismInfoParams"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "添加编辑机构信息",
+				"tags": [
+					"MechanismInfoService"
+				]
+			}
+		},
+		"/v1/mechanism_info/{mechanism_code}": {
+			"get": {
+				"operationId": "MechanismInfoService_QueryMechanismInfo",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "mechanism_code",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanism_infoMechanismInfoItem"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "查询机构信息",
+				"tags": [
+					"MechanismInfoService"
 				]
 			}
 		},
@@ -14207,6 +15541,72 @@
 						}
 					}
 				},
+				"tags": [
+					"MedicalRecordInspectService"
+				]
+			}
+		},
+		"/v1/medical/record/inspect/check_id": {
+			"put": {
+				"operationId": "MedicalRecordInspectService_UpdateTMedicalRecordInspectByCheckId",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordInspectByCheckIdRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordInspectResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新检查记录数据",
+				"tags": [
+					"MedicalRecordInspectService"
+				]
+			}
+		},
+		"/v1/medical/record/inspect/check_ids": {
+			"put": {
+				"operationId": "MedicalRecordInspectService_batchUpdateTMedicalRecordInspectByCheckIds",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalBatchUpdateTMedicalRecordInspectByCheckIdRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalBatchUpdateTMedicalRecordInspectByCheckIdResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新检查记录数据",
 				"tags": [
 					"MedicalRecordInspectService"
 				]
@@ -15842,14 +17242,170 @@
 				]
 			}
 		},
-		"/v1/medicinal_material": {
-			"get": {
-				"operationId": "MedicinalMaterialService_List",
+		"/v1/medicament/mapping/delete": {
+			"delete": {
+				"operationId": "MedicamentMaterialMappingService_Delete",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "integer"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicinal_materialListResponse"
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"MedicamentMaterialMappingService"
+				]
+			}
+		},
+		"/v1/medicament/mapping/page": {
+			"get": {
+				"operationId": "MedicamentMaterialMappingService_Page",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaMappingPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "分页",
+				"tags": [
+					"MedicamentMaterialMappingService"
+				]
+			}
+		},
+		"/v1/medicament/mapping/save": {
+			"post": {
+				"operationId": "MedicamentMaterialMappingService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaMappingAddRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "新建",
+				"tags": [
+					"MedicamentMaterialMappingService"
+				]
+			}
+		},
+		"/v1/medicament/mapping/update": {
+			"put": {
+				"operationId": "MedicamentMaterialMappingService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaMappingUpdateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"MedicamentMaterialMappingService"
+				]
+			}
+		},
+		"/v1/medicinal_material": {
+			"get": {
+				"operationId": "MedicinalMaterialService_List",
+				"parameters": [
+					{
+						"description": "处方类型 1:饮片 2:颗粒",
+						"format": "int32",
+						"in": "query",
+						"name": "prescription_type",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaListResponse"
 						}
 					},
 					"default": {
@@ -15863,74 +17419,20 @@
 				"tags": [
 					"MedicinalMaterialService"
 				]
-			},
-			"post": {
-				"operationId": "MedicinalMaterialService_Create",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/medicinal_materialMedicinalMaterial"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicinal_materialMedicinalMaterial"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建",
-				"tags": [
-					"MedicinalMaterialService"
-				]
-			},
-			"put": {
-				"operationId": "MedicinalMaterialService_Update",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/medicinal_materialMedicinalMaterial"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicinal_materialMedicinalMaterial"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "更新",
-				"tags": [
-					"MedicinalMaterialService"
-				]
 			}
 		},
 		"/v1/medicinal_material/search": {
 			"get": {
 				"operationId": "MedicinalMaterialService_Search",
 				"parameters": [
+					{
+						"description": "处方类型 1:饮片 2:颗粒",
+						"format": "int32",
+						"in": "query",
+						"name": "prescription_type",
+						"required": false,
+						"type": "integer"
+					},
 					{
 						"in": "query",
 						"name": "search_body",
@@ -15942,7 +17444,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicinal_materialListResponse"
+							"$ref": "#/definitions/gaeaListResponse"
 						}
 					},
 					"default": {
@@ -18276,7 +19778,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/prescriptionGetCollectedPrescriptionResponse"
+							"$ref": "#/definitions/gaeaGetCollectedPrescriptionResponse"
 						}
 					},
 					"default": {
@@ -18299,7 +19801,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/prescriptionCollectPrescriptionRequest"
+							"$ref": "#/definitions/gaeaCollectPrescriptionRequest"
 						}
 					}
 				],
@@ -18485,17 +19987,50 @@
 				]
 			}
 		},
+		"/v1/prescription/type": {
+			"post": {
+				"operationId": "PrescriptionService_SwitchPrescriptionType",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaSwitchPrescriptionTypeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaSwitchPrescriptionTypeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "切换处方类型",
+				"tags": [
+					"PrescriptionService"
+				]
+			}
+		},
 		"/v1/prescription/{id}": {
 			"delete": {
 				"operationId": "PrescriptionService_DeletePrescription",
 				"parameters": [
 					{
 						"description": "处方id",
-						"format": "int64",
+						"format": "int32",
 						"in": "path",
 						"name": "id",
 						"required": true,
-						"type": "string"
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -20587,6 +22122,39 @@
 				]
 			}
 		},
+		"/v1/system_config/{mechanism_code}": {
+			"delete": {
+				"operationId": "MechanismModelConfigService_DeleteMechanismModelConfig",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "path",
+						"name": "mechanism_code",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除机构配置",
+				"tags": [
+					"MechanismModelConfigService"
+				]
+			}
+		},
 		"/v1/system_dict": {
 			"get": {
 				"operationId": "SystemDictService_List",
@@ -21893,6 +23461,45 @@
 				]
 			}
 		},
+		"/v1/tongue_pulse/ai_tongue_pulse": {
+			"get": {
+				"operationId": "TonguePulseService_GetAiTonguePulse",
+				"parameters": [
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "门诊流水号",
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/tongue_pulseGetAiTonguePulseResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取AI舌诊脉诊",
+				"tags": [
+					"TonguePulseService"
+				]
+			}
+		},
 		"/v1/tongue_pulse/{id}": {
 			"delete": {
 				"operationId": "TonguePulseService_Delete",
@@ -22407,6 +24014,142 @@
 				},
 				"name": {
 					"title": "名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"ListResponseMedicinalMaterial": {
+			"properties": {
+				"alias": {
+					"title": "别名",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"manufacturer": {
+					"title": "厂商",
+					"type": "string"
+				},
+				"max_limit_quantity": {
+					"format": "int64",
+					"title": "最高限制数量",
+					"type": "string"
+				},
+				"medicinal_material_id": {
+					"title": "药材ID",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"pinyin": {
+					"title": "拼音全拼",
+					"type": "string"
+				},
+				"pinyin_mf": {
+					"title": "拼音声目",
+					"type": "string"
+				},
+				"shorthand_code": {
+					"title": "速记码",
+					"type": "string"
+				},
+				"specification": {
+					"title": "规格",
+					"type": "string"
+				},
+				"toxicity": {
+					"format": "int64",
+					"title": "毒性 0无 1无毒 2小毒 3大毒 4有毒",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "类型 \t药品类型说明：1：草药 2：中成药 3：西药",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"MappingPageResponseMappingPageResponseList": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"title": "id",
+					"type": "integer"
+				},
+				"rate": {
+					"title": "比例",
+					"type": "string"
+				},
+				"sourceCode": {
+					"title": "药品code",
+					"type": "string"
+				},
+				"sourceName": {
+					"title": "药品名称",
+					"type": "string"
+				},
+				"sourceQuantity": {
+					"title": "药品含量",
+					"type": "string"
+				},
+				"sourceType": {
+					"format": "int32",
+					"title": "药品类型",
+					"type": "integer"
+				},
+				"sourceTypeName": {
+					"title": "药品类型",
+					"type": "string"
+				},
+				"sourceUnit": {
+					"title": "药品单位",
+					"type": "string"
+				},
+				"targetCode": {
+					"title": "映射药品code",
+					"type": "string"
+				},
+				"targetName": {
+					"title": "映射药品名称",
+					"type": "string"
+				},
+				"targetQuantity": {
+					"title": "映射药品总量",
+					"type": "string"
+				},
+				"targetType": {
+					"format": "int32",
+					"title": "映射药品类型",
+					"type": "integer"
+				},
+				"targetTypeName": {
+					"title": "药品类型",
+					"type": "string"
+				},
+				"targetUnit": {
+					"title": "映射药品单位",
 					"type": "string"
 				}
 			},
@@ -23861,6 +25604,114 @@
 			},
 			"type": "object"
 		},
+		"apollomedicine_diagnosisListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicine_diagnosisMedicineDiagnosis",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloprescriptionCollectPrescriptionRequest": {
+			"properties": {
+				"daily_dosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"daily_frequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"doctor_id": {
+					"title": "医生（唯一标识）",
+					"type": "string"
+				},
+				"dosage_total": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/apolloprescriptionDrugInfo",
+						"type": "object"
+					},
+					"title": "药材信息",
+					"type": "array"
+				},
+				"machining_type": {
+					"title": "加工类型, 中药服法id",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloprescriptionCollectedPrescriptionInfo": {
+			"properties": {
+				"create_time": {
+					"title": "收藏时间",
+					"type": "string"
+				},
+				"daily_dosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"daily_frequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"doctor_id": {
+					"title": "医生（唯一标识）",
+					"type": "string"
+				},
+				"dosage_total": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/apolloprescriptionDrugInfo",
+						"type": "object"
+					},
+					"title": "药材信息",
+					"type": "array"
+				},
+				"machining_type": {
+					"title": "加工类型, 中药服法id",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"apolloprescriptionDrugInfo": {
 			"properties": {
 				"center_drug_id": {
@@ -23915,6 +25766,19 @@
 			"title": "处方药材信息表（关联表）",
 			"type": "object"
 		},
+		"apolloprescriptionGetCollectedPrescriptionResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/apolloprescriptionCollectedPrescriptionInfo",
+						"type": "object"
+					},
+					"title": "收藏处方列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"apolloreportListResponse": {
 			"properties": {
 				"items": {
@@ -23925,6 +25789,60 @@
 					"type": "array"
 				}
 			},
+			"type": "object"
+		},
+		"apollosyndromeListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/apollosyndromeSyndrome",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apollosyndromeSyndrome": {
+			"properties": {
+				"alias": {
+					"title": "别名",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"syndrome_id": {
+					"title": "证候ID",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型名称",
+					"type": "string"
+				},
+				"type_code": {
+					"title": "类型编码",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "证候字典表",
 			"type": "object"
 		},
 		"apollosystem_rbacRole": {
@@ -24561,7 +26479,7 @@
 				},
 				"external_treats": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"$ref": "#/definitions/thalloExternalTreatmentPlan",
 						"type": "object"
 					},
 					"title": "外治方案列表",
@@ -24704,6 +26622,50 @@
 			},
 			"type": "object"
 		},
+		"assisted_consultationMainAndChannels": {
+			"properties": {
+				"average": {
+					"format": "double",
+					"title": "传导平均值",
+					"type": "number"
+				},
+				"left": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationMainAndChannelsData",
+						"type": "object"
+					},
+					"title": "左经络集合",
+					"type": "array"
+				},
+				"right": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationMainAndChannelsData",
+						"type": "object"
+					},
+					"title": "右经络集合",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationMainAndChannelsData": {
+			"properties": {
+				"code": {
+					"title": "经络编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "经络名称",
+					"type": "string"
+				},
+				"socre": {
+					"format": "double",
+					"title": "经络得分",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
 		"assisted_consultationMultipleDiagnosticMergingParam": {
 			"properties": {
 				"DiastolicPressure": {
@@ -24784,7 +26746,7 @@
 				},
 				"external_treatment": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"$ref": "#/definitions/thalloExternalTreatmentPlan",
 						"type": "object"
 					},
 					"title": "方案列表",
@@ -26099,6 +28061,56 @@
 			},
 			"type": "object"
 		},
+		"deviceBatchUpdateCheckInfoRequest": {
+			"properties": {
+				"birthday": {
+					"title": "出生日期  1997-01-01",
+					"type": "string"
+				},
+				"checkIds": {
+					"items": {
+						"type": "string"
+					},
+					"title": "检查id集合",
+					"type": "array"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别",
+					"type": "string"
+				},
+				"inpatientNumber": {
+					"title": "住院号",
+					"type": "string"
+				},
+				"outpatientNumber": {
+					"title": "门诊号",
+					"type": "string"
+				},
+				"phone": {
+					"title": "电话号",
+					"type": "string"
+				},
+				"username": {
+					"title": "用户名",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceBatchUpdateCheckInfoResponse": {
+			"properties": {
+				"flag": {
+					"title": "全部修改成功与否",
+					"type": "boolean"
+				},
+				"msg": {
+					"title": "修改失败部分的提示报告",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"deviceBindDeviceRequest": {
 			"properties": {
 				"clinicCode": {
@@ -26298,6 +28310,45 @@
 					"type": "array"
 				}
 			},
+			"type": "object"
+		},
+		"deviceCheckListVoResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/deviceCheckRecordVo",
+						"type": "object"
+					},
+					"title": "数组",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"deviceCheckParamsRequest": {
+			"properties": {
+				"clinicCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"inspectProjectCode": {
+					"title": "检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】",
+					"type": "string"
+				},
+				"inspectTypeCode": {
+					"title": "检查类型名称 【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】",
+					"type": "string"
+				},
+				"patientId": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"visitNo": {
+					"title": "就诊单号",
+					"type": "string"
+				}
+			},
+			"title": "请求参数",
 			"type": "object"
 		},
 		"deviceCheckRecord": {
@@ -26604,6 +28655,202 @@
 			"title": "素问前台红外舌面检查请求参数",
 			"type": "object"
 		},
+		"deviceConstitutionCheckListVoResponse": {
+			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别",
+					"type": "string"
+				},
+				"items": {
+					"items": {
+						"$ref": "#/definitions/deviceConstitutionCheckVo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"phone": {
+					"title": "电话号",
+					"type": "string"
+				},
+				"username": {
+					"title": "用户名",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceConstitutionCheckVo": {
+			"properties": {
+				"checkId": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"checkTime": {
+					"title": "检查时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "id",
+					"type": "integer"
+				},
+				"inspectProjectName": {
+					"title": "检查项目名称",
+					"type": "string"
+				},
+				"reportName": {
+					"title": "报告名称",
+					"type": "string"
+				},
+				"reportUrl": {
+					"title": "报告url",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceConstitutionPatientIdRequest": {
+			"properties": {
+				"constitutionPatientId": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"deviceConstitutionPatientListVoPageResponse": {
+			"properties": {
+				"current": {
+					"format": "int64",
+					"title": "当前页",
+					"type": "string"
+				},
+				"items": {
+					"items": {
+						"$ref": "#/definitions/deviceConstitutionPatientVo",
+						"type": "object"
+					},
+					"title": "数组",
+					"type": "array"
+				},
+				"size": {
+					"format": "int64",
+					"title": "每页显示条数",
+					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceConstitutionPatientRequest": {
+			"properties": {
+				"clinicCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"current": {
+					"format": "int32",
+					"title": "当前页  必填",
+					"type": "integer"
+				},
+				"firstEndTime": {
+					"title": "首次创建结束时间  2023-09-11 23:59:59",
+					"type": "string"
+				},
+				"firstStartTime": {
+					"title": "首次创建开始时间  2023-09-11 00:00:00",
+					"type": "string"
+				},
+				"lastEndTime": {
+					"title": "末次报告筛查结束时间  2023-09-11 23:59:59",
+					"type": "string"
+				},
+				"lastStartTime": {
+					"title": "末次筛查开始时间  2023-09-11 00:00:00",
+					"type": "string"
+				},
+				"phone": {
+					"title": "电话号",
+					"type": "string"
+				},
+				"size": {
+					"format": "int32",
+					"title": "每页显示条数  必填",
+					"type": "integer"
+				},
+				"username": {
+					"title": "用户名",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceConstitutionPatientVo": {
+			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
+				"clinicCode": {
+					"title": "诊所code",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"firstTime": {
+					"title": "首次筛查时间",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "id",
+					"type": "string"
+				},
+				"lastTime": {
+					"title": "末次筛查时间",
+					"type": "string"
+				},
+				"patientId": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"phone": {
+					"title": "电话号",
+					"type": "string"
+				},
+				"username": {
+					"title": "用户名",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"deviceCreateCheckRecordInsertDtoRequest": {
 			"properties": {
 				"checkRecord": {
@@ -26636,18 +28883,88 @@
 			},
 			"type": "object"
 		},
+		"deviceCreateDeviceModelRequest": {
+			"properties": {
+				"code": {
+					"title": "设备型号code （传值则更新）",
+					"type": "string"
+				},
+				"creater": {
+					"title": "创建人 名称",
+					"type": "string"
+				},
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"model": {
+					"title": "设备型号",
+					"type": "string"
+				},
+				"relationItems": {
+					"items": {
+						"$ref": "#/definitions/deviceRelationItem",
+						"type": "object"
+					},
+					"title": "关联检查/治疗类型集合",
+					"type": "array"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"title": "设备类型 1 - 检查 2 -医疗",
+					"type": "integer"
+				},
+				"updater": {
+					"title": "更新人 名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceCreateDeviceModelResponse": {
+			"properties": {
+				"flag": {
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
 		"deviceCreateDeviceRequest": {
 			"properties": {
 				"deviceName": {
 					"title": "设备名称",
 					"type": "string"
 				},
+				"eternalTeatmentPlanCode": {
+					"title": "外治方案编码",
+					"type": "string"
+				},
+				"eternalTeatmentPlanName": {
+					"title": "外治方案名称",
+					"type": "string"
+				},
 				"hardwareVersion": {
 					"title": "硬件版本",
 					"type": "string"
 				},
+				"inspectProjectCode": {
+					"title": "检查项目编码",
+					"type": "string"
+				},
+				"inspectProjectName": {
+					"title": "检查项目名称",
+					"type": "string"
+				},
 				"model": {
 					"title": "型号",
+					"type": "string"
+				},
+				"modelCode": {
+					"title": "设备型号",
 					"type": "string"
 				},
 				"productionNo": {
@@ -27035,6 +29352,79 @@
 			},
 			"type": "object"
 		},
+		"deviceDeviceItem": {
+			"properties": {
+				"activateDate": {
+					"title": "激活时间",
+					"type": "string"
+				},
+				"activateStatusStr": {
+					"title": "激活状态",
+					"type": "string"
+				},
+				"clinicName": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"deviceStatus": {
+					"format": "int32",
+					"title": "设备状态",
+					"type": "integer"
+				},
+				"deviceStatusStr": {
+					"title": "设备状态描述",
+					"type": "string"
+				},
+				"lastUploadTime": {
+					"title": "最后上传时间",
+					"type": "string"
+				},
+				"model": {
+					"title": "设备型号名称",
+					"type": "string"
+				},
+				"sn": {
+					"title": "设备sn号",
+					"type": "string"
+				},
+				"typeStr": {
+					"title": "设备类型",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceDeviceItemInfo": {
+			"properties": {
+				"model": {
+					"title": "设备型号",
+					"type": "string"
+				},
+				"name": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"planType": {
+					"format": "int32",
+					"title": "方案code",
+					"type": "integer"
+				},
+				"sn": {
+					"title": "sn号",
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"title": "设备类型",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"deviceDeviceLogQueryDtoRequest": {
 			"properties": {
 				"current": {
@@ -27108,6 +29498,71 @@
 				"eventTypeStr": {
 					"title": "事件类型",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceDeviceModelInfo": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"deviceName": {
+					"type": "string"
+				},
+				"model": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceDeviceModelItem": {
+			"properties": {
+				"code": {
+					"title": "设备型号编码",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creater": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"model": {
+					"title": "设备型号",
+					"type": "string"
+				},
+				"relationItems": {
+					"items": {
+						"$ref": "#/definitions/deviceRelationItem",
+						"type": "object"
+					},
+					"title": "关联检查/治疗类型集合",
+					"type": "array"
+				},
+				"relationTypeName": {
+					"title": "关系类型名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态",
+					"type": "integer"
+				},
+				"type": {
+					"format": "int32",
+					"title": "设备类型",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -27370,11 +29825,111 @@
 			"title": "红外图像上传返回参数",
 			"type": "object"
 		},
+		"deviceQueryDeviceByPlanTypeRequest": {
+			"properties": {
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"planTypeList": {
+					"items": {
+						"format": "int32",
+						"type": "integer"
+					},
+					"title": "外治方案code",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"deviceQueryDeviceByPlanTypeResponse": {
+			"properties": {
+				"itemList": {
+					"items": {
+						"$ref": "#/definitions/deviceDeviceItemInfo",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"deviceQueryDeviceModelByTypeRequest": {
+			"properties": {
+				"type": {
+					"format": "int32",
+					"title": "设备类型",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"deviceQueryDeviceModelByTypeResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/deviceDeviceModelInfo",
+						"type": "object"
+					},
+					"title": "设备型号列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"deviceQueryDeviceModelPageRequest": {
+			"properties": {
+				"current": {
+					"format": "int32",
+					"title": "当前页",
+					"type": "integer"
+				},
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"size": {
+					"format": "int32",
+					"title": "每页条数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"deviceQueryDeviceModelPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/deviceDeviceModelItem",
+						"type": "object"
+					},
+					"title": "设备型号列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总条数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"deviceRefundCheckResponse": {
 			"properties": {
 				"result": {
 					"format": "int32",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"deviceRelationItem": {
+			"properties": {
+				"relationTypeCode": {
+					"type": "string"
+				},
+				"relationTypeName": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -27401,6 +29956,50 @@
 				"flag": {
 					"title": "创建成功与否",
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"deviceSelectDeviceListRequest": {
+			"properties": {
+				"activateStatus": {
+					"format": "int32",
+					"title": "激活状态",
+					"type": "integer"
+				},
+				"bindClinicCode": {
+					"title": "绑定的机构code",
+					"type": "string"
+				},
+				"deviceStatus": {
+					"format": "int32",
+					"title": "设备状态",
+					"type": "integer"
+				},
+				"modelCode": {
+					"title": "设备型号code",
+					"type": "string"
+				},
+				"sn": {
+					"title": "设备sn号",
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"title": "设备类型",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"deviceSelectDeviceListResponse": {
+			"properties": {
+				"itemList": {
+					"items": {
+						"$ref": "#/definitions/deviceDeviceItem",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -27456,6 +30055,91 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"deviceUpdateDeviceModelStatusRequest": {
+			"properties": {
+				"modelCode": {
+					"title": "设备型号编码",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "设备型号状态 10 - 启用 20 - 停用",
+					"type": "integer"
+				},
+				"updater": {
+					"title": "更新人 名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceUpdateDeviceModelStatusResponse": {
+			"properties": {
+				"flag": {
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"deviceUpdateDeviceRequest": {
+			"properties": {
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"deviceStatus": {
+					"format": "int32",
+					"title": "设备状态 1:在线；2:离线;3:停用",
+					"type": "integer"
+				},
+				"hardwareVersion": {
+					"title": "硬件版本",
+					"type": "string"
+				},
+				"mechanismCode": {
+					"title": "绑定机构code",
+					"type": "string"
+				},
+				"mechanismName": {
+					"title": "绑定机构名称",
+					"type": "string"
+				},
+				"model": {
+					"title": "型号编码",
+					"type": "string"
+				},
+				"modelCode": {
+					"title": "设备型号",
+					"type": "string"
+				},
+				"productionNo": {
+					"title": "生产编号",
+					"type": "string"
+				},
+				"sn": {
+					"title": "设备编码",
+					"type": "string"
+				},
+				"softwareVersion": {
+					"title": "软件版本",
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"title": "设备类型 1:检查",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"deviceUpdateDeviceResponse": {
+			"properties": {
+				"flag": {
+					"type": "boolean"
 				}
 			},
 			"type": "object"
@@ -29200,6 +31884,10 @@
 				"mechanism_name": {
 					"title": "机构名称",
 					"type": "string"
+				},
+				"superior": {
+					"title": "上级部门",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -29704,6 +32392,108 @@
 			},
 			"type": "object"
 		},
+		"gaeaCollectPrescriptionRequest": {
+			"properties": {
+				"daily_dosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"daily_frequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"doctor_id": {
+					"title": "医生（唯一标识）",
+					"type": "string"
+				},
+				"dosage_total": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaDrugInfo",
+						"type": "object"
+					},
+					"title": "药材信息",
+					"type": "array"
+				},
+				"machining_type": {
+					"title": "加工类型, 中药服法id",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"prescription_type": {
+					"format": "int32",
+					"title": "处方类型",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaCollectedPrescriptionInfo": {
+			"properties": {
+				"create_time": {
+					"title": "收藏时间",
+					"type": "string"
+				},
+				"daily_dosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"daily_frequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"doctor_id": {
+					"title": "医生（唯一标识）",
+					"type": "string"
+				},
+				"dosage_total": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaDrugInfo",
+						"type": "object"
+					},
+					"title": "药材信息",
+					"type": "array"
+				},
+				"machining_type": {
+					"title": "加工类型, 中药服法id",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"prescription_type": {
+					"format": "int32",
+					"title": "处方类型",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaConfigResponse": {
 			"properties": {
 				"medicamentCode": {
@@ -29900,6 +32690,19 @@
 			},
 			"type": "object"
 		},
+		"gaeaGetCollectedPrescriptionResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaCollectedPrescriptionInfo",
+						"type": "object"
+					},
+					"title": "收藏处方列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaInboundListResponse": {
 			"properties": {
 				"items": {
@@ -30051,6 +32854,143 @@
 			},
 			"type": "object"
 		},
+		"gaeaListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/ListResponseMedicinalMaterial",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMappingAddRequest": {
+			"properties": {
+				"rate": {
+					"title": "比例",
+					"type": "string"
+				},
+				"sourceCode": {
+					"title": "药品code",
+					"type": "string"
+				},
+				"sourceName": {
+					"title": "药品名称",
+					"type": "string"
+				},
+				"sourceQuantity": {
+					"title": "药品含量",
+					"type": "string"
+				},
+				"sourceType": {
+					"format": "int32",
+					"title": "药品类型",
+					"type": "integer"
+				},
+				"sourceUnit": {
+					"title": "药品单位",
+					"type": "string"
+				},
+				"targetCode": {
+					"title": "映射药品code",
+					"type": "string"
+				},
+				"targetName": {
+					"title": "映射药品名称",
+					"type": "string"
+				},
+				"targetQuantity": {
+					"title": "映射药品总量",
+					"type": "string"
+				},
+				"targetType": {
+					"format": "int32",
+					"title": "映射药品类型",
+					"type": "integer"
+				},
+				"targetUnit": {
+					"title": "映射药品单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMappingPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/MappingPageResponseMappingPageResponseList",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMappingUpdateRequest": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"title": "id",
+					"type": "integer"
+				},
+				"rate": {
+					"title": "比例",
+					"type": "string"
+				},
+				"sourceCode": {
+					"title": "药品code",
+					"type": "string"
+				},
+				"sourceName": {
+					"title": "药品名称",
+					"type": "string"
+				},
+				"sourceQuantity": {
+					"title": "药品含量",
+					"type": "string"
+				},
+				"sourceType": {
+					"format": "int32",
+					"title": "药品类型",
+					"type": "integer"
+				},
+				"sourceUnit": {
+					"title": "药品单位",
+					"type": "string"
+				},
+				"targetCode": {
+					"title": "映射药品code",
+					"type": "string"
+				},
+				"targetName": {
+					"title": "映射药品名称",
+					"type": "string"
+				},
+				"targetQuantity": {
+					"title": "映射药品总量",
+					"type": "string"
+				},
+				"targetType": {
+					"format": "int32",
+					"title": "映射药品类型",
+					"type": "integer"
+				},
+				"targetUnit": {
+					"title": "映射药品单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaMedicamentDetailInfo": {
 			"properties": {
 				"batchNo": {
@@ -30087,6 +33027,59 @@
 				},
 				"storePrice": {
 					"title": "采购金额",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentDetailRequest": {
+			"properties": {
+				"batchNo": {
+					"title": "批次号",
+					"type": "string"
+				},
+				"expirationDate": {
+					"title": "有效期至",
+					"type": "string"
+				},
+				"medicamentCode": {
+					"title": "药品code",
+					"type": "string"
+				},
+				"medicamentName": {
+					"title": "药品name",
+					"type": "string"
+				},
+				"originPlace": {
+					"title": "产地",
+					"type": "string"
+				},
+				"producer": {
+					"title": "生产厂家",
+					"type": "string"
+				},
+				"productionDate": {
+					"title": "生产日期",
+					"type": "string"
+				},
+				"totalBuyingPrice": {
+					"title": "进价总额",
+					"type": "string"
+				},
+				"totalQuantity": {
+					"title": "数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				},
+				"unitBuyingPrice": {
+					"title": "单位进价",
+					"type": "string"
+				},
+				"unitSalePrice": {
+					"title": "单位售价",
 					"type": "string"
 				}
 			},
@@ -30709,6 +33702,51 @@
 				},
 				"unitSalePrice": {
 					"title": "单位售价",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentStoreFromOutsideRequest": {
+			"properties": {
+				"creator": {
+					"title": "入库人",
+					"type": "string"
+				},
+				"departmentCode": {
+					"title": "入库药房code",
+					"type": "string"
+				},
+				"departmentName": {
+					"title": "入库药房name",
+					"type": "string"
+				},
+				"detailList": {
+					"items": {
+						"$ref": "#/definitions/gaeaMedicamentDetailRequest",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				},
+				"medicalOrganizationCode": {
+					"title": "医疗机构组织机构代码",
+					"type": "string"
+				},
+				"medicalOrganizationName": {
+					"title": "医疗机构组织机构名称",
+					"type": "string"
+				},
+				"preparer": {
+					"title": "制单人",
+					"type": "string"
+				},
+				"storeBatchNo": {
+					"title": "入库单号",
+					"type": "string"
+				},
+				"type": {
+					"title": "入库类型",
 					"type": "string"
 				}
 			},
@@ -31578,6 +34616,61 @@
 					"format": "int32",
 					"title": "总条数",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaSwitchPrescriptionTypeDrug": {
+			"properties": {
+				"center_drug_id": {
+					"title": "药材id(算法中台)",
+					"type": "string"
+				},
+				"center_drug_name": {
+					"title": "药材名称(算法中台)",
+					"type": "string"
+				},
+				"quantity": {
+					"title": "数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaSwitchPrescriptionTypeRequest": {
+			"properties": {
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaSwitchPrescriptionTypeDrug",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"source_type": {
+					"format": "int32",
+					"title": "原始处方类型 1 饮片处方 2 颗粒处方",
+					"type": "integer"
+				},
+				"target_type": {
+					"format": "int32",
+					"title": "目标处方类型 1 饮片处方 2 颗粒处方",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaSwitchPrescriptionTypeResponse": {
+			"properties": {
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaSwitchPrescriptionTypeDrug",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -32713,16 +35806,40 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
 				}
 			},
 			"type": "object"
 		},
 		"mechanism_infoMechanismInfoItem": {
 			"properties": {
+				"address": {
+					"title": "机构地址",
+					"type": "string"
+				},
 				"appointment": {
 					"format": "int64",
 					"title": "机构类型 1: 能预约； -1 不能预约",
 					"type": "string"
+				},
+				"area": {
+					"title": "占地面积",
+					"type": "string"
+				},
+				"bed_num": {
+					"format": "int64",
+					"title": "床位数",
+					"type": "string"
+				},
+				"business_license": {
+					"items": {
+						"type": "string"
+					},
+					"title": "营业执照",
+					"type": "array"
 				},
 				"create_time": {
 					"type": "string"
@@ -32730,8 +35847,67 @@
 				"creator": {
 					"type": "string"
 				},
+				"credit_code": {
+					"title": "统一社会信用码",
+					"type": "string"
+				},
+				"fire_protection_certificate": {
+					"items": {
+						"type": "string"
+					},
+					"title": "消防许可证",
+					"type": "array"
+				},
+				"health_license": {
+					"items": {
+						"type": "string"
+					},
+					"title": "卫生许可证",
+					"type": "array"
+				},
+				"his": {
+					"format": "int64",
+					"title": "是否对接his",
+					"type": "string"
+				},
+				"hospitalization_notice": {
+					"title": "入院须知",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
+					"type": "string"
+				},
+				"img": {
+					"items": {
+						"type": "string"
+					},
+					"title": "机构图片",
+					"type": "array"
+				},
+				"introduction": {
+					"title": "机构介绍",
+					"type": "string"
+				},
+				"legal_person": {
+					"title": "法人代表",
+					"type": "string"
+				},
+				"legal_person_id": {
+					"title": "法人代表身份证号",
+					"type": "string"
+				},
+				"legal_person_tel": {
+					"title": "法人代表联系电话",
+					"type": "string"
+				},
+				"level": {
+					"format": "int64",
+					"title": "机构等级",
+					"type": "string"
+				},
+				"manufacturer": {
+					"title": "厂商名称",
 					"type": "string"
 				},
 				"mechanism_code": {
@@ -32742,15 +35918,197 @@
 					"title": "机构名称",
 					"type": "string"
 				},
+				"mechanism_nature": {
+					"format": "int64",
+					"title": "机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它",
+					"type": "string"
+				},
 				"mechanism_type": {
 					"format": "int64",
 					"title": "机构类型 1: 医疗",
+					"type": "string"
+				},
+				"medical_license": {
+					"items": {
+						"type": "string"
+					},
+					"title": "医疗许可证",
+					"type": "array"
+				},
+				"online_appointment": {
+					"format": "int64",
+					"title": "线上预约",
+					"type": "string"
+				},
+				"platform_service_agreement": {
+					"title": "平台服务协议",
+					"type": "string"
+				},
+				"privacy_policy": {
+					"title": "隐私政策",
+					"type": "string"
+				},
+				"superior": {
+					"title": "上级机构",
+					"type": "string"
+				},
+				"tax_registration_certificate": {
+					"items": {
+						"type": "string"
+					},
+					"title": "税务登记证",
+					"type": "array"
+				},
+				"tel": {
+					"title": "联系电话",
 					"type": "string"
 				},
 				"update_time": {
 					"type": "string"
 				},
 				"updater": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_infoSaveMechanismInfoParams": {
+			"properties": {
+				"address": {
+					"title": "机构地址",
+					"type": "string"
+				},
+				"appointment": {
+					"format": "int64",
+					"title": "机构类型 1: 能预约； -1 不能预约",
+					"type": "string"
+				},
+				"area": {
+					"title": "占地面积",
+					"type": "string"
+				},
+				"bed_num": {
+					"format": "int64",
+					"title": "床位数",
+					"type": "string"
+				},
+				"business_license": {
+					"items": {
+						"type": "string"
+					},
+					"title": "营业执照",
+					"type": "array"
+				},
+				"credit_code": {
+					"title": "统一社会信用码",
+					"type": "string"
+				},
+				"fire_protection_certificate": {
+					"items": {
+						"type": "string"
+					},
+					"title": "消防许可证",
+					"type": "array"
+				},
+				"health_license": {
+					"items": {
+						"type": "string"
+					},
+					"title": "卫生许可证",
+					"type": "array"
+				},
+				"his": {
+					"format": "int64",
+					"title": "是否对接his",
+					"type": "string"
+				},
+				"hospitalization_notice": {
+					"title": "入院须知",
+					"type": "string"
+				},
+				"img": {
+					"items": {
+						"type": "string"
+					},
+					"title": "机构图片",
+					"type": "array"
+				},
+				"introduction": {
+					"title": "机构介绍",
+					"type": "string"
+				},
+				"legal_person": {
+					"title": "法人代表",
+					"type": "string"
+				},
+				"legal_person_id": {
+					"title": "法人代表身份证号",
+					"type": "string"
+				},
+				"legal_person_tel": {
+					"title": "法人代表联系电话",
+					"type": "string"
+				},
+				"level": {
+					"format": "int64",
+					"title": "机构等级",
+					"type": "string"
+				},
+				"manufacturer": {
+					"title": "厂商名称",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"mechanism_nature": {
+					"format": "int64",
+					"title": "机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它",
+					"type": "string"
+				},
+				"mechanism_type": {
+					"format": "int64",
+					"title": "机构类型 1: 医疗",
+					"type": "string"
+				},
+				"medical_license": {
+					"items": {
+						"type": "string"
+					},
+					"title": "医疗许可证",
+					"type": "array"
+				},
+				"online_appointment": {
+					"format": "int64",
+					"title": "线上预约",
+					"type": "string"
+				},
+				"platform_service_agreement": {
+					"title": "平台服务协议",
+					"type": "string"
+				},
+				"privacy_policy": {
+					"title": "隐私政策",
+					"type": "string"
+				},
+				"superior": {
+					"title": "上级机构",
+					"type": "string"
+				},
+				"tax_registration_certificate": {
+					"items": {
+						"type": "string"
+					},
+					"title": "税务登记证",
+					"type": "array"
+				},
+				"tel": {
+					"title": "联系电话",
 					"type": "string"
 				}
 			},
@@ -32913,6 +36271,60 @@
 				},
 				"checkId": {
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalBatchUpdateTMedicalRecordInspectByCheckIdRequest": {
+			"properties": {
+				"ageYear": {
+					"title": "年龄",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "出生日期",
+					"type": "string"
+				},
+				"checkIds": {
+					"items": {
+						"type": "string"
+					},
+					"title": "检查id集合",
+					"type": "array"
+				},
+				"idCard": {
+					"title": "证件号",
+					"type": "string"
+				},
+				"inpatientNumber": {
+					"title": "住院号",
+					"type": "string"
+				},
+				"outpatientNumber": {
+					"title": "门诊号",
+					"type": "string"
+				},
+				"patientName": {
+					"title": "用户名",
+					"type": "string"
+				},
+				"phone": {
+					"title": "电话号",
+					"type": "string"
+				},
+				"sex": {
+					"title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalBatchUpdateTMedicalRecordInspectByCheckIdResponse": {
+			"properties": {
+				"result": {
+					"format": "int32",
+					"title": "更新结果",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -33915,6 +37327,11 @@
 					"format": "int64",
 					"title": "主键id",
 					"type": "string"
+				},
+				"isAgent": {
+					"format": "int32",
+					"title": "是否代煎",
+					"type": "integer"
 				},
 				"medicalOrganizationCode": {
 					"title": "医疗机构组织机构代码WS218-2002",
@@ -38880,6 +42297,11 @@
 					"title": "主键id",
 					"type": "string"
 				},
+				"isAgent": {
+					"format": "int32",
+					"title": "是否代煎",
+					"type": "integer"
+				},
 				"medicalOrganizationCode": {
 					"title": "医疗机构组织机构代码WS218-2002",
 					"type": "string"
@@ -41188,6 +44610,23 @@
 			},
 			"type": "object"
 		},
+		"medicalThirdRequest": {
+			"properties": {
+				"thirdIds": {
+					"items": {
+						"type": "string"
+					},
+					"title": "三方业务id",
+					"type": "array"
+				},
+				"type": {
+					"format": "int32",
+					"title": "订单类型 1 外治 2 处方 3检查",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"medicalUpdateBatchTInfraredCheckRequest": {
 			"properties": {
 				"checkId": {
@@ -41566,6 +45005,47 @@
 					"format": "int32",
 					"title": "更新结果",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"medicalUpdateTMedicalRecordInspectByCheckIdRequest": {
+			"properties": {
+				"ageYear": {
+					"title": "年龄",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "出生日期",
+					"type": "string"
+				},
+				"checkId": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"idCard": {
+					"title": "证件号",
+					"type": "string"
+				},
+				"inpatientNumber": {
+					"title": "住院号",
+					"type": "string"
+				},
+				"outpatientNumber": {
+					"title": "门诊号",
+					"type": "string"
+				},
+				"patientName": {
+					"title": "用户名",
+					"type": "string"
+				},
+				"phone": {
+					"title": "电话号",
+					"type": "string"
+				},
+				"sex": {
+					"title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -41978,6 +45458,11 @@
 					"format": "int64",
 					"title": "主键id",
 					"type": "string"
+				},
+				"isAgent": {
+					"format": "int32",
+					"title": "是否代煎",
+					"type": "integer"
 				},
 				"medicalOrganizationCode": {
 					"title": "医疗机构组织机构代码WS218-2002",
@@ -44684,23 +48169,6 @@
 			},
 			"type": "object"
 		},
-		"medicalthirdRequest": {
-			"properties": {
-				"thirdIds": {
-					"items": {
-						"type": "string"
-					},
-					"title": "三方业务id",
-					"type": "array"
-				},
-				"type": {
-					"format": "int32",
-					"title": "订单类型 1 外治 2 处方 3检查",
-					"type": "integer"
-				}
-			},
-			"type": "object"
-		},
 		"medicaltreatmentResponse": {
 			"properties": {
 				"treatment": {
@@ -45658,6 +49126,11 @@
 				"age_year": {
 					"title": "年龄(岁)",
 					"type": "string"
+				},
+				"is_agent": {
+					"format": "int32",
+					"title": "是否代煎",
+					"type": "integer"
 				},
 				"items": {
 					"items": {
@@ -47783,98 +51256,6 @@
 			},
 			"type": "object"
 		},
-		"prescriptionCollectPrescriptionRequest": {
-			"properties": {
-				"daily_dosage": {
-					"format": "int64",
-					"title": "每日剂数",
-					"type": "string"
-				},
-				"daily_frequency": {
-					"format": "int64",
-					"title": "分几次服用",
-					"type": "string"
-				},
-				"desc": {
-					"title": "处方说明",
-					"type": "string"
-				},
-				"doctor_id": {
-					"title": "医生（唯一标识）",
-					"type": "string"
-				},
-				"dosage_total": {
-					"format": "int64",
-					"title": "总剂数",
-					"type": "string"
-				},
-				"drugs": {
-					"items": {
-						"$ref": "#/definitions/apolloprescriptionDrugInfo",
-						"type": "object"
-					},
-					"title": "药材信息",
-					"type": "array"
-				},
-				"machining_type": {
-					"title": "加工类型, 中药服法id",
-					"type": "string"
-				},
-				"name": {
-					"title": "处方名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"prescriptionCollectedPrescriptionInfo": {
-			"properties": {
-				"create_time": {
-					"title": "收藏时间",
-					"type": "string"
-				},
-				"daily_dosage": {
-					"format": "int64",
-					"title": "每日剂数",
-					"type": "string"
-				},
-				"daily_frequency": {
-					"format": "int64",
-					"title": "分几次服用",
-					"type": "string"
-				},
-				"desc": {
-					"title": "处方说明",
-					"type": "string"
-				},
-				"doctor_id": {
-					"title": "医生（唯一标识）",
-					"type": "string"
-				},
-				"dosage_total": {
-					"format": "int64",
-					"title": "总剂数",
-					"type": "string"
-				},
-				"drugs": {
-					"items": {
-						"$ref": "#/definitions/apolloprescriptionDrugInfo",
-						"type": "object"
-					},
-					"title": "药材信息",
-					"type": "array"
-				},
-				"machining_type": {
-					"title": "加工类型, 中药服法id",
-					"type": "string"
-				},
-				"name": {
-					"title": "处方名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"prescriptionCompatibilityInfo": {
 			"properties": {
 				"attribute": {
@@ -47891,19 +51272,6 @@
 				},
 				"second_drug_name": {
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"prescriptionGetCollectedPrescriptionResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/prescriptionCollectedPrescriptionInfo",
-						"type": "object"
-					},
-					"title": "收藏处方列表",
-					"type": "array"
 				}
 			},
 			"type": "object"
@@ -48486,7 +51854,7 @@
 				},
 				"external_treats": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"$ref": "#/definitions/thalloExternalTreatmentPlan",
 						"type": "object"
 					},
 					"title": "外治方案列表",
@@ -49944,6 +53312,32 @@
 			},
 			"type": "object"
 		},
+		"thalloConsultationQiBoQueryItem": {
+			"properties": {
+				"dialectical_classification_name": {
+					"title": "辩证分类名称",
+					"type": "string"
+				},
+				"disease_name": {
+					"title": "疾病名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloConsultationQueryItem": {
+			"properties": {
+				"dialectical_classification_code": {
+					"title": "辩证分类代码",
+					"type": "string"
+				},
+				"disease_code": {
+					"title": "疾病编码",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"thalloConsumable": {
 			"properties": {
 				"code": {
@@ -50078,6 +53472,29 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"thalloEquipment": {
+			"properties": {
+				"model": {
+					"title": "设备型号",
+					"type": "string"
+				},
+				"name": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"plan_type": {
+					"format": "int32",
+					"title": "设备类型",
+					"type": "integer"
+				},
+				"sn": {
+					"title": "设备序列号",
+					"type": "string"
+				}
+			},
+			"title": "设备信息 v1.4.1",
 			"type": "object"
 		},
 		"thalloExecRequest": {
@@ -50691,6 +54108,14 @@
 					"title": "展示方式 1 3d 2 图文",
 					"type": "integer"
 				},
+				"equipment_list": {
+					"items": {
+						"$ref": "#/definitions/thalloEquipment",
+						"type": "object"
+					},
+					"title": "设备列表",
+					"type": "array"
+				},
 				"life_energy_steps": {
 					"items": {
 						"$ref": "#/definitions/thalloFiveSStep",
@@ -50992,6 +54417,18 @@
 				"plan_name": {
 					"title": "方案名称",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentPlanListByTypeResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -51541,6 +54978,18 @@
 				"total": {
 					"format": "int32",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloGetPlansToAssistedConsultationResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -52747,6 +56196,25 @@
 			},
 			"type": "object"
 		},
+		"tongue_pulseGetAiTonguePulseResponse": {
+			"properties": {
+				"pulse_items": {
+					"items": {
+						"$ref": "#/definitions/tongue_pulseTonguePulse",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"tongue_items": {
+					"items": {
+						"$ref": "#/definitions/tongue_pulseTonguePulse",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"tongue_pulseListResponse": {
 			"properties": {
 				"items": {
@@ -52848,6 +56316,60 @@
 			},
 			"type": "object"
 		},
+		"v1AddDeviceAndBindMechanismRequest": {
+			"properties": {
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"hardwareVersion": {
+					"title": "硬件版本",
+					"type": "string"
+				},
+				"mechanismCode": {
+					"title": "机构编码",
+					"type": "string"
+				},
+				"mechanismName": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"model": {
+					"title": "型号",
+					"type": "string"
+				},
+				"modelCode": {
+					"title": "设备型号",
+					"type": "string"
+				},
+				"productionNo": {
+					"title": "生产编号",
+					"type": "string"
+				},
+				"sn": {
+					"title": "设备编码",
+					"type": "string"
+				},
+				"softwareVersion": {
+					"title": "软件版本",
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"title": "设备类型 1:检查",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"v1AddDeviceAndBindMechanismResponse": {
+			"properties": {
+				"flag": {
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
 		"v1AuthRequest": {
 			"properties": {
 				"ak": {
@@ -52875,6 +56397,185 @@
 				}
 			},
 			"title": "认证结果",
+			"type": "object"
+		},
+		"v1CreateOrganizationReq": {
+			"properties": {
+				"code": {
+					"title": "待创建组织的code",
+					"type": "string"
+				},
+				"name": {
+					"title": "待创建组织的名称",
+					"type": "string"
+				},
+				"parent_code": {
+					"title": "需要创建的组织的上级code",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1CreatePrescriptionRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"medicalOrganizationCode": {
+					"title": "医疗机构组织机构代码WS218-2002",
+					"type": "string"
+				},
+				"method": {
+					"title": "治则治法GB/T16751.3",
+					"type": "string"
+				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
+				"outpatientNumber": {
+					"title": "门急诊号",
+					"type": "string"
+				},
+				"patientId": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"tmcDiseaseCode": {
+					"title": "中医病名代码GB/T15657",
+					"type": "string"
+				},
+				"tmcSymptomsCode": {
+					"title": "中医症候代码GB/T15657",
+					"type": "string"
+				},
+				"westernDiseaseCoding": {
+					"title": "西医诊断编码ICD-10",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1ExternalTreatmentChargeList": {
+			"properties": {
+				"cashierCode": {
+					"title": "收费者 code",
+					"type": "string"
+				},
+				"cashierName": {
+					"title": "收费者 name",
+					"type": "string"
+				},
+				"discountAmount": {
+					"format": "float",
+					"title": "折让金额",
+					"type": "number"
+				},
+				"doctorCode": {
+					"title": "开单医生 code",
+					"type": "string"
+				},
+				"doctorName": {
+					"title": "开单医生 name",
+					"type": "string"
+				},
+				"electronicNumber": {
+					"title": "唯一标识",
+					"type": "string"
+				},
+				"medicalDepartmentId": {
+					"title": "科室id",
+					"type": "string"
+				},
+				"medicalDepartmentName": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"paymentDate": {
+					"title": "缴费日期",
+					"type": "string"
+				},
+				"paymentSource": {
+					"format": "int32",
+					"title": "支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费",
+					"type": "integer"
+				},
+				"paymentStatus": {
+					"format": "int32",
+					"title": "缴费状态(1 未收费、2 已收费、3 已退费、4 已取消）",
+					"type": "integer"
+				},
+				"receivableAmount": {
+					"format": "float",
+					"title": "实收金额",
+					"type": "number"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"retailAmount": {
+					"format": "float",
+					"title": "应收金额",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
+		"v1ExternalTreatmentChargeParam": {
+			"properties": {
+				"list": {
+					"items": {
+						"$ref": "#/definitions/v1ExternalTreatmentChargeList",
+						"type": "object"
+					},
+					"title": "外治医嘱列表",
+					"type": "array"
+				},
+				"medicalOrganizationCode": {
+					"title": "医疗机构组织机构代码",
+					"type": "string"
+				},
+				"medicalOrganizationName": {
+					"title": "医疗机构组织机构名称",
+					"type": "string"
+				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
+				"outpatientNumber": {
+					"title": "门急诊号",
+					"type": "string"
+				},
+				"patientId": {
+					"title": "患者id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1GenAuthorizationCodeRequest": {
+			"properties": {
+				"account": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1GenAuthorizationCodeResponse": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"redirect_uri": {
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"v1GetTAlgoRecordDataResp": {
@@ -52933,6 +56634,19 @@
 			"properties": {
 				"report_detail_data": {
 					"title": "报告数据",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1UpdateOrganizationNameReq": {
+			"properties": {
+				"code": {
+					"title": "待创建组织的code",
+					"type": "string"
+				},
+				"name": {
+					"title": "待创建组织的名称",
 					"type": "string"
 				}
 			},

@@ -694,8 +694,8 @@ public final class Charge {
 
   }
 
-  public interface thirdRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:data.medical.thirdRequest)
+  public interface ThirdRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.ThirdRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -750,18 +750,18 @@ public final class Charge {
     int getType();
   }
   /**
-   * Protobuf type {@code data.medical.thirdRequest}
+   * Protobuf type {@code data.medical.ThirdRequest}
    */
-  public static final class thirdRequest extends
+  public static final class ThirdRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:data.medical.thirdRequest)
-      thirdRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:data.medical.ThirdRequest)
+      ThirdRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use thirdRequest.newBuilder() to construct.
-    private thirdRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use ThirdRequest.newBuilder() to construct.
+    private ThirdRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private thirdRequest() {
+    private ThirdRequest() {
       thirdIds_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
     }
@@ -770,20 +770,20 @@ public final class Charge {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new thirdRequest();
+      return new ThirdRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return data.medical.Charge.internal_static_data_medical_thirdRequest_descriptor;
+      return data.medical.Charge.internal_static_data_medical_ThirdRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return data.medical.Charge.internal_static_data_medical_thirdRequest_fieldAccessorTable
+      return data.medical.Charge.internal_static_data_medical_ThirdRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              data.medical.Charge.thirdRequest.class, data.medical.Charge.thirdRequest.Builder.class);
+              data.medical.Charge.ThirdRequest.class, data.medical.Charge.ThirdRequest.Builder.class);
     }
 
     public static final int THIRDIDS_FIELD_NUMBER = 1;
@@ -905,10 +905,10 @@ public final class Charge {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof data.medical.Charge.thirdRequest)) {
+      if (!(obj instanceof data.medical.Charge.ThirdRequest)) {
         return super.equals(obj);
       }
-      data.medical.Charge.thirdRequest other = (data.medical.Charge.thirdRequest) obj;
+      data.medical.Charge.ThirdRequest other = (data.medical.Charge.ThirdRequest) obj;
 
       if (!getThirdIdsList()
           .equals(other.getThirdIdsList())) return false;
@@ -936,44 +936,44 @@ public final class Charge {
       return hash;
     }
 
-    public static data.medical.Charge.thirdRequest parseFrom(
+    public static data.medical.Charge.ThirdRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static data.medical.Charge.thirdRequest parseFrom(
+    public static data.medical.Charge.ThirdRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static data.medical.Charge.thirdRequest parseFrom(
+    public static data.medical.Charge.ThirdRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static data.medical.Charge.thirdRequest parseFrom(
+    public static data.medical.Charge.ThirdRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static data.medical.Charge.thirdRequest parseFrom(byte[] data)
+    public static data.medical.Charge.ThirdRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static data.medical.Charge.thirdRequest parseFrom(
+    public static data.medical.Charge.ThirdRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static data.medical.Charge.thirdRequest parseFrom(java.io.InputStream input)
+    public static data.medical.Charge.ThirdRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static data.medical.Charge.thirdRequest parseFrom(
+    public static data.medical.Charge.ThirdRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -981,26 +981,26 @@ public final class Charge {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static data.medical.Charge.thirdRequest parseDelimitedFrom(java.io.InputStream input)
+    public static data.medical.Charge.ThirdRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static data.medical.Charge.thirdRequest parseDelimitedFrom(
+    public static data.medical.Charge.ThirdRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static data.medical.Charge.thirdRequest parseFrom(
+    public static data.medical.Charge.ThirdRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static data.medical.Charge.thirdRequest parseFrom(
+    public static data.medical.Charge.ThirdRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -1013,7 +1013,7 @@ public final class Charge {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(data.medical.Charge.thirdRequest prototype) {
+    public static Builder newBuilder(data.medical.Charge.ThirdRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -1029,26 +1029,26 @@ public final class Charge {
       return builder;
     }
     /**
-     * Protobuf type {@code data.medical.thirdRequest}
+     * Protobuf type {@code data.medical.ThirdRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:data.medical.thirdRequest)
-        data.medical.Charge.thirdRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:data.medical.ThirdRequest)
+        data.medical.Charge.ThirdRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return data.medical.Charge.internal_static_data_medical_thirdRequest_descriptor;
+        return data.medical.Charge.internal_static_data_medical_ThirdRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return data.medical.Charge.internal_static_data_medical_thirdRequest_fieldAccessorTable
+        return data.medical.Charge.internal_static_data_medical_ThirdRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                data.medical.Charge.thirdRequest.class, data.medical.Charge.thirdRequest.Builder.class);
+                data.medical.Charge.ThirdRequest.class, data.medical.Charge.ThirdRequest.Builder.class);
       }
 
-      // Construct using data.medical.Charge.thirdRequest.newBuilder()
+      // Construct using data.medical.Charge.ThirdRequest.newBuilder()
       private Builder() {
 
       }
@@ -1071,17 +1071,17 @@ public final class Charge {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return data.medical.Charge.internal_static_data_medical_thirdRequest_descriptor;
+        return data.medical.Charge.internal_static_data_medical_ThirdRequest_descriptor;
       }
 
       @java.lang.Override
-      public data.medical.Charge.thirdRequest getDefaultInstanceForType() {
-        return data.medical.Charge.thirdRequest.getDefaultInstance();
+      public data.medical.Charge.ThirdRequest getDefaultInstanceForType() {
+        return data.medical.Charge.ThirdRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public data.medical.Charge.thirdRequest build() {
-        data.medical.Charge.thirdRequest result = buildPartial();
+      public data.medical.Charge.ThirdRequest build() {
+        data.medical.Charge.ThirdRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -1089,14 +1089,14 @@ public final class Charge {
       }
 
       @java.lang.Override
-      public data.medical.Charge.thirdRequest buildPartial() {
-        data.medical.Charge.thirdRequest result = new data.medical.Charge.thirdRequest(this);
+      public data.medical.Charge.ThirdRequest buildPartial() {
+        data.medical.Charge.ThirdRequest result = new data.medical.Charge.ThirdRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(data.medical.Charge.thirdRequest result) {
+      private void buildPartial0(data.medical.Charge.ThirdRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           thirdIds_.makeImmutable();
@@ -1141,16 +1141,16 @@ public final class Charge {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof data.medical.Charge.thirdRequest) {
-          return mergeFrom((data.medical.Charge.thirdRequest)other);
+        if (other instanceof data.medical.Charge.ThirdRequest) {
+          return mergeFrom((data.medical.Charge.ThirdRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(data.medical.Charge.thirdRequest other) {
-        if (other == data.medical.Charge.thirdRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(data.medical.Charge.ThirdRequest other) {
+        if (other == data.medical.Charge.ThirdRequest.getDefaultInstance()) return this;
         if (!other.thirdIds_.isEmpty()) {
           if (thirdIds_.isEmpty()) {
             thirdIds_ = other.thirdIds_;
@@ -1421,23 +1421,23 @@ public final class Charge {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:data.medical.thirdRequest)
+      // @@protoc_insertion_point(builder_scope:data.medical.ThirdRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:data.medical.thirdRequest)
-    private static final data.medical.Charge.thirdRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:data.medical.ThirdRequest)
+    private static final data.medical.Charge.ThirdRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new data.medical.Charge.thirdRequest();
+      DEFAULT_INSTANCE = new data.medical.Charge.ThirdRequest();
     }
 
-    public static data.medical.Charge.thirdRequest getDefaultInstance() {
+    public static data.medical.Charge.ThirdRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<thirdRequest>
-        PARSER = new com.google.protobuf.AbstractParser<thirdRequest>() {
+    private static final com.google.protobuf.Parser<ThirdRequest>
+        PARSER = new com.google.protobuf.AbstractParser<ThirdRequest>() {
       @java.lang.Override
-      public thirdRequest parsePartialFrom(
+      public ThirdRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -1456,17 +1456,17 @@ public final class Charge {
       }
     };
 
-    public static com.google.protobuf.Parser<thirdRequest> parser() {
+    public static com.google.protobuf.Parser<ThirdRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<thirdRequest> getParserForType() {
+    public com.google.protobuf.Parser<ThirdRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public data.medical.Charge.thirdRequest getDefaultInstanceForType() {
+    public data.medical.Charge.ThirdRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -15474,10 +15474,10 @@ public final class Charge {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_RefundsRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_data_medical_thirdRequest_descriptor;
+    internal_static_data_medical_ThirdRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_data_medical_thirdRequest_fieldAccessorTable;
+      internal_static_data_medical_ThirdRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_GetTChargeRequest_descriptor;
   private static final 
@@ -15539,7 +15539,7 @@ public final class Charge {
     java.lang.String[] descriptorData = {
       "\n\021data/Charge.proto\022\014data.medical\032\034googl" +
       "e/api/annotations.proto\"/\n\016RefundsReques" +
-      "t\022\017\n\007orderId\030\001 \001(\t\022\014\n\004type\030\002 \001(\005\".\n\014thir" +
+      "t\022\017\n\007orderId\030\001 \001(\t\022\014\n\004type\030\002 \001(\005\".\n\014Thir" +
       "dRequest\022\020\n\010thirdIds\030\001 \003(\t\022\014\n\004type\030\002 \001(\005" +
       "\"$\n\021GetTChargeRequest\022\017\n\007orderId\030\001 \001(\t\")" +
       "\n\024OutputTChargeRequest\022\021\n\tpaymentId\030\001 \001(" +
@@ -15595,7 +15595,7 @@ public final class Charge {
       "\n\routputTCharge\022\".data.medical.OutputTCh" +
       "argeRequest\032\034.data.medical.OutputRespons" +
       "e\" \202\323\344\223\002\032\022\030/v1/charge/outputContent\022p\n\024G" +
-      "etTChargeByThirdIds\022\032.data.medical.third" +
+      "etTChargeByThirdIds\022\032.data.medical.Third" +
       "Request\032\037.data.medical.ListChargeRequest" +
       "\"\033\202\323\344\223\002\025\"\020/v1/charge/third:\001*B>\n\014data.me" +
       "dicalB\006ChargeZ&gitlab.yzygs.com/physicia" +
@@ -15612,11 +15612,11 @@ public final class Charge {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_RefundsRequest_descriptor,
         new java.lang.String[] { "OrderId", "Type", });
-    internal_static_data_medical_thirdRequest_descriptor =
+    internal_static_data_medical_ThirdRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
-    internal_static_data_medical_thirdRequest_fieldAccessorTable = new
+    internal_static_data_medical_ThirdRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_data_medical_thirdRequest_descriptor,
+        internal_static_data_medical_ThirdRequest_descriptor,
         new java.lang.String[] { "ThirdIds", "Type", });
     internal_static_data_medical_GetTChargeRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);

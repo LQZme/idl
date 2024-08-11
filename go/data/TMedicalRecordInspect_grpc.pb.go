@@ -33,6 +33,10 @@ type MedicalRecordInspectServiceClient interface {
 	GetInspectByCheck(ctx context.Context, in *GetTMedicalRecordInspectByCheckRequest, opts ...grpc.CallOption) (*InspectReportResponse, error)
 	// 订阅三方数据服务
 	SubInspect(ctx context.Context, in *InspectSubRequest, opts ...grpc.CallOption) (MedicalRecordInspectService_SubInspectClient, error)
+	// 更新检查记录数据
+	BatchUpdateTMedicalRecordInspectByCheckIds(ctx context.Context, in *BatchUpdateTMedicalRecordInspectByCheckIdRequest, opts ...grpc.CallOption) (*BatchUpdateTMedicalRecordInspectByCheckIdResponse, error)
+	// 更新检查记录数据
+	UpdateTMedicalRecordInspectByCheckId(ctx context.Context, in *UpdateTMedicalRecordInspectByCheckIdRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordInspectResponse, error)
 }
 
 type medicalRecordInspectServiceClient struct {
@@ -120,6 +124,24 @@ func (x *medicalRecordInspectServiceSubInspectClient) Recv() (*InspectSubRespons
 	return m, nil
 }
 
+func (c *medicalRecordInspectServiceClient) BatchUpdateTMedicalRecordInspectByCheckIds(ctx context.Context, in *BatchUpdateTMedicalRecordInspectByCheckIdRequest, opts ...grpc.CallOption) (*BatchUpdateTMedicalRecordInspectByCheckIdResponse, error) {
+	out := new(BatchUpdateTMedicalRecordInspectByCheckIdResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordInspectService/batchUpdateTMedicalRecordInspectByCheckIds", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *medicalRecordInspectServiceClient) UpdateTMedicalRecordInspectByCheckId(ctx context.Context, in *UpdateTMedicalRecordInspectByCheckIdRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordInspectResponse, error) {
+	out := new(UpdateTMedicalRecordInspectResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordInspectService/UpdateTMedicalRecordInspectByCheckId", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MedicalRecordInspectServiceServer is the server API for MedicalRecordInspectService service.
 // All implementations must embed UnimplementedMedicalRecordInspectServiceServer
 // for forward compatibility
@@ -135,6 +157,10 @@ type MedicalRecordInspectServiceServer interface {
 	GetInspectByCheck(context.Context, *GetTMedicalRecordInspectByCheckRequest) (*InspectReportResponse, error)
 	// 订阅三方数据服务
 	SubInspect(*InspectSubRequest, MedicalRecordInspectService_SubInspectServer) error
+	// 更新检查记录数据
+	BatchUpdateTMedicalRecordInspectByCheckIds(context.Context, *BatchUpdateTMedicalRecordInspectByCheckIdRequest) (*BatchUpdateTMedicalRecordInspectByCheckIdResponse, error)
+	// 更新检查记录数据
+	UpdateTMedicalRecordInspectByCheckId(context.Context, *UpdateTMedicalRecordInspectByCheckIdRequest) (*UpdateTMedicalRecordInspectResponse, error)
 	mustEmbedUnimplementedMedicalRecordInspectServiceServer()
 }
 
@@ -159,6 +185,12 @@ func (UnimplementedMedicalRecordInspectServiceServer) GetInspectByCheck(context.
 }
 func (UnimplementedMedicalRecordInspectServiceServer) SubInspect(*InspectSubRequest, MedicalRecordInspectService_SubInspectServer) error {
 	return status.Errorf(codes.Unimplemented, "method SubInspect not implemented")
+}
+func (UnimplementedMedicalRecordInspectServiceServer) BatchUpdateTMedicalRecordInspectByCheckIds(context.Context, *BatchUpdateTMedicalRecordInspectByCheckIdRequest) (*BatchUpdateTMedicalRecordInspectByCheckIdResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method BatchUpdateTMedicalRecordInspectByCheckIds not implemented")
+}
+func (UnimplementedMedicalRecordInspectServiceServer) UpdateTMedicalRecordInspectByCheckId(context.Context, *UpdateTMedicalRecordInspectByCheckIdRequest) (*UpdateTMedicalRecordInspectResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateTMedicalRecordInspectByCheckId not implemented")
 }
 func (UnimplementedMedicalRecordInspectServiceServer) mustEmbedUnimplementedMedicalRecordInspectServiceServer() {
 }
@@ -285,6 +317,42 @@ func (x *medicalRecordInspectServiceSubInspectServer) Send(m *InspectSubResponse
 	return x.ServerStream.SendMsg(m)
 }
 
+func _MedicalRecordInspectService_BatchUpdateTMedicalRecordInspectByCheckIds_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(BatchUpdateTMedicalRecordInspectByCheckIdRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalRecordInspectServiceServer).BatchUpdateTMedicalRecordInspectByCheckIds(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.MedicalRecordInspectService/batchUpdateTMedicalRecordInspectByCheckIds",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalRecordInspectServiceServer).BatchUpdateTMedicalRecordInspectByCheckIds(ctx, req.(*BatchUpdateTMedicalRecordInspectByCheckIdRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MedicalRecordInspectService_UpdateTMedicalRecordInspectByCheckId_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UpdateTMedicalRecordInspectByCheckIdRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalRecordInspectServiceServer).UpdateTMedicalRecordInspectByCheckId(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.MedicalRecordInspectService/UpdateTMedicalRecordInspectByCheckId",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalRecordInspectServiceServer).UpdateTMedicalRecordInspectByCheckId(ctx, req.(*UpdateTMedicalRecordInspectByCheckIdRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MedicalRecordInspectService_ServiceDesc is the grpc.ServiceDesc for MedicalRecordInspectService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -311,6 +379,14 @@ var MedicalRecordInspectService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetInspectByCheck",
 			Handler:    _MedicalRecordInspectService_GetInspectByCheck_Handler,
+		},
+		{
+			MethodName: "batchUpdateTMedicalRecordInspectByCheckIds",
+			Handler:    _MedicalRecordInspectService_BatchUpdateTMedicalRecordInspectByCheckIds_Handler,
+		},
+		{
+			MethodName: "UpdateTMedicalRecordInspectByCheckId",
+			Handler:    _MedicalRecordInspectService_UpdateTMedicalRecordInspectByCheckId_Handler,
 		},
 	},
 	Streams: []grpc.StreamDesc{

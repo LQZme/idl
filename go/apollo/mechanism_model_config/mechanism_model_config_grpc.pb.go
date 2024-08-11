@@ -31,6 +31,8 @@ type MechanismModelConfigServiceClient interface {
 	GetCheckConfig(ctx context.Context, in *GetConfigRequest, opts ...grpc.CallOption) (*GetCheckConfigResponse, error)
 	// 获取机构和全局配置
 	GetSystemConfig(ctx context.Context, in *GetConfigRequest, opts ...grpc.CallOption) (*GetSystemConfigResponse, error)
+	// 删除机构配置
+	DeleteMechanismModelConfig(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type mechanismModelConfigServiceClient struct {
@@ -77,6 +79,15 @@ func (c *mechanismModelConfigServiceClient) GetSystemConfig(ctx context.Context,
 	return out, nil
 }
 
+func (c *mechanismModelConfigServiceClient) DeleteMechanismModelConfig(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.mechanism_model_config.MechanismModelConfigService/DeleteMechanismModelConfig", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MechanismModelConfigServiceServer is the server API for MechanismModelConfigService service.
 // All implementations must embed UnimplementedMechanismModelConfigServiceServer
 // for forward compatibility
@@ -89,6 +100,8 @@ type MechanismModelConfigServiceServer interface {
 	GetCheckConfig(context.Context, *GetConfigRequest) (*GetCheckConfigResponse, error)
 	// 获取机构和全局配置
 	GetSystemConfig(context.Context, *GetConfigRequest) (*GetSystemConfigResponse, error)
+	// 删除机构配置
+	DeleteMechanismModelConfig(context.Context, *DeleteRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedMechanismModelConfigServiceServer()
 }
 
@@ -107,6 +120,9 @@ func (UnimplementedMechanismModelConfigServiceServer) GetCheckConfig(context.Con
 }
 func (UnimplementedMechanismModelConfigServiceServer) GetSystemConfig(context.Context, *GetConfigRequest) (*GetSystemConfigResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetSystemConfig not implemented")
+}
+func (UnimplementedMechanismModelConfigServiceServer) DeleteMechanismModelConfig(context.Context, *DeleteRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method DeleteMechanismModelConfig not implemented")
 }
 func (UnimplementedMechanismModelConfigServiceServer) mustEmbedUnimplementedMechanismModelConfigServiceServer() {
 }
@@ -194,6 +210,24 @@ func _MechanismModelConfigService_GetSystemConfig_Handler(srv interface{}, ctx c
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MechanismModelConfigService_DeleteMechanismModelConfig_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DeleteRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MechanismModelConfigServiceServer).DeleteMechanismModelConfig(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.mechanism_model_config.MechanismModelConfigService/DeleteMechanismModelConfig",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MechanismModelConfigServiceServer).DeleteMechanismModelConfig(ctx, req.(*DeleteRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MechanismModelConfigService_ServiceDesc is the grpc.ServiceDesc for MechanismModelConfigService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -216,6 +250,10 @@ var MechanismModelConfigService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetSystemConfig",
 			Handler:    _MechanismModelConfigService_GetSystemConfig_Handler,
+		},
+		{
+			MethodName: "DeleteMechanismModelConfig",
+			Handler:    _MechanismModelConfigService_DeleteMechanismModelConfig_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -35882,6 +35882,26 @@ public final class ExternalTreatmentPlanOuterClass {
      */
     com.google.protobuf.ByteString
         getMechanismNameBytes();
+
+    /**
+     * <pre>
+     * 上级部门
+     * </pre>
+     *
+     * <code>string superior = 3;</code>
+     * @return The superior.
+     */
+    java.lang.String getSuperior();
+    /**
+     * <pre>
+     * 上级部门
+     * </pre>
+     *
+     * <code>string superior = 3;</code>
+     * @return The bytes for superior.
+     */
+    com.google.protobuf.ByteString
+        getSuperiorBytes();
   }
   /**
    * Protobuf type {@code apollo.external_treatment_plan.MechanismInfo}
@@ -35898,6 +35918,7 @@ public final class ExternalTreatmentPlanOuterClass {
     private MechanismInfo() {
       mechanismCode_ = "";
       mechanismName_ = "";
+      superior_ = "";
     }
 
     @java.lang.Override
@@ -36014,6 +36035,53 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
 
+    public static final int SUPERIOR_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object superior_ = "";
+    /**
+     * <pre>
+     * 上级部门
+     * </pre>
+     *
+     * <code>string superior = 3;</code>
+     * @return The superior.
+     */
+    @java.lang.Override
+    public java.lang.String getSuperior() {
+      java.lang.Object ref = superior_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        superior_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 上级部门
+     * </pre>
+     *
+     * <code>string superior = 3;</code>
+     * @return The bytes for superior.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSuperiorBytes() {
+      java.lang.Object ref = superior_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        superior_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -36034,6 +36102,9 @@ public final class ExternalTreatmentPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismName_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(superior_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, superior_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -36048,6 +36119,9 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(superior_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, superior_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -36068,6 +36142,8 @@ public final class ExternalTreatmentPlanOuterClass {
           .equals(other.getMechanismCode())) return false;
       if (!getMechanismName()
           .equals(other.getMechanismName())) return false;
+      if (!getSuperior()
+          .equals(other.getSuperior())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -36083,6 +36159,8 @@ public final class ExternalTreatmentPlanOuterClass {
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + MECHANISM_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismName().hashCode();
+      hash = (37 * hash) + SUPERIOR_FIELD_NUMBER;
+      hash = (53 * hash) + getSuperior().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -36216,6 +36294,7 @@ public final class ExternalTreatmentPlanOuterClass {
         bitField0_ = 0;
         mechanismCode_ = "";
         mechanismName_ = "";
+        superior_ = "";
         return this;
       }
 
@@ -36254,6 +36333,9 @@ public final class ExternalTreatmentPlanOuterClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.mechanismName_ = mechanismName_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.superior_ = superior_;
         }
       }
 
@@ -36311,6 +36393,11 @@ public final class ExternalTreatmentPlanOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getSuperior().isEmpty()) {
+          superior_ = other.superior_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -36347,6 +36434,11 @@ public final class ExternalTreatmentPlanOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 26: {
+                superior_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -36544,6 +36636,98 @@ public final class ExternalTreatmentPlanOuterClass {
         checkByteStringIsUtf8(value);
         mechanismName_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object superior_ = "";
+      /**
+       * <pre>
+       * 上级部门
+       * </pre>
+       *
+       * <code>string superior = 3;</code>
+       * @return The superior.
+       */
+      public java.lang.String getSuperior() {
+        java.lang.Object ref = superior_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          superior_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 上级部门
+       * </pre>
+       *
+       * <code>string superior = 3;</code>
+       * @return The bytes for superior.
+       */
+      public com.google.protobuf.ByteString
+          getSuperiorBytes() {
+        java.lang.Object ref = superior_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          superior_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 上级部门
+       * </pre>
+       *
+       * <code>string superior = 3;</code>
+       * @param value The superior to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuperior(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        superior_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 上级部门
+       * </pre>
+       *
+       * <code>string superior = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSuperior() {
+        superior_ = getDefaultInstance().getSuperior();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 上级部门
+       * </pre>
+       *
+       * <code>string superior = 3;</code>
+       * @param value The bytes for superior to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuperiorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        superior_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -40497,78 +40681,78 @@ public final class ExternalTreatmentPlanOuterClass {
       "tor\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\021\n\tfreque" +
       "ncy\030\t \001(\003\022\020\n\010his_code\030\n \001(\t\022,\n$external_" +
       "treatment_medical_advice_id\030\013 \001(\003\")\n\024Get" +
-      "PlanByCodeRequest\022\021\n\tplan_code\030\001 \001(\t\"?\n\r" +
+      "PlanByCodeRequest\022\021\n\tplan_code\030\001 \001(\t\"Q\n\r" +
       "MechanismInfo\022\026\n\016mechanism_code\030\001 \001(\t\022\026\n" +
-      "\016mechanism_name\030\002 \001(\t\"h\n\035ExternalTreatme" +
-      "ntPlanTypeResp\022G\n\004type\030\001 \003(\01329.apollo.ex" +
+      "\016mechanism_name\030\002 \001(\t\022\020\n\010superior\030\003 \001(\t\"" +
+      "h\n\035ExternalTreatmentPlanTypeResp\022G\n\004type" +
+      "\030\001 \003(\01329.apollo.external_treatment_plan." +
+      "ExternalTreatmentPlanType\"\216\001\n\031ExternalTr" +
+      "eatmentPlanType\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(" +
+      "\003\022\014\n\004name\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022\017\n\007creat" +
+      "or\030\005 \001(\t\022\023\n\013create_time\030\006 \001(\t\022\023\n\013update_" +
+      "time\030\007 \001(\t\".\n\036ExternalTreatmentPlanCance" +
+      "lReq\022\014\n\004code\030\001 \001(\t\"7\n\nCustomStep\022\017\n\007cont" +
+      "ent\030\001 \001(\t\022\030\n\020picture_or_video\030\002 \003(\t2\216\n\n\034" +
+      "ExternalTreatmentPlanService\022\224\001\n\013GetType" +
+      "List\022\026.google.protobuf.Empty\032=.apollo.ex" +
       "ternal_treatment_plan.ExternalTreatmentP" +
-      "lanType\"\216\001\n\031ExternalTreatmentPlanType\022\n\n" +
-      "\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\016\n" +
-      "\006status\030\004 \001(\003\022\017\n\007creator\030\005 \001(\t\022\023\n\013create" +
-      "_time\030\006 \001(\t\022\023\n\013update_time\030\007 \001(\t\".\n\036Exte" +
-      "rnalTreatmentPlanCancelReq\022\014\n\004code\030\001 \001(\t" +
-      "\"7\n\nCustomStep\022\017\n\007content\030\001 \001(\t\022\030\n\020pictu" +
-      "re_or_video\030\002 \003(\t2\216\n\n\034ExternalTreatmentP" +
-      "lanService\022\224\001\n\013GetTypeList\022\026.google.prot" +
-      "obuf.Empty\032=.apollo.external_treatment_p" +
-      "lan.ExternalTreatmentPlanTypeResp\".\202\323\344\223\002" +
-      "(\022&/v1/external_treatment_plan/fetch/typ" +
-      "e\022\254\001\n\nGetDetails\022<.apollo.external_treat" +
-      "ment_plan.ExternalTreatmentPlanInfoReq\0320" +
+      "lanTypeResp\".\202\323\344\223\002(\022&/v1/external_treatm" +
+      "ent_plan/fetch/type\022\254\001\n\nGetDetails\022<.apo" +
+      "llo.external_treatment_plan.ExternalTrea" +
+      "tmentPlanInfoReq\0320.apollo.external_treat" +
+      "ment_plan.ListPlanResponse\".\202\323\344\223\002(\022&/v1/" +
+      "external_treatment_plan/fetch/info\022\251\001\n\tG" +
+      "etByCode\0224.apollo.external_treatment_pla" +
+      "n.GetPlanByCodeRequest\0325.apollo.external" +
+      "_treatment_plan.ExternalTreatmentPlan\"/\202" +
+      "\323\344\223\002)\022\'/v1/external_treatment_plan/{plan" +
+      "_code}\022\216\001\n\004List\022/.apollo.external_treatm" +
+      "ent_plan.ListPlanRequest\0320.apollo.extern" +
+      "al_treatment_plan.ListPlanResponse\"#\202\323\344\223" +
+      "\002\035\022\033/v1/external_treatment_plan\022\216\001\n\014Chan" +
+      "geStatus\0227.apollo.external_treatment_pla" +
+      "n.ChangePlanStatusRequest\032\026.google.proto" +
+      "buf.Empty\"-\202\323\344\223\002\'\032\"/v1/external_treatmen" +
+      "t_plan/{code}:\001*\022\227\001\n\021BatchChangeStatus\022<" +
+      ".apollo.external_treatment_plan.BatchCha" +
+      "ngePlanStatusRequest\032\026.google.protobuf.E" +
+      "mpty\",\202\323\344\223\002&\032!/v1/external_treatment_pla" +
+      "n/batch:\001*\022\236\001\n\006Create\0225.apollo.external_" +
+      "treatment_plan.ExternalTreatmentPlan\0325.a" +
+      "pollo.external_treatment_plan.ExternalTr" +
+      "eatmentPlan\"&\202\323\344\223\002 \"\033/v1/external_treatm" +
+      "ent_plan:\001*\022\236\001\n\006Update\0225.apollo.external" +
+      "_treatment_plan.ExternalTreatmentPlan\0325." +
+      "apollo.external_treatment_plan.ExternalT" +
+      "reatmentPlan\"&\202\323\344\223\002 \032\033/v1/external_treat" +
+      "ment_plan:\001*2\326\005\n&ExternalTreatmentPlanAl" +
+      "locationService\022\204\001\n\006Create\022;.apollo.exte" +
+      "rnal_treatment_plan.CreatePlanAllocation" +
+      "Request\032;.apollo.external_treatment_plan" +
+      ".CreatePlanAllocationRequest\"\000\022\177\n\004List\0229" +
       ".apollo.external_treatment_plan.ListPlan" +
-      "Response\".\202\323\344\223\002(\022&/v1/external_treatment" +
-      "_plan/fetch/info\022\251\001\n\tGetByCode\0224.apollo." +
-      "external_treatment_plan.GetPlanByCodeReq" +
-      "uest\0325.apollo.external_treatment_plan.Ex" +
-      "ternalTreatmentPlan\"/\202\323\344\223\002)\022\'/v1/externa" +
-      "l_treatment_plan/{plan_code}\022\216\001\n\004List\022/." +
-      "apollo.external_treatment_plan.ListPlanR" +
-      "equest\0320.apollo.external_treatment_plan." +
-      "ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1/external_t" +
-      "reatment_plan\022\216\001\n\014ChangeStatus\0227.apollo." +
-      "external_treatment_plan.ChangePlanStatus" +
-      "Request\032\026.google.protobuf.Empty\"-\202\323\344\223\002\'\032" +
-      "\"/v1/external_treatment_plan/{code}:\001*\022\227" +
-      "\001\n\021BatchChangeStatus\022<.apollo.external_t" +
-      "reatment_plan.BatchChangePlanStatusReque" +
-      "st\032\026.google.protobuf.Empty\",\202\323\344\223\002&\032!/v1/" +
-      "external_treatment_plan/batch:\001*\022\236\001\n\006Cre" +
-      "ate\0225.apollo.external_treatment_plan.Ext" +
-      "ernalTreatmentPlan\0325.apollo.external_tre" +
-      "atment_plan.ExternalTreatmentPlan\"&\202\323\344\223\002" +
-      " \"\033/v1/external_treatment_plan:\001*\022\236\001\n\006Up" +
-      "date\0225.apollo.external_treatment_plan.Ex" +
-      "ternalTreatmentPlan\0325.apollo.external_tr" +
-      "eatment_plan.ExternalTreatmentPlan\"&\202\323\344\223" +
-      "\002 \032\033/v1/external_treatment_plan:\001*2\326\005\n&E" +
-      "xternalTreatmentPlanAllocationService\022\204\001" +
-      "\n\006Create\022;.apollo.external_treatment_pla" +
-      "n.CreatePlanAllocationRequest\032;.apollo.e" +
-      "xternal_treatment_plan.CreatePlanAllocat" +
-      "ionRequest\"\000\022\177\n\004List\0229.apollo.external_t" +
-      "reatment_plan.ListPlanAllocationRequest\032" +
-      ":.apollo.external_treatment_plan.ListPla" +
-      "nAllocationResponse\"\000\022\223\001\n\014ChangeStatus\0223" +
-      ".apollo.external_treatment_plan.ChangeSt" +
-      "atusRequest\032\026.google.protobuf.Empty\"6\202\323\344" +
-      "\223\0020\032+/v1/external_treatment_plan_allocat" +
-      "ion/{id}:\001*\022\236\001\n\021BatchChangeStatus\0228.apol" +
-      "lo.external_treatment_plan.BatchChangeSt" +
-      "atusRequest\032\026.google.protobuf.Empty\"7\202\323\344" +
-      "\223\0021\032,/v1/external_treatment_plan_allocat" +
-      "ion/batch:\001*\022m\n\024UpdatePlanAllocation\022;.a" +
-      "pollo.external_treatment_plan.UpdatePlan" +
-      "AllocationRequest\032\026.google.protobuf.Empt" +
-      "y\"\0002\335\001\n ExternalTreatmentExecPlanService" +
-      "\022\\\n\013AddExecPlan\0225.apollo.external_treatm" +
-      "ent_plan.ExternalTreatExecPlan\032\026.google." +
-      "protobuf.Empty\022[\n\016RemoveExecPlan\0221.apoll" +
-      "o.external_treatment_plan.DeletePlanRequ" +
-      "est\032\026.google.protobuf.EmptyB\203\001\n\036apollo.e" +
-      "xternal_treatment_planB\037ExternalTreatmen" +
-      "tPlanOuterClassZ@gitlab.yzygs.com/physic" +
-      "ian/idl/go/apollo/external_treatment_pla" +
-      "nb\006proto3"
+      "AllocationRequest\032:.apollo.external_trea" +
+      "tment_plan.ListPlanAllocationResponse\"\000\022" +
+      "\223\001\n\014ChangeStatus\0223.apollo.external_treat" +
+      "ment_plan.ChangeStatusRequest\032\026.google.p" +
+      "rotobuf.Empty\"6\202\323\344\223\0020\032+/v1/external_trea" +
+      "tment_plan_allocation/{id}:\001*\022\236\001\n\021BatchC" +
+      "hangeStatus\0228.apollo.external_treatment_" +
+      "plan.BatchChangeStatusRequest\032\026.google.p" +
+      "rotobuf.Empty\"7\202\323\344\223\0021\032,/v1/external_trea" +
+      "tment_plan_allocation/batch:\001*\022m\n\024Update" +
+      "PlanAllocation\022;.apollo.external_treatme" +
+      "nt_plan.UpdatePlanAllocationRequest\032\026.go" +
+      "ogle.protobuf.Empty\"\0002\335\001\n ExternalTreatm" +
+      "entExecPlanService\022\\\n\013AddExecPlan\0225.apol" +
+      "lo.external_treatment_plan.ExternalTreat" +
+      "ExecPlan\032\026.google.protobuf.Empty\022[\n\016Remo" +
+      "veExecPlan\0221.apollo.external_treatment_p" +
+      "lan.DeletePlanRequest\032\026.google.protobuf." +
+      "EmptyB\203\001\n\036apollo.external_treatment_plan" +
+      "B\037ExternalTreatmentPlanOuterClassZ@gitla" +
+      "b.yzygs.com/physician/idl/go/apollo/exte" +
+      "rnal_treatment_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -40719,7 +40903,7 @@ public final class ExternalTreatmentPlanOuterClass {
     internal_static_apollo_external_treatment_plan_MechanismInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_MechanismInfo_descriptor,
-        new java.lang.String[] { "MechanismCode", "MechanismName", });
+        new java.lang.String[] { "MechanismCode", "MechanismName", "Superior", });
     internal_static_apollo_external_treatment_plan_ExternalTreatmentPlanTypeResp_descriptor =
       getDescriptor().getMessageTypes().get(24);
     internal_static_apollo_external_treatment_plan_ExternalTreatmentPlanTypeResp_fieldAccessorTable = new
