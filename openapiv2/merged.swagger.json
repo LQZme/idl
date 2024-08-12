@@ -23972,7 +23972,7 @@
 					"type": "string"
 				},
 				"value": {
-					"format": "float",
+					"format": "double",
 					"type": "number"
 				}
 			},
@@ -45736,6 +45736,39 @@
 			"title": "发病节气表",
 			"type": "object"
 		},
+		"open_consultationAcupointMassage": {
+			"properties": {
+				"applicable_symptome": {
+					"title": "适用症状",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"image_id": {
+					"title": "匹配图片地址",
+					"type": "string"
+				},
+				"massage_method": {
+					"title": "按摩方法",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"position": {
+					"title": "位置",
+					"type": "string"
+				},
+				"time": {
+					"title": "按摩最佳时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"open_consultationAiMedicalRecord": {
 			"properties": {
 				"auxiliary_inspection": {
@@ -45780,6 +45813,15 @@
 						"$ref": "#/definitions/open_consultationChineseDiseaseName",
 						"type": "object"
 					},
+					"title": "中医病名",
+					"type": "array"
+				},
+				"chinese_patent_medicine": {
+					"items": {
+						"$ref": "#/definitions/open_consultationChinesePatentMedicine",
+						"type": "object"
+					},
+					"title": "中成药",
 					"type": "array"
 				},
 				"coding": {
@@ -45787,6 +45829,15 @@
 						"format": "int32",
 						"type": "integer"
 					},
+					"title": "医案编码",
+					"type": "array"
+				},
+				"diet": {
+					"items": {
+						"$ref": "#/definitions/open_consultationDiet",
+						"type": "object"
+					},
+					"title": "饮食",
 					"type": "array"
 				},
 				"display_prescription_info": {
@@ -45794,6 +45845,19 @@
 						"$ref": "#/definitions/open_consultationDisplayPrescriptionInfo",
 						"type": "object"
 					},
+					"title": "展示处方信息",
+					"type": "array"
+				},
+				"exercise_suggestion": {
+					"title": "运动建议",
+					"type": "string"
+				},
+				"point_massage": {
+					"items": {
+						"$ref": "#/definitions/open_consultationAcupointMassage",
+						"type": "object"
+					},
+					"title": "穴位按摩",
 					"type": "array"
 				},
 				"prescription_info": {
@@ -45801,12 +45865,26 @@
 						"$ref": "#/definitions/open_consultationPrescriptionInfo",
 						"type": "object"
 					},
+					"title": "引用处方信息（实际使用）",
 					"type": "array"
 				},
 				"provenance": {
 					"items": {
 						"type": "string"
 					},
+					"title": "医案出处(岐伯问诊使用)",
+					"type": "array"
+				},
+				"psychological_advice": {
+					"title": "心理建议",
+					"type": "string"
+				},
+				"recommended_recipe": {
+					"items": {
+						"$ref": "#/definitions/open_consultationRecommendedRecipe",
+						"type": "object"
+					},
+					"title": "推荐食谱",
 					"type": "array"
 				},
 				"symptom": {
@@ -45814,17 +45892,43 @@
 						"$ref": "#/definitions/open_consultationSymptom",
 						"type": "object"
 					},
+					"title": "证型",
+					"type": "array"
+				},
+				"teabag": {
+					"items": {
+						"$ref": "#/definitions/open_consultationTeabag",
+						"type": "object"
+					},
+					"title": "茶饮",
 					"type": "array"
 				},
 				"treatment": {
 					"items": {
 						"type": "string"
 					},
+					"title": "治法治则",
 					"type": "array"
 				},
 				"western_disease_name": {
 					"items": {
 						"$ref": "#/definitions/open_consultationWesternDiseaseName",
+						"type": "object"
+					},
+					"title": "西医病名",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"open_consultationAvoid": {
+			"properties": {
+				"category": {
+					"type": "string"
+				},
+				"food": {
+					"items": {
+						"$ref": "#/definitions/open_consultationFood",
 						"type": "object"
 					},
 					"type": "array"
@@ -45920,13 +46024,31 @@
 			},
 			"type": "object"
 		},
-		"open_consultationDiagnosisMessage": {
+		"open_consultationChinesePatentMedicine": {
+			"properties": {
+				"id": {
+					"title": "编码",
+					"type": "string"
+				},
+				"image_id": {
+					"title": "匹配图片地址",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"open_consultationDiagnosisResp": {
 			"properties": {
 				"ai_recommend": {
 					"items": {
 						"$ref": "#/definitions/open_consultationAiRecommend",
 						"type": "object"
 					},
+					"title": "AI 诊断",
 					"type": "array"
 				},
 				"similar_medical_recommend": {
@@ -45934,12 +46056,14 @@
 						"$ref": "#/definitions/open_consultationSimilarMedicalRecommend",
 						"type": "object"
 					},
+					"title": "专家医案",
 					"type": "array"
 				},
 				"summary": {
 					"items": {
 						"type": "string"
 					},
+					"title": "综述",
 					"type": "array"
 				},
 				"teaching_material": {
@@ -45947,48 +46071,36 @@
 						"$ref": "#/definitions/open_consultationTeachingMaterial",
 						"type": "object"
 					},
+					"title": "教科书医案",
 					"type": "array"
+				},
+				"version": {
+					"title": "算法版本号",
+					"type": "string"
 				}
 			},
 			"type": "object"
 		},
-		"open_consultationDiagnosisResp": {
+		"open_consultationDiet": {
 			"properties": {
-				"ai_medical_record": {
+				"avoid": {
 					"items": {
-						"type": "string"
-					},
-					"type": "array"
-				},
-				"base_information": {
-					"items": {
-						"$ref": "#/definitions/open_consultationBaseInformation",
+						"$ref": "#/definitions/open_consultationAvoid",
 						"type": "object"
 					},
+					"title": "忌口",
 					"type": "array"
 				},
-				"business": {
+				"dietary_advice": {
+					"title": "饮食建议",
 					"type": "string"
 				},
-				"check_data": {
+				"proper_food": {
 					"items": {
-						"$ref": "#/definitions/open_consultationCheckData",
+						"$ref": "#/definitions/open_consultationProperFood",
 						"type": "object"
 					},
-					"type": "array"
-				},
-				"medical_history": {
-					"items": {
-						"$ref": "#/definitions/open_consultationMedicalHistory",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"message": {
-					"items": {
-						"$ref": "#/definitions/open_consultationDiagnosisMessage",
-						"type": "object"
-					},
+					"title": "宜食",
 					"type": "array"
 				}
 			},
@@ -45997,6 +46109,17 @@
 		"open_consultationDisplayPrescriptionInfo": {
 			"properties": {
 				"data": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"open_consultationFood": {
+			"properties": {
+				"image_id": {
 					"type": "string"
 				},
 				"name": {
@@ -46122,18 +46245,22 @@
 						"$ref": "#/definitions/apolloopen_consultationData",
 						"type": "object"
 					},
+					"title": "草药数量",
 					"type": "array"
 				},
 				"id": {
+					"title": "草药id",
 					"type": "string"
 				},
 				"name": {
+					"title": "草药名称",
 					"type": "string"
 				},
 				"usage": {
 					"items": {
 						"type": "string"
 					},
+					"title": "草药单位",
 					"type": "array"
 				}
 			},
@@ -46260,6 +46387,49 @@
 			},
 			"type": "object"
 		},
+		"open_consultationProperFood": {
+			"properties": {
+				"category": {
+					"type": "string"
+				},
+				"food": {
+					"items": {
+						"$ref": "#/definitions/open_consultationFood",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"open_consultationRecommendedRecipe": {
+			"properties": {
+				"creation_method": {
+					"title": "制作方法",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"image_id": {
+					"title": "匹配图片地址",
+					"type": "string"
+				},
+				"ingredient": {
+					"items": {
+						"type": "string"
+					},
+					"title": "组成成分",
+					"type": "array"
+				},
+				"name": {
+					"title": "食物名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"open_consultationRecord": {
 			"properties": {
 				"auxiliary_inspection": {
@@ -46270,12 +46440,20 @@
 					"title": "现病史",
 					"type": "string"
 				},
+				"four_diagnostic": {
+					"title": "中医四诊",
+					"type": "string"
+				},
 				"main_suit": {
 					"title": "主诉",
 					"type": "string"
 				},
 				"physical_examination": {
 					"title": "体格检查",
+					"type": "string"
+				},
+				"previous_history": {
+					"title": "既往史",
 					"type": "string"
 				},
 				"pulse": {
@@ -46296,18 +46474,21 @@
 						"$ref": "#/definitions/open_consultationChineseDiseaseName",
 						"type": "object"
 					},
+					"title": "中医病名",
 					"type": "array"
 				},
 				"chinese_patent_medicine": {
 					"items": {
 						"type": "string"
 					},
+					"title": "中成药",
 					"type": "array"
 				},
 				"coated_tongue": {
 					"items": {
 						"type": "string"
 					},
+					"title": "舌苔",
 					"type": "array"
 				},
 				"coding": {
@@ -46315,18 +46496,21 @@
 						"format": "int32",
 						"type": "integer"
 					},
+					"title": "医案编码",
 					"type": "array"
 				},
 				"diet_therapy": {
 					"items": {
 						"type": "string"
 					},
+					"title": "食疗方案",
 					"type": "array"
 				},
 				"disease_symptom": {
 					"items": {
 						"type": "string"
 					},
+					"title": "症状",
 					"type": "array"
 				},
 				"display_prescription_info": {
@@ -46334,33 +46518,39 @@
 						"$ref": "#/definitions/open_consultationDisplayPrescriptionInfo",
 						"type": "object"
 					},
+					"title": "展示处方信息",
 					"type": "array"
 				},
 				"doctor_advice": {
 					"items": {
 						"type": "string"
 					},
+					"title": "医嘱",
 					"type": "array"
 				},
 				"external_treatment": {
 					"items": {
 						"type": "string"
 					},
+					"title": "外治方案",
 					"type": "array"
 				},
 				"main_suit": {
 					"items": {
 						"type": "string"
 					},
+					"title": "主诉",
 					"type": "array"
 				},
 				"main_suit_text": {
 					"items": {
 						"type": "string"
 					},
+					"title": "主诉详情",
 					"type": "array"
 				},
 				"medical_records": {
+					"title": "医案原文",
 					"type": "string"
 				},
 				"prescription_info": {
@@ -46368,34 +46558,40 @@
 						"$ref": "#/definitions/open_consultationPrescriptionInfo",
 						"type": "object"
 					},
+					"title": "引用处方信息",
 					"type": "array"
 				},
 				"present_illness_history_text": {
 					"items": {
 						"type": "string"
 					},
+					"title": "现病史详情",
 					"type": "array"
 				},
 				"provenance": {
 					"items": {
 						"type": "string"
 					},
+					"title": "医案出处",
 					"type": "array"
 				},
 				"pulse_pattern": {
 					"items": {
 						"type": "string"
 					},
+					"title": "脉象",
 					"type": "array"
 				},
 				"report": {
 					"items": {
 						"type": "string"
 					},
+					"title": "报告",
 					"type": "array"
 				},
 				"score": {
-					"format": "float",
+					"format": "double",
+					"title": "分数",
 					"type": "number"
 				},
 				"symptom": {
@@ -46403,18 +46599,21 @@
 						"$ref": "#/definitions/open_consultationSymptom",
 						"type": "object"
 					},
+					"title": "证型",
 					"type": "array"
 				},
 				"tongue_quality": {
 					"items": {
 						"type": "string"
 					},
+					"title": "舌质",
 					"type": "array"
 				},
 				"treatment": {
 					"items": {
 						"type": "string"
 					},
+					"title": "治法治则",
 					"type": "array"
 				},
 				"western_disease_name": {
@@ -46422,6 +46621,7 @@
 						"$ref": "#/definitions/open_consultationWesternDiseaseName",
 						"type": "object"
 					},
+					"title": "西医病名",
 					"type": "array"
 				}
 			},
@@ -46433,6 +46633,31 @@
 					"type": "string"
 				},
 				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"open_consultationTeabag": {
+			"properties": {
+				"applicable_symptome": {
+					"title": "适用症状",
+					"type": "string"
+				},
+				"creation_method": {
+					"title": "制作方法",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"image_id": {
+					"title": "匹配图片地址",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
 					"type": "string"
 				}
 			},
@@ -46451,6 +46676,7 @@
 						"$ref": "#/definitions/open_consultationChineseDiseaseName",
 						"type": "object"
 					},
+					"title": "中医病名",
 					"type": "array"
 				},
 				"coding": {
@@ -46458,6 +46684,7 @@
 						"format": "int32",
 						"type": "integer"
 					},
+					"title": "医案编码",
 					"type": "array"
 				},
 				"display_prescription_info": {
@@ -46465,6 +46692,7 @@
 						"$ref": "#/definitions/open_consultationDisplayPrescriptionInfo",
 						"type": "object"
 					},
+					"title": "展示处方信息",
 					"type": "array"
 				},
 				"other_name": {
@@ -46472,6 +46700,7 @@
 						"$ref": "#/definitions/open_consultationOtherName",
 						"type": "object"
 					},
+					"title": "別名",
 					"type": "array"
 				},
 				"prescription_info": {
@@ -46479,12 +46708,14 @@
 						"$ref": "#/definitions/open_consultationPrescriptionInfo",
 						"type": "object"
 					},
+					"title": "引用处方信息",
 					"type": "array"
 				},
 				"provenance": {
 					"items": {
 						"type": "string"
 					},
+					"title": "医案出处",
 					"type": "array"
 				},
 				"symptom": {
@@ -46492,21 +46723,25 @@
 						"$ref": "#/definitions/open_consultationSymptom",
 						"type": "object"
 					},
+					"title": "证型",
 					"type": "array"
 				},
 				"symptom_presentation": {
+					"title": "证候表现",
 					"type": "string"
 				},
 				"treatment": {
 					"items": {
 						"type": "string"
 					},
+					"title": "治法治则",
 					"type": "array"
 				},
 				"western_disease_name": {
 					"items": {
 						"type": "string"
 					},
+					"title": "西医病名",
 					"type": "array"
 				}
 			},

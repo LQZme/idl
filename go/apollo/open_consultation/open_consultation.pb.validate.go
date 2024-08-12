@@ -1033,7 +1033,7 @@ func (m *DiagnosisResp) validate(all bool) error {
 
 	var errors []error
 
-	for idx, item := range m.GetBaseInformation() {
+	for idx, item := range m.GetSimilarMedicalRecommend() {
 		_, _ = idx, item
 
 		if all {
@@ -1041,7 +1041,7 @@ func (m *DiagnosisResp) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, DiagnosisRespValidationError{
-						field:  fmt.Sprintf("BaseInformation[%v]", idx),
+						field:  fmt.Sprintf("SimilarMedicalRecommend[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1049,7 +1049,7 @@ func (m *DiagnosisResp) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, DiagnosisRespValidationError{
-						field:  fmt.Sprintf("BaseInformation[%v]", idx),
+						field:  fmt.Sprintf("SimilarMedicalRecommend[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1058,7 +1058,7 @@ func (m *DiagnosisResp) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return DiagnosisRespValidationError{
-					field:  fmt.Sprintf("BaseInformation[%v]", idx),
+					field:  fmt.Sprintf("SimilarMedicalRecommend[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -1067,9 +1067,7 @@ func (m *DiagnosisResp) validate(all bool) error {
 
 	}
 
-	// no validation rules for Business
-
-	for idx, item := range m.GetMedicalHistory() {
+	for idx, item := range m.GetAiRecommend() {
 		_, _ = idx, item
 
 		if all {
@@ -1077,7 +1075,7 @@ func (m *DiagnosisResp) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, DiagnosisRespValidationError{
-						field:  fmt.Sprintf("MedicalHistory[%v]", idx),
+						field:  fmt.Sprintf("AiRecommend[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1085,7 +1083,7 @@ func (m *DiagnosisResp) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, DiagnosisRespValidationError{
-						field:  fmt.Sprintf("MedicalHistory[%v]", idx),
+						field:  fmt.Sprintf("AiRecommend[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1094,7 +1092,7 @@ func (m *DiagnosisResp) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return DiagnosisRespValidationError{
-					field:  fmt.Sprintf("MedicalHistory[%v]", idx),
+					field:  fmt.Sprintf("AiRecommend[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -1103,7 +1101,7 @@ func (m *DiagnosisResp) validate(all bool) error {
 
 	}
 
-	for idx, item := range m.GetCheckData() {
+	for idx, item := range m.GetTeachingMaterial() {
 		_, _ = idx, item
 
 		if all {
@@ -1111,7 +1109,7 @@ func (m *DiagnosisResp) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, DiagnosisRespValidationError{
-						field:  fmt.Sprintf("CheckData[%v]", idx),
+						field:  fmt.Sprintf("TeachingMaterial[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1119,7 +1117,7 @@ func (m *DiagnosisResp) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, DiagnosisRespValidationError{
-						field:  fmt.Sprintf("CheckData[%v]", idx),
+						field:  fmt.Sprintf("TeachingMaterial[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1128,7 +1126,7 @@ func (m *DiagnosisResp) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return DiagnosisRespValidationError{
-					field:  fmt.Sprintf("CheckData[%v]", idx),
+					field:  fmt.Sprintf("TeachingMaterial[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -1137,39 +1135,7 @@ func (m *DiagnosisResp) validate(all bool) error {
 
 	}
 
-	for idx, item := range m.GetMessage() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, DiagnosisRespValidationError{
-						field:  fmt.Sprintf("Message[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, DiagnosisRespValidationError{
-						field:  fmt.Sprintf("Message[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return DiagnosisRespValidationError{
-					field:  fmt.Sprintf("Message[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
+	// no validation rules for Version
 
 	if len(errors) > 0 {
 		return DiagnosisRespMultiError(errors)
@@ -1248,208 +1214,6 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = DiagnosisRespValidationError{}
-
-// Validate checks the field values on DiagnosisMessage with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// first error encountered is returned, or nil if there are no violations.
-func (m *DiagnosisMessage) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on DiagnosisMessage with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// DiagnosisMessageMultiError, or nil if none found.
-func (m *DiagnosisMessage) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *DiagnosisMessage) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	for idx, item := range m.GetSimilarMedicalRecommend() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, DiagnosisMessageValidationError{
-						field:  fmt.Sprintf("SimilarMedicalRecommend[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, DiagnosisMessageValidationError{
-						field:  fmt.Sprintf("SimilarMedicalRecommend[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return DiagnosisMessageValidationError{
-					field:  fmt.Sprintf("SimilarMedicalRecommend[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	for idx, item := range m.GetAiRecommend() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, DiagnosisMessageValidationError{
-						field:  fmt.Sprintf("AiRecommend[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, DiagnosisMessageValidationError{
-						field:  fmt.Sprintf("AiRecommend[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return DiagnosisMessageValidationError{
-					field:  fmt.Sprintf("AiRecommend[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	for idx, item := range m.GetTeachingMaterial() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, DiagnosisMessageValidationError{
-						field:  fmt.Sprintf("TeachingMaterial[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, DiagnosisMessageValidationError{
-						field:  fmt.Sprintf("TeachingMaterial[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return DiagnosisMessageValidationError{
-					field:  fmt.Sprintf("TeachingMaterial[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	if len(errors) > 0 {
-		return DiagnosisMessageMultiError(errors)
-	}
-
-	return nil
-}
-
-// DiagnosisMessageMultiError is an error wrapping multiple validation errors
-// returned by DiagnosisMessage.ValidateAll() if the designated constraints
-// aren't met.
-type DiagnosisMessageMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m DiagnosisMessageMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m DiagnosisMessageMultiError) AllErrors() []error { return m }
-
-// DiagnosisMessageValidationError is the validation error returned by
-// DiagnosisMessage.Validate if the designated constraints aren't met.
-type DiagnosisMessageValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e DiagnosisMessageValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e DiagnosisMessageValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e DiagnosisMessageValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e DiagnosisMessageValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e DiagnosisMessageValidationError) ErrorName() string { return "DiagnosisMessageValidationError" }
-
-// Error satisfies the builtin error interface
-func (e DiagnosisMessageValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sDiagnosisMessage.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = DiagnosisMessageValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = DiagnosisMessageValidationError{}
 
 // Validate checks the field values on Symptom with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
@@ -2115,6 +1879,985 @@ var _ interface {
 	ErrorName() string
 } = DisplayPrescriptionInfoValidationError{}
 
+// Validate checks the field values on RecommendedRecipe with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *RecommendedRecipe) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RecommendedRecipe with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RecommendedRecipeMultiError, or nil if none found.
+func (m *RecommendedRecipe) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RecommendedRecipe) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for ImageId
+
+	// no validation rules for Efficacy
+
+	// no validation rules for CreationMethod
+
+	if len(errors) > 0 {
+		return RecommendedRecipeMultiError(errors)
+	}
+
+	return nil
+}
+
+// RecommendedRecipeMultiError is an error wrapping multiple validation errors
+// returned by RecommendedRecipe.ValidateAll() if the designated constraints
+// aren't met.
+type RecommendedRecipeMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RecommendedRecipeMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RecommendedRecipeMultiError) AllErrors() []error { return m }
+
+// RecommendedRecipeValidationError is the validation error returned by
+// RecommendedRecipe.Validate if the designated constraints aren't met.
+type RecommendedRecipeValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RecommendedRecipeValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RecommendedRecipeValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RecommendedRecipeValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RecommendedRecipeValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RecommendedRecipeValidationError) ErrorName() string {
+	return "RecommendedRecipeValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e RecommendedRecipeValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRecommendedRecipe.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RecommendedRecipeValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RecommendedRecipeValidationError{}
+
+// Validate checks the field values on ChinesePatentMedicine with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ChinesePatentMedicine) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ChinesePatentMedicine with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ChinesePatentMedicineMultiError, or nil if none found.
+func (m *ChinesePatentMedicine) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ChinesePatentMedicine) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Id
+
+	// no validation rules for ImageId
+
+	if len(errors) > 0 {
+		return ChinesePatentMedicineMultiError(errors)
+	}
+
+	return nil
+}
+
+// ChinesePatentMedicineMultiError is an error wrapping multiple validation
+// errors returned by ChinesePatentMedicine.ValidateAll() if the designated
+// constraints aren't met.
+type ChinesePatentMedicineMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ChinesePatentMedicineMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ChinesePatentMedicineMultiError) AllErrors() []error { return m }
+
+// ChinesePatentMedicineValidationError is the validation error returned by
+// ChinesePatentMedicine.Validate if the designated constraints aren't met.
+type ChinesePatentMedicineValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ChinesePatentMedicineValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ChinesePatentMedicineValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ChinesePatentMedicineValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ChinesePatentMedicineValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ChinesePatentMedicineValidationError) ErrorName() string {
+	return "ChinesePatentMedicineValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ChinesePatentMedicineValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sChinesePatentMedicine.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ChinesePatentMedicineValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ChinesePatentMedicineValidationError{}
+
+// Validate checks the field values on Teabag with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *Teabag) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on Teabag with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in TeabagMultiError, or nil if none found.
+func (m *Teabag) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *Teabag) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for ApplicableSymptome
+
+	// no validation rules for Efficacy
+
+	// no validation rules for CreationMethod
+
+	// no validation rules for ImageId
+
+	if len(errors) > 0 {
+		return TeabagMultiError(errors)
+	}
+
+	return nil
+}
+
+// TeabagMultiError is an error wrapping multiple validation errors returned by
+// Teabag.ValidateAll() if the designated constraints aren't met.
+type TeabagMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m TeabagMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m TeabagMultiError) AllErrors() []error { return m }
+
+// TeabagValidationError is the validation error returned by Teabag.Validate if
+// the designated constraints aren't met.
+type TeabagValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e TeabagValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e TeabagValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e TeabagValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e TeabagValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e TeabagValidationError) ErrorName() string { return "TeabagValidationError" }
+
+// Error satisfies the builtin error interface
+func (e TeabagValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sTeabag.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = TeabagValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = TeabagValidationError{}
+
+// Validate checks the field values on AcupointMassage with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *AcupointMassage) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AcupointMassage with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// AcupointMassageMultiError, or nil if none found.
+func (m *AcupointMassage) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AcupointMassage) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for ApplicableSymptome
+
+	// no validation rules for ImageId
+
+	// no validation rules for Efficacy
+
+	// no validation rules for Position
+
+	// no validation rules for MassageMethod
+
+	// no validation rules for Time
+
+	if len(errors) > 0 {
+		return AcupointMassageMultiError(errors)
+	}
+
+	return nil
+}
+
+// AcupointMassageMultiError is an error wrapping multiple validation errors
+// returned by AcupointMassage.ValidateAll() if the designated constraints
+// aren't met.
+type AcupointMassageMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AcupointMassageMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AcupointMassageMultiError) AllErrors() []error { return m }
+
+// AcupointMassageValidationError is the validation error returned by
+// AcupointMassage.Validate if the designated constraints aren't met.
+type AcupointMassageValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AcupointMassageValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AcupointMassageValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AcupointMassageValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AcupointMassageValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AcupointMassageValidationError) ErrorName() string { return "AcupointMassageValidationError" }
+
+// Error satisfies the builtin error interface
+func (e AcupointMassageValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAcupointMassage.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AcupointMassageValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AcupointMassageValidationError{}
+
+// Validate checks the field values on Diet with the rules defined in the proto
+// definition for this message. If any rules are violated, the first error
+// encountered is returned, or nil if there are no violations.
+func (m *Diet) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on Diet with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in DietMultiError, or nil if none found.
+func (m *Diet) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *Diet) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for DietaryAdvice
+
+	for idx, item := range m.GetProperFood() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, DietValidationError{
+						field:  fmt.Sprintf("ProperFood[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, DietValidationError{
+						field:  fmt.Sprintf("ProperFood[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return DietValidationError{
+					field:  fmt.Sprintf("ProperFood[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetAvoid() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, DietValidationError{
+						field:  fmt.Sprintf("Avoid[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, DietValidationError{
+						field:  fmt.Sprintf("Avoid[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return DietValidationError{
+					field:  fmt.Sprintf("Avoid[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return DietMultiError(errors)
+	}
+
+	return nil
+}
+
+// DietMultiError is an error wrapping multiple validation errors returned by
+// Diet.ValidateAll() if the designated constraints aren't met.
+type DietMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DietMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DietMultiError) AllErrors() []error { return m }
+
+// DietValidationError is the validation error returned by Diet.Validate if the
+// designated constraints aren't met.
+type DietValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DietValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DietValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DietValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DietValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DietValidationError) ErrorName() string { return "DietValidationError" }
+
+// Error satisfies the builtin error interface
+func (e DietValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDiet.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DietValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DietValidationError{}
+
+// Validate checks the field values on ProperFood with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *ProperFood) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ProperFood with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in ProperFoodMultiError, or
+// nil if none found.
+func (m *ProperFood) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ProperFood) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Category
+
+	for idx, item := range m.GetFood() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ProperFoodValidationError{
+						field:  fmt.Sprintf("Food[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ProperFoodValidationError{
+						field:  fmt.Sprintf("Food[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ProperFoodValidationError{
+					field:  fmt.Sprintf("Food[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ProperFoodMultiError(errors)
+	}
+
+	return nil
+}
+
+// ProperFoodMultiError is an error wrapping multiple validation errors
+// returned by ProperFood.ValidateAll() if the designated constraints aren't met.
+type ProperFoodMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ProperFoodMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ProperFoodMultiError) AllErrors() []error { return m }
+
+// ProperFoodValidationError is the validation error returned by
+// ProperFood.Validate if the designated constraints aren't met.
+type ProperFoodValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ProperFoodValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ProperFoodValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ProperFoodValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ProperFoodValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ProperFoodValidationError) ErrorName() string { return "ProperFoodValidationError" }
+
+// Error satisfies the builtin error interface
+func (e ProperFoodValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sProperFood.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ProperFoodValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ProperFoodValidationError{}
+
+// Validate checks the field values on Avoid with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *Avoid) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on Avoid with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in AvoidMultiError, or nil if none found.
+func (m *Avoid) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *Avoid) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Category
+
+	for idx, item := range m.GetFood() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AvoidValidationError{
+						field:  fmt.Sprintf("Food[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AvoidValidationError{
+						field:  fmt.Sprintf("Food[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AvoidValidationError{
+					field:  fmt.Sprintf("Food[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return AvoidMultiError(errors)
+	}
+
+	return nil
+}
+
+// AvoidMultiError is an error wrapping multiple validation errors returned by
+// Avoid.ValidateAll() if the designated constraints aren't met.
+type AvoidMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AvoidMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AvoidMultiError) AllErrors() []error { return m }
+
+// AvoidValidationError is the validation error returned by Avoid.Validate if
+// the designated constraints aren't met.
+type AvoidValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AvoidValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AvoidValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AvoidValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AvoidValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AvoidValidationError) ErrorName() string { return "AvoidValidationError" }
+
+// Error satisfies the builtin error interface
+func (e AvoidValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAvoid.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AvoidValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AvoidValidationError{}
+
+// Validate checks the field values on Food with the rules defined in the proto
+// definition for this message. If any rules are violated, the first error
+// encountered is returned, or nil if there are no violations.
+func (m *Food) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on Food with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in FoodMultiError, or nil if none found.
+func (m *Food) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *Food) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for ImageId
+
+	if len(errors) > 0 {
+		return FoodMultiError(errors)
+	}
+
+	return nil
+}
+
+// FoodMultiError is an error wrapping multiple validation errors returned by
+// Food.ValidateAll() if the designated constraints aren't met.
+type FoodMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m FoodMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m FoodMultiError) AllErrors() []error { return m }
+
+// FoodValidationError is the validation error returned by Food.Validate if the
+// designated constraints aren't met.
+type FoodValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e FoodValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e FoodValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e FoodValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e FoodValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e FoodValidationError) ErrorName() string { return "FoodValidationError" }
+
+// Error satisfies the builtin error interface
+func (e FoodValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sFood.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = FoodValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = FoodValidationError{}
+
 // Validate checks the field values on SimilarMedicalRecommend with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -2575,6 +3318,180 @@ func (m *AiRecommend) validate(all bool) error {
 			if err := v.Validate(); err != nil {
 				return AiRecommendValidationError{
 					field:  fmt.Sprintf("DisplayPrescriptionInfo[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for PsychologicalAdvice
+
+	// no validation rules for ExerciseSuggestion
+
+	for idx, item := range m.GetRecommendedRecipe() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AiRecommendValidationError{
+						field:  fmt.Sprintf("RecommendedRecipe[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AiRecommendValidationError{
+						field:  fmt.Sprintf("RecommendedRecipe[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AiRecommendValidationError{
+					field:  fmt.Sprintf("RecommendedRecipe[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetChinesePatentMedicine() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AiRecommendValidationError{
+						field:  fmt.Sprintf("ChinesePatentMedicine[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AiRecommendValidationError{
+						field:  fmt.Sprintf("ChinesePatentMedicine[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AiRecommendValidationError{
+					field:  fmt.Sprintf("ChinesePatentMedicine[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetTeabag() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AiRecommendValidationError{
+						field:  fmt.Sprintf("Teabag[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AiRecommendValidationError{
+						field:  fmt.Sprintf("Teabag[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AiRecommendValidationError{
+					field:  fmt.Sprintf("Teabag[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetPointMassage() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AiRecommendValidationError{
+						field:  fmt.Sprintf("PointMassage[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AiRecommendValidationError{
+						field:  fmt.Sprintf("PointMassage[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AiRecommendValidationError{
+					field:  fmt.Sprintf("PointMassage[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetDiet() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AiRecommendValidationError{
+						field:  fmt.Sprintf("Diet[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AiRecommendValidationError{
+						field:  fmt.Sprintf("Diet[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AiRecommendValidationError{
+					field:  fmt.Sprintf("Diet[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -3196,9 +4113,13 @@ func (m *Record) validate(all bool) error {
 
 	// no validation rules for DiseaseHistory
 
+	// no validation rules for PreviousHistory
+
 	// no validation rules for Tongue
 
 	// no validation rules for Pulse
+
+	// no validation rules for FourDiagnostic
 
 	// no validation rules for PhysicalExamination
 
