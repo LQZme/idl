@@ -20,7 +20,6 @@ message Data {
   string original_data = 8; //原始数据
 }
 
-
 message Sensorgram {
   string mid_value = 1;
   repeated SensorData  left_hand = 2;
@@ -30,6 +29,7 @@ message Sensorgram {
 message SensorData{
   string source = 1;// 数据来月--经络位置
   string value = 2; // 传感数值
+  string code = 3; // 编码
 }
 
 

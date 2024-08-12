@@ -54,6 +54,42 @@ func local_request_OpenApiService_ExternalTreatmentPlanTypeGet_0(ctx context.Con
 }
 
 var (
+	filter_OpenApiService_ExternalTreatmentPlanListByType_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
+func request_OpenApiService_ExternalTreatmentPlanListByType_0(ctx context.Context, marshaler runtime.Marshaler, client OpenApiServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq ExternalTreatmentPlanListByTypeRequest
+	var metadata runtime.ServerMetadata
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_OpenApiService_ExternalTreatmentPlanListByType_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := client.ExternalTreatmentPlanListByType(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	return msg, metadata, err
+
+}
+
+func local_request_OpenApiService_ExternalTreatmentPlanListByType_0(ctx context.Context, marshaler runtime.Marshaler, server OpenApiServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq ExternalTreatmentPlanListByTypeRequest
+	var metadata runtime.ServerMetadata
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_OpenApiService_ExternalTreatmentPlanListByType_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := server.ExternalTreatmentPlanListByType(ctx, &protoReq)
+	return msg, metadata, err
+
+}
+
+var (
 	filter_OpenApiService_ExternalTreatmentPlanMechanism_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
 )
 
@@ -346,6 +382,31 @@ func RegisterOpenApiServiceHandlerServer(ctx context.Context, mux *runtime.Serve
 
 	})
 
+	mux.Handle("GET", pattern_OpenApiService_ExternalTreatmentPlanListByType_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		var stream runtime.ServerTransportStream
+		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.OpenApiService/ExternalTreatmentPlanListByType", runtime.WithHTTPPathPattern("/openapi/v1/external_treatment_plan/listByType"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := local_request_OpenApiService_ExternalTreatmentPlanListByType_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_OpenApiService_ExternalTreatmentPlanListByType_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
 	mux.Handle("GET", pattern_OpenApiService_ExternalTreatmentPlanMechanism_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
@@ -584,6 +645,28 @@ func RegisterOpenApiServiceHandlerClient(ctx context.Context, mux *runtime.Serve
 
 	})
 
+	mux.Handle("GET", pattern_OpenApiService_ExternalTreatmentPlanListByType_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.OpenApiService/ExternalTreatmentPlanListByType", runtime.WithHTTPPathPattern("/openapi/v1/external_treatment_plan/listByType"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := request_OpenApiService_ExternalTreatmentPlanListByType_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_OpenApiService_ExternalTreatmentPlanListByType_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
 	mux.Handle("GET", pattern_OpenApiService_ExternalTreatmentPlanMechanism_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
@@ -744,6 +827,8 @@ func RegisterOpenApiServiceHandlerClient(ctx context.Context, mux *runtime.Serve
 var (
 	pattern_OpenApiService_ExternalTreatmentPlanTypeGet_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"openapi", "v1", "external_treatment_plan", "type"}, ""))
 
+	pattern_OpenApiService_ExternalTreatmentPlanListByType_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"openapi", "v1", "external_treatment_plan", "listByType"}, ""))
+
 	pattern_OpenApiService_ExternalTreatmentPlanMechanism_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"openapi", "v1", "external_treatment_plan", "mechanism"}, ""))
 
 	pattern_OpenApiService_ExternalTreatmentPlanList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"openapi", "v1", "external_treatment_plan", "list"}, ""))
@@ -761,6 +846,8 @@ var (
 
 var (
 	forward_OpenApiService_ExternalTreatmentPlanTypeGet_0 = runtime.ForwardResponseMessage
+
+	forward_OpenApiService_ExternalTreatmentPlanListByType_0 = runtime.ForwardResponseMessage
 
 	forward_OpenApiService_ExternalTreatmentPlanMechanism_0 = runtime.ForwardResponseMessage
 

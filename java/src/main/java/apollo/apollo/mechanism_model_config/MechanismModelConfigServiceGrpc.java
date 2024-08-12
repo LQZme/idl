@@ -139,6 +139,37 @@ public final class MechanismModelConfigServiceGrpc {
     return getGetSystemConfigMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.DeleteRequest,
+      com.google.protobuf.Empty> getDeleteMechanismModelConfigMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "DeleteMechanismModelConfig",
+      requestType = apollo.mechanism_model_config.MechanismModelConfigClass.DeleteRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.DeleteRequest,
+      com.google.protobuf.Empty> getDeleteMechanismModelConfigMethod() {
+    io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.DeleteRequest, com.google.protobuf.Empty> getDeleteMechanismModelConfigMethod;
+    if ((getDeleteMechanismModelConfigMethod = MechanismModelConfigServiceGrpc.getDeleteMechanismModelConfigMethod) == null) {
+      synchronized (MechanismModelConfigServiceGrpc.class) {
+        if ((getDeleteMechanismModelConfigMethod = MechanismModelConfigServiceGrpc.getDeleteMechanismModelConfigMethod) == null) {
+          MechanismModelConfigServiceGrpc.getDeleteMechanismModelConfigMethod = getDeleteMechanismModelConfigMethod =
+              io.grpc.MethodDescriptor.<apollo.mechanism_model_config.MechanismModelConfigClass.DeleteRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DeleteMechanismModelConfig"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.mechanism_model_config.MechanismModelConfigClass.DeleteRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new MechanismModelConfigServiceMethodDescriptorSupplier("DeleteMechanismModelConfig"))
+              .build();
+        }
+      }
+    }
+    return getDeleteMechanismModelConfigMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -227,6 +258,16 @@ public final class MechanismModelConfigServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetSystemConfigMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *删除机构配置
+     * </pre>
+     */
+    public void deleteMechanismModelConfig(apollo.mechanism_model_config.MechanismModelConfigClass.DeleteRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteMechanismModelConfigMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -257,6 +298,13 @@ public final class MechanismModelConfigServiceGrpc {
                 apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest,
                 apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse>(
                   this, METHODID_GET_SYSTEM_CONFIG)))
+          .addMethod(
+            getDeleteMechanismModelConfigMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.mechanism_model_config.MechanismModelConfigClass.DeleteRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_DELETE_MECHANISM_MODEL_CONFIG)))
           .build();
     }
   }
@@ -318,6 +366,17 @@ public final class MechanismModelConfigServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetSystemConfigMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *删除机构配置
+     * </pre>
+     */
+    public void deleteMechanismModelConfig(apollo.mechanism_model_config.MechanismModelConfigClass.DeleteRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getDeleteMechanismModelConfigMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -372,6 +431,16 @@ public final class MechanismModelConfigServiceGrpc {
     public apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse getSystemConfig(apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetSystemConfigMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *删除机构配置
+     * </pre>
+     */
+    public com.google.protobuf.Empty deleteMechanismModelConfig(apollo.mechanism_model_config.MechanismModelConfigClass.DeleteRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getDeleteMechanismModelConfigMethod(), getCallOptions(), request);
     }
   }
 
@@ -432,12 +501,24 @@ public final class MechanismModelConfigServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetSystemConfigMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *删除机构配置
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> deleteMechanismModelConfig(
+        apollo.mechanism_model_config.MechanismModelConfigClass.DeleteRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getDeleteMechanismModelConfigMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_SAVE_CONFIG = 0;
   private static final int METHODID_GET_CONFIG = 1;
   private static final int METHODID_GET_CHECK_CONFIG = 2;
   private static final int METHODID_GET_SYSTEM_CONFIG = 3;
+  private static final int METHODID_DELETE_MECHANISM_MODEL_CONFIG = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -471,6 +552,10 @@ public final class MechanismModelConfigServiceGrpc {
         case METHODID_GET_SYSTEM_CONFIG:
           serviceImpl.getSystemConfig((apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest) request,
               (io.grpc.stub.StreamObserver<apollo.mechanism_model_config.MechanismModelConfigClass.GetSystemConfigResponse>) responseObserver);
+          break;
+        case METHODID_DELETE_MECHANISM_MODEL_CONFIG:
+          serviceImpl.deleteMechanismModelConfig((apollo.mechanism_model_config.MechanismModelConfigClass.DeleteRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -537,6 +622,7 @@ public final class MechanismModelConfigServiceGrpc {
               .addMethod(getGetConfigMethod())
               .addMethod(getGetCheckConfigMethod())
               .addMethod(getGetSystemConfigMethod())
+              .addMethod(getDeleteMechanismModelConfigMethod())
               .build();
         }
       }

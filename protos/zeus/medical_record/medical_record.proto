@@ -94,3 +94,69 @@ message UpdateMedicalRecordResponse {
   thallo.CreateUpdateResponse external_treatment_medical_advice = 3; // 外治方案
   apollo.patient.Patient patient = 4; // 患者信息
 }
+
+message ExternalTreatmentInfo {
+  // 门诊流水号
+  string outpatientNo = 1;
+  //医疗机构组织机构代码
+  string medicalOrganizationCode = 2;
+  //医疗机构组织机构名称
+  string medicalOrganizationName = 3;
+  //门急诊号
+  string outpatientNumber = 4;
+  //患者id
+  string patientId = 5;
+  //西医诊断编码ICD-10
+  string westernDiseaseCoding = 16;
+  //中医病名代码GB/T15657
+  string tmcDiseaseCode = 6;
+  //中医症候代码GB/T15657
+  string tmcSymptomsCode = 7;
+  //中医诊断
+  string traditionalChineseMedicineDiagnosis = 8;
+  //治则治法GB/T16751.3
+  string method = 9;
+  //临床诊断
+  string clinicalDiagnosis = 10;
+  //疾病诊断编码 ICD-10
+  string diseaseCoding = 11;
+  //诊断日期
+  string diagnosisDate = 12;
+  //医嘱开具医师id
+  string medicalAdviceIssuingPhysicianId = 13;
+  //医嘱开具医师名称
+  string medicalAdviceIssuingPhysicianName = 14;
+  //外治列表
+  repeated ExternalTreatmentItem list = 15;
+}
+
+message ExternalTreatmentItem {
+  //唯一标识
+  string electronicNumber = 1;
+  //科室名称
+  string medicalDepartmentName = 2;
+  //科室id
+  string medicalDepartmentId = 3;
+  //频次
+  string dosageFrequencyCode = 4;
+  //单量
+  string dosageCount = 5;
+  //天数
+  string dosageUnit = 6;
+  //总量
+  string dosageTotal = 7;
+  //备注
+  string remark = 8;
+  //服务科目编码（外治类型编码）
+  string serviceSubjectCode = 9;
+  //服务科目名称（外治类型名称）
+  string serviceSubjectName = 10;
+  //服务组合编码（治疗项目编码）
+  string serviceGroupCode = 11;
+  //服务组合名称（治疗项目名称）
+  string serviceGroupName = 12;
+  //服务项目编码（具体外治项目编码）
+  string serviceProjectCode = 13;
+  //服务项目名称（具体外治项目名称）
+  string serviceProjectName = 14;
+}

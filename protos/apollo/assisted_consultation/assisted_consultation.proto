@@ -8,6 +8,7 @@ option java_outer_classname = "AssistedConsultationOuterClass";
 import "google/protobuf/empty.proto";
 import "validate/validate.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
+import "thallo/plan/plan.proto";
 import "google/api/annotations.proto";
 
 service AssistedConsultationService {
@@ -43,9 +44,21 @@ message MultipleDiagnosticMergingRequest {
   repeated string inquiry_codes = 3;//症素code
   repeated string  face_head_codes =4;//头面算法证候编码集合
   repeated string pulse_diagnosis_codes =5; //脉诊编码集合
+  MainAndChannels main_and_channels = 7; //	经络合参
   BloodPressure blood_pressure = 6;//血压合参
 }
 
+message MainAndChannels {
+  double average = 1; // 传导平均值
+  repeated MainAndChannelsData left = 2; // 左经络集合
+  repeated MainAndChannelsData right = 3; // 右经络集合
+}
+
+message MainAndChannelsData {
+  string code = 1; // 经络编码
+  string name = 2; // 经络名称
+  double socre = 3; // 经络得分
+}
 
 message BloodPressure {
   int64 systolic =1; //收缩压
@@ -126,7 +139,7 @@ message DiseaseInfoAndTreatmentPlan {
   string therapeutic_principle = 9; // 治则
   string reference_files = 10; // 参考文献
   repeated TreatmentPlan treatment_plans = 11; // 治疗方案列表
-  repeated apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 12; // 外治方案列表
+  repeated thallo.ExternalTreatmentPlan external_treats = 12; // 外治方案列表
 }
 
 message TreatmentPlan {
@@ -174,7 +187,7 @@ message RecipeComponent {
 
 message SingleConsultationResp {
   repeated SingleConsultationDiseaseInfo disease_info =1;
-  repeated external_treatment_plan.ExternalTreatmentPlan external_treatment = 2; // 方案列表
+  repeated thallo.ExternalTreatmentPlan external_treatment = 2; // 方案列表
 }
 
 message SingleConsultationDiseaseInfo {

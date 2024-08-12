@@ -1,0 +1,36 @@
+syntax = "proto3";
+
+package apollo.batch_examination;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/batch_examination";
+option java_package = "apollo.batch_examination";
+option java_outer_classname = "BatchExaminationOuterClass";
+import "google/protobuf/empty.proto";
+
+service BatchExaminationService {
+  rpc CheckPatientInfo(CheckPatientInfoRequest) returns(CheckPatientInfoResponse){}
+}
+
+
+message CheckPatientInfoRequest {
+  repeated PatientInfo patients = 1;
+}
+
+message CheckPatientInfoResponse {
+  repeated ErrData items = 1;
+}
+
+message PatientInfo {
+  int64 row_num = 1; // 行数
+  string patient_id = 2; // 患者id
+  string id_card = 3; // 身份证号
+  string name = 4; // 姓名
+  string phone = 5; // 手机号
+  string sex = 6; // 性别
+  string birthday = 7; // 出生日期
+}
+
+message ErrData {
+  int64 row_num = 1; // 行数
+  string attributes = 2; // 错误的属性
+}

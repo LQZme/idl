@@ -649,6 +649,32 @@
         }
       }
     },
+    "thalloConsultationQiBoQueryItem": {
+      "type": "object",
+      "properties": {
+        "disease_name": {
+          "type": "string",
+          "title": "疾病名称"
+        },
+        "dialectical_classification_name": {
+          "type": "string",
+          "title": "辩证分类名称"
+        }
+      }
+    },
+    "thalloConsultationQueryItem": {
+      "type": "object",
+      "properties": {
+        "disease_code": {
+          "type": "string",
+          "title": "疾病编码"
+        },
+        "dialectical_classification_code": {
+          "type": "string",
+          "title": "辩证分类代码"
+        }
+      }
+    },
     "thalloConsumable": {
       "type": "object",
       "properties": {
@@ -692,6 +718,29 @@
         }
       },
       "title": "自定义操作列表"
+    },
+    "thalloEquipment": {
+      "type": "object",
+      "properties": {
+        "plan_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "设备类型"
+        },
+        "name": {
+          "type": "string",
+          "title": "设备名称"
+        },
+        "model": {
+          "type": "string",
+          "title": "设备型号"
+        },
+        "sn": {
+          "type": "string",
+          "title": "设备序列号"
+        }
+      },
+      "title": "设备信息 v1.4.1"
     },
     "thalloExternalTreatmentPlan": {
       "type": "object",
@@ -941,6 +990,14 @@
             "$ref": "#/definitions/thalloPainInfo"
           },
           "title": "九象疼痛调理方案（新增）"
+        },
+        "equipment_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloEquipment"
+          },
+          "title": "设备列表"
         }
       }
     },
@@ -1053,6 +1110,18 @@
             "$ref": "#/definitions/thalloExternalTreatmentPlan"
           },
           "title": "方案列表"
+        }
+      }
+    },
+    "thalloGetPlansToAssistedConsultationResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloExternalTreatmentPlan"
+          }
         }
       }
     },

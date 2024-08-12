@@ -32937,6 +32937,16 @@ public final class PatientOuterClass {
      */
     com.google.protobuf.ByteString
         getTmcUseMethodNameBytes();
+
+    /**
+     * <pre>
+     * 是否代煎
+     * </pre>
+     *
+     * <code>int32 is_agent = 40;</code>
+     * @return The isAgent.
+     */
+    int getIsAgent();
   }
   /**
    * Protobuf type {@code zeus.patient.ChinesePrescription}
@@ -34298,6 +34308,21 @@ public final class PatientOuterClass {
       }
     }
 
+    public static final int IS_AGENT_FIELD_NUMBER = 40;
+    private int isAgent_ = 0;
+    /**
+     * <pre>
+     * 是否代煎
+     * </pre>
+     *
+     * <code>int32 is_agent = 40;</code>
+     * @return The isAgent.
+     */
+    @java.lang.Override
+    public int getIsAgent() {
+      return isAgent_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -34396,6 +34421,9 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tmcUseMethodName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 39, tmcUseMethodName_);
       }
+      if (isAgent_ != 0) {
+        output.writeInt32(40, isAgent_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -34491,6 +34519,10 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tmcUseMethodName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(39, tmcUseMethodName_);
       }
+      if (isAgent_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(40, isAgent_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -34562,6 +34594,8 @@ public final class PatientOuterClass {
           .equals(other.getTmcDecoctionMethodName())) return false;
       if (!getTmcUseMethodName()
           .equals(other.getTmcUseMethodName())) return false;
+      if (getIsAgent()
+          != other.getIsAgent()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -34631,6 +34665,8 @@ public final class PatientOuterClass {
       hash = (53 * hash) + getTmcDecoctionMethodName().hashCode();
       hash = (37 * hash) + TMC_USE_METHOD_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getTmcUseMethodName().hashCode();
+      hash = (37 * hash) + IS_AGENT_FIELD_NUMBER;
+      hash = (53 * hash) + getIsAgent();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -34796,6 +34832,7 @@ public final class PatientOuterClass {
         bitField0_ = (bitField0_ & ~0x02000000);
         tmcDecoctionMethodName_ = "";
         tmcUseMethodName_ = "";
+        isAgent_ = 0;
         return this;
       }
 
@@ -34922,6 +34959,9 @@ public final class PatientOuterClass {
         }
         if (((from_bitField0_ & 0x08000000) != 0)) {
           result.tmcUseMethodName_ = tmcUseMethodName_;
+        }
+        if (((from_bitField0_ & 0x10000000) != 0)) {
+          result.isAgent_ = isAgent_;
         }
       }
 
@@ -35128,6 +35168,9 @@ public final class PatientOuterClass {
           bitField0_ |= 0x08000000;
           onChanged();
         }
+        if (other.getIsAgent() != 0) {
+          setIsAgent(other.getIsAgent());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -35302,6 +35345,11 @@ public final class PatientOuterClass {
                 bitField0_ |= 0x08000000;
                 break;
               } // case 314
+              case 320: {
+                isAgent_ = input.readInt32();
+                bitField0_ |= 0x10000000;
+                break;
+              } // case 320
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -38066,6 +38114,50 @@ public final class PatientOuterClass {
         onChanged();
         return this;
       }
+
+      private int isAgent_ ;
+      /**
+       * <pre>
+       * 是否代煎
+       * </pre>
+       *
+       * <code>int32 is_agent = 40;</code>
+       * @return The isAgent.
+       */
+      @java.lang.Override
+      public int getIsAgent() {
+        return isAgent_;
+      }
+      /**
+       * <pre>
+       * 是否代煎
+       * </pre>
+       *
+       * <code>int32 is_agent = 40;</code>
+       * @param value The isAgent to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAgent(int value) {
+
+        isAgent_ = value;
+        bitField0_ |= 0x10000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 是否代煎
+       * </pre>
+       *
+       * <code>int32 is_agent = 40;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAgent() {
+        bitField0_ = (bitField0_ & ~0x10000000);
+        isAgent_ = 0;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -39000,7 +39092,7 @@ public final class PatientOuterClass {
       "tNo\030\031 \001(\t\022\020\n\010is_first\030\034 \001(\t\022@\n\025chinese_p" +
       "rescriptions\030\032 \003(\0132!.zeus.patient.Chines" +
       "ePrescription\0224\n\010inspects\030\033 \003(\0132\".zeus.p" +
-      "atient.MedicalRecordInspect\"\337\006\n\023ChineseP" +
+      "atient.MedicalRecordInspect\"\361\006\n\023ChineseP" +
       "rescription\022\024\n\014outpatientNo\030\001 \001(\t\022!\n\031med" +
       "ical_organization_code\030\002 \001(\t\022\031\n\021outpatie" +
       "nt_number\030\003 \001(\t\022\033\n\023prescription_number\030\004" +
@@ -39022,36 +39114,36 @@ public final class PatientOuterClass {
       "tems\030% \003(\01329.data.medical.TMedicalRecord" +
       "OutpatientChinesePrescription\022!\n\031tmc_dec" +
       "oction_method_name\030& \001(\t\022\033\n\023tmc_use_meth" +
-      "od_name\030\' \001(\t\"a\n\024MedicalRecordInspect\0229\n" +
-      "\014inspect_info\030\001 \001(\0132#.data.medical.TMedi" +
-      "calRecordInspect\022\016\n\006status\030\002 \001(\0032\316\007\n\016Pat" +
-      "ientService\022l\n\013PatientList\022 .zeus.patien" +
-      "t.PatientListRequest\032!.zeus.patient.Pati" +
-      "entListResponse\"\030\202\323\344\223\002\022\022\020/v1/patient/lis" +
-      "t\022\266\001\n\033OutpatientMedicalRecordList\0220.zeus" +
-      ".patient.OutpatientMedicalRecordListRequ" +
-      "est\0321.zeus.patient.OutpatientMedicalReco" +
-      "rdListResponse\"2\202\323\344\223\002,\022*/v1/outpatient/m" +
-      "edical_record/{patient_id}\022\276\001\n\033Outpatien" +
-      "tMedicalRecordInfo\0220.zeus.patient.Outpat" +
-      "ientMedicalRecordInfoRequest\032%.zeus.pati" +
-      "ent.OutpatientMedicalRecord\"F\202\323\344\223\002@\022>/v1" +
-      "/outpatient/medical_record/{patient_id}/" +
-      "{medical_record_id}\022\260\001\n\033CreateUpdatePati" +
-      "entArchives\0220.zeus.patient.CreateUpdateP" +
-      "atientArchivesRequest\0321.zeus.patient.Cre" +
-      "ateUpdatePatientArchivesResponse\",\202\323\344\223\002&" +
-      "\"!/v1/patient/archives/creat_update:\001*\022\221" +
-      "\001\n\026GetPatientArchivesInfo\022..data.medical" +
-      ".GetTMedicalRecordUserInfoRequest\032\035.zeus" +
-      ".patient.PatientArchives\"(\202\323\344\223\002\"\022 /v1/pa" +
-      "tient/archives/{patientId}\022\214\001\n\023ListPatie" +
-      "ntArchives\022(.zeus.patient.ListPatientArc" +
-      "hivesRequest\032(.zeus.patient.LisPatientAr" +
-      "chivesResponse\"!\202\323\344\223\002\033\022\031/v1/patient/arch" +
-      "ives/listBQ\n\014zeus.patientB\021PatientOuterC" +
-      "lassZ.gitlab.yzygs.com/physician/idl/go/" +
-      "zeus/patientb\006proto3"
+      "od_name\030\' \001(\t\022\020\n\010is_agent\030( \001(\005\"a\n\024Medic" +
+      "alRecordInspect\0229\n\014inspect_info\030\001 \001(\0132#." +
+      "data.medical.TMedicalRecordInspect\022\016\n\006st" +
+      "atus\030\002 \001(\0032\316\007\n\016PatientService\022l\n\013Patient" +
+      "List\022 .zeus.patient.PatientListRequest\032!" +
+      ".zeus.patient.PatientListResponse\"\030\202\323\344\223\002" +
+      "\022\022\020/v1/patient/list\022\266\001\n\033OutpatientMedica" +
+      "lRecordList\0220.zeus.patient.OutpatientMed" +
+      "icalRecordListRequest\0321.zeus.patient.Out" +
+      "patientMedicalRecordListResponse\"2\202\323\344\223\002," +
+      "\022*/v1/outpatient/medical_record/{patient" +
+      "_id}\022\276\001\n\033OutpatientMedicalRecordInfo\0220.z" +
+      "eus.patient.OutpatientMedicalRecordInfoR" +
+      "equest\032%.zeus.patient.OutpatientMedicalR" +
+      "ecord\"F\202\323\344\223\002@\022>/v1/outpatient/medical_re" +
+      "cord/{patient_id}/{medical_record_id}\022\260\001" +
+      "\n\033CreateUpdatePatientArchives\0220.zeus.pat" +
+      "ient.CreateUpdatePatientArchivesRequest\032" +
+      "1.zeus.patient.CreateUpdatePatientArchiv" +
+      "esResponse\",\202\323\344\223\002&\"!/v1/patient/archives" +
+      "/creat_update:\001*\022\221\001\n\026GetPatientArchivesI" +
+      "nfo\022..data.medical.GetTMedicalRecordUser" +
+      "InfoRequest\032\035.zeus.patient.PatientArchiv" +
+      "es\"(\202\323\344\223\002\"\022 /v1/patient/archives/{patien" +
+      "tId}\022\214\001\n\023ListPatientArchives\022(.zeus.pati" +
+      "ent.ListPatientArchivesRequest\032(.zeus.pa" +
+      "tient.LisPatientArchivesResponse\"!\202\323\344\223\002\033" +
+      "\022\031/v1/patient/archives/listBQ\n\014zeus.pati" +
+      "entB\021PatientOuterClassZ.gitlab.yzygs.com" +
+      "/physician/idl/go/zeus/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -39139,7 +39231,7 @@ public final class PatientOuterClass {
     internal_static_zeus_patient_ChinesePrescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_ChinesePrescription_descriptor,
-        new java.lang.String[] { "OutpatientNo", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "TmcDiseaseCode", "TmcSymptomsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "Items", "TmcDecoctionMethodName", "TmcUseMethodName", });
+        new java.lang.String[] { "OutpatientNo", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "TmcDiseaseCode", "TmcSymptomsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "Items", "TmcDecoctionMethodName", "TmcUseMethodName", "IsAgent", });
     internal_static_zeus_patient_MedicalRecordInspect_descriptor =
       getDescriptor().getMessageTypes().get(13);
     internal_static_zeus_patient_MedicalRecordInspect_fieldAccessorTable = new

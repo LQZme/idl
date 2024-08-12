@@ -263,6 +263,68 @@ public final class MiniProgramServiceGrpc {
     return getGetMechanismMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest,
+      com.google.protobuf.Empty> getGetReportPhoneCodeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetReportPhoneCode",
+      requestType = hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest,
+      com.google.protobuf.Empty> getGetReportPhoneCodeMethod() {
+    io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest, com.google.protobuf.Empty> getGetReportPhoneCodeMethod;
+    if ((getGetReportPhoneCodeMethod = MiniProgramServiceGrpc.getGetReportPhoneCodeMethod) == null) {
+      synchronized (MiniProgramServiceGrpc.class) {
+        if ((getGetReportPhoneCodeMethod = MiniProgramServiceGrpc.getGetReportPhoneCodeMethod) == null) {
+          MiniProgramServiceGrpc.getGetReportPhoneCodeMethod = getGetReportPhoneCodeMethod =
+              io.grpc.MethodDescriptor.<hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetReportPhoneCode"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("GetReportPhoneCode"))
+              .build();
+        }
+      }
+    }
+    return getGetReportPhoneCodeMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest,
+      hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse> getVerifyPhoneCodeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "VerifyPhoneCode",
+      requestType = hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest.class,
+      responseType = hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest,
+      hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse> getVerifyPhoneCodeMethod() {
+    io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest, hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse> getVerifyPhoneCodeMethod;
+    if ((getVerifyPhoneCodeMethod = MiniProgramServiceGrpc.getVerifyPhoneCodeMethod) == null) {
+      synchronized (MiniProgramServiceGrpc.class) {
+        if ((getVerifyPhoneCodeMethod = MiniProgramServiceGrpc.getVerifyPhoneCodeMethod) == null) {
+          MiniProgramServiceGrpc.getVerifyPhoneCodeMethod = getVerifyPhoneCodeMethod =
+              io.grpc.MethodDescriptor.<hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest, hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "VerifyPhoneCode"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("VerifyPhoneCode"))
+              .build();
+        }
+      }
+    }
+    return getVerifyPhoneCodeMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -391,6 +453,26 @@ public final class MiniProgramServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMechanismMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *获取报告手机号验证码
+     * </pre>
+     */
+    public void getReportPhoneCode(hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetReportPhoneCodeMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *校验报告手机号验证码
+     * </pre>
+     */
+    public void verifyPhoneCode(hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest request,
+        io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getVerifyPhoneCodeMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -449,6 +531,20 @@ public final class MiniProgramServiceGrpc {
                 apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams,
                 apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse>(
                   this, METHODID_GET_MECHANISM)))
+          .addMethod(
+            getGetReportPhoneCodeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_GET_REPORT_PHONE_CODE)))
+          .addMethod(
+            getVerifyPhoneCodeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest,
+                hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse>(
+                  this, METHODID_VERIFY_PHONE_CODE)))
           .build();
     }
   }
@@ -554,6 +650,28 @@ public final class MiniProgramServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetMechanismMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *获取报告手机号验证码
+     * </pre>
+     */
+    public void getReportPhoneCode(hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetReportPhoneCodeMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *校验报告手机号验证码
+     * </pre>
+     */
+    public void verifyPhoneCode(hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest request,
+        io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getVerifyPhoneCodeMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -648,6 +766,26 @@ public final class MiniProgramServiceGrpc {
     public apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse getMechanism(apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetMechanismMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取报告手机号验证码
+     * </pre>
+     */
+    public com.google.protobuf.Empty getReportPhoneCode(hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetReportPhoneCodeMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *校验报告手机号验证码
+     * </pre>
+     */
+    public hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse verifyPhoneCode(hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getVerifyPhoneCodeMethod(), getCallOptions(), request);
     }
   }
 
@@ -752,6 +890,28 @@ public final class MiniProgramServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetMechanismMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *获取报告手机号验证码
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> getReportPhoneCode(
+        hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetReportPhoneCodeMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *校验报告手机号验证码
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse> verifyPhoneCode(
+        hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getVerifyPhoneCodeMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_LOGIN = 0;
@@ -762,6 +922,8 @@ public final class MiniProgramServiceGrpc {
   private static final int METHODID_GET_TICKET = 5;
   private static final int METHODID_GET_DATE_RANGE_TICKET = 6;
   private static final int METHODID_GET_MECHANISM = 7;
+  private static final int METHODID_GET_REPORT_PHONE_CODE = 8;
+  private static final int METHODID_VERIFY_PHONE_CODE = 9;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -811,6 +973,14 @@ public final class MiniProgramServiceGrpc {
         case METHODID_GET_MECHANISM:
           serviceImpl.getMechanism((apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams) request,
               (io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse>) responseObserver);
+          break;
+        case METHODID_GET_REPORT_PHONE_CODE:
+          serviceImpl.getReportPhoneCode((hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_VERIFY_PHONE_CODE:
+          serviceImpl.verifyPhoneCode((hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest) request,
+              (io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -881,6 +1051,8 @@ public final class MiniProgramServiceGrpc {
               .addMethod(getGetTicketMethod())
               .addMethod(getGetDateRangeTicketMethod())
               .addMethod(getGetMechanismMethod())
+              .addMethod(getGetReportPhoneCodeMethod())
+              .addMethod(getVerifyPhoneCodeMethod())
               .build();
         }
       }

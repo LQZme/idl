@@ -10350,6 +10350,1863 @@ public final class MiniProgram {
 
   }
 
+  public interface GetReportPhoneCodeRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:hestia.mini_program.GetReportPhoneCodeRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+  }
+  /**
+   * Protobuf type {@code hestia.mini_program.GetReportPhoneCodeRequest}
+   */
+  public static final class GetReportPhoneCodeRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:hestia.mini_program.GetReportPhoneCodeRequest)
+      GetReportPhoneCodeRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetReportPhoneCodeRequest.newBuilder() to construct.
+    private GetReportPhoneCodeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetReportPhoneCodeRequest() {
+      phone_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetReportPhoneCodeRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_GetReportPhoneCodeRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_GetReportPhoneCodeRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest.class, hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest.Builder.class);
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, phone_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, phone_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest)) {
+        return super.equals(obj);
+      }
+      hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest other = (hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest) obj;
+
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code hestia.mini_program.GetReportPhoneCodeRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:hestia.mini_program.GetReportPhoneCodeRequest)
+        hestia.mini_program.MiniProgram.GetReportPhoneCodeRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_GetReportPhoneCodeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_GetReportPhoneCodeRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest.class, hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest.Builder.class);
+      }
+
+      // Construct using hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        phone_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_GetReportPhoneCodeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest getDefaultInstanceForType() {
+        return hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest build() {
+        hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest buildPartial() {
+        hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest result = new hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.phone_ = phone_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest) {
+          return mergeFrom((hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest other) {
+        if (other == hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest.getDefaultInstance()) return this;
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:hestia.mini_program.GetReportPhoneCodeRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:hestia.mini_program.GetReportPhoneCodeRequest)
+    private static final hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest();
+    }
+
+    public static hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetReportPhoneCodeRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetReportPhoneCodeRequest>() {
+      @java.lang.Override
+      public GetReportPhoneCodeRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetReportPhoneCodeRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetReportPhoneCodeRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public hestia.mini_program.MiniProgram.GetReportPhoneCodeRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface VerifyPhoneCodeRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:hestia.mini_program.VerifyPhoneCodeRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+
+    /**
+     * <pre>
+     *验证码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <pre>
+     *验证码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+  }
+  /**
+   * Protobuf type {@code hestia.mini_program.VerifyPhoneCodeRequest}
+   */
+  public static final class VerifyPhoneCodeRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:hestia.mini_program.VerifyPhoneCodeRequest)
+      VerifyPhoneCodeRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use VerifyPhoneCodeRequest.newBuilder() to construct.
+    private VerifyPhoneCodeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private VerifyPhoneCodeRequest() {
+      phone_ = "";
+      code_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new VerifyPhoneCodeRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_VerifyPhoneCodeRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_VerifyPhoneCodeRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest.class, hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest.Builder.class);
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <pre>
+     *验证码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *验证码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, code_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest)) {
+        return super.equals(obj);
+      }
+      hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest other = (hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest) obj;
+
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code hestia.mini_program.VerifyPhoneCodeRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:hestia.mini_program.VerifyPhoneCodeRequest)
+        hestia.mini_program.MiniProgram.VerifyPhoneCodeRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_VerifyPhoneCodeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_VerifyPhoneCodeRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest.class, hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest.Builder.class);
+      }
+
+      // Construct using hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        phone_ = "";
+        code_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_VerifyPhoneCodeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest getDefaultInstanceForType() {
+        return hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest build() {
+        hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest buildPartial() {
+        hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest result = new hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.code_ = code_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest) {
+          return mergeFrom((hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest other) {
+        if (other == hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest.getDefaultInstance()) return this;
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object code_ = "";
+      /**
+       * <pre>
+       *验证码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *验证码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *验证码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *验证码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *验证码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:hestia.mini_program.VerifyPhoneCodeRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:hestia.mini_program.VerifyPhoneCodeRequest)
+    private static final hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest();
+    }
+
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<VerifyPhoneCodeRequest>
+        PARSER = new com.google.protobuf.AbstractParser<VerifyPhoneCodeRequest>() {
+      @java.lang.Override
+      public VerifyPhoneCodeRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<VerifyPhoneCodeRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<VerifyPhoneCodeRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public hestia.mini_program.MiniProgram.VerifyPhoneCodeRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface VerifyPhoneCodeResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:hestia.mini_program.VerifyPhoneCodeResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *验证码校验是否通过
+     * </pre>
+     *
+     * <code>bool is_verify = 1;</code>
+     * @return The isVerify.
+     */
+    boolean getIsVerify();
+  }
+  /**
+   * Protobuf type {@code hestia.mini_program.VerifyPhoneCodeResponse}
+   */
+  public static final class VerifyPhoneCodeResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:hestia.mini_program.VerifyPhoneCodeResponse)
+      VerifyPhoneCodeResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use VerifyPhoneCodeResponse.newBuilder() to construct.
+    private VerifyPhoneCodeResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private VerifyPhoneCodeResponse() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new VerifyPhoneCodeResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_VerifyPhoneCodeResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_VerifyPhoneCodeResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse.class, hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse.Builder.class);
+    }
+
+    public static final int IS_VERIFY_FIELD_NUMBER = 1;
+    private boolean isVerify_ = false;
+    /**
+     * <pre>
+     *验证码校验是否通过
+     * </pre>
+     *
+     * <code>bool is_verify = 1;</code>
+     * @return The isVerify.
+     */
+    @java.lang.Override
+    public boolean getIsVerify() {
+      return isVerify_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (isVerify_ != false) {
+        output.writeBool(1, isVerify_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (isVerify_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, isVerify_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse)) {
+        return super.equals(obj);
+      }
+      hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse other = (hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse) obj;
+
+      if (getIsVerify()
+          != other.getIsVerify()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_VERIFY_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsVerify());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code hestia.mini_program.VerifyPhoneCodeResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:hestia.mini_program.VerifyPhoneCodeResponse)
+        hestia.mini_program.MiniProgram.VerifyPhoneCodeResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_VerifyPhoneCodeResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_VerifyPhoneCodeResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse.class, hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse.Builder.class);
+      }
+
+      // Construct using hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        isVerify_ = false;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_VerifyPhoneCodeResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse getDefaultInstanceForType() {
+        return hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse build() {
+        hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse buildPartial() {
+        hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse result = new hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.isVerify_ = isVerify_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse) {
+          return mergeFrom((hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse other) {
+        if (other == hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse.getDefaultInstance()) return this;
+        if (other.getIsVerify() != false) {
+          setIsVerify(other.getIsVerify());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                isVerify_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private boolean isVerify_ ;
+      /**
+       * <pre>
+       *验证码校验是否通过
+       * </pre>
+       *
+       * <code>bool is_verify = 1;</code>
+       * @return The isVerify.
+       */
+      @java.lang.Override
+      public boolean getIsVerify() {
+        return isVerify_;
+      }
+      /**
+       * <pre>
+       *验证码校验是否通过
+       * </pre>
+       *
+       * <code>bool is_verify = 1;</code>
+       * @param value The isVerify to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsVerify(boolean value) {
+
+        isVerify_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *验证码校验是否通过
+       * </pre>
+       *
+       * <code>bool is_verify = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsVerify() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isVerify_ = false;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:hestia.mini_program.VerifyPhoneCodeResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:hestia.mini_program.VerifyPhoneCodeResponse)
+    private static final hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse();
+    }
+
+    public static hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<VerifyPhoneCodeResponse>
+        PARSER = new com.google.protobuf.AbstractParser<VerifyPhoneCodeResponse>() {
+      @java.lang.Override
+      public VerifyPhoneCodeResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<VerifyPhoneCodeResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<VerifyPhoneCodeResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public hestia.mini_program.MiniProgram.VerifyPhoneCodeResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_hestia_mini_program_LoginParams_descriptor;
   private static final 
@@ -10400,6 +12257,21 @@ public final class MiniProgram {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_hestia_mini_program_DateRestTicket_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_hestia_mini_program_GetReportPhoneCodeRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_hestia_mini_program_GetReportPhoneCodeRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_hestia_mini_program_VerifyPhoneCodeRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_hestia_mini_program_VerifyPhoneCodeRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_hestia_mini_program_VerifyPhoneCodeResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_hestia_mini_program_VerifyPhoneCodeResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -10442,31 +12314,42 @@ public final class MiniProgram {
       "me\030\004 \001(\t\"V\n\032GetDateRangeTicketResponse\0228" +
       "\n\013rest_ticket\030\001 \003(\0132#.hestia.mini_progra" +
       "m.DateRestTicket\"/\n\016DateRestTicket\022\014\n\004da" +
-      "te\030\001 \001(\t\022\017\n\007is_rest\030\002 \001(\0032\202\007\n\022MiniProgra" +
-      "mService\022c\n\005Login\022 .hestia.mini_program." +
-      "LoginParams\032\".hestia.mini_program.LoginR" +
-      "esponse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022Q\n\010LoginOu" +
-      "t\022\026.google.protobuf.Empty\032\026.google.proto" +
-      "buf.Empty\"\025\202\323\344\223\002\017\022\r/v1/login_out\022W\n\010User" +
-      "Info\022#.hestia.mini_program.UserInfoParam" +
-      "s\032\021.apollo.user.User\"\023\202\323\344\223\002\r\"\010/v1/user:\001" +
-      "*\022q\n\016QueryCheckList\022\".device.ClinicCheck" +
-      "QueryDtoRequest\032#.device.CheckInfoListVo" +
-      "PageResponse\"\026\202\323\344\223\002\020\022\016/v1/check_list\022`\n\r" +
-      "GetReportInfo\022\034.data.medical.GetListRequ" +
-      "est\032\035.data.medical.GetListResponse\"\022\202\323\344\223" +
-      "\002\014\022\n/v1/report\022m\n\tGetTicket\022$.hestia.min" +
-      "i_program.GetTicketParams\032&.hestia.mini_" +
-      "program.GetTicketResponse\"\022\202\323\344\223\002\014\022\n/v1/t" +
-      "icket\022\216\001\n\022GetDateRangeTicket\022-.hestia.mi" +
-      "ni_program.GetDateRangeTicketParams\032/.he" +
-      "stia.mini_program.GetDateRangeTicketResp" +
-      "onse\"\030\202\323\344\223\002\022\022\020/v1/range/ticket\022\205\001\n\014GetMe" +
-      "chanism\022-.apollo.mechanism_info.GetMecha" +
-      "nismInfoParams\032/.apollo.mechanism_info.G" +
-      "etMechanismInfoResponse\"\025\202\323\344\223\002\017\022\r/v1/mec" +
-      "hanismB7Z5gitlab.yzygs.com/physician/idl" +
-      "/go/hestia/mini_programb\006proto3"
+      "te\030\001 \001(\t\022\017\n\007is_rest\030\002 \001(\003\"*\n\031GetReportPh" +
+      "oneCodeRequest\022\r\n\005phone\030\001 \001(\t\"5\n\026VerifyP" +
+      "honeCodeRequest\022\r\n\005phone\030\001 \001(\t\022\014\n\004code\030\002" +
+      " \001(\t\",\n\027VerifyPhoneCodeResponse\022\021\n\tis_ve" +
+      "rify\030\001 \001(\0102\253\t\n\022MiniProgramService\022c\n\005Log" +
+      "in\022 .hestia.mini_program.LoginParams\032\".h" +
+      "estia.mini_program.LoginResponse\"\024\202\323\344\223\002\016" +
+      "\"\t/v1/login:\001*\022Q\n\010LoginOut\022\026.google.prot" +
+      "obuf.Empty\032\026.google.protobuf.Empty\"\025\202\323\344\223" +
+      "\002\017\022\r/v1/login_out\022W\n\010UserInfo\022#.hestia.m" +
+      "ini_program.UserInfoParams\032\021.apollo.user" +
+      ".User\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCheck" +
+      "List\022\".device.ClinicCheckQueryDtoRequest" +
+      "\032#.device.CheckInfoListVoPageResponse\"\026\202" +
+      "\323\344\223\002\020\022\016/v1/check_list\022`\n\rGetReportInfo\022\034" +
+      ".data.medical.GetListRequest\032\035.data.medi" +
+      "cal.GetListResponse\"\022\202\323\344\223\002\014\022\n/v1/report\022" +
+      "m\n\tGetTicket\022$.hestia.mini_program.GetTi" +
+      "cketParams\032&.hestia.mini_program.GetTick" +
+      "etResponse\"\022\202\323\344\223\002\014\022\n/v1/ticket\022\216\001\n\022GetDa" +
+      "teRangeTicket\022-.hestia.mini_program.GetD" +
+      "ateRangeTicketParams\032/.hestia.mini_progr" +
+      "am.GetDateRangeTicketResponse\"\030\202\323\344\223\002\022\022\020/" +
+      "v1/range/ticket\022\205\001\n\014GetMechanism\022-.apoll" +
+      "o.mechanism_info.GetMechanismInfoParams\032" +
+      "/.apollo.mechanism_info.GetMechanismInfo" +
+      "Response\"\025\202\323\344\223\002\017\022\r/v1/mechanism\022\211\001\n\022GetR" +
+      "eportPhoneCode\022..hestia.mini_program.Get" +
+      "ReportPhoneCodeRequest\032\026.google.protobuf" +
+      ".Empty\"+\202\323\344\223\002%\022#/v1/patient/relationship" +
+      "/phone_code\022\232\001\n\017VerifyPhoneCode\022+.hestia" +
+      ".mini_program.VerifyPhoneCodeRequest\032,.h" +
+      "estia.mini_program.VerifyPhoneCodeRespon" +
+      "se\",\202\323\344\223\002&\022$/v1/patient/relationship/ver" +
+      "ify_codeB7Z5gitlab.yzygs.com/physician/i" +
+      "dl/go/hestia/mini_programb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10540,6 +12423,24 @@ public final class MiniProgram {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_DateRestTicket_descriptor,
         new java.lang.String[] { "Date", "IsRest", });
+    internal_static_hestia_mini_program_GetReportPhoneCodeRequest_descriptor =
+      getDescriptor().getMessageTypes().get(10);
+    internal_static_hestia_mini_program_GetReportPhoneCodeRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_hestia_mini_program_GetReportPhoneCodeRequest_descriptor,
+        new java.lang.String[] { "Phone", });
+    internal_static_hestia_mini_program_VerifyPhoneCodeRequest_descriptor =
+      getDescriptor().getMessageTypes().get(11);
+    internal_static_hestia_mini_program_VerifyPhoneCodeRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_hestia_mini_program_VerifyPhoneCodeRequest_descriptor,
+        new java.lang.String[] { "Phone", "Code", });
+    internal_static_hestia_mini_program_VerifyPhoneCodeResponse_descriptor =
+      getDescriptor().getMessageTypes().get(12);
+    internal_static_hestia_mini_program_VerifyPhoneCodeResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_hestia_mini_program_VerifyPhoneCodeResponse_descriptor,
+        new java.lang.String[] { "IsVerify", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

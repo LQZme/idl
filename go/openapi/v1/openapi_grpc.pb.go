@@ -9,10 +9,15 @@ package v1
 import (
 	context "context"
 	mechanism_config "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_config"
+	mechanism_info "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_info"
 	medical_record1 "gitlab.yzygs.com/physician/idl/go/apollo/medical_record"
+	medicine_diagnosis "gitlab.yzygs.com/physician/idl/go/apollo/medicine_diagnosis"
 	report "gitlab.yzygs.com/physician/idl/go/apollo/report"
+	syndrome "gitlab.yzygs.com/physician/idl/go/apollo/syndrome"
 	data "gitlab.yzygs.com/physician/idl/go/data"
 	device "gitlab.yzygs.com/physician/idl/go/device"
+	gaea "gitlab.yzygs.com/physician/idl/go/gaea"
+	external_authorize "gitlab.yzygs.com/physician/idl/go/thallo/external_authorize"
 	medicaladvice "gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	openapi "gitlab.yzygs.com/physician/idl/go/thallo/openapi"
 	order "gitlab.yzygs.com/physician/idl/go/thallo/order"
@@ -36,6 +41,12 @@ const _ = grpc.SupportPackageIsVersion7
 type OpenapiClient interface {
 	// 认证
 	Auth(ctx context.Context, in *AuthRequest, opts ...grpc.CallOption) (*AuthResponse, error)
+	// 获取认证code
+	GetAuthCode(ctx context.Context, in *GenAuthorizationCodeRequest, opts ...grpc.CallOption) (*GenAuthorizationCodeResponse, error)
+	// 创建机构
+	CreateOrganization(ctx context.Context, in *CreateOrganizationReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 修改机构名称
+	UpdateOrganizationName(ctx context.Context, in *UpdateOrganizationNameReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建患者主索引
 	PatientCreate(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error)
 	// 修改患者信息
@@ -54,6 +65,8 @@ type OpenapiClient interface {
 	PatientMedicalRecordList(ctx context.Context, in *data.QueryTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*data.ListMedicalRecordOutpatientResponse, error)
 	// 病例归档
 	MedicalRecordFile(ctx context.Context, in *medical_record.UpdateMedicalRecordRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 更新病历（素问）
+	UpdateMedicalRecord(ctx context.Context, in *medical_record1.MedicalRecord, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 检查
 	// 根据机构号获取支持的检查类型
 	CheckTypeFromMechanism(ctx context.Context, in *mechanism_config.MechanismConfigListRequest, opts ...grpc.CallOption) (*mechanism_config.MechanismConfigListResponse, error)
@@ -67,10 +80,14 @@ type OpenapiClient interface {
 	CheckInfo(ctx context.Context, in *device.CheckIdRequest, opts ...grpc.CallOption) (*device.CheckRecordVo, error)
 	// 根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
 	CheckList(ctx context.Context, in *device.ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*device.CheckInfoListVoPageResponse, error)
+	// 通过设备类型查询设备型号信息
+	QueryEnableDeviceModelByType(ctx context.Context, in *device.QueryDeviceModelByTypeRequest, opts ...grpc.CallOption) (*device.QueryDeviceModelByTypeResponse, error)
 	// 根据检查号获取检查生成的报告列表
 	GetList(ctx context.Context, in *data.GetListRequest, opts ...grpc.CallOption) (*data.GetListResponse, error)
 	// 根据检查号红外检查原始图像数据
 	InfraredImage(ctx context.Context, in *data.GetTInfraredCheckRequest, opts ...grpc.CallOption) (*data.ListInfraredCheckResponse, error)
+	// 根据检查号获取舌面脉原始图像数据
+	TPatientImage(ctx context.Context, in *data.GetTPatientImageRequest, opts ...grpc.CallOption) (*data.TPatientImage, error)
 	// 根据检查号和算法标志获取算法结果
 	GetTAlgoRecord(ctx context.Context, in *data.GetTAlgoRecordRequest, opts ...grpc.CallOption) (*data.TAlgoRecord, error)
 	// 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
@@ -90,12 +107,44 @@ type OpenapiClient interface {
 	ExternalTreatmentPlanCreate(ctx context.Context, in *plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*plan.ExternalTreatmentPlan, error)
 	// 停用外治方案
 	ExternalTreatmentPlanCancel(ctx context.Context, in *openapi.ExternalTreatmentPlanCancelReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 授权外治方案
+	ExternalTreatmentEmpower(ctx context.Context, in *external_authorize.AuthorizeCreate, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 作废外治外治执行记录
 	ExternalTreatmentExecPlanCancel(ctx context.Context, in *order.InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 根据外治类型检索
+	ExternalTreatmentPlanListByType(ctx context.Context, in *openapi.ExternalTreatmentPlanListByTypeRequest, opts ...grpc.CallOption) (*openapi.ExternalTreatmentPlanListByTypeResponse, error)
 	// 根据报告id获取报告结构化数据 //todo 包装报告平台的接口，返回string
 	MedicalReportDetail(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*MedicalReportDetailResp, error)
 	// 根据报告id获取报告pdf string
 	InfraredMedicalReportPdf(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*InfraredMedicalReportPdfResponse, error)
+	// 添加设备并绑定机构
+	AddDeviceAndBindMechanism(ctx context.Context, in *AddDeviceAndBindMechanismRequest, opts ...grpc.CallOption) (*AddDeviceAndBindMechanismResponse, error)
+	// 解除绑定
+	UnbindDevice(ctx context.Context, in *device.UnBindRequest, opts ...grpc.CallOption) (*device.UnBindResponse, error)
+	// 更新设备信息
+	UpdateDevice(ctx context.Context, in *device.UpdateDeviceRequest, opts ...grpc.CallOption) (*device.UpdateDeviceResponse, error)
+	// 获取机构信息
+	GetMechanismInfo(ctx context.Context, in *mechanism_info.QueryMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.MechanismInfoItem, error)
+	// 第三方药品入库
+	CreateOrUpdate(ctx context.Context, in *gaea.MedicamentStoreFromOutsideRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 创建饮片、颗粒等处方信息
+	CreatePrescription(ctx context.Context, in *CreatePrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 保存外治方案
+	MedicalAdviceUpdate(ctx context.Context, in *medicaladvice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*medicaladvice.CreateUpdateResponse, error)
+	// 证候字典搜索
+	SyndromeSearch(ctx context.Context, in *syndrome.SearchRequest, opts ...grpc.CallOption) (*syndrome.ListResponse, error)
+	// 诊断字典搜索
+	MedicineDiagnosisSearch(ctx context.Context, in *medicine_diagnosis.SearchRequest, opts ...grpc.CallOption) (*medicine_diagnosis.ListResponse, error)
+	// 创建收费单
+	ChargeCreateTCharge(ctx context.Context, in *data.TCharge, opts ...grpc.CallOption) (*data.ChargeResponse, error)
+	// 同步外治缴费
+	SyncExternalTreatmentCharge(ctx context.Context, in *ExternalTreatmentChargeParam, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 通过三方id批量查询缴费单
+	GetTChargeByThirdIds(ctx context.Context, in *data.ThirdRequest, opts ...grpc.CallOption) (*data.ListChargeRequest, error)
+	// 取消/退费
+	RefundsTCharge(ctx context.Context, in *data.RefundsRequest, opts ...grpc.CallOption) (*data.ChargeResponse, error)
+	// 批量缴费
+	PaymentTCharge(ctx context.Context, in *data.ListChargeRequest, opts ...grpc.CallOption) (*data.ChargeResponse, error)
 }
 
 type openapiClient struct {
@@ -109,6 +158,33 @@ func NewOpenapiClient(cc grpc.ClientConnInterface) OpenapiClient {
 func (c *openapiClient) Auth(ctx context.Context, in *AuthRequest, opts ...grpc.CallOption) (*AuthResponse, error) {
 	out := new(AuthResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/Auth", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) GetAuthCode(ctx context.Context, in *GenAuthorizationCodeRequest, opts ...grpc.CallOption) (*GenAuthorizationCodeResponse, error) {
+	out := new(GenAuthorizationCodeResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetAuthCode", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) CreateOrganization(ctx context.Context, in *CreateOrganizationReq, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CreateOrganization", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) UpdateOrganizationName(ctx context.Context, in *UpdateOrganizationNameReq, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/UpdateOrganizationName", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -196,6 +272,15 @@ func (c *openapiClient) MedicalRecordFile(ctx context.Context, in *medical_recor
 	return out, nil
 }
 
+func (c *openapiClient) UpdateMedicalRecord(ctx context.Context, in *medical_record1.MedicalRecord, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/UpdateMedicalRecord", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *openapiClient) CheckTypeFromMechanism(ctx context.Context, in *mechanism_config.MechanismConfigListRequest, opts ...grpc.CallOption) (*mechanism_config.MechanismConfigListResponse, error) {
 	out := new(mechanism_config.MechanismConfigListResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CheckTypeFromMechanism", in, out, opts...)
@@ -250,6 +335,15 @@ func (c *openapiClient) CheckList(ctx context.Context, in *device.ClinicCheckQue
 	return out, nil
 }
 
+func (c *openapiClient) QueryEnableDeviceModelByType(ctx context.Context, in *device.QueryDeviceModelByTypeRequest, opts ...grpc.CallOption) (*device.QueryDeviceModelByTypeResponse, error) {
+	out := new(device.QueryDeviceModelByTypeResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/QueryEnableDeviceModelByType", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *openapiClient) GetList(ctx context.Context, in *data.GetListRequest, opts ...grpc.CallOption) (*data.GetListResponse, error) {
 	out := new(data.GetListResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetList", in, out, opts...)
@@ -262,6 +356,15 @@ func (c *openapiClient) GetList(ctx context.Context, in *data.GetListRequest, op
 func (c *openapiClient) InfraredImage(ctx context.Context, in *data.GetTInfraredCheckRequest, opts ...grpc.CallOption) (*data.ListInfraredCheckResponse, error) {
 	out := new(data.ListInfraredCheckResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/InfraredImage", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) TPatientImage(ctx context.Context, in *data.GetTPatientImageRequest, opts ...grpc.CallOption) (*data.TPatientImage, error) {
+	out := new(data.TPatientImage)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/TPatientImage", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -349,9 +452,27 @@ func (c *openapiClient) ExternalTreatmentPlanCancel(ctx context.Context, in *ope
 	return out, nil
 }
 
+func (c *openapiClient) ExternalTreatmentEmpower(ctx context.Context, in *external_authorize.AuthorizeCreate, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ExternalTreatmentEmpower", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *openapiClient) ExternalTreatmentExecPlanCancel(ctx context.Context, in *order.InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ExternalTreatmentExecPlanCancel", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) ExternalTreatmentPlanListByType(ctx context.Context, in *openapi.ExternalTreatmentPlanListByTypeRequest, opts ...grpc.CallOption) (*openapi.ExternalTreatmentPlanListByTypeResponse, error) {
+	out := new(openapi.ExternalTreatmentPlanListByTypeResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ExternalTreatmentPlanListByType", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -376,12 +497,144 @@ func (c *openapiClient) InfraredMedicalReportPdf(ctx context.Context, in *data.G
 	return out, nil
 }
 
+func (c *openapiClient) AddDeviceAndBindMechanism(ctx context.Context, in *AddDeviceAndBindMechanismRequest, opts ...grpc.CallOption) (*AddDeviceAndBindMechanismResponse, error) {
+	out := new(AddDeviceAndBindMechanismResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/AddDeviceAndBindMechanism", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) UnbindDevice(ctx context.Context, in *device.UnBindRequest, opts ...grpc.CallOption) (*device.UnBindResponse, error) {
+	out := new(device.UnBindResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/UnbindDevice", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) UpdateDevice(ctx context.Context, in *device.UpdateDeviceRequest, opts ...grpc.CallOption) (*device.UpdateDeviceResponse, error) {
+	out := new(device.UpdateDeviceResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/UpdateDevice", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) GetMechanismInfo(ctx context.Context, in *mechanism_info.QueryMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.MechanismInfoItem, error) {
+	out := new(mechanism_info.MechanismInfoItem)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetMechanismInfo", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) CreateOrUpdate(ctx context.Context, in *gaea.MedicamentStoreFromOutsideRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CreateOrUpdate", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) CreatePrescription(ctx context.Context, in *CreatePrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CreatePrescription", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) MedicalAdviceUpdate(ctx context.Context, in *medicaladvice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*medicaladvice.CreateUpdateResponse, error) {
+	out := new(medicaladvice.CreateUpdateResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/MedicalAdviceUpdate", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) SyndromeSearch(ctx context.Context, in *syndrome.SearchRequest, opts ...grpc.CallOption) (*syndrome.ListResponse, error) {
+	out := new(syndrome.ListResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/SyndromeSearch", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) MedicineDiagnosisSearch(ctx context.Context, in *medicine_diagnosis.SearchRequest, opts ...grpc.CallOption) (*medicine_diagnosis.ListResponse, error) {
+	out := new(medicine_diagnosis.ListResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/MedicineDiagnosisSearch", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) ChargeCreateTCharge(ctx context.Context, in *data.TCharge, opts ...grpc.CallOption) (*data.ChargeResponse, error) {
+	out := new(data.ChargeResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ChargeCreateTCharge", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) SyncExternalTreatmentCharge(ctx context.Context, in *ExternalTreatmentChargeParam, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/SyncExternalTreatmentCharge", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) GetTChargeByThirdIds(ctx context.Context, in *data.ThirdRequest, opts ...grpc.CallOption) (*data.ListChargeRequest, error) {
+	out := new(data.ListChargeRequest)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetTChargeByThirdIds", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) RefundsTCharge(ctx context.Context, in *data.RefundsRequest, opts ...grpc.CallOption) (*data.ChargeResponse, error) {
+	out := new(data.ChargeResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/RefundsTCharge", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) PaymentTCharge(ctx context.Context, in *data.ListChargeRequest, opts ...grpc.CallOption) (*data.ChargeResponse, error) {
+	out := new(data.ChargeResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/PaymentTCharge", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OpenapiServer is the server API for Openapi service.
 // All implementations must embed UnimplementedOpenapiServer
 // for forward compatibility
 type OpenapiServer interface {
 	// 认证
 	Auth(context.Context, *AuthRequest) (*AuthResponse, error)
+	// 获取认证code
+	GetAuthCode(context.Context, *GenAuthorizationCodeRequest) (*GenAuthorizationCodeResponse, error)
+	// 创建机构
+	CreateOrganization(context.Context, *CreateOrganizationReq) (*emptypb.Empty, error)
+	// 修改机构名称
+	UpdateOrganizationName(context.Context, *UpdateOrganizationNameReq) (*emptypb.Empty, error)
 	// 创建患者主索引
 	PatientCreate(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error)
 	// 修改患者信息
@@ -400,6 +653,8 @@ type OpenapiServer interface {
 	PatientMedicalRecordList(context.Context, *data.QueryTMedicalRecordOutpatientRequest) (*data.ListMedicalRecordOutpatientResponse, error)
 	// 病例归档
 	MedicalRecordFile(context.Context, *medical_record.UpdateMedicalRecordRequest) (*emptypb.Empty, error)
+	// 更新病历（素问）
+	UpdateMedicalRecord(context.Context, *medical_record1.MedicalRecord) (*emptypb.Empty, error)
 	// 检查
 	// 根据机构号获取支持的检查类型
 	CheckTypeFromMechanism(context.Context, *mechanism_config.MechanismConfigListRequest) (*mechanism_config.MechanismConfigListResponse, error)
@@ -413,10 +668,14 @@ type OpenapiServer interface {
 	CheckInfo(context.Context, *device.CheckIdRequest) (*device.CheckRecordVo, error)
 	// 根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
 	CheckList(context.Context, *device.ClinicCheckQueryDtoRequest) (*device.CheckInfoListVoPageResponse, error)
+	// 通过设备类型查询设备型号信息
+	QueryEnableDeviceModelByType(context.Context, *device.QueryDeviceModelByTypeRequest) (*device.QueryDeviceModelByTypeResponse, error)
 	// 根据检查号获取检查生成的报告列表
 	GetList(context.Context, *data.GetListRequest) (*data.GetListResponse, error)
 	// 根据检查号红外检查原始图像数据
 	InfraredImage(context.Context, *data.GetTInfraredCheckRequest) (*data.ListInfraredCheckResponse, error)
+	// 根据检查号获取舌面脉原始图像数据
+	TPatientImage(context.Context, *data.GetTPatientImageRequest) (*data.TPatientImage, error)
 	// 根据检查号和算法标志获取算法结果
 	GetTAlgoRecord(context.Context, *data.GetTAlgoRecordRequest) (*data.TAlgoRecord, error)
 	// 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
@@ -436,12 +695,44 @@ type OpenapiServer interface {
 	ExternalTreatmentPlanCreate(context.Context, *plan.ExternalTreatmentPlan) (*plan.ExternalTreatmentPlan, error)
 	// 停用外治方案
 	ExternalTreatmentPlanCancel(context.Context, *openapi.ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error)
+	// 授权外治方案
+	ExternalTreatmentEmpower(context.Context, *external_authorize.AuthorizeCreate) (*emptypb.Empty, error)
 	// 作废外治外治执行记录
 	ExternalTreatmentExecPlanCancel(context.Context, *order.InvalidRequest) (*emptypb.Empty, error)
+	// 根据外治类型检索
+	ExternalTreatmentPlanListByType(context.Context, *openapi.ExternalTreatmentPlanListByTypeRequest) (*openapi.ExternalTreatmentPlanListByTypeResponse, error)
 	// 根据报告id获取报告结构化数据 //todo 包装报告平台的接口，返回string
 	MedicalReportDetail(context.Context, *data.GetDetailRequest) (*MedicalReportDetailResp, error)
 	// 根据报告id获取报告pdf string
 	InfraredMedicalReportPdf(context.Context, *data.GetDetailRequest) (*InfraredMedicalReportPdfResponse, error)
+	// 添加设备并绑定机构
+	AddDeviceAndBindMechanism(context.Context, *AddDeviceAndBindMechanismRequest) (*AddDeviceAndBindMechanismResponse, error)
+	// 解除绑定
+	UnbindDevice(context.Context, *device.UnBindRequest) (*device.UnBindResponse, error)
+	// 更新设备信息
+	UpdateDevice(context.Context, *device.UpdateDeviceRequest) (*device.UpdateDeviceResponse, error)
+	// 获取机构信息
+	GetMechanismInfo(context.Context, *mechanism_info.QueryMechanismInfoParams) (*mechanism_info.MechanismInfoItem, error)
+	// 第三方药品入库
+	CreateOrUpdate(context.Context, *gaea.MedicamentStoreFromOutsideRequest) (*emptypb.Empty, error)
+	// 创建饮片、颗粒等处方信息
+	CreatePrescription(context.Context, *CreatePrescriptionRequest) (*emptypb.Empty, error)
+	// 保存外治方案
+	MedicalAdviceUpdate(context.Context, *medicaladvice.ExternalTreatmentMedicalAdviceDetail) (*medicaladvice.CreateUpdateResponse, error)
+	// 证候字典搜索
+	SyndromeSearch(context.Context, *syndrome.SearchRequest) (*syndrome.ListResponse, error)
+	// 诊断字典搜索
+	MedicineDiagnosisSearch(context.Context, *medicine_diagnosis.SearchRequest) (*medicine_diagnosis.ListResponse, error)
+	// 创建收费单
+	ChargeCreateTCharge(context.Context, *data.TCharge) (*data.ChargeResponse, error)
+	// 同步外治缴费
+	SyncExternalTreatmentCharge(context.Context, *ExternalTreatmentChargeParam) (*emptypb.Empty, error)
+	// 通过三方id批量查询缴费单
+	GetTChargeByThirdIds(context.Context, *data.ThirdRequest) (*data.ListChargeRequest, error)
+	// 取消/退费
+	RefundsTCharge(context.Context, *data.RefundsRequest) (*data.ChargeResponse, error)
+	// 批量缴费
+	PaymentTCharge(context.Context, *data.ListChargeRequest) (*data.ChargeResponse, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -451,6 +742,15 @@ type UnimplementedOpenapiServer struct {
 
 func (UnimplementedOpenapiServer) Auth(context.Context, *AuthRequest) (*AuthResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Auth not implemented")
+}
+func (UnimplementedOpenapiServer) GetAuthCode(context.Context, *GenAuthorizationCodeRequest) (*GenAuthorizationCodeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetAuthCode not implemented")
+}
+func (UnimplementedOpenapiServer) CreateOrganization(context.Context, *CreateOrganizationReq) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateOrganization not implemented")
+}
+func (UnimplementedOpenapiServer) UpdateOrganizationName(context.Context, *UpdateOrganizationNameReq) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateOrganizationName not implemented")
 }
 func (UnimplementedOpenapiServer) PatientCreate(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PatientCreate not implemented")
@@ -479,6 +779,9 @@ func (UnimplementedOpenapiServer) PatientMedicalRecordList(context.Context, *dat
 func (UnimplementedOpenapiServer) MedicalRecordFile(context.Context, *medical_record.UpdateMedicalRecordRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MedicalRecordFile not implemented")
 }
+func (UnimplementedOpenapiServer) UpdateMedicalRecord(context.Context, *medical_record1.MedicalRecord) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateMedicalRecord not implemented")
+}
 func (UnimplementedOpenapiServer) CheckTypeFromMechanism(context.Context, *mechanism_config.MechanismConfigListRequest) (*mechanism_config.MechanismConfigListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CheckTypeFromMechanism not implemented")
 }
@@ -497,11 +800,17 @@ func (UnimplementedOpenapiServer) CheckInfo(context.Context, *device.CheckIdRequ
 func (UnimplementedOpenapiServer) CheckList(context.Context, *device.ClinicCheckQueryDtoRequest) (*device.CheckInfoListVoPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CheckList not implemented")
 }
+func (UnimplementedOpenapiServer) QueryEnableDeviceModelByType(context.Context, *device.QueryDeviceModelByTypeRequest) (*device.QueryDeviceModelByTypeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryEnableDeviceModelByType not implemented")
+}
 func (UnimplementedOpenapiServer) GetList(context.Context, *data.GetListRequest) (*data.GetListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetList not implemented")
 }
 func (UnimplementedOpenapiServer) InfraredImage(context.Context, *data.GetTInfraredCheckRequest) (*data.ListInfraredCheckResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method InfraredImage not implemented")
+}
+func (UnimplementedOpenapiServer) TPatientImage(context.Context, *data.GetTPatientImageRequest) (*data.TPatientImage, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method TPatientImage not implemented")
 }
 func (UnimplementedOpenapiServer) GetTAlgoRecord(context.Context, *data.GetTAlgoRecordRequest) (*data.TAlgoRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetTAlgoRecord not implemented")
@@ -530,14 +839,62 @@ func (UnimplementedOpenapiServer) ExternalTreatmentPlanCreate(context.Context, *
 func (UnimplementedOpenapiServer) ExternalTreatmentPlanCancel(context.Context, *openapi.ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanCancel not implemented")
 }
+func (UnimplementedOpenapiServer) ExternalTreatmentEmpower(context.Context, *external_authorize.AuthorizeCreate) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentEmpower not implemented")
+}
 func (UnimplementedOpenapiServer) ExternalTreatmentExecPlanCancel(context.Context, *order.InvalidRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentExecPlanCancel not implemented")
+}
+func (UnimplementedOpenapiServer) ExternalTreatmentPlanListByType(context.Context, *openapi.ExternalTreatmentPlanListByTypeRequest) (*openapi.ExternalTreatmentPlanListByTypeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanListByType not implemented")
 }
 func (UnimplementedOpenapiServer) MedicalReportDetail(context.Context, *data.GetDetailRequest) (*MedicalReportDetailResp, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MedicalReportDetail not implemented")
 }
 func (UnimplementedOpenapiServer) InfraredMedicalReportPdf(context.Context, *data.GetDetailRequest) (*InfraredMedicalReportPdfResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method InfraredMedicalReportPdf not implemented")
+}
+func (UnimplementedOpenapiServer) AddDeviceAndBindMechanism(context.Context, *AddDeviceAndBindMechanismRequest) (*AddDeviceAndBindMechanismResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method AddDeviceAndBindMechanism not implemented")
+}
+func (UnimplementedOpenapiServer) UnbindDevice(context.Context, *device.UnBindRequest) (*device.UnBindResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UnbindDevice not implemented")
+}
+func (UnimplementedOpenapiServer) UpdateDevice(context.Context, *device.UpdateDeviceRequest) (*device.UpdateDeviceResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateDevice not implemented")
+}
+func (UnimplementedOpenapiServer) GetMechanismInfo(context.Context, *mechanism_info.QueryMechanismInfoParams) (*mechanism_info.MechanismInfoItem, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetMechanismInfo not implemented")
+}
+func (UnimplementedOpenapiServer) CreateOrUpdate(context.Context, *gaea.MedicamentStoreFromOutsideRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateOrUpdate not implemented")
+}
+func (UnimplementedOpenapiServer) CreatePrescription(context.Context, *CreatePrescriptionRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreatePrescription not implemented")
+}
+func (UnimplementedOpenapiServer) MedicalAdviceUpdate(context.Context, *medicaladvice.ExternalTreatmentMedicalAdviceDetail) (*medicaladvice.CreateUpdateResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MedicalAdviceUpdate not implemented")
+}
+func (UnimplementedOpenapiServer) SyndromeSearch(context.Context, *syndrome.SearchRequest) (*syndrome.ListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SyndromeSearch not implemented")
+}
+func (UnimplementedOpenapiServer) MedicineDiagnosisSearch(context.Context, *medicine_diagnosis.SearchRequest) (*medicine_diagnosis.ListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MedicineDiagnosisSearch not implemented")
+}
+func (UnimplementedOpenapiServer) ChargeCreateTCharge(context.Context, *data.TCharge) (*data.ChargeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ChargeCreateTCharge not implemented")
+}
+func (UnimplementedOpenapiServer) SyncExternalTreatmentCharge(context.Context, *ExternalTreatmentChargeParam) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SyncExternalTreatmentCharge not implemented")
+}
+func (UnimplementedOpenapiServer) GetTChargeByThirdIds(context.Context, *data.ThirdRequest) (*data.ListChargeRequest, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTChargeByThirdIds not implemented")
+}
+func (UnimplementedOpenapiServer) RefundsTCharge(context.Context, *data.RefundsRequest) (*data.ChargeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method RefundsTCharge not implemented")
+}
+func (UnimplementedOpenapiServer) PaymentTCharge(context.Context, *data.ListChargeRequest) (*data.ChargeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method PaymentTCharge not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -566,6 +923,60 @@ func _Openapi_Auth_Handler(srv interface{}, ctx context.Context, dec func(interf
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OpenapiServer).Auth(ctx, req.(*AuthRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_GetAuthCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GenAuthorizationCodeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).GetAuthCode(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/GetAuthCode",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).GetAuthCode(ctx, req.(*GenAuthorizationCodeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_CreateOrganization_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateOrganizationReq)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).CreateOrganization(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/CreateOrganization",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).CreateOrganization(ctx, req.(*CreateOrganizationReq))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_UpdateOrganizationName_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UpdateOrganizationNameReq)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).UpdateOrganizationName(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/UpdateOrganizationName",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).UpdateOrganizationName(ctx, req.(*UpdateOrganizationNameReq))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -732,6 +1143,24 @@ func _Openapi_MedicalRecordFile_Handler(srv interface{}, ctx context.Context, de
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_UpdateMedicalRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(medical_record1.MedicalRecord)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).UpdateMedicalRecord(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/UpdateMedicalRecord",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).UpdateMedicalRecord(ctx, req.(*medical_record1.MedicalRecord))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Openapi_CheckTypeFromMechanism_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(mechanism_config.MechanismConfigListRequest)
 	if err := dec(in); err != nil {
@@ -840,6 +1269,24 @@ func _Openapi_CheckList_Handler(srv interface{}, ctx context.Context, dec func(i
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_QueryEnableDeviceModelByType_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(device.QueryDeviceModelByTypeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).QueryEnableDeviceModelByType(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/QueryEnableDeviceModelByType",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).QueryEnableDeviceModelByType(ctx, req.(*device.QueryDeviceModelByTypeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Openapi_GetList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(data.GetListRequest)
 	if err := dec(in); err != nil {
@@ -872,6 +1319,24 @@ func _Openapi_InfraredImage_Handler(srv interface{}, ctx context.Context, dec fu
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OpenapiServer).InfraredImage(ctx, req.(*data.GetTInfraredCheckRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_TPatientImage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.GetTPatientImageRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).TPatientImage(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/TPatientImage",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).TPatientImage(ctx, req.(*data.GetTPatientImageRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -1038,6 +1503,24 @@ func _Openapi_ExternalTreatmentPlanCancel_Handler(srv interface{}, ctx context.C
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_ExternalTreatmentEmpower_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(external_authorize.AuthorizeCreate)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).ExternalTreatmentEmpower(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/ExternalTreatmentEmpower",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).ExternalTreatmentEmpower(ctx, req.(*external_authorize.AuthorizeCreate))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Openapi_ExternalTreatmentExecPlanCancel_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(order.InvalidRequest)
 	if err := dec(in); err != nil {
@@ -1052,6 +1535,24 @@ func _Openapi_ExternalTreatmentExecPlanCancel_Handler(srv interface{}, ctx conte
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OpenapiServer).ExternalTreatmentExecPlanCancel(ctx, req.(*order.InvalidRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_ExternalTreatmentPlanListByType_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(openapi.ExternalTreatmentPlanListByTypeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).ExternalTreatmentPlanListByType(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/ExternalTreatmentPlanListByType",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).ExternalTreatmentPlanListByType(ctx, req.(*openapi.ExternalTreatmentPlanListByTypeRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -1092,6 +1593,258 @@ func _Openapi_InfraredMedicalReportPdf_Handler(srv interface{}, ctx context.Cont
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_AddDeviceAndBindMechanism_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(AddDeviceAndBindMechanismRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).AddDeviceAndBindMechanism(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/AddDeviceAndBindMechanism",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).AddDeviceAndBindMechanism(ctx, req.(*AddDeviceAndBindMechanismRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_UnbindDevice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(device.UnBindRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).UnbindDevice(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/UnbindDevice",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).UnbindDevice(ctx, req.(*device.UnBindRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_UpdateDevice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(device.UpdateDeviceRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).UpdateDevice(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/UpdateDevice",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).UpdateDevice(ctx, req.(*device.UpdateDeviceRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_GetMechanismInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(mechanism_info.QueryMechanismInfoParams)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).GetMechanismInfo(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/GetMechanismInfo",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).GetMechanismInfo(ctx, req.(*mechanism_info.QueryMechanismInfoParams))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_CreateOrUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(gaea.MedicamentStoreFromOutsideRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).CreateOrUpdate(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/CreateOrUpdate",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).CreateOrUpdate(ctx, req.(*gaea.MedicamentStoreFromOutsideRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_CreatePrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreatePrescriptionRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).CreatePrescription(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/CreatePrescription",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).CreatePrescription(ctx, req.(*CreatePrescriptionRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_MedicalAdviceUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(medicaladvice.ExternalTreatmentMedicalAdviceDetail)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).MedicalAdviceUpdate(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/MedicalAdviceUpdate",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).MedicalAdviceUpdate(ctx, req.(*medicaladvice.ExternalTreatmentMedicalAdviceDetail))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_SyndromeSearch_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(syndrome.SearchRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).SyndromeSearch(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/SyndromeSearch",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).SyndromeSearch(ctx, req.(*syndrome.SearchRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_MedicineDiagnosisSearch_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(medicine_diagnosis.SearchRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).MedicineDiagnosisSearch(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/MedicineDiagnosisSearch",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).MedicineDiagnosisSearch(ctx, req.(*medicine_diagnosis.SearchRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_ChargeCreateTCharge_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.TCharge)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).ChargeCreateTCharge(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/ChargeCreateTCharge",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).ChargeCreateTCharge(ctx, req.(*data.TCharge))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_SyncExternalTreatmentCharge_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ExternalTreatmentChargeParam)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).SyncExternalTreatmentCharge(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/SyncExternalTreatmentCharge",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).SyncExternalTreatmentCharge(ctx, req.(*ExternalTreatmentChargeParam))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_GetTChargeByThirdIds_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.ThirdRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).GetTChargeByThirdIds(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/GetTChargeByThirdIds",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).GetTChargeByThirdIds(ctx, req.(*data.ThirdRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_RefundsTCharge_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.RefundsRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).RefundsTCharge(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/RefundsTCharge",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).RefundsTCharge(ctx, req.(*data.RefundsRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_PaymentTCharge_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.ListChargeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).PaymentTCharge(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/PaymentTCharge",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).PaymentTCharge(ctx, req.(*data.ListChargeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Openapi_ServiceDesc is the grpc.ServiceDesc for Openapi service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -1102,6 +1855,18 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Auth",
 			Handler:    _Openapi_Auth_Handler,
+		},
+		{
+			MethodName: "GetAuthCode",
+			Handler:    _Openapi_GetAuthCode_Handler,
+		},
+		{
+			MethodName: "CreateOrganization",
+			Handler:    _Openapi_CreateOrganization_Handler,
+		},
+		{
+			MethodName: "UpdateOrganizationName",
+			Handler:    _Openapi_UpdateOrganizationName_Handler,
 		},
 		{
 			MethodName: "PatientCreate",
@@ -1140,6 +1905,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _Openapi_MedicalRecordFile_Handler,
 		},
 		{
+			MethodName: "UpdateMedicalRecord",
+			Handler:    _Openapi_UpdateMedicalRecord_Handler,
+		},
+		{
 			MethodName: "CheckTypeFromMechanism",
 			Handler:    _Openapi_CheckTypeFromMechanism_Handler,
 		},
@@ -1164,12 +1933,20 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _Openapi_CheckList_Handler,
 		},
 		{
+			MethodName: "QueryEnableDeviceModelByType",
+			Handler:    _Openapi_QueryEnableDeviceModelByType_Handler,
+		},
+		{
 			MethodName: "GetList",
 			Handler:    _Openapi_GetList_Handler,
 		},
 		{
 			MethodName: "InfraredImage",
 			Handler:    _Openapi_InfraredImage_Handler,
+		},
+		{
+			MethodName: "TPatientImage",
+			Handler:    _Openapi_TPatientImage_Handler,
 		},
 		{
 			MethodName: "GetTAlgoRecord",
@@ -1208,8 +1985,16 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _Openapi_ExternalTreatmentPlanCancel_Handler,
 		},
 		{
+			MethodName: "ExternalTreatmentEmpower",
+			Handler:    _Openapi_ExternalTreatmentEmpower_Handler,
+		},
+		{
 			MethodName: "ExternalTreatmentExecPlanCancel",
 			Handler:    _Openapi_ExternalTreatmentExecPlanCancel_Handler,
+		},
+		{
+			MethodName: "ExternalTreatmentPlanListByType",
+			Handler:    _Openapi_ExternalTreatmentPlanListByType_Handler,
 		},
 		{
 			MethodName: "MedicalReportDetail",
@@ -1218,6 +2003,62 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "InfraredMedicalReportPdf",
 			Handler:    _Openapi_InfraredMedicalReportPdf_Handler,
+		},
+		{
+			MethodName: "AddDeviceAndBindMechanism",
+			Handler:    _Openapi_AddDeviceAndBindMechanism_Handler,
+		},
+		{
+			MethodName: "UnbindDevice",
+			Handler:    _Openapi_UnbindDevice_Handler,
+		},
+		{
+			MethodName: "UpdateDevice",
+			Handler:    _Openapi_UpdateDevice_Handler,
+		},
+		{
+			MethodName: "GetMechanismInfo",
+			Handler:    _Openapi_GetMechanismInfo_Handler,
+		},
+		{
+			MethodName: "CreateOrUpdate",
+			Handler:    _Openapi_CreateOrUpdate_Handler,
+		},
+		{
+			MethodName: "CreatePrescription",
+			Handler:    _Openapi_CreatePrescription_Handler,
+		},
+		{
+			MethodName: "MedicalAdviceUpdate",
+			Handler:    _Openapi_MedicalAdviceUpdate_Handler,
+		},
+		{
+			MethodName: "SyndromeSearch",
+			Handler:    _Openapi_SyndromeSearch_Handler,
+		},
+		{
+			MethodName: "MedicineDiagnosisSearch",
+			Handler:    _Openapi_MedicineDiagnosisSearch_Handler,
+		},
+		{
+			MethodName: "ChargeCreateTCharge",
+			Handler:    _Openapi_ChargeCreateTCharge_Handler,
+		},
+		{
+			MethodName: "SyncExternalTreatmentCharge",
+			Handler:    _Openapi_SyncExternalTreatmentCharge_Handler,
+		},
+		{
+			MethodName: "GetTChargeByThirdIds",
+			Handler:    _Openapi_GetTChargeByThirdIds_Handler,
+		},
+		{
+			MethodName: "RefundsTCharge",
+			Handler:    _Openapi_RefundsTCharge_Handler,
+		},
+		{
+			MethodName: "PaymentTCharge",
+			Handler:    _Openapi_PaymentTCharge_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

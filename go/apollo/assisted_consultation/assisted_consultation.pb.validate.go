@@ -161,6 +161,35 @@ func (m *MultipleDiagnosticMergingRequest) validate(all bool) error {
 	var errors []error
 
 	if all {
+		switch v := interface{}(m.GetMainAndChannels()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, MultipleDiagnosticMergingRequestValidationError{
+					field:  "MainAndChannels",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, MultipleDiagnosticMergingRequestValidationError{
+					field:  "MainAndChannels",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetMainAndChannels()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return MultipleDiagnosticMergingRequestValidationError{
+				field:  "MainAndChannels",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if all {
 		switch v := interface{}(m.GetBloodPressure()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
@@ -270,6 +299,284 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MultipleDiagnosticMergingRequestValidationError{}
+
+// Validate checks the field values on MainAndChannels with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *MainAndChannels) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MainAndChannels with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MainAndChannelsMultiError, or nil if none found.
+func (m *MainAndChannels) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MainAndChannels) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Average
+
+	for idx, item := range m.GetLeft() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, MainAndChannelsValidationError{
+						field:  fmt.Sprintf("Left[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, MainAndChannelsValidationError{
+						field:  fmt.Sprintf("Left[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return MainAndChannelsValidationError{
+					field:  fmt.Sprintf("Left[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetRight() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, MainAndChannelsValidationError{
+						field:  fmt.Sprintf("Right[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, MainAndChannelsValidationError{
+						field:  fmt.Sprintf("Right[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return MainAndChannelsValidationError{
+					field:  fmt.Sprintf("Right[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return MainAndChannelsMultiError(errors)
+	}
+
+	return nil
+}
+
+// MainAndChannelsMultiError is an error wrapping multiple validation errors
+// returned by MainAndChannels.ValidateAll() if the designated constraints
+// aren't met.
+type MainAndChannelsMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MainAndChannelsMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MainAndChannelsMultiError) AllErrors() []error { return m }
+
+// MainAndChannelsValidationError is the validation error returned by
+// MainAndChannels.Validate if the designated constraints aren't met.
+type MainAndChannelsValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MainAndChannelsValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MainAndChannelsValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MainAndChannelsValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MainAndChannelsValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MainAndChannelsValidationError) ErrorName() string { return "MainAndChannelsValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MainAndChannelsValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMainAndChannels.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MainAndChannelsValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MainAndChannelsValidationError{}
+
+// Validate checks the field values on MainAndChannelsData with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *MainAndChannelsData) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MainAndChannelsData with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MainAndChannelsDataMultiError, or nil if none found.
+func (m *MainAndChannelsData) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MainAndChannelsData) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	// no validation rules for Socre
+
+	if len(errors) > 0 {
+		return MainAndChannelsDataMultiError(errors)
+	}
+
+	return nil
+}
+
+// MainAndChannelsDataMultiError is an error wrapping multiple validation
+// errors returned by MainAndChannelsData.ValidateAll() if the designated
+// constraints aren't met.
+type MainAndChannelsDataMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MainAndChannelsDataMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MainAndChannelsDataMultiError) AllErrors() []error { return m }
+
+// MainAndChannelsDataValidationError is the validation error returned by
+// MainAndChannelsData.Validate if the designated constraints aren't met.
+type MainAndChannelsDataValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MainAndChannelsDataValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MainAndChannelsDataValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MainAndChannelsDataValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MainAndChannelsDataValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MainAndChannelsDataValidationError) ErrorName() string {
+	return "MainAndChannelsDataValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MainAndChannelsDataValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMainAndChannelsData.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MainAndChannelsDataValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MainAndChannelsDataValidationError{}
 
 // Validate checks the field values on BloodPressure with the rules defined in
 // the proto definition for this message. If any rules are violated, the first

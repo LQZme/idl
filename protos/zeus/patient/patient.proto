@@ -314,6 +314,8 @@ message ChinesePrescription{
   string tmc_decoction_method_name = 38;
   //药品加工名称
   string tmc_use_method_name = 39;
+  // 是否代煎
+  int32 is_agent = 40;
 }
 
 message MedicalRecordInspect {
