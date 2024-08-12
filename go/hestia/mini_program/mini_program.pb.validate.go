@@ -1240,3 +1240,319 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = DateRestTicketValidationError{}
+
+// Validate checks the field values on GetReportPhoneCodeRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetReportPhoneCodeRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetReportPhoneCodeRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetReportPhoneCodeRequestMultiError, or nil if none found.
+func (m *GetReportPhoneCodeRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetReportPhoneCodeRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Phone
+
+	if len(errors) > 0 {
+		return GetReportPhoneCodeRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetReportPhoneCodeRequestMultiError is an error wrapping multiple validation
+// errors returned by GetReportPhoneCodeRequest.ValidateAll() if the
+// designated constraints aren't met.
+type GetReportPhoneCodeRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetReportPhoneCodeRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetReportPhoneCodeRequestMultiError) AllErrors() []error { return m }
+
+// GetReportPhoneCodeRequestValidationError is the validation error returned by
+// GetReportPhoneCodeRequest.Validate if the designated constraints aren't met.
+type GetReportPhoneCodeRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetReportPhoneCodeRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetReportPhoneCodeRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetReportPhoneCodeRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetReportPhoneCodeRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetReportPhoneCodeRequestValidationError) ErrorName() string {
+	return "GetReportPhoneCodeRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetReportPhoneCodeRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetReportPhoneCodeRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetReportPhoneCodeRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetReportPhoneCodeRequestValidationError{}
+
+// Validate checks the field values on VerifyPhoneCodeRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *VerifyPhoneCodeRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on VerifyPhoneCodeRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// VerifyPhoneCodeRequestMultiError, or nil if none found.
+func (m *VerifyPhoneCodeRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *VerifyPhoneCodeRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Phone
+
+	// no validation rules for Code
+
+	if len(errors) > 0 {
+		return VerifyPhoneCodeRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// VerifyPhoneCodeRequestMultiError is an error wrapping multiple validation
+// errors returned by VerifyPhoneCodeRequest.ValidateAll() if the designated
+// constraints aren't met.
+type VerifyPhoneCodeRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m VerifyPhoneCodeRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m VerifyPhoneCodeRequestMultiError) AllErrors() []error { return m }
+
+// VerifyPhoneCodeRequestValidationError is the validation error returned by
+// VerifyPhoneCodeRequest.Validate if the designated constraints aren't met.
+type VerifyPhoneCodeRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e VerifyPhoneCodeRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e VerifyPhoneCodeRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e VerifyPhoneCodeRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e VerifyPhoneCodeRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e VerifyPhoneCodeRequestValidationError) ErrorName() string {
+	return "VerifyPhoneCodeRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e VerifyPhoneCodeRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sVerifyPhoneCodeRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = VerifyPhoneCodeRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = VerifyPhoneCodeRequestValidationError{}
+
+// Validate checks the field values on VerifyPhoneCodeResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *VerifyPhoneCodeResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on VerifyPhoneCodeResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// VerifyPhoneCodeResponseMultiError, or nil if none found.
+func (m *VerifyPhoneCodeResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *VerifyPhoneCodeResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for IsVerify
+
+	// no validation rules for ErrMsg
+
+	if len(errors) > 0 {
+		return VerifyPhoneCodeResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// VerifyPhoneCodeResponseMultiError is an error wrapping multiple validation
+// errors returned by VerifyPhoneCodeResponse.ValidateAll() if the designated
+// constraints aren't met.
+type VerifyPhoneCodeResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m VerifyPhoneCodeResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m VerifyPhoneCodeResponseMultiError) AllErrors() []error { return m }
+
+// VerifyPhoneCodeResponseValidationError is the validation error returned by
+// VerifyPhoneCodeResponse.Validate if the designated constraints aren't met.
+type VerifyPhoneCodeResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e VerifyPhoneCodeResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e VerifyPhoneCodeResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e VerifyPhoneCodeResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e VerifyPhoneCodeResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e VerifyPhoneCodeResponseValidationError) ErrorName() string {
+	return "VerifyPhoneCodeResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e VerifyPhoneCodeResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sVerifyPhoneCodeResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = VerifyPhoneCodeResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = VerifyPhoneCodeResponseValidationError{}

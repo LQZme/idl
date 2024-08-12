@@ -19434,6 +19434,39 @@
 				]
 			}
 		},
+		"/v1/patient/relationship/phone_code": {
+			"get": {
+				"operationId": "MiniProgramService_GetReportPhoneCode",
+				"parameters": [
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取报告手机号验证码",
+				"tags": [
+					"MiniProgramService"
+				]
+			}
+		},
 		"/v1/patient/relationship/verify": {
 			"get": {
 				"operationId": "PatientRelationshipService_VerifyPhoneBinding",
@@ -19510,6 +19543,45 @@
 				"summary": "校验报告患者手机号是否存在",
 				"tags": [
 					"PatientRelationshipService"
+				]
+			}
+		},
+		"/v1/patient/relationship/verify_code": {
+			"get": {
+				"operationId": "MiniProgramService_VerifyPhoneCode",
+				"parameters": [
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "验证码",
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mini_programVerifyPhoneCodeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "校验报告手机号验证码",
+				"tags": [
+					"MiniProgramService"
 				]
 			}
 		},
@@ -48938,6 +49010,19 @@
 				},
 				"signature": {
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mini_programVerifyPhoneCodeResponse": {
+			"properties": {
+				"err_msg": {
+					"title": "错误信息",
+					"type": "string"
+				},
+				"is_verify": {
+					"title": "验证码校验是否通过",
+					"type": "boolean"
 				}
 			},
 			"type": "object"

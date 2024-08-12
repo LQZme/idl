@@ -267,6 +267,78 @@
         ]
       }
     },
+    "/v1/patient/relationship/phone_code": {
+      "get": {
+        "summary": "获取报告手机号验证码",
+        "operationId": "MiniProgramService_GetReportPhoneCode",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "phone",
+            "description": "手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MiniProgramService"
+        ]
+      }
+    },
+    "/v1/patient/relationship/verify_code": {
+      "get": {
+        "summary": "校验报告手机号验证码",
+        "operationId": "MiniProgramService_VerifyPhoneCode",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mini_programVerifyPhoneCodeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "phone",
+            "description": "手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "code",
+            "description": "验证码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MiniProgramService"
+        ]
+      }
+    },
     "/v1/range/ticket": {
       "get": {
         "summary": "获取时间段的余票",
@@ -1987,6 +2059,19 @@
         },
         "iv": {
           "type": "string"
+        }
+      }
+    },
+    "mini_programVerifyPhoneCodeResponse": {
+      "type": "object",
+      "properties": {
+        "is_verify": {
+          "type": "boolean",
+          "title": "验证码校验是否通过"
+        },
+        "err_msg": {
+          "type": "string",
+          "title": "错误信息"
         }
       }
     },
