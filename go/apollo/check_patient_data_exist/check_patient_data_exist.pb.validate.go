@@ -184,6 +184,8 @@ func (m *CheckPatientDataExistResponse) validate(all bool) error {
 
 	// no validation rules for InpatientId
 
+	// no validation rules for MainInfo
+
 	if all {
 		switch v := interface{}(m.GetPatient()).(type) {
 		case interface{ ValidateAll() error }:

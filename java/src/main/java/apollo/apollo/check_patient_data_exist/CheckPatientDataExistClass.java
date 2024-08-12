@@ -2110,6 +2110,16 @@ public final class CheckPatientDataExistClass {
 
     /**
      * <pre>
+     * 主要信息是否冲突
+     * </pre>
+     *
+     * <code>bool main_info = 5;</code>
+     * @return The mainInfo.
+     */
+    boolean getMainInfo();
+
+    /**
+     * <pre>
      * 信息冲突的患者信息
      * </pre>
      *
@@ -2215,6 +2225,21 @@ public final class CheckPatientDataExistClass {
       return inpatientId_;
     }
 
+    public static final int MAIN_INFO_FIELD_NUMBER = 5;
+    private boolean mainInfo_ = false;
+    /**
+     * <pre>
+     * 主要信息是否冲突
+     * </pre>
+     *
+     * <code>bool main_info = 5;</code>
+     * @return The mainInfo.
+     */
+    @java.lang.Override
+    public boolean getMainInfo() {
+      return mainInfo_;
+    }
+
     public static final int PATIENT_FIELD_NUMBER = 4;
     private zeus.patient.PatientOuterClass.PatientArchives patient_;
     /**
@@ -2279,6 +2304,9 @@ public final class CheckPatientDataExistClass {
       if (patient_ != null) {
         output.writeMessage(4, getPatient());
       }
+      if (mainInfo_ != false) {
+        output.writeBool(5, mainInfo_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2304,6 +2332,10 @@ public final class CheckPatientDataExistClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getPatient());
       }
+      if (mainInfo_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(5, mainInfo_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -2325,6 +2357,8 @@ public final class CheckPatientDataExistClass {
           != other.getOutpatientId()) return false;
       if (getInpatientId()
           != other.getInpatientId()) return false;
+      if (getMainInfo()
+          != other.getMainInfo()) return false;
       if (hasPatient() != other.hasPatient()) return false;
       if (hasPatient()) {
         if (!getPatient()
@@ -2350,6 +2384,9 @@ public final class CheckPatientDataExistClass {
       hash = (37 * hash) + INPATIENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getInpatientId());
+      hash = (37 * hash) + MAIN_INFO_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getMainInfo());
       if (hasPatient()) {
         hash = (37 * hash) + PATIENT_FIELD_NUMBER;
         hash = (53 * hash) + getPatient().hashCode();
@@ -2488,6 +2525,7 @@ public final class CheckPatientDataExistClass {
         idCard_ = false;
         outpatientId_ = false;
         inpatientId_ = false;
+        mainInfo_ = false;
         patient_ = null;
         if (patientBuilder_ != null) {
           patientBuilder_.dispose();
@@ -2536,6 +2574,9 @@ public final class CheckPatientDataExistClass {
           result.inpatientId_ = inpatientId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.mainInfo_ = mainInfo_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.patient_ = patientBuilder_ == null
               ? patient_
               : patientBuilder_.build();
@@ -2595,6 +2636,9 @@ public final class CheckPatientDataExistClass {
         if (other.getInpatientId() != false) {
           setInpatientId(other.getInpatientId());
         }
+        if (other.getMainInfo() != false) {
+          setMainInfo(other.getMainInfo());
+        }
         if (other.hasPatient()) {
           mergePatient(other.getPatient());
         }
@@ -2643,9 +2687,14 @@ public final class CheckPatientDataExistClass {
                 input.readMessage(
                     getPatientFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 34
+              case 40: {
+                mainInfo_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2795,6 +2844,50 @@ public final class CheckPatientDataExistClass {
         return this;
       }
 
+      private boolean mainInfo_ ;
+      /**
+       * <pre>
+       * 主要信息是否冲突
+       * </pre>
+       *
+       * <code>bool main_info = 5;</code>
+       * @return The mainInfo.
+       */
+      @java.lang.Override
+      public boolean getMainInfo() {
+        return mainInfo_;
+      }
+      /**
+       * <pre>
+       * 主要信息是否冲突
+       * </pre>
+       *
+       * <code>bool main_info = 5;</code>
+       * @param value The mainInfo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMainInfo(boolean value) {
+
+        mainInfo_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 主要信息是否冲突
+       * </pre>
+       *
+       * <code>bool main_info = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMainInfo() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        mainInfo_ = false;
+        onChanged();
+        return this;
+      }
+
       private zeus.patient.PatientOuterClass.PatientArchives patient_;
       private com.google.protobuf.SingleFieldBuilderV3<
           zeus.patient.PatientOuterClass.PatientArchives, zeus.patient.PatientOuterClass.PatientArchives.Builder, zeus.patient.PatientOuterClass.PatientArchivesOrBuilder> patientBuilder_;
@@ -2807,7 +2900,7 @@ public final class CheckPatientDataExistClass {
        * @return Whether the patient field is set.
        */
       public boolean hasPatient() {
-        return ((bitField0_ & 0x00000008) != 0);
+        return ((bitField0_ & 0x00000010) != 0);
       }
       /**
        * <pre>
@@ -2840,7 +2933,7 @@ public final class CheckPatientDataExistClass {
         } else {
           patientBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -2858,7 +2951,7 @@ public final class CheckPatientDataExistClass {
         } else {
           patientBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -2871,7 +2964,7 @@ public final class CheckPatientDataExistClass {
        */
       public Builder mergePatient(zeus.patient.PatientOuterClass.PatientArchives value) {
         if (patientBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
+          if (((bitField0_ & 0x00000010) != 0) &&
             patient_ != null &&
             patient_ != zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance()) {
             getPatientBuilder().mergeFrom(value);
@@ -2881,7 +2974,7 @@ public final class CheckPatientDataExistClass {
         } else {
           patientBuilder_.mergeFrom(value);
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -2893,7 +2986,7 @@ public final class CheckPatientDataExistClass {
        * <code>.zeus.patient.PatientArchives patient = 4;</code>
        */
       public Builder clearPatient() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         patient_ = null;
         if (patientBuilder_ != null) {
           patientBuilder_.dispose();
@@ -2910,7 +3003,7 @@ public final class CheckPatientDataExistClass {
        * <code>.zeus.patient.PatientArchives patient = 4;</code>
        */
       public zeus.patient.PatientOuterClass.PatientArchives.Builder getPatientBuilder() {
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return getPatientFieldBuilder().getBuilder();
       }
@@ -3041,20 +3134,20 @@ public final class CheckPatientDataExistClass {
       "\007id_card\030\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\024\n" +
       "\014inpatient_id\030\004 \001(\t\022\024\n\014id_card_type\030\005 \001(" +
       "\t\022\014\n\004name\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\016\n\006gender" +
-      "\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\"\215\001\n\035CheckPatien" +
+      "\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\"\240\001\n\035CheckPatien" +
       "tDataExistResponse\022\017\n\007id_card\030\001 \001(\010\022\025\n\ro" +
       "utpatient_id\030\002 \001(\010\022\024\n\014inpatient_id\030\003 \001(\010" +
-      "\022.\n\007patient\030\004 \001(\0132\035.zeus.patient.Patient" +
-      "Archives2\335\001\n\034CheckPatientDataExistServic" +
-      "e\022\274\001\n\025CheckPatientDataExist\022=.apollo.che" +
-      "ck_patient_data_exist.CheckPatientDataEx" +
-      "istRequest\032>.apollo.check_patient_data_e" +
-      "xist.CheckPatientDataExistResponse\"$\202\323\344\223" +
-      "\002\036\022\034/v1/check_patient_data_existB\200\001\n\037apo" +
-      "llo.check_patient_data_existB\032CheckPatie" +
-      "ntDataExistClassZAgitlab.yzygs.com/physi" +
-      "cian/idl/go/apollo/check_patient_data_ex" +
-      "istb\006proto3"
+      "\022\021\n\tmain_info\030\005 \001(\010\022.\n\007patient\030\004 \001(\0132\035.z" +
+      "eus.patient.PatientArchives2\335\001\n\034CheckPat" +
+      "ientDataExistService\022\274\001\n\025CheckPatientDat" +
+      "aExist\022=.apollo.check_patient_data_exist" +
+      ".CheckPatientDataExistRequest\032>.apollo.c" +
+      "heck_patient_data_exist.CheckPatientData" +
+      "ExistResponse\"$\202\323\344\223\002\036\022\034/v1/check_patient" +
+      "_data_existB\200\001\n\037apollo.check_patient_dat" +
+      "a_existB\032CheckPatientDataExistClassZAgit" +
+      "lab.yzygs.com/physician/idl/go/apollo/ch" +
+      "eck_patient_data_existb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3074,7 +3167,7 @@ public final class CheckPatientDataExistClass {
     internal_static_apollo_check_patient_data_exist_CheckPatientDataExistResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_check_patient_data_exist_CheckPatientDataExistResponse_descriptor,
-        new java.lang.String[] { "IdCard", "OutpatientId", "InpatientId", "Patient", });
+        new java.lang.String[] { "IdCard", "OutpatientId", "InpatientId", "MainInfo", "Patient", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

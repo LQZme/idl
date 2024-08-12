@@ -121,6 +121,10 @@
           "type": "boolean",
           "title": "住院ID是否存在"
         },
+        "main_info": {
+          "type": "boolean",
+          "title": "主要信息是否冲突"
+        },
         "patient": {
           "$ref": "#/definitions/patientPatientArchives",
           "title": "信息冲突的患者信息"
