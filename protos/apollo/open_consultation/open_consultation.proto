@@ -7,6 +7,7 @@ option java_package = "apollo.open_consultation";
 option java_outer_classname = "OpenConsultationOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
+import "apollo/assisted_consultation/assisted_consultation.proto";
 
 // 开放式问诊
 service OpenConsultationService {
@@ -18,18 +19,18 @@ service OpenConsultationService {
     };
   };
 
-  // 诊断
-  rpc Diagnosis(ProcessReq) returns(DiagnosisResp) {
-    option (google.api.http) = {
-      post: "/v1/open_consultation/diagnosis"
-      body: "*"
-    };
-  };
-
   // 生成电子病历
   rpc GenerateMedicalRecord(ProcessReq) returns(GenerateMedicalRecordResp) {
     option (google.api.http) = {
       post: "/v1/open_consultation/generate_medical_record"
+      body: "*"
+    };
+  };
+
+  // 诊断
+  rpc Diagnosis(ProcessReq) returns(DiagnosisResp) {
+    option (google.api.http) = {
+      post: "/v1/open_consultation/diagnosis"
       body: "*"
     };
   };
@@ -42,6 +43,10 @@ message ProcessReq {
   repeated MedicalHistory medical_history = 4;
   repeated AiMedicalRecord ai_medical_record = 5; //存放依据当前患者的问诊信息生成的ai电子病历信息，问诊过程传入默认值空[],只有进行诊断时，将电子病历信息传入。
   repeated Message message = 6;
+  string outpatient_no = 7; // 门诊流水号
+  string patient_id = 8; // 患者id
+  string dept_id = 9; // 科室id
+  string dept_name = 10; // 科室名称
 }
 
 message BaseInformation {
@@ -55,7 +60,7 @@ message CheckData {
   repeated string tongue = 1; //舌
   repeated string pulse = 2; //脉
   double heart_rate = 3; //心率
-  double blood_pressure = 4; //血压
+  apollo.assisted_consultation.BloodPressure blood_pressure = 4; //血压
   repeated string infrared = 5; //红外
   repeated string longitude = 6; //经络
   repeated string face_diagnose = 7; //面诊
@@ -88,7 +93,7 @@ message AiMedicalRecord {
 }
 
 message Message {
-  string type = 1; // new: 起始触发标志  process:问诊过程标记， end:问诊结束标记
+  string type = 1; // process:问诊过程标记， end:问诊结束标记
   repeated string question = 2; //用户的输入
   string flag = 3; //标记用户的输入是否是有效信息，默认传入空字符串
   int64 timestamp = 4; //时间戳
@@ -111,11 +116,6 @@ message ProcessResp {
 }
 
 message DiagnosisResp {
-  RespOne resp_one = 1;
-  ProcessResp resp_two = 2;
-}
-
-message RespOne {
   repeated BaseInformation base_information = 1;
   string business = 2;
   repeated MedicalHistory medical_history = 3;
@@ -222,7 +222,6 @@ message TeachingMaterial {
 
 message GenerateMedicalRecordResp {
   repeated Record resp_one = 1;
-  ProcessResp resp_two = 2;
 }
 
 message Record {
