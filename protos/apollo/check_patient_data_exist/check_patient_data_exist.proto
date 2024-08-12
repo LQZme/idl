@@ -36,5 +36,6 @@ message CheckPatientDataExistResponse {
   bool id_card = 1; // 身份证号是否存在
   bool outpatient_id = 2; // 门诊号是否存在
   bool inpatient_id = 3; // 住院ID是否存在
+  bool main_info = 5;// 主要信息是否冲突
   zeus.patient.PatientArchives patient = 4; // 信息冲突的患者信息
 }
