@@ -116,19 +116,11 @@ message ProcessResp {
 }
 
 message DiagnosisResp {
-  repeated BaseInformation base_information = 1;
-  string business = 2;
-  repeated MedicalHistory medical_history = 3;
-  repeated CheckData check_data = 4;
-  repeated string ai_medical_record = 5;
-  repeated DiagnosisMessage message = 6;
-}
-
-message DiagnosisMessage {
-  repeated SimilarMedicalRecommend similar_medical_recommend = 1;
-  repeated AiRecommend ai_recommend = 2;
-  repeated TeachingMaterial teaching_material = 3;
-  repeated string summary = 4;
+  repeated SimilarMedicalRecommend similar_medical_recommend = 1; //专家医案
+  repeated AiRecommend ai_recommend = 2; //AI 诊断
+  repeated TeachingMaterial teaching_material = 3; //教科书医案
+  repeated string summary = 4; //综述
+  string version = 5; //算法版本号
 }
 
 message Symptom {
@@ -149,15 +141,15 @@ message ChineseDiseaseName {
 message Data {
   string name = 1;
   string id = 2;
-  float value = 3;
+  double value = 3;
   string units = 4;
 }
 
 message PrescriptionInfo {
-  string name = 1;
-  string id = 2;
-  repeated Data data = 3;
-  repeated string usage = 4;
+  string name = 1; //草药名称
+  string id = 2; //草药id
+  repeated Data data = 3; //草药数量
+  repeated string usage = 4; //草药单位
 }
 
 message DisplayPrescriptionInfo {
@@ -165,40 +157,100 @@ message DisplayPrescriptionInfo {
   string data = 2;
 }
 
+message RecommendedRecipe {
+  string name = 1; //食物名称
+  repeated string ingredient = 2; //组成成分
+  string image_id = 3; //匹配图片地址
+  string efficacy = 4; //功效
+  string creation_method = 5; //制作方法
+}
+
+message ChinesePatentMedicine {
+  string name = 1; //名称
+  string id = 2; //编码
+  string image_id = 3; //匹配图片地址
+}
+
+message Teabag {
+  string name = 1; //名称
+  string applicable_symptome = 2; //适用症状
+  string efficacy = 3; //功效
+  string creation_method = 4; //制作方法
+  string image_id = 5; //匹配图片地址
+}
+
+message AcupointMassage {
+  string name = 1; //名称
+  string applicable_symptome = 2; //适用症状
+  string image_id = 3; //匹配图片地址
+  string efficacy = 4; //功效
+  string position = 5; //位置
+  string massage_method = 6; //按摩方法
+  string time = 7; //按摩最佳时间
+}
+
+message Diet {
+  string dietary_advice = 1; //饮食建议
+  repeated ProperFood proper_food = 2; //宜食
+  repeated Avoid avoid = 3; //忌口
+}
+
+message ProperFood {
+  string category = 1;
+  repeated Food food = 2;
+}
+
+message Avoid {
+  string category = 1;
+  repeated Food food = 2;
+}
+
+message Food {
+  string name = 1;
+  string image_id = 2;
+}
+
 message SimilarMedicalRecommend {
-  repeated int32 coding = 1;
-  string medical_records = 2;
-  repeated Symptom symptom = 3;
-  repeated WesternDiseaseName western_disease_name = 4;
-  repeated ChineseDiseaseName chinese_disease_name = 5;
-  repeated string treatment = 6;
-  repeated string provenance = 7;
-  repeated string doctor_advice = 8;
-  repeated PrescriptionInfo prescription_info = 9;
-  repeated DisplayPrescriptionInfo display_prescription_info = 10;
-  repeated string report = 11;
-  repeated string chinese_patent_medicine = 12;
-  repeated string external_treatment = 13;
-  repeated string diet_therapy = 14;
-  float score = 15;
-  repeated string main_suit = 16;
-  repeated string disease_symptom = 17;
-  repeated string coated_tongue = 18;
-  repeated string tongue_quality = 19;
-  repeated string pulse_pattern = 20;
-  repeated string main_suit_text = 21;
-  repeated string present_illness_history_text = 22;
+  repeated int32 coding = 1; //医案编码
+  string medical_records = 2; //医案原文
+  repeated Symptom symptom = 3; //证型
+  repeated WesternDiseaseName western_disease_name = 4; //西医病名
+  repeated ChineseDiseaseName chinese_disease_name = 5; //中医病名
+  repeated string treatment = 6; //治法治则
+  repeated string provenance = 7; //医案出处
+  repeated string doctor_advice = 8; //医嘱
+  repeated PrescriptionInfo prescription_info = 9; //引用处方信息
+  repeated DisplayPrescriptionInfo display_prescription_info = 10; //展示处方信息
+  repeated string report = 11; //报告
+  repeated string chinese_patent_medicine = 12; //中成药
+  repeated string external_treatment = 13; //外治方案
+  repeated string diet_therapy = 14; //食疗方案
+  double score = 15; //分数
+  repeated string main_suit = 16; //主诉
+  repeated string disease_symptom = 17; //症状
+  repeated string coated_tongue = 18; //舌苔
+  repeated string tongue_quality = 19; //舌质
+  repeated string pulse_pattern = 20; //脉象
+  repeated string main_suit_text = 21; //主诉详情
+  repeated string present_illness_history_text = 22; //现病史详情
 }
 
 message AiRecommend {
-  repeated Symptom symptom = 1;
-  repeated ChineseDiseaseName chinese_disease_name = 2;
-  repeated WesternDiseaseName western_disease_name = 3;
-  repeated string treatment = 4;
-  repeated string provenance = 5;
-  repeated PrescriptionInfo prescription_info = 6;
-  repeated DisplayPrescriptionInfo display_prescription_info = 7;
-  repeated int32 coding = 8;
+  repeated Symptom symptom = 1; //证型
+  repeated ChineseDiseaseName chinese_disease_name = 2; //中医病名
+  repeated WesternDiseaseName western_disease_name = 3; //西医病名
+  repeated string treatment = 4; //治法治则
+  repeated string provenance = 5; //医案出处(岐伯问诊使用)
+  repeated PrescriptionInfo prescription_info = 6; //引用处方信息（实际使用）
+  repeated DisplayPrescriptionInfo display_prescription_info = 7; //展示处方信息
+  repeated int32 coding = 8; //医案编码
+  string psychological_advice = 9; //心理建议
+  string exercise_suggestion = 10; //运动建议
+  repeated RecommendedRecipe recommended_recipe = 11; //推荐食谱
+  repeated ChinesePatentMedicine chinese_patent_medicine = 12; //中成药
+  repeated Teabag teabag = 13; //茶饮
+  repeated AcupointMassage point_massage = 14; //穴位按摩
+  repeated Diet diet = 15; //饮食
 }
 
 message OtherName {
@@ -207,16 +259,16 @@ message OtherName {
 }
 
 message TeachingMaterial {
-  repeated int32 coding = 1;
-  string symptom_presentation = 2;
-  repeated Symptom symptom = 3;
-  repeated string western_disease_name = 4;
-  repeated ChineseDiseaseName chinese_disease_name = 5;
-  repeated OtherName other_name = 6;
-  repeated string treatment = 7;
-  repeated string provenance = 8;
-  repeated PrescriptionInfo prescription_info = 9;
-  repeated DisplayPrescriptionInfo display_prescription_info = 10;
+  repeated int32 coding = 1; //医案编码
+  string symptom_presentation = 2; //证候表现
+  repeated Symptom symptom = 3; //证型
+  repeated string western_disease_name = 4; //西医病名
+  repeated ChineseDiseaseName chinese_disease_name = 5; //中医病名
+  repeated OtherName other_name = 6; //別名
+  repeated string treatment = 7; //治法治则
+  repeated string provenance = 8; //医案出处
+  repeated PrescriptionInfo prescription_info = 9; //引用处方信息
+  repeated DisplayPrescriptionInfo display_prescription_info = 10; //展示处方信息
   repeated string add_sub = 11;
 }
 
@@ -227,8 +279,10 @@ message GenerateMedicalRecordResp {
 message Record {
   string main_suit = 1; //主诉
   string disease_history = 2; //现病史
-  string tongue = 3; //舌诊
-  string pulse = 4; //脉诊
-  string physical_examination = 5; //体格检查
-  string auxiliary_inspection = 6; //辅助检查
+  string previous_history = 3; //既往史
+  string tongue = 4; //舌诊
+  string pulse = 5; //脉诊
+  string four_diagnostic = 6; //中医四诊
+  string physical_examination = 7; //体格检查
+  string auxiliary_inspection = 8; //辅助检查
 }
