@@ -171,5 +171,4 @@ message VerifyPhoneCodeRequest{
 
 message VerifyPhoneCodeResponse{
   bool is_verify = 1;//验证码校验是否通过
-  string err_msg = 2; //错误信息
 }
