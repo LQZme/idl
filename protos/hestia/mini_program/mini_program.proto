@@ -75,6 +75,23 @@ service MiniProgramService {
     }
 
 
+  //获取报告手机号验证码
+  rpc GetReportPhoneCode(GetReportPhoneCodeRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/v1/patient/relationship/phone_code"
+    };
+  }
+
+
+  //校验报告手机号验证码
+  rpc VerifyPhoneCode(VerifyPhoneCodeRequest) returns(VerifyPhoneCodeResponse) {
+    option (google.api.http) = {
+      get: "/v1/patient/relationship/verify_code"
+    };
+  }
+
+
+
 }
 
 message LoginParams {
@@ -142,3 +159,17 @@ message DateRestTicket {
   int64 is_rest = 2; //是否有余票 1;有号 2：无号 3：约满
 }
 
+
+message GetReportPhoneCodeRequest{
+  string phone = 1;//手机号
+}
+
+message VerifyPhoneCodeRequest{
+  string phone = 1; //手机号
+  string code = 2; //验证码
+}
+
+message VerifyPhoneCodeResponse{
+  bool is_verify = 1;//验证码校验是否通过
+  string err_msg = 2; //错误信息
+}
