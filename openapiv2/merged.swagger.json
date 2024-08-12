@@ -49016,10 +49016,6 @@
 		},
 		"mini_programVerifyPhoneCodeResponse": {
 			"properties": {
-				"err_msg": {
-					"title": "错误信息",
-					"type": "string"
-				},
 				"is_verify": {
 					"title": "验证码校验是否通过",
 					"type": "boolean"

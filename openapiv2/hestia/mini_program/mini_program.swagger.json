@@ -2068,10 +2068,6 @@
         "is_verify": {
           "type": "boolean",
           "title": "验证码校验是否通过"
-        },
-        "err_msg": {
-          "type": "string",
-          "title": "错误信息"
         }
       }
     },

@@ -1475,8 +1475,6 @@ func (m *VerifyPhoneCodeResponse) validate(all bool) error {
 
 	// no validation rules for IsVerify
 
-	// no validation rules for ErrMsg
-
 	if len(errors) > 0 {
 		return VerifyPhoneCodeResponseMultiError(errors)
 	}

@@ -11723,26 +11723,6 @@ public final class MiniProgram {
      * @return The isVerify.
      */
     boolean getIsVerify();
-
-    /**
-     * <pre>
-     *错误信息
-     * </pre>
-     *
-     * <code>string err_msg = 2;</code>
-     * @return The errMsg.
-     */
-    java.lang.String getErrMsg();
-    /**
-     * <pre>
-     *错误信息
-     * </pre>
-     *
-     * <code>string err_msg = 2;</code>
-     * @return The bytes for errMsg.
-     */
-    com.google.protobuf.ByteString
-        getErrMsgBytes();
   }
   /**
    * Protobuf type {@code hestia.mini_program.VerifyPhoneCodeResponse}
@@ -11757,7 +11737,6 @@ public final class MiniProgram {
       super(builder);
     }
     private VerifyPhoneCodeResponse() {
-      errMsg_ = "";
     }
 
     @java.lang.Override
@@ -11795,53 +11774,6 @@ public final class MiniProgram {
       return isVerify_;
     }
 
-    public static final int ERR_MSG_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object errMsg_ = "";
-    /**
-     * <pre>
-     *错误信息
-     * </pre>
-     *
-     * <code>string err_msg = 2;</code>
-     * @return The errMsg.
-     */
-    @java.lang.Override
-    public java.lang.String getErrMsg() {
-      java.lang.Object ref = errMsg_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        errMsg_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *错误信息
-     * </pre>
-     *
-     * <code>string err_msg = 2;</code>
-     * @return The bytes for errMsg.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getErrMsgBytes() {
-      java.lang.Object ref = errMsg_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        errMsg_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -11859,9 +11791,6 @@ public final class MiniProgram {
       if (isVerify_ != false) {
         output.writeBool(1, isVerify_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(errMsg_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, errMsg_);
-      }
       getUnknownFields().writeTo(output);
     }
 
@@ -11874,9 +11803,6 @@ public final class MiniProgram {
       if (isVerify_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(1, isVerify_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(errMsg_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, errMsg_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -11895,8 +11821,6 @@ public final class MiniProgram {
 
       if (getIsVerify()
           != other.getIsVerify()) return false;
-      if (!getErrMsg()
-          .equals(other.getErrMsg())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -11911,8 +11835,6 @@ public final class MiniProgram {
       hash = (37 * hash) + IS_VERIFY_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsVerify());
-      hash = (37 * hash) + ERR_MSG_FIELD_NUMBER;
-      hash = (53 * hash) + getErrMsg().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12045,7 +11967,6 @@ public final class MiniProgram {
         super.clear();
         bitField0_ = 0;
         isVerify_ = false;
-        errMsg_ = "";
         return this;
       }
 
@@ -12081,9 +12002,6 @@ public final class MiniProgram {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.isVerify_ = isVerify_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.errMsg_ = errMsg_;
         }
       }
 
@@ -12134,11 +12052,6 @@ public final class MiniProgram {
         if (other.getIsVerify() != false) {
           setIsVerify(other.getIsVerify());
         }
-        if (!other.getErrMsg().isEmpty()) {
-          errMsg_ = other.errMsg_;
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -12170,11 +12083,6 @@ public final class MiniProgram {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 18: {
-                errMsg_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -12232,98 +12140,6 @@ public final class MiniProgram {
       public Builder clearIsVerify() {
         bitField0_ = (bitField0_ & ~0x00000001);
         isVerify_ = false;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object errMsg_ = "";
-      /**
-       * <pre>
-       *错误信息
-       * </pre>
-       *
-       * <code>string err_msg = 2;</code>
-       * @return The errMsg.
-       */
-      public java.lang.String getErrMsg() {
-        java.lang.Object ref = errMsg_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          errMsg_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *错误信息
-       * </pre>
-       *
-       * <code>string err_msg = 2;</code>
-       * @return The bytes for errMsg.
-       */
-      public com.google.protobuf.ByteString
-          getErrMsgBytes() {
-        java.lang.Object ref = errMsg_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          errMsg_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *错误信息
-       * </pre>
-       *
-       * <code>string err_msg = 2;</code>
-       * @param value The errMsg to set.
-       * @return This builder for chaining.
-       */
-      public Builder setErrMsg(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        errMsg_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *错误信息
-       * </pre>
-       *
-       * <code>string err_msg = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearErrMsg() {
-        errMsg_ = getDefaultInstance().getErrMsg();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *错误信息
-       * </pre>
-       *
-       * <code>string err_msg = 2;</code>
-       * @param value The bytes for errMsg to set.
-       * @return This builder for chaining.
-       */
-      public Builder setErrMsgBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        errMsg_ = value;
-        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -12501,40 +12317,39 @@ public final class MiniProgram {
       "te\030\001 \001(\t\022\017\n\007is_rest\030\002 \001(\003\"*\n\031GetReportPh" +
       "oneCodeRequest\022\r\n\005phone\030\001 \001(\t\"5\n\026VerifyP" +
       "honeCodeRequest\022\r\n\005phone\030\001 \001(\t\022\014\n\004code\030\002" +
-      " \001(\t\"=\n\027VerifyPhoneCodeResponse\022\021\n\tis_ve" +
-      "rify\030\001 \001(\010\022\017\n\007err_msg\030\002 \001(\t2\253\t\n\022MiniProg" +
-      "ramService\022c\n\005Login\022 .hestia.mini_progra" +
-      "m.LoginParams\032\".hestia.mini_program.Logi" +
-      "nResponse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022Q\n\010Login" +
-      "Out\022\026.google.protobuf.Empty\032\026.google.pro" +
-      "tobuf.Empty\"\025\202\323\344\223\002\017\022\r/v1/login_out\022W\n\010Us" +
-      "erInfo\022#.hestia.mini_program.UserInfoPar" +
-      "ams\032\021.apollo.user.User\"\023\202\323\344\223\002\r\"\010/v1/user" +
-      ":\001*\022q\n\016QueryCheckList\022\".device.ClinicChe" +
-      "ckQueryDtoRequest\032#.device.CheckInfoList" +
-      "VoPageResponse\"\026\202\323\344\223\002\020\022\016/v1/check_list\022`" +
-      "\n\rGetReportInfo\022\034.data.medical.GetListRe" +
-      "quest\032\035.data.medical.GetListResponse\"\022\202\323" +
-      "\344\223\002\014\022\n/v1/report\022m\n\tGetTicket\022$.hestia.m" +
-      "ini_program.GetTicketParams\032&.hestia.min" +
-      "i_program.GetTicketResponse\"\022\202\323\344\223\002\014\022\n/v1" +
-      "/ticket\022\216\001\n\022GetDateRangeTicket\022-.hestia." +
-      "mini_program.GetDateRangeTicketParams\032/." +
-      "hestia.mini_program.GetDateRangeTicketRe" +
-      "sponse\"\030\202\323\344\223\002\022\022\020/v1/range/ticket\022\205\001\n\014Get" +
-      "Mechanism\022-.apollo.mechanism_info.GetMec" +
-      "hanismInfoParams\032/.apollo.mechanism_info" +
-      ".GetMechanismInfoResponse\"\025\202\323\344\223\002\017\022\r/v1/m" +
-      "echanism\022\211\001\n\022GetReportPhoneCode\022..hestia" +
-      ".mini_program.GetReportPhoneCodeRequest\032" +
-      "\026.google.protobuf.Empty\"+\202\323\344\223\002%\022#/v1/pat" +
-      "ient/relationship/phone_code\022\232\001\n\017VerifyP" +
-      "honeCode\022+.hestia.mini_program.VerifyPho" +
-      "neCodeRequest\032,.hestia.mini_program.Veri" +
-      "fyPhoneCodeResponse\",\202\323\344\223\002&\022$/v1/patient" +
-      "/relationship/verify_codeB7Z5gitlab.yzyg" +
-      "s.com/physician/idl/go/hestia/mini_progr" +
-      "amb\006proto3"
+      " \001(\t\",\n\027VerifyPhoneCodeResponse\022\021\n\tis_ve" +
+      "rify\030\001 \001(\0102\253\t\n\022MiniProgramService\022c\n\005Log" +
+      "in\022 .hestia.mini_program.LoginParams\032\".h" +
+      "estia.mini_program.LoginResponse\"\024\202\323\344\223\002\016" +
+      "\"\t/v1/login:\001*\022Q\n\010LoginOut\022\026.google.prot" +
+      "obuf.Empty\032\026.google.protobuf.Empty\"\025\202\323\344\223" +
+      "\002\017\022\r/v1/login_out\022W\n\010UserInfo\022#.hestia.m" +
+      "ini_program.UserInfoParams\032\021.apollo.user" +
+      ".User\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCheck" +
+      "List\022\".device.ClinicCheckQueryDtoRequest" +
+      "\032#.device.CheckInfoListVoPageResponse\"\026\202" +
+      "\323\344\223\002\020\022\016/v1/check_list\022`\n\rGetReportInfo\022\034" +
+      ".data.medical.GetListRequest\032\035.data.medi" +
+      "cal.GetListResponse\"\022\202\323\344\223\002\014\022\n/v1/report\022" +
+      "m\n\tGetTicket\022$.hestia.mini_program.GetTi" +
+      "cketParams\032&.hestia.mini_program.GetTick" +
+      "etResponse\"\022\202\323\344\223\002\014\022\n/v1/ticket\022\216\001\n\022GetDa" +
+      "teRangeTicket\022-.hestia.mini_program.GetD" +
+      "ateRangeTicketParams\032/.hestia.mini_progr" +
+      "am.GetDateRangeTicketResponse\"\030\202\323\344\223\002\022\022\020/" +
+      "v1/range/ticket\022\205\001\n\014GetMechanism\022-.apoll" +
+      "o.mechanism_info.GetMechanismInfoParams\032" +
+      "/.apollo.mechanism_info.GetMechanismInfo" +
+      "Response\"\025\202\323\344\223\002\017\022\r/v1/mechanism\022\211\001\n\022GetR" +
+      "eportPhoneCode\022..hestia.mini_program.Get" +
+      "ReportPhoneCodeRequest\032\026.google.protobuf" +
+      ".Empty\"+\202\323\344\223\002%\022#/v1/patient/relationship" +
+      "/phone_code\022\232\001\n\017VerifyPhoneCode\022+.hestia" +
+      ".mini_program.VerifyPhoneCodeRequest\032,.h" +
+      "estia.mini_program.VerifyPhoneCodeRespon" +
+      "se\",\202\323\344\223\002&\022$/v1/patient/relationship/ver" +
+      "ify_codeB7Z5gitlab.yzygs.com/physician/i" +
+      "dl/go/hestia/mini_programb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12625,7 +12440,7 @@ public final class MiniProgram {
     internal_static_hestia_mini_program_VerifyPhoneCodeResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_VerifyPhoneCodeResponse_descriptor,
-        new java.lang.String[] { "IsVerify", "ErrMsg", });
+        new java.lang.String[] { "IsVerify", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
