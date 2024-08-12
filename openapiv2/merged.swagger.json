@@ -27429,6 +27429,10 @@
 					"title": "住院ID是否存在",
 					"type": "boolean"
 				},
+				"main_info": {
+					"title": "主要信息是否冲突",
+					"type": "boolean"
+				},
 				"outpatient_id": {
 					"title": "门诊号是否存在",
 					"type": "boolean"
