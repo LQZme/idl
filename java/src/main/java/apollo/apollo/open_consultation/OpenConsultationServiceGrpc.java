@@ -50,37 +50,6 @@ public final class OpenConsultationServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.open_consultation.OpenConsultationOuterClass.ProcessReq,
-      apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp> getDiagnosisMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "Diagnosis",
-      requestType = apollo.open_consultation.OpenConsultationOuterClass.ProcessReq.class,
-      responseType = apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.open_consultation.OpenConsultationOuterClass.ProcessReq,
-      apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp> getDiagnosisMethod() {
-    io.grpc.MethodDescriptor<apollo.open_consultation.OpenConsultationOuterClass.ProcessReq, apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp> getDiagnosisMethod;
-    if ((getDiagnosisMethod = OpenConsultationServiceGrpc.getDiagnosisMethod) == null) {
-      synchronized (OpenConsultationServiceGrpc.class) {
-        if ((getDiagnosisMethod = OpenConsultationServiceGrpc.getDiagnosisMethod) == null) {
-          OpenConsultationServiceGrpc.getDiagnosisMethod = getDiagnosisMethod =
-              io.grpc.MethodDescriptor.<apollo.open_consultation.OpenConsultationOuterClass.ProcessReq, apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Diagnosis"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.open_consultation.OpenConsultationOuterClass.ProcessReq.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp.getDefaultInstance()))
-              .setSchemaDescriptor(new OpenConsultationServiceMethodDescriptorSupplier("Diagnosis"))
-              .build();
-        }
-      }
-    }
-    return getDiagnosisMethod;
-  }
-
-  private static volatile io.grpc.MethodDescriptor<apollo.open_consultation.OpenConsultationOuterClass.ProcessReq,
       apollo.open_consultation.OpenConsultationOuterClass.GenerateMedicalRecordResp> getGenerateMedicalRecordMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
@@ -109,6 +78,37 @@ public final class OpenConsultationServiceGrpc {
       }
     }
     return getGenerateMedicalRecordMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.open_consultation.OpenConsultationOuterClass.ProcessReq,
+      apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp> getDiagnosisMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Diagnosis",
+      requestType = apollo.open_consultation.OpenConsultationOuterClass.ProcessReq.class,
+      responseType = apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.open_consultation.OpenConsultationOuterClass.ProcessReq,
+      apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp> getDiagnosisMethod() {
+    io.grpc.MethodDescriptor<apollo.open_consultation.OpenConsultationOuterClass.ProcessReq, apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp> getDiagnosisMethod;
+    if ((getDiagnosisMethod = OpenConsultationServiceGrpc.getDiagnosisMethod) == null) {
+      synchronized (OpenConsultationServiceGrpc.class) {
+        if ((getDiagnosisMethod = OpenConsultationServiceGrpc.getDiagnosisMethod) == null) {
+          OpenConsultationServiceGrpc.getDiagnosisMethod = getDiagnosisMethod =
+              io.grpc.MethodDescriptor.<apollo.open_consultation.OpenConsultationOuterClass.ProcessReq, apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Diagnosis"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.open_consultation.OpenConsultationOuterClass.ProcessReq.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenConsultationServiceMethodDescriptorSupplier("Diagnosis"))
+              .build();
+        }
+      }
+    }
+    return getDiagnosisMethod;
   }
 
   /**
@@ -174,22 +174,22 @@ public final class OpenConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 诊断
-     * </pre>
-     */
-    public void diagnosis(apollo.open_consultation.OpenConsultationOuterClass.ProcessReq request,
-        io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDiagnosisMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
      * 生成电子病历
      * </pre>
      */
     public void generateMedicalRecord(apollo.open_consultation.OpenConsultationOuterClass.ProcessReq request,
         io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.GenerateMedicalRecordResp> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGenerateMedicalRecordMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 诊断
+     * </pre>
+     */
+    public void diagnosis(apollo.open_consultation.OpenConsultationOuterClass.ProcessReq request,
+        io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDiagnosisMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -202,19 +202,19 @@ public final class OpenConsultationServiceGrpc {
                 apollo.open_consultation.OpenConsultationOuterClass.ProcessResp>(
                   this, METHODID_PROCESS)))
           .addMethod(
-            getDiagnosisMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                apollo.open_consultation.OpenConsultationOuterClass.ProcessReq,
-                apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp>(
-                  this, METHODID_DIAGNOSIS)))
-          .addMethod(
             getGenerateMedicalRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.open_consultation.OpenConsultationOuterClass.ProcessReq,
                 apollo.open_consultation.OpenConsultationOuterClass.GenerateMedicalRecordResp>(
                   this, METHODID_GENERATE_MEDICAL_RECORD)))
+          .addMethod(
+            getDiagnosisMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.open_consultation.OpenConsultationOuterClass.ProcessReq,
+                apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp>(
+                  this, METHODID_DIAGNOSIS)))
           .build();
     }
   }
@@ -249,17 +249,6 @@ public final class OpenConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 诊断
-     * </pre>
-     */
-    public void diagnosis(apollo.open_consultation.OpenConsultationOuterClass.ProcessReq request,
-        io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getDiagnosisMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
      * 生成电子病历
      * </pre>
      */
@@ -267,6 +256,17 @@ public final class OpenConsultationServiceGrpc {
         io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.GenerateMedicalRecordResp> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGenerateMedicalRecordMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 诊断
+     * </pre>
+     */
+    public void diagnosis(apollo.open_consultation.OpenConsultationOuterClass.ProcessReq request,
+        io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getDiagnosisMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -299,22 +299,22 @@ public final class OpenConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 诊断
-     * </pre>
-     */
-    public apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp diagnosis(apollo.open_consultation.OpenConsultationOuterClass.ProcessReq request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getDiagnosisMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
      * 生成电子病历
      * </pre>
      */
     public apollo.open_consultation.OpenConsultationOuterClass.GenerateMedicalRecordResp generateMedicalRecord(apollo.open_consultation.OpenConsultationOuterClass.ProcessReq request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGenerateMedicalRecordMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 诊断
+     * </pre>
+     */
+    public apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp diagnosis(apollo.open_consultation.OpenConsultationOuterClass.ProcessReq request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getDiagnosisMethod(), getCallOptions(), request);
     }
   }
 
@@ -348,17 +348,6 @@ public final class OpenConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 诊断
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp> diagnosis(
-        apollo.open_consultation.OpenConsultationOuterClass.ProcessReq request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getDiagnosisMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
      * 生成电子病历
      * </pre>
      */
@@ -367,11 +356,22 @@ public final class OpenConsultationServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGenerateMedicalRecordMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 诊断
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp> diagnosis(
+        apollo.open_consultation.OpenConsultationOuterClass.ProcessReq request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getDiagnosisMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_PROCESS = 0;
-  private static final int METHODID_DIAGNOSIS = 1;
-  private static final int METHODID_GENERATE_MEDICAL_RECORD = 2;
+  private static final int METHODID_GENERATE_MEDICAL_RECORD = 1;
+  private static final int METHODID_DIAGNOSIS = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -394,13 +394,13 @@ public final class OpenConsultationServiceGrpc {
           serviceImpl.process((apollo.open_consultation.OpenConsultationOuterClass.ProcessReq) request,
               (io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.ProcessResp>) responseObserver);
           break;
-        case METHODID_DIAGNOSIS:
-          serviceImpl.diagnosis((apollo.open_consultation.OpenConsultationOuterClass.ProcessReq) request,
-              (io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp>) responseObserver);
-          break;
         case METHODID_GENERATE_MEDICAL_RECORD:
           serviceImpl.generateMedicalRecord((apollo.open_consultation.OpenConsultationOuterClass.ProcessReq) request,
               (io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.GenerateMedicalRecordResp>) responseObserver);
+          break;
+        case METHODID_DIAGNOSIS:
+          serviceImpl.diagnosis((apollo.open_consultation.OpenConsultationOuterClass.ProcessReq) request,
+              (io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResp>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -464,8 +464,8 @@ public final class OpenConsultationServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new OpenConsultationServiceFileDescriptorSupplier())
               .addMethod(getProcessMethod())
-              .addMethod(getDiagnosisMethod())
               .addMethod(getGenerateMedicalRecordMethod())
+              .addMethod(getDiagnosisMethod())
               .build();
         }
       }

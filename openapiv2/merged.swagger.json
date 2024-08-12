@@ -23960,6 +23960,24 @@
 			},
 			"type": "object"
 		},
+		"apolloopen_consultationData": {
+			"properties": {
+				"id": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"units": {
+					"type": "string"
+				},
+				"value": {
+					"format": "float",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
 		"apolloprescriptionDrugInfo": {
 			"properties": {
 				"center_drug_id": {
@@ -45838,9 +45856,8 @@
 		"open_consultationCheckData": {
 			"properties": {
 				"blood_pressure": {
-					"format": "double",
-					"title": "血压",
-					"type": "number"
+					"$ref": "#/definitions/assisted_consultationBloodPressure",
+					"title": "血压"
 				},
 				"face_diagnose": {
 					"items": {
@@ -45903,24 +45920,6 @@
 			},
 			"type": "object"
 		},
-		"open_consultationData": {
-			"properties": {
-				"id": {
-					"type": "string"
-				},
-				"name": {
-					"type": "string"
-				},
-				"units": {
-					"type": "string"
-				},
-				"value": {
-					"format": "float",
-					"type": "number"
-				}
-			},
-			"type": "object"
-		},
 		"open_consultationDiagnosisMessage": {
 			"properties": {
 				"ai_recommend": {
@@ -45955,11 +45954,42 @@
 		},
 		"open_consultationDiagnosisResp": {
 			"properties": {
-				"resp_one": {
-					"$ref": "#/definitions/open_consultationRespOne"
+				"ai_medical_record": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
 				},
-				"resp_two": {
-					"$ref": "#/definitions/open_consultationProcessResp"
+				"base_information": {
+					"items": {
+						"$ref": "#/definitions/open_consultationBaseInformation",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"business": {
+					"type": "string"
+				},
+				"check_data": {
+					"items": {
+						"$ref": "#/definitions/open_consultationCheckData",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"medical_history": {
+					"items": {
+						"$ref": "#/definitions/open_consultationMedicalHistory",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"message": {
+					"items": {
+						"$ref": "#/definitions/open_consultationDiagnosisMessage",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -45983,9 +46013,6 @@
 						"type": "object"
 					},
 					"type": "array"
-				},
-				"resp_two": {
-					"$ref": "#/definitions/open_consultationProcessResp"
 				}
 			},
 			"type": "object"
@@ -46067,7 +46094,7 @@
 					"type": "string"
 				},
 				"type": {
-					"title": "new: 起始触发标志  process:问诊过程标记， end:问诊结束标记",
+					"title": "process:问诊过程标记， end:问诊结束标记",
 					"type": "string"
 				},
 				"userid": {
@@ -46092,7 +46119,7 @@
 			"properties": {
 				"data": {
 					"items": {
-						"$ref": "#/definitions/open_consultationData",
+						"$ref": "#/definitions/apolloopen_consultationData",
 						"type": "object"
 					},
 					"type": "array"
@@ -46142,6 +46169,14 @@
 					"title": "病人之前的病历信息",
 					"type": "array"
 				},
+				"dept_id": {
+					"title": "科室id",
+					"type": "string"
+				},
+				"dept_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
 				"medical_history": {
 					"items": {
 						"$ref": "#/definitions/open_consultationMedicalHistory",
@@ -46155,6 +46190,14 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"outpatient_no": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -46242,48 +46285,6 @@
 				"tongue": {
 					"title": "舌诊",
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"open_consultationRespOne": {
-			"properties": {
-				"ai_medical_record": {
-					"items": {
-						"type": "string"
-					},
-					"type": "array"
-				},
-				"base_information": {
-					"items": {
-						"$ref": "#/definitions/open_consultationBaseInformation",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"business": {
-					"type": "string"
-				},
-				"check_data": {
-					"items": {
-						"$ref": "#/definitions/open_consultationCheckData",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"medical_history": {
-					"items": {
-						"$ref": "#/definitions/open_consultationMedicalHistory",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"message": {
-					"items": {
-						"$ref": "#/definitions/open_consultationDiagnosisMessage",
-						"type": "object"
-					},
-					"type": "array"
 				}
 			},
 			"type": "object"

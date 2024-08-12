@@ -117,6 +117,39 @@
     }
   },
   "definitions": {
+    "apolloopen_consultationData": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "value": {
+          "type": "number",
+          "format": "float"
+        },
+        "units": {
+          "type": "string"
+        }
+      }
+    },
+    "assisted_consultationBloodPressure": {
+      "type": "object",
+      "properties": {
+        "systolic": {
+          "type": "string",
+          "format": "int64",
+          "title": "收缩压"
+        },
+        "diastole": {
+          "type": "string",
+          "format": "int64",
+          "title": "舒张压"
+        }
+      }
+    },
     "open_consultationAiMedicalRecord": {
       "type": "object",
       "properties": {
@@ -257,8 +290,7 @@
           "title": "心率"
         },
         "blood_pressure": {
-          "type": "number",
-          "format": "double",
+          "$ref": "#/definitions/assisted_consultationBloodPressure",
           "title": "血压"
         },
         "infrared": {
@@ -302,24 +334,6 @@
         }
       }
     },
-    "open_consultationData": {
-      "type": "object",
-      "properties": {
-        "name": {
-          "type": "string"
-        },
-        "id": {
-          "type": "string"
-        },
-        "value": {
-          "type": "number",
-          "format": "float"
-        },
-        "units": {
-          "type": "string"
-        }
-      }
-    },
     "open_consultationDiagnosisMessage": {
       "type": "object",
       "properties": {
@@ -355,11 +369,42 @@
     "open_consultationDiagnosisResp": {
       "type": "object",
       "properties": {
-        "resp_one": {
-          "$ref": "#/definitions/open_consultationRespOne"
+        "base_information": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationBaseInformation"
+          }
         },
-        "resp_two": {
-          "$ref": "#/definitions/open_consultationProcessResp"
+        "business": {
+          "type": "string"
+        },
+        "medical_history": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationMedicalHistory"
+          }
+        },
+        "check_data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationCheckData"
+          }
+        },
+        "ai_medical_record": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "message": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationDiagnosisMessage"
+          }
         }
       }
     },
@@ -383,9 +428,6 @@
             "type": "object",
             "$ref": "#/definitions/open_consultationRecord"
           }
-        },
-        "resp_two": {
-          "$ref": "#/definitions/open_consultationProcessResp"
         }
       }
     },
@@ -444,7 +486,7 @@
       "properties": {
         "type": {
           "type": "string",
-          "title": "new: 起始触发标志  process:问诊过程标记， end:问诊结束标记"
+          "title": "process:问诊过程标记， end:问诊结束标记"
         },
         "question": {
           "type": "array",
@@ -500,7 +542,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/open_consultationData"
+            "$ref": "#/definitions/apolloopen_consultationData"
           }
         },
         "usage": {
@@ -555,6 +597,22 @@
             "type": "object",
             "$ref": "#/definitions/open_consultationMessage"
           }
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "门诊流水号"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "dept_id": {
+          "type": "string",
+          "title": "科室id"
+        },
+        "dept_name": {
+          "type": "string",
+          "title": "科室名称"
         }
       }
     },
@@ -642,48 +700,6 @@
         "auxiliary_inspection": {
           "type": "string",
           "title": "辅助检查"
-        }
-      }
-    },
-    "open_consultationRespOne": {
-      "type": "object",
-      "properties": {
-        "base_information": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/open_consultationBaseInformation"
-          }
-        },
-        "business": {
-          "type": "string"
-        },
-        "medical_history": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/open_consultationMedicalHistory"
-          }
-        },
-        "check_data": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/open_consultationCheckData"
-          }
-        },
-        "ai_medical_record": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "message": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/open_consultationDiagnosisMessage"
-          }
         }
       }
     },
