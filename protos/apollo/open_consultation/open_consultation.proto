@@ -42,11 +42,12 @@ message ProcessReq {
   repeated CheckData check_data = 3; //病人之前的病历信息
   repeated MedicalHistory medical_history = 4;
   repeated AiMedicalRecord ai_medical_record = 5; //存放依据当前患者的问诊信息生成的ai电子病历信息，问诊过程传入默认值空[],只有进行诊断时，将电子病历信息传入。
-  repeated Message message = 6;
-  string outpatient_no = 7; // 门诊流水号
-  string patient_id = 8; // 患者id
-  string dept_id = 9; // 科室id
-  string dept_name = 10; // 科室名称
+  repeated Message message = 6; //问诊的信息
+  string outpatient_no = 7; //门诊流水号
+  string patient_id = 8; //患者id
+  string dept_id = 9; //科室id
+  string dept_name = 10; //科室名称
+  string operator = 11; //操作人
 }
 
 message BaseInformation {
