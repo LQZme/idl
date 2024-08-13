@@ -19485,6 +19485,12 @@
 						"name": "id",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "open_id",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
