@@ -49869,7 +49869,12 @@
 						"$ref": "#/definitions/open_consultationMessage",
 						"type": "object"
 					},
+					"title": "问诊的信息",
 					"type": "array"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
 				},
 				"outpatient_no": {
 					"title": "门诊流水号",

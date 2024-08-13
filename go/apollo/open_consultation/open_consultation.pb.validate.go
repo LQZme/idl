@@ -237,6 +237,8 @@ func (m *ProcessReq) validate(all bool) error {
 
 	// no validation rules for DeptName
 
+	// no validation rules for Operator
+
 	if len(errors) > 0 {
 		return ProcessReqMultiError(errors)
 	}

@@ -723,7 +723,8 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/open_consultationMessage"
-          }
+          },
+          "title": "问诊的信息"
         },
         "outpatient_no": {
           "type": "string",
@@ -740,6 +741,10 @@
         "dept_name": {
           "type": "string",
           "title": "科室名称"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
         }
       }
     },

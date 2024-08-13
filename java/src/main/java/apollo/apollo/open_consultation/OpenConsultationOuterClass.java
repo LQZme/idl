@@ -195,24 +195,44 @@ public final class OpenConsultationOuterClass {
         int index);
 
     /**
+     * <pre>
+     *问诊的信息
+     * </pre>
+     *
      * <code>repeated .apollo.open_consultation.Message message = 6;</code>
      */
     java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Message> 
         getMessageList();
     /**
+     * <pre>
+     *问诊的信息
+     * </pre>
+     *
      * <code>repeated .apollo.open_consultation.Message message = 6;</code>
      */
     apollo.open_consultation.OpenConsultationOuterClass.Message getMessage(int index);
     /**
+     * <pre>
+     *问诊的信息
+     * </pre>
+     *
      * <code>repeated .apollo.open_consultation.Message message = 6;</code>
      */
     int getMessageCount();
     /**
+     * <pre>
+     *问诊的信息
+     * </pre>
+     *
      * <code>repeated .apollo.open_consultation.Message message = 6;</code>
      */
     java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder> 
         getMessageOrBuilderList();
     /**
+     * <pre>
+     *问诊的信息
+     * </pre>
+     *
      * <code>repeated .apollo.open_consultation.Message message = 6;</code>
      */
     apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder getMessageOrBuilder(
@@ -220,7 +240,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 门诊流水号
+     *门诊流水号
      * </pre>
      *
      * <code>string outpatient_no = 7;</code>
@@ -229,7 +249,7 @@ public final class OpenConsultationOuterClass {
     java.lang.String getOutpatientNo();
     /**
      * <pre>
-     * 门诊流水号
+     *门诊流水号
      * </pre>
      *
      * <code>string outpatient_no = 7;</code>
@@ -240,7 +260,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 患者id
+     *患者id
      * </pre>
      *
      * <code>string patient_id = 8;</code>
@@ -249,7 +269,7 @@ public final class OpenConsultationOuterClass {
     java.lang.String getPatientId();
     /**
      * <pre>
-     * 患者id
+     *患者id
      * </pre>
      *
      * <code>string patient_id = 8;</code>
@@ -260,7 +280,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 科室id
+     *科室id
      * </pre>
      *
      * <code>string dept_id = 9;</code>
@@ -269,7 +289,7 @@ public final class OpenConsultationOuterClass {
     java.lang.String getDeptId();
     /**
      * <pre>
-     * 科室id
+     *科室id
      * </pre>
      *
      * <code>string dept_id = 9;</code>
@@ -280,7 +300,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 科室名称
+     *科室名称
      * </pre>
      *
      * <code>string dept_name = 10;</code>
@@ -289,7 +309,7 @@ public final class OpenConsultationOuterClass {
     java.lang.String getDeptName();
     /**
      * <pre>
-     * 科室名称
+     *科室名称
      * </pre>
      *
      * <code>string dept_name = 10;</code>
@@ -297,6 +317,26 @@ public final class OpenConsultationOuterClass {
      */
     com.google.protobuf.ByteString
         getDeptNameBytes();
+
+    /**
+     * <pre>
+     *操作人
+     * </pre>
+     *
+     * <code>string operator = 11;</code>
+     * @return The operator.
+     */
+    java.lang.String getOperator();
+    /**
+     * <pre>
+     *操作人
+     * </pre>
+     *
+     * <code>string operator = 11;</code>
+     * @return The bytes for operator.
+     */
+    com.google.protobuf.ByteString
+        getOperatorBytes();
   }
   /**
    * Protobuf type {@code apollo.open_consultation.ProcessReq}
@@ -321,6 +361,7 @@ public final class OpenConsultationOuterClass {
       patientId_ = "";
       deptId_ = "";
       deptName_ = "";
+      operator_ = "";
     }
 
     @java.lang.Override
@@ -618,6 +659,10 @@ public final class OpenConsultationOuterClass {
     @SuppressWarnings("serial")
     private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Message> message_;
     /**
+     * <pre>
+     *问诊的信息
+     * </pre>
+     *
      * <code>repeated .apollo.open_consultation.Message message = 6;</code>
      */
     @java.lang.Override
@@ -625,6 +670,10 @@ public final class OpenConsultationOuterClass {
       return message_;
     }
     /**
+     * <pre>
+     *问诊的信息
+     * </pre>
+     *
      * <code>repeated .apollo.open_consultation.Message message = 6;</code>
      */
     @java.lang.Override
@@ -633,6 +682,10 @@ public final class OpenConsultationOuterClass {
       return message_;
     }
     /**
+     * <pre>
+     *问诊的信息
+     * </pre>
+     *
      * <code>repeated .apollo.open_consultation.Message message = 6;</code>
      */
     @java.lang.Override
@@ -640,6 +693,10 @@ public final class OpenConsultationOuterClass {
       return message_.size();
     }
     /**
+     * <pre>
+     *问诊的信息
+     * </pre>
+     *
      * <code>repeated .apollo.open_consultation.Message message = 6;</code>
      */
     @java.lang.Override
@@ -647,6 +704,10 @@ public final class OpenConsultationOuterClass {
       return message_.get(index);
     }
     /**
+     * <pre>
+     *问诊的信息
+     * </pre>
+     *
      * <code>repeated .apollo.open_consultation.Message message = 6;</code>
      */
     @java.lang.Override
@@ -660,7 +721,7 @@ public final class OpenConsultationOuterClass {
     private volatile java.lang.Object outpatientNo_ = "";
     /**
      * <pre>
-     * 门诊流水号
+     *门诊流水号
      * </pre>
      *
      * <code>string outpatient_no = 7;</code>
@@ -681,7 +742,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 门诊流水号
+     *门诊流水号
      * </pre>
      *
      * <code>string outpatient_no = 7;</code>
@@ -707,7 +768,7 @@ public final class OpenConsultationOuterClass {
     private volatile java.lang.Object patientId_ = "";
     /**
      * <pre>
-     * 患者id
+     *患者id
      * </pre>
      *
      * <code>string patient_id = 8;</code>
@@ -728,7 +789,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 患者id
+     *患者id
      * </pre>
      *
      * <code>string patient_id = 8;</code>
@@ -754,7 +815,7 @@ public final class OpenConsultationOuterClass {
     private volatile java.lang.Object deptId_ = "";
     /**
      * <pre>
-     * 科室id
+     *科室id
      * </pre>
      *
      * <code>string dept_id = 9;</code>
@@ -775,7 +836,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 科室id
+     *科室id
      * </pre>
      *
      * <code>string dept_id = 9;</code>
@@ -801,7 +862,7 @@ public final class OpenConsultationOuterClass {
     private volatile java.lang.Object deptName_ = "";
     /**
      * <pre>
-     * 科室名称
+     *科室名称
      * </pre>
      *
      * <code>string dept_name = 10;</code>
@@ -822,7 +883,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 科室名称
+     *科室名称
      * </pre>
      *
      * <code>string dept_name = 10;</code>
@@ -837,6 +898,53 @@ public final class OpenConsultationOuterClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         deptName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OPERATOR_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object operator_ = "";
+    /**
+     * <pre>
+     *操作人
+     * </pre>
+     *
+     * <code>string operator = 11;</code>
+     * @return The operator.
+     */
+    @java.lang.Override
+    public java.lang.String getOperator() {
+      java.lang.Object ref = operator_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        operator_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *操作人
+     * </pre>
+     *
+     * <code>string operator = 11;</code>
+     * @return The bytes for operator.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOperatorBytes() {
+      java.lang.Object ref = operator_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        operator_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -887,6 +995,9 @@ public final class OpenConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, deptName_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, operator_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -931,6 +1042,9 @@ public final class OpenConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, deptName_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, operator_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -966,6 +1080,8 @@ public final class OpenConsultationOuterClass {
           .equals(other.getDeptId())) return false;
       if (!getDeptName()
           .equals(other.getDeptName())) return false;
+      if (!getOperator()
+          .equals(other.getOperator())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1007,6 +1123,8 @@ public final class OpenConsultationOuterClass {
       hash = (53 * hash) + getDeptId().hashCode();
       hash = (37 * hash) + DEPT_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getDeptName().hashCode();
+      hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
+      hash = (53 * hash) + getOperator().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1178,6 +1296,7 @@ public final class OpenConsultationOuterClass {
         patientId_ = "";
         deptId_ = "";
         deptName_ = "";
+        operator_ = "";
         return this;
       }
 
@@ -1274,6 +1393,9 @@ public final class OpenConsultationOuterClass {
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.deptName_ = deptName_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.operator_ = operator_;
         }
       }
 
@@ -1476,6 +1598,11 @@ public final class OpenConsultationOuterClass {
           bitField0_ |= 0x00000200;
           onChanged();
         }
+        if (!other.getOperator().isEmpty()) {
+          operator_ = other.operator_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1592,6 +1719,11 @@ public final class OpenConsultationOuterClass {
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
+              case 90: {
+                operator_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2890,6 +3022,10 @@ public final class OpenConsultationOuterClass {
           apollo.open_consultation.OpenConsultationOuterClass.Message, apollo.open_consultation.OpenConsultationOuterClass.Message.Builder, apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder> messageBuilder_;
 
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Message> getMessageList() {
@@ -2900,6 +3036,10 @@ public final class OpenConsultationOuterClass {
         }
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public int getMessageCount() {
@@ -2910,6 +3050,10 @@ public final class OpenConsultationOuterClass {
         }
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public apollo.open_consultation.OpenConsultationOuterClass.Message getMessage(int index) {
@@ -2920,6 +3064,10 @@ public final class OpenConsultationOuterClass {
         }
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public Builder setMessage(
@@ -2937,6 +3085,10 @@ public final class OpenConsultationOuterClass {
         return this;
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public Builder setMessage(
@@ -2951,6 +3103,10 @@ public final class OpenConsultationOuterClass {
         return this;
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public Builder addMessage(apollo.open_consultation.OpenConsultationOuterClass.Message value) {
@@ -2967,6 +3123,10 @@ public final class OpenConsultationOuterClass {
         return this;
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public Builder addMessage(
@@ -2984,6 +3144,10 @@ public final class OpenConsultationOuterClass {
         return this;
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public Builder addMessage(
@@ -2998,6 +3162,10 @@ public final class OpenConsultationOuterClass {
         return this;
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public Builder addMessage(
@@ -3012,6 +3180,10 @@ public final class OpenConsultationOuterClass {
         return this;
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public Builder addAllMessage(
@@ -3027,6 +3199,10 @@ public final class OpenConsultationOuterClass {
         return this;
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public Builder clearMessage() {
@@ -3040,6 +3216,10 @@ public final class OpenConsultationOuterClass {
         return this;
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public Builder removeMessage(int index) {
@@ -3053,6 +3233,10 @@ public final class OpenConsultationOuterClass {
         return this;
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public apollo.open_consultation.OpenConsultationOuterClass.Message.Builder getMessageBuilder(
@@ -3060,6 +3244,10 @@ public final class OpenConsultationOuterClass {
         return getMessageFieldBuilder().getBuilder(index);
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder getMessageOrBuilder(
@@ -3070,6 +3258,10 @@ public final class OpenConsultationOuterClass {
         }
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder> 
@@ -3081,6 +3273,10 @@ public final class OpenConsultationOuterClass {
         }
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public apollo.open_consultation.OpenConsultationOuterClass.Message.Builder addMessageBuilder() {
@@ -3088,6 +3284,10 @@ public final class OpenConsultationOuterClass {
             apollo.open_consultation.OpenConsultationOuterClass.Message.getDefaultInstance());
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public apollo.open_consultation.OpenConsultationOuterClass.Message.Builder addMessageBuilder(
@@ -3096,6 +3296,10 @@ public final class OpenConsultationOuterClass {
             index, apollo.open_consultation.OpenConsultationOuterClass.Message.getDefaultInstance());
       }
       /**
+       * <pre>
+       *问诊的信息
+       * </pre>
+       *
        * <code>repeated .apollo.open_consultation.Message message = 6;</code>
        */
       public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Message.Builder> 
@@ -3120,7 +3324,7 @@ public final class OpenConsultationOuterClass {
       private java.lang.Object outpatientNo_ = "";
       /**
        * <pre>
-       * 门诊流水号
+       *门诊流水号
        * </pre>
        *
        * <code>string outpatient_no = 7;</code>
@@ -3140,7 +3344,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 门诊流水号
+       *门诊流水号
        * </pre>
        *
        * <code>string outpatient_no = 7;</code>
@@ -3161,7 +3365,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 门诊流水号
+       *门诊流水号
        * </pre>
        *
        * <code>string outpatient_no = 7;</code>
@@ -3178,7 +3382,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 门诊流水号
+       *门诊流水号
        * </pre>
        *
        * <code>string outpatient_no = 7;</code>
@@ -3192,7 +3396,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 门诊流水号
+       *门诊流水号
        * </pre>
        *
        * <code>string outpatient_no = 7;</code>
@@ -3212,7 +3416,7 @@ public final class OpenConsultationOuterClass {
       private java.lang.Object patientId_ = "";
       /**
        * <pre>
-       * 患者id
+       *患者id
        * </pre>
        *
        * <code>string patient_id = 8;</code>
@@ -3232,7 +3436,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 患者id
+       *患者id
        * </pre>
        *
        * <code>string patient_id = 8;</code>
@@ -3253,7 +3457,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 患者id
+       *患者id
        * </pre>
        *
        * <code>string patient_id = 8;</code>
@@ -3270,7 +3474,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 患者id
+       *患者id
        * </pre>
        *
        * <code>string patient_id = 8;</code>
@@ -3284,7 +3488,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 患者id
+       *患者id
        * </pre>
        *
        * <code>string patient_id = 8;</code>
@@ -3304,7 +3508,7 @@ public final class OpenConsultationOuterClass {
       private java.lang.Object deptId_ = "";
       /**
        * <pre>
-       * 科室id
+       *科室id
        * </pre>
        *
        * <code>string dept_id = 9;</code>
@@ -3324,7 +3528,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 科室id
+       *科室id
        * </pre>
        *
        * <code>string dept_id = 9;</code>
@@ -3345,7 +3549,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 科室id
+       *科室id
        * </pre>
        *
        * <code>string dept_id = 9;</code>
@@ -3362,7 +3566,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 科室id
+       *科室id
        * </pre>
        *
        * <code>string dept_id = 9;</code>
@@ -3376,7 +3580,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 科室id
+       *科室id
        * </pre>
        *
        * <code>string dept_id = 9;</code>
@@ -3396,7 +3600,7 @@ public final class OpenConsultationOuterClass {
       private java.lang.Object deptName_ = "";
       /**
        * <pre>
-       * 科室名称
+       *科室名称
        * </pre>
        *
        * <code>string dept_name = 10;</code>
@@ -3416,7 +3620,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 科室名称
+       *科室名称
        * </pre>
        *
        * <code>string dept_name = 10;</code>
@@ -3437,7 +3641,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 科室名称
+       *科室名称
        * </pre>
        *
        * <code>string dept_name = 10;</code>
@@ -3454,7 +3658,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 科室名称
+       *科室名称
        * </pre>
        *
        * <code>string dept_name = 10;</code>
@@ -3468,7 +3672,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 科室名称
+       *科室名称
        * </pre>
        *
        * <code>string dept_name = 10;</code>
@@ -3481,6 +3685,98 @@ public final class OpenConsultationOuterClass {
         checkByteStringIsUtf8(value);
         deptName_ = value;
         bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object operator_ = "";
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 11;</code>
+       * @return The operator.
+       */
+      public java.lang.String getOperator() {
+        java.lang.Object ref = operator_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          operator_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 11;</code>
+       * @return The bytes for operator.
+       */
+      public com.google.protobuf.ByteString
+          getOperatorBytes() {
+        java.lang.Object ref = operator_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          operator_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 11;</code>
+       * @param value The operator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperator(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        operator_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOperator() {
+        operator_ = getDefaultInstance().getOperator();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 11;</code>
+       * @param value The bytes for operator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperatorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        operator_ = value;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -53835,7 +54131,7 @@ public final class OpenConsultationOuterClass {
       "tion.proto\022\030apollo.open_consultation\032\033go" +
       "ogle/protobuf/empty.proto\032\034google/api/an" +
       "notations.proto\0328apollo/assisted_consult" +
-      "ation/assisted_consultation.proto\"\250\003\n\nPr" +
+      "ation/assisted_consultation.proto\"\272\003\n\nPr" +
       "ocessReq\022C\n\020base_information\030\001 \003(\0132).apo" +
       "llo.open_consultation.BaseInformation\022\020\n" +
       "\010business\030\002 \001(\t\0227\n\ncheck_data\030\003 \003(\0132#.ap" +
@@ -53846,145 +54142,145 @@ public final class OpenConsultationOuterClass {
       "calRecord\0222\n\007message\030\006 \003(\0132!.apollo.open" +
       "_consultation.Message\022\025\n\routpatient_no\030\007" +
       " \001(\t\022\022\n\npatient_id\030\010 \001(\t\022\017\n\007dept_id\030\t \001(" +
-      "\t\022\021\n\tdept_name\030\n \001(\t\"K\n\017BaseInformation\022" +
-      "\016\n\006height\030\001 \001(\005\022\016\n\006weight\030\002 \001(\005\022\013\n\003sex\030\003" +
-      " \001(\005\022\013\n\003age\030\004 \001(\005\"\323\001\n\tCheckData\022\016\n\006tongu" +
-      "e\030\001 \003(\t\022\r\n\005pulse\030\002 \003(\t\022\022\n\nheart_rate\030\003 \001" +
-      "(\001\022C\n\016blood_pressure\030\004 \001(\0132+.apollo.assi" +
-      "sted_consultation.BloodPressure\022\020\n\010infra" +
-      "red\030\005 \003(\t\022\021\n\tlongitude\030\006 \003(\t\022\025\n\rface_dia" +
-      "gnose\030\007 \003(\t\022\022\n\npsychology\030\010 \003(\t\"\205\002\n\016Medi" +
-      "calHistory\022\014\n\004time\030\001 \001(\003\022\021\n\tmain_suit\030\002 " +
-      "\001(\t\022\027\n\017disease_history\030\003 \001(\t\022\016\n\006tongue\030\004" +
-      " \001(\t\022\r\n\005pulse\030\005 \001(\t\022\034\n\024physical_examinat" +
-      "ion\030\006 \001(\t\022\034\n\024auxiliary_inspection\030\007 \001(\t\022" +
-      "\034\n\024chinese_disease_name\030\010 \001(\t\022\034\n\024western" +
-      "_disease_name\030\t \001(\t\022\017\n\007symptom\030\n \001(\t\022\021\n\t" +
-      "treatment\030\013 \001(\t\"\313\001\n\017AiMedicalRecord\022\021\n\tm" +
-      "ain_suit\030\001 \001(\t\022\027\n\017disease_history\030\002 \001(\t\022" +
-      "\030\n\020previous_history\030\003 \001(\t\022\016\n\006tongue\030\004 \001(" +
-      "\t\022\r\n\005pulse\030\005 \001(\t\022\027\n\017four_diagnostic\030\006 \001(" +
-      "\t\022\034\n\024physical_examination\030\007 \001(\t\022\034\n\024auxil" +
-      "iary_inspection\030\010 \001(\t\"|\n\007Message\022\014\n\004type" +
-      "\030\001 \001(\t\022\020\n\010question\030\002 \003(\t\022\014\n\004flag\030\003 \001(\t\022\021" +
-      "\n\ttimestamp\030\004 \001(\003\022\016\n\006userid\030\005 \001(\t\022\014\n\004rol" +
-      "e\030\006 \001(\t\022\022\n\nmessage_id\030\007 \001(\t\"\321\001\n\013ProcessR" +
-      "esp\022\014\n\004type\030\001 \001(\t\022\020\n\010question\030\002 \003(\t\022\016\n\006r" +
-      "ecord\030\003 \003(\t\022\014\n\004flag\030\004 \001(\t\022\021\n\ttimestamp\030\005" +
-      " \001(\005\022\016\n\006userid\030\006 \001(\t\022\022\n\nmessage_id\030\007 \001(\t" +
-      "\022\014\n\004role\030\010 \001(\t\022\034\n\024ai_diagnostic_result\030\t" +
-      " \003(\t\022!\n\031electronic_medical_record\030\n \003(\t\"" +
-      "\213\002\n\rDiagnosisResp\022T\n\031similar_medical_rec" +
-      "ommend\030\001 \003(\01321.apollo.open_consultation." +
-      "SimilarMedicalRecommend\022;\n\014ai_recommend\030" +
-      "\002 \003(\0132%.apollo.open_consultation.AiRecom" +
-      "mend\022E\n\021teaching_material\030\003 \003(\0132*.apollo" +
-      ".open_consultation.TeachingMaterial\022\017\n\007s" +
-      "ummary\030\004 \003(\t\022\017\n\007version\030\005 \001(\t\"#\n\007Symptom" +
-      "\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022WesternDis" +
-      "easeName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022Ch" +
-      "ineseDiseaseName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001" +
-      "(\t\">\n\004Data\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\r\n\005" +
-      "value\030\003 \001(\001\022\r\n\005units\030\004 \001(\t\"i\n\020Prescripti" +
-      "onInfo\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022,\n\004data" +
-      "\030\003 \003(\0132\036.apollo.open_consultation.Data\022\r" +
-      "\n\005usage\030\004 \003(\t\"5\n\027DisplayPrescriptionInfo" +
-      "\022\014\n\004name\030\001 \001(\t\022\014\n\004data\030\002 \001(\t\"r\n\021Recommen" +
-      "dedRecipe\022\014\n\004name\030\001 \001(\t\022\022\n\ningredient\030\002 " +
-      "\003(\t\022\020\n\010image_id\030\003 \001(\t\022\020\n\010efficacy\030\004 \001(\t\022" +
-      "\027\n\017creation_method\030\005 \001(\t\"C\n\025ChinesePaten" +
-      "tMedicine\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\020\n\010i" +
-      "mage_id\030\003 \001(\t\"p\n\006Teabag\022\014\n\004name\030\001 \001(\t\022\033\n" +
-      "\023applicable_symptome\030\002 \001(\t\022\020\n\010efficacy\030\003" +
-      " \001(\t\022\027\n\017creation_method\030\004 \001(\t\022\020\n\010image_i" +
-      "d\030\005 \001(\t\"\230\001\n\017AcupointMassage\022\014\n\004name\030\001 \001(" +
-      "\t\022\033\n\023applicable_symptome\030\002 \001(\t\022\020\n\010image_" +
-      "id\030\003 \001(\t\022\020\n\010efficacy\030\004 \001(\t\022\020\n\010position\030\005" +
-      " \001(\t\022\026\n\016massage_method\030\006 \001(\t\022\014\n\004time\030\007 \001" +
-      "(\t\"\211\001\n\004Diet\022\026\n\016dietary_advice\030\001 \001(\t\0229\n\013p" +
-      "roper_food\030\002 \003(\0132$.apollo.open_consultat" +
-      "ion.ProperFood\022.\n\005avoid\030\003 \003(\0132\037.apollo.o" +
-      "pen_consultation.Avoid\"L\n\nProperFood\022\020\n\010" +
-      "category\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036.apollo.op" +
-      "en_consultation.Food\"G\n\005Avoid\022\020\n\010categor" +
-      "y\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036.apollo.open_cons" +
-      "ultation.Food\"&\n\004Food\022\014\n\004name\030\001 \001(\t\022\020\n\010i" +
-      "mage_id\030\002 \001(\t\"\213\006\n\027SimilarMedicalRecommen" +
-      "d\022\016\n\006coding\030\001 \003(\005\022\027\n\017medical_records\030\002 \001" +
-      "(\t\0222\n\007symptom\030\003 \003(\0132!.apollo.open_consul" +
-      "tation.Symptom\022J\n\024western_disease_name\030\004" +
-      " \003(\0132,.apollo.open_consultation.WesternD" +
-      "iseaseName\022J\n\024chinese_disease_name\030\005 \003(\013" +
-      "2,.apollo.open_consultation.ChineseDisea" +
-      "seName\022\021\n\ttreatment\030\006 \003(\t\022\022\n\nprovenance\030" +
-      "\007 \003(\t\022\025\n\rdoctor_advice\030\010 \003(\t\022E\n\021prescrip" +
-      "tion_info\030\t \003(\0132*.apollo.open_consultati" +
-      "on.PrescriptionInfo\022T\n\031display_prescript" +
-      "ion_info\030\n \003(\01321.apollo.open_consultatio" +
-      "n.DisplayPrescriptionInfo\022\016\n\006report\030\013 \003(" +
-      "\t\022\037\n\027chinese_patent_medicine\030\014 \003(\t\022\032\n\022ex" +
-      "ternal_treatment\030\r \003(\t\022\024\n\014diet_therapy\030\016" +
-      " \003(\t\022\r\n\005score\030\017 \001(\001\022\021\n\tmain_suit\030\020 \003(\t\022\027" +
-      "\n\017disease_symptom\030\021 \003(\t\022\025\n\rcoated_tongue" +
-      "\030\022 \003(\t\022\026\n\016tongue_quality\030\023 \003(\t\022\025\n\rpulse_" +
-      "pattern\030\024 \003(\t\022\026\n\016main_suit_text\030\025 \003(\t\022$\n" +
-      "\034present_illness_history_text\030\026 \003(\t\"\245\006\n\013" +
-      "AiRecommend\0222\n\007symptom\030\001 \003(\0132!.apollo.op" +
-      "en_consultation.Symptom\022J\n\024chinese_disea" +
-      "se_name\030\002 \003(\0132,.apollo.open_consultation" +
-      ".ChineseDiseaseName\022J\n\024western_disease_n" +
-      "ame\030\003 \003(\0132,.apollo.open_consultation.Wes" +
-      "ternDiseaseName\022\021\n\ttreatment\030\004 \003(\t\022\022\n\npr" +
-      "ovenance\030\005 \003(\t\022E\n\021prescription_info\030\006 \003(" +
-      "\0132*.apollo.open_consultation.Prescriptio" +
-      "nInfo\022T\n\031display_prescription_info\030\007 \003(\013" +
-      "21.apollo.open_consultation.DisplayPresc" +
-      "riptionInfo\022\016\n\006coding\030\010 \003(\005\022\034\n\024psycholog" +
-      "ical_advice\030\t \001(\t\022\033\n\023exercise_suggestion" +
-      "\030\n \001(\t\022G\n\022recommended_recipe\030\013 \003(\0132+.apo" +
-      "llo.open_consultation.RecommendedRecipe\022" +
-      "P\n\027chinese_patent_medicine\030\014 \003(\0132/.apoll" +
-      "o.open_consultation.ChinesePatentMedicin" +
-      "e\0220\n\006teabag\030\r \003(\0132 .apollo.open_consulta" +
-      "tion.Teabag\022@\n\rpoint_massage\030\016 \003(\0132).apo" +
-      "llo.open_consultation.AcupointMassage\022,\n" +
-      "\004diet\030\017 \003(\0132\036.apollo.open_consultation.D" +
-      "iet\"%\n\tOtherName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001" +
-      "(\t\"\354\003\n\020TeachingMaterial\022\016\n\006coding\030\001 \003(\005\022" +
-      "\034\n\024symptom_presentation\030\002 \001(\t\0222\n\007symptom" +
-      "\030\003 \003(\0132!.apollo.open_consultation.Sympto" +
-      "m\022\034\n\024western_disease_name\030\004 \003(\t\022J\n\024chine" +
-      "se_disease_name\030\005 \003(\0132,.apollo.open_cons" +
-      "ultation.ChineseDiseaseName\0227\n\nother_nam" +
-      "e\030\006 \003(\0132#.apollo.open_consultation.Other" +
-      "Name\022\021\n\ttreatment\030\007 \003(\t\022\022\n\nprovenance\030\010 " +
-      "\003(\t\022E\n\021prescription_info\030\t \003(\0132*.apollo." +
-      "open_consultation.PrescriptionInfo\022T\n\031di" +
-      "splay_prescription_info\030\n \003(\01321.apollo.o" +
-      "pen_consultation.DisplayPrescriptionInfo" +
-      "\022\017\n\007add_sub\030\013 \003(\t\"O\n\031GenerateMedicalReco" +
-      "rdResp\0222\n\010resp_one\030\001 \003(\0132 .apollo.open_c" +
-      "onsultation.Record\"\302\001\n\006Record\022\021\n\tmain_su" +
-      "it\030\001 \001(\t\022\027\n\017disease_history\030\002 \001(\t\022\030\n\020pre" +
-      "vious_history\030\003 \001(\t\022\016\n\006tongue\030\004 \001(\t\022\r\n\005p" +
-      "ulse\030\005 \001(\t\022\027\n\017four_diagnostic\030\006 \001(\t\022\034\n\024p" +
-      "hysical_examination\030\007 \001(\t\022\034\n\024auxiliary_i" +
-      "nspection\030\010 \001(\t2\324\003\n\027OpenConsultationServ" +
-      "ice\022\200\001\n\007Process\022$.apollo.open_consultati" +
-      "on.ProcessReq\032%.apollo.open_consultation" +
-      ".ProcessResp\"(\202\323\344\223\002\"\"\035/v1/open_consultat" +
-      "ion/process:\001*\022\254\001\n\025GenerateMedicalRecord" +
-      "\022$.apollo.open_consultation.ProcessReq\0323" +
-      ".apollo.open_consultation.GenerateMedica" +
-      "lRecordResp\"8\202\323\344\223\0022\"-/v1/open_consultati" +
-      "on/generate_medical_record:\001*\022\206\001\n\tDiagno" +
-      "sis\022$.apollo.open_consultation.ProcessRe" +
-      "q\032\'.apollo.open_consultation.DiagnosisRe" +
-      "sp\"*\202\323\344\223\002$\"\037/v1/open_consultation/diagno" +
-      "sis:\001*Br\n\030apollo.open_consultationB\032Open" +
-      "ConsultationOuterClassZ:gitlab.yzygs.com" +
-      "/physician/idl/go/apollo/open_consultati" +
-      "onb\006proto3"
+      "\t\022\021\n\tdept_name\030\n \001(\t\022\020\n\010operator\030\013 \001(\t\"K" +
+      "\n\017BaseInformation\022\016\n\006height\030\001 \001(\005\022\016\n\006wei" +
+      "ght\030\002 \001(\005\022\013\n\003sex\030\003 \001(\005\022\013\n\003age\030\004 \001(\005\"\323\001\n\t" +
+      "CheckData\022\016\n\006tongue\030\001 \003(\t\022\r\n\005pulse\030\002 \003(\t" +
+      "\022\022\n\nheart_rate\030\003 \001(\001\022C\n\016blood_pressure\030\004" +
+      " \001(\0132+.apollo.assisted_consultation.Bloo" +
+      "dPressure\022\020\n\010infrared\030\005 \003(\t\022\021\n\tlongitude" +
+      "\030\006 \003(\t\022\025\n\rface_diagnose\030\007 \003(\t\022\022\n\npsychol" +
+      "ogy\030\010 \003(\t\"\205\002\n\016MedicalHistory\022\014\n\004time\030\001 \001" +
+      "(\003\022\021\n\tmain_suit\030\002 \001(\t\022\027\n\017disease_history" +
+      "\030\003 \001(\t\022\016\n\006tongue\030\004 \001(\t\022\r\n\005pulse\030\005 \001(\t\022\034\n" +
+      "\024physical_examination\030\006 \001(\t\022\034\n\024auxiliary" +
+      "_inspection\030\007 \001(\t\022\034\n\024chinese_disease_nam" +
+      "e\030\010 \001(\t\022\034\n\024western_disease_name\030\t \001(\t\022\017\n" +
+      "\007symptom\030\n \001(\t\022\021\n\ttreatment\030\013 \001(\t\"\313\001\n\017Ai" +
+      "MedicalRecord\022\021\n\tmain_suit\030\001 \001(\t\022\027\n\017dise" +
+      "ase_history\030\002 \001(\t\022\030\n\020previous_history\030\003 " +
+      "\001(\t\022\016\n\006tongue\030\004 \001(\t\022\r\n\005pulse\030\005 \001(\t\022\027\n\017fo" +
+      "ur_diagnostic\030\006 \001(\t\022\034\n\024physical_examinat" +
+      "ion\030\007 \001(\t\022\034\n\024auxiliary_inspection\030\010 \001(\t\"" +
+      "|\n\007Message\022\014\n\004type\030\001 \001(\t\022\020\n\010question\030\002 \003" +
+      "(\t\022\014\n\004flag\030\003 \001(\t\022\021\n\ttimestamp\030\004 \001(\003\022\016\n\006u" +
+      "serid\030\005 \001(\t\022\014\n\004role\030\006 \001(\t\022\022\n\nmessage_id\030" +
+      "\007 \001(\t\"\321\001\n\013ProcessResp\022\014\n\004type\030\001 \001(\t\022\020\n\010q" +
+      "uestion\030\002 \003(\t\022\016\n\006record\030\003 \003(\t\022\014\n\004flag\030\004 " +
+      "\001(\t\022\021\n\ttimestamp\030\005 \001(\005\022\016\n\006userid\030\006 \001(\t\022\022" +
+      "\n\nmessage_id\030\007 \001(\t\022\014\n\004role\030\010 \001(\t\022\034\n\024ai_d" +
+      "iagnostic_result\030\t \003(\t\022!\n\031electronic_med" +
+      "ical_record\030\n \003(\t\"\213\002\n\rDiagnosisResp\022T\n\031s" +
+      "imilar_medical_recommend\030\001 \003(\01321.apollo." +
+      "open_consultation.SimilarMedicalRecommen" +
+      "d\022;\n\014ai_recommend\030\002 \003(\0132%.apollo.open_co" +
+      "nsultation.AiRecommend\022E\n\021teaching_mater" +
+      "ial\030\003 \003(\0132*.apollo.open_consultation.Tea" +
+      "chingMaterial\022\017\n\007summary\030\004 \003(\t\022\017\n\007versio" +
+      "n\030\005 \001(\t\"#\n\007Symptom\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002" +
+      " \001(\t\".\n\022WesternDiseaseName\022\014\n\004name\030\001 \001(\t" +
+      "\022\n\n\002id\030\002 \001(\t\".\n\022ChineseDiseaseName\022\014\n\004na" +
+      "me\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\">\n\004Data\022\014\n\004name\030\001 \001" +
+      "(\t\022\n\n\002id\030\002 \001(\t\022\r\n\005value\030\003 \001(\001\022\r\n\005units\030\004" +
+      " \001(\t\"i\n\020PrescriptionInfo\022\014\n\004name\030\001 \001(\t\022\n" +
+      "\n\002id\030\002 \001(\t\022,\n\004data\030\003 \003(\0132\036.apollo.open_c" +
+      "onsultation.Data\022\r\n\005usage\030\004 \003(\t\"5\n\027Displ" +
+      "ayPrescriptionInfo\022\014\n\004name\030\001 \001(\t\022\014\n\004data" +
+      "\030\002 \001(\t\"r\n\021RecommendedRecipe\022\014\n\004name\030\001 \001(" +
+      "\t\022\022\n\ningredient\030\002 \003(\t\022\020\n\010image_id\030\003 \001(\t\022" +
+      "\020\n\010efficacy\030\004 \001(\t\022\027\n\017creation_method\030\005 \001" +
+      "(\t\"C\n\025ChinesePatentMedicine\022\014\n\004name\030\001 \001(" +
+      "\t\022\n\n\002id\030\002 \001(\t\022\020\n\010image_id\030\003 \001(\t\"p\n\006Teaba" +
+      "g\022\014\n\004name\030\001 \001(\t\022\033\n\023applicable_symptome\030\002" +
+      " \001(\t\022\020\n\010efficacy\030\003 \001(\t\022\027\n\017creation_metho" +
+      "d\030\004 \001(\t\022\020\n\010image_id\030\005 \001(\t\"\230\001\n\017AcupointMa" +
+      "ssage\022\014\n\004name\030\001 \001(\t\022\033\n\023applicable_sympto" +
+      "me\030\002 \001(\t\022\020\n\010image_id\030\003 \001(\t\022\020\n\010efficacy\030\004" +
+      " \001(\t\022\020\n\010position\030\005 \001(\t\022\026\n\016massage_method" +
+      "\030\006 \001(\t\022\014\n\004time\030\007 \001(\t\"\211\001\n\004Diet\022\026\n\016dietary" +
+      "_advice\030\001 \001(\t\0229\n\013proper_food\030\002 \003(\0132$.apo" +
+      "llo.open_consultation.ProperFood\022.\n\005avoi" +
+      "d\030\003 \003(\0132\037.apollo.open_consultation.Avoid" +
+      "\"L\n\nProperFood\022\020\n\010category\030\001 \001(\t\022,\n\004food" +
+      "\030\002 \003(\0132\036.apollo.open_consultation.Food\"G" +
+      "\n\005Avoid\022\020\n\010category\030\001 \001(\t\022,\n\004food\030\002 \003(\0132" +
+      "\036.apollo.open_consultation.Food\"&\n\004Food\022" +
+      "\014\n\004name\030\001 \001(\t\022\020\n\010image_id\030\002 \001(\t\"\213\006\n\027Simi" +
+      "larMedicalRecommend\022\016\n\006coding\030\001 \003(\005\022\027\n\017m" +
+      "edical_records\030\002 \001(\t\0222\n\007symptom\030\003 \003(\0132!." +
+      "apollo.open_consultation.Symptom\022J\n\024west" +
+      "ern_disease_name\030\004 \003(\0132,.apollo.open_con" +
+      "sultation.WesternDiseaseName\022J\n\024chinese_" +
+      "disease_name\030\005 \003(\0132,.apollo.open_consult" +
+      "ation.ChineseDiseaseName\022\021\n\ttreatment\030\006 " +
+      "\003(\t\022\022\n\nprovenance\030\007 \003(\t\022\025\n\rdoctor_advice" +
+      "\030\010 \003(\t\022E\n\021prescription_info\030\t \003(\0132*.apol" +
+      "lo.open_consultation.PrescriptionInfo\022T\n" +
+      "\031display_prescription_info\030\n \003(\01321.apoll" +
+      "o.open_consultation.DisplayPrescriptionI" +
+      "nfo\022\016\n\006report\030\013 \003(\t\022\037\n\027chinese_patent_me" +
+      "dicine\030\014 \003(\t\022\032\n\022external_treatment\030\r \003(\t" +
+      "\022\024\n\014diet_therapy\030\016 \003(\t\022\r\n\005score\030\017 \001(\001\022\021\n" +
+      "\tmain_suit\030\020 \003(\t\022\027\n\017disease_symptom\030\021 \003(" +
+      "\t\022\025\n\rcoated_tongue\030\022 \003(\t\022\026\n\016tongue_quali" +
+      "ty\030\023 \003(\t\022\025\n\rpulse_pattern\030\024 \003(\t\022\026\n\016main_" +
+      "suit_text\030\025 \003(\t\022$\n\034present_illness_histo" +
+      "ry_text\030\026 \003(\t\"\245\006\n\013AiRecommend\0222\n\007symptom" +
+      "\030\001 \003(\0132!.apollo.open_consultation.Sympto" +
+      "m\022J\n\024chinese_disease_name\030\002 \003(\0132,.apollo" +
+      ".open_consultation.ChineseDiseaseName\022J\n" +
+      "\024western_disease_name\030\003 \003(\0132,.apollo.ope" +
+      "n_consultation.WesternDiseaseName\022\021\n\ttre" +
+      "atment\030\004 \003(\t\022\022\n\nprovenance\030\005 \003(\t\022E\n\021pres" +
+      "cription_info\030\006 \003(\0132*.apollo.open_consul" +
+      "tation.PrescriptionInfo\022T\n\031display_presc" +
+      "ription_info\030\007 \003(\01321.apollo.open_consult" +
+      "ation.DisplayPrescriptionInfo\022\016\n\006coding\030" +
+      "\010 \003(\005\022\034\n\024psychological_advice\030\t \001(\t\022\033\n\023e" +
+      "xercise_suggestion\030\n \001(\t\022G\n\022recommended_" +
+      "recipe\030\013 \003(\0132+.apollo.open_consultation." +
+      "RecommendedRecipe\022P\n\027chinese_patent_medi" +
+      "cine\030\014 \003(\0132/.apollo.open_consultation.Ch" +
+      "inesePatentMedicine\0220\n\006teabag\030\r \003(\0132 .ap" +
+      "ollo.open_consultation.Teabag\022@\n\rpoint_m" +
+      "assage\030\016 \003(\0132).apollo.open_consultation." +
+      "AcupointMassage\022,\n\004diet\030\017 \003(\0132\036.apollo.o" +
+      "pen_consultation.Diet\"%\n\tOtherName\022\014\n\004na" +
+      "me\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"\354\003\n\020TeachingMateria" +
+      "l\022\016\n\006coding\030\001 \003(\005\022\034\n\024symptom_presentatio" +
+      "n\030\002 \001(\t\0222\n\007symptom\030\003 \003(\0132!.apollo.open_c" +
+      "onsultation.Symptom\022\034\n\024western_disease_n" +
+      "ame\030\004 \003(\t\022J\n\024chinese_disease_name\030\005 \003(\0132" +
+      ",.apollo.open_consultation.ChineseDiseas" +
+      "eName\0227\n\nother_name\030\006 \003(\0132#.apollo.open_" +
+      "consultation.OtherName\022\021\n\ttreatment\030\007 \003(" +
+      "\t\022\022\n\nprovenance\030\010 \003(\t\022E\n\021prescription_in" +
+      "fo\030\t \003(\0132*.apollo.open_consultation.Pres" +
+      "criptionInfo\022T\n\031display_prescription_inf" +
+      "o\030\n \003(\01321.apollo.open_consultation.Displ" +
+      "ayPrescriptionInfo\022\017\n\007add_sub\030\013 \003(\t\"O\n\031G" +
+      "enerateMedicalRecordResp\0222\n\010resp_one\030\001 \003" +
+      "(\0132 .apollo.open_consultation.Record\"\302\001\n" +
+      "\006Record\022\021\n\tmain_suit\030\001 \001(\t\022\027\n\017disease_hi" +
+      "story\030\002 \001(\t\022\030\n\020previous_history\030\003 \001(\t\022\016\n" +
+      "\006tongue\030\004 \001(\t\022\r\n\005pulse\030\005 \001(\t\022\027\n\017four_dia" +
+      "gnostic\030\006 \001(\t\022\034\n\024physical_examination\030\007 " +
+      "\001(\t\022\034\n\024auxiliary_inspection\030\010 \001(\t2\324\003\n\027Op" +
+      "enConsultationService\022\200\001\n\007Process\022$.apol" +
+      "lo.open_consultation.ProcessReq\032%.apollo" +
+      ".open_consultation.ProcessResp\"(\202\323\344\223\002\"\"\035" +
+      "/v1/open_consultation/process:\001*\022\254\001\n\025Gen" +
+      "erateMedicalRecord\022$.apollo.open_consult" +
+      "ation.ProcessReq\0323.apollo.open_consultat" +
+      "ion.GenerateMedicalRecordResp\"8\202\323\344\223\0022\"-/" +
+      "v1/open_consultation/generate_medical_re" +
+      "cord:\001*\022\206\001\n\tDiagnosis\022$.apollo.open_cons" +
+      "ultation.ProcessReq\032\'.apollo.open_consul" +
+      "tation.DiagnosisResp\"*\202\323\344\223\002$\"\037/v1/open_c" +
+      "onsultation/diagnosis:\001*Br\n\030apollo.open_" +
+      "consultationB\032OpenConsultationOuterClass" +
+      "Z:gitlab.yzygs.com/physician/idl/go/apol" +
+      "lo/open_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -53998,7 +54294,7 @@ public final class OpenConsultationOuterClass {
     internal_static_apollo_open_consultation_ProcessReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_ProcessReq_descriptor,
-        new java.lang.String[] { "BaseInformation", "Business", "CheckData", "MedicalHistory", "AiMedicalRecord", "Message", "OutpatientNo", "PatientId", "DeptId", "DeptName", });
+        new java.lang.String[] { "BaseInformation", "Business", "CheckData", "MedicalHistory", "AiMedicalRecord", "Message", "OutpatientNo", "PatientId", "DeptId", "DeptName", "Operator", });
     internal_static_apollo_open_consultation_BaseInformation_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_open_consultation_BaseInformation_fieldAccessorTable = new
