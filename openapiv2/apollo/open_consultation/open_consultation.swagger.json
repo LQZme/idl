@@ -587,8 +587,9 @@
           "title": "检查号"
         },
         "check_time": {
-          "type": "string",
-          "title": "检查时间"
+          "type": "number",
+          "format": "double",
+          "title": "检查时间（时间戳）"
         },
         "check_type": {
           "type": "string",
@@ -637,8 +638,9 @@
           "title": "就诊流水号"
         },
         "visit_time": {
-          "type": "string",
-          "title": "就诊时间"
+          "type": "number",
+          "format": "double",
+          "title": "就诊时间（时间戳）"
         },
         "main_suit": {
           "type": "string",
@@ -705,7 +707,7 @@
         "update_time": {
           "type": "number",
           "format": "double",
-          "title": "消息的更新时间，通常为 null"
+          "title": "消息的更新时间，通常为 null（时间戳）"
         },
         "status": {
           "type": "string",

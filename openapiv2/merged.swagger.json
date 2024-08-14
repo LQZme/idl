@@ -49744,8 +49744,9 @@
 					"type": "string"
 				},
 				"check_time": {
-					"title": "检查时间",
-					"type": "string"
+					"format": "double",
+					"title": "检查时间（时间戳）",
+					"type": "number"
 				},
 				"check_type": {
 					"title": "检查类型 红外、舌面、脉、经络、血压、心率",
@@ -49818,8 +49819,9 @@
 					"type": "string"
 				},
 				"visit_time": {
-					"title": "就诊时间",
-					"type": "string"
+					"format": "double",
+					"title": "就诊时间（时间戳）",
+					"type": "number"
 				},
 				"western_disease_name": {
 					"title": "西医诊断 western_disease_name",
@@ -49869,7 +49871,7 @@
 				},
 				"update_time": {
 					"format": "double",
-					"title": "消息的更新时间，通常为 null",
+					"title": "消息的更新时间，通常为 null（时间戳）",
 					"type": "number"
 				},
 				"weight": {

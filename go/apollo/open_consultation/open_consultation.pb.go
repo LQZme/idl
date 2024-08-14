@@ -153,7 +153,7 @@ type Message struct {
 	Content    *Content          `protobuf:"bytes,3,opt,name=content,proto3" json:"content,omitempty"`                                                                                           // 消息的内容
 	Metadata   map[string]string `protobuf:"bytes,4,rep,name=metadata,proto3" json:"metadata,omitempty" protobuf_key:"bytes,1,opt,name=key,proto3" protobuf_val:"bytes,2,opt,name=value,proto3"` // 额外的元数据
 	CreateTime float64           `protobuf:"fixed64,5,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"`                                                                 // 消息的创建时间（时间戳）
-	UpdateTime float64           `protobuf:"fixed64,6,opt,name=update_time,json=updateTime,proto3" json:"update_time,omitempty"`                                                                 // 消息的更新时间，通常为 null
+	UpdateTime float64           `protobuf:"fixed64,6,opt,name=update_time,json=updateTime,proto3" json:"update_time,omitempty"`                                                                 // 消息的更新时间，通常为 null（时间戳）
 	Status     string            `protobuf:"bytes,7,opt,name=status,proto3" json:"status,omitempty"`                                                                                             // 消息的处理状态（如 "finished_successfully"）
 	EndTurn    bool              `protobuf:"varint,8,opt,name=end_turn,json=endTurn,proto3" json:"end_turn,omitempty"`                                                                           // 是否结束了当前回合
 	Weight     int32             `protobuf:"varint,9,opt,name=weight,proto3" json:"weight,omitempty"`                                                                                            // 消息的权重或优先级
@@ -2178,17 +2178,17 @@ type MedicalHistory struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	MedicalRecordId       int64  `protobuf:"varint,1,opt,name=medical_record_id,json=medicalRecordId,proto3" json:"medical_record_id,omitempty"`                  // 病历id
-	OutpatientNo          string `protobuf:"bytes,2,opt,name=outpatient_no,json=outpatientNo,proto3" json:"outpatient_no,omitempty"`                              // 就诊流水号
-	VisitTime             string `protobuf:"bytes,3,opt,name=visit_time,json=visitTime,proto3" json:"visit_time,omitempty"`                                       // 就诊时间
-	MainSuit              string `protobuf:"bytes,4,opt,name=main_suit,json=mainSuit,proto3" json:"main_suit,omitempty"`                                          // 主诉
-	CurrentMedicalHistory string `protobuf:"bytes,5,opt,name=current_medical_history,json=currentMedicalHistory,proto3" json:"current_medical_history,omitempty"` // 现病史
-	PastHistory           string `protobuf:"bytes,6,opt,name=past_history,json=pastHistory,proto3" json:"past_history,omitempty"`                                 // 既往史
-	ChineseDiseaseName    string `protobuf:"bytes,7,opt,name=chinese_disease_name,json=chineseDiseaseName,proto3" json:"chinese_disease_name,omitempty"`          // 中医诊断 chinese_disease_name
-	WesternDiseaseName    string `protobuf:"bytes,8,opt,name=western_disease_name,json=westernDiseaseName,proto3" json:"western_disease_name,omitempty"`          // 西医诊断 western_disease_name
-	PhysicalExamination   string `protobuf:"bytes,9,opt,name=physical_examination,json=physicalExamination,proto3" json:"physical_examination,omitempty"`         // 体格检查
-	FourDiagnostic        string `protobuf:"bytes,10,opt,name=four_diagnostic,json=fourDiagnostic,proto3" json:"four_diagnostic,omitempty"`                       // 中医四诊 舌 tongue、脉 pulse
-	Treatment             string `protobuf:"bytes,11,opt,name=treatment,proto3" json:"treatment,omitempty"`                                                       // 治法治则
+	MedicalRecordId       int64   `protobuf:"varint,1,opt,name=medical_record_id,json=medicalRecordId,proto3" json:"medical_record_id,omitempty"`                  // 病历id
+	OutpatientNo          string  `protobuf:"bytes,2,opt,name=outpatient_no,json=outpatientNo,proto3" json:"outpatient_no,omitempty"`                              // 就诊流水号
+	VisitTime             float64 `protobuf:"fixed64,3,opt,name=visit_time,json=visitTime,proto3" json:"visit_time,omitempty"`                                     // 就诊时间（时间戳）
+	MainSuit              string  `protobuf:"bytes,4,opt,name=main_suit,json=mainSuit,proto3" json:"main_suit,omitempty"`                                          // 主诉
+	CurrentMedicalHistory string  `protobuf:"bytes,5,opt,name=current_medical_history,json=currentMedicalHistory,proto3" json:"current_medical_history,omitempty"` // 现病史
+	PastHistory           string  `protobuf:"bytes,6,opt,name=past_history,json=pastHistory,proto3" json:"past_history,omitempty"`                                 // 既往史
+	ChineseDiseaseName    string  `protobuf:"bytes,7,opt,name=chinese_disease_name,json=chineseDiseaseName,proto3" json:"chinese_disease_name,omitempty"`          // 中医诊断 chinese_disease_name
+	WesternDiseaseName    string  `protobuf:"bytes,8,opt,name=western_disease_name,json=westernDiseaseName,proto3" json:"western_disease_name,omitempty"`          // 西医诊断 western_disease_name
+	PhysicalExamination   string  `protobuf:"bytes,9,opt,name=physical_examination,json=physicalExamination,proto3" json:"physical_examination,omitempty"`         // 体格检查
+	FourDiagnostic        string  `protobuf:"bytes,10,opt,name=four_diagnostic,json=fourDiagnostic,proto3" json:"four_diagnostic,omitempty"`                       // 中医四诊 舌 tongue、脉 pulse
+	Treatment             string  `protobuf:"bytes,11,opt,name=treatment,proto3" json:"treatment,omitempty"`                                                       // 治法治则
 }
 
 func (x *MedicalHistory) Reset() {
@@ -2237,11 +2237,11 @@ func (x *MedicalHistory) GetOutpatientNo() string {
 	return ""
 }
 
-func (x *MedicalHistory) GetVisitTime() string {
+func (x *MedicalHistory) GetVisitTime() float64 {
 	if x != nil {
 		return x.VisitTime
 	}
-	return ""
+	return 0
 }
 
 func (x *MedicalHistory) GetMainSuit() string {
@@ -2307,7 +2307,7 @@ type Inspect struct {
 
 	OutpatientNo   string         `protobuf:"bytes,1,opt,name=outpatient_no,json=outpatientNo,proto3" json:"outpatient_no,omitempty"`       // 就诊流水号
 	CheckId        string         `protobuf:"bytes,2,opt,name=check_id,json=checkId,proto3" json:"check_id,omitempty"`                      // 检查号
-	CheckTime      string         `protobuf:"bytes,3,opt,name=check_time,json=checkTime,proto3" json:"check_time,omitempty"`                // 检查时间
+	CheckTime      float64        `protobuf:"fixed64,3,opt,name=check_time,json=checkTime,proto3" json:"check_time,omitempty"`              // 检查时间（时间戳）
 	CheckType      string         `protobuf:"bytes,4,opt,name=check_type,json=checkType,proto3" json:"check_type,omitempty"`                // 检查类型 红外、舌面、脉、经络、血压、心率
 	CheckSign      string         `protobuf:"bytes,5,opt,name=check_sign,json=checkSign,proto3" json:"check_sign,omitempty"`                // 检查标志 全身、头面、舌面、脉、经络
 	InfraredResult *AlgoData      `protobuf:"bytes,8,opt,name=infrared_result,json=infraredResult,proto3" json:"infrared_result,omitempty"` // 红外数据
@@ -2364,11 +2364,11 @@ func (x *Inspect) GetCheckId() string {
 	return ""
 }
 
-func (x *Inspect) GetCheckTime() string {
+func (x *Inspect) GetCheckTime() float64 {
 	if x != nil {
 		return x.CheckTime
 	}
-	return ""
+	return 0
 }
 
 func (x *Inspect) GetCheckType() string {
@@ -3058,7 +3058,7 @@ var file_apollo_open_consultation_open_consultation_proto_rawDesc = []byte{
 	0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x5f, 0x6e, 0x6f, 0x18, 0x02, 0x20, 0x01, 0x28,
 	0x09, 0x52, 0x0c, 0x6f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x4e, 0x6f, 0x12,
 	0x1d, 0x0a, 0x0a, 0x76, 0x69, 0x73, 0x69, 0x74, 0x5f, 0x74, 0x69, 0x6d, 0x65, 0x18, 0x03, 0x20,
-	0x01, 0x28, 0x09, 0x52, 0x09, 0x76, 0x69, 0x73, 0x69, 0x74, 0x54, 0x69, 0x6d, 0x65, 0x12, 0x1b,
+	0x01, 0x28, 0x01, 0x52, 0x09, 0x76, 0x69, 0x73, 0x69, 0x74, 0x54, 0x69, 0x6d, 0x65, 0x12, 0x1b,
 	0x0a, 0x09, 0x6d, 0x61, 0x69, 0x6e, 0x5f, 0x73, 0x75, 0x69, 0x74, 0x18, 0x04, 0x20, 0x01, 0x28,
 	0x09, 0x52, 0x08, 0x6d, 0x61, 0x69, 0x6e, 0x53, 0x75, 0x69, 0x74, 0x12, 0x36, 0x0a, 0x17, 0x63,
 	0x75, 0x72, 0x72, 0x65, 0x6e, 0x74, 0x5f, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x5f, 0x68,
@@ -3086,7 +3086,7 @@ var file_apollo_open_consultation_open_consultation_proto_rawDesc = []byte{
 	0x65, 0x6e, 0x74, 0x4e, 0x6f, 0x12, 0x19, 0x0a, 0x08, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x69,
 	0x64, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x07, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x64,
 	0x12, 0x1d, 0x0a, 0x0a, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x74, 0x69, 0x6d, 0x65, 0x18, 0x03,
-	0x20, 0x01, 0x28, 0x09, 0x52, 0x09, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x54, 0x69, 0x6d, 0x65, 0x12,
+	0x20, 0x01, 0x28, 0x01, 0x52, 0x09, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x54, 0x69, 0x6d, 0x65, 0x12,
 	0x1d, 0x0a, 0x0a, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x74, 0x79, 0x70, 0x65, 0x18, 0x04, 0x20,
 	0x01, 0x28, 0x09, 0x52, 0x09, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x54, 0x79, 0x70, 0x65, 0x12, 0x1d,
 	0x0a, 0x0a, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x73, 0x69, 0x67, 0x6e, 0x18, 0x05, 0x20, 0x01,

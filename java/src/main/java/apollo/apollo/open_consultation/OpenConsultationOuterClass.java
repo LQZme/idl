@@ -2958,7 +2958,7 @@ java.lang.String defaultValue);
 
     /**
      * <pre>
-     * 消息的更新时间，通常为 null
+     * 消息的更新时间，通常为 null（时间戳）
      * </pre>
      *
      * <code>double update_time = 6;</code>
@@ -3306,7 +3306,7 @@ java.lang.String defaultValue) {
     private double updateTime_ = 0D;
     /**
      * <pre>
-     * 消息的更新时间，通常为 null
+     * 消息的更新时间，通常为 null（时间戳）
      * </pre>
      *
      * <code>double update_time = 6;</code>
@@ -4621,7 +4621,7 @@ java.lang.String defaultValue) {
       private double updateTime_ ;
       /**
        * <pre>
-       * 消息的更新时间，通常为 null
+       * 消息的更新时间，通常为 null（时间戳）
        * </pre>
        *
        * <code>double update_time = 6;</code>
@@ -4633,7 +4633,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的更新时间，通常为 null
+       * 消息的更新时间，通常为 null（时间戳）
        * </pre>
        *
        * <code>double update_time = 6;</code>
@@ -4649,7 +4649,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的更新时间，通常为 null
+       * 消息的更新时间，通常为 null（时间戳）
        * </pre>
        *
        * <code>double update_time = 6;</code>
@@ -47449,23 +47449,13 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 就诊时间
+     * 就诊时间（时间戳）
      * </pre>
      *
-     * <code>string visit_time = 3;</code>
+     * <code>double visit_time = 3;</code>
      * @return The visitTime.
      */
-    java.lang.String getVisitTime();
-    /**
-     * <pre>
-     * 就诊时间
-     * </pre>
-     *
-     * <code>string visit_time = 3;</code>
-     * @return The bytes for visitTime.
-     */
-    com.google.protobuf.ByteString
-        getVisitTimeBytes();
+    double getVisitTime();
 
     /**
      * <pre>
@@ -47645,7 +47635,6 @@ java.lang.String defaultValue) {
     }
     private MedicalHistory() {
       outpatientNo_ = "";
-      visitTime_ = "";
       mainSuit_ = "";
       currentMedicalHistory_ = "";
       pastHistory_ = "";
@@ -47739,50 +47728,18 @@ java.lang.String defaultValue) {
     }
 
     public static final int VISIT_TIME_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object visitTime_ = "";
+    private double visitTime_ = 0D;
     /**
      * <pre>
-     * 就诊时间
+     * 就诊时间（时间戳）
      * </pre>
      *
-     * <code>string visit_time = 3;</code>
+     * <code>double visit_time = 3;</code>
      * @return The visitTime.
      */
     @java.lang.Override
-    public java.lang.String getVisitTime() {
-      java.lang.Object ref = visitTime_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        visitTime_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 就诊时间
-     * </pre>
-     *
-     * <code>string visit_time = 3;</code>
-     * @return The bytes for visitTime.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getVisitTimeBytes() {
-      java.lang.Object ref = visitTime_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        visitTime_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getVisitTime() {
+      return visitTime_;
     }
 
     public static final int MAIN_SUIT_FIELD_NUMBER = 4;
@@ -48181,8 +48138,8 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, outpatientNo_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(visitTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, visitTime_);
+      if (java.lang.Double.doubleToRawLongBits(visitTime_) != 0) {
+        output.writeDouble(3, visitTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mainSuit_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, mainSuit_);
@@ -48224,8 +48181,9 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, outpatientNo_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(visitTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, visitTime_);
+      if (java.lang.Double.doubleToRawLongBits(visitTime_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(3, visitTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mainSuit_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, mainSuit_);
@@ -48270,8 +48228,9 @@ java.lang.String defaultValue) {
           != other.getMedicalRecordId()) return false;
       if (!getOutpatientNo()
           .equals(other.getOutpatientNo())) return false;
-      if (!getVisitTime()
-          .equals(other.getVisitTime())) return false;
+      if (java.lang.Double.doubleToLongBits(getVisitTime())
+          != java.lang.Double.doubleToLongBits(
+              other.getVisitTime())) return false;
       if (!getMainSuit()
           .equals(other.getMainSuit())) return false;
       if (!getCurrentMedicalHistory()
@@ -48305,7 +48264,8 @@ java.lang.String defaultValue) {
       hash = (37 * hash) + OUTPATIENT_NO_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientNo().hashCode();
       hash = (37 * hash) + VISIT_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getVisitTime().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getVisitTime()));
       hash = (37 * hash) + MAIN_SUIT_FIELD_NUMBER;
       hash = (53 * hash) + getMainSuit().hashCode();
       hash = (37 * hash) + CURRENT_MEDICAL_HISTORY_FIELD_NUMBER;
@@ -48459,7 +48419,7 @@ java.lang.String defaultValue) {
         bitField0_ = 0;
         medicalRecordId_ = 0L;
         outpatientNo_ = "";
-        visitTime_ = "";
+        visitTime_ = 0D;
         mainSuit_ = "";
         currentMedicalHistory_ = "";
         pastHistory_ = "";
@@ -48588,10 +48548,8 @@ java.lang.String defaultValue) {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getVisitTime().isEmpty()) {
-          visitTime_ = other.visitTime_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getVisitTime() != 0D) {
+          setVisitTime(other.getVisitTime());
         }
         if (!other.getMainSuit().isEmpty()) {
           mainSuit_ = other.mainSuit_;
@@ -48669,11 +48627,11 @@ java.lang.String defaultValue) {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
-                visitTime_ = input.readStringRequireUtf8();
+              case 25: {
+                visitTime_ = input.readDouble();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
+              } // case 25
               case 34: {
                 mainSuit_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
@@ -48867,60 +48825,30 @@ java.lang.String defaultValue) {
         return this;
       }
 
-      private java.lang.Object visitTime_ = "";
+      private double visitTime_ ;
       /**
        * <pre>
-       * 就诊时间
+       * 就诊时间（时间戳）
        * </pre>
        *
-       * <code>string visit_time = 3;</code>
+       * <code>double visit_time = 3;</code>
        * @return The visitTime.
        */
-      public java.lang.String getVisitTime() {
-        java.lang.Object ref = visitTime_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          visitTime_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getVisitTime() {
+        return visitTime_;
       }
       /**
        * <pre>
-       * 就诊时间
+       * 就诊时间（时间戳）
        * </pre>
        *
-       * <code>string visit_time = 3;</code>
-       * @return The bytes for visitTime.
-       */
-      public com.google.protobuf.ByteString
-          getVisitTimeBytes() {
-        java.lang.Object ref = visitTime_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          visitTime_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 就诊时间
-       * </pre>
-       *
-       * <code>string visit_time = 3;</code>
+       * <code>double visit_time = 3;</code>
        * @param value The visitTime to set.
        * @return This builder for chaining.
        */
-      public Builder setVisitTime(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setVisitTime(double value) {
+
         visitTime_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -48928,33 +48856,15 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 就诊时间
+       * 就诊时间（时间戳）
        * </pre>
        *
-       * <code>string visit_time = 3;</code>
+       * <code>double visit_time = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearVisitTime() {
-        visitTime_ = getDefaultInstance().getVisitTime();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 就诊时间
-       * </pre>
-       *
-       * <code>string visit_time = 3;</code>
-       * @param value The bytes for visitTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setVisitTimeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        visitTime_ = value;
-        bitField0_ |= 0x00000004;
+        visitTime_ = 0D;
         onChanged();
         return this;
       }
@@ -49804,23 +49714,13 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 检查时间
+     * 检查时间（时间戳）
      * </pre>
      *
-     * <code>string check_time = 3;</code>
+     * <code>double check_time = 3;</code>
      * @return The checkTime.
      */
-    java.lang.String getCheckTime();
-    /**
-     * <pre>
-     * 检查时间
-     * </pre>
-     *
-     * <code>string check_time = 3;</code>
-     * @return The bytes for checkTime.
-     */
-    com.google.protobuf.ByteString
-        getCheckTimeBytes();
+    double getCheckTime();
 
     /**
      * <pre>
@@ -50039,7 +49939,6 @@ java.lang.String defaultValue) {
     private Inspect() {
       outpatientNo_ = "";
       checkId_ = "";
-      checkTime_ = "";
       checkType_ = "";
       checkSign_ = "";
     }
@@ -50159,50 +50058,18 @@ java.lang.String defaultValue) {
     }
 
     public static final int CHECK_TIME_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object checkTime_ = "";
+    private double checkTime_ = 0D;
     /**
      * <pre>
-     * 检查时间
+     * 检查时间（时间戳）
      * </pre>
      *
-     * <code>string check_time = 3;</code>
+     * <code>double check_time = 3;</code>
      * @return The checkTime.
      */
     @java.lang.Override
-    public java.lang.String getCheckTime() {
-      java.lang.Object ref = checkTime_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        checkTime_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 检查时间
-     * </pre>
-     *
-     * <code>string check_time = 3;</code>
-     * @return The bytes for checkTime.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCheckTimeBytes() {
-      java.lang.Object ref = checkTime_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        checkTime_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getCheckTime() {
+      return checkTime_;
     }
 
     public static final int CHECK_TYPE_FIELD_NUMBER = 4;
@@ -50547,8 +50414,8 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, checkTime_);
+      if (java.lang.Double.doubleToRawLongBits(checkTime_) != 0) {
+        output.writeDouble(3, checkTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkType_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, checkType_);
@@ -50589,8 +50456,9 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, checkTime_);
+      if (java.lang.Double.doubleToRawLongBits(checkTime_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(3, checkTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkType_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, checkType_);
@@ -50641,8 +50509,9 @@ java.lang.String defaultValue) {
           .equals(other.getOutpatientNo())) return false;
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
-      if (!getCheckTime()
-          .equals(other.getCheckTime())) return false;
+      if (java.lang.Double.doubleToLongBits(getCheckTime())
+          != java.lang.Double.doubleToLongBits(
+              other.getCheckTime())) return false;
       if (!getCheckType()
           .equals(other.getCheckType())) return false;
       if (!getCheckSign()
@@ -50693,7 +50562,8 @@ java.lang.String defaultValue) {
       hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
       hash = (37 * hash) + CHECK_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCheckTime().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getCheckTime()));
       hash = (37 * hash) + CHECK_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getCheckType().hashCode();
       hash = (37 * hash) + CHECK_SIGN_FIELD_NUMBER;
@@ -50855,7 +50725,7 @@ java.lang.String defaultValue) {
         bitField0_ = 0;
         outpatientNo_ = "";
         checkId_ = "";
-        checkTime_ = "";
+        checkTime_ = 0D;
         checkType_ = "";
         checkSign_ = "";
         infraredResult_ = null;
@@ -51022,10 +50892,8 @@ java.lang.String defaultValue) {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getCheckTime().isEmpty()) {
-          checkTime_ = other.checkTime_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getCheckTime() != 0D) {
+          setCheckTime(other.getCheckTime());
         }
         if (!other.getCheckType().isEmpty()) {
           checkType_ = other.checkType_;
@@ -51091,11 +50959,11 @@ java.lang.String defaultValue) {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
-                checkTime_ = input.readStringRequireUtf8();
+              case 25: {
+                checkTime_ = input.readDouble();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
+              } // case 25
               case 34: {
                 checkType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
@@ -51349,60 +51217,30 @@ java.lang.String defaultValue) {
         return this;
       }
 
-      private java.lang.Object checkTime_ = "";
+      private double checkTime_ ;
       /**
        * <pre>
-       * 检查时间
+       * 检查时间（时间戳）
        * </pre>
        *
-       * <code>string check_time = 3;</code>
+       * <code>double check_time = 3;</code>
        * @return The checkTime.
        */
-      public java.lang.String getCheckTime() {
-        java.lang.Object ref = checkTime_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          checkTime_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getCheckTime() {
+        return checkTime_;
       }
       /**
        * <pre>
-       * 检查时间
+       * 检查时间（时间戳）
        * </pre>
        *
-       * <code>string check_time = 3;</code>
-       * @return The bytes for checkTime.
-       */
-      public com.google.protobuf.ByteString
-          getCheckTimeBytes() {
-        java.lang.Object ref = checkTime_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          checkTime_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 检查时间
-       * </pre>
-       *
-       * <code>string check_time = 3;</code>
+       * <code>double check_time = 3;</code>
        * @param value The checkTime to set.
        * @return This builder for chaining.
        */
-      public Builder setCheckTime(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setCheckTime(double value) {
+
         checkTime_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -51410,33 +51248,15 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 检查时间
+       * 检查时间（时间戳）
        * </pre>
        *
-       * <code>string check_time = 3;</code>
+       * <code>double check_time = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckTime() {
-        checkTime_ = getDefaultInstance().getCheckTime();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查时间
-       * </pre>
-       *
-       * <code>string check_time = 3;</code>
-       * @param value The bytes for checkTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCheckTimeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        checkTime_ = value;
-        bitField0_ |= 0x00000004;
+        checkTime_ = 0D;
         onChanged();
         return this;
       }
@@ -55208,14 +55028,14 @@ java.lang.String defaultValue) {
       "\001\022\020\n\010birthday\030\004 \001(\t\022\016\n\006gender\030\005 \001(\005\"\246\002\n\016" +
       "MedicalHistory\022\031\n\021medical_record_id\030\001 \001(" +
       "\003\022\025\n\routpatient_no\030\002 \001(\t\022\022\n\nvisit_time\030\003" +
-      " \001(\t\022\021\n\tmain_suit\030\004 \001(\t\022\037\n\027current_medic" +
+      " \001(\001\022\021\n\tmain_suit\030\004 \001(\t\022\037\n\027current_medic" +
       "al_history\030\005 \001(\t\022\024\n\014past_history\030\006 \001(\t\022\034" +
       "\n\024chinese_disease_name\030\007 \001(\t\022\034\n\024western_" +
       "disease_name\030\010 \001(\t\022\034\n\024physical_examinati" +
       "on\030\t \001(\t\022\027\n\017four_diagnostic\030\n \001(\t\022\021\n\ttre" +
       "atment\030\013 \001(\t\"\325\003\n\007Inspect\022\025\n\routpatient_n" +
       "o\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\ncheck_time\030" +
-      "\003 \001(\t\022\022\n\ncheck_type\030\004 \001(\t\022\022\n\ncheck_sign\030" +
+      "\003 \001(\001\022\022\n\ncheck_type\030\004 \001(\t\022\022\n\ncheck_sign\030" +
       "\005 \001(\t\022;\n\017infrared_result\030\010 \001(\0132\".apollo." +
       "open_consultation.AlgoData\0229\n\rtongue_res" +
       "ult\030\t \001(\0132\".apollo.open_consultation.Alg" +
