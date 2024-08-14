@@ -18746,82 +18746,16 @@
 				]
 			}
 		},
-		"/v1/open_consultation/diagnosis": {
-			"post": {
-				"operationId": "OpenConsultationService_Diagnosis",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/open_consultationProcessReq"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/open_consultationDiagnosisResp"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "诊断",
-				"tags": [
-					"OpenConsultationService"
-				]
-			}
-		},
-		"/v1/open_consultation/generate_medical_record": {
-			"post": {
-				"operationId": "OpenConsultationService_GenerateMedicalRecord",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/open_consultationProcessReq"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/open_consultationGenerateMedicalRecordResp"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "生成电子病历",
-				"tags": [
-					"OpenConsultationService"
-				]
-			}
-		},
 		"/v1/open_consultation/process": {
 			"post": {
-				"operationId": "OpenConsultationService_Process",
+				"operationId": "OpenConsultationService_ConversationCall",
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/open_consultationProcessReq"
+							"$ref": "#/definitions/open_consultationConversation"
 						}
 					}
 				],
@@ -18829,7 +18763,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/open_consultationProcessResp"
+							"$ref": "#/definitions/open_consultationConversation"
 						}
 					},
 					"default": {
@@ -18839,7 +18773,7 @@
 						}
 					}
 				},
-				"summary": "过程",
+				"summary": "对话",
 				"tags": [
 					"OpenConsultationService"
 				]
@@ -25787,24 +25721,6 @@
 				"total": {
 					"format": "int64",
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"apolloopen_consultationData": {
-			"properties": {
-				"id": {
-					"type": "string"
-				},
-				"name": {
-					"type": "string"
-				},
-				"units": {
-					"type": "string"
-				},
-				"value": {
-					"format": "double",
-					"type": "number"
 				}
 			},
 			"type": "object"
@@ -49357,6 +49273,7 @@
 					"type": "string"
 				}
 			},
+			"title": "电子病历",
 			"type": "object"
 		},
 		"open_consultationAiRecommend": {
@@ -49425,7 +49342,7 @@
 					"items": {
 						"type": "string"
 					},
-					"title": "医案出处(岐伯问诊使用)",
+					"title": "医案出处( 岐伯问诊使用)",
 					"type": "array"
 				},
 				"psychological_advice": {
@@ -49474,6 +49391,25 @@
 			},
 			"type": "object"
 		},
+		"open_consultationAlgoData": {
+			"properties": {
+				"result": {
+					"title": "算法结果",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"open_consultationAuthor": {
+			"properties": {
+				"role": {
+					"title": "作者的角色（如 \"user\" 或 \"ai\"）",
+					"type": "string"
+				}
+			},
+			"title": "问答作者信息",
+			"type": "object"
+		},
 		"open_consultationAvoid": {
 			"properties": {
 				"category": {
@@ -49491,79 +49427,47 @@
 		},
 		"open_consultationBaseInformation": {
 			"properties": {
-				"age": {
+				"birthday": {
+					"title": "用户生日",
+					"type": "string"
+				},
+				"gender": {
 					"format": "int32",
+					"title": "性别",
 					"type": "integer"
 				},
 				"height": {
-					"format": "int32",
-					"type": "integer"
-				},
-				"sex": {
-					"format": "int32",
-					"type": "integer"
-				},
-				"weight": {
-					"format": "int32",
-					"type": "integer"
-				}
-			},
-			"type": "object"
-		},
-		"open_consultationCheckData": {
-			"properties": {
-				"blood_pressure": {
-					"$ref": "#/definitions/assisted_consultationBloodPressure",
-					"title": "血压"
-				},
-				"face_diagnose": {
-					"items": {
-						"type": "string"
-					},
-					"title": "面诊",
-					"type": "array"
-				},
-				"heart_rate": {
 					"format": "double",
-					"title": "心率",
+					"title": "用户身高",
 					"type": "number"
 				},
-				"infrared": {
-					"items": {
-						"type": "string"
-					},
-					"title": "红外",
-					"type": "array"
+				"uid": {
+					"title": "用户唯一标志",
+					"type": "string"
 				},
-				"longitude": {
-					"items": {
-						"type": "string"
-					},
-					"title": "经络",
-					"type": "array"
-				},
-				"psychology": {
-					"items": {
-						"type": "string"
-					},
-					"title": "心理",
-					"type": "array"
-				},
-				"pulse": {
-					"items": {
-						"type": "string"
-					},
-					"title": "脉",
-					"type": "array"
-				},
-				"tongue": {
-					"items": {
-						"type": "string"
-					},
-					"title": "舌",
-					"type": "array"
+				"weight": {
+					"format": "double",
+					"title": "用户体重",
+					"type": "number"
 				}
 			},
+			"title": "基础信息",
+			"type": "object"
+		},
+		"open_consultationBloodPressure": {
+			"properties": {
+				"diastolic_pressure": {
+					"format": "int64",
+					"title": "舒张压(mmHg)",
+					"type": "string"
+				},
+				"systolic_pressure": {
+					"format": "int64",
+					"title": "收缩压(mmHg)",
+					"type": "string"
+				}
+			},
+			"title": "血压",
 			"type": "object"
 		},
 		"open_consultationChineseDiseaseName": {
@@ -49594,14 +49498,146 @@
 			},
 			"type": "object"
 		},
-		"open_consultationDiagnosisResp": {
+		"open_consultationContent": {
+			"properties": {
+				"ai_medical_record": {
+					"$ref": "#/definitions/open_consultationAiMedicalRecord",
+					"title": "电子病历信息"
+				},
+				"content_type": {
+					"title": "内容的类型：text文本 record电子病历 diagnosis诊断",
+					"type": "string"
+				},
+				"diagnosis_result": {
+					"$ref": "#/definitions/open_consultationDiagnosisResult",
+					"title": "诊断结果"
+				},
+				"parts": {
+					"items": {
+						"type": "string"
+					},
+					"title": "消息内容的部分，可能是多段文本",
+					"type": "array"
+				}
+			},
+			"title": "问答内容组装",
+			"type": "object"
+		},
+		"open_consultationContext": {
+			"properties": {
+				"base": {
+					"$ref": "#/definitions/open_consultationBaseInformation",
+					"title": "基础信息包"
+				},
+				"inspect": {
+					"items": {
+						"$ref": "#/definitions/open_consultationInspect",
+						"type": "object"
+					},
+					"title": "历史检查信息",
+					"type": "array"
+				},
+				"medical_history": {
+					"items": {
+						"$ref": "#/definitions/open_consultationMedicalHistory",
+						"type": "object"
+					},
+					"title": "历史病历信息",
+					"type": "array"
+				}
+			},
+			"title": "上下文",
+			"type": "object"
+		},
+		"open_consultationConversation": {
+			"properties": {
+				"action": {
+					"title": "当前动作，比如 next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，提交用户输入以进行处理或存储）、reset（重置对话状态。例如，清除当前对话上下文并开始新对话）",
+					"type": "string"
+				},
+				"context": {
+					"$ref": "#/definitions/open_consultationContext",
+					"title": "上下文"
+				},
+				"conversation_id": {
+					"title": "对话的唯一标识符",
+					"type": "string"
+				},
+				"conversation_mode": {
+					"$ref": "#/definitions/open_consultationConversationMode",
+					"title": "对话模式信息"
+				},
+				"conversation_origin": {
+					"title": "对话的起源或来源 web、mobile、api或者空",
+					"type": "string"
+				},
+				"error": {
+					"title": "错误信息，如果有的话",
+					"type": "string"
+				},
+				"messages": {
+					"items": {
+						"$ref": "#/definitions/open_consultationMessage",
+						"type": "object"
+					},
+					"title": "对话中的消息列表",
+					"type": "array"
+				},
+				"model": {
+					"title": "使用的模型名称或标识 默认 auto",
+					"type": "string"
+				},
+				"parent_message_id": {
+					"title": "父消息的 ID，用于保持上下文",
+					"type": "string"
+				},
+				"suggestions": {
+					"items": {
+						"type": "string"
+					},
+					"title": "系统提供的建议 默认空",
+					"type": "array"
+				}
+			},
+			"title": "问答消息体",
+			"type": "object"
+		},
+		"open_consultationConversationMode": {
+			"properties": {
+				"kind": {
+					"title": "对话模式的种类：primary_assistant（主要助手）、secondary_assistant（次要助手）、creative_assistant（创意助手）、coding_assistant（编程助手）、task_oriented_assistant（任务导向助手）、exploratory_assistant（探索性助手）、debugging_assistant（调试助手）、learning_assistant（学习助手）",
+					"type": "string"
+				}
+			},
+			"title": "问答模式信息",
+			"type": "object"
+		},
+		"open_consultationData": {
+			"properties": {
+				"id": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"units": {
+					"type": "string"
+				},
+				"value": {
+					"format": "double",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
+		"open_consultationDiagnosisResult": {
 			"properties": {
 				"ai_recommend": {
 					"items": {
 						"$ref": "#/definitions/open_consultationAiRecommend",
 						"type": "object"
 					},
-					"title": "AI 诊断",
+					"title": "AI诊断",
 					"type": "array"
 				},
 				"similar_medical_recommend": {
@@ -49632,6 +49668,7 @@
 					"type": "string"
 				}
 			},
+			"title": "诊断结果",
 			"type": "object"
 		},
 		"open_consultationDiet": {
@@ -49681,103 +49718,167 @@
 			},
 			"type": "object"
 		},
-		"open_consultationGenerateMedicalRecordResp": {
+		"open_consultationHeartRate": {
 			"properties": {
-				"resp_one": {
-					"items": {
-						"$ref": "#/definitions/open_consultationRecord",
-						"type": "object"
-					},
-					"type": "array"
+				"heart_rate": {
+					"format": "int64",
+					"title": "心率",
+					"type": "string"
+				}
+			},
+			"title": "心率",
+			"type": "object"
+		},
+		"open_consultationInspect": {
+			"properties": {
+				"blood_pressure": {
+					"$ref": "#/definitions/open_consultationBloodPressure",
+					"title": "血压"
+				},
+				"check_id": {
+					"title": "检查号",
+					"type": "string"
+				},
+				"check_sign": {
+					"title": "检查标志 全身、头面、舌面、脉、经络",
+					"type": "string"
+				},
+				"check_time": {
+					"title": "检查时间",
+					"type": "string"
+				},
+				"check_type": {
+					"title": "检查类型 红外、舌面、脉、经络、血压、心率",
+					"type": "string"
+				},
+				"heart_rate": {
+					"$ref": "#/definitions/open_consultationHeartRate",
+					"title": "心率"
+				},
+				"infrared_result": {
+					"$ref": "#/definitions/open_consultationAlgoData",
+					"title": "红外数据"
+				},
+				"outpatient_no": {
+					"title": "就诊流水号",
+					"type": "string"
+				},
+				"pulse_result": {
+					"$ref": "#/definitions/open_consultationAlgoData",
+					"title": "脉数据"
+				},
+				"sensor_result": {
+					"$ref": "#/definitions/open_consultationAlgoData",
+					"title": "经络数据"
+				},
+				"tongue_result": {
+					"$ref": "#/definitions/open_consultationAlgoData",
+					"title": "舌面数据"
 				}
 			},
 			"type": "object"
 		},
 		"open_consultationMedicalHistory": {
 			"properties": {
-				"auxiliary_inspection": {
-					"title": "辅助检查",
-					"type": "string"
-				},
 				"chinese_disease_name": {
-					"title": "中医诊断",
+					"title": "中医诊断 chinese_disease_name",
 					"type": "string"
 				},
-				"disease_history": {
+				"current_medical_history": {
 					"title": "现病史",
+					"type": "string"
+				},
+				"four_diagnostic": {
+					"title": "中医四诊 舌 tongue、脉 pulse",
 					"type": "string"
 				},
 				"main_suit": {
 					"title": "主诉",
 					"type": "string"
 				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "就诊流水号",
+					"type": "string"
+				},
+				"past_history": {
+					"title": "既往史",
+					"type": "string"
+				},
 				"physical_examination": {
 					"title": "体格检查",
 					"type": "string"
 				},
-				"pulse": {
-					"title": "脉诊",
-					"type": "string"
-				},
-				"symptom": {
-					"title": "证型",
-					"type": "string"
-				},
-				"time": {
-					"format": "int64",
-					"title": "病历日期",
-					"type": "string"
-				},
-				"tongue": {
-					"title": "舌诊",
-					"type": "string"
-				},
 				"treatment": {
-					"title": "治法",
+					"title": "治法治则",
+					"type": "string"
+				},
+				"visit_time": {
+					"title": "就诊时间",
 					"type": "string"
 				},
 				"western_disease_name": {
-					"title": "西医诊断",
+					"title": "西医诊断 western_disease_name",
 					"type": "string"
 				}
 			},
+			"title": "历史病历",
 			"type": "object"
 		},
 		"open_consultationMessage": {
 			"properties": {
-				"flag": {
-					"title": "标记用户的输入是否是有效信息，默认传入空字符串",
+				"author": {
+					"$ref": "#/definitions/open_consultationAuthor",
+					"title": "消息的作者信息"
+				},
+				"content": {
+					"$ref": "#/definitions/open_consultationContent",
+					"title": "消息的内容"
+				},
+				"create_time": {
+					"format": "double",
+					"title": "消息的创建时间（时间戳）",
+					"type": "number"
+				},
+				"end_turn": {
+					"title": "是否结束了当前回合",
+					"type": "boolean"
+				},
+				"id": {
+					"title": "消息的唯一标识符",
 					"type": "string"
 				},
-				"message_id": {
-					"title": "信息id",
-					"type": "string"
+				"is_complete": {
+					"title": "消息是否完成",
+					"type": "boolean"
 				},
-				"question": {
-					"items": {
+				"metadata": {
+					"additionalProperties": {
 						"type": "string"
 					},
-					"title": "用户的输入",
-					"type": "array"
+					"title": "额外的元数据",
+					"type": "object"
 				},
-				"role": {
-					"title": "角色  传入默认值:user",
+				"status": {
+					"title": "消息的处理状态（如 \"finished_successfully\"）",
 					"type": "string"
 				},
-				"timestamp": {
-					"format": "int64",
-					"title": "时间戳",
-					"type": "string"
+				"update_time": {
+					"format": "double",
+					"title": "消息的更新时间，通常为 null",
+					"type": "number"
 				},
-				"type": {
-					"title": "process:问诊过程标记， end:问诊结束标记",
-					"type": "string"
-				},
-				"userid": {
-					"title": "用户id",
-					"type": "string"
+				"weight": {
+					"format": "int32",
+					"title": "消息的权重或优先级",
+					"type": "integer"
 				}
 			},
+			"title": "问答消息体",
 			"type": "object"
 		},
 		"open_consultationOtherName": {
@@ -49795,7 +49896,7 @@
 			"properties": {
 				"data": {
 					"items": {
-						"$ref": "#/definitions/apolloopen_consultationData",
+						"$ref": "#/definitions/open_consultationData",
 						"type": "object"
 					},
 					"title": "草药数量",
@@ -49815,132 +49916,6 @@
 					},
 					"title": "草药单位",
 					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"open_consultationProcessReq": {
-			"properties": {
-				"ai_medical_record": {
-					"items": {
-						"$ref": "#/definitions/open_consultationAiMedicalRecord",
-						"type": "object"
-					},
-					"title": "存放依据当前患者的问诊信息生成的ai电子病历信息，问诊过程传入默认值空[],只有进行诊断时，将电子病历信息传入。",
-					"type": "array"
-				},
-				"base_information": {
-					"items": {
-						"$ref": "#/definitions/open_consultationBaseInformation",
-						"type": "object"
-					},
-					"title": "基础信息",
-					"type": "array"
-				},
-				"business": {
-					"title": "业务标识'可填 IH(互联网医院), RQ(居民) QB(岐伯)",
-					"type": "string"
-				},
-				"check_data": {
-					"items": {
-						"$ref": "#/definitions/open_consultationCheckData",
-						"type": "object"
-					},
-					"title": "病人之前的病历信息",
-					"type": "array"
-				},
-				"dept_id": {
-					"title": "科室id",
-					"type": "string"
-				},
-				"dept_name": {
-					"title": "科室名称",
-					"type": "string"
-				},
-				"medical_history": {
-					"items": {
-						"$ref": "#/definitions/open_consultationMedicalHistory",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"message": {
-					"items": {
-						"$ref": "#/definitions/open_consultationMessage",
-						"type": "object"
-					},
-					"title": "问诊的信息",
-					"type": "array"
-				},
-				"operator": {
-					"title": "操作人",
-					"type": "string"
-				},
-				"outpatient_no": {
-					"title": "门诊流水号",
-					"type": "string"
-				},
-				"patient_id": {
-					"title": "患者id",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"open_consultationProcessResp": {
-			"properties": {
-				"ai_diagnostic_result": {
-					"items": {
-						"type": "string"
-					},
-					"title": "大模型自己判断结束问诊，返回诊断结果",
-					"type": "array"
-				},
-				"electronic_medical_record": {
-					"items": {
-						"type": "string"
-					},
-					"title": "大模型自己判断结束问诊返回电子病历",
-					"type": "array"
-				},
-				"flag": {
-					"title": "标记本次对话中用户的输入是否有效，可填false,inquire,answer,    false:用户输入无效，inquire：有效数据，意图是问诊，answer:有效数据，意图是问答",
-					"type": "string"
-				},
-				"message_id": {
-					"title": "信息id",
-					"type": "string"
-				},
-				"question": {
-					"items": {
-						"type": "string"
-					},
-					"title": "本次对话用户输入",
-					"type": "array"
-				},
-				"record": {
-					"items": {
-						"type": "string"
-					},
-					"title": "本次对话ai输出",
-					"type": "array"
-				},
-				"role": {
-					"title": "ai角色   默认返回值ai",
-					"type": "string"
-				},
-				"timestamp": {
-					"format": "int32",
-					"title": "时间戳",
-					"type": "integer"
-				},
-				"type": {
-					"title": "接收用户端输入的process或者是end; process(问诊过程标记)，end(结束问诊标记)",
-					"type": "string"
-				},
-				"userid": {
-					"title": "用户id",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -49983,43 +49958,6 @@
 				},
 				"name": {
 					"title": "食物名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"open_consultationRecord": {
-			"properties": {
-				"auxiliary_inspection": {
-					"title": "辅助检查",
-					"type": "string"
-				},
-				"disease_history": {
-					"title": "现病史",
-					"type": "string"
-				},
-				"four_diagnostic": {
-					"title": "中医四诊",
-					"type": "string"
-				},
-				"main_suit": {
-					"title": "主诉",
-					"type": "string"
-				},
-				"physical_examination": {
-					"title": "体格检查",
-					"type": "string"
-				},
-				"previous_history": {
-					"title": "既往史",
-					"type": "string"
-				},
-				"pulse": {
-					"title": "脉诊",
-					"type": "string"
-				},
-				"tongue": {
-					"title": "舌诊",
 					"type": "string"
 				}
 			},

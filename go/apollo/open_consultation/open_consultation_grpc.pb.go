@@ -22,12 +22,8 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type OpenConsultationServiceClient interface {
-	// 过程
-	Process(ctx context.Context, in *ProcessReq, opts ...grpc.CallOption) (*ProcessResp, error)
-	// 生成电子病历
-	GenerateMedicalRecord(ctx context.Context, in *ProcessReq, opts ...grpc.CallOption) (*GenerateMedicalRecordResp, error)
-	// 诊断
-	Diagnosis(ctx context.Context, in *ProcessReq, opts ...grpc.CallOption) (*DiagnosisResp, error)
+	// 对话
+	ConversationCall(ctx context.Context, in *Conversation, opts ...grpc.CallOption) (*Conversation, error)
 }
 
 type openConsultationServiceClient struct {
@@ -38,27 +34,9 @@ func NewOpenConsultationServiceClient(cc grpc.ClientConnInterface) OpenConsultat
 	return &openConsultationServiceClient{cc}
 }
 
-func (c *openConsultationServiceClient) Process(ctx context.Context, in *ProcessReq, opts ...grpc.CallOption) (*ProcessResp, error) {
-	out := new(ProcessResp)
-	err := c.cc.Invoke(ctx, "/apollo.open_consultation.OpenConsultationService/Process", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *openConsultationServiceClient) GenerateMedicalRecord(ctx context.Context, in *ProcessReq, opts ...grpc.CallOption) (*GenerateMedicalRecordResp, error) {
-	out := new(GenerateMedicalRecordResp)
-	err := c.cc.Invoke(ctx, "/apollo.open_consultation.OpenConsultationService/GenerateMedicalRecord", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *openConsultationServiceClient) Diagnosis(ctx context.Context, in *ProcessReq, opts ...grpc.CallOption) (*DiagnosisResp, error) {
-	out := new(DiagnosisResp)
-	err := c.cc.Invoke(ctx, "/apollo.open_consultation.OpenConsultationService/Diagnosis", in, out, opts...)
+func (c *openConsultationServiceClient) ConversationCall(ctx context.Context, in *Conversation, opts ...grpc.CallOption) (*Conversation, error) {
+	out := new(Conversation)
+	err := c.cc.Invoke(ctx, "/apollo.open_consultation.OpenConsultationService/ConversationCall", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -69,12 +47,8 @@ func (c *openConsultationServiceClient) Diagnosis(ctx context.Context, in *Proce
 // All implementations must embed UnimplementedOpenConsultationServiceServer
 // for forward compatibility
 type OpenConsultationServiceServer interface {
-	// 过程
-	Process(context.Context, *ProcessReq) (*ProcessResp, error)
-	// 生成电子病历
-	GenerateMedicalRecord(context.Context, *ProcessReq) (*GenerateMedicalRecordResp, error)
-	// 诊断
-	Diagnosis(context.Context, *ProcessReq) (*DiagnosisResp, error)
+	// 对话
+	ConversationCall(context.Context, *Conversation) (*Conversation, error)
 	mustEmbedUnimplementedOpenConsultationServiceServer()
 }
 
@@ -82,14 +56,8 @@ type OpenConsultationServiceServer interface {
 type UnimplementedOpenConsultationServiceServer struct {
 }
 
-func (UnimplementedOpenConsultationServiceServer) Process(context.Context, *ProcessReq) (*ProcessResp, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Process not implemented")
-}
-func (UnimplementedOpenConsultationServiceServer) GenerateMedicalRecord(context.Context, *ProcessReq) (*GenerateMedicalRecordResp, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GenerateMedicalRecord not implemented")
-}
-func (UnimplementedOpenConsultationServiceServer) Diagnosis(context.Context, *ProcessReq) (*DiagnosisResp, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Diagnosis not implemented")
+func (UnimplementedOpenConsultationServiceServer) ConversationCall(context.Context, *Conversation) (*Conversation, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ConversationCall not implemented")
 }
 func (UnimplementedOpenConsultationServiceServer) mustEmbedUnimplementedOpenConsultationServiceServer() {
 }
@@ -105,56 +73,20 @@ func RegisterOpenConsultationServiceServer(s grpc.ServiceRegistrar, srv OpenCons
 	s.RegisterService(&OpenConsultationService_ServiceDesc, srv)
 }
 
-func _OpenConsultationService_Process_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ProcessReq)
+func _OpenConsultationService_ConversationCall_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(Conversation)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenConsultationServiceServer).Process(ctx, in)
+		return srv.(OpenConsultationServiceServer).ConversationCall(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.open_consultation.OpenConsultationService/Process",
+		FullMethod: "/apollo.open_consultation.OpenConsultationService/ConversationCall",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenConsultationServiceServer).Process(ctx, req.(*ProcessReq))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _OpenConsultationService_GenerateMedicalRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ProcessReq)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(OpenConsultationServiceServer).GenerateMedicalRecord(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.open_consultation.OpenConsultationService/GenerateMedicalRecord",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenConsultationServiceServer).GenerateMedicalRecord(ctx, req.(*ProcessReq))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _OpenConsultationService_Diagnosis_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ProcessReq)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(OpenConsultationServiceServer).Diagnosis(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.open_consultation.OpenConsultationService/Diagnosis",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenConsultationServiceServer).Diagnosis(ctx, req.(*ProcessReq))
+		return srv.(OpenConsultationServiceServer).ConversationCall(ctx, req.(*Conversation))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -167,16 +99,8 @@ var OpenConsultationService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*OpenConsultationServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "Process",
-			Handler:    _OpenConsultationService_Process_Handler,
-		},
-		{
-			MethodName: "GenerateMedicalRecord",
-			Handler:    _OpenConsultationService_GenerateMedicalRecord_Handler,
-		},
-		{
-			MethodName: "Diagnosis",
-			Handler:    _OpenConsultationService_Diagnosis_Handler,
+			MethodName: "ConversationCall",
+			Handler:    _OpenConsultationService_ConversationCall_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
