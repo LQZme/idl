@@ -170,6 +170,37 @@ public final class MiniProgramServiceGrpc {
     return getGetReportInfoMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetDetailRequest,
+      data.medical.InfraredMedicalReportClass.GetDetailResponse> getGetReportDetailMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetReportDetail",
+      requestType = data.medical.InfraredMedicalReportClass.GetDetailRequest.class,
+      responseType = data.medical.InfraredMedicalReportClass.GetDetailResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetDetailRequest,
+      data.medical.InfraredMedicalReportClass.GetDetailResponse> getGetReportDetailMethod() {
+    io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetDetailRequest, data.medical.InfraredMedicalReportClass.GetDetailResponse> getGetReportDetailMethod;
+    if ((getGetReportDetailMethod = MiniProgramServiceGrpc.getGetReportDetailMethod) == null) {
+      synchronized (MiniProgramServiceGrpc.class) {
+        if ((getGetReportDetailMethod = MiniProgramServiceGrpc.getGetReportDetailMethod) == null) {
+          MiniProgramServiceGrpc.getGetReportDetailMethod = getGetReportDetailMethod =
+              io.grpc.MethodDescriptor.<data.medical.InfraredMedicalReportClass.GetDetailRequest, data.medical.InfraredMedicalReportClass.GetDetailResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetReportDetail"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.GetDetailRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.GetDetailResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("GetReportDetail"))
+              .build();
+        }
+      }
+    }
+    return getGetReportDetailMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.GetTicketParams,
       hestia.mini_program.MiniProgram.GetTicketResponse> getGetTicketMethod;
 
@@ -425,6 +456,16 @@ public final class MiniProgramServiceGrpc {
 
     /**
      * <pre>
+     *根据报告id获取报告摘要
+     * </pre>
+     */
+    public void getReportDetail(data.medical.InfraredMedicalReportClass.GetDetailRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetReportDetailMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *获取票号余额
      * </pre>
      */
@@ -510,6 +551,13 @@ public final class MiniProgramServiceGrpc {
                 data.medical.InfraredMedicalReportClass.GetListRequest,
                 data.medical.InfraredMedicalReportClass.GetListResponse>(
                   this, METHODID_GET_REPORT_INFO)))
+          .addMethod(
+            getGetReportDetailMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.InfraredMedicalReportClass.GetDetailRequest,
+                data.medical.InfraredMedicalReportClass.GetDetailResponse>(
+                  this, METHODID_GET_REPORT_DETAIL)))
           .addMethod(
             getGetTicketMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -616,6 +664,17 @@ public final class MiniProgramServiceGrpc {
         io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetReportInfoMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据报告id获取报告摘要
+     * </pre>
+     */
+    public void getReportDetail(data.medical.InfraredMedicalReportClass.GetDetailRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetReportDetailMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -740,6 +799,16 @@ public final class MiniProgramServiceGrpc {
 
     /**
      * <pre>
+     *根据报告id获取报告摘要
+     * </pre>
+     */
+    public data.medical.InfraredMedicalReportClass.GetDetailResponse getReportDetail(data.medical.InfraredMedicalReportClass.GetDetailRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetReportDetailMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      *获取票号余额
      * </pre>
      */
@@ -860,6 +929,17 @@ public final class MiniProgramServiceGrpc {
 
     /**
      * <pre>
+     *根据报告id获取报告摘要
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredMedicalReportClass.GetDetailResponse> getReportDetail(
+        data.medical.InfraredMedicalReportClass.GetDetailRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetReportDetailMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *获取票号余额
      * </pre>
      */
@@ -919,11 +999,12 @@ public final class MiniProgramServiceGrpc {
   private static final int METHODID_USER_INFO = 2;
   private static final int METHODID_QUERY_CHECK_LIST = 3;
   private static final int METHODID_GET_REPORT_INFO = 4;
-  private static final int METHODID_GET_TICKET = 5;
-  private static final int METHODID_GET_DATE_RANGE_TICKET = 6;
-  private static final int METHODID_GET_MECHANISM = 7;
-  private static final int METHODID_GET_REPORT_PHONE_CODE = 8;
-  private static final int METHODID_VERIFY_PHONE_CODE = 9;
+  private static final int METHODID_GET_REPORT_DETAIL = 5;
+  private static final int METHODID_GET_TICKET = 6;
+  private static final int METHODID_GET_DATE_RANGE_TICKET = 7;
+  private static final int METHODID_GET_MECHANISM = 8;
+  private static final int METHODID_GET_REPORT_PHONE_CODE = 9;
+  private static final int METHODID_VERIFY_PHONE_CODE = 10;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -961,6 +1042,10 @@ public final class MiniProgramServiceGrpc {
         case METHODID_GET_REPORT_INFO:
           serviceImpl.getReportInfo((data.medical.InfraredMedicalReportClass.GetListRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetListResponse>) responseObserver);
+          break;
+        case METHODID_GET_REPORT_DETAIL:
+          serviceImpl.getReportDetail((data.medical.InfraredMedicalReportClass.GetDetailRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetDetailResponse>) responseObserver);
           break;
         case METHODID_GET_TICKET:
           serviceImpl.getTicket((hestia.mini_program.MiniProgram.GetTicketParams) request,
@@ -1048,6 +1133,7 @@ public final class MiniProgramServiceGrpc {
               .addMethod(getUserInfoMethod())
               .addMethod(getQueryCheckListMethod())
               .addMethod(getGetReportInfoMethod())
+              .addMethod(getGetReportDetailMethod())
               .addMethod(getGetTicketMethod())
               .addMethod(getGetDateRangeTicketMethod())
               .addMethod(getGetMechanismMethod())

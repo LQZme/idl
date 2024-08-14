@@ -423,6 +423,37 @@
         ]
       }
     },
+    "/v1/report_detail": {
+      "get": {
+        "summary": "根据报告id获取报告摘要",
+        "operationId": "MiniProgramService_GetReportDetail",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalGetDetailResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "report_id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MiniProgramService"
+        ]
+      }
+    },
     "/v1/ticket": {
       "get": {
         "summary": "获取票号余额",
@@ -1183,6 +1214,14 @@
         "superior": {
           "type": "string",
           "title": "上级机构"
+        }
+      }
+    },
+    "medicalGetDetailResponse": {
+      "type": "object",
+      "properties": {
+        "report": {
+          "$ref": "#/definitions/medicalInfraredMedicalReport"
         }
       }
     },
