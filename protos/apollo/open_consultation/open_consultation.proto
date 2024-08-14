@@ -40,7 +40,7 @@ message Message {
   Content content = 3; // 消息的内容
   map<string, string> metadata = 4; // 额外的元数据
   double create_time = 5; // 消息的创建时间（时间戳）
-  double update_time = 6; // 消息的更新时间，通常为 null
+  double update_time = 6; // 消息的更新时间，通常为 null（时间戳）
   string status = 7; // 消息的处理状态（如 "finished_successfully"）
   bool end_turn = 8; // 是否结束了当前回合
   int32 weight = 9; // 消息的权重或优先级
@@ -250,7 +250,7 @@ message BaseInformation {
 message MedicalHistory {
   int64 medical_record_id = 1; // 病历id
   string outpatient_no = 2; // 就诊流水号
-  string visit_time = 3; // 就诊时间
+  double visit_time = 3; // 就诊时间（时间戳）
   string main_suit = 4; // 主诉
   string current_medical_history = 5; // 现病史
   string past_history = 6; // 既往史
@@ -264,7 +264,7 @@ message MedicalHistory {
 message Inspect {
   string outpatient_no = 1; // 就诊流水号
   string check_id = 2; // 检查号
-  string check_time = 3; // 检查时间
+  double check_time = 3; // 检查时间（时间戳）
   string check_type = 4; // 检查类型 红外、舌面、脉、经络、血压、心率
   string check_sign = 5; // 检查标志 全身、头面、舌面、脉、经络
   AlgoData infrared_result = 8;// 红外数据
