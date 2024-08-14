@@ -2009,7 +2009,7 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *授权外治方案
+     *授权外治方案类型
      * </pre>
      */
     public void externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
@@ -2948,7 +2948,7 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *授权外治方案
+     *授权外治方案类型
      * </pre>
      */
     public void externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
@@ -3504,7 +3504,7 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *授权外治方案
+     *授权外治方案类型
      * </pre>
      */
     public com.google.protobuf.Empty externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
@@ -4074,7 +4074,7 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *授权外治方案
+     *授权外治方案类型
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> externalTreatmentEmpower(

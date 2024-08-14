@@ -107,7 +107,7 @@ type OpenapiClient interface {
 	ExternalTreatmentPlanCreate(ctx context.Context, in *plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*plan.ExternalTreatmentPlan, error)
 	// 停用外治方案
 	ExternalTreatmentPlanCancel(ctx context.Context, in *openapi.ExternalTreatmentPlanCancelReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 授权外治方案
+	// 授权外治方案类型
 	ExternalTreatmentEmpower(ctx context.Context, in *external_authorize.AuthorizeCreate, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 作废外治外治执行记录
 	ExternalTreatmentExecPlanCancel(ctx context.Context, in *order.InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
@@ -695,7 +695,7 @@ type OpenapiServer interface {
 	ExternalTreatmentPlanCreate(context.Context, *plan.ExternalTreatmentPlan) (*plan.ExternalTreatmentPlan, error)
 	// 停用外治方案
 	ExternalTreatmentPlanCancel(context.Context, *openapi.ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error)
-	// 授权外治方案
+	// 授权外治方案类型
 	ExternalTreatmentEmpower(context.Context, *external_authorize.AuthorizeCreate) (*emptypb.Empty, error)
 	// 作废外治外治执行记录
 	ExternalTreatmentExecPlanCancel(context.Context, *order.InvalidRequest) (*emptypb.Empty, error)

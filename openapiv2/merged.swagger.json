@@ -3580,7 +3580,7 @@
 						}
 					}
 				},
-				"summary": "授权外治方案",
+				"summary": "授权外治方案类型",
 				"tags": [
 					"Openapi"
 				]
