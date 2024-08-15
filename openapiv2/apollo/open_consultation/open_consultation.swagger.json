@@ -404,11 +404,7 @@
           "title": "对话的唯一标识符"
         },
         "messages": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/open_consultationMessage"
-          },
+          "$ref": "#/definitions/open_consultationMessage",
           "title": "对话中的消息列表"
         },
         "model": {

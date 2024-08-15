@@ -49610,12 +49610,8 @@
 					"type": "string"
 				},
 				"messages": {
-					"items": {
-						"$ref": "#/definitions/open_consultationMessage",
-						"type": "object"
-					},
-					"title": "对话中的消息列表",
-					"type": "array"
+					"$ref": "#/definitions/open_consultationMessage",
+					"title": "对话中的消息列表"
 				},
 				"model": {
 					"title": "使用的模型名称或标识 默认 auto",

@@ -43,44 +43,27 @@ public final class OpenConsultationOuterClass {
      * 对话中的消息列表
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
+     * <code>.apollo.open_consultation.Message messages = 2;</code>
+     * @return Whether the messages field is set.
      */
-    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Message> 
-        getMessagesList();
+    boolean hasMessages();
     /**
      * <pre>
      * 对话中的消息列表
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
+     * <code>.apollo.open_consultation.Message messages = 2;</code>
+     * @return The messages.
      */
-    apollo.open_consultation.OpenConsultationOuterClass.Message getMessages(int index);
+    apollo.open_consultation.OpenConsultationOuterClass.Message getMessages();
     /**
      * <pre>
      * 对话中的消息列表
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
+     * <code>.apollo.open_consultation.Message messages = 2;</code>
      */
-    int getMessagesCount();
-    /**
-     * <pre>
-     * 对话中的消息列表
-     * </pre>
-     *
-     * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-     */
-    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder> 
-        getMessagesOrBuilderList();
-    /**
-     * <pre>
-     * 对话中的消息列表
-     * </pre>
-     *
-     * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-     */
-    apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder getMessagesOrBuilder(
-        int index);
+    apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder getMessagesOrBuilder();
 
     /**
      * <pre>
@@ -255,7 +238,6 @@ public final class OpenConsultationOuterClass {
     }
     private Conversation() {
       conversationId_ = "";
-      messages_ = java.util.Collections.emptyList();
       model_ = "";
       suggestions_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
@@ -331,64 +313,41 @@ public final class OpenConsultationOuterClass {
     }
 
     public static final int MESSAGES_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Message> messages_;
+    private apollo.open_consultation.OpenConsultationOuterClass.Message messages_;
     /**
      * <pre>
      * 对话中的消息列表
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
+     * <code>.apollo.open_consultation.Message messages = 2;</code>
+     * @return Whether the messages field is set.
      */
     @java.lang.Override
-    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Message> getMessagesList() {
-      return messages_;
+    public boolean hasMessages() {
+      return messages_ != null;
     }
     /**
      * <pre>
      * 对话中的消息列表
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
+     * <code>.apollo.open_consultation.Message messages = 2;</code>
+     * @return The messages.
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder> 
-        getMessagesOrBuilderList() {
-      return messages_;
+    public apollo.open_consultation.OpenConsultationOuterClass.Message getMessages() {
+      return messages_ == null ? apollo.open_consultation.OpenConsultationOuterClass.Message.getDefaultInstance() : messages_;
     }
     /**
      * <pre>
      * 对话中的消息列表
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
+     * <code>.apollo.open_consultation.Message messages = 2;</code>
      */
     @java.lang.Override
-    public int getMessagesCount() {
-      return messages_.size();
-    }
-    /**
-     * <pre>
-     * 对话中的消息列表
-     * </pre>
-     *
-     * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.Message getMessages(int index) {
-      return messages_.get(index);
-    }
-    /**
-     * <pre>
-     * 对话中的消息列表
-     * </pre>
-     *
-     * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder getMessagesOrBuilder(
-        int index) {
-      return messages_.get(index);
+    public apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder getMessagesOrBuilder() {
+      return messages_ == null ? apollo.open_consultation.OpenConsultationOuterClass.Message.getDefaultInstance() : messages_;
     }
 
     public static final int MODEL_FIELD_NUMBER = 3;
@@ -678,8 +637,8 @@ public final class OpenConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(conversationId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, conversationId_);
       }
-      for (int i = 0; i < messages_.size(); i++) {
-        output.writeMessage(2, messages_.get(i));
+      if (messages_ != null) {
+        output.writeMessage(2, getMessages());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(model_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, model_);
@@ -711,9 +670,9 @@ public final class OpenConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(conversationId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, conversationId_);
       }
-      for (int i = 0; i < messages_.size(); i++) {
+      if (messages_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, messages_.get(i));
+          .computeMessageSize(2, getMessages());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(model_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, model_);
@@ -757,8 +716,11 @@ public final class OpenConsultationOuterClass {
 
       if (!getConversationId()
           .equals(other.getConversationId())) return false;
-      if (!getMessagesList()
-          .equals(other.getMessagesList())) return false;
+      if (hasMessages() != other.hasMessages()) return false;
+      if (hasMessages()) {
+        if (!getMessages()
+            .equals(other.getMessages())) return false;
+      }
       if (!getModel()
           .equals(other.getModel())) return false;
       if (hasContext() != other.hasContext()) return false;
@@ -790,9 +752,9 @@ public final class OpenConsultationOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + CONVERSATION_ID_FIELD_NUMBER;
       hash = (53 * hash) + getConversationId().hashCode();
-      if (getMessagesCount() > 0) {
+      if (hasMessages()) {
         hash = (37 * hash) + MESSAGES_FIELD_NUMBER;
-        hash = (53 * hash) + getMessagesList().hashCode();
+        hash = (53 * hash) + getMessages().hashCode();
       }
       hash = (37 * hash) + MODEL_FIELD_NUMBER;
       hash = (53 * hash) + getModel().hashCode();
@@ -948,13 +910,11 @@ public final class OpenConsultationOuterClass {
         super.clear();
         bitField0_ = 0;
         conversationId_ = "";
-        if (messagesBuilder_ == null) {
-          messages_ = java.util.Collections.emptyList();
-        } else {
-          messages_ = null;
-          messagesBuilder_.clear();
+        messages_ = null;
+        if (messagesBuilder_ != null) {
+          messagesBuilder_.dispose();
+          messagesBuilder_ = null;
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
         model_ = "";
         context_ = null;
         if (contextBuilder_ != null) {
@@ -996,28 +956,20 @@ public final class OpenConsultationOuterClass {
       @java.lang.Override
       public apollo.open_consultation.OpenConsultationOuterClass.Conversation buildPartial() {
         apollo.open_consultation.OpenConsultationOuterClass.Conversation result = new apollo.open_consultation.OpenConsultationOuterClass.Conversation(this);
-        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
-      }
-
-      private void buildPartialRepeatedFields(apollo.open_consultation.OpenConsultationOuterClass.Conversation result) {
-        if (messagesBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
-            messages_ = java.util.Collections.unmodifiableList(messages_);
-            bitField0_ = (bitField0_ & ~0x00000002);
-          }
-          result.messages_ = messages_;
-        } else {
-          result.messages_ = messagesBuilder_.build();
-        }
       }
 
       private void buildPartial0(apollo.open_consultation.OpenConsultationOuterClass.Conversation result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.conversationId_ = conversationId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.messages_ = messagesBuilder_ == null
+              ? messages_
+              : messagesBuilder_.build();
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.model_ = model_;
@@ -1093,31 +1045,8 @@ public final class OpenConsultationOuterClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (messagesBuilder_ == null) {
-          if (!other.messages_.isEmpty()) {
-            if (messages_.isEmpty()) {
-              messages_ = other.messages_;
-              bitField0_ = (bitField0_ & ~0x00000002);
-            } else {
-              ensureMessagesIsMutable();
-              messages_.addAll(other.messages_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.messages_.isEmpty()) {
-            if (messagesBuilder_.isEmpty()) {
-              messagesBuilder_.dispose();
-              messagesBuilder_ = null;
-              messages_ = other.messages_;
-              bitField0_ = (bitField0_ & ~0x00000002);
-              messagesBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getMessagesFieldBuilder() : null;
-            } else {
-              messagesBuilder_.addAllMessages(other.messages_);
-            }
-          }
+        if (other.hasMessages()) {
+          mergeMessages(other.getMessages());
         }
         if (!other.getModel().isEmpty()) {
           model_ = other.model_;
@@ -1182,16 +1111,10 @@ public final class OpenConsultationOuterClass {
                 break;
               } // case 10
               case 18: {
-                apollo.open_consultation.OpenConsultationOuterClass.Message m =
-                    input.readMessage(
-                        apollo.open_consultation.OpenConsultationOuterClass.Message.parser(),
-                        extensionRegistry);
-                if (messagesBuilder_ == null) {
-                  ensureMessagesIsMutable();
-                  messages_.add(m);
-                } else {
-                  messagesBuilder_.addMessage(m);
-                }
+                input.readMessage(
+                    getMessagesFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
@@ -1338,30 +1261,33 @@ public final class OpenConsultationOuterClass {
         return this;
       }
 
-      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Message> messages_ =
-        java.util.Collections.emptyList();
-      private void ensureMessagesIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
-          messages_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.Message>(messages_);
-          bitField0_ |= 0x00000002;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilderV3<
+      private apollo.open_consultation.OpenConsultationOuterClass.Message messages_;
+      private com.google.protobuf.SingleFieldBuilderV3<
           apollo.open_consultation.OpenConsultationOuterClass.Message, apollo.open_consultation.OpenConsultationOuterClass.Message.Builder, apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder> messagesBuilder_;
-
       /**
        * <pre>
        * 对话中的消息列表
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
+       * <code>.apollo.open_consultation.Message messages = 2;</code>
+       * @return Whether the messages field is set.
        */
-      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Message> getMessagesList() {
+      public boolean hasMessages() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * 对话中的消息列表
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.Message messages = 2;</code>
+       * @return The messages.
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.Message getMessages() {
         if (messagesBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(messages_);
+          return messages_ == null ? apollo.open_consultation.OpenConsultationOuterClass.Message.getDefaultInstance() : messages_;
         } else {
-          return messagesBuilder_.getMessageList();
+          return messagesBuilder_.getMessage();
         }
       }
       /**
@@ -1369,125 +1295,37 @@ public final class OpenConsultationOuterClass {
        * 对话中的消息列表
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
+       * <code>.apollo.open_consultation.Message messages = 2;</code>
        */
-      public int getMessagesCount() {
+      public Builder setMessages(apollo.open_consultation.OpenConsultationOuterClass.Message value) {
         if (messagesBuilder_ == null) {
-          return messages_.size();
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          messages_ = value;
         } else {
-          return messagesBuilder_.getCount();
+          messagesBuilder_.setMessage(value);
         }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
       }
       /**
        * <pre>
        * 对话中的消息列表
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.Message getMessages(int index) {
-        if (messagesBuilder_ == null) {
-          return messages_.get(index);
-        } else {
-          return messagesBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <pre>
-       * 对话中的消息列表
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
+       * <code>.apollo.open_consultation.Message messages = 2;</code>
        */
       public Builder setMessages(
-          int index, apollo.open_consultation.OpenConsultationOuterClass.Message value) {
-        if (messagesBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureMessagesIsMutable();
-          messages_.set(index, value);
-          onChanged();
-        } else {
-          messagesBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 对话中的消息列表
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-       */
-      public Builder setMessages(
-          int index, apollo.open_consultation.OpenConsultationOuterClass.Message.Builder builderForValue) {
-        if (messagesBuilder_ == null) {
-          ensureMessagesIsMutable();
-          messages_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          messagesBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 对话中的消息列表
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-       */
-      public Builder addMessages(apollo.open_consultation.OpenConsultationOuterClass.Message value) {
-        if (messagesBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureMessagesIsMutable();
-          messages_.add(value);
-          onChanged();
-        } else {
-          messagesBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 对话中的消息列表
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-       */
-      public Builder addMessages(
-          int index, apollo.open_consultation.OpenConsultationOuterClass.Message value) {
-        if (messagesBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureMessagesIsMutable();
-          messages_.add(index, value);
-          onChanged();
-        } else {
-          messagesBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 对话中的消息列表
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-       */
-      public Builder addMessages(
           apollo.open_consultation.OpenConsultationOuterClass.Message.Builder builderForValue) {
         if (messagesBuilder_ == null) {
-          ensureMessagesIsMutable();
-          messages_.add(builderForValue.build());
-          onChanged();
+          messages_ = builderForValue.build();
         } else {
-          messagesBuilder_.addMessage(builderForValue.build());
+          messagesBuilder_.setMessage(builderForValue.build());
         }
+        bitField0_ |= 0x00000002;
+        onChanged();
         return this;
       }
       /**
@@ -1495,17 +1333,22 @@ public final class OpenConsultationOuterClass {
        * 对话中的消息列表
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
+       * <code>.apollo.open_consultation.Message messages = 2;</code>
        */
-      public Builder addMessages(
-          int index, apollo.open_consultation.OpenConsultationOuterClass.Message.Builder builderForValue) {
+      public Builder mergeMessages(apollo.open_consultation.OpenConsultationOuterClass.Message value) {
         if (messagesBuilder_ == null) {
-          ensureMessagesIsMutable();
-          messages_.add(index, builderForValue.build());
-          onChanged();
+          if (((bitField0_ & 0x00000002) != 0) &&
+            messages_ != null &&
+            messages_ != apollo.open_consultation.OpenConsultationOuterClass.Message.getDefaultInstance()) {
+            getMessagesBuilder().mergeFrom(value);
+          } else {
+            messages_ = value;
+          }
         } else {
-          messagesBuilder_.addMessage(index, builderForValue.build());
+          messagesBuilder_.mergeFrom(value);
         }
+        bitField0_ |= 0x00000002;
+        onChanged();
         return this;
       }
       /**
@@ -1513,92 +1356,43 @@ public final class OpenConsultationOuterClass {
        * 对话中的消息列表
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-       */
-      public Builder addAllMessages(
-          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.Message> values) {
-        if (messagesBuilder_ == null) {
-          ensureMessagesIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, messages_);
-          onChanged();
-        } else {
-          messagesBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 对话中的消息列表
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
+       * <code>.apollo.open_consultation.Message messages = 2;</code>
        */
       public Builder clearMessages() {
-        if (messagesBuilder_ == null) {
-          messages_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
-          onChanged();
-        } else {
-          messagesBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 对话中的消息列表
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-       */
-      public Builder removeMessages(int index) {
-        if (messagesBuilder_ == null) {
-          ensureMessagesIsMutable();
-          messages_.remove(index);
-          onChanged();
-        } else {
-          messagesBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 对话中的消息列表
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.Message.Builder getMessagesBuilder(
-          int index) {
-        return getMessagesFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <pre>
-       * 对话中的消息列表
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder getMessagesOrBuilder(
-          int index) {
-        if (messagesBuilder_ == null) {
-          return messages_.get(index);  } else {
-          return messagesBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <pre>
-       * 对话中的消息列表
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-       */
-      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder> 
-           getMessagesOrBuilderList() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        messages_ = null;
         if (messagesBuilder_ != null) {
-          return messagesBuilder_.getMessageOrBuilderList();
+          messagesBuilder_.dispose();
+          messagesBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 对话中的消息列表
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.Message messages = 2;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.Message.Builder getMessagesBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return getMessagesFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 对话中的消息列表
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.Message messages = 2;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder getMessagesOrBuilder() {
+        if (messagesBuilder_ != null) {
+          return messagesBuilder_.getMessageOrBuilder();
         } else {
-          return java.util.Collections.unmodifiableList(messages_);
+          return messages_ == null ?
+              apollo.open_consultation.OpenConsultationOuterClass.Message.getDefaultInstance() : messages_;
         }
       }
       /**
@@ -1606,43 +1400,15 @@ public final class OpenConsultationOuterClass {
        * 对话中的消息列表
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
+       * <code>.apollo.open_consultation.Message messages = 2;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.Message.Builder addMessagesBuilder() {
-        return getMessagesFieldBuilder().addBuilder(
-            apollo.open_consultation.OpenConsultationOuterClass.Message.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 对话中的消息列表
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.Message.Builder addMessagesBuilder(
-          int index) {
-        return getMessagesFieldBuilder().addBuilder(
-            index, apollo.open_consultation.OpenConsultationOuterClass.Message.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 对话中的消息列表
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.Message messages = 2;</code>
-       */
-      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Message.Builder> 
-           getMessagesBuilderList() {
-        return getMessagesFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilderV3<
+      private com.google.protobuf.SingleFieldBuilderV3<
           apollo.open_consultation.OpenConsultationOuterClass.Message, apollo.open_consultation.OpenConsultationOuterClass.Message.Builder, apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder> 
           getMessagesFieldBuilder() {
         if (messagesBuilder_ == null) {
-          messagesBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+          messagesBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
               apollo.open_consultation.OpenConsultationOuterClass.Message, apollo.open_consultation.OpenConsultationOuterClass.Message.Builder, apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder>(
-                  messages_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  getMessages(),
                   getParentForChildren(),
                   isClean());
           messages_ = null;
@@ -56068,7 +55834,7 @@ java.lang.String defaultValue) {
       "tion.proto\022\030apollo.open_consultation\032\033go" +
       "ogle/protobuf/empty.proto\032\034google/api/an" +
       "notations.proto\"\247\002\n\014Conversation\022\027\n\017conv" +
-      "ersation_id\030\001 \001(\t\0223\n\010messages\030\002 \003(\0132!.ap" +
+      "ersation_id\030\001 \001(\t\0223\n\010messages\030\002 \001(\0132!.ap" +
       "ollo.open_consultation.Message\022\r\n\005model\030" +
       "\003 \001(\t\0222\n\007context\030\004 \001(\0132!.apollo.open_con" +
       "sultation.Context\022\023\n\013suggestions\030\005 \003(\t\022E" +
