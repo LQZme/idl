@@ -243,11 +243,11 @@ message Context {
 
 // 基础信息
 message BaseInformation {
-  string uid = 1; // 用户唯一标志
-  double height = 2; // 用户身高
-  double weight = 3; // 用户体重
+  string patient_id = 1; // 患者id（唯一标志）
+  double height = 2; // 用户身高（cm）
+  double weight = 3; // 用户体重（cm）
   string birthday = 4; // 用户生日
-  int32  gender = 5; // 性别
+  int32 gender = 5; // 性别：1男 2女
 }
 
 // 历史病历
@@ -292,8 +292,8 @@ message BloodPressure {
 }
 
 // 心率
-message HeartRate{
-  int64 heart_rate = 1; // 心率
+message HeartRate {
+  int64 heart_rate = 1; // 心率（次/分钟）
 }
 
 // 问答模式信息
