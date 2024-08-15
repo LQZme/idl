@@ -49514,7 +49514,8 @@
 				},
 				"parts": {
 					"items": {
-						"type": "string"
+						"$ref": "#/definitions/open_consultationPart",
+						"type": "object"
 					},
 					"title": "消息内容的部分，可能是多段文本",
 					"type": "array"
@@ -49551,10 +49552,6 @@
 		},
 		"open_consultationConversation": {
 			"properties": {
-				"action": {
-					"title": "当前动作，比如 next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，提交用户输入以进行处理或存储）、reset（重置对话状态。例如，清除当前对话上下文并开始新对话）",
-					"type": "string"
-				},
 				"context": {
 					"$ref": "#/definitions/open_consultationContext",
 					"title": "上下文"
@@ -49585,10 +49582,6 @@
 				},
 				"model": {
 					"title": "使用的模型名称或标识 默认 auto",
-					"type": "string"
-				},
-				"parent_message_id": {
-					"title": "父消息的 ID，用于保持上下文",
 					"type": "string"
 				},
 				"suggestions": {
@@ -49744,9 +49737,9 @@
 					"type": "string"
 				},
 				"check_time": {
-					"format": "double",
+					"format": "int64",
 					"title": "检查时间（时间戳）",
-					"type": "number"
+					"type": "string"
 				},
 				"check_type": {
 					"title": "检查类型 红外、舌面、脉、经络、血压、心率",
@@ -49781,8 +49774,16 @@
 		},
 		"open_consultationMedicalHistory": {
 			"properties": {
+				"auxiliary_inspection": {
+					"title": "辅助检查",
+					"type": "string"
+				},
 				"chinese_disease_name": {
 					"title": "中医诊断 chinese_disease_name",
+					"type": "string"
+				},
+				"chinese_syndrome": {
+					"title": "中医证候",
 					"type": "string"
 				},
 				"current_medical_history": {
@@ -49819,9 +49820,9 @@
 					"type": "string"
 				},
 				"visit_time": {
-					"format": "double",
+					"format": "int64",
 					"title": "就诊时间（时间戳）",
-					"type": "number"
+					"type": "string"
 				},
 				"western_disease_name": {
 					"title": "西医诊断 western_disease_name",
@@ -49842,17 +49843,13 @@
 					"title": "消息的内容"
 				},
 				"create_time": {
-					"format": "double",
+					"format": "int64",
 					"title": "消息的创建时间（时间戳）",
-					"type": "number"
+					"type": "string"
 				},
 				"end_turn": {
 					"title": "是否结束了当前回合",
 					"type": "boolean"
-				},
-				"id": {
-					"title": "消息的唯一标识符",
-					"type": "string"
 				},
 				"is_complete": {
 					"title": "消息是否完成",
@@ -49870,9 +49867,9 @@
 					"type": "string"
 				},
 				"update_time": {
-					"format": "double",
+					"format": "int64",
 					"title": "消息的更新时间，通常为 null（时间戳）",
-					"type": "number"
+					"type": "string"
 				},
 				"weight": {
 					"format": "int32",
@@ -49889,6 +49886,27 @@
 					"type": "string"
 				},
 				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"open_consultationPart": {
+			"properties": {
+				"flag": {
+					"title": "标记用户的输入是否是有效信息，默认传入空字符串",
+					"type": "string"
+				},
+				"message_id": {
+					"title": "消息的唯一标识符",
+					"type": "string"
+				},
+				"parent_message_id": {
+					"title": "父消息的ID，用于保持上下文",
+					"type": "string"
+				},
+				"question": {
+					"title": "用户输入",
 					"type": "string"
 				}
 			},

@@ -29,15 +29,13 @@ type Conversation struct {
 	unknownFields protoimpl.UnknownFields
 
 	ConversationId     string            `protobuf:"bytes,1,opt,name=conversation_id,json=conversationId,proto3" json:"conversation_id,omitempty"`             // 对话的唯一标识符
-	Action             string            `protobuf:"bytes,2,opt,name=action,proto3" json:"action,omitempty"`                                                   // 当前动作，比如 next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，提交用户输入以进行处理或存储）、reset（重置对话状态。例如，清除当前对话上下文并开始新对话）
-	ParentMessageId    string            `protobuf:"bytes,3,opt,name=parent_message_id,json=parentMessageId,proto3" json:"parent_message_id,omitempty"`        // 父消息的 ID，用于保持上下文
-	Messages           []*Message        `protobuf:"bytes,4,rep,name=messages,proto3" json:"messages,omitempty"`                                               // 对话中的消息列表
-	Model              string            `protobuf:"bytes,5,opt,name=model,proto3" json:"model,omitempty"`                                                     // 使用的模型名称或标识 默认 auto
-	Context            *Context          `protobuf:"bytes,6,opt,name=context,proto3" json:"context,omitempty"`                                                 // 上下文
-	Suggestions        []string          `protobuf:"bytes,7,rep,name=suggestions,proto3" json:"suggestions,omitempty"`                                         // 系统提供的建议 默认空
-	ConversationMode   *ConversationMode `protobuf:"bytes,8,opt,name=conversation_mode,json=conversationMode,proto3" json:"conversation_mode,omitempty"`       // 对话模式信息
-	ConversationOrigin string            `protobuf:"bytes,9,opt,name=conversation_origin,json=conversationOrigin,proto3" json:"conversation_origin,omitempty"` // 对话的起源或来源 web、mobile、api或者空
-	Error              string            `protobuf:"bytes,10,opt,name=error,proto3" json:"error,omitempty"`                                                    // 错误信息，如果有的话
+	Messages           []*Message        `protobuf:"bytes,2,rep,name=messages,proto3" json:"messages,omitempty"`                                               // 对话中的消息列表
+	Model              string            `protobuf:"bytes,3,opt,name=model,proto3" json:"model,omitempty"`                                                     // 使用的模型名称或标识 默认 auto
+	Context            *Context          `protobuf:"bytes,4,opt,name=context,proto3" json:"context,omitempty"`                                                 // 上下文
+	Suggestions        []string          `protobuf:"bytes,5,rep,name=suggestions,proto3" json:"suggestions,omitempty"`                                         // 系统提供的建议 默认空
+	ConversationMode   *ConversationMode `protobuf:"bytes,6,opt,name=conversation_mode,json=conversationMode,proto3" json:"conversation_mode,omitempty"`       // 对话模式信息
+	ConversationOrigin string            `protobuf:"bytes,7,opt,name=conversation_origin,json=conversationOrigin,proto3" json:"conversation_origin,omitempty"` // 对话的起源或来源 web、mobile、api或者空
+	Error              string            `protobuf:"bytes,8,opt,name=error,proto3" json:"error,omitempty"`                                                     // 错误信息，如果有的话
 }
 
 func (x *Conversation) Reset() {
@@ -75,20 +73,6 @@ func (*Conversation) Descriptor() ([]byte, []int) {
 func (x *Conversation) GetConversationId() string {
 	if x != nil {
 		return x.ConversationId
-	}
-	return ""
-}
-
-func (x *Conversation) GetAction() string {
-	if x != nil {
-		return x.Action
-	}
-	return ""
-}
-
-func (x *Conversation) GetParentMessageId() string {
-	if x != nil {
-		return x.ParentMessageId
 	}
 	return ""
 }
@@ -148,16 +132,15 @@ type Message struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Id         string            `protobuf:"bytes,1,opt,name=id,proto3" json:"id,omitempty"`                                                                                                     // 消息的唯一标识符
-	Author     *Author           `protobuf:"bytes,2,opt,name=author,proto3" json:"author,omitempty"`                                                                                             // 消息的作者信息
-	Content    *Content          `protobuf:"bytes,3,opt,name=content,proto3" json:"content,omitempty"`                                                                                           // 消息的内容
-	Metadata   map[string]string `protobuf:"bytes,4,rep,name=metadata,proto3" json:"metadata,omitempty" protobuf_key:"bytes,1,opt,name=key,proto3" protobuf_val:"bytes,2,opt,name=value,proto3"` // 额外的元数据
-	CreateTime float64           `protobuf:"fixed64,5,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"`                                                                 // 消息的创建时间（时间戳）
-	UpdateTime float64           `protobuf:"fixed64,6,opt,name=update_time,json=updateTime,proto3" json:"update_time,omitempty"`                                                                 // 消息的更新时间，通常为 null（时间戳）
-	Status     string            `protobuf:"bytes,7,opt,name=status,proto3" json:"status,omitempty"`                                                                                             // 消息的处理状态（如 "finished_successfully"）
-	EndTurn    bool              `protobuf:"varint,8,opt,name=end_turn,json=endTurn,proto3" json:"end_turn,omitempty"`                                                                           // 是否结束了当前回合
-	Weight     int32             `protobuf:"varint,9,opt,name=weight,proto3" json:"weight,omitempty"`                                                                                            // 消息的权重或优先级
-	IsComplete bool              `protobuf:"varint,10,opt,name=is_complete,json=isComplete,proto3" json:"is_complete,omitempty"`                                                                 // 消息是否完成
+	Author     *Author           `protobuf:"bytes,1,opt,name=author,proto3" json:"author,omitempty"`                                                                                             // 消息的作者信息
+	Content    *Content          `protobuf:"bytes,2,opt,name=content,proto3" json:"content,omitempty"`                                                                                           // 消息的内容
+	Metadata   map[string]string `protobuf:"bytes,3,rep,name=metadata,proto3" json:"metadata,omitempty" protobuf_key:"bytes,1,opt,name=key,proto3" protobuf_val:"bytes,2,opt,name=value,proto3"` // 额外的元数据
+	CreateTime int64             `protobuf:"varint,4,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"`                                                                  // 消息的创建时间（时间戳）
+	UpdateTime int64             `protobuf:"varint,5,opt,name=update_time,json=updateTime,proto3" json:"update_time,omitempty"`                                                                  // 消息的更新时间，通常为 null（时间戳）
+	Status     string            `protobuf:"bytes,6,opt,name=status,proto3" json:"status,omitempty"`                                                                                             // 消息的处理状态（如 "finished_successfully"）
+	EndTurn    bool              `protobuf:"varint,7,opt,name=end_turn,json=endTurn,proto3" json:"end_turn,omitempty"`                                                                           // 是否结束了当前回合
+	Weight     int32             `protobuf:"varint,8,opt,name=weight,proto3" json:"weight,omitempty"`                                                                                            // 消息的权重或优先级
+	IsComplete bool              `protobuf:"varint,9,opt,name=is_complete,json=isComplete,proto3" json:"is_complete,omitempty"`                                                                  // 消息是否完成
 }
 
 func (x *Message) Reset() {
@@ -192,13 +175,6 @@ func (*Message) Descriptor() ([]byte, []int) {
 	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{1}
 }
 
-func (x *Message) GetId() string {
-	if x != nil {
-		return x.Id
-	}
-	return ""
-}
-
 func (x *Message) GetAuthor() *Author {
 	if x != nil {
 		return x.Author
@@ -220,14 +196,14 @@ func (x *Message) GetMetadata() map[string]string {
 	return nil
 }
 
-func (x *Message) GetCreateTime() float64 {
+func (x *Message) GetCreateTime() int64 {
 	if x != nil {
 		return x.CreateTime
 	}
 	return 0
 }
 
-func (x *Message) GetUpdateTime() float64 {
+func (x *Message) GetUpdateTime() int64 {
 	if x != nil {
 		return x.UpdateTime
 	}
@@ -269,7 +245,7 @@ type Content struct {
 	unknownFields protoimpl.UnknownFields
 
 	ContentType     string           `protobuf:"bytes,1,opt,name=content_type,json=contentType,proto3" json:"content_type,omitempty"`               // 内容的类型：text文本 record电子病历 diagnosis诊断
-	Parts           []string         `protobuf:"bytes,2,rep,name=parts,proto3" json:"parts,omitempty"`                                              // 消息内容的部分，可能是多段文本
+	Parts           []*Part          `protobuf:"bytes,2,rep,name=parts,proto3" json:"parts,omitempty"`                                              // 消息内容的部分，可能是多段文本
 	AiMedicalRecord *AiMedicalRecord `protobuf:"bytes,3,opt,name=ai_medical_record,json=aiMedicalRecord,proto3" json:"ai_medical_record,omitempty"` // 电子病历信息
 	DiagnosisResult *DiagnosisResult `protobuf:"bytes,4,opt,name=diagnosis_result,json=diagnosisResult,proto3" json:"diagnosis_result,omitempty"`   // 诊断结果
 }
@@ -313,7 +289,7 @@ func (x *Content) GetContentType() string {
 	return ""
 }
 
-func (x *Content) GetParts() []string {
+func (x *Content) GetParts() []*Part {
 	if x != nil {
 		return x.Parts
 	}
@@ -332,6 +308,77 @@ func (x *Content) GetDiagnosisResult() *DiagnosisResult {
 		return x.DiagnosisResult
 	}
 	return nil
+}
+
+type Part struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	MessageId       string `protobuf:"bytes,1,opt,name=message_id,json=messageId,proto3" json:"message_id,omitempty"`                     // 消息的唯一标识符
+	ParentMessageId string `protobuf:"bytes,2,opt,name=parent_message_id,json=parentMessageId,proto3" json:"parent_message_id,omitempty"` // 父消息的ID，用于保持上下文
+	Question        string `protobuf:"bytes,3,opt,name=question,proto3" json:"question,omitempty"`                                        // 用户输入
+	Flag            string `protobuf:"bytes,4,opt,name=flag,proto3" json:"flag,omitempty"`                                                // 标记用户的输入是否是有效信息，默认传入空字符串
+}
+
+func (x *Part) Reset() {
+	*x = Part{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[3]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *Part) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*Part) ProtoMessage() {}
+
+func (x *Part) ProtoReflect() protoreflect.Message {
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[3]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use Part.ProtoReflect.Descriptor instead.
+func (*Part) Descriptor() ([]byte, []int) {
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{3}
+}
+
+func (x *Part) GetMessageId() string {
+	if x != nil {
+		return x.MessageId
+	}
+	return ""
+}
+
+func (x *Part) GetParentMessageId() string {
+	if x != nil {
+		return x.ParentMessageId
+	}
+	return ""
+}
+
+func (x *Part) GetQuestion() string {
+	if x != nil {
+		return x.Question
+	}
+	return ""
+}
+
+func (x *Part) GetFlag() string {
+	if x != nil {
+		return x.Flag
+	}
+	return ""
 }
 
 // 电子病历
@@ -353,7 +400,7 @@ type AiMedicalRecord struct {
 func (x *AiMedicalRecord) Reset() {
 	*x = AiMedicalRecord{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[3]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[4]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -366,7 +413,7 @@ func (x *AiMedicalRecord) String() string {
 func (*AiMedicalRecord) ProtoMessage() {}
 
 func (x *AiMedicalRecord) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[3]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[4]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -379,7 +426,7 @@ func (x *AiMedicalRecord) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use AiMedicalRecord.ProtoReflect.Descriptor instead.
 func (*AiMedicalRecord) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{3}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *AiMedicalRecord) GetMainSuit() string {
@@ -454,7 +501,7 @@ type DiagnosisResult struct {
 func (x *DiagnosisResult) Reset() {
 	*x = DiagnosisResult{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[4]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[5]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -467,7 +514,7 @@ func (x *DiagnosisResult) String() string {
 func (*DiagnosisResult) ProtoMessage() {}
 
 func (x *DiagnosisResult) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[4]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[5]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -480,7 +527,7 @@ func (x *DiagnosisResult) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DiagnosisResult.ProtoReflect.Descriptor instead.
 func (*DiagnosisResult) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{4}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *DiagnosisResult) GetSimilarMedicalRecommend() []*SimilarMedicalRecommend {
@@ -550,7 +597,7 @@ type SimilarMedicalRecommend struct {
 func (x *SimilarMedicalRecommend) Reset() {
 	*x = SimilarMedicalRecommend{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[5]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[6]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -563,7 +610,7 @@ func (x *SimilarMedicalRecommend) String() string {
 func (*SimilarMedicalRecommend) ProtoMessage() {}
 
 func (x *SimilarMedicalRecommend) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[5]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[6]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -576,7 +623,7 @@ func (x *SimilarMedicalRecommend) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use SimilarMedicalRecommend.ProtoReflect.Descriptor instead.
 func (*SimilarMedicalRecommend) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{5}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *SimilarMedicalRecommend) GetCoding() []int32 {
@@ -745,7 +792,7 @@ type Symptom struct {
 func (x *Symptom) Reset() {
 	*x = Symptom{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[6]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[7]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -758,7 +805,7 @@ func (x *Symptom) String() string {
 func (*Symptom) ProtoMessage() {}
 
 func (x *Symptom) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[6]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[7]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -771,7 +818,7 @@ func (x *Symptom) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Symptom.ProtoReflect.Descriptor instead.
 func (*Symptom) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{6}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{7}
 }
 
 func (x *Symptom) GetName() string {
@@ -800,7 +847,7 @@ type WesternDiseaseName struct {
 func (x *WesternDiseaseName) Reset() {
 	*x = WesternDiseaseName{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[7]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[8]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -813,7 +860,7 @@ func (x *WesternDiseaseName) String() string {
 func (*WesternDiseaseName) ProtoMessage() {}
 
 func (x *WesternDiseaseName) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[7]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[8]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -826,7 +873,7 @@ func (x *WesternDiseaseName) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use WesternDiseaseName.ProtoReflect.Descriptor instead.
 func (*WesternDiseaseName) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{7}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *WesternDiseaseName) GetName() string {
@@ -855,7 +902,7 @@ type ChineseDiseaseName struct {
 func (x *ChineseDiseaseName) Reset() {
 	*x = ChineseDiseaseName{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[8]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[9]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -868,7 +915,7 @@ func (x *ChineseDiseaseName) String() string {
 func (*ChineseDiseaseName) ProtoMessage() {}
 
 func (x *ChineseDiseaseName) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[8]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[9]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -881,7 +928,7 @@ func (x *ChineseDiseaseName) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ChineseDiseaseName.ProtoReflect.Descriptor instead.
 func (*ChineseDiseaseName) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{8}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *ChineseDiseaseName) GetName() string {
@@ -912,7 +959,7 @@ type PrescriptionInfo struct {
 func (x *PrescriptionInfo) Reset() {
 	*x = PrescriptionInfo{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[9]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[10]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -925,7 +972,7 @@ func (x *PrescriptionInfo) String() string {
 func (*PrescriptionInfo) ProtoMessage() {}
 
 func (x *PrescriptionInfo) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[9]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[10]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -938,7 +985,7 @@ func (x *PrescriptionInfo) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PrescriptionInfo.ProtoReflect.Descriptor instead.
 func (*PrescriptionInfo) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{9}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{10}
 }
 
 func (x *PrescriptionInfo) GetName() string {
@@ -983,7 +1030,7 @@ type Data struct {
 func (x *Data) Reset() {
 	*x = Data{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[10]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[11]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -996,7 +1043,7 @@ func (x *Data) String() string {
 func (*Data) ProtoMessage() {}
 
 func (x *Data) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[10]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[11]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1009,7 +1056,7 @@ func (x *Data) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Data.ProtoReflect.Descriptor instead.
 func (*Data) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{10}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{11}
 }
 
 func (x *Data) GetName() string {
@@ -1052,7 +1099,7 @@ type DisplayPrescriptionInfo struct {
 func (x *DisplayPrescriptionInfo) Reset() {
 	*x = DisplayPrescriptionInfo{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[11]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[12]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1065,7 +1112,7 @@ func (x *DisplayPrescriptionInfo) String() string {
 func (*DisplayPrescriptionInfo) ProtoMessage() {}
 
 func (x *DisplayPrescriptionInfo) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[11]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[12]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1078,7 +1125,7 @@ func (x *DisplayPrescriptionInfo) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DisplayPrescriptionInfo.ProtoReflect.Descriptor instead.
 func (*DisplayPrescriptionInfo) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{11}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{12}
 }
 
 func (x *DisplayPrescriptionInfo) GetName() string {
@@ -1120,7 +1167,7 @@ type AiRecommend struct {
 func (x *AiRecommend) Reset() {
 	*x = AiRecommend{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[12]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[13]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1133,7 +1180,7 @@ func (x *AiRecommend) String() string {
 func (*AiRecommend) ProtoMessage() {}
 
 func (x *AiRecommend) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[12]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[13]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1146,7 +1193,7 @@ func (x *AiRecommend) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use AiRecommend.ProtoReflect.Descriptor instead.
 func (*AiRecommend) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{12}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{13}
 }
 
 func (x *AiRecommend) GetSymptom() []*Symptom {
@@ -1269,7 +1316,7 @@ type RecommendedRecipe struct {
 func (x *RecommendedRecipe) Reset() {
 	*x = RecommendedRecipe{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[13]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[14]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1282,7 +1329,7 @@ func (x *RecommendedRecipe) String() string {
 func (*RecommendedRecipe) ProtoMessage() {}
 
 func (x *RecommendedRecipe) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[13]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[14]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1295,7 +1342,7 @@ func (x *RecommendedRecipe) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RecommendedRecipe.ProtoReflect.Descriptor instead.
 func (*RecommendedRecipe) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{13}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{14}
 }
 
 func (x *RecommendedRecipe) GetName() string {
@@ -1346,7 +1393,7 @@ type ChinesePatentMedicine struct {
 func (x *ChinesePatentMedicine) Reset() {
 	*x = ChinesePatentMedicine{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[14]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[15]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1359,7 +1406,7 @@ func (x *ChinesePatentMedicine) String() string {
 func (*ChinesePatentMedicine) ProtoMessage() {}
 
 func (x *ChinesePatentMedicine) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[14]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[15]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1372,7 +1419,7 @@ func (x *ChinesePatentMedicine) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ChinesePatentMedicine.ProtoReflect.Descriptor instead.
 func (*ChinesePatentMedicine) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{14}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{15}
 }
 
 func (x *ChinesePatentMedicine) GetName() string {
@@ -1411,7 +1458,7 @@ type Teabag struct {
 func (x *Teabag) Reset() {
 	*x = Teabag{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[15]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[16]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1424,7 +1471,7 @@ func (x *Teabag) String() string {
 func (*Teabag) ProtoMessage() {}
 
 func (x *Teabag) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[15]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[16]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1437,7 +1484,7 @@ func (x *Teabag) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Teabag.ProtoReflect.Descriptor instead.
 func (*Teabag) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{15}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{16}
 }
 
 func (x *Teabag) GetName() string {
@@ -1492,7 +1539,7 @@ type AcupointMassage struct {
 func (x *AcupointMassage) Reset() {
 	*x = AcupointMassage{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[16]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[17]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1505,7 +1552,7 @@ func (x *AcupointMassage) String() string {
 func (*AcupointMassage) ProtoMessage() {}
 
 func (x *AcupointMassage) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[16]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[17]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1518,7 +1565,7 @@ func (x *AcupointMassage) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use AcupointMassage.ProtoReflect.Descriptor instead.
 func (*AcupointMassage) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{16}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{17}
 }
 
 func (x *AcupointMassage) GetName() string {
@@ -1583,7 +1630,7 @@ type Diet struct {
 func (x *Diet) Reset() {
 	*x = Diet{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[17]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[18]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1596,7 +1643,7 @@ func (x *Diet) String() string {
 func (*Diet) ProtoMessage() {}
 
 func (x *Diet) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[17]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[18]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1609,7 +1656,7 @@ func (x *Diet) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Diet.ProtoReflect.Descriptor instead.
 func (*Diet) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{17}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{18}
 }
 
 func (x *Diet) GetDietaryAdvice() string {
@@ -1654,7 +1701,7 @@ type TeachingMaterial struct {
 func (x *TeachingMaterial) Reset() {
 	*x = TeachingMaterial{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[18]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[19]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1667,7 +1714,7 @@ func (x *TeachingMaterial) String() string {
 func (*TeachingMaterial) ProtoMessage() {}
 
 func (x *TeachingMaterial) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[18]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[19]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1680,7 +1727,7 @@ func (x *TeachingMaterial) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use TeachingMaterial.ProtoReflect.Descriptor instead.
 func (*TeachingMaterial) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{18}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{19}
 }
 
 func (x *TeachingMaterial) GetCoding() []int32 {
@@ -1772,7 +1819,7 @@ type OtherName struct {
 func (x *OtherName) Reset() {
 	*x = OtherName{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[19]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[20]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1785,7 +1832,7 @@ func (x *OtherName) String() string {
 func (*OtherName) ProtoMessage() {}
 
 func (x *OtherName) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[19]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[20]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1798,7 +1845,7 @@ func (x *OtherName) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use OtherName.ProtoReflect.Descriptor instead.
 func (*OtherName) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{19}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{20}
 }
 
 func (x *OtherName) GetName() string {
@@ -1827,7 +1874,7 @@ type Author struct {
 func (x *Author) Reset() {
 	*x = Author{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[20]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[21]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1840,7 +1887,7 @@ func (x *Author) String() string {
 func (*Author) ProtoMessage() {}
 
 func (x *Author) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[20]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[21]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1853,7 +1900,7 @@ func (x *Author) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Author.ProtoReflect.Descriptor instead.
 func (*Author) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{20}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{21}
 }
 
 func (x *Author) GetRole() string {
@@ -1875,7 +1922,7 @@ type ProperFood struct {
 func (x *ProperFood) Reset() {
 	*x = ProperFood{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[21]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[22]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1888,7 +1935,7 @@ func (x *ProperFood) String() string {
 func (*ProperFood) ProtoMessage() {}
 
 func (x *ProperFood) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[21]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[22]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1901,7 +1948,7 @@ func (x *ProperFood) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ProperFood.ProtoReflect.Descriptor instead.
 func (*ProperFood) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{21}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{22}
 }
 
 func (x *ProperFood) GetCategory() string {
@@ -1930,7 +1977,7 @@ type Avoid struct {
 func (x *Avoid) Reset() {
 	*x = Avoid{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[22]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[23]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1943,7 +1990,7 @@ func (x *Avoid) String() string {
 func (*Avoid) ProtoMessage() {}
 
 func (x *Avoid) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[22]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[23]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1956,7 +2003,7 @@ func (x *Avoid) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Avoid.ProtoReflect.Descriptor instead.
 func (*Avoid) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{22}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{23}
 }
 
 func (x *Avoid) GetCategory() string {
@@ -1985,7 +2032,7 @@ type Food struct {
 func (x *Food) Reset() {
 	*x = Food{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[23]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[24]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1998,7 +2045,7 @@ func (x *Food) String() string {
 func (*Food) ProtoMessage() {}
 
 func (x *Food) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[23]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[24]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2011,7 +2058,7 @@ func (x *Food) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Food.ProtoReflect.Descriptor instead.
 func (*Food) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{23}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{24}
 }
 
 func (x *Food) GetName() string {
@@ -2042,7 +2089,7 @@ type Context struct {
 func (x *Context) Reset() {
 	*x = Context{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[24]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[25]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -2055,7 +2102,7 @@ func (x *Context) String() string {
 func (*Context) ProtoMessage() {}
 
 func (x *Context) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[24]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[25]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2068,7 +2115,7 @@ func (x *Context) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Context.ProtoReflect.Descriptor instead.
 func (*Context) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{24}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{25}
 }
 
 func (x *Context) GetBase() *BaseInformation {
@@ -2108,7 +2155,7 @@ type BaseInformation struct {
 func (x *BaseInformation) Reset() {
 	*x = BaseInformation{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[25]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[26]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -2121,7 +2168,7 @@ func (x *BaseInformation) String() string {
 func (*BaseInformation) ProtoMessage() {}
 
 func (x *BaseInformation) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[25]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[26]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2134,7 +2181,7 @@ func (x *BaseInformation) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use BaseInformation.ProtoReflect.Descriptor instead.
 func (*BaseInformation) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{25}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{26}
 }
 
 func (x *BaseInformation) GetUid() string {
@@ -2178,23 +2225,25 @@ type MedicalHistory struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	MedicalRecordId       int64   `protobuf:"varint,1,opt,name=medical_record_id,json=medicalRecordId,proto3" json:"medical_record_id,omitempty"`                  // 病历id
-	OutpatientNo          string  `protobuf:"bytes,2,opt,name=outpatient_no,json=outpatientNo,proto3" json:"outpatient_no,omitempty"`                              // 就诊流水号
-	VisitTime             float64 `protobuf:"fixed64,3,opt,name=visit_time,json=visitTime,proto3" json:"visit_time,omitempty"`                                     // 就诊时间（时间戳）
-	MainSuit              string  `protobuf:"bytes,4,opt,name=main_suit,json=mainSuit,proto3" json:"main_suit,omitempty"`                                          // 主诉
-	CurrentMedicalHistory string  `protobuf:"bytes,5,opt,name=current_medical_history,json=currentMedicalHistory,proto3" json:"current_medical_history,omitempty"` // 现病史
-	PastHistory           string  `protobuf:"bytes,6,opt,name=past_history,json=pastHistory,proto3" json:"past_history,omitempty"`                                 // 既往史
-	ChineseDiseaseName    string  `protobuf:"bytes,7,opt,name=chinese_disease_name,json=chineseDiseaseName,proto3" json:"chinese_disease_name,omitempty"`          // 中医诊断 chinese_disease_name
-	WesternDiseaseName    string  `protobuf:"bytes,8,opt,name=western_disease_name,json=westernDiseaseName,proto3" json:"western_disease_name,omitempty"`          // 西医诊断 western_disease_name
-	PhysicalExamination   string  `protobuf:"bytes,9,opt,name=physical_examination,json=physicalExamination,proto3" json:"physical_examination,omitempty"`         // 体格检查
-	FourDiagnostic        string  `protobuf:"bytes,10,opt,name=four_diagnostic,json=fourDiagnostic,proto3" json:"four_diagnostic,omitempty"`                       // 中医四诊 舌 tongue、脉 pulse
-	Treatment             string  `protobuf:"bytes,11,opt,name=treatment,proto3" json:"treatment,omitempty"`                                                       // 治法治则
+	MedicalRecordId       int64  `protobuf:"varint,1,opt,name=medical_record_id,json=medicalRecordId,proto3" json:"medical_record_id,omitempty"`                  // 病历id
+	OutpatientNo          string `protobuf:"bytes,2,opt,name=outpatient_no,json=outpatientNo,proto3" json:"outpatient_no,omitempty"`                              // 就诊流水号
+	VisitTime             int64  `protobuf:"varint,3,opt,name=visit_time,json=visitTime,proto3" json:"visit_time,omitempty"`                                      // 就诊时间（时间戳）
+	MainSuit              string `protobuf:"bytes,4,opt,name=main_suit,json=mainSuit,proto3" json:"main_suit,omitempty"`                                          // 主诉
+	CurrentMedicalHistory string `protobuf:"bytes,5,opt,name=current_medical_history,json=currentMedicalHistory,proto3" json:"current_medical_history,omitempty"` // 现病史
+	PastHistory           string `protobuf:"bytes,6,opt,name=past_history,json=pastHistory,proto3" json:"past_history,omitempty"`                                 // 既往史
+	ChineseDiseaseName    string `protobuf:"bytes,7,opt,name=chinese_disease_name,json=chineseDiseaseName,proto3" json:"chinese_disease_name,omitempty"`          // 中医诊断 chinese_disease_name
+	ChineseSyndrome       string `protobuf:"bytes,8,opt,name=chinese_syndrome,json=chineseSyndrome,proto3" json:"chinese_syndrome,omitempty"`                     // 中医证候
+	WesternDiseaseName    string `protobuf:"bytes,9,opt,name=western_disease_name,json=westernDiseaseName,proto3" json:"western_disease_name,omitempty"`          // 西医诊断 western_disease_name
+	PhysicalExamination   string `protobuf:"bytes,10,opt,name=physical_examination,json=physicalExamination,proto3" json:"physical_examination,omitempty"`        // 体格检查
+	AuxiliaryInspection   string `protobuf:"bytes,11,opt,name=auxiliary_inspection,json=auxiliaryInspection,proto3" json:"auxiliary_inspection,omitempty"`        //辅助检查
+	FourDiagnostic        string `protobuf:"bytes,12,opt,name=four_diagnostic,json=fourDiagnostic,proto3" json:"four_diagnostic,omitempty"`                       // 中医四诊 舌 tongue、脉 pulse
+	Treatment             string `protobuf:"bytes,13,opt,name=treatment,proto3" json:"treatment,omitempty"`                                                       // 治法治则
 }
 
 func (x *MedicalHistory) Reset() {
 	*x = MedicalHistory{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[26]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[27]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -2207,7 +2256,7 @@ func (x *MedicalHistory) String() string {
 func (*MedicalHistory) ProtoMessage() {}
 
 func (x *MedicalHistory) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[26]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[27]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2220,7 +2269,7 @@ func (x *MedicalHistory) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use MedicalHistory.ProtoReflect.Descriptor instead.
 func (*MedicalHistory) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{26}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{27}
 }
 
 func (x *MedicalHistory) GetMedicalRecordId() int64 {
@@ -2237,7 +2286,7 @@ func (x *MedicalHistory) GetOutpatientNo() string {
 	return ""
 }
 
-func (x *MedicalHistory) GetVisitTime() float64 {
+func (x *MedicalHistory) GetVisitTime() int64 {
 	if x != nil {
 		return x.VisitTime
 	}
@@ -2272,6 +2321,13 @@ func (x *MedicalHistory) GetChineseDiseaseName() string {
 	return ""
 }
 
+func (x *MedicalHistory) GetChineseSyndrome() string {
+	if x != nil {
+		return x.ChineseSyndrome
+	}
+	return ""
+}
+
 func (x *MedicalHistory) GetWesternDiseaseName() string {
 	if x != nil {
 		return x.WesternDiseaseName
@@ -2282,6 +2338,13 @@ func (x *MedicalHistory) GetWesternDiseaseName() string {
 func (x *MedicalHistory) GetPhysicalExamination() string {
 	if x != nil {
 		return x.PhysicalExamination
+	}
+	return ""
+}
+
+func (x *MedicalHistory) GetAuxiliaryInspection() string {
+	if x != nil {
+		return x.AuxiliaryInspection
 	}
 	return ""
 }
@@ -2307,7 +2370,7 @@ type Inspect struct {
 
 	OutpatientNo   string         `protobuf:"bytes,1,opt,name=outpatient_no,json=outpatientNo,proto3" json:"outpatient_no,omitempty"`       // 就诊流水号
 	CheckId        string         `protobuf:"bytes,2,opt,name=check_id,json=checkId,proto3" json:"check_id,omitempty"`                      // 检查号
-	CheckTime      float64        `protobuf:"fixed64,3,opt,name=check_time,json=checkTime,proto3" json:"check_time,omitempty"`              // 检查时间（时间戳）
+	CheckTime      int64          `protobuf:"varint,3,opt,name=check_time,json=checkTime,proto3" json:"check_time,omitempty"`               // 检查时间（时间戳）
 	CheckType      string         `protobuf:"bytes,4,opt,name=check_type,json=checkType,proto3" json:"check_type,omitempty"`                // 检查类型 红外、舌面、脉、经络、血压、心率
 	CheckSign      string         `protobuf:"bytes,5,opt,name=check_sign,json=checkSign,proto3" json:"check_sign,omitempty"`                // 检查标志 全身、头面、舌面、脉、经络
 	InfraredResult *AlgoData      `protobuf:"bytes,8,opt,name=infrared_result,json=infraredResult,proto3" json:"infrared_result,omitempty"` // 红外数据
@@ -2321,7 +2384,7 @@ type Inspect struct {
 func (x *Inspect) Reset() {
 	*x = Inspect{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[27]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[28]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -2334,7 +2397,7 @@ func (x *Inspect) String() string {
 func (*Inspect) ProtoMessage() {}
 
 func (x *Inspect) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[27]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[28]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2347,7 +2410,7 @@ func (x *Inspect) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Inspect.ProtoReflect.Descriptor instead.
 func (*Inspect) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{27}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{28}
 }
 
 func (x *Inspect) GetOutpatientNo() string {
@@ -2364,7 +2427,7 @@ func (x *Inspect) GetCheckId() string {
 	return ""
 }
 
-func (x *Inspect) GetCheckTime() float64 {
+func (x *Inspect) GetCheckTime() int64 {
 	if x != nil {
 		return x.CheckTime
 	}
@@ -2438,7 +2501,7 @@ type AlgoData struct {
 func (x *AlgoData) Reset() {
 	*x = AlgoData{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[28]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[29]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -2451,7 +2514,7 @@ func (x *AlgoData) String() string {
 func (*AlgoData) ProtoMessage() {}
 
 func (x *AlgoData) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[28]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[29]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2464,7 +2527,7 @@ func (x *AlgoData) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use AlgoData.ProtoReflect.Descriptor instead.
 func (*AlgoData) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{28}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{29}
 }
 
 func (x *AlgoData) GetResult() string {
@@ -2487,7 +2550,7 @@ type BloodPressure struct {
 func (x *BloodPressure) Reset() {
 	*x = BloodPressure{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[29]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[30]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -2500,7 +2563,7 @@ func (x *BloodPressure) String() string {
 func (*BloodPressure) ProtoMessage() {}
 
 func (x *BloodPressure) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[29]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[30]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2513,7 +2576,7 @@ func (x *BloodPressure) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use BloodPressure.ProtoReflect.Descriptor instead.
 func (*BloodPressure) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{29}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{30}
 }
 
 func (x *BloodPressure) GetSystolicPressure() int64 {
@@ -2542,7 +2605,7 @@ type HeartRate struct {
 func (x *HeartRate) Reset() {
 	*x = HeartRate{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[30]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[31]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -2555,7 +2618,7 @@ func (x *HeartRate) String() string {
 func (*HeartRate) ProtoMessage() {}
 
 func (x *HeartRate) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[30]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[31]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2568,7 +2631,7 @@ func (x *HeartRate) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use HeartRate.ProtoReflect.Descriptor instead.
 func (*HeartRate) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{30}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{31}
 }
 
 func (x *HeartRate) GetHeartRate() int64 {
@@ -2590,7 +2653,7 @@ type ConversationMode struct {
 func (x *ConversationMode) Reset() {
 	*x = ConversationMode{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[31]
+		mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[32]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -2603,7 +2666,7 @@ func (x *ConversationMode) String() string {
 func (*ConversationMode) ProtoMessage() {}
 
 func (x *ConversationMode) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[31]
+	mi := &file_apollo_open_consultation_open_consultation_proto_msgTypes[32]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2616,7 +2679,7 @@ func (x *ConversationMode) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ConversationMode.ProtoReflect.Descriptor instead.
 func (*ConversationMode) Descriptor() ([]byte, []int) {
-	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{31}
+	return file_apollo_open_consultation_open_consultation_proto_rawDescGZIP(), []int{32}
 }
 
 func (x *ConversationMode) GetKind() string {
@@ -2637,80 +2700,85 @@ var file_apollo_open_consultation_open_consultation_proto_rawDesc = []byte{
 	0x6f, 0x67, 0x6c, 0x65, 0x2f, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x62, 0x75, 0x66, 0x2f, 0x65, 0x6d,
 	0x70, 0x74, 0x79, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x1a, 0x1c, 0x67, 0x6f, 0x6f, 0x67, 0x6c,
 	0x65, 0x2f, 0x61, 0x70, 0x69, 0x2f, 0x61, 0x6e, 0x6e, 0x6f, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e,
-	0x73, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x22, 0xcf, 0x03, 0x0a, 0x0c, 0x43, 0x6f, 0x6e, 0x76,
+	0x73, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x22, 0x8b, 0x03, 0x0a, 0x0c, 0x43, 0x6f, 0x6e, 0x76,
 	0x65, 0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x12, 0x27, 0x0a, 0x0f, 0x63, 0x6f, 0x6e, 0x76,
 	0x65, 0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x5f, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28,
 	0x09, 0x52, 0x0e, 0x63, 0x6f, 0x6e, 0x76, 0x65, 0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x49,
-	0x64, 0x12, 0x16, 0x0a, 0x06, 0x61, 0x63, 0x74, 0x69, 0x6f, 0x6e, 0x18, 0x02, 0x20, 0x01, 0x28,
-	0x09, 0x52, 0x06, 0x61, 0x63, 0x74, 0x69, 0x6f, 0x6e, 0x12, 0x2a, 0x0a, 0x11, 0x70, 0x61, 0x72,
-	0x65, 0x6e, 0x74, 0x5f, 0x6d, 0x65, 0x73, 0x73, 0x61, 0x67, 0x65, 0x5f, 0x69, 0x64, 0x18, 0x03,
-	0x20, 0x01, 0x28, 0x09, 0x52, 0x0f, 0x70, 0x61, 0x72, 0x65, 0x6e, 0x74, 0x4d, 0x65, 0x73, 0x73,
-	0x61, 0x67, 0x65, 0x49, 0x64, 0x12, 0x3d, 0x0a, 0x08, 0x6d, 0x65, 0x73, 0x73, 0x61, 0x67, 0x65,
-	0x73, 0x18, 0x04, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x21, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f,
+	0x64, 0x12, 0x3d, 0x0a, 0x08, 0x6d, 0x65, 0x73, 0x73, 0x61, 0x67, 0x65, 0x73, 0x18, 0x02, 0x20,
+	0x03, 0x28, 0x0b, 0x32, 0x21, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65,
+	0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x4d,
+	0x65, 0x73, 0x73, 0x61, 0x67, 0x65, 0x52, 0x08, 0x6d, 0x65, 0x73, 0x73, 0x61, 0x67, 0x65, 0x73,
+	0x12, 0x14, 0x0a, 0x05, 0x6d, 0x6f, 0x64, 0x65, 0x6c, 0x18, 0x03, 0x20, 0x01, 0x28, 0x09, 0x52,
+	0x05, 0x6d, 0x6f, 0x64, 0x65, 0x6c, 0x12, 0x3b, 0x0a, 0x07, 0x63, 0x6f, 0x6e, 0x74, 0x65, 0x78,
+	0x74, 0x18, 0x04, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x21, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f,
 	0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69,
-	0x6f, 0x6e, 0x2e, 0x4d, 0x65, 0x73, 0x73, 0x61, 0x67, 0x65, 0x52, 0x08, 0x6d, 0x65, 0x73, 0x73,
-	0x61, 0x67, 0x65, 0x73, 0x12, 0x14, 0x0a, 0x05, 0x6d, 0x6f, 0x64, 0x65, 0x6c, 0x18, 0x05, 0x20,
-	0x01, 0x28, 0x09, 0x52, 0x05, 0x6d, 0x6f, 0x64, 0x65, 0x6c, 0x12, 0x3b, 0x0a, 0x07, 0x63, 0x6f,
-	0x6e, 0x74, 0x65, 0x78, 0x74, 0x18, 0x06, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x21, 0x2e, 0x61, 0x70,
-	0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c,
-	0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x43, 0x6f, 0x6e, 0x74, 0x65, 0x78, 0x74, 0x52, 0x07,
-	0x63, 0x6f, 0x6e, 0x74, 0x65, 0x78, 0x74, 0x12, 0x20, 0x0a, 0x0b, 0x73, 0x75, 0x67, 0x67, 0x65,
-	0x73, 0x74, 0x69, 0x6f, 0x6e, 0x73, 0x18, 0x07, 0x20, 0x03, 0x28, 0x09, 0x52, 0x0b, 0x73, 0x75,
-	0x67, 0x67, 0x65, 0x73, 0x74, 0x69, 0x6f, 0x6e, 0x73, 0x12, 0x57, 0x0a, 0x11, 0x63, 0x6f, 0x6e,
-	0x76, 0x65, 0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x5f, 0x6d, 0x6f, 0x64, 0x65, 0x18, 0x08,
-	0x20, 0x01, 0x28, 0x0b, 0x32, 0x2a, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70,
-	0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e,
-	0x43, 0x6f, 0x6e, 0x76, 0x65, 0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x4d, 0x6f, 0x64, 0x65,
-	0x52, 0x10, 0x63, 0x6f, 0x6e, 0x76, 0x65, 0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x4d, 0x6f,
-	0x64, 0x65, 0x12, 0x2f, 0x0a, 0x13, 0x63, 0x6f, 0x6e, 0x76, 0x65, 0x72, 0x73, 0x61, 0x74, 0x69,
-	0x6f, 0x6e, 0x5f, 0x6f, 0x72, 0x69, 0x67, 0x69, 0x6e, 0x18, 0x09, 0x20, 0x01, 0x28, 0x09, 0x52,
-	0x12, 0x63, 0x6f, 0x6e, 0x76, 0x65, 0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x4f, 0x72, 0x69,
-	0x67, 0x69, 0x6e, 0x12, 0x14, 0x0a, 0x05, 0x65, 0x72, 0x72, 0x6f, 0x72, 0x18, 0x0a, 0x20, 0x01,
-	0x28, 0x09, 0x52, 0x05, 0x65, 0x72, 0x72, 0x6f, 0x72, 0x22, 0xc8, 0x03, 0x0a, 0x07, 0x4d, 0x65,
-	0x73, 0x73, 0x61, 0x67, 0x65, 0x12, 0x0e, 0x0a, 0x02, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28,
-	0x09, 0x52, 0x02, 0x69, 0x64, 0x12, 0x38, 0x0a, 0x06, 0x61, 0x75, 0x74, 0x68, 0x6f, 0x72, 0x18,
-	0x02, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x20, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f,
-	0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e,
-	0x2e, 0x41, 0x75, 0x74, 0x68, 0x6f, 0x72, 0x52, 0x06, 0x61, 0x75, 0x74, 0x68, 0x6f, 0x72, 0x12,
-	0x3b, 0x0a, 0x07, 0x63, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x18, 0x03, 0x20, 0x01, 0x28, 0x0b,
-	0x32, 0x21, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63,
-	0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x43, 0x6f, 0x6e, 0x74,
-	0x65, 0x6e, 0x74, 0x52, 0x07, 0x63, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x12, 0x4b, 0x0a, 0x08,
-	0x6d, 0x65, 0x74, 0x61, 0x64, 0x61, 0x74, 0x61, 0x18, 0x04, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x2f,
-	0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e,
-	0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x4d, 0x65, 0x73, 0x73, 0x61, 0x67,
-	0x65, 0x2e, 0x4d, 0x65, 0x74, 0x61, 0x64, 0x61, 0x74, 0x61, 0x45, 0x6e, 0x74, 0x72, 0x79, 0x52,
-	0x08, 0x6d, 0x65, 0x74, 0x61, 0x64, 0x61, 0x74, 0x61, 0x12, 0x1f, 0x0a, 0x0b, 0x63, 0x72, 0x65,
-	0x61, 0x74, 0x65, 0x5f, 0x74, 0x69, 0x6d, 0x65, 0x18, 0x05, 0x20, 0x01, 0x28, 0x01, 0x52, 0x0a,
-	0x63, 0x72, 0x65, 0x61, 0x74, 0x65, 0x54, 0x69, 0x6d, 0x65, 0x12, 0x1f, 0x0a, 0x0b, 0x75, 0x70,
-	0x64, 0x61, 0x74, 0x65, 0x5f, 0x74, 0x69, 0x6d, 0x65, 0x18, 0x06, 0x20, 0x01, 0x28, 0x01, 0x52,
-	0x0a, 0x75, 0x70, 0x64, 0x61, 0x74, 0x65, 0x54, 0x69, 0x6d, 0x65, 0x12, 0x16, 0x0a, 0x06, 0x73,
-	0x74, 0x61, 0x74, 0x75, 0x73, 0x18, 0x07, 0x20, 0x01, 0x28, 0x09, 0x52, 0x06, 0x73, 0x74, 0x61,
-	0x74, 0x75, 0x73, 0x12, 0x19, 0x0a, 0x08, 0x65, 0x6e, 0x64, 0x5f, 0x74, 0x75, 0x72, 0x6e, 0x18,
-	0x08, 0x20, 0x01, 0x28, 0x08, 0x52, 0x07, 0x65, 0x6e, 0x64, 0x54, 0x75, 0x72, 0x6e, 0x12, 0x16,
-	0x0a, 0x06, 0x77, 0x65, 0x69, 0x67, 0x68, 0x74, 0x18, 0x09, 0x20, 0x01, 0x28, 0x05, 0x52, 0x06,
-	0x77, 0x65, 0x69, 0x67, 0x68, 0x74, 0x12, 0x1f, 0x0a, 0x0b, 0x69, 0x73, 0x5f, 0x63, 0x6f, 0x6d,
-	0x70, 0x6c, 0x65, 0x74, 0x65, 0x18, 0x0a, 0x20, 0x01, 0x28, 0x08, 0x52, 0x0a, 0x69, 0x73, 0x43,
-	0x6f, 0x6d, 0x70, 0x6c, 0x65, 0x74, 0x65, 0x1a, 0x3b, 0x0a, 0x0d, 0x4d, 0x65, 0x74, 0x61, 0x64,
-	0x61, 0x74, 0x61, 0x45, 0x6e, 0x74, 0x72, 0x79, 0x12, 0x10, 0x0a, 0x03, 0x6b, 0x65, 0x79, 0x18,
-	0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x03, 0x6b, 0x65, 0x79, 0x12, 0x14, 0x0a, 0x05, 0x76, 0x61,
-	0x6c, 0x75, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x05, 0x76, 0x61, 0x6c, 0x75, 0x65,
-	0x3a, 0x02, 0x38, 0x01, 0x22, 0xef, 0x01, 0x0a, 0x07, 0x43, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74,
-	0x12, 0x21, 0x0a, 0x0c, 0x63, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x5f, 0x74, 0x79, 0x70, 0x65,
-	0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0b, 0x63, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x54,
-	0x79, 0x70, 0x65, 0x12, 0x14, 0x0a, 0x05, 0x70, 0x61, 0x72, 0x74, 0x73, 0x18, 0x02, 0x20, 0x03,
-	0x28, 0x09, 0x52, 0x05, 0x70, 0x61, 0x72, 0x74, 0x73, 0x12, 0x55, 0x0a, 0x11, 0x61, 0x69, 0x5f,
-	0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x5f, 0x72, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x18, 0x03,
-	0x20, 0x01, 0x28, 0x0b, 0x32, 0x29, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70,
-	0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e,
-	0x41, 0x69, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x52,
-	0x0f, 0x61, 0x69, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64,
-	0x12, 0x54, 0x0a, 0x10, 0x64, 0x69, 0x61, 0x67, 0x6e, 0x6f, 0x73, 0x69, 0x73, 0x5f, 0x72, 0x65,
-	0x73, 0x75, 0x6c, 0x74, 0x18, 0x04, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x29, 0x2e, 0x61, 0x70, 0x6f,
+	0x6f, 0x6e, 0x2e, 0x43, 0x6f, 0x6e, 0x74, 0x65, 0x78, 0x74, 0x52, 0x07, 0x63, 0x6f, 0x6e, 0x74,
+	0x65, 0x78, 0x74, 0x12, 0x20, 0x0a, 0x0b, 0x73, 0x75, 0x67, 0x67, 0x65, 0x73, 0x74, 0x69, 0x6f,
+	0x6e, 0x73, 0x18, 0x05, 0x20, 0x03, 0x28, 0x09, 0x52, 0x0b, 0x73, 0x75, 0x67, 0x67, 0x65, 0x73,
+	0x74, 0x69, 0x6f, 0x6e, 0x73, 0x12, 0x57, 0x0a, 0x11, 0x63, 0x6f, 0x6e, 0x76, 0x65, 0x72, 0x73,
+	0x61, 0x74, 0x69, 0x6f, 0x6e, 0x5f, 0x6d, 0x6f, 0x64, 0x65, 0x18, 0x06, 0x20, 0x01, 0x28, 0x0b,
+	0x32, 0x2a, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63,
+	0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x43, 0x6f, 0x6e, 0x76,
+	0x65, 0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x4d, 0x6f, 0x64, 0x65, 0x52, 0x10, 0x63, 0x6f,
+	0x6e, 0x76, 0x65, 0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x4d, 0x6f, 0x64, 0x65, 0x12, 0x2f,
+	0x0a, 0x13, 0x63, 0x6f, 0x6e, 0x76, 0x65, 0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x5f, 0x6f,
+	0x72, 0x69, 0x67, 0x69, 0x6e, 0x18, 0x07, 0x20, 0x01, 0x28, 0x09, 0x52, 0x12, 0x63, 0x6f, 0x6e,
+	0x76, 0x65, 0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x4f, 0x72, 0x69, 0x67, 0x69, 0x6e, 0x12,
+	0x14, 0x0a, 0x05, 0x65, 0x72, 0x72, 0x6f, 0x72, 0x18, 0x08, 0x20, 0x01, 0x28, 0x09, 0x52, 0x05,
+	0x65, 0x72, 0x72, 0x6f, 0x72, 0x22, 0xb8, 0x03, 0x0a, 0x07, 0x4d, 0x65, 0x73, 0x73, 0x61, 0x67,
+	0x65, 0x12, 0x38, 0x0a, 0x06, 0x61, 0x75, 0x74, 0x68, 0x6f, 0x72, 0x18, 0x01, 0x20, 0x01, 0x28,
+	0x0b, 0x32, 0x20, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f,
+	0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x41, 0x75, 0x74,
+	0x68, 0x6f, 0x72, 0x52, 0x06, 0x61, 0x75, 0x74, 0x68, 0x6f, 0x72, 0x12, 0x3b, 0x0a, 0x07, 0x63,
+	0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x18, 0x02, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x21, 0x2e, 0x61,
+	0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75,
+	0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x43, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x52,
+	0x07, 0x63, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x12, 0x4b, 0x0a, 0x08, 0x6d, 0x65, 0x74, 0x61,
+	0x64, 0x61, 0x74, 0x61, 0x18, 0x03, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x2f, 0x2e, 0x61, 0x70, 0x6f,
 	0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74,
-	0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x44, 0x69, 0x61, 0x67, 0x6e, 0x6f, 0x73, 0x69, 0x73, 0x52,
-	0x65, 0x73, 0x75, 0x6c, 0x74, 0x52, 0x0f, 0x64, 0x69, 0x61, 0x67, 0x6e, 0x6f, 0x73, 0x69, 0x73,
-	0x52, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x22, 0xbf, 0x02, 0x0a, 0x0f, 0x41, 0x69, 0x4d, 0x65, 0x64,
+	0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x4d, 0x65, 0x73, 0x73, 0x61, 0x67, 0x65, 0x2e, 0x4d, 0x65,
+	0x74, 0x61, 0x64, 0x61, 0x74, 0x61, 0x45, 0x6e, 0x74, 0x72, 0x79, 0x52, 0x08, 0x6d, 0x65, 0x74,
+	0x61, 0x64, 0x61, 0x74, 0x61, 0x12, 0x1f, 0x0a, 0x0b, 0x63, 0x72, 0x65, 0x61, 0x74, 0x65, 0x5f,
+	0x74, 0x69, 0x6d, 0x65, 0x18, 0x04, 0x20, 0x01, 0x28, 0x03, 0x52, 0x0a, 0x63, 0x72, 0x65, 0x61,
+	0x74, 0x65, 0x54, 0x69, 0x6d, 0x65, 0x12, 0x1f, 0x0a, 0x0b, 0x75, 0x70, 0x64, 0x61, 0x74, 0x65,
+	0x5f, 0x74, 0x69, 0x6d, 0x65, 0x18, 0x05, 0x20, 0x01, 0x28, 0x03, 0x52, 0x0a, 0x75, 0x70, 0x64,
+	0x61, 0x74, 0x65, 0x54, 0x69, 0x6d, 0x65, 0x12, 0x16, 0x0a, 0x06, 0x73, 0x74, 0x61, 0x74, 0x75,
+	0x73, 0x18, 0x06, 0x20, 0x01, 0x28, 0x09, 0x52, 0x06, 0x73, 0x74, 0x61, 0x74, 0x75, 0x73, 0x12,
+	0x19, 0x0a, 0x08, 0x65, 0x6e, 0x64, 0x5f, 0x74, 0x75, 0x72, 0x6e, 0x18, 0x07, 0x20, 0x01, 0x28,
+	0x08, 0x52, 0x07, 0x65, 0x6e, 0x64, 0x54, 0x75, 0x72, 0x6e, 0x12, 0x16, 0x0a, 0x06, 0x77, 0x65,
+	0x69, 0x67, 0x68, 0x74, 0x18, 0x08, 0x20, 0x01, 0x28, 0x05, 0x52, 0x06, 0x77, 0x65, 0x69, 0x67,
+	0x68, 0x74, 0x12, 0x1f, 0x0a, 0x0b, 0x69, 0x73, 0x5f, 0x63, 0x6f, 0x6d, 0x70, 0x6c, 0x65, 0x74,
+	0x65, 0x18, 0x09, 0x20, 0x01, 0x28, 0x08, 0x52, 0x0a, 0x69, 0x73, 0x43, 0x6f, 0x6d, 0x70, 0x6c,
+	0x65, 0x74, 0x65, 0x1a, 0x3b, 0x0a, 0x0d, 0x4d, 0x65, 0x74, 0x61, 0x64, 0x61, 0x74, 0x61, 0x45,
+	0x6e, 0x74, 0x72, 0x79, 0x12, 0x10, 0x0a, 0x03, 0x6b, 0x65, 0x79, 0x18, 0x01, 0x20, 0x01, 0x28,
+	0x09, 0x52, 0x03, 0x6b, 0x65, 0x79, 0x12, 0x14, 0x0a, 0x05, 0x76, 0x61, 0x6c, 0x75, 0x65, 0x18,
+	0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x05, 0x76, 0x61, 0x6c, 0x75, 0x65, 0x3a, 0x02, 0x38, 0x01,
+	0x22, 0x8f, 0x02, 0x0a, 0x07, 0x43, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x12, 0x21, 0x0a, 0x0c,
+	0x63, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x5f, 0x74, 0x79, 0x70, 0x65, 0x18, 0x01, 0x20, 0x01,
+	0x28, 0x09, 0x52, 0x0b, 0x63, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x54, 0x79, 0x70, 0x65, 0x12,
+	0x34, 0x0a, 0x05, 0x70, 0x61, 0x72, 0x74, 0x73, 0x18, 0x02, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x1e,
+	0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e,
+	0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x50, 0x61, 0x72, 0x74, 0x52, 0x05,
+	0x70, 0x61, 0x72, 0x74, 0x73, 0x12, 0x55, 0x0a, 0x11, 0x61, 0x69, 0x5f, 0x6d, 0x65, 0x64, 0x69,
+	0x63, 0x61, 0x6c, 0x5f, 0x72, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x18, 0x03, 0x20, 0x01, 0x28, 0x0b,
+	0x32, 0x29, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63,
+	0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x41, 0x69, 0x4d, 0x65,
+	0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x52, 0x0f, 0x61, 0x69, 0x4d,
+	0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x12, 0x54, 0x0a, 0x10,
+	0x64, 0x69, 0x61, 0x67, 0x6e, 0x6f, 0x73, 0x69, 0x73, 0x5f, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74,
+	0x18, 0x04, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x29, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e,
+	0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f,
+	0x6e, 0x2e, 0x44, 0x69, 0x61, 0x67, 0x6e, 0x6f, 0x73, 0x69, 0x73, 0x52, 0x65, 0x73, 0x75, 0x6c,
+	0x74, 0x52, 0x0f, 0x64, 0x69, 0x61, 0x67, 0x6e, 0x6f, 0x73, 0x69, 0x73, 0x52, 0x65, 0x73, 0x75,
+	0x6c, 0x74, 0x22, 0x81, 0x01, 0x0a, 0x04, 0x50, 0x61, 0x72, 0x74, 0x12, 0x1d, 0x0a, 0x0a, 0x6d,
+	0x65, 0x73, 0x73, 0x61, 0x67, 0x65, 0x5f, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52,
+	0x09, 0x6d, 0x65, 0x73, 0x73, 0x61, 0x67, 0x65, 0x49, 0x64, 0x12, 0x2a, 0x0a, 0x11, 0x70, 0x61,
+	0x72, 0x65, 0x6e, 0x74, 0x5f, 0x6d, 0x65, 0x73, 0x73, 0x61, 0x67, 0x65, 0x5f, 0x69, 0x64, 0x18,
+	0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0f, 0x70, 0x61, 0x72, 0x65, 0x6e, 0x74, 0x4d, 0x65, 0x73,
+	0x73, 0x61, 0x67, 0x65, 0x49, 0x64, 0x12, 0x1a, 0x0a, 0x08, 0x71, 0x75, 0x65, 0x73, 0x74, 0x69,
+	0x6f, 0x6e, 0x18, 0x03, 0x20, 0x01, 0x28, 0x09, 0x52, 0x08, 0x71, 0x75, 0x65, 0x73, 0x74, 0x69,
+	0x6f, 0x6e, 0x12, 0x12, 0x0a, 0x04, 0x66, 0x6c, 0x61, 0x67, 0x18, 0x04, 0x20, 0x01, 0x28, 0x09,
+	0x52, 0x04, 0x66, 0x6c, 0x61, 0x67, 0x22, 0xbf, 0x02, 0x0a, 0x0f, 0x41, 0x69, 0x4d, 0x65, 0x64,
 	0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x63, 0x6f, 0x72, 0x64, 0x12, 0x1b, 0x0a, 0x09, 0x6d, 0x61,
 	0x69, 0x6e, 0x5f, 0x73, 0x75, 0x69, 0x74, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x08, 0x6d,
 	0x61, 0x69, 0x6e, 0x53, 0x75, 0x69, 0x74, 0x12, 0x27, 0x0a, 0x0f, 0x64, 0x69, 0x73, 0x65, 0x61,
@@ -3050,7 +3118,7 @@ var file_apollo_open_consultation_open_consultation_proto_rawDesc = []byte{
 	0x06, 0x77, 0x65, 0x69, 0x67, 0x68, 0x74, 0x12, 0x1a, 0x0a, 0x08, 0x62, 0x69, 0x72, 0x74, 0x68,
 	0x64, 0x61, 0x79, 0x18, 0x04, 0x20, 0x01, 0x28, 0x09, 0x52, 0x08, 0x62, 0x69, 0x72, 0x74, 0x68,
 	0x64, 0x61, 0x79, 0x12, 0x16, 0x0a, 0x06, 0x67, 0x65, 0x6e, 0x64, 0x65, 0x72, 0x18, 0x05, 0x20,
-	0x01, 0x28, 0x05, 0x52, 0x06, 0x67, 0x65, 0x6e, 0x64, 0x65, 0x72, 0x22, 0xd6, 0x03, 0x0a, 0x0e,
+	0x01, 0x28, 0x05, 0x52, 0x06, 0x67, 0x65, 0x6e, 0x64, 0x65, 0x72, 0x22, 0xb4, 0x04, 0x0a, 0x0e,
 	0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x48, 0x69, 0x73, 0x74, 0x6f, 0x72, 0x79, 0x12, 0x2a,
 	0x0a, 0x11, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x5f, 0x72, 0x65, 0x63, 0x6f, 0x72, 0x64,
 	0x5f, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x0f, 0x6d, 0x65, 0x64, 0x69, 0x63,
@@ -3058,7 +3126,7 @@ var file_apollo_open_consultation_open_consultation_proto_rawDesc = []byte{
 	0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x5f, 0x6e, 0x6f, 0x18, 0x02, 0x20, 0x01, 0x28,
 	0x09, 0x52, 0x0c, 0x6f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x4e, 0x6f, 0x12,
 	0x1d, 0x0a, 0x0a, 0x76, 0x69, 0x73, 0x69, 0x74, 0x5f, 0x74, 0x69, 0x6d, 0x65, 0x18, 0x03, 0x20,
-	0x01, 0x28, 0x01, 0x52, 0x09, 0x76, 0x69, 0x73, 0x69, 0x74, 0x54, 0x69, 0x6d, 0x65, 0x12, 0x1b,
+	0x01, 0x28, 0x03, 0x52, 0x09, 0x76, 0x69, 0x73, 0x69, 0x74, 0x54, 0x69, 0x6d, 0x65, 0x12, 0x1b,
 	0x0a, 0x09, 0x6d, 0x61, 0x69, 0x6e, 0x5f, 0x73, 0x75, 0x69, 0x74, 0x18, 0x04, 0x20, 0x01, 0x28,
 	0x09, 0x52, 0x08, 0x6d, 0x61, 0x69, 0x6e, 0x53, 0x75, 0x69, 0x74, 0x12, 0x36, 0x0a, 0x17, 0x63,
 	0x75, 0x72, 0x72, 0x65, 0x6e, 0x74, 0x5f, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x5f, 0x68,
@@ -3069,89 +3137,95 @@ var file_apollo_open_consultation_open_consultation_proto_rawDesc = []byte{
 	0x69, 0x73, 0x74, 0x6f, 0x72, 0x79, 0x12, 0x30, 0x0a, 0x14, 0x63, 0x68, 0x69, 0x6e, 0x65, 0x73,
 	0x65, 0x5f, 0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x5f, 0x6e, 0x61, 0x6d, 0x65, 0x18, 0x07,
 	0x20, 0x01, 0x28, 0x09, 0x52, 0x12, 0x63, 0x68, 0x69, 0x6e, 0x65, 0x73, 0x65, 0x44, 0x69, 0x73,
-	0x65, 0x61, 0x73, 0x65, 0x4e, 0x61, 0x6d, 0x65, 0x12, 0x30, 0x0a, 0x14, 0x77, 0x65, 0x73, 0x74,
-	0x65, 0x72, 0x6e, 0x5f, 0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x5f, 0x6e, 0x61, 0x6d, 0x65,
-	0x18, 0x08, 0x20, 0x01, 0x28, 0x09, 0x52, 0x12, 0x77, 0x65, 0x73, 0x74, 0x65, 0x72, 0x6e, 0x44,
-	0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x4e, 0x61, 0x6d, 0x65, 0x12, 0x31, 0x0a, 0x14, 0x70, 0x68,
-	0x79, 0x73, 0x69, 0x63, 0x61, 0x6c, 0x5f, 0x65, 0x78, 0x61, 0x6d, 0x69, 0x6e, 0x61, 0x74, 0x69,
-	0x6f, 0x6e, 0x18, 0x09, 0x20, 0x01, 0x28, 0x09, 0x52, 0x13, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63,
-	0x61, 0x6c, 0x45, 0x78, 0x61, 0x6d, 0x69, 0x6e, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x12, 0x27, 0x0a,
-	0x0f, 0x66, 0x6f, 0x75, 0x72, 0x5f, 0x64, 0x69, 0x61, 0x67, 0x6e, 0x6f, 0x73, 0x74, 0x69, 0x63,
-	0x18, 0x0a, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0e, 0x66, 0x6f, 0x75, 0x72, 0x44, 0x69, 0x61, 0x67,
-	0x6e, 0x6f, 0x73, 0x74, 0x69, 0x63, 0x12, 0x1c, 0x0a, 0x09, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d,
-	0x65, 0x6e, 0x74, 0x18, 0x0b, 0x20, 0x01, 0x28, 0x09, 0x52, 0x09, 0x74, 0x72, 0x65, 0x61, 0x74,
-	0x6d, 0x65, 0x6e, 0x74, 0x22, 0xe0, 0x04, 0x0a, 0x07, 0x49, 0x6e, 0x73, 0x70, 0x65, 0x63, 0x74,
-	0x12, 0x23, 0x0a, 0x0d, 0x6f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x5f, 0x6e,
-	0x6f, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0c, 0x6f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69,
-	0x65, 0x6e, 0x74, 0x4e, 0x6f, 0x12, 0x19, 0x0a, 0x08, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x69,
-	0x64, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x07, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x64,
-	0x12, 0x1d, 0x0a, 0x0a, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x74, 0x69, 0x6d, 0x65, 0x18, 0x03,
-	0x20, 0x01, 0x28, 0x01, 0x52, 0x09, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x54, 0x69, 0x6d, 0x65, 0x12,
-	0x1d, 0x0a, 0x0a, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x74, 0x79, 0x70, 0x65, 0x18, 0x04, 0x20,
-	0x01, 0x28, 0x09, 0x52, 0x09, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x54, 0x79, 0x70, 0x65, 0x12, 0x1d,
-	0x0a, 0x0a, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x73, 0x69, 0x67, 0x6e, 0x18, 0x05, 0x20, 0x01,
-	0x28, 0x09, 0x52, 0x09, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x53, 0x69, 0x67, 0x6e, 0x12, 0x4b, 0x0a,
-	0x0f, 0x69, 0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x5f, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74,
-	0x18, 0x08, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x22, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e,
-	0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f,
-	0x6e, 0x2e, 0x41, 0x6c, 0x67, 0x6f, 0x44, 0x61, 0x74, 0x61, 0x52, 0x0e, 0x69, 0x6e, 0x66, 0x72,
-	0x61, 0x72, 0x65, 0x64, 0x52, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x12, 0x47, 0x0a, 0x0d, 0x74, 0x6f,
-	0x6e, 0x67, 0x75, 0x65, 0x5f, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x18, 0x09, 0x20, 0x01, 0x28,
-	0x0b, 0x32, 0x22, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f,
-	0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x41, 0x6c, 0x67,
-	0x6f, 0x44, 0x61, 0x74, 0x61, 0x52, 0x0c, 0x74, 0x6f, 0x6e, 0x67, 0x75, 0x65, 0x52, 0x65, 0x73,
-	0x75, 0x6c, 0x74, 0x12, 0x45, 0x0a, 0x0c, 0x70, 0x75, 0x6c, 0x73, 0x65, 0x5f, 0x72, 0x65, 0x73,
-	0x75, 0x6c, 0x74, 0x18, 0x0a, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x22, 0x2e, 0x61, 0x70, 0x6f, 0x6c,
-	0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61,
-	0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x41, 0x6c, 0x67, 0x6f, 0x44, 0x61, 0x74, 0x61, 0x52, 0x0b, 0x70,
-	0x75, 0x6c, 0x73, 0x65, 0x52, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x12, 0x47, 0x0a, 0x0d, 0x73, 0x65,
-	0x6e, 0x73, 0x6f, 0x72, 0x5f, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x18, 0x0b, 0x20, 0x01, 0x28,
-	0x0b, 0x32, 0x22, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f,
-	0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x41, 0x6c, 0x67,
-	0x6f, 0x44, 0x61, 0x74, 0x61, 0x52, 0x0c, 0x73, 0x65, 0x6e, 0x73, 0x6f, 0x72, 0x52, 0x65, 0x73,
-	0x75, 0x6c, 0x74, 0x12, 0x4e, 0x0a, 0x0e, 0x62, 0x6c, 0x6f, 0x6f, 0x64, 0x5f, 0x70, 0x72, 0x65,
-	0x73, 0x73, 0x75, 0x72, 0x65, 0x18, 0x0c, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x27, 0x2e, 0x61, 0x70,
-	0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c,
-	0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x42, 0x6c, 0x6f, 0x6f, 0x64, 0x50, 0x72, 0x65, 0x73,
-	0x73, 0x75, 0x72, 0x65, 0x52, 0x0d, 0x62, 0x6c, 0x6f, 0x6f, 0x64, 0x50, 0x72, 0x65, 0x73, 0x73,
-	0x75, 0x72, 0x65, 0x12, 0x42, 0x0a, 0x0a, 0x68, 0x65, 0x61, 0x72, 0x74, 0x5f, 0x72, 0x61, 0x74,
-	0x65, 0x18, 0x0d, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x23, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f,
+	0x65, 0x61, 0x73, 0x65, 0x4e, 0x61, 0x6d, 0x65, 0x12, 0x29, 0x0a, 0x10, 0x63, 0x68, 0x69, 0x6e,
+	0x65, 0x73, 0x65, 0x5f, 0x73, 0x79, 0x6e, 0x64, 0x72, 0x6f, 0x6d, 0x65, 0x18, 0x08, 0x20, 0x01,
+	0x28, 0x09, 0x52, 0x0f, 0x63, 0x68, 0x69, 0x6e, 0x65, 0x73, 0x65, 0x53, 0x79, 0x6e, 0x64, 0x72,
+	0x6f, 0x6d, 0x65, 0x12, 0x30, 0x0a, 0x14, 0x77, 0x65, 0x73, 0x74, 0x65, 0x72, 0x6e, 0x5f, 0x64,
+	0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x5f, 0x6e, 0x61, 0x6d, 0x65, 0x18, 0x09, 0x20, 0x01, 0x28,
+	0x09, 0x52, 0x12, 0x77, 0x65, 0x73, 0x74, 0x65, 0x72, 0x6e, 0x44, 0x69, 0x73, 0x65, 0x61, 0x73,
+	0x65, 0x4e, 0x61, 0x6d, 0x65, 0x12, 0x31, 0x0a, 0x14, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x61,
+	0x6c, 0x5f, 0x65, 0x78, 0x61, 0x6d, 0x69, 0x6e, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x18, 0x0a, 0x20,
+	0x01, 0x28, 0x09, 0x52, 0x13, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x61, 0x6c, 0x45, 0x78, 0x61,
+	0x6d, 0x69, 0x6e, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x12, 0x31, 0x0a, 0x14, 0x61, 0x75, 0x78, 0x69,
+	0x6c, 0x69, 0x61, 0x72, 0x79, 0x5f, 0x69, 0x6e, 0x73, 0x70, 0x65, 0x63, 0x74, 0x69, 0x6f, 0x6e,
+	0x18, 0x0b, 0x20, 0x01, 0x28, 0x09, 0x52, 0x13, 0x61, 0x75, 0x78, 0x69, 0x6c, 0x69, 0x61, 0x72,
+	0x79, 0x49, 0x6e, 0x73, 0x70, 0x65, 0x63, 0x74, 0x69, 0x6f, 0x6e, 0x12, 0x27, 0x0a, 0x0f, 0x66,
+	0x6f, 0x75, 0x72, 0x5f, 0x64, 0x69, 0x61, 0x67, 0x6e, 0x6f, 0x73, 0x74, 0x69, 0x63, 0x18, 0x0c,
+	0x20, 0x01, 0x28, 0x09, 0x52, 0x0e, 0x66, 0x6f, 0x75, 0x72, 0x44, 0x69, 0x61, 0x67, 0x6e, 0x6f,
+	0x73, 0x74, 0x69, 0x63, 0x12, 0x1c, 0x0a, 0x09, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e,
+	0x74, 0x18, 0x0d, 0x20, 0x01, 0x28, 0x09, 0x52, 0x09, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65,
+	0x6e, 0x74, 0x22, 0xe0, 0x04, 0x0a, 0x07, 0x49, 0x6e, 0x73, 0x70, 0x65, 0x63, 0x74, 0x12, 0x23,
+	0x0a, 0x0d, 0x6f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x5f, 0x6e, 0x6f, 0x18,
+	0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0c, 0x6f, 0x75, 0x74, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e,
+	0x74, 0x4e, 0x6f, 0x12, 0x19, 0x0a, 0x08, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x69, 0x64, 0x18,
+	0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x07, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x64, 0x12, 0x1d,
+	0x0a, 0x0a, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x74, 0x69, 0x6d, 0x65, 0x18, 0x03, 0x20, 0x01,
+	0x28, 0x03, 0x52, 0x09, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x54, 0x69, 0x6d, 0x65, 0x12, 0x1d, 0x0a,
+	0x0a, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x74, 0x79, 0x70, 0x65, 0x18, 0x04, 0x20, 0x01, 0x28,
+	0x09, 0x52, 0x09, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x54, 0x79, 0x70, 0x65, 0x12, 0x1d, 0x0a, 0x0a,
+	0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x73, 0x69, 0x67, 0x6e, 0x18, 0x05, 0x20, 0x01, 0x28, 0x09,
+	0x52, 0x09, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x53, 0x69, 0x67, 0x6e, 0x12, 0x4b, 0x0a, 0x0f, 0x69,
+	0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x5f, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x18, 0x08,
+	0x20, 0x01, 0x28, 0x0b, 0x32, 0x22, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70,
+	0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e,
+	0x41, 0x6c, 0x67, 0x6f, 0x44, 0x61, 0x74, 0x61, 0x52, 0x0e, 0x69, 0x6e, 0x66, 0x72, 0x61, 0x72,
+	0x65, 0x64, 0x52, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x12, 0x47, 0x0a, 0x0d, 0x74, 0x6f, 0x6e, 0x67,
+	0x75, 0x65, 0x5f, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x18, 0x09, 0x20, 0x01, 0x28, 0x0b, 0x32,
+	0x22, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f,
+	0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x41, 0x6c, 0x67, 0x6f, 0x44,
+	0x61, 0x74, 0x61, 0x52, 0x0c, 0x74, 0x6f, 0x6e, 0x67, 0x75, 0x65, 0x52, 0x65, 0x73, 0x75, 0x6c,
+	0x74, 0x12, 0x45, 0x0a, 0x0c, 0x70, 0x75, 0x6c, 0x73, 0x65, 0x5f, 0x72, 0x65, 0x73, 0x75, 0x6c,
+	0x74, 0x18, 0x0a, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x22, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f,
 	0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69,
-	0x6f, 0x6e, 0x2e, 0x48, 0x65, 0x61, 0x72, 0x74, 0x52, 0x61, 0x74, 0x65, 0x52, 0x09, 0x68, 0x65,
-	0x61, 0x72, 0x74, 0x52, 0x61, 0x74, 0x65, 0x22, 0x22, 0x0a, 0x08, 0x41, 0x6c, 0x67, 0x6f, 0x44,
-	0x61, 0x74, 0x61, 0x12, 0x16, 0x0a, 0x06, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x18, 0x01, 0x20,
-	0x01, 0x28, 0x09, 0x52, 0x06, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x22, 0x6b, 0x0a, 0x0d, 0x42,
-	0x6c, 0x6f, 0x6f, 0x64, 0x50, 0x72, 0x65, 0x73, 0x73, 0x75, 0x72, 0x65, 0x12, 0x2b, 0x0a, 0x11,
-	0x73, 0x79, 0x73, 0x74, 0x6f, 0x6c, 0x69, 0x63, 0x5f, 0x70, 0x72, 0x65, 0x73, 0x73, 0x75, 0x72,
-	0x65, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x10, 0x73, 0x79, 0x73, 0x74, 0x6f, 0x6c, 0x69,
-	0x63, 0x50, 0x72, 0x65, 0x73, 0x73, 0x75, 0x72, 0x65, 0x12, 0x2d, 0x0a, 0x12, 0x64, 0x69, 0x61,
-	0x73, 0x74, 0x6f, 0x6c, 0x69, 0x63, 0x5f, 0x70, 0x72, 0x65, 0x73, 0x73, 0x75, 0x72, 0x65, 0x18,
-	0x02, 0x20, 0x01, 0x28, 0x03, 0x52, 0x11, 0x64, 0x69, 0x61, 0x73, 0x74, 0x6f, 0x6c, 0x69, 0x63,
-	0x50, 0x72, 0x65, 0x73, 0x73, 0x75, 0x72, 0x65, 0x22, 0x2a, 0x0a, 0x09, 0x48, 0x65, 0x61, 0x72,
-	0x74, 0x52, 0x61, 0x74, 0x65, 0x12, 0x1d, 0x0a, 0x0a, 0x68, 0x65, 0x61, 0x72, 0x74, 0x5f, 0x72,
-	0x61, 0x74, 0x65, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x09, 0x68, 0x65, 0x61, 0x72, 0x74,
-	0x52, 0x61, 0x74, 0x65, 0x22, 0x26, 0x0a, 0x10, 0x43, 0x6f, 0x6e, 0x76, 0x65, 0x72, 0x73, 0x61,
-	0x74, 0x69, 0x6f, 0x6e, 0x4d, 0x6f, 0x64, 0x65, 0x12, 0x12, 0x0a, 0x04, 0x6b, 0x69, 0x6e, 0x64,
-	0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x6b, 0x69, 0x6e, 0x64, 0x32, 0xa8, 0x01, 0x0a,
-	0x17, 0x4f, 0x70, 0x65, 0x6e, 0x43, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f,
-	0x6e, 0x53, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x12, 0x8c, 0x01, 0x0a, 0x10, 0x43, 0x6f, 0x6e,
-	0x76, 0x65, 0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x43, 0x61, 0x6c, 0x6c, 0x12, 0x26, 0x2e,
-	0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73,
-	0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x43, 0x6f, 0x6e, 0x76, 0x65, 0x72, 0x73,
-	0x61, 0x74, 0x69, 0x6f, 0x6e, 0x1a, 0x26, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f,
+	0x6f, 0x6e, 0x2e, 0x41, 0x6c, 0x67, 0x6f, 0x44, 0x61, 0x74, 0x61, 0x52, 0x0b, 0x70, 0x75, 0x6c,
+	0x73, 0x65, 0x52, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x12, 0x47, 0x0a, 0x0d, 0x73, 0x65, 0x6e, 0x73,
+	0x6f, 0x72, 0x5f, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x18, 0x0b, 0x20, 0x01, 0x28, 0x0b, 0x32,
+	0x22, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f,
+	0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x41, 0x6c, 0x67, 0x6f, 0x44,
+	0x61, 0x74, 0x61, 0x52, 0x0c, 0x73, 0x65, 0x6e, 0x73, 0x6f, 0x72, 0x52, 0x65, 0x73, 0x75, 0x6c,
+	0x74, 0x12, 0x4e, 0x0a, 0x0e, 0x62, 0x6c, 0x6f, 0x6f, 0x64, 0x5f, 0x70, 0x72, 0x65, 0x73, 0x73,
+	0x75, 0x72, 0x65, 0x18, 0x0c, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x27, 0x2e, 0x61, 0x70, 0x6f, 0x6c,
+	0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61,
+	0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x42, 0x6c, 0x6f, 0x6f, 0x64, 0x50, 0x72, 0x65, 0x73, 0x73, 0x75,
+	0x72, 0x65, 0x52, 0x0d, 0x62, 0x6c, 0x6f, 0x6f, 0x64, 0x50, 0x72, 0x65, 0x73, 0x73, 0x75, 0x72,
+	0x65, 0x12, 0x42, 0x0a, 0x0a, 0x68, 0x65, 0x61, 0x72, 0x74, 0x5f, 0x72, 0x61, 0x74, 0x65, 0x18,
+	0x0d, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x23, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f,
 	0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e,
-	0x2e, 0x43, 0x6f, 0x6e, 0x76, 0x65, 0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x22, 0x28, 0x82,
-	0xd3, 0xe4, 0x93, 0x02, 0x22, 0x22, 0x1d, 0x2f, 0x76, 0x31, 0x2f, 0x6f, 0x70, 0x65, 0x6e, 0x5f,
-	0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2f, 0x70, 0x72, 0x6f,
-	0x63, 0x65, 0x73, 0x73, 0x3a, 0x01, 0x2a, 0x42, 0x72, 0x0a, 0x18, 0x61, 0x70, 0x6f, 0x6c, 0x6c,
-	0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74,
-	0x69, 0x6f, 0x6e, 0x42, 0x1a, 0x4f, 0x70, 0x65, 0x6e, 0x43, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74,
-	0x61, 0x74, 0x69, 0x6f, 0x6e, 0x4f, 0x75, 0x74, 0x65, 0x72, 0x43, 0x6c, 0x61, 0x73, 0x73, 0x5a,
-	0x3a, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f,
-	0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f,
-	0x67, 0x6f, 0x2f, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2f, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63,
-	0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x62, 0x06, 0x70, 0x72, 0x6f,
-	0x74, 0x6f, 0x33,
+	0x2e, 0x48, 0x65, 0x61, 0x72, 0x74, 0x52, 0x61, 0x74, 0x65, 0x52, 0x09, 0x68, 0x65, 0x61, 0x72,
+	0x74, 0x52, 0x61, 0x74, 0x65, 0x22, 0x22, 0x0a, 0x08, 0x41, 0x6c, 0x67, 0x6f, 0x44, 0x61, 0x74,
+	0x61, 0x12, 0x16, 0x0a, 0x06, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x18, 0x01, 0x20, 0x01, 0x28,
+	0x09, 0x52, 0x06, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x22, 0x6b, 0x0a, 0x0d, 0x42, 0x6c, 0x6f,
+	0x6f, 0x64, 0x50, 0x72, 0x65, 0x73, 0x73, 0x75, 0x72, 0x65, 0x12, 0x2b, 0x0a, 0x11, 0x73, 0x79,
+	0x73, 0x74, 0x6f, 0x6c, 0x69, 0x63, 0x5f, 0x70, 0x72, 0x65, 0x73, 0x73, 0x75, 0x72, 0x65, 0x18,
+	0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x10, 0x73, 0x79, 0x73, 0x74, 0x6f, 0x6c, 0x69, 0x63, 0x50,
+	0x72, 0x65, 0x73, 0x73, 0x75, 0x72, 0x65, 0x12, 0x2d, 0x0a, 0x12, 0x64, 0x69, 0x61, 0x73, 0x74,
+	0x6f, 0x6c, 0x69, 0x63, 0x5f, 0x70, 0x72, 0x65, 0x73, 0x73, 0x75, 0x72, 0x65, 0x18, 0x02, 0x20,
+	0x01, 0x28, 0x03, 0x52, 0x11, 0x64, 0x69, 0x61, 0x73, 0x74, 0x6f, 0x6c, 0x69, 0x63, 0x50, 0x72,
+	0x65, 0x73, 0x73, 0x75, 0x72, 0x65, 0x22, 0x2a, 0x0a, 0x09, 0x48, 0x65, 0x61, 0x72, 0x74, 0x52,
+	0x61, 0x74, 0x65, 0x12, 0x1d, 0x0a, 0x0a, 0x68, 0x65, 0x61, 0x72, 0x74, 0x5f, 0x72, 0x61, 0x74,
+	0x65, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x09, 0x68, 0x65, 0x61, 0x72, 0x74, 0x52, 0x61,
+	0x74, 0x65, 0x22, 0x26, 0x0a, 0x10, 0x43, 0x6f, 0x6e, 0x76, 0x65, 0x72, 0x73, 0x61, 0x74, 0x69,
+	0x6f, 0x6e, 0x4d, 0x6f, 0x64, 0x65, 0x12, 0x12, 0x0a, 0x04, 0x6b, 0x69, 0x6e, 0x64, 0x18, 0x01,
+	0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x6b, 0x69, 0x6e, 0x64, 0x32, 0xa8, 0x01, 0x0a, 0x17, 0x4f,
+	0x70, 0x65, 0x6e, 0x43, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x53,
+	0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x12, 0x8c, 0x01, 0x0a, 0x10, 0x43, 0x6f, 0x6e, 0x76, 0x65,
+	0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x43, 0x61, 0x6c, 0x6c, 0x12, 0x26, 0x2e, 0x61, 0x70,
+	0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c,
+	0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x43, 0x6f, 0x6e, 0x76, 0x65, 0x72, 0x73, 0x61, 0x74,
+	0x69, 0x6f, 0x6e, 0x1a, 0x26, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65,
+	0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x43,
+	0x6f, 0x6e, 0x76, 0x65, 0x72, 0x73, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x22, 0x28, 0x82, 0xd3, 0xe4,
+	0x93, 0x02, 0x22, 0x22, 0x1d, 0x2f, 0x76, 0x31, 0x2f, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f,
+	0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2f, 0x70, 0x72, 0x6f, 0x63, 0x65,
+	0x73, 0x73, 0x3a, 0x01, 0x2a, 0x42, 0x72, 0x0a, 0x18, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e,
+	0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f,
+	0x6e, 0x42, 0x1a, 0x4f, 0x70, 0x65, 0x6e, 0x43, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74,
+	0x69, 0x6f, 0x6e, 0x4f, 0x75, 0x74, 0x65, 0x72, 0x43, 0x6c, 0x61, 0x73, 0x73, 0x5a, 0x3a, 0x67,
+	0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f,
+	0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f,
+	0x2f, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2f, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e,
+	0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f,
+	0x33,
 }
 
 var (
@@ -3166,95 +3240,97 @@ func file_apollo_open_consultation_open_consultation_proto_rawDescGZIP() []byte 
 	return file_apollo_open_consultation_open_consultation_proto_rawDescData
 }
 
-var file_apollo_open_consultation_open_consultation_proto_msgTypes = make([]protoimpl.MessageInfo, 33)
+var file_apollo_open_consultation_open_consultation_proto_msgTypes = make([]protoimpl.MessageInfo, 34)
 var file_apollo_open_consultation_open_consultation_proto_goTypes = []interface{}{
 	(*Conversation)(nil),            // 0: apollo.open_consultation.Conversation
 	(*Message)(nil),                 // 1: apollo.open_consultation.Message
 	(*Content)(nil),                 // 2: apollo.open_consultation.Content
-	(*AiMedicalRecord)(nil),         // 3: apollo.open_consultation.AiMedicalRecord
-	(*DiagnosisResult)(nil),         // 4: apollo.open_consultation.DiagnosisResult
-	(*SimilarMedicalRecommend)(nil), // 5: apollo.open_consultation.SimilarMedicalRecommend
-	(*Symptom)(nil),                 // 6: apollo.open_consultation.Symptom
-	(*WesternDiseaseName)(nil),      // 7: apollo.open_consultation.WesternDiseaseName
-	(*ChineseDiseaseName)(nil),      // 8: apollo.open_consultation.ChineseDiseaseName
-	(*PrescriptionInfo)(nil),        // 9: apollo.open_consultation.PrescriptionInfo
-	(*Data)(nil),                    // 10: apollo.open_consultation.Data
-	(*DisplayPrescriptionInfo)(nil), // 11: apollo.open_consultation.DisplayPrescriptionInfo
-	(*AiRecommend)(nil),             // 12: apollo.open_consultation.AiRecommend
-	(*RecommendedRecipe)(nil),       // 13: apollo.open_consultation.RecommendedRecipe
-	(*ChinesePatentMedicine)(nil),   // 14: apollo.open_consultation.ChinesePatentMedicine
-	(*Teabag)(nil),                  // 15: apollo.open_consultation.Teabag
-	(*AcupointMassage)(nil),         // 16: apollo.open_consultation.AcupointMassage
-	(*Diet)(nil),                    // 17: apollo.open_consultation.Diet
-	(*TeachingMaterial)(nil),        // 18: apollo.open_consultation.TeachingMaterial
-	(*OtherName)(nil),               // 19: apollo.open_consultation.OtherName
-	(*Author)(nil),                  // 20: apollo.open_consultation.Author
-	(*ProperFood)(nil),              // 21: apollo.open_consultation.ProperFood
-	(*Avoid)(nil),                   // 22: apollo.open_consultation.Avoid
-	(*Food)(nil),                    // 23: apollo.open_consultation.Food
-	(*Context)(nil),                 // 24: apollo.open_consultation.Context
-	(*BaseInformation)(nil),         // 25: apollo.open_consultation.BaseInformation
-	(*MedicalHistory)(nil),          // 26: apollo.open_consultation.MedicalHistory
-	(*Inspect)(nil),                 // 27: apollo.open_consultation.Inspect
-	(*AlgoData)(nil),                // 28: apollo.open_consultation.AlgoData
-	(*BloodPressure)(nil),           // 29: apollo.open_consultation.BloodPressure
-	(*HeartRate)(nil),               // 30: apollo.open_consultation.HeartRate
-	(*ConversationMode)(nil),        // 31: apollo.open_consultation.ConversationMode
-	nil,                             // 32: apollo.open_consultation.Message.MetadataEntry
+	(*Part)(nil),                    // 3: apollo.open_consultation.Part
+	(*AiMedicalRecord)(nil),         // 4: apollo.open_consultation.AiMedicalRecord
+	(*DiagnosisResult)(nil),         // 5: apollo.open_consultation.DiagnosisResult
+	(*SimilarMedicalRecommend)(nil), // 6: apollo.open_consultation.SimilarMedicalRecommend
+	(*Symptom)(nil),                 // 7: apollo.open_consultation.Symptom
+	(*WesternDiseaseName)(nil),      // 8: apollo.open_consultation.WesternDiseaseName
+	(*ChineseDiseaseName)(nil),      // 9: apollo.open_consultation.ChineseDiseaseName
+	(*PrescriptionInfo)(nil),        // 10: apollo.open_consultation.PrescriptionInfo
+	(*Data)(nil),                    // 11: apollo.open_consultation.Data
+	(*DisplayPrescriptionInfo)(nil), // 12: apollo.open_consultation.DisplayPrescriptionInfo
+	(*AiRecommend)(nil),             // 13: apollo.open_consultation.AiRecommend
+	(*RecommendedRecipe)(nil),       // 14: apollo.open_consultation.RecommendedRecipe
+	(*ChinesePatentMedicine)(nil),   // 15: apollo.open_consultation.ChinesePatentMedicine
+	(*Teabag)(nil),                  // 16: apollo.open_consultation.Teabag
+	(*AcupointMassage)(nil),         // 17: apollo.open_consultation.AcupointMassage
+	(*Diet)(nil),                    // 18: apollo.open_consultation.Diet
+	(*TeachingMaterial)(nil),        // 19: apollo.open_consultation.TeachingMaterial
+	(*OtherName)(nil),               // 20: apollo.open_consultation.OtherName
+	(*Author)(nil),                  // 21: apollo.open_consultation.Author
+	(*ProperFood)(nil),              // 22: apollo.open_consultation.ProperFood
+	(*Avoid)(nil),                   // 23: apollo.open_consultation.Avoid
+	(*Food)(nil),                    // 24: apollo.open_consultation.Food
+	(*Context)(nil),                 // 25: apollo.open_consultation.Context
+	(*BaseInformation)(nil),         // 26: apollo.open_consultation.BaseInformation
+	(*MedicalHistory)(nil),          // 27: apollo.open_consultation.MedicalHistory
+	(*Inspect)(nil),                 // 28: apollo.open_consultation.Inspect
+	(*AlgoData)(nil),                // 29: apollo.open_consultation.AlgoData
+	(*BloodPressure)(nil),           // 30: apollo.open_consultation.BloodPressure
+	(*HeartRate)(nil),               // 31: apollo.open_consultation.HeartRate
+	(*ConversationMode)(nil),        // 32: apollo.open_consultation.ConversationMode
+	nil,                             // 33: apollo.open_consultation.Message.MetadataEntry
 }
 var file_apollo_open_consultation_open_consultation_proto_depIdxs = []int32{
 	1,  // 0: apollo.open_consultation.Conversation.messages:type_name -> apollo.open_consultation.Message
-	24, // 1: apollo.open_consultation.Conversation.context:type_name -> apollo.open_consultation.Context
-	31, // 2: apollo.open_consultation.Conversation.conversation_mode:type_name -> apollo.open_consultation.ConversationMode
-	20, // 3: apollo.open_consultation.Message.author:type_name -> apollo.open_consultation.Author
+	25, // 1: apollo.open_consultation.Conversation.context:type_name -> apollo.open_consultation.Context
+	32, // 2: apollo.open_consultation.Conversation.conversation_mode:type_name -> apollo.open_consultation.ConversationMode
+	21, // 3: apollo.open_consultation.Message.author:type_name -> apollo.open_consultation.Author
 	2,  // 4: apollo.open_consultation.Message.content:type_name -> apollo.open_consultation.Content
-	32, // 5: apollo.open_consultation.Message.metadata:type_name -> apollo.open_consultation.Message.MetadataEntry
-	3,  // 6: apollo.open_consultation.Content.ai_medical_record:type_name -> apollo.open_consultation.AiMedicalRecord
-	4,  // 7: apollo.open_consultation.Content.diagnosis_result:type_name -> apollo.open_consultation.DiagnosisResult
-	5,  // 8: apollo.open_consultation.DiagnosisResult.similar_medical_recommend:type_name -> apollo.open_consultation.SimilarMedicalRecommend
-	12, // 9: apollo.open_consultation.DiagnosisResult.ai_recommend:type_name -> apollo.open_consultation.AiRecommend
-	18, // 10: apollo.open_consultation.DiagnosisResult.teaching_material:type_name -> apollo.open_consultation.TeachingMaterial
-	6,  // 11: apollo.open_consultation.SimilarMedicalRecommend.symptom:type_name -> apollo.open_consultation.Symptom
-	7,  // 12: apollo.open_consultation.SimilarMedicalRecommend.western_disease_name:type_name -> apollo.open_consultation.WesternDiseaseName
-	8,  // 13: apollo.open_consultation.SimilarMedicalRecommend.chinese_disease_name:type_name -> apollo.open_consultation.ChineseDiseaseName
-	9,  // 14: apollo.open_consultation.SimilarMedicalRecommend.prescription_info:type_name -> apollo.open_consultation.PrescriptionInfo
-	11, // 15: apollo.open_consultation.SimilarMedicalRecommend.display_prescription_info:type_name -> apollo.open_consultation.DisplayPrescriptionInfo
-	10, // 16: apollo.open_consultation.PrescriptionInfo.data:type_name -> apollo.open_consultation.Data
-	6,  // 17: apollo.open_consultation.AiRecommend.symptom:type_name -> apollo.open_consultation.Symptom
-	8,  // 18: apollo.open_consultation.AiRecommend.chinese_disease_name:type_name -> apollo.open_consultation.ChineseDiseaseName
-	7,  // 19: apollo.open_consultation.AiRecommend.western_disease_name:type_name -> apollo.open_consultation.WesternDiseaseName
-	9,  // 20: apollo.open_consultation.AiRecommend.prescription_info:type_name -> apollo.open_consultation.PrescriptionInfo
-	11, // 21: apollo.open_consultation.AiRecommend.display_prescription_info:type_name -> apollo.open_consultation.DisplayPrescriptionInfo
-	13, // 22: apollo.open_consultation.AiRecommend.recommended_recipe:type_name -> apollo.open_consultation.RecommendedRecipe
-	14, // 23: apollo.open_consultation.AiRecommend.chinese_patent_medicine:type_name -> apollo.open_consultation.ChinesePatentMedicine
-	15, // 24: apollo.open_consultation.AiRecommend.teabag:type_name -> apollo.open_consultation.Teabag
-	16, // 25: apollo.open_consultation.AiRecommend.point_massage:type_name -> apollo.open_consultation.AcupointMassage
-	17, // 26: apollo.open_consultation.AiRecommend.diet:type_name -> apollo.open_consultation.Diet
-	21, // 27: apollo.open_consultation.Diet.proper_food:type_name -> apollo.open_consultation.ProperFood
-	22, // 28: apollo.open_consultation.Diet.avoid:type_name -> apollo.open_consultation.Avoid
-	6,  // 29: apollo.open_consultation.TeachingMaterial.symptom:type_name -> apollo.open_consultation.Symptom
-	8,  // 30: apollo.open_consultation.TeachingMaterial.chinese_disease_name:type_name -> apollo.open_consultation.ChineseDiseaseName
-	19, // 31: apollo.open_consultation.TeachingMaterial.other_name:type_name -> apollo.open_consultation.OtherName
-	9,  // 32: apollo.open_consultation.TeachingMaterial.prescription_info:type_name -> apollo.open_consultation.PrescriptionInfo
-	11, // 33: apollo.open_consultation.TeachingMaterial.display_prescription_info:type_name -> apollo.open_consultation.DisplayPrescriptionInfo
-	23, // 34: apollo.open_consultation.ProperFood.food:type_name -> apollo.open_consultation.Food
-	23, // 35: apollo.open_consultation.Avoid.food:type_name -> apollo.open_consultation.Food
-	25, // 36: apollo.open_consultation.Context.base:type_name -> apollo.open_consultation.BaseInformation
-	26, // 37: apollo.open_consultation.Context.medical_history:type_name -> apollo.open_consultation.MedicalHistory
-	27, // 38: apollo.open_consultation.Context.inspect:type_name -> apollo.open_consultation.Inspect
-	28, // 39: apollo.open_consultation.Inspect.infrared_result:type_name -> apollo.open_consultation.AlgoData
-	28, // 40: apollo.open_consultation.Inspect.tongue_result:type_name -> apollo.open_consultation.AlgoData
-	28, // 41: apollo.open_consultation.Inspect.pulse_result:type_name -> apollo.open_consultation.AlgoData
-	28, // 42: apollo.open_consultation.Inspect.sensor_result:type_name -> apollo.open_consultation.AlgoData
-	29, // 43: apollo.open_consultation.Inspect.blood_pressure:type_name -> apollo.open_consultation.BloodPressure
-	30, // 44: apollo.open_consultation.Inspect.heart_rate:type_name -> apollo.open_consultation.HeartRate
-	0,  // 45: apollo.open_consultation.OpenConsultationService.ConversationCall:input_type -> apollo.open_consultation.Conversation
-	0,  // 46: apollo.open_consultation.OpenConsultationService.ConversationCall:output_type -> apollo.open_consultation.Conversation
-	46, // [46:47] is the sub-list for method output_type
-	45, // [45:46] is the sub-list for method input_type
-	45, // [45:45] is the sub-list for extension type_name
-	45, // [45:45] is the sub-list for extension extendee
-	0,  // [0:45] is the sub-list for field type_name
+	33, // 5: apollo.open_consultation.Message.metadata:type_name -> apollo.open_consultation.Message.MetadataEntry
+	3,  // 6: apollo.open_consultation.Content.parts:type_name -> apollo.open_consultation.Part
+	4,  // 7: apollo.open_consultation.Content.ai_medical_record:type_name -> apollo.open_consultation.AiMedicalRecord
+	5,  // 8: apollo.open_consultation.Content.diagnosis_result:type_name -> apollo.open_consultation.DiagnosisResult
+	6,  // 9: apollo.open_consultation.DiagnosisResult.similar_medical_recommend:type_name -> apollo.open_consultation.SimilarMedicalRecommend
+	13, // 10: apollo.open_consultation.DiagnosisResult.ai_recommend:type_name -> apollo.open_consultation.AiRecommend
+	19, // 11: apollo.open_consultation.DiagnosisResult.teaching_material:type_name -> apollo.open_consultation.TeachingMaterial
+	7,  // 12: apollo.open_consultation.SimilarMedicalRecommend.symptom:type_name -> apollo.open_consultation.Symptom
+	8,  // 13: apollo.open_consultation.SimilarMedicalRecommend.western_disease_name:type_name -> apollo.open_consultation.WesternDiseaseName
+	9,  // 14: apollo.open_consultation.SimilarMedicalRecommend.chinese_disease_name:type_name -> apollo.open_consultation.ChineseDiseaseName
+	10, // 15: apollo.open_consultation.SimilarMedicalRecommend.prescription_info:type_name -> apollo.open_consultation.PrescriptionInfo
+	12, // 16: apollo.open_consultation.SimilarMedicalRecommend.display_prescription_info:type_name -> apollo.open_consultation.DisplayPrescriptionInfo
+	11, // 17: apollo.open_consultation.PrescriptionInfo.data:type_name -> apollo.open_consultation.Data
+	7,  // 18: apollo.open_consultation.AiRecommend.symptom:type_name -> apollo.open_consultation.Symptom
+	9,  // 19: apollo.open_consultation.AiRecommend.chinese_disease_name:type_name -> apollo.open_consultation.ChineseDiseaseName
+	8,  // 20: apollo.open_consultation.AiRecommend.western_disease_name:type_name -> apollo.open_consultation.WesternDiseaseName
+	10, // 21: apollo.open_consultation.AiRecommend.prescription_info:type_name -> apollo.open_consultation.PrescriptionInfo
+	12, // 22: apollo.open_consultation.AiRecommend.display_prescription_info:type_name -> apollo.open_consultation.DisplayPrescriptionInfo
+	14, // 23: apollo.open_consultation.AiRecommend.recommended_recipe:type_name -> apollo.open_consultation.RecommendedRecipe
+	15, // 24: apollo.open_consultation.AiRecommend.chinese_patent_medicine:type_name -> apollo.open_consultation.ChinesePatentMedicine
+	16, // 25: apollo.open_consultation.AiRecommend.teabag:type_name -> apollo.open_consultation.Teabag
+	17, // 26: apollo.open_consultation.AiRecommend.point_massage:type_name -> apollo.open_consultation.AcupointMassage
+	18, // 27: apollo.open_consultation.AiRecommend.diet:type_name -> apollo.open_consultation.Diet
+	22, // 28: apollo.open_consultation.Diet.proper_food:type_name -> apollo.open_consultation.ProperFood
+	23, // 29: apollo.open_consultation.Diet.avoid:type_name -> apollo.open_consultation.Avoid
+	7,  // 30: apollo.open_consultation.TeachingMaterial.symptom:type_name -> apollo.open_consultation.Symptom
+	9,  // 31: apollo.open_consultation.TeachingMaterial.chinese_disease_name:type_name -> apollo.open_consultation.ChineseDiseaseName
+	20, // 32: apollo.open_consultation.TeachingMaterial.other_name:type_name -> apollo.open_consultation.OtherName
+	10, // 33: apollo.open_consultation.TeachingMaterial.prescription_info:type_name -> apollo.open_consultation.PrescriptionInfo
+	12, // 34: apollo.open_consultation.TeachingMaterial.display_prescription_info:type_name -> apollo.open_consultation.DisplayPrescriptionInfo
+	24, // 35: apollo.open_consultation.ProperFood.food:type_name -> apollo.open_consultation.Food
+	24, // 36: apollo.open_consultation.Avoid.food:type_name -> apollo.open_consultation.Food
+	26, // 37: apollo.open_consultation.Context.base:type_name -> apollo.open_consultation.BaseInformation
+	27, // 38: apollo.open_consultation.Context.medical_history:type_name -> apollo.open_consultation.MedicalHistory
+	28, // 39: apollo.open_consultation.Context.inspect:type_name -> apollo.open_consultation.Inspect
+	29, // 40: apollo.open_consultation.Inspect.infrared_result:type_name -> apollo.open_consultation.AlgoData
+	29, // 41: apollo.open_consultation.Inspect.tongue_result:type_name -> apollo.open_consultation.AlgoData
+	29, // 42: apollo.open_consultation.Inspect.pulse_result:type_name -> apollo.open_consultation.AlgoData
+	29, // 43: apollo.open_consultation.Inspect.sensor_result:type_name -> apollo.open_consultation.AlgoData
+	30, // 44: apollo.open_consultation.Inspect.blood_pressure:type_name -> apollo.open_consultation.BloodPressure
+	31, // 45: apollo.open_consultation.Inspect.heart_rate:type_name -> apollo.open_consultation.HeartRate
+	0,  // 46: apollo.open_consultation.OpenConsultationService.ConversationCall:input_type -> apollo.open_consultation.Conversation
+	0,  // 47: apollo.open_consultation.OpenConsultationService.ConversationCall:output_type -> apollo.open_consultation.Conversation
+	47, // [47:48] is the sub-list for method output_type
+	46, // [46:47] is the sub-list for method input_type
+	46, // [46:46] is the sub-list for extension type_name
+	46, // [46:46] is the sub-list for extension extendee
+	0,  // [0:46] is the sub-list for field type_name
 }
 
 func init() { file_apollo_open_consultation_open_consultation_proto_init() }
@@ -3300,7 +3376,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[3].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*AiMedicalRecord); i {
+			switch v := v.(*Part); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3312,7 +3388,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[4].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*DiagnosisResult); i {
+			switch v := v.(*AiMedicalRecord); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3324,7 +3400,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[5].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*SimilarMedicalRecommend); i {
+			switch v := v.(*DiagnosisResult); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3336,7 +3412,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[6].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*Symptom); i {
+			switch v := v.(*SimilarMedicalRecommend); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3348,7 +3424,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[7].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*WesternDiseaseName); i {
+			switch v := v.(*Symptom); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3360,7 +3436,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[8].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ChineseDiseaseName); i {
+			switch v := v.(*WesternDiseaseName); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3372,7 +3448,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[9].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*PrescriptionInfo); i {
+			switch v := v.(*ChineseDiseaseName); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3384,7 +3460,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[10].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*Data); i {
+			switch v := v.(*PrescriptionInfo); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3396,7 +3472,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[11].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*DisplayPrescriptionInfo); i {
+			switch v := v.(*Data); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3408,7 +3484,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[12].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*AiRecommend); i {
+			switch v := v.(*DisplayPrescriptionInfo); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3420,7 +3496,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[13].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*RecommendedRecipe); i {
+			switch v := v.(*AiRecommend); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3432,7 +3508,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[14].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ChinesePatentMedicine); i {
+			switch v := v.(*RecommendedRecipe); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3444,7 +3520,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[15].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*Teabag); i {
+			switch v := v.(*ChinesePatentMedicine); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3456,7 +3532,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[16].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*AcupointMassage); i {
+			switch v := v.(*Teabag); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3468,7 +3544,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[17].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*Diet); i {
+			switch v := v.(*AcupointMassage); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3480,7 +3556,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[18].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*TeachingMaterial); i {
+			switch v := v.(*Diet); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3492,7 +3568,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[19].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*OtherName); i {
+			switch v := v.(*TeachingMaterial); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3504,7 +3580,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[20].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*Author); i {
+			switch v := v.(*OtherName); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3516,7 +3592,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[21].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ProperFood); i {
+			switch v := v.(*Author); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3528,7 +3604,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[22].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*Avoid); i {
+			switch v := v.(*ProperFood); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3540,7 +3616,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[23].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*Food); i {
+			switch v := v.(*Avoid); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3552,7 +3628,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[24].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*Context); i {
+			switch v := v.(*Food); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3564,7 +3640,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[25].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*BaseInformation); i {
+			switch v := v.(*Context); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3576,7 +3652,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[26].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*MedicalHistory); i {
+			switch v := v.(*BaseInformation); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3588,7 +3664,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[27].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*Inspect); i {
+			switch v := v.(*MedicalHistory); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3600,7 +3676,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[28].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*AlgoData); i {
+			switch v := v.(*Inspect); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3612,7 +3688,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[29].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*BloodPressure); i {
+			switch v := v.(*AlgoData); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3624,7 +3700,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[30].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*HeartRate); i {
+			switch v := v.(*BloodPressure); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -3636,6 +3712,18 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			}
 		}
 		file_apollo_open_consultation_open_consultation_proto_msgTypes[31].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*HeartRate); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
+		file_apollo_open_consultation_open_consultation_proto_msgTypes[32].Exporter = func(v interface{}, i int) interface{} {
 			switch v := v.(*ConversationMode); i {
 			case 0:
 				return &v.state
@@ -3654,7 +3742,7 @@ func file_apollo_open_consultation_open_consultation_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: file_apollo_open_consultation_open_consultation_proto_rawDesc,
 			NumEnums:      0,
-			NumMessages:   33,
+			NumMessages:   34,
 			NumExtensions: 0,
 			NumServices:   1,
 		},

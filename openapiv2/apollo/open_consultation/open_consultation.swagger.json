@@ -354,7 +354,8 @@
         "parts": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "object",
+            "$ref": "#/definitions/open_consultationPart"
           },
           "title": "消息内容的部分，可能是多段文本"
         },
@@ -401,14 +402,6 @@
         "conversation_id": {
           "type": "string",
           "title": "对话的唯一标识符"
-        },
-        "action": {
-          "type": "string",
-          "title": "当前动作，比如 next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，提交用户输入以进行处理或存储）、reset（重置对话状态。例如，清除当前对话上下文并开始新对话）"
-        },
-        "parent_message_id": {
-          "type": "string",
-          "title": "父消息的 ID，用于保持上下文"
         },
         "messages": {
           "type": "array",
@@ -587,8 +580,8 @@
           "title": "检查号"
         },
         "check_time": {
-          "type": "number",
-          "format": "double",
+          "type": "string",
+          "format": "int64",
           "title": "检查时间（时间戳）"
         },
         "check_type": {
@@ -638,8 +631,8 @@
           "title": "就诊流水号"
         },
         "visit_time": {
-          "type": "number",
-          "format": "double",
+          "type": "string",
+          "format": "int64",
           "title": "就诊时间（时间戳）"
         },
         "main_suit": {
@@ -658,6 +651,10 @@
           "type": "string",
           "title": "中医诊断 chinese_disease_name"
         },
+        "chinese_syndrome": {
+          "type": "string",
+          "title": "中医证候"
+        },
         "western_disease_name": {
           "type": "string",
           "title": "西医诊断 western_disease_name"
@@ -665,6 +662,10 @@
         "physical_examination": {
           "type": "string",
           "title": "体格检查"
+        },
+        "auxiliary_inspection": {
+          "type": "string",
+          "title": "辅助检查"
         },
         "four_diagnostic": {
           "type": "string",
@@ -680,10 +681,6 @@
     "open_consultationMessage": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "title": "消息的唯一标识符"
-        },
         "author": {
           "$ref": "#/definitions/open_consultationAuthor",
           "title": "消息的作者信息"
@@ -700,13 +697,13 @@
           "title": "额外的元数据"
         },
         "create_time": {
-          "type": "number",
-          "format": "double",
+          "type": "string",
+          "format": "int64",
           "title": "消息的创建时间（时间戳）"
         },
         "update_time": {
-          "type": "number",
-          "format": "double",
+          "type": "string",
+          "format": "int64",
           "title": "消息的更新时间，通常为 null（时间戳）"
         },
         "status": {
@@ -737,6 +734,27 @@
         },
         "id": {
           "type": "string"
+        }
+      }
+    },
+    "open_consultationPart": {
+      "type": "object",
+      "properties": {
+        "message_id": {
+          "type": "string",
+          "title": "消息的唯一标识符"
+        },
+        "parent_message_id": {
+          "type": "string",
+          "title": "父消息的ID，用于保持上下文"
+        },
+        "question": {
+          "type": "string",
+          "title": "用户输入"
+        },
+        "flag": {
+          "type": "string",
+          "title": "标记用户的输入是否是有效信息，默认传入空字符串"
         }
       }
     },
