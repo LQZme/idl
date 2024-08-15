@@ -47153,27 +47153,27 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 用户唯一标志
+     * 患者id（唯一标志）
      * </pre>
      *
-     * <code>string uid = 1;</code>
-     * @return The uid.
+     * <code>string patient_id = 1;</code>
+     * @return The patientId.
      */
-    java.lang.String getUid();
+    java.lang.String getPatientId();
     /**
      * <pre>
-     * 用户唯一标志
+     * 患者id（唯一标志）
      * </pre>
      *
-     * <code>string uid = 1;</code>
-     * @return The bytes for uid.
+     * <code>string patient_id = 1;</code>
+     * @return The bytes for patientId.
      */
     com.google.protobuf.ByteString
-        getUidBytes();
+        getPatientIdBytes();
 
     /**
      * <pre>
-     * 用户身高
+     * 用户身高（cm）
      * </pre>
      *
      * <code>double height = 2;</code>
@@ -47183,7 +47183,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 用户体重
+     * 用户体重（cm）
      * </pre>
      *
      * <code>double weight = 3;</code>
@@ -47213,7 +47213,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 性别
+     * 性别：1男 2女
      * </pre>
      *
      * <code>int32 gender = 5;</code>
@@ -47238,7 +47238,7 @@ java.lang.String defaultValue) {
       super(builder);
     }
     private BaseInformation() {
-      uid_ = "";
+      patientId_ = "";
       birthday_ = "";
     }
 
@@ -47262,47 +47262,47 @@ java.lang.String defaultValue) {
               apollo.open_consultation.OpenConsultationOuterClass.BaseInformation.class, apollo.open_consultation.OpenConsultationOuterClass.BaseInformation.Builder.class);
     }
 
-    public static final int UID_FIELD_NUMBER = 1;
+    public static final int PATIENT_ID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object uid_ = "";
+    private volatile java.lang.Object patientId_ = "";
     /**
      * <pre>
-     * 用户唯一标志
+     * 患者id（唯一标志）
      * </pre>
      *
-     * <code>string uid = 1;</code>
-     * @return The uid.
+     * <code>string patient_id = 1;</code>
+     * @return The patientId.
      */
     @java.lang.Override
-    public java.lang.String getUid() {
-      java.lang.Object ref = uid_;
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        uid_ = s;
+        patientId_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 用户唯一标志
+     * 患者id（唯一标志）
      * </pre>
      *
-     * <code>string uid = 1;</code>
-     * @return The bytes for uid.
+     * <code>string patient_id = 1;</code>
+     * @return The bytes for patientId.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getUidBytes() {
-      java.lang.Object ref = uid_;
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        uid_ = b;
+        patientId_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -47313,7 +47313,7 @@ java.lang.String defaultValue) {
     private double height_ = 0D;
     /**
      * <pre>
-     * 用户身高
+     * 用户身高（cm）
      * </pre>
      *
      * <code>double height = 2;</code>
@@ -47328,7 +47328,7 @@ java.lang.String defaultValue) {
     private double weight_ = 0D;
     /**
      * <pre>
-     * 用户体重
+     * 用户体重（cm）
      * </pre>
      *
      * <code>double weight = 3;</code>
@@ -47390,7 +47390,7 @@ java.lang.String defaultValue) {
     private int gender_ = 0;
     /**
      * <pre>
-     * 性别
+     * 性别：1男 2女
      * </pre>
      *
      * <code>int32 gender = 5;</code>
@@ -47415,8 +47415,8 @@ java.lang.String defaultValue) {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(uid_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, uid_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, patientId_);
       }
       if (java.lang.Double.doubleToRawLongBits(height_) != 0) {
         output.writeDouble(2, height_);
@@ -47439,8 +47439,8 @@ java.lang.String defaultValue) {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(uid_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, uid_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, patientId_);
       }
       if (java.lang.Double.doubleToRawLongBits(height_) != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -47472,8 +47472,8 @@ java.lang.String defaultValue) {
       }
       apollo.open_consultation.OpenConsultationOuterClass.BaseInformation other = (apollo.open_consultation.OpenConsultationOuterClass.BaseInformation) obj;
 
-      if (!getUid()
-          .equals(other.getUid())) return false;
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
       if (java.lang.Double.doubleToLongBits(getHeight())
           != java.lang.Double.doubleToLongBits(
               other.getHeight())) return false;
@@ -47495,8 +47495,8 @@ java.lang.String defaultValue) {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + UID_FIELD_NUMBER;
-      hash = (53 * hash) + getUid().hashCode();
+      hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientId().hashCode();
       hash = (37 * hash) + HEIGHT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           java.lang.Double.doubleToLongBits(getHeight()));
@@ -47642,7 +47642,7 @@ java.lang.String defaultValue) {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        uid_ = "";
+        patientId_ = "";
         height_ = 0D;
         weight_ = 0D;
         birthday_ = "";
@@ -47681,7 +47681,7 @@ java.lang.String defaultValue) {
       private void buildPartial0(apollo.open_consultation.OpenConsultationOuterClass.BaseInformation result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.uid_ = uid_;
+          result.patientId_ = patientId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.height_ = height_;
@@ -47741,8 +47741,8 @@ java.lang.String defaultValue) {
 
       public Builder mergeFrom(apollo.open_consultation.OpenConsultationOuterClass.BaseInformation other) {
         if (other == apollo.open_consultation.OpenConsultationOuterClass.BaseInformation.getDefaultInstance()) return this;
-        if (!other.getUid().isEmpty()) {
-          uid_ = other.uid_;
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
@@ -47787,7 +47787,7 @@ java.lang.String defaultValue) {
                 done = true;
                 break;
               case 10: {
-                uid_ = input.readStringRequireUtf8();
+                patientId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
@@ -47828,22 +47828,22 @@ java.lang.String defaultValue) {
       }
       private int bitField0_;
 
-      private java.lang.Object uid_ = "";
+      private java.lang.Object patientId_ = "";
       /**
        * <pre>
-       * 用户唯一标志
+       * 患者id（唯一标志）
        * </pre>
        *
-       * <code>string uid = 1;</code>
-       * @return The uid.
+       * <code>string patient_id = 1;</code>
+       * @return The patientId.
        */
-      public java.lang.String getUid() {
-        java.lang.Object ref = uid_;
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          uid_ = s;
+          patientId_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -47851,20 +47851,20 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 用户唯一标志
+       * 患者id（唯一标志）
        * </pre>
        *
-       * <code>string uid = 1;</code>
-       * @return The bytes for uid.
+       * <code>string patient_id = 1;</code>
+       * @return The bytes for patientId.
        */
       public com.google.protobuf.ByteString
-          getUidBytes() {
-        java.lang.Object ref = uid_;
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          uid_ = b;
+          patientId_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -47872,49 +47872,49 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 用户唯一标志
+       * 患者id（唯一标志）
        * </pre>
        *
-       * <code>string uid = 1;</code>
-       * @param value The uid to set.
+       * <code>string patient_id = 1;</code>
+       * @param value The patientId to set.
        * @return This builder for chaining.
        */
-      public Builder setUid(
+      public Builder setPatientId(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        uid_ = value;
+        patientId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 用户唯一标志
+       * 患者id（唯一标志）
        * </pre>
        *
-       * <code>string uid = 1;</code>
+       * <code>string patient_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUid() {
-        uid_ = getDefaultInstance().getUid();
+      public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 用户唯一标志
+       * 患者id（唯一标志）
        * </pre>
        *
-       * <code>string uid = 1;</code>
-       * @param value The bytes for uid to set.
+       * <code>string patient_id = 1;</code>
+       * @param value The bytes for patientId to set.
        * @return This builder for chaining.
        */
-      public Builder setUidBytes(
+      public Builder setPatientIdBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        uid_ = value;
+        patientId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -47923,7 +47923,7 @@ java.lang.String defaultValue) {
       private double height_ ;
       /**
        * <pre>
-       * 用户身高
+       * 用户身高（cm）
        * </pre>
        *
        * <code>double height = 2;</code>
@@ -47935,7 +47935,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 用户身高
+       * 用户身高（cm）
        * </pre>
        *
        * <code>double height = 2;</code>
@@ -47951,7 +47951,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 用户身高
+       * 用户身高（cm）
        * </pre>
        *
        * <code>double height = 2;</code>
@@ -47967,7 +47967,7 @@ java.lang.String defaultValue) {
       private double weight_ ;
       /**
        * <pre>
-       * 用户体重
+       * 用户体重（cm）
        * </pre>
        *
        * <code>double weight = 3;</code>
@@ -47979,7 +47979,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 用户体重
+       * 用户体重（cm）
        * </pre>
        *
        * <code>double weight = 3;</code>
@@ -47995,7 +47995,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 用户体重
+       * 用户体重（cm）
        * </pre>
        *
        * <code>double weight = 3;</code>
@@ -48103,7 +48103,7 @@ java.lang.String defaultValue) {
       private int gender_ ;
       /**
        * <pre>
-       * 性别
+       * 性别：1男 2女
        * </pre>
        *
        * <code>int32 gender = 5;</code>
@@ -48115,7 +48115,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 性别
+       * 性别：1男 2女
        * </pre>
        *
        * <code>int32 gender = 5;</code>
@@ -48131,7 +48131,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 性别
+       * 性别：1男 2女
        * </pre>
        *
        * <code>int32 gender = 5;</code>
@@ -54790,7 +54790,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 心率
+     * 心率（次/分钟）
      * </pre>
      *
      * <code>int64 heart_rate = 1;</code>
@@ -54841,7 +54841,7 @@ java.lang.String defaultValue) {
     private long heartRate_ = 0L;
     /**
      * <pre>
-     * 心率
+     * 心率（次/分钟）
      * </pre>
      *
      * <code>int64 heart_rate = 1;</code>
@@ -55185,7 +55185,7 @@ java.lang.String defaultValue) {
       private long heartRate_ ;
       /**
        * <pre>
-       * 心率
+       * 心率（次/分钟）
        * </pre>
        *
        * <code>int64 heart_rate = 1;</code>
@@ -55197,7 +55197,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 心率
+       * 心率（次/分钟）
        * </pre>
        *
        * <code>int64 heart_rate = 1;</code>
@@ -55213,7 +55213,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 心率
+       * 心率（次/分钟）
        * </pre>
        *
        * <code>int64 heart_rate = 1;</code>
@@ -56190,41 +56190,41 @@ java.lang.String defaultValue) {
       "on\022A\n\017medical_history\030\002 \003(\0132(.apollo.ope" +
       "n_consultation.MedicalHistory\0222\n\007inspect" +
       "\030\003 \003(\0132!.apollo.open_consultation.Inspec" +
-      "t\"`\n\017BaseInformation\022\013\n\003uid\030\001 \001(\t\022\016\n\006hei" +
-      "ght\030\002 \001(\001\022\016\n\006weight\030\003 \001(\001\022\020\n\010birthday\030\004 " +
-      "\001(\t\022\016\n\006gender\030\005 \001(\005\"\336\002\n\016MedicalHistory\022\031" +
-      "\n\021medical_record_id\030\001 \001(\003\022\025\n\routpatient_" +
-      "no\030\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003\022\021\n\tmain_sui" +
-      "t\030\004 \001(\t\022\037\n\027current_medical_history\030\005 \001(\t" +
-      "\022\024\n\014past_history\030\006 \001(\t\022\034\n\024chinese_diseas" +
-      "e_name\030\007 \001(\t\022\030\n\020chinese_syndrome\030\010 \001(\t\022\034" +
-      "\n\024western_disease_name\030\t \001(\t\022\034\n\024physical" +
-      "_examination\030\n \001(\t\022\034\n\024auxiliary_inspecti" +
-      "on\030\013 \001(\t\022\027\n\017four_diagnostic\030\014 \001(\t\022\021\n\ttre" +
-      "atment\030\r \001(\t\"\325\003\n\007Inspect\022\025\n\routpatient_n" +
-      "o\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\ncheck_time\030" +
-      "\003 \001(\003\022\022\n\ncheck_type\030\004 \001(\t\022\022\n\ncheck_sign\030" +
-      "\005 \001(\t\022;\n\017infrared_result\030\010 \001(\0132\".apollo." +
-      "open_consultation.AlgoData\0229\n\rtongue_res" +
-      "ult\030\t \001(\0132\".apollo.open_consultation.Alg" +
-      "oData\0228\n\014pulse_result\030\n \001(\0132\".apollo.ope" +
-      "n_consultation.AlgoData\0229\n\rsensor_result" +
-      "\030\013 \001(\0132\".apollo.open_consultation.AlgoDa" +
-      "ta\022?\n\016blood_pressure\030\014 \001(\0132\'.apollo.open" +
-      "_consultation.BloodPressure\0227\n\nheart_rat" +
-      "e\030\r \001(\0132#.apollo.open_consultation.Heart" +
-      "Rate\"\032\n\010AlgoData\022\016\n\006result\030\001 \001(\t\"F\n\rBloo" +
-      "dPressure\022\031\n\021systolic_pressure\030\001 \001(\003\022\032\n\022" +
-      "diastolic_pressure\030\002 \001(\003\"\037\n\tHeartRate\022\022\n" +
-      "\nheart_rate\030\001 \001(\003\" \n\020ConversationMode\022\014\n" +
-      "\004kind\030\001 \001(\t2\250\001\n\027OpenConsultationService\022" +
-      "\214\001\n\020ConversationCall\022&.apollo.open_consu" +
-      "ltation.Conversation\032&.apollo.open_consu" +
-      "ltation.Conversation\"(\202\323\344\223\002\"\"\035/v1/open_c" +
-      "onsultation/process:\001*Br\n\030apollo.open_co" +
-      "nsultationB\032OpenConsultationOuterClassZ:" +
-      "gitlab.yzygs.com/physician/idl/go/apollo" +
-      "/open_consultationb\006proto3"
+      "t\"g\n\017BaseInformation\022\022\n\npatient_id\030\001 \001(\t" +
+      "\022\016\n\006height\030\002 \001(\001\022\016\n\006weight\030\003 \001(\001\022\020\n\010birt" +
+      "hday\030\004 \001(\t\022\016\n\006gender\030\005 \001(\005\"\336\002\n\016MedicalHi" +
+      "story\022\031\n\021medical_record_id\030\001 \001(\003\022\025\n\routp" +
+      "atient_no\030\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003\022\021\n\tm" +
+      "ain_suit\030\004 \001(\t\022\037\n\027current_medical_histor" +
+      "y\030\005 \001(\t\022\024\n\014past_history\030\006 \001(\t\022\034\n\024chinese" +
+      "_disease_name\030\007 \001(\t\022\030\n\020chinese_syndrome\030" +
+      "\010 \001(\t\022\034\n\024western_disease_name\030\t \001(\t\022\034\n\024p" +
+      "hysical_examination\030\n \001(\t\022\034\n\024auxiliary_i" +
+      "nspection\030\013 \001(\t\022\027\n\017four_diagnostic\030\014 \001(\t" +
+      "\022\021\n\ttreatment\030\r \001(\t\"\325\003\n\007Inspect\022\025\n\routpa" +
+      "tient_no\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\nchec" +
+      "k_time\030\003 \001(\003\022\022\n\ncheck_type\030\004 \001(\t\022\022\n\nchec" +
+      "k_sign\030\005 \001(\t\022;\n\017infrared_result\030\010 \001(\0132\"." +
+      "apollo.open_consultation.AlgoData\0229\n\rton" +
+      "gue_result\030\t \001(\0132\".apollo.open_consultat" +
+      "ion.AlgoData\0228\n\014pulse_result\030\n \001(\0132\".apo" +
+      "llo.open_consultation.AlgoData\0229\n\rsensor" +
+      "_result\030\013 \001(\0132\".apollo.open_consultation" +
+      ".AlgoData\022?\n\016blood_pressure\030\014 \001(\0132\'.apol" +
+      "lo.open_consultation.BloodPressure\0227\n\nhe" +
+      "art_rate\030\r \001(\0132#.apollo.open_consultatio" +
+      "n.HeartRate\"\032\n\010AlgoData\022\016\n\006result\030\001 \001(\t\"" +
+      "F\n\rBloodPressure\022\031\n\021systolic_pressure\030\001 " +
+      "\001(\003\022\032\n\022diastolic_pressure\030\002 \001(\003\"\037\n\tHeart" +
+      "Rate\022\022\n\nheart_rate\030\001 \001(\003\" \n\020Conversation" +
+      "Mode\022\014\n\004kind\030\001 \001(\t2\250\001\n\027OpenConsultationS" +
+      "ervice\022\214\001\n\020ConversationCall\022&.apollo.ope" +
+      "n_consultation.Conversation\032&.apollo.ope" +
+      "n_consultation.Conversation\"(\202\323\344\223\002\"\"\035/v1" +
+      "/open_consultation/process:\001*Br\n\030apollo." +
+      "open_consultationB\032OpenConsultationOuter" +
+      "ClassZ:gitlab.yzygs.com/physician/idl/go" +
+      "/apollo/open_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -56399,7 +56399,7 @@ java.lang.String defaultValue) {
     internal_static_apollo_open_consultation_BaseInformation_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_BaseInformation_descriptor,
-        new java.lang.String[] { "Uid", "Height", "Weight", "Birthday", "Gender", });
+        new java.lang.String[] { "PatientId", "Height", "Weight", "Birthday", "Gender", });
     internal_static_apollo_open_consultation_MedicalHistory_descriptor =
       getDescriptor().getMessageTypes().get(27);
     internal_static_apollo_open_consultation_MedicalHistory_fieldAccessorTable = new

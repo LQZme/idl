@@ -4076,7 +4076,7 @@ func (m *BaseInformation) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Uid
+	// no validation rules for PatientId
 
 	// no validation rules for Height
 

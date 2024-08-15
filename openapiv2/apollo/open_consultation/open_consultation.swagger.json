@@ -274,19 +274,19 @@
     "open_consultationBaseInformation": {
       "type": "object",
       "properties": {
-        "uid": {
+        "patient_id": {
           "type": "string",
-          "title": "用户唯一标志"
+          "title": "患者id（唯一标志）"
         },
         "height": {
           "type": "number",
           "format": "double",
-          "title": "用户身高"
+          "title": "用户身高（cm）"
         },
         "weight": {
           "type": "number",
           "format": "double",
-          "title": "用户体重"
+          "title": "用户体重（cm）"
         },
         "birthday": {
           "type": "string",
@@ -295,7 +295,7 @@
         "gender": {
           "type": "integer",
           "format": "int32",
-          "title": "性别"
+          "title": "性别：1男 2女"
         }
       },
       "title": "基础信息"
@@ -563,7 +563,7 @@
         "heart_rate": {
           "type": "string",
           "format": "int64",
-          "title": "心率"
+          "title": "心率（次/分钟）"
         }
       },
       "title": "心率"

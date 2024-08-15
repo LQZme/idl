@@ -49470,21 +49470,21 @@
 				},
 				"gender": {
 					"format": "int32",
-					"title": "性别",
+					"title": "性别：1男 2女",
 					"type": "integer"
 				},
 				"height": {
 					"format": "double",
-					"title": "用户身高",
+					"title": "用户身高（cm）",
 					"type": "number"
 				},
-				"uid": {
-					"title": "用户唯一标志",
+				"patient_id": {
+					"title": "患者id（唯一标志）",
 					"type": "string"
 				},
 				"weight": {
 					"format": "double",
-					"title": "用户体重",
+					"title": "用户体重（cm）",
 					"type": "number"
 				}
 			},
@@ -49752,7 +49752,7 @@
 			"properties": {
 				"heart_rate": {
 					"format": "int64",
-					"title": "心率",
+					"title": "心率（次/分钟）",
 					"type": "string"
 				}
 			},
