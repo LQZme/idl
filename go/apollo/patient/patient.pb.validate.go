@@ -1736,6 +1736,8 @@ func (m *VerifyPhoneBindingRequest) validate(all bool) error {
 
 	// no validation rules for Id
 
+	// no validation rules for OpenId
+
 	if len(errors) > 0 {
 		return VerifyPhoneBindingRequestMultiError(errors)
 	}

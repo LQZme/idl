@@ -53,6 +53,14 @@ service MiniProgramService {
       };
     }
 
+
+  //根据报告id获取报告摘要
+  rpc GetReportDetail(data.medical.GetDetailRequest) returns (data.medical.GetDetailResponse) {
+    option (google.api.http) = {
+      get: "/v1/report_detail"
+    };
+  }
+
     //获取票号余额
     rpc GetTicket(GetTicketParams) returns (GetTicketResponse) {
       option (google.api.http) = {

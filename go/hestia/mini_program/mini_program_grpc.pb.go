@@ -37,6 +37,8 @@ type MiniProgramServiceClient interface {
 	QueryCheckList(ctx context.Context, in *device.ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*device.CheckInfoListVoPageResponse, error)
 	// 获取报告内容
 	GetReportInfo(ctx context.Context, in *data.GetListRequest, opts ...grpc.CallOption) (*data.GetListResponse, error)
+	// 根据报告id获取报告摘要
+	GetReportDetail(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*data.GetDetailResponse, error)
 	// 获取票号余额
 	GetTicket(ctx context.Context, in *GetTicketParams, opts ...grpc.CallOption) (*GetTicketResponse, error)
 	// 获取时间段的余票
@@ -102,6 +104,15 @@ func (c *miniProgramServiceClient) GetReportInfo(ctx context.Context, in *data.G
 	return out, nil
 }
 
+func (c *miniProgramServiceClient) GetReportDetail(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*data.GetDetailResponse, error) {
+	out := new(data.GetDetailResponse)
+	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/GetReportDetail", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *miniProgramServiceClient) GetTicket(ctx context.Context, in *GetTicketParams, opts ...grpc.CallOption) (*GetTicketResponse, error) {
 	out := new(GetTicketResponse)
 	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/GetTicket", in, out, opts...)
@@ -161,6 +172,8 @@ type MiniProgramServiceServer interface {
 	QueryCheckList(context.Context, *device.ClinicCheckQueryDtoRequest) (*device.CheckInfoListVoPageResponse, error)
 	// 获取报告内容
 	GetReportInfo(context.Context, *data.GetListRequest) (*data.GetListResponse, error)
+	// 根据报告id获取报告摘要
+	GetReportDetail(context.Context, *data.GetDetailRequest) (*data.GetDetailResponse, error)
 	// 获取票号余额
 	GetTicket(context.Context, *GetTicketParams) (*GetTicketResponse, error)
 	// 获取时间段的余票
@@ -192,6 +205,9 @@ func (UnimplementedMiniProgramServiceServer) QueryCheckList(context.Context, *de
 }
 func (UnimplementedMiniProgramServiceServer) GetReportInfo(context.Context, *data.GetListRequest) (*data.GetListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetReportInfo not implemented")
+}
+func (UnimplementedMiniProgramServiceServer) GetReportDetail(context.Context, *data.GetDetailRequest) (*data.GetDetailResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetReportDetail not implemented")
 }
 func (UnimplementedMiniProgramServiceServer) GetTicket(context.Context, *GetTicketParams) (*GetTicketResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetTicket not implemented")
@@ -307,6 +323,24 @@ func _MiniProgramService_GetReportInfo_Handler(srv interface{}, ctx context.Cont
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MiniProgramServiceServer).GetReportInfo(ctx, req.(*data.GetListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MiniProgramService_GetReportDetail_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.GetDetailRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MiniProgramServiceServer).GetReportDetail(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hestia.mini_program.MiniProgramService/GetReportDetail",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MiniProgramServiceServer).GetReportDetail(ctx, req.(*data.GetDetailRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -427,6 +461,10 @@ var MiniProgramService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetReportInfo",
 			Handler:    _MiniProgramService_GetReportInfo_Handler,
+		},
+		{
+			MethodName: "GetReportDetail",
+			Handler:    _MiniProgramService_GetReportDetail_Handler,
 		},
 		{
 			MethodName: "GetTicket",

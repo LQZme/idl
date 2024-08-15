@@ -12318,7 +12318,7 @@ public final class MiniProgram {
       "oneCodeRequest\022\r\n\005phone\030\001 \001(\t\"5\n\026VerifyP" +
       "honeCodeRequest\022\r\n\005phone\030\001 \001(\t\022\014\n\004code\030\002" +
       " \001(\t\",\n\027VerifyPhoneCodeResponse\022\021\n\tis_ve" +
-      "rify\030\001 \001(\0102\253\t\n\022MiniProgramService\022c\n\005Log" +
+      "rify\030\001 \001(\0102\232\n\n\022MiniProgramService\022c\n\005Log" +
       "in\022 .hestia.mini_program.LoginParams\032\".h" +
       "estia.mini_program.LoginResponse\"\024\202\323\344\223\002\016" +
       "\"\t/v1/login:\001*\022Q\n\010LoginOut\022\026.google.prot" +
@@ -12331,25 +12331,28 @@ public final class MiniProgram {
       "\323\344\223\002\020\022\016/v1/check_list\022`\n\rGetReportInfo\022\034" +
       ".data.medical.GetListRequest\032\035.data.medi" +
       "cal.GetListResponse\"\022\202\323\344\223\002\014\022\n/v1/report\022" +
-      "m\n\tGetTicket\022$.hestia.mini_program.GetTi" +
-      "cketParams\032&.hestia.mini_program.GetTick" +
-      "etResponse\"\022\202\323\344\223\002\014\022\n/v1/ticket\022\216\001\n\022GetDa" +
-      "teRangeTicket\022-.hestia.mini_program.GetD" +
-      "ateRangeTicketParams\032/.hestia.mini_progr" +
-      "am.GetDateRangeTicketResponse\"\030\202\323\344\223\002\022\022\020/" +
-      "v1/range/ticket\022\205\001\n\014GetMechanism\022-.apoll" +
-      "o.mechanism_info.GetMechanismInfoParams\032" +
-      "/.apollo.mechanism_info.GetMechanismInfo" +
-      "Response\"\025\202\323\344\223\002\017\022\r/v1/mechanism\022\211\001\n\022GetR" +
-      "eportPhoneCode\022..hestia.mini_program.Get" +
-      "ReportPhoneCodeRequest\032\026.google.protobuf" +
-      ".Empty\"+\202\323\344\223\002%\022#/v1/patient/relationship" +
-      "/phone_code\022\232\001\n\017VerifyPhoneCode\022+.hestia" +
-      ".mini_program.VerifyPhoneCodeRequest\032,.h" +
-      "estia.mini_program.VerifyPhoneCodeRespon" +
-      "se\",\202\323\344\223\002&\022$/v1/patient/relationship/ver" +
-      "ify_codeB7Z5gitlab.yzygs.com/physician/i" +
-      "dl/go/hestia/mini_programb\006proto3"
+      "m\n\017GetReportDetail\022\036.data.medical.GetDet" +
+      "ailRequest\032\037.data.medical.GetDetailRespo" +
+      "nse\"\031\202\323\344\223\002\023\022\021/v1/report_detail\022m\n\tGetTic" +
+      "ket\022$.hestia.mini_program.GetTicketParam" +
+      "s\032&.hestia.mini_program.GetTicketRespons" +
+      "e\"\022\202\323\344\223\002\014\022\n/v1/ticket\022\216\001\n\022GetDateRangeTi" +
+      "cket\022-.hestia.mini_program.GetDateRangeT" +
+      "icketParams\032/.hestia.mini_program.GetDat" +
+      "eRangeTicketResponse\"\030\202\323\344\223\002\022\022\020/v1/range/" +
+      "ticket\022\205\001\n\014GetMechanism\022-.apollo.mechani" +
+      "sm_info.GetMechanismInfoParams\032/.apollo." +
+      "mechanism_info.GetMechanismInfoResponse\"" +
+      "\025\202\323\344\223\002\017\022\r/v1/mechanism\022\211\001\n\022GetReportPhon" +
+      "eCode\022..hestia.mini_program.GetReportPho" +
+      "neCodeRequest\032\026.google.protobuf.Empty\"+\202" +
+      "\323\344\223\002%\022#/v1/patient/relationship/phone_co" +
+      "de\022\232\001\n\017VerifyPhoneCode\022+.hestia.mini_pro" +
+      "gram.VerifyPhoneCodeRequest\032,.hestia.min" +
+      "i_program.VerifyPhoneCodeResponse\",\202\323\344\223\002" +
+      "&\022$/v1/patient/relationship/verify_codeB" +
+      "7Z5gitlab.yzygs.com/physician/idl/go/hes" +
+      "tia/mini_programb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

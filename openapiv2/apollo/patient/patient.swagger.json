@@ -208,6 +208,12 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "open_id",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
