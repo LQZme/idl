@@ -22,37 +22,41 @@ service OpenConsultationService {
 // 问答消息体
 message Conversation {
   string conversation_id = 1; // 对话的唯一标识符
-  string action = 2; // 当前动作，比如 next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，提交用户输入以进行处理或存储）、reset（重置对话状态。例如，清除当前对话上下文并开始新对话）
-  string parent_message_id = 3; // 父消息的 ID，用于保持上下文
-  repeated Message messages = 4; // 对话中的消息列表
-  string model = 5; // 使用的模型名称或标识 默认 auto
-  Context context = 6; // 上下文
-  repeated string suggestions = 7; // 系统提供的建议 默认空
-  ConversationMode conversation_mode = 8; // 对话模式信息
-  string conversation_origin = 9; // 对话的起源或来源 web、mobile、api或者空
-  string error = 10; // 错误信息，如果有的话
+  repeated Message messages = 2; // 对话中的消息列表
+  string model = 3; // 使用的模型名称或标识 默认 auto
+  Context context = 4; // 上下文
+  repeated string suggestions = 5; // 系统提供的建议 默认空
+  ConversationMode conversation_mode = 6; // 对话模式信息
+  string conversation_origin = 7; // 对话的起源或来源 web、mobile、api或者空
+  string error = 8; // 错误信息，如果有的话
 }
 
 // 问答消息体
 message Message {
-  string id = 1; // 消息的唯一标识符
-  Author author = 2; // 消息的作者信息
-  Content content = 3; // 消息的内容
-  map<string, string> metadata = 4; // 额外的元数据
-  double create_time = 5; // 消息的创建时间（时间戳）
-  double update_time = 6; // 消息的更新时间，通常为 null（时间戳）
-  string status = 7; // 消息的处理状态（如 "finished_successfully"）
-  bool end_turn = 8; // 是否结束了当前回合
-  int32 weight = 9; // 消息的权重或优先级
-  bool is_complete = 10; // 消息是否完成
+  Author author = 1; // 消息的作者信息
+  Content content = 2; // 消息的内容
+  map<string, string> metadata = 3; // 额外的元数据
+  int64 create_time = 4; // 消息的创建时间（时间戳）
+  int64 update_time = 5; // 消息的更新时间，通常为 null（时间戳）
+  string status = 6; // 消息的处理状态（如 "finished_successfully"）
+  bool end_turn = 7; // 是否结束了当前回合
+  int32 weight = 8; // 消息的权重或优先级
+  bool is_complete = 9; // 消息是否完成
 }
 
 // 问答内容组装
 message Content {
   string content_type = 1;  // 内容的类型：text文本 record电子病历 diagnosis诊断
-  repeated string parts = 2;  // 消息内容的部分，可能是多段文本
+  repeated Part parts = 2;  // 消息内容的部分，可能是多段文本
   AiMedicalRecord ai_medical_record = 3; // 电子病历信息
   DiagnosisResult diagnosis_result = 4; // 诊断结果
+}
+
+message Part {
+  string message_id = 1; // 消息的唯一标识符
+  string parent_message_id = 2; // 父消息的ID，用于保持上下文
+  string question = 3; // 用户输入
+  string flag = 4; // 标记用户的输入是否是有效信息，默认传入空字符串
 }
 
 // 电子病历
@@ -250,21 +254,23 @@ message BaseInformation {
 message MedicalHistory {
   int64 medical_record_id = 1; // 病历id
   string outpatient_no = 2; // 就诊流水号
-  double visit_time = 3; // 就诊时间（时间戳）
+  int64 visit_time = 3; // 就诊时间（时间戳）
   string main_suit = 4; // 主诉
   string current_medical_history = 5; // 现病史
   string past_history = 6; // 既往史
   string chinese_disease_name = 7; // 中医诊断 chinese_disease_name
-  string western_disease_name = 8; // 西医诊断 western_disease_name
-  string physical_examination = 9; // 体格检查
-  string four_diagnostic = 10; // 中医四诊 舌 tongue、脉 pulse
-  string treatment = 11; // 治法治则
+  string chinese_syndrome = 8; // 中医证候
+  string western_disease_name = 9; // 西医诊断 western_disease_name
+  string physical_examination = 10; // 体格检查
+  string auxiliary_inspection = 11; //辅助检查
+  string four_diagnostic = 12; // 中医四诊 舌 tongue、脉 pulse
+  string treatment = 13; // 治法治则
 }
 
 message Inspect {
   string outpatient_no = 1; // 就诊流水号
   string check_id = 2; // 检查号
-  double check_time = 3; // 检查时间（时间戳）
+  int64 check_time = 3; // 检查时间（时间戳）
   string check_type = 4; // 检查类型 红外、舌面、脉、经络、血压、心率
   string check_sign = 5; // 检查标志 全身、头面、舌面、脉、经络
   AlgoData infrared_result = 8;// 红外数据
