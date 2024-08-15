@@ -22,7 +22,7 @@ service OpenConsultationService {
 // 问答消息体
 message Conversation {
   string conversation_id = 1; // 对话的唯一标识符
-  repeated Message messages = 2; // 对话中的消息列表
+  Message messages = 2; // 对话中的消息列表
   string model = 3; // 使用的模型名称或标识 默认 auto
   Context context = 4; // 上下文
   repeated string suggestions = 5; // 系统提供的建议 默认空
