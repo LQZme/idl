@@ -21,42 +21,42 @@ service OpenConsultationService {
 
 // 问答消息体
 message Conversation {
-  string conversation_id = 1; // 对话的唯一标识符
-  Message messages = 2; // 对话中的消息列表
-  string model = 3; // 使用的模型名称或标识 默认 auto
-  Context context = 4; // 上下文
-  repeated string suggestions = 5; // 系统提供的建议 默认空
-  ConversationMode conversation_mode = 6; // 对话模式信息
-  string conversation_origin = 7; // 对话的起源或来源 web、mobile、api或者空
-  string error = 8; // 错误信息，如果有的话
+  string conversation_id = 1; // 对话的唯一标识符（前端传）
+  Message messages = 2; // 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
+  string model = 3; // 使用的模型名称或标识 默认 auto（暂时未用到）
+  Context context = 4; // 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+  repeated string suggestions = 5; // 系统提供的建议 默认空（暂时未用到）
+  ConversationMode conversation_mode = 6; // 对话模式信息（暂时未用到）
+  string conversation_origin = 7; // 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
+  string error = 8; // 错误信息，如果有的话（后端自己赋值）
 }
 
 // 问答消息体
 message Message {
-  Author author = 1; // 消息的作者信息
-  Content content = 2; // 消息的内容
-  map<string, string> metadata = 3; // 额外的元数据
-  int64 create_time = 4; // 消息的创建时间（时间戳）
-  int64 update_time = 5; // 消息的更新时间，通常为 null（时间戳）
-  string status = 6; // 消息的处理状态（如 "finished_successfully"）
-  bool end_turn = 7; // 是否结束了当前回合
-  int32 weight = 8; // 消息的权重或优先级
-  bool is_complete = 9; // 消息是否完成
+  Content content = 1; // 消息的内容（消息只传用户本次输入，病历是诊断时须传）
+  map<string, string> metadata = 2; // 额外的元数据（暂时未用到）
+  int64 create_time = 3; // 消息的创建时间（时间戳）（后端自己赋值）
+  int64 update_time = 4; // 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
+  string status = 5; // 消息的处理状态（如 "finished_successfully"）（暂时未用到）
+  bool end_turn = 6; // 是否结束了当前回合（暂时未用到）
+  int32 weight = 7; // 消息的权重或优先级（暂时未用到）
+  bool is_complete = 8; // 消息是否完成（暂时未用到）
 }
 
 // 问答内容组装
 message Content {
-  string content_type = 1;  // 内容的类型：text文本 record电子病历 diagnosis诊断
-  repeated Part parts = 2;  // 消息内容的部分，可能是多段文本
-  AiMedicalRecord ai_medical_record = 3; // 电子病历信息
-  DiagnosisResult diagnosis_result = 4; // 诊断结果
+  string content_type = 1;  // 内容的类型：text文本 record电子病历 diagnosis诊断（后端自己赋值）
+  repeated Part parts = 2;  // 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
+  AiMedicalRecord ai_medical_record = 3; // 电子病历信息（主动诊断时前端须传入数据）
+  DiagnosisResult diagnosis_result = 4; // 诊断结果（只有诊断时会给前端返回，前端无须赋值）
 }
 
 message Part {
-  string message_id = 1; // 消息的唯一标识符
-  string parent_message_id = 2; // 父消息的ID，用于保持上下文
-  string question = 3; // 用户输入
-  string flag = 4; // 标记用户的输入是否是有效信息，默认传入空字符串
+  string message_id = 1; // 消息的唯一标识符（后端自己赋值）
+  string parent_message_id = 2; // 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
+  string question = 3; // 用户输入（只传最新的输入）
+  string flag = 4; // 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
+  string role = 5;  // 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
 }
 
 // 电子病历
@@ -214,11 +214,6 @@ message TeachingMaterial {
 message OtherName {
   string name = 1;
   string id = 2;
-}
-
-// 问答作者信息
-message Author {
-  string role = 1;  // 作者的角色（如 "user" 或 "ai"）
 }
 
 message ProperFood {
