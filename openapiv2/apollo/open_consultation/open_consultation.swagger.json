@@ -462,6 +462,10 @@
         },
         "units": {
           "type": "string"
+        },
+        "mark": {
+          "type": "string",
+          "title": "标记"
         }
       }
     },
@@ -764,6 +768,10 @@
         "id": {
           "type": "string",
           "title": "草药id"
+        },
+        "provenance": {
+          "type": "string",
+          "title": "处方出处"
         },
         "data": {
           "type": "array",

@@ -1633,6 +1633,8 @@ func (m *PrescriptionInfo) validate(all bool) error {
 
 	// no validation rules for Id
 
+	// no validation rules for Provenance
+
 	for idx, item := range m.GetData() {
 		_, _ = idx, item
 
@@ -1773,6 +1775,8 @@ func (m *Data) validate(all bool) error {
 	// no validation rules for Value
 
 	// no validation rules for Units
+
+	// no validation rules for Mark
 
 	if len(errors) > 0 {
 		return DataMultiError(errors)

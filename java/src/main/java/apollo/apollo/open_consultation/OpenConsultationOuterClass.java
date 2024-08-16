@@ -20533,7 +20533,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     *草药名称
+     * 草药名称
      * </pre>
      *
      * <code>string name = 1;</code>
@@ -20542,7 +20542,7 @@ java.lang.String defaultValue) {
     java.lang.String getName();
     /**
      * <pre>
-     *草药名称
+     * 草药名称
      * </pre>
      *
      * <code>string name = 1;</code>
@@ -20553,7 +20553,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     *草药id
+     * 草药id
      * </pre>
      *
      * <code>string id = 2;</code>
@@ -20562,7 +20562,7 @@ java.lang.String defaultValue) {
     java.lang.String getId();
     /**
      * <pre>
-     *草药id
+     * 草药id
      * </pre>
      *
      * <code>string id = 2;</code>
@@ -20573,7 +20573,27 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     *草药数量
+     * 处方出处
+     * </pre>
+     *
+     * <code>string provenance = 5;</code>
+     * @return The provenance.
+     */
+    java.lang.String getProvenance();
+    /**
+     * <pre>
+     * 处方出处
+     * </pre>
+     *
+     * <code>string provenance = 5;</code>
+     * @return The bytes for provenance.
+     */
+    com.google.protobuf.ByteString
+        getProvenanceBytes();
+
+    /**
+     * <pre>
+     * 草药数量
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -20582,7 +20602,7 @@ java.lang.String defaultValue) {
         getDataList();
     /**
      * <pre>
-     *草药数量
+     * 草药数量
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -20590,7 +20610,7 @@ java.lang.String defaultValue) {
     apollo.open_consultation.OpenConsultationOuterClass.Data getData(int index);
     /**
      * <pre>
-     *草药数量
+     * 草药数量
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -20598,7 +20618,7 @@ java.lang.String defaultValue) {
     int getDataCount();
     /**
      * <pre>
-     *草药数量
+     * 草药数量
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -20607,7 +20627,7 @@ java.lang.String defaultValue) {
         getDataOrBuilderList();
     /**
      * <pre>
-     *草药数量
+     * 草药数量
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -20617,7 +20637,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     *草药单位
+     * 草药单位
      * </pre>
      *
      * <code>repeated string usage = 4;</code>
@@ -20627,7 +20647,7 @@ java.lang.String defaultValue) {
         getUsageList();
     /**
      * <pre>
-     *草药单位
+     * 草药单位
      * </pre>
      *
      * <code>repeated string usage = 4;</code>
@@ -20636,7 +20656,7 @@ java.lang.String defaultValue) {
     int getUsageCount();
     /**
      * <pre>
-     *草药单位
+     * 草药单位
      * </pre>
      *
      * <code>repeated string usage = 4;</code>
@@ -20646,7 +20666,7 @@ java.lang.String defaultValue) {
     java.lang.String getUsage(int index);
     /**
      * <pre>
-     *草药单位
+     * 草药单位
      * </pre>
      *
      * <code>repeated string usage = 4;</code>
@@ -20671,6 +20691,7 @@ java.lang.String defaultValue) {
     private PrescriptionInfo() {
       name_ = "";
       id_ = "";
+      provenance_ = "";
       data_ = java.util.Collections.emptyList();
       usage_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
@@ -20701,7 +20722,7 @@ java.lang.String defaultValue) {
     private volatile java.lang.Object name_ = "";
     /**
      * <pre>
-     *草药名称
+     * 草药名称
      * </pre>
      *
      * <code>string name = 1;</code>
@@ -20722,7 +20743,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     *草药名称
+     * 草药名称
      * </pre>
      *
      * <code>string name = 1;</code>
@@ -20748,7 +20769,7 @@ java.lang.String defaultValue) {
     private volatile java.lang.Object id_ = "";
     /**
      * <pre>
-     *草药id
+     * 草药id
      * </pre>
      *
      * <code>string id = 2;</code>
@@ -20769,7 +20790,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     *草药id
+     * 草药id
      * </pre>
      *
      * <code>string id = 2;</code>
@@ -20790,12 +20811,59 @@ java.lang.String defaultValue) {
       }
     }
 
+    public static final int PROVENANCE_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object provenance_ = "";
+    /**
+     * <pre>
+     * 处方出处
+     * </pre>
+     *
+     * <code>string provenance = 5;</code>
+     * @return The provenance.
+     */
+    @java.lang.Override
+    public java.lang.String getProvenance() {
+      java.lang.Object ref = provenance_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        provenance_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 处方出处
+     * </pre>
+     *
+     * <code>string provenance = 5;</code>
+     * @return The bytes for provenance.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getProvenanceBytes() {
+      java.lang.Object ref = provenance_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        provenance_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     public static final int DATA_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Data> data_;
     /**
      * <pre>
-     *草药数量
+     * 草药数量
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -20806,7 +20874,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     *草药数量
+     * 草药数量
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -20818,7 +20886,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     *草药数量
+     * 草药数量
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -20829,7 +20897,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     *草药数量
+     * 草药数量
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -20840,7 +20908,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     *草药数量
+     * 草药数量
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -20857,7 +20925,7 @@ java.lang.String defaultValue) {
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
-     *草药单位
+     * 草药单位
      * </pre>
      *
      * <code>repeated string usage = 4;</code>
@@ -20869,7 +20937,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     *草药单位
+     * 草药单位
      * </pre>
      *
      * <code>repeated string usage = 4;</code>
@@ -20880,7 +20948,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     *草药单位
+     * 草药单位
      * </pre>
      *
      * <code>repeated string usage = 4;</code>
@@ -20892,7 +20960,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     *草药单位
+     * 草药单位
      * </pre>
      *
      * <code>repeated string usage = 4;</code>
@@ -20930,6 +20998,9 @@ java.lang.String defaultValue) {
       for (int i = 0; i < usage_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, usage_.getRaw(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(provenance_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, provenance_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -20957,6 +21028,9 @@ java.lang.String defaultValue) {
         size += dataSize;
         size += 1 * getUsageList().size();
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(provenance_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, provenance_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -20976,6 +21050,8 @@ java.lang.String defaultValue) {
           .equals(other.getName())) return false;
       if (!getId()
           .equals(other.getId())) return false;
+      if (!getProvenance()
+          .equals(other.getProvenance())) return false;
       if (!getDataList()
           .equals(other.getDataList())) return false;
       if (!getUsageList()
@@ -20995,6 +21071,8 @@ java.lang.String defaultValue) {
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + getId().hashCode();
+      hash = (37 * hash) + PROVENANCE_FIELD_NUMBER;
+      hash = (53 * hash) + getProvenance().hashCode();
       if (getDataCount() > 0) {
         hash = (37 * hash) + DATA_FIELD_NUMBER;
         hash = (53 * hash) + getDataList().hashCode();
@@ -21136,13 +21214,14 @@ java.lang.String defaultValue) {
         bitField0_ = 0;
         name_ = "";
         id_ = "";
+        provenance_ = "";
         if (dataBuilder_ == null) {
           data_ = java.util.Collections.emptyList();
         } else {
           data_ = null;
           dataBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         usage_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
@@ -21179,9 +21258,9 @@ java.lang.String defaultValue) {
 
       private void buildPartialRepeatedFields(apollo.open_consultation.OpenConsultationOuterClass.PrescriptionInfo result) {
         if (dataBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             data_ = java.util.Collections.unmodifiableList(data_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.data_ = data_;
         } else {
@@ -21197,7 +21276,10 @@ java.lang.String defaultValue) {
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.id_ = id_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.provenance_ = provenance_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           usage_.makeImmutable();
           result.usage_ = usage_;
         }
@@ -21257,11 +21339,16 @@ java.lang.String defaultValue) {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getProvenance().isEmpty()) {
+          provenance_ = other.provenance_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         if (dataBuilder_ == null) {
           if (!other.data_.isEmpty()) {
             if (data_.isEmpty()) {
               data_ = other.data_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensureDataIsMutable();
               data_.addAll(other.data_);
@@ -21274,7 +21361,7 @@ java.lang.String defaultValue) {
               dataBuilder_.dispose();
               dataBuilder_ = null;
               data_ = other.data_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000008);
               dataBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getDataFieldBuilder() : null;
@@ -21286,7 +21373,7 @@ java.lang.String defaultValue) {
         if (!other.usage_.isEmpty()) {
           if (usage_.isEmpty()) {
             usage_ = other.usage_;
-            bitField0_ |= 0x00000008;
+            bitField0_ |= 0x00000010;
           } else {
             ensureUsageIsMutable();
             usage_.addAll(other.usage_);
@@ -21348,6 +21435,11 @@ java.lang.String defaultValue) {
                 usage_.add(s);
                 break;
               } // case 34
+              case 42: {
+                provenance_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -21368,7 +21460,7 @@ java.lang.String defaultValue) {
       private java.lang.Object name_ = "";
       /**
        * <pre>
-       *草药名称
+       * 草药名称
        * </pre>
        *
        * <code>string name = 1;</code>
@@ -21388,7 +21480,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药名称
+       * 草药名称
        * </pre>
        *
        * <code>string name = 1;</code>
@@ -21409,7 +21501,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药名称
+       * 草药名称
        * </pre>
        *
        * <code>string name = 1;</code>
@@ -21426,7 +21518,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药名称
+       * 草药名称
        * </pre>
        *
        * <code>string name = 1;</code>
@@ -21440,7 +21532,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药名称
+       * 草药名称
        * </pre>
        *
        * <code>string name = 1;</code>
@@ -21460,7 +21552,7 @@ java.lang.String defaultValue) {
       private java.lang.Object id_ = "";
       /**
        * <pre>
-       *草药id
+       * 草药id
        * </pre>
        *
        * <code>string id = 2;</code>
@@ -21480,7 +21572,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药id
+       * 草药id
        * </pre>
        *
        * <code>string id = 2;</code>
@@ -21501,7 +21593,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药id
+       * 草药id
        * </pre>
        *
        * <code>string id = 2;</code>
@@ -21518,7 +21610,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药id
+       * 草药id
        * </pre>
        *
        * <code>string id = 2;</code>
@@ -21532,7 +21624,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药id
+       * 草药id
        * </pre>
        *
        * <code>string id = 2;</code>
@@ -21549,12 +21641,104 @@ java.lang.String defaultValue) {
         return this;
       }
 
+      private java.lang.Object provenance_ = "";
+      /**
+       * <pre>
+       * 处方出处
+       * </pre>
+       *
+       * <code>string provenance = 5;</code>
+       * @return The provenance.
+       */
+      public java.lang.String getProvenance() {
+        java.lang.Object ref = provenance_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          provenance_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 处方出处
+       * </pre>
+       *
+       * <code>string provenance = 5;</code>
+       * @return The bytes for provenance.
+       */
+      public com.google.protobuf.ByteString
+          getProvenanceBytes() {
+        java.lang.Object ref = provenance_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          provenance_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 处方出处
+       * </pre>
+       *
+       * <code>string provenance = 5;</code>
+       * @param value The provenance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProvenance(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        provenance_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方出处
+       * </pre>
+       *
+       * <code>string provenance = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProvenance() {
+        provenance_ = getDefaultInstance().getProvenance();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方出处
+       * </pre>
+       *
+       * <code>string provenance = 5;</code>
+       * @param value The bytes for provenance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProvenanceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        provenance_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Data> data_ =
         java.util.Collections.emptyList();
       private void ensureDataIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           data_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.Data>(data_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -21563,7 +21747,7 @@ java.lang.String defaultValue) {
 
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21577,7 +21761,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21591,7 +21775,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21605,7 +21789,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21626,7 +21810,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21644,7 +21828,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21664,7 +21848,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21685,7 +21869,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21703,7 +21887,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21721,7 +21905,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21740,7 +21924,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21748,7 +21932,7 @@ java.lang.String defaultValue) {
       public Builder clearData() {
         if (dataBuilder_ == null) {
           data_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           dataBuilder_.clear();
@@ -21757,7 +21941,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21774,7 +21958,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21785,7 +21969,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21799,7 +21983,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21814,7 +21998,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21825,7 +22009,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21837,7 +22021,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药数量
+       * 草药数量
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Data data = 3;</code>
@@ -21853,7 +22037,7 @@ java.lang.String defaultValue) {
           dataBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.open_consultation.OpenConsultationOuterClass.Data, apollo.open_consultation.OpenConsultationOuterClass.Data.Builder, apollo.open_consultation.OpenConsultationOuterClass.DataOrBuilder>(
                   data_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           data_ = null;
@@ -21867,11 +22051,11 @@ java.lang.String defaultValue) {
         if (!usage_.isModifiable()) {
           usage_ = new com.google.protobuf.LazyStringArrayList(usage_);
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
       }
       /**
        * <pre>
-       *草药单位
+       * 草药单位
        * </pre>
        *
        * <code>repeated string usage = 4;</code>
@@ -21884,7 +22068,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药单位
+       * 草药单位
        * </pre>
        *
        * <code>repeated string usage = 4;</code>
@@ -21895,7 +22079,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药单位
+       * 草药单位
        * </pre>
        *
        * <code>repeated string usage = 4;</code>
@@ -21907,7 +22091,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药单位
+       * 草药单位
        * </pre>
        *
        * <code>repeated string usage = 4;</code>
@@ -21920,7 +22104,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       *草药单位
+       * 草药单位
        * </pre>
        *
        * <code>repeated string usage = 4;</code>
@@ -21933,13 +22117,13 @@ java.lang.String defaultValue) {
         if (value == null) { throw new NullPointerException(); }
         ensureUsageIsMutable();
         usage_.set(index, value);
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *草药单位
+       * 草药单位
        * </pre>
        *
        * <code>repeated string usage = 4;</code>
@@ -21951,13 +22135,13 @@ java.lang.String defaultValue) {
         if (value == null) { throw new NullPointerException(); }
         ensureUsageIsMutable();
         usage_.add(value);
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *草药单位
+       * 草药单位
        * </pre>
        *
        * <code>repeated string usage = 4;</code>
@@ -21969,13 +22153,13 @@ java.lang.String defaultValue) {
         ensureUsageIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, usage_);
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *草药单位
+       * 草药单位
        * </pre>
        *
        * <code>repeated string usage = 4;</code>
@@ -21984,13 +22168,13 @@ java.lang.String defaultValue) {
       public Builder clearUsage() {
         usage_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000008);;
+        bitField0_ = (bitField0_ & ~0x00000010);;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *草药单位
+       * 草药单位
        * </pre>
        *
        * <code>repeated string usage = 4;</code>
@@ -22003,7 +22187,7 @@ java.lang.String defaultValue) {
         checkByteStringIsUtf8(value);
         ensureUsageIsMutable();
         usage_.add(value);
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -22116,6 +22300,26 @@ java.lang.String defaultValue) {
      */
     com.google.protobuf.ByteString
         getUnitsBytes();
+
+    /**
+     * <pre>
+     * 标记
+     * </pre>
+     *
+     * <code>string mark = 5;</code>
+     * @return The mark.
+     */
+    java.lang.String getMark();
+    /**
+     * <pre>
+     * 标记
+     * </pre>
+     *
+     * <code>string mark = 5;</code>
+     * @return The bytes for mark.
+     */
+    com.google.protobuf.ByteString
+        getMarkBytes();
   }
   /**
    * Protobuf type {@code apollo.open_consultation.Data}
@@ -22133,6 +22337,7 @@ java.lang.String defaultValue) {
       name_ = "";
       id_ = "";
       units_ = "";
+      mark_ = "";
     }
 
     @java.lang.Override
@@ -22283,6 +22488,53 @@ java.lang.String defaultValue) {
       }
     }
 
+    public static final int MARK_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mark_ = "";
+    /**
+     * <pre>
+     * 标记
+     * </pre>
+     *
+     * <code>string mark = 5;</code>
+     * @return The mark.
+     */
+    @java.lang.Override
+    public java.lang.String getMark() {
+      java.lang.Object ref = mark_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mark_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 标记
+     * </pre>
+     *
+     * <code>string mark = 5;</code>
+     * @return The bytes for mark.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMarkBytes() {
+      java.lang.Object ref = mark_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mark_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -22309,6 +22561,9 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(units_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, units_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mark_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, mark_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -22330,6 +22585,9 @@ java.lang.String defaultValue) {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(units_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, units_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mark_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, mark_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -22355,6 +22613,8 @@ java.lang.String defaultValue) {
               other.getValue())) return false;
       if (!getUnits()
           .equals(other.getUnits())) return false;
+      if (!getMark()
+          .equals(other.getMark())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -22375,6 +22635,8 @@ java.lang.String defaultValue) {
           java.lang.Double.doubleToLongBits(getValue()));
       hash = (37 * hash) + UNITS_FIELD_NUMBER;
       hash = (53 * hash) + getUnits().hashCode();
+      hash = (37 * hash) + MARK_FIELD_NUMBER;
+      hash = (53 * hash) + getMark().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -22510,6 +22772,7 @@ java.lang.String defaultValue) {
         id_ = "";
         value_ = 0D;
         units_ = "";
+        mark_ = "";
         return this;
       }
 
@@ -22554,6 +22817,9 @@ java.lang.String defaultValue) {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.units_ = units_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.mark_ = mark_;
         }
       }
 
@@ -22619,6 +22885,11 @@ java.lang.String defaultValue) {
           bitField0_ |= 0x00000008;
           onChanged();
         }
+        if (!other.getMark().isEmpty()) {
+          mark_ = other.mark_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -22665,6 +22936,11 @@ java.lang.String defaultValue) {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 42: {
+                mark_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -22926,6 +23202,98 @@ java.lang.String defaultValue) {
         checkByteStringIsUtf8(value);
         units_ = value;
         bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mark_ = "";
+      /**
+       * <pre>
+       * 标记
+       * </pre>
+       *
+       * <code>string mark = 5;</code>
+       * @return The mark.
+       */
+      public java.lang.String getMark() {
+        java.lang.Object ref = mark_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mark_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 标记
+       * </pre>
+       *
+       * <code>string mark = 5;</code>
+       * @return The bytes for mark.
+       */
+      public com.google.protobuf.ByteString
+          getMarkBytes() {
+        java.lang.Object ref = mark_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mark_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 标记
+       * </pre>
+       *
+       * <code>string mark = 5;</code>
+       * @param value The mark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMark(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mark_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 标记
+       * </pre>
+       *
+       * <code>string mark = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMark() {
+        mark_ = getDefaultInstance().getMark();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 标记
+       * </pre>
+       *
+       * <code>string mark = 5;</code>
+       * @param value The bytes for mark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMarkBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mark_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -55891,106 +56259,107 @@ java.lang.String defaultValue) {
       "ness_history_text\030\026 \003(\t\"#\n\007Symptom\022\014\n\004na" +
       "me\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022WesternDiseaseNa" +
       "me\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022ChineseD" +
-      "iseaseName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"i\n\020" +
+      "iseaseName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"}\n\020" +
       "PrescriptionInfo\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001" +
-      "(\t\022,\n\004data\030\003 \003(\0132\036.apollo.open_consultat" +
-      "ion.Data\022\r\n\005usage\030\004 \003(\t\">\n\004Data\022\014\n\004name\030" +
-      "\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\r\n\005value\030\003 \001(\001\022\r\n\005unit" +
-      "s\030\004 \001(\t\"5\n\027DisplayPrescriptionInfo\022\014\n\004na" +
-      "me\030\001 \001(\t\022\014\n\004data\030\002 \001(\t\"\245\006\n\013AiRecommend\0222" +
-      "\n\007symptom\030\001 \003(\0132!.apollo.open_consultati" +
-      "on.Symptom\022J\n\024chinese_disease_name\030\002 \003(\013" +
-      "2,.apollo.open_consultation.ChineseDisea" +
-      "seName\022J\n\024western_disease_name\030\003 \003(\0132,.a" +
-      "pollo.open_consultation.WesternDiseaseNa" +
-      "me\022\021\n\ttreatment\030\004 \003(\t\022\022\n\nprovenance\030\005 \003(" +
-      "\t\022E\n\021prescription_info\030\006 \003(\0132*.apollo.op" +
-      "en_consultation.PrescriptionInfo\022T\n\031disp" +
-      "lay_prescription_info\030\007 \003(\01321.apollo.ope" +
-      "n_consultation.DisplayPrescriptionInfo\022\016" +
-      "\n\006coding\030\010 \003(\005\022\034\n\024psychological_advice\030\t" +
-      " \001(\t\022\033\n\023exercise_suggestion\030\n \001(\t\022G\n\022rec" +
-      "ommended_recipe\030\013 \003(\0132+.apollo.open_cons" +
-      "ultation.RecommendedRecipe\022P\n\027chinese_pa" +
-      "tent_medicine\030\014 \003(\0132/.apollo.open_consul" +
-      "tation.ChinesePatentMedicine\0220\n\006teabag\030\r" +
-      " \003(\0132 .apollo.open_consultation.Teabag\022@" +
-      "\n\rpoint_massage\030\016 \003(\0132).apollo.open_cons" +
-      "ultation.AcupointMassage\022,\n\004diet\030\017 \003(\0132\036" +
-      ".apollo.open_consultation.Diet\"r\n\021Recomm" +
-      "endedRecipe\022\014\n\004name\030\001 \001(\t\022\022\n\ningredient\030" +
-      "\002 \003(\t\022\020\n\010image_id\030\003 \001(\t\022\020\n\010efficacy\030\004 \001(" +
-      "\t\022\027\n\017creation_method\030\005 \001(\t\"C\n\025ChinesePat" +
-      "entMedicine\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\020\n" +
-      "\010image_id\030\003 \001(\t\"p\n\006Teabag\022\014\n\004name\030\001 \001(\t\022" +
-      "\033\n\023applicable_symptome\030\002 \001(\t\022\020\n\010efficacy" +
-      "\030\003 \001(\t\022\027\n\017creation_method\030\004 \001(\t\022\020\n\010image" +
-      "_id\030\005 \001(\t\"\230\001\n\017AcupointMassage\022\014\n\004name\030\001 " +
-      "\001(\t\022\033\n\023applicable_symptome\030\002 \001(\t\022\020\n\010imag" +
-      "e_id\030\003 \001(\t\022\020\n\010efficacy\030\004 \001(\t\022\020\n\010position" +
-      "\030\005 \001(\t\022\026\n\016massage_method\030\006 \001(\t\022\014\n\004time\030\007" +
-      " \001(\t\"\211\001\n\004Diet\022\026\n\016dietary_advice\030\001 \001(\t\0229\n" +
-      "\013proper_food\030\002 \003(\0132$.apollo.open_consult" +
-      "ation.ProperFood\022.\n\005avoid\030\003 \003(\0132\037.apollo" +
-      ".open_consultation.Avoid\"\354\003\n\020TeachingMat" +
-      "erial\022\016\n\006coding\030\001 \003(\005\022\034\n\024symptom_present" +
-      "ation\030\002 \001(\t\0222\n\007symptom\030\003 \003(\0132!.apollo.op" +
-      "en_consultation.Symptom\022\034\n\024western_disea" +
-      "se_name\030\004 \003(\t\022J\n\024chinese_disease_name\030\005 " +
-      "\003(\0132,.apollo.open_consultation.ChineseDi" +
-      "seaseName\0227\n\nother_name\030\006 \003(\0132#.apollo.o" +
-      "pen_consultation.OtherName\022\021\n\ttreatment\030" +
-      "\007 \003(\t\022\022\n\nprovenance\030\010 \003(\t\022E\n\021prescriptio" +
-      "n_info\030\t \003(\0132*.apollo.open_consultation." +
-      "PrescriptionInfo\022T\n\031display_prescription" +
-      "_info\030\n \003(\01321.apollo.open_consultation.D" +
-      "isplayPrescriptionInfo\022\017\n\007add_sub\030\013 \003(\t\"" +
-      "%\n\tOtherName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"\026" +
-      "\n\006Author\022\014\n\004role\030\001 \001(\t\"L\n\nProperFood\022\020\n\010" +
-      "category\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036.apollo.op" +
-      "en_consultation.Food\"G\n\005Avoid\022\020\n\010categor" +
-      "y\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036.apollo.open_cons" +
-      "ultation.Food\"&\n\004Food\022\014\n\004name\030\001 \001(\t\022\020\n\010i" +
-      "mage_id\030\002 \001(\t\"\271\001\n\007Context\0227\n\004base\030\001 \001(\0132" +
-      ").apollo.open_consultation.BaseInformati" +
-      "on\022A\n\017medical_history\030\002 \003(\0132(.apollo.ope" +
-      "n_consultation.MedicalHistory\0222\n\007inspect" +
-      "\030\003 \003(\0132!.apollo.open_consultation.Inspec" +
-      "t\"g\n\017BaseInformation\022\022\n\npatient_id\030\001 \001(\t" +
-      "\022\016\n\006height\030\002 \001(\001\022\016\n\006weight\030\003 \001(\001\022\020\n\010birt" +
-      "hday\030\004 \001(\t\022\016\n\006gender\030\005 \001(\005\"\336\002\n\016MedicalHi" +
-      "story\022\031\n\021medical_record_id\030\001 \001(\003\022\025\n\routp" +
-      "atient_no\030\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003\022\021\n\tm" +
-      "ain_suit\030\004 \001(\t\022\037\n\027current_medical_histor" +
-      "y\030\005 \001(\t\022\024\n\014past_history\030\006 \001(\t\022\034\n\024chinese" +
-      "_disease_name\030\007 \001(\t\022\030\n\020chinese_syndrome\030" +
-      "\010 \001(\t\022\034\n\024western_disease_name\030\t \001(\t\022\034\n\024p" +
-      "hysical_examination\030\n \001(\t\022\034\n\024auxiliary_i" +
-      "nspection\030\013 \001(\t\022\027\n\017four_diagnostic\030\014 \001(\t" +
-      "\022\021\n\ttreatment\030\r \001(\t\"\325\003\n\007Inspect\022\025\n\routpa" +
-      "tient_no\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\nchec" +
-      "k_time\030\003 \001(\003\022\022\n\ncheck_type\030\004 \001(\t\022\022\n\nchec" +
-      "k_sign\030\005 \001(\t\022;\n\017infrared_result\030\010 \001(\0132\"." +
-      "apollo.open_consultation.AlgoData\0229\n\rton" +
-      "gue_result\030\t \001(\0132\".apollo.open_consultat" +
-      "ion.AlgoData\0228\n\014pulse_result\030\n \001(\0132\".apo" +
-      "llo.open_consultation.AlgoData\0229\n\rsensor" +
-      "_result\030\013 \001(\0132\".apollo.open_consultation" +
-      ".AlgoData\022?\n\016blood_pressure\030\014 \001(\0132\'.apol" +
-      "lo.open_consultation.BloodPressure\0227\n\nhe" +
-      "art_rate\030\r \001(\0132#.apollo.open_consultatio" +
-      "n.HeartRate\"\032\n\010AlgoData\022\016\n\006result\030\001 \001(\t\"" +
-      "F\n\rBloodPressure\022\031\n\021systolic_pressure\030\001 " +
-      "\001(\003\022\032\n\022diastolic_pressure\030\002 \001(\003\"\037\n\tHeart" +
-      "Rate\022\022\n\nheart_rate\030\001 \001(\003\" \n\020Conversation" +
-      "Mode\022\014\n\004kind\030\001 \001(\t2\250\001\n\027OpenConsultationS" +
-      "ervice\022\214\001\n\020ConversationCall\022&.apollo.ope" +
-      "n_consultation.Conversation\032&.apollo.ope" +
-      "n_consultation.Conversation\"(\202\323\344\223\002\"\"\035/v1" +
-      "/open_consultation/process:\001*Br\n\030apollo." +
-      "open_consultationB\032OpenConsultationOuter" +
-      "ClassZ:gitlab.yzygs.com/physician/idl/go" +
-      "/apollo/open_consultationb\006proto3"
+      "(\t\022\022\n\nprovenance\030\005 \001(\t\022,\n\004data\030\003 \003(\0132\036.a" +
+      "pollo.open_consultation.Data\022\r\n\005usage\030\004 " +
+      "\003(\t\"L\n\004Data\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\r\n" +
+      "\005value\030\003 \001(\001\022\r\n\005units\030\004 \001(\t\022\014\n\004mark\030\005 \001(" +
+      "\t\"5\n\027DisplayPrescriptionInfo\022\014\n\004name\030\001 \001" +
+      "(\t\022\014\n\004data\030\002 \001(\t\"\245\006\n\013AiRecommend\0222\n\007symp" +
+      "tom\030\001 \003(\0132!.apollo.open_consultation.Sym" +
+      "ptom\022J\n\024chinese_disease_name\030\002 \003(\0132,.apo" +
+      "llo.open_consultation.ChineseDiseaseName" +
+      "\022J\n\024western_disease_name\030\003 \003(\0132,.apollo." +
+      "open_consultation.WesternDiseaseName\022\021\n\t" +
+      "treatment\030\004 \003(\t\022\022\n\nprovenance\030\005 \003(\t\022E\n\021p" +
+      "rescription_info\030\006 \003(\0132*.apollo.open_con" +
+      "sultation.PrescriptionInfo\022T\n\031display_pr" +
+      "escription_info\030\007 \003(\01321.apollo.open_cons" +
+      "ultation.DisplayPrescriptionInfo\022\016\n\006codi" +
+      "ng\030\010 \003(\005\022\034\n\024psychological_advice\030\t \001(\t\022\033" +
+      "\n\023exercise_suggestion\030\n \001(\t\022G\n\022recommend" +
+      "ed_recipe\030\013 \003(\0132+.apollo.open_consultati" +
+      "on.RecommendedRecipe\022P\n\027chinese_patent_m" +
+      "edicine\030\014 \003(\0132/.apollo.open_consultation" +
+      ".ChinesePatentMedicine\0220\n\006teabag\030\r \003(\0132 " +
+      ".apollo.open_consultation.Teabag\022@\n\rpoin" +
+      "t_massage\030\016 \003(\0132).apollo.open_consultati" +
+      "on.AcupointMassage\022,\n\004diet\030\017 \003(\0132\036.apoll" +
+      "o.open_consultation.Diet\"r\n\021RecommendedR" +
+      "ecipe\022\014\n\004name\030\001 \001(\t\022\022\n\ningredient\030\002 \003(\t\022" +
+      "\020\n\010image_id\030\003 \001(\t\022\020\n\010efficacy\030\004 \001(\t\022\027\n\017c" +
+      "reation_method\030\005 \001(\t\"C\n\025ChinesePatentMed" +
+      "icine\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\020\n\010image" +
+      "_id\030\003 \001(\t\"p\n\006Teabag\022\014\n\004name\030\001 \001(\t\022\033\n\023app" +
+      "licable_symptome\030\002 \001(\t\022\020\n\010efficacy\030\003 \001(\t" +
+      "\022\027\n\017creation_method\030\004 \001(\t\022\020\n\010image_id\030\005 " +
+      "\001(\t\"\230\001\n\017AcupointMassage\022\014\n\004name\030\001 \001(\t\022\033\n" +
+      "\023applicable_symptome\030\002 \001(\t\022\020\n\010image_id\030\003" +
+      " \001(\t\022\020\n\010efficacy\030\004 \001(\t\022\020\n\010position\030\005 \001(\t" +
+      "\022\026\n\016massage_method\030\006 \001(\t\022\014\n\004time\030\007 \001(\t\"\211" +
+      "\001\n\004Diet\022\026\n\016dietary_advice\030\001 \001(\t\0229\n\013prope" +
+      "r_food\030\002 \003(\0132$.apollo.open_consultation." +
+      "ProperFood\022.\n\005avoid\030\003 \003(\0132\037.apollo.open_" +
+      "consultation.Avoid\"\354\003\n\020TeachingMaterial\022" +
+      "\016\n\006coding\030\001 \003(\005\022\034\n\024symptom_presentation\030" +
+      "\002 \001(\t\0222\n\007symptom\030\003 \003(\0132!.apollo.open_con" +
+      "sultation.Symptom\022\034\n\024western_disease_nam" +
+      "e\030\004 \003(\t\022J\n\024chinese_disease_name\030\005 \003(\0132,." +
+      "apollo.open_consultation.ChineseDiseaseN" +
+      "ame\0227\n\nother_name\030\006 \003(\0132#.apollo.open_co" +
+      "nsultation.OtherName\022\021\n\ttreatment\030\007 \003(\t\022" +
+      "\022\n\nprovenance\030\010 \003(\t\022E\n\021prescription_info" +
+      "\030\t \003(\0132*.apollo.open_consultation.Prescr" +
+      "iptionInfo\022T\n\031display_prescription_info\030" +
+      "\n \003(\01321.apollo.open_consultation.Display" +
+      "PrescriptionInfo\022\017\n\007add_sub\030\013 \003(\t\"%\n\tOth" +
+      "erName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"\026\n\006Auth" +
+      "or\022\014\n\004role\030\001 \001(\t\"L\n\nProperFood\022\020\n\010catego" +
+      "ry\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036.apollo.open_con" +
+      "sultation.Food\"G\n\005Avoid\022\020\n\010category\030\001 \001(" +
+      "\t\022,\n\004food\030\002 \003(\0132\036.apollo.open_consultati" +
+      "on.Food\"&\n\004Food\022\014\n\004name\030\001 \001(\t\022\020\n\010image_i" +
+      "d\030\002 \001(\t\"\271\001\n\007Context\0227\n\004base\030\001 \001(\0132).apol" +
+      "lo.open_consultation.BaseInformation\022A\n\017" +
+      "medical_history\030\002 \003(\0132(.apollo.open_cons" +
+      "ultation.MedicalHistory\0222\n\007inspect\030\003 \003(\013" +
+      "2!.apollo.open_consultation.Inspect\"g\n\017B" +
+      "aseInformation\022\022\n\npatient_id\030\001 \001(\t\022\016\n\006he" +
+      "ight\030\002 \001(\001\022\016\n\006weight\030\003 \001(\001\022\020\n\010birthday\030\004" +
+      " \001(\t\022\016\n\006gender\030\005 \001(\005\"\336\002\n\016MedicalHistory\022" +
+      "\031\n\021medical_record_id\030\001 \001(\003\022\025\n\routpatient" +
+      "_no\030\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003\022\021\n\tmain_su" +
+      "it\030\004 \001(\t\022\037\n\027current_medical_history\030\005 \001(" +
+      "\t\022\024\n\014past_history\030\006 \001(\t\022\034\n\024chinese_disea" +
+      "se_name\030\007 \001(\t\022\030\n\020chinese_syndrome\030\010 \001(\t\022" +
+      "\034\n\024western_disease_name\030\t \001(\t\022\034\n\024physica" +
+      "l_examination\030\n \001(\t\022\034\n\024auxiliary_inspect" +
+      "ion\030\013 \001(\t\022\027\n\017four_diagnostic\030\014 \001(\t\022\021\n\ttr" +
+      "eatment\030\r \001(\t\"\325\003\n\007Inspect\022\025\n\routpatient_" +
+      "no\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\ncheck_time" +
+      "\030\003 \001(\003\022\022\n\ncheck_type\030\004 \001(\t\022\022\n\ncheck_sign" +
+      "\030\005 \001(\t\022;\n\017infrared_result\030\010 \001(\0132\".apollo" +
+      ".open_consultation.AlgoData\0229\n\rtongue_re" +
+      "sult\030\t \001(\0132\".apollo.open_consultation.Al" +
+      "goData\0228\n\014pulse_result\030\n \001(\0132\".apollo.op" +
+      "en_consultation.AlgoData\0229\n\rsensor_resul" +
+      "t\030\013 \001(\0132\".apollo.open_consultation.AlgoD" +
+      "ata\022?\n\016blood_pressure\030\014 \001(\0132\'.apollo.ope" +
+      "n_consultation.BloodPressure\0227\n\nheart_ra" +
+      "te\030\r \001(\0132#.apollo.open_consultation.Hear" +
+      "tRate\"\032\n\010AlgoData\022\016\n\006result\030\001 \001(\t\"F\n\rBlo" +
+      "odPressure\022\031\n\021systolic_pressure\030\001 \001(\003\022\032\n" +
+      "\022diastolic_pressure\030\002 \001(\003\"\037\n\tHeartRate\022\022" +
+      "\n\nheart_rate\030\001 \001(\003\" \n\020ConversationMode\022\014" +
+      "\n\004kind\030\001 \001(\t2\250\001\n\027OpenConsultationService" +
+      "\022\214\001\n\020ConversationCall\022&.apollo.open_cons" +
+      "ultation.Conversation\032&.apollo.open_cons" +
+      "ultation.Conversation\"(\202\323\344\223\002\"\"\035/v1/open_" +
+      "consultation/process:\001*Br\n\030apollo.open_c" +
+      "onsultationB\032OpenConsultationOuterClassZ" +
+      ":gitlab.yzygs.com/physician/idl/go/apoll" +
+      "o/open_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -56069,13 +56438,13 @@ java.lang.String defaultValue) {
     internal_static_apollo_open_consultation_PrescriptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_PrescriptionInfo_descriptor,
-        new java.lang.String[] { "Name", "Id", "Data", "Usage", });
+        new java.lang.String[] { "Name", "Id", "Provenance", "Data", "Usage", });
     internal_static_apollo_open_consultation_Data_descriptor =
       getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_open_consultation_Data_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Data_descriptor,
-        new java.lang.String[] { "Name", "Id", "Value", "Units", });
+        new java.lang.String[] { "Name", "Id", "Value", "Units", "Mark", });
     internal_static_apollo_open_consultation_DisplayPrescriptionInfo_descriptor =
       getDescriptor().getMessageTypes().get(12);
     internal_static_apollo_open_consultation_DisplayPrescriptionInfo_fieldAccessorTable = new

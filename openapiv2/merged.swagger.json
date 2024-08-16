@@ -49643,6 +49643,10 @@
 				"id": {
 					"type": "string"
 				},
+				"mark": {
+					"title": "标记",
+					"type": "string"
+				},
 				"name": {
 					"type": "string"
 				},
@@ -49961,6 +49965,10 @@
 				},
 				"name": {
 					"title": "草药名称",
+					"type": "string"
+				},
+				"provenance": {
+					"title": "处方出处",
 					"type": "string"
 				},
 				"usage": {
