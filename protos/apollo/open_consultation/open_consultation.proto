@@ -21,8 +21,8 @@ service OpenConsultationService {
 
 // 问答消息体
 message Conversation {
-  string conversation_id = 1; // 对话的唯一标识符（前端传）
-  Message messages = 2; // 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
+  string action = 1; // 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，生成电子病历或智能推荐）、reset（清空记录）
+  repeated Message messages = 2; // 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
   string model = 3; // 使用的模型名称或标识 默认 auto（暂时未用到）
   Context context = 4; // 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
   repeated string suggestions = 5; // 系统提供的建议 默认空（暂时未用到）
@@ -33,14 +33,15 @@ message Conversation {
 
 // 问答消息体
 message Message {
-  Content content = 1; // 消息的内容（消息只传用户本次输入，病历是诊断时须传）
-  map<string, string> metadata = 2; // 额外的元数据（暂时未用到）
-  int64 create_time = 3; // 消息的创建时间（时间戳）（后端自己赋值）
-  int64 update_time = 4; // 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
-  string status = 5; // 消息的处理状态（如 "finished_successfully"）（暂时未用到）
-  bool end_turn = 6; // 是否结束了当前回合（暂时未用到）
-  int32 weight = 7; // 消息的权重或优先级（暂时未用到）
-  bool is_complete = 8; // 消息是否完成（暂时未用到）
+  string conversation_id = 1; // 对话的唯一标识符（第一次无须传，后端生成，后续前端传）
+  Content content = 2; // 消息的内容（消息只传用户本次输入，病历是诊断时须传）
+  map<string, string> metadata = 3; // 额外的元数据（暂时未用到）
+  int64 create_time = 4; // 消息的创建时间（时间戳）（后端自己赋值）
+  int64 update_time = 5; // 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
+  string status = 6; // 消息的处理状态（如 "finished_successfully"）（暂时未用到）
+  bool end_turn = 7; // 是否结束了当前回合（暂时未用到）
+  int32 weight = 8; // 消息的权重或优先级（暂时未用到）
+  bool is_complete = 9; // 消息是否完成（暂时未用到）
 }
 
 // 问答内容组装
