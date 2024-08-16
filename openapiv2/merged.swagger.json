@@ -49579,13 +49579,13 @@
 		},
 		"open_consultationConversation": {
 			"properties": {
+				"action": {
+					"title": "当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，生成电子病历或智能推荐）、reset（清空记录）",
+					"type": "string"
+				},
 				"context": {
 					"$ref": "#/definitions/open_consultationContext",
 					"title": "上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）"
-				},
-				"conversation_id": {
-					"title": "对话的唯一标识符（前端传）",
-					"type": "string"
 				},
 				"conversation_mode": {
 					"$ref": "#/definitions/open_consultationConversationMode",
@@ -49600,8 +49600,12 @@
 					"type": "string"
 				},
 				"messages": {
-					"$ref": "#/definitions/open_consultationMessage",
-					"title": "对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）"
+					"items": {
+						"$ref": "#/definitions/open_consultationMessage",
+						"type": "object"
+					},
+					"title": "对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）",
+					"type": "array"
 				},
 				"model": {
 					"title": "使用的模型名称或标识 默认 auto（暂时未用到）",
@@ -49864,6 +49868,10 @@
 				"content": {
 					"$ref": "#/definitions/open_consultationContent",
 					"title": "消息的内容（消息只传用户本次输入，病历是诊断时须传）"
+				},
+				"conversation_id": {
+					"title": "对话的唯一标识符（第一次无须传，后端生成，后续前端传）",
+					"type": "string"
 				},
 				"create_time": {
 					"format": "int64",

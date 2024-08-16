@@ -389,12 +389,16 @@
     "open_consultationConversation": {
       "type": "object",
       "properties": {
-        "conversation_id": {
+        "action": {
           "type": "string",
-          "title": "对话的唯一标识符（前端传）"
+          "title": "当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，生成电子病历或智能推荐）、reset（清空记录）"
         },
         "messages": {
-          "$ref": "#/definitions/open_consultationMessage",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationMessage"
+          },
           "title": "对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）"
         },
         "model": {
@@ -671,6 +675,10 @@
     "open_consultationMessage": {
       "type": "object",
       "properties": {
+        "conversation_id": {
+          "type": "string",
+          "title": "对话的唯一标识符（第一次无须传，后端生成，后续前端传）"
+        },
         "content": {
           "$ref": "#/definitions/open_consultationContent",
           "title": "消息的内容（消息只传用户本次输入，病历是诊断时须传）"
