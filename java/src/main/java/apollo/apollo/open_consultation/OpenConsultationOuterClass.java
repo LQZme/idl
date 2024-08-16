@@ -20,7 +20,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 对话的唯一标识符
+     * 对话的唯一标识符（前端传）
      * </pre>
      *
      * <code>string conversation_id = 1;</code>
@@ -29,7 +29,7 @@ public final class OpenConsultationOuterClass {
     java.lang.String getConversationId();
     /**
      * <pre>
-     * 对话的唯一标识符
+     * 对话的唯一标识符（前端传）
      * </pre>
      *
      * <code>string conversation_id = 1;</code>
@@ -40,7 +40,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 对话中的消息列表
+     * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
      * </pre>
      *
      * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -49,7 +49,7 @@ public final class OpenConsultationOuterClass {
     boolean hasMessages();
     /**
      * <pre>
-     * 对话中的消息列表
+     * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
      * </pre>
      *
      * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -58,7 +58,7 @@ public final class OpenConsultationOuterClass {
     apollo.open_consultation.OpenConsultationOuterClass.Message getMessages();
     /**
      * <pre>
-     * 对话中的消息列表
+     * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
      * </pre>
      *
      * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -67,7 +67,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 使用的模型名称或标识 默认 auto
+     * 使用的模型名称或标识 默认 auto（暂时未用到）
      * </pre>
      *
      * <code>string model = 3;</code>
@@ -76,7 +76,7 @@ public final class OpenConsultationOuterClass {
     java.lang.String getModel();
     /**
      * <pre>
-     * 使用的模型名称或标识 默认 auto
+     * 使用的模型名称或标识 默认 auto（暂时未用到）
      * </pre>
      *
      * <code>string model = 3;</code>
@@ -87,7 +87,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 上下文
+     * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
      * </pre>
      *
      * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -96,7 +96,7 @@ public final class OpenConsultationOuterClass {
     boolean hasContext();
     /**
      * <pre>
-     * 上下文
+     * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
      * </pre>
      *
      * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -105,7 +105,7 @@ public final class OpenConsultationOuterClass {
     apollo.open_consultation.OpenConsultationOuterClass.Context getContext();
     /**
      * <pre>
-     * 上下文
+     * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
      * </pre>
      *
      * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -114,7 +114,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 系统提供的建议 默认空
+     * 系统提供的建议 默认空（暂时未用到）
      * </pre>
      *
      * <code>repeated string suggestions = 5;</code>
@@ -124,7 +124,7 @@ public final class OpenConsultationOuterClass {
         getSuggestionsList();
     /**
      * <pre>
-     * 系统提供的建议 默认空
+     * 系统提供的建议 默认空（暂时未用到）
      * </pre>
      *
      * <code>repeated string suggestions = 5;</code>
@@ -133,7 +133,7 @@ public final class OpenConsultationOuterClass {
     int getSuggestionsCount();
     /**
      * <pre>
-     * 系统提供的建议 默认空
+     * 系统提供的建议 默认空（暂时未用到）
      * </pre>
      *
      * <code>repeated string suggestions = 5;</code>
@@ -143,7 +143,7 @@ public final class OpenConsultationOuterClass {
     java.lang.String getSuggestions(int index);
     /**
      * <pre>
-     * 系统提供的建议 默认空
+     * 系统提供的建议 默认空（暂时未用到）
      * </pre>
      *
      * <code>repeated string suggestions = 5;</code>
@@ -155,7 +155,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 对话模式信息
+     * 对话模式信息（暂时未用到）
      * </pre>
      *
      * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -164,7 +164,7 @@ public final class OpenConsultationOuterClass {
     boolean hasConversationMode();
     /**
      * <pre>
-     * 对话模式信息
+     * 对话模式信息（暂时未用到）
      * </pre>
      *
      * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -173,7 +173,7 @@ public final class OpenConsultationOuterClass {
     apollo.open_consultation.OpenConsultationOuterClass.ConversationMode getConversationMode();
     /**
      * <pre>
-     * 对话模式信息
+     * 对话模式信息（暂时未用到）
      * </pre>
      *
      * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -182,7 +182,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 对话的起源或来源 web、mobile、api或者空
+     * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
      * </pre>
      *
      * <code>string conversation_origin = 7;</code>
@@ -191,7 +191,7 @@ public final class OpenConsultationOuterClass {
     java.lang.String getConversationOrigin();
     /**
      * <pre>
-     * 对话的起源或来源 web、mobile、api或者空
+     * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
      * </pre>
      *
      * <code>string conversation_origin = 7;</code>
@@ -202,7 +202,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 错误信息，如果有的话
+     * 错误信息，如果有的话（后端自己赋值）
      * </pre>
      *
      * <code>string error = 8;</code>
@@ -211,7 +211,7 @@ public final class OpenConsultationOuterClass {
     java.lang.String getError();
     /**
      * <pre>
-     * 错误信息，如果有的话
+     * 错误信息，如果有的话（后端自己赋值）
      * </pre>
      *
      * <code>string error = 8;</code>
@@ -270,7 +270,7 @@ public final class OpenConsultationOuterClass {
     private volatile java.lang.Object conversationId_ = "";
     /**
      * <pre>
-     * 对话的唯一标识符
+     * 对话的唯一标识符（前端传）
      * </pre>
      *
      * <code>string conversation_id = 1;</code>
@@ -291,7 +291,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 对话的唯一标识符
+     * 对话的唯一标识符（前端传）
      * </pre>
      *
      * <code>string conversation_id = 1;</code>
@@ -316,7 +316,7 @@ public final class OpenConsultationOuterClass {
     private apollo.open_consultation.OpenConsultationOuterClass.Message messages_;
     /**
      * <pre>
-     * 对话中的消息列表
+     * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
      * </pre>
      *
      * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -328,7 +328,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 对话中的消息列表
+     * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
      * </pre>
      *
      * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -340,7 +340,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 对话中的消息列表
+     * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
      * </pre>
      *
      * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -355,7 +355,7 @@ public final class OpenConsultationOuterClass {
     private volatile java.lang.Object model_ = "";
     /**
      * <pre>
-     * 使用的模型名称或标识 默认 auto
+     * 使用的模型名称或标识 默认 auto（暂时未用到）
      * </pre>
      *
      * <code>string model = 3;</code>
@@ -376,7 +376,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 使用的模型名称或标识 默认 auto
+     * 使用的模型名称或标识 默认 auto（暂时未用到）
      * </pre>
      *
      * <code>string model = 3;</code>
@@ -401,7 +401,7 @@ public final class OpenConsultationOuterClass {
     private apollo.open_consultation.OpenConsultationOuterClass.Context context_;
     /**
      * <pre>
-     * 上下文
+     * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
      * </pre>
      *
      * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -413,7 +413,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 上下文
+     * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
      * </pre>
      *
      * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -425,7 +425,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 上下文
+     * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
      * </pre>
      *
      * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -441,7 +441,7 @@ public final class OpenConsultationOuterClass {
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
-     * 系统提供的建议 默认空
+     * 系统提供的建议 默认空（暂时未用到）
      * </pre>
      *
      * <code>repeated string suggestions = 5;</code>
@@ -453,7 +453,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 系统提供的建议 默认空
+     * 系统提供的建议 默认空（暂时未用到）
      * </pre>
      *
      * <code>repeated string suggestions = 5;</code>
@@ -464,7 +464,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 系统提供的建议 默认空
+     * 系统提供的建议 默认空（暂时未用到）
      * </pre>
      *
      * <code>repeated string suggestions = 5;</code>
@@ -476,7 +476,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 系统提供的建议 默认空
+     * 系统提供的建议 默认空（暂时未用到）
      * </pre>
      *
      * <code>repeated string suggestions = 5;</code>
@@ -492,7 +492,7 @@ public final class OpenConsultationOuterClass {
     private apollo.open_consultation.OpenConsultationOuterClass.ConversationMode conversationMode_;
     /**
      * <pre>
-     * 对话模式信息
+     * 对话模式信息（暂时未用到）
      * </pre>
      *
      * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -504,7 +504,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 对话模式信息
+     * 对话模式信息（暂时未用到）
      * </pre>
      *
      * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -516,7 +516,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 对话模式信息
+     * 对话模式信息（暂时未用到）
      * </pre>
      *
      * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -531,7 +531,7 @@ public final class OpenConsultationOuterClass {
     private volatile java.lang.Object conversationOrigin_ = "";
     /**
      * <pre>
-     * 对话的起源或来源 web、mobile、api或者空
+     * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
      * </pre>
      *
      * <code>string conversation_origin = 7;</code>
@@ -552,7 +552,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 对话的起源或来源 web、mobile、api或者空
+     * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
      * </pre>
      *
      * <code>string conversation_origin = 7;</code>
@@ -578,7 +578,7 @@ public final class OpenConsultationOuterClass {
     private volatile java.lang.Object error_ = "";
     /**
      * <pre>
-     * 错误信息，如果有的话
+     * 错误信息，如果有的话（后端自己赋值）
      * </pre>
      *
      * <code>string error = 8;</code>
@@ -599,7 +599,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 错误信息，如果有的话
+     * 错误信息，如果有的话（后端自己赋值）
      * </pre>
      *
      * <code>string error = 8;</code>
@@ -1172,7 +1172,7 @@ public final class OpenConsultationOuterClass {
       private java.lang.Object conversationId_ = "";
       /**
        * <pre>
-       * 对话的唯一标识符
+       * 对话的唯一标识符（前端传）
        * </pre>
        *
        * <code>string conversation_id = 1;</code>
@@ -1192,7 +1192,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话的唯一标识符
+       * 对话的唯一标识符（前端传）
        * </pre>
        *
        * <code>string conversation_id = 1;</code>
@@ -1213,7 +1213,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话的唯一标识符
+       * 对话的唯一标识符（前端传）
        * </pre>
        *
        * <code>string conversation_id = 1;</code>
@@ -1230,7 +1230,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话的唯一标识符
+       * 对话的唯一标识符（前端传）
        * </pre>
        *
        * <code>string conversation_id = 1;</code>
@@ -1244,7 +1244,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话的唯一标识符
+       * 对话的唯一标识符（前端传）
        * </pre>
        *
        * <code>string conversation_id = 1;</code>
@@ -1266,7 +1266,7 @@ public final class OpenConsultationOuterClass {
           apollo.open_consultation.OpenConsultationOuterClass.Message, apollo.open_consultation.OpenConsultationOuterClass.Message.Builder, apollo.open_consultation.OpenConsultationOuterClass.MessageOrBuilder> messagesBuilder_;
       /**
        * <pre>
-       * 对话中的消息列表
+       * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -1277,7 +1277,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话中的消息列表
+       * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -1292,7 +1292,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话中的消息列表
+       * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -1312,7 +1312,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话中的消息列表
+       * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -1330,7 +1330,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话中的消息列表
+       * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -1353,7 +1353,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话中的消息列表
+       * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -1370,7 +1370,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话中的消息列表
+       * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -1382,7 +1382,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话中的消息列表
+       * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -1397,7 +1397,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话中的消息列表
+       * 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Message messages = 2;</code>
@@ -1419,7 +1419,7 @@ public final class OpenConsultationOuterClass {
       private java.lang.Object model_ = "";
       /**
        * <pre>
-       * 使用的模型名称或标识 默认 auto
+       * 使用的模型名称或标识 默认 auto（暂时未用到）
        * </pre>
        *
        * <code>string model = 3;</code>
@@ -1439,7 +1439,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 使用的模型名称或标识 默认 auto
+       * 使用的模型名称或标识 默认 auto（暂时未用到）
        * </pre>
        *
        * <code>string model = 3;</code>
@@ -1460,7 +1460,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 使用的模型名称或标识 默认 auto
+       * 使用的模型名称或标识 默认 auto（暂时未用到）
        * </pre>
        *
        * <code>string model = 3;</code>
@@ -1477,7 +1477,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 使用的模型名称或标识 默认 auto
+       * 使用的模型名称或标识 默认 auto（暂时未用到）
        * </pre>
        *
        * <code>string model = 3;</code>
@@ -1491,7 +1491,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 使用的模型名称或标识 默认 auto
+       * 使用的模型名称或标识 默认 auto（暂时未用到）
        * </pre>
        *
        * <code>string model = 3;</code>
@@ -1513,7 +1513,7 @@ public final class OpenConsultationOuterClass {
           apollo.open_consultation.OpenConsultationOuterClass.Context, apollo.open_consultation.OpenConsultationOuterClass.Context.Builder, apollo.open_consultation.OpenConsultationOuterClass.ContextOrBuilder> contextBuilder_;
       /**
        * <pre>
-       * 上下文
+       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -1524,7 +1524,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文
+       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -1539,7 +1539,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文
+       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -1559,7 +1559,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文
+       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -1577,7 +1577,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文
+       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -1600,7 +1600,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文
+       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -1617,7 +1617,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文
+       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -1629,7 +1629,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文
+       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -1644,7 +1644,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文
+       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -1673,7 +1673,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 系统提供的建议 默认空
+       * 系统提供的建议 默认空（暂时未用到）
        * </pre>
        *
        * <code>repeated string suggestions = 5;</code>
@@ -1686,7 +1686,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 系统提供的建议 默认空
+       * 系统提供的建议 默认空（暂时未用到）
        * </pre>
        *
        * <code>repeated string suggestions = 5;</code>
@@ -1697,7 +1697,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 系统提供的建议 默认空
+       * 系统提供的建议 默认空（暂时未用到）
        * </pre>
        *
        * <code>repeated string suggestions = 5;</code>
@@ -1709,7 +1709,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 系统提供的建议 默认空
+       * 系统提供的建议 默认空（暂时未用到）
        * </pre>
        *
        * <code>repeated string suggestions = 5;</code>
@@ -1722,7 +1722,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 系统提供的建议 默认空
+       * 系统提供的建议 默认空（暂时未用到）
        * </pre>
        *
        * <code>repeated string suggestions = 5;</code>
@@ -1741,7 +1741,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 系统提供的建议 默认空
+       * 系统提供的建议 默认空（暂时未用到）
        * </pre>
        *
        * <code>repeated string suggestions = 5;</code>
@@ -1759,7 +1759,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 系统提供的建议 默认空
+       * 系统提供的建议 默认空（暂时未用到）
        * </pre>
        *
        * <code>repeated string suggestions = 5;</code>
@@ -1777,7 +1777,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 系统提供的建议 默认空
+       * 系统提供的建议 默认空（暂时未用到）
        * </pre>
        *
        * <code>repeated string suggestions = 5;</code>
@@ -1792,7 +1792,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 系统提供的建议 默认空
+       * 系统提供的建议 默认空（暂时未用到）
        * </pre>
        *
        * <code>repeated string suggestions = 5;</code>
@@ -1815,7 +1815,7 @@ public final class OpenConsultationOuterClass {
           apollo.open_consultation.OpenConsultationOuterClass.ConversationMode, apollo.open_consultation.OpenConsultationOuterClass.ConversationMode.Builder, apollo.open_consultation.OpenConsultationOuterClass.ConversationModeOrBuilder> conversationModeBuilder_;
       /**
        * <pre>
-       * 对话模式信息
+       * 对话模式信息（暂时未用到）
        * </pre>
        *
        * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -1826,7 +1826,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话模式信息
+       * 对话模式信息（暂时未用到）
        * </pre>
        *
        * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -1841,7 +1841,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话模式信息
+       * 对话模式信息（暂时未用到）
        * </pre>
        *
        * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -1861,7 +1861,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话模式信息
+       * 对话模式信息（暂时未用到）
        * </pre>
        *
        * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -1879,7 +1879,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话模式信息
+       * 对话模式信息（暂时未用到）
        * </pre>
        *
        * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -1902,7 +1902,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话模式信息
+       * 对话模式信息（暂时未用到）
        * </pre>
        *
        * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -1919,7 +1919,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话模式信息
+       * 对话模式信息（暂时未用到）
        * </pre>
        *
        * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -1931,7 +1931,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话模式信息
+       * 对话模式信息（暂时未用到）
        * </pre>
        *
        * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -1946,7 +1946,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话模式信息
+       * 对话模式信息（暂时未用到）
        * </pre>
        *
        * <code>.apollo.open_consultation.ConversationMode conversation_mode = 6;</code>
@@ -1968,7 +1968,7 @@ public final class OpenConsultationOuterClass {
       private java.lang.Object conversationOrigin_ = "";
       /**
        * <pre>
-       * 对话的起源或来源 web、mobile、api或者空
+       * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
        * </pre>
        *
        * <code>string conversation_origin = 7;</code>
@@ -1988,7 +1988,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话的起源或来源 web、mobile、api或者空
+       * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
        * </pre>
        *
        * <code>string conversation_origin = 7;</code>
@@ -2009,7 +2009,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话的起源或来源 web、mobile、api或者空
+       * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
        * </pre>
        *
        * <code>string conversation_origin = 7;</code>
@@ -2026,7 +2026,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话的起源或来源 web、mobile、api或者空
+       * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
        * </pre>
        *
        * <code>string conversation_origin = 7;</code>
@@ -2040,7 +2040,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话的起源或来源 web、mobile、api或者空
+       * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
        * </pre>
        *
        * <code>string conversation_origin = 7;</code>
@@ -2060,7 +2060,7 @@ public final class OpenConsultationOuterClass {
       private java.lang.Object error_ = "";
       /**
        * <pre>
-       * 错误信息，如果有的话
+       * 错误信息，如果有的话（后端自己赋值）
        * </pre>
        *
        * <code>string error = 8;</code>
@@ -2080,7 +2080,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 错误信息，如果有的话
+       * 错误信息，如果有的话（后端自己赋值）
        * </pre>
        *
        * <code>string error = 8;</code>
@@ -2101,7 +2101,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 错误信息，如果有的话
+       * 错误信息，如果有的话（后端自己赋值）
        * </pre>
        *
        * <code>string error = 8;</code>
@@ -2118,7 +2118,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 错误信息，如果有的话
+       * 错误信息，如果有的话（后端自己赋值）
        * </pre>
        *
        * <code>string error = 8;</code>
@@ -2132,7 +2132,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 错误信息，如果有的话
+       * 错误信息，如果有的话（后端自己赋值）
        * </pre>
        *
        * <code>string error = 8;</code>
@@ -2218,72 +2218,45 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 消息的作者信息
+     * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
      * </pre>
      *
-     * <code>.apollo.open_consultation.Author author = 1;</code>
-     * @return Whether the author field is set.
-     */
-    boolean hasAuthor();
-    /**
-     * <pre>
-     * 消息的作者信息
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.Author author = 1;</code>
-     * @return The author.
-     */
-    apollo.open_consultation.OpenConsultationOuterClass.Author getAuthor();
-    /**
-     * <pre>
-     * 消息的作者信息
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.Author author = 1;</code>
-     */
-    apollo.open_consultation.OpenConsultationOuterClass.AuthorOrBuilder getAuthorOrBuilder();
-
-    /**
-     * <pre>
-     * 消息的内容
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.Content content = 2;</code>
+     * <code>.apollo.open_consultation.Content content = 1;</code>
      * @return Whether the content field is set.
      */
     boolean hasContent();
     /**
      * <pre>
-     * 消息的内容
+     * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
      * </pre>
      *
-     * <code>.apollo.open_consultation.Content content = 2;</code>
+     * <code>.apollo.open_consultation.Content content = 1;</code>
      * @return The content.
      */
     apollo.open_consultation.OpenConsultationOuterClass.Content getContent();
     /**
      * <pre>
-     * 消息的内容
+     * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
      * </pre>
      *
-     * <code>.apollo.open_consultation.Content content = 2;</code>
+     * <code>.apollo.open_consultation.Content content = 1;</code>
      */
     apollo.open_consultation.OpenConsultationOuterClass.ContentOrBuilder getContentOrBuilder();
 
     /**
      * <pre>
-     * 额外的元数据
+     * 额外的元数据（暂时未用到）
      * </pre>
      *
-     * <code>map&lt;string, string&gt; metadata = 3;</code>
+     * <code>map&lt;string, string&gt; metadata = 2;</code>
      */
     int getMetadataCount();
     /**
      * <pre>
-     * 额外的元数据
+     * 额外的元数据（暂时未用到）
      * </pre>
      *
-     * <code>map&lt;string, string&gt; metadata = 3;</code>
+     * <code>map&lt;string, string&gt; metadata = 2;</code>
      */
     boolean containsMetadata(
         java.lang.String key);
@@ -2295,19 +2268,19 @@ public final class OpenConsultationOuterClass {
     getMetadata();
     /**
      * <pre>
-     * 额外的元数据
+     * 额外的元数据（暂时未用到）
      * </pre>
      *
-     * <code>map&lt;string, string&gt; metadata = 3;</code>
+     * <code>map&lt;string, string&gt; metadata = 2;</code>
      */
     java.util.Map<java.lang.String, java.lang.String>
     getMetadataMap();
     /**
      * <pre>
-     * 额外的元数据
+     * 额外的元数据（暂时未用到）
      * </pre>
      *
-     * <code>map&lt;string, string&gt; metadata = 3;</code>
+     * <code>map&lt;string, string&gt; metadata = 2;</code>
      */
     /* nullable */
 java.lang.String getMetadataOrDefault(
@@ -2316,49 +2289,49 @@ java.lang.String getMetadataOrDefault(
 java.lang.String defaultValue);
     /**
      * <pre>
-     * 额外的元数据
+     * 额外的元数据（暂时未用到）
      * </pre>
      *
-     * <code>map&lt;string, string&gt; metadata = 3;</code>
+     * <code>map&lt;string, string&gt; metadata = 2;</code>
      */
     java.lang.String getMetadataOrThrow(
         java.lang.String key);
 
     /**
      * <pre>
-     * 消息的创建时间（时间戳）
+     * 消息的创建时间（时间戳）（后端自己赋值）
      * </pre>
      *
-     * <code>int64 create_time = 4;</code>
+     * <code>int64 create_time = 3;</code>
      * @return The createTime.
      */
     long getCreateTime();
 
     /**
      * <pre>
-     * 消息的更新时间，通常为 null（时间戳）
+     * 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
      * </pre>
      *
-     * <code>int64 update_time = 5;</code>
+     * <code>int64 update_time = 4;</code>
      * @return The updateTime.
      */
     long getUpdateTime();
 
     /**
      * <pre>
-     * 消息的处理状态（如 "finished_successfully"）
+     * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
      * </pre>
      *
-     * <code>string status = 6;</code>
+     * <code>string status = 5;</code>
      * @return The status.
      */
     java.lang.String getStatus();
     /**
      * <pre>
-     * 消息的处理状态（如 "finished_successfully"）
+     * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
      * </pre>
      *
-     * <code>string status = 6;</code>
+     * <code>string status = 5;</code>
      * @return The bytes for status.
      */
     com.google.protobuf.ByteString
@@ -2366,30 +2339,30 @@ java.lang.String defaultValue);
 
     /**
      * <pre>
-     * 是否结束了当前回合
+     * 是否结束了当前回合（暂时未用到）
      * </pre>
      *
-     * <code>bool end_turn = 7;</code>
+     * <code>bool end_turn = 6;</code>
      * @return The endTurn.
      */
     boolean getEndTurn();
 
     /**
      * <pre>
-     * 消息的权重或优先级
+     * 消息的权重或优先级（暂时未用到）
      * </pre>
      *
-     * <code>int32 weight = 8;</code>
+     * <code>int32 weight = 7;</code>
      * @return The weight.
      */
     int getWeight();
 
     /**
      * <pre>
-     * 消息是否完成
+     * 消息是否完成（暂时未用到）
      * </pre>
      *
-     * <code>bool is_complete = 9;</code>
+     * <code>bool is_complete = 8;</code>
      * @return The isComplete.
      */
     boolean getIsComplete();
@@ -2431,7 +2404,7 @@ java.lang.String defaultValue);
     protected com.google.protobuf.MapField internalGetMapField(
         int number) {
       switch (number) {
-        case 3:
+        case 2:
           return internalGetMetadata();
         default:
           throw new RuntimeException(
@@ -2446,52 +2419,14 @@ java.lang.String defaultValue);
               apollo.open_consultation.OpenConsultationOuterClass.Message.class, apollo.open_consultation.OpenConsultationOuterClass.Message.Builder.class);
     }
 
-    public static final int AUTHOR_FIELD_NUMBER = 1;
-    private apollo.open_consultation.OpenConsultationOuterClass.Author author_;
-    /**
-     * <pre>
-     * 消息的作者信息
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.Author author = 1;</code>
-     * @return Whether the author field is set.
-     */
-    @java.lang.Override
-    public boolean hasAuthor() {
-      return author_ != null;
-    }
-    /**
-     * <pre>
-     * 消息的作者信息
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.Author author = 1;</code>
-     * @return The author.
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.Author getAuthor() {
-      return author_ == null ? apollo.open_consultation.OpenConsultationOuterClass.Author.getDefaultInstance() : author_;
-    }
-    /**
-     * <pre>
-     * 消息的作者信息
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.Author author = 1;</code>
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.AuthorOrBuilder getAuthorOrBuilder() {
-      return author_ == null ? apollo.open_consultation.OpenConsultationOuterClass.Author.getDefaultInstance() : author_;
-    }
-
-    public static final int CONTENT_FIELD_NUMBER = 2;
+    public static final int CONTENT_FIELD_NUMBER = 1;
     private apollo.open_consultation.OpenConsultationOuterClass.Content content_;
     /**
      * <pre>
-     * 消息的内容
+     * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
      * </pre>
      *
-     * <code>.apollo.open_consultation.Content content = 2;</code>
+     * <code>.apollo.open_consultation.Content content = 1;</code>
      * @return Whether the content field is set.
      */
     @java.lang.Override
@@ -2500,10 +2435,10 @@ java.lang.String defaultValue);
     }
     /**
      * <pre>
-     * 消息的内容
+     * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
      * </pre>
      *
-     * <code>.apollo.open_consultation.Content content = 2;</code>
+     * <code>.apollo.open_consultation.Content content = 1;</code>
      * @return The content.
      */
     @java.lang.Override
@@ -2512,17 +2447,17 @@ java.lang.String defaultValue);
     }
     /**
      * <pre>
-     * 消息的内容
+     * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
      * </pre>
      *
-     * <code>.apollo.open_consultation.Content content = 2;</code>
+     * <code>.apollo.open_consultation.Content content = 1;</code>
      */
     @java.lang.Override
     public apollo.open_consultation.OpenConsultationOuterClass.ContentOrBuilder getContentOrBuilder() {
       return content_ == null ? apollo.open_consultation.OpenConsultationOuterClass.Content.getDefaultInstance() : content_;
     }
 
-    public static final int METADATA_FIELD_NUMBER = 3;
+    public static final int METADATA_FIELD_NUMBER = 2;
     private static final class MetadataDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.String, java.lang.String> defaultEntry =
@@ -2550,10 +2485,10 @@ java.lang.String defaultValue);
     }
     /**
      * <pre>
-     * 额外的元数据
+     * 额外的元数据（暂时未用到）
      * </pre>
      *
-     * <code>map&lt;string, string&gt; metadata = 3;</code>
+     * <code>map&lt;string, string&gt; metadata = 2;</code>
      */
     @java.lang.Override
     public boolean containsMetadata(
@@ -2571,10 +2506,10 @@ java.lang.String defaultValue);
     }
     /**
      * <pre>
-     * 额外的元数据
+     * 额外的元数据（暂时未用到）
      * </pre>
      *
-     * <code>map&lt;string, string&gt; metadata = 3;</code>
+     * <code>map&lt;string, string&gt; metadata = 2;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.String, java.lang.String> getMetadataMap() {
@@ -2582,10 +2517,10 @@ java.lang.String defaultValue);
     }
     /**
      * <pre>
-     * 额外的元数据
+     * 额外的元数据（暂时未用到）
      * </pre>
      *
-     * <code>map&lt;string, string&gt; metadata = 3;</code>
+     * <code>map&lt;string, string&gt; metadata = 2;</code>
      */
     @java.lang.Override
     public /* nullable */
@@ -2600,10 +2535,10 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 额外的元数据
+     * 额外的元数据（暂时未用到）
      * </pre>
      *
-     * <code>map&lt;string, string&gt; metadata = 3;</code>
+     * <code>map&lt;string, string&gt; metadata = 2;</code>
      */
     @java.lang.Override
     public java.lang.String getMetadataOrThrow(
@@ -2617,14 +2552,14 @@ java.lang.String defaultValue) {
       return map.get(key);
     }
 
-    public static final int CREATE_TIME_FIELD_NUMBER = 4;
+    public static final int CREATE_TIME_FIELD_NUMBER = 3;
     private long createTime_ = 0L;
     /**
      * <pre>
-     * 消息的创建时间（时间戳）
+     * 消息的创建时间（时间戳）（后端自己赋值）
      * </pre>
      *
-     * <code>int64 create_time = 4;</code>
+     * <code>int64 create_time = 3;</code>
      * @return The createTime.
      */
     @java.lang.Override
@@ -2632,14 +2567,14 @@ java.lang.String defaultValue) {
       return createTime_;
     }
 
-    public static final int UPDATE_TIME_FIELD_NUMBER = 5;
+    public static final int UPDATE_TIME_FIELD_NUMBER = 4;
     private long updateTime_ = 0L;
     /**
      * <pre>
-     * 消息的更新时间，通常为 null（时间戳）
+     * 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
      * </pre>
      *
-     * <code>int64 update_time = 5;</code>
+     * <code>int64 update_time = 4;</code>
      * @return The updateTime.
      */
     @java.lang.Override
@@ -2647,15 +2582,15 @@ java.lang.String defaultValue) {
       return updateTime_;
     }
 
-    public static final int STATUS_FIELD_NUMBER = 6;
+    public static final int STATUS_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object status_ = "";
     /**
      * <pre>
-     * 消息的处理状态（如 "finished_successfully"）
+     * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
      * </pre>
      *
-     * <code>string status = 6;</code>
+     * <code>string status = 5;</code>
      * @return The status.
      */
     @java.lang.Override
@@ -2673,10 +2608,10 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 消息的处理状态（如 "finished_successfully"）
+     * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
      * </pre>
      *
-     * <code>string status = 6;</code>
+     * <code>string status = 5;</code>
      * @return The bytes for status.
      */
     @java.lang.Override
@@ -2694,14 +2629,14 @@ java.lang.String defaultValue) {
       }
     }
 
-    public static final int END_TURN_FIELD_NUMBER = 7;
+    public static final int END_TURN_FIELD_NUMBER = 6;
     private boolean endTurn_ = false;
     /**
      * <pre>
-     * 是否结束了当前回合
+     * 是否结束了当前回合（暂时未用到）
      * </pre>
      *
-     * <code>bool end_turn = 7;</code>
+     * <code>bool end_turn = 6;</code>
      * @return The endTurn.
      */
     @java.lang.Override
@@ -2709,14 +2644,14 @@ java.lang.String defaultValue) {
       return endTurn_;
     }
 
-    public static final int WEIGHT_FIELD_NUMBER = 8;
+    public static final int WEIGHT_FIELD_NUMBER = 7;
     private int weight_ = 0;
     /**
      * <pre>
-     * 消息的权重或优先级
+     * 消息的权重或优先级（暂时未用到）
      * </pre>
      *
-     * <code>int32 weight = 8;</code>
+     * <code>int32 weight = 7;</code>
      * @return The weight.
      */
     @java.lang.Override
@@ -2724,14 +2659,14 @@ java.lang.String defaultValue) {
       return weight_;
     }
 
-    public static final int IS_COMPLETE_FIELD_NUMBER = 9;
+    public static final int IS_COMPLETE_FIELD_NUMBER = 8;
     private boolean isComplete_ = false;
     /**
      * <pre>
-     * 消息是否完成
+     * 消息是否完成（暂时未用到）
      * </pre>
      *
-     * <code>bool is_complete = 9;</code>
+     * <code>bool is_complete = 8;</code>
      * @return The isComplete.
      */
     @java.lang.Override
@@ -2753,35 +2688,32 @@ java.lang.String defaultValue) {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (author_ != null) {
-        output.writeMessage(1, getAuthor());
-      }
       if (content_ != null) {
-        output.writeMessage(2, getContent());
+        output.writeMessage(1, getContent());
       }
       com.google.protobuf.GeneratedMessageV3
         .serializeStringMapTo(
           output,
           internalGetMetadata(),
           MetadataDefaultEntryHolder.defaultEntry,
-          3);
+          2);
       if (createTime_ != 0L) {
-        output.writeInt64(4, createTime_);
+        output.writeInt64(3, createTime_);
       }
       if (updateTime_ != 0L) {
-        output.writeInt64(5, updateTime_);
+        output.writeInt64(4, updateTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(status_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, status_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, status_);
       }
       if (endTurn_ != false) {
-        output.writeBool(7, endTurn_);
+        output.writeBool(6, endTurn_);
       }
       if (weight_ != 0) {
-        output.writeInt32(8, weight_);
+        output.writeInt32(7, weight_);
       }
       if (isComplete_ != false) {
-        output.writeBool(9, isComplete_);
+        output.writeBool(8, isComplete_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2792,13 +2724,9 @@ java.lang.String defaultValue) {
       if (size != -1) return size;
 
       size = 0;
-      if (author_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getAuthor());
-      }
       if (content_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getContent());
+          .computeMessageSize(1, getContent());
       }
       for (java.util.Map.Entry<java.lang.String, java.lang.String> entry
            : internalGetMetadata().getMap().entrySet()) {
@@ -2808,30 +2736,30 @@ java.lang.String defaultValue) {
             .setValue(entry.getValue())
             .build();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(3, metadata__);
+            .computeMessageSize(2, metadata__);
       }
       if (createTime_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, createTime_);
+          .computeInt64Size(3, createTime_);
       }
       if (updateTime_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(5, updateTime_);
+          .computeInt64Size(4, updateTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(status_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, status_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, status_);
       }
       if (endTurn_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, endTurn_);
+          .computeBoolSize(6, endTurn_);
       }
       if (weight_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, weight_);
+          .computeInt32Size(7, weight_);
       }
       if (isComplete_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isComplete_);
+          .computeBoolSize(8, isComplete_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2848,11 +2776,6 @@ java.lang.String defaultValue) {
       }
       apollo.open_consultation.OpenConsultationOuterClass.Message other = (apollo.open_consultation.OpenConsultationOuterClass.Message) obj;
 
-      if (hasAuthor() != other.hasAuthor()) return false;
-      if (hasAuthor()) {
-        if (!getAuthor()
-            .equals(other.getAuthor())) return false;
-      }
       if (hasContent() != other.hasContent()) return false;
       if (hasContent()) {
         if (!getContent()
@@ -2883,10 +2806,6 @@ java.lang.String defaultValue) {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasAuthor()) {
-        hash = (37 * hash) + AUTHOR_FIELD_NUMBER;
-        hash = (53 * hash) + getAuthor().hashCode();
-      }
       if (hasContent()) {
         hash = (37 * hash) + CONTENT_FIELD_NUMBER;
         hash = (53 * hash) + getContent().hashCode();
@@ -3028,7 +2947,7 @@ java.lang.String defaultValue) {
       protected com.google.protobuf.MapField internalGetMapField(
           int number) {
         switch (number) {
-          case 3:
+          case 2:
             return internalGetMetadata();
           default:
             throw new RuntimeException(
@@ -3039,7 +2958,7 @@ java.lang.String defaultValue) {
       protected com.google.protobuf.MapField internalGetMutableMapField(
           int number) {
         switch (number) {
-          case 3:
+          case 2:
             return internalGetMutableMetadata();
           default:
             throw new RuntimeException(
@@ -3068,11 +2987,6 @@ java.lang.String defaultValue) {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        author_ = null;
-        if (authorBuilder_ != null) {
-          authorBuilder_.dispose();
-          authorBuilder_ = null;
-        }
         content_ = null;
         if (contentBuilder_ != null) {
           contentBuilder_.dispose();
@@ -3119,35 +3033,30 @@ java.lang.String defaultValue) {
       private void buildPartial0(apollo.open_consultation.OpenConsultationOuterClass.Message result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.author_ = authorBuilder_ == null
-              ? author_
-              : authorBuilder_.build();
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.content_ = contentBuilder_ == null
               ? content_
               : contentBuilder_.build();
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.metadata_ = internalGetMetadata();
           result.metadata_.makeImmutable();
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.createTime_ = createTime_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.updateTime_ = updateTime_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.status_ = status_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.endTurn_ = endTurn_;
         }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.weight_ = weight_;
         }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.isComplete_ = isComplete_;
         }
       }
@@ -3196,15 +3105,12 @@ java.lang.String defaultValue) {
 
       public Builder mergeFrom(apollo.open_consultation.OpenConsultationOuterClass.Message other) {
         if (other == apollo.open_consultation.OpenConsultationOuterClass.Message.getDefaultInstance()) return this;
-        if (other.hasAuthor()) {
-          mergeAuthor(other.getAuthor());
-        }
         if (other.hasContent()) {
           mergeContent(other.getContent());
         }
         internalGetMutableMetadata().mergeFrom(
             other.internalGetMetadata());
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         if (other.getCreateTime() != 0L) {
           setCreateTime(other.getCreateTime());
         }
@@ -3213,7 +3119,7 @@ java.lang.String defaultValue) {
         }
         if (!other.getStatus().isEmpty()) {
           status_ = other.status_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (other.getEndTurn() != false) {
@@ -3253,57 +3159,50 @@ java.lang.String defaultValue) {
                 break;
               case 10: {
                 input.readMessage(
-                    getAuthorFieldBuilder().getBuilder(),
+                    getContentFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
-                input.readMessage(
-                    getContentFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 18
-              case 26: {
                 com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
                 metadata__ = input.readMessage(
                     MetadataDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableMetadata().getMutableMap().put(
                     metadata__.getKey(), metadata__.getValue());
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 24: {
+                createTime_ = input.readInt64();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
+              } // case 24
               case 32: {
-                createTime_ = input.readInt64();
+                updateTime_ = input.readInt64();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
-              case 40: {
-                updateTime_ = input.readInt64();
+              case 42: {
+                status_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 40
-              case 50: {
-                status_ = input.readStringRequireUtf8();
+              } // case 42
+              case 48: {
+                endTurn_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 50
+              } // case 48
               case 56: {
-                endTurn_ = input.readBool();
+                weight_ = input.readInt32();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 56
               case 64: {
-                weight_ = input.readInt32();
+                isComplete_ = input.readBool();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 64
-              case 72: {
-                isComplete_ = input.readBool();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3321,181 +3220,26 @@ java.lang.String defaultValue) {
       }
       private int bitField0_;
 
-      private apollo.open_consultation.OpenConsultationOuterClass.Author author_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.Author, apollo.open_consultation.OpenConsultationOuterClass.Author.Builder, apollo.open_consultation.OpenConsultationOuterClass.AuthorOrBuilder> authorBuilder_;
-      /**
-       * <pre>
-       * 消息的作者信息
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.Author author = 1;</code>
-       * @return Whether the author field is set.
-       */
-      public boolean hasAuthor() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <pre>
-       * 消息的作者信息
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.Author author = 1;</code>
-       * @return The author.
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.Author getAuthor() {
-        if (authorBuilder_ == null) {
-          return author_ == null ? apollo.open_consultation.OpenConsultationOuterClass.Author.getDefaultInstance() : author_;
-        } else {
-          return authorBuilder_.getMessage();
-        }
-      }
-      /**
-       * <pre>
-       * 消息的作者信息
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.Author author = 1;</code>
-       */
-      public Builder setAuthor(apollo.open_consultation.OpenConsultationOuterClass.Author value) {
-        if (authorBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          author_ = value;
-        } else {
-          authorBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 消息的作者信息
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.Author author = 1;</code>
-       */
-      public Builder setAuthor(
-          apollo.open_consultation.OpenConsultationOuterClass.Author.Builder builderForValue) {
-        if (authorBuilder_ == null) {
-          author_ = builderForValue.build();
-        } else {
-          authorBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 消息的作者信息
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.Author author = 1;</code>
-       */
-      public Builder mergeAuthor(apollo.open_consultation.OpenConsultationOuterClass.Author value) {
-        if (authorBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            author_ != null &&
-            author_ != apollo.open_consultation.OpenConsultationOuterClass.Author.getDefaultInstance()) {
-            getAuthorBuilder().mergeFrom(value);
-          } else {
-            author_ = value;
-          }
-        } else {
-          authorBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 消息的作者信息
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.Author author = 1;</code>
-       */
-      public Builder clearAuthor() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        author_ = null;
-        if (authorBuilder_ != null) {
-          authorBuilder_.dispose();
-          authorBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 消息的作者信息
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.Author author = 1;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.Author.Builder getAuthorBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return getAuthorFieldBuilder().getBuilder();
-      }
-      /**
-       * <pre>
-       * 消息的作者信息
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.Author author = 1;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.AuthorOrBuilder getAuthorOrBuilder() {
-        if (authorBuilder_ != null) {
-          return authorBuilder_.getMessageOrBuilder();
-        } else {
-          return author_ == null ?
-              apollo.open_consultation.OpenConsultationOuterClass.Author.getDefaultInstance() : author_;
-        }
-      }
-      /**
-       * <pre>
-       * 消息的作者信息
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.Author author = 1;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.Author, apollo.open_consultation.OpenConsultationOuterClass.Author.Builder, apollo.open_consultation.OpenConsultationOuterClass.AuthorOrBuilder> 
-          getAuthorFieldBuilder() {
-        if (authorBuilder_ == null) {
-          authorBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.open_consultation.OpenConsultationOuterClass.Author, apollo.open_consultation.OpenConsultationOuterClass.Author.Builder, apollo.open_consultation.OpenConsultationOuterClass.AuthorOrBuilder>(
-                  getAuthor(),
-                  getParentForChildren(),
-                  isClean());
-          author_ = null;
-        }
-        return authorBuilder_;
-      }
-
       private apollo.open_consultation.OpenConsultationOuterClass.Content content_;
       private com.google.protobuf.SingleFieldBuilderV3<
           apollo.open_consultation.OpenConsultationOuterClass.Content, apollo.open_consultation.OpenConsultationOuterClass.Content.Builder, apollo.open_consultation.OpenConsultationOuterClass.ContentOrBuilder> contentBuilder_;
       /**
        * <pre>
-       * 消息的内容
+       * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
        * </pre>
        *
-       * <code>.apollo.open_consultation.Content content = 2;</code>
+       * <code>.apollo.open_consultation.Content content = 1;</code>
        * @return Whether the content field is set.
        */
       public boolean hasContent() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
       }
       /**
        * <pre>
-       * 消息的内容
+       * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
        * </pre>
        *
-       * <code>.apollo.open_consultation.Content content = 2;</code>
+       * <code>.apollo.open_consultation.Content content = 1;</code>
        * @return The content.
        */
       public apollo.open_consultation.OpenConsultationOuterClass.Content getContent() {
@@ -3507,10 +3251,10 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的内容
+       * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
        * </pre>
        *
-       * <code>.apollo.open_consultation.Content content = 2;</code>
+       * <code>.apollo.open_consultation.Content content = 1;</code>
        */
       public Builder setContent(apollo.open_consultation.OpenConsultationOuterClass.Content value) {
         if (contentBuilder_ == null) {
@@ -3521,16 +3265,16 @@ java.lang.String defaultValue) {
         } else {
           contentBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 消息的内容
+       * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
        * </pre>
        *
-       * <code>.apollo.open_consultation.Content content = 2;</code>
+       * <code>.apollo.open_consultation.Content content = 1;</code>
        */
       public Builder setContent(
           apollo.open_consultation.OpenConsultationOuterClass.Content.Builder builderForValue) {
@@ -3539,20 +3283,20 @@ java.lang.String defaultValue) {
         } else {
           contentBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 消息的内容
+       * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
        * </pre>
        *
-       * <code>.apollo.open_consultation.Content content = 2;</code>
+       * <code>.apollo.open_consultation.Content content = 1;</code>
        */
       public Builder mergeContent(apollo.open_consultation.OpenConsultationOuterClass.Content value) {
         if (contentBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000001) != 0) &&
             content_ != null &&
             content_ != apollo.open_consultation.OpenConsultationOuterClass.Content.getDefaultInstance()) {
             getContentBuilder().mergeFrom(value);
@@ -3562,19 +3306,19 @@ java.lang.String defaultValue) {
         } else {
           contentBuilder_.mergeFrom(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 消息的内容
+       * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
        * </pre>
        *
-       * <code>.apollo.open_consultation.Content content = 2;</code>
+       * <code>.apollo.open_consultation.Content content = 1;</code>
        */
       public Builder clearContent() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         content_ = null;
         if (contentBuilder_ != null) {
           contentBuilder_.dispose();
@@ -3585,22 +3329,22 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的内容
+       * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
        * </pre>
        *
-       * <code>.apollo.open_consultation.Content content = 2;</code>
+       * <code>.apollo.open_consultation.Content content = 1;</code>
        */
       public apollo.open_consultation.OpenConsultationOuterClass.Content.Builder getContentBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return getContentFieldBuilder().getBuilder();
       }
       /**
        * <pre>
-       * 消息的内容
+       * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
        * </pre>
        *
-       * <code>.apollo.open_consultation.Content content = 2;</code>
+       * <code>.apollo.open_consultation.Content content = 1;</code>
        */
       public apollo.open_consultation.OpenConsultationOuterClass.ContentOrBuilder getContentOrBuilder() {
         if (contentBuilder_ != null) {
@@ -3612,10 +3356,10 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的内容
+       * 消息的内容（消息只传用户本次输入，病历是诊断时须传）
        * </pre>
        *
-       * <code>.apollo.open_consultation.Content content = 2;</code>
+       * <code>.apollo.open_consultation.Content content = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           apollo.open_consultation.OpenConsultationOuterClass.Content, apollo.open_consultation.OpenConsultationOuterClass.Content.Builder, apollo.open_consultation.OpenConsultationOuterClass.ContentOrBuilder> 
@@ -3650,7 +3394,7 @@ java.lang.String defaultValue) {
         if (!metadata_.isMutable()) {
           metadata_ = metadata_.copy();
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return metadata_;
       }
@@ -3659,10 +3403,10 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 额外的元数据
+       * 额外的元数据（暂时未用到）
        * </pre>
        *
-       * <code>map&lt;string, string&gt; metadata = 3;</code>
+       * <code>map&lt;string, string&gt; metadata = 2;</code>
        */
       @java.lang.Override
       public boolean containsMetadata(
@@ -3680,10 +3424,10 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 额外的元数据
+       * 额外的元数据（暂时未用到）
        * </pre>
        *
-       * <code>map&lt;string, string&gt; metadata = 3;</code>
+       * <code>map&lt;string, string&gt; metadata = 2;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.String, java.lang.String> getMetadataMap() {
@@ -3691,10 +3435,10 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 额外的元数据
+       * 额外的元数据（暂时未用到）
        * </pre>
        *
-       * <code>map&lt;string, string&gt; metadata = 3;</code>
+       * <code>map&lt;string, string&gt; metadata = 2;</code>
        */
       @java.lang.Override
       public /* nullable */
@@ -3709,10 +3453,10 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 额外的元数据
+       * 额外的元数据（暂时未用到）
        * </pre>
        *
-       * <code>map&lt;string, string&gt; metadata = 3;</code>
+       * <code>map&lt;string, string&gt; metadata = 2;</code>
        */
       @java.lang.Override
       public java.lang.String getMetadataOrThrow(
@@ -3726,17 +3470,17 @@ java.lang.String defaultValue) {
         return map.get(key);
       }
       public Builder clearMetadata() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         internalGetMutableMetadata().getMutableMap()
             .clear();
         return this;
       }
       /**
        * <pre>
-       * 额外的元数据
+       * 额外的元数据（暂时未用到）
        * </pre>
        *
-       * <code>map&lt;string, string&gt; metadata = 3;</code>
+       * <code>map&lt;string, string&gt; metadata = 2;</code>
        */
       public Builder removeMetadata(
           java.lang.String key) {
@@ -3751,15 +3495,15 @@ java.lang.String defaultValue) {
       @java.lang.Deprecated
       public java.util.Map<java.lang.String, java.lang.String>
           getMutableMetadata() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         return internalGetMutableMetadata().getMutableMap();
       }
       /**
        * <pre>
-       * 额外的元数据
+       * 额外的元数据（暂时未用到）
        * </pre>
        *
-       * <code>map&lt;string, string&gt; metadata = 3;</code>
+       * <code>map&lt;string, string&gt; metadata = 2;</code>
        */
       public Builder putMetadata(
           java.lang.String key,
@@ -3768,31 +3512,31 @@ java.lang.String defaultValue) {
         if (value == null) { throw new NullPointerException("map value"); }
         internalGetMutableMetadata().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         return this;
       }
       /**
        * <pre>
-       * 额外的元数据
+       * 额外的元数据（暂时未用到）
        * </pre>
        *
-       * <code>map&lt;string, string&gt; metadata = 3;</code>
+       * <code>map&lt;string, string&gt; metadata = 2;</code>
        */
       public Builder putAllMetadata(
           java.util.Map<java.lang.String, java.lang.String> values) {
         internalGetMutableMetadata().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         return this;
       }
 
       private long createTime_ ;
       /**
        * <pre>
-       * 消息的创建时间（时间戳）
+       * 消息的创建时间（时间戳）（后端自己赋值）
        * </pre>
        *
-       * <code>int64 create_time = 4;</code>
+       * <code>int64 create_time = 3;</code>
        * @return The createTime.
        */
       @java.lang.Override
@@ -3801,30 +3545,30 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的创建时间（时间戳）
+       * 消息的创建时间（时间戳）（后端自己赋值）
        * </pre>
        *
-       * <code>int64 create_time = 4;</code>
+       * <code>int64 create_time = 3;</code>
        * @param value The createTime to set.
        * @return This builder for chaining.
        */
       public Builder setCreateTime(long value) {
 
         createTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 消息的创建时间（时间戳）
+       * 消息的创建时间（时间戳）（后端自己赋值）
        * </pre>
        *
-       * <code>int64 create_time = 4;</code>
+       * <code>int64 create_time = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreateTime() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         createTime_ = 0L;
         onChanged();
         return this;
@@ -3833,10 +3577,10 @@ java.lang.String defaultValue) {
       private long updateTime_ ;
       /**
        * <pre>
-       * 消息的更新时间，通常为 null（时间戳）
+       * 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
        * </pre>
        *
-       * <code>int64 update_time = 5;</code>
+       * <code>int64 update_time = 4;</code>
        * @return The updateTime.
        */
       @java.lang.Override
@@ -3845,30 +3589,30 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的更新时间，通常为 null（时间戳）
+       * 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
        * </pre>
        *
-       * <code>int64 update_time = 5;</code>
+       * <code>int64 update_time = 4;</code>
        * @param value The updateTime to set.
        * @return This builder for chaining.
        */
       public Builder setUpdateTime(long value) {
 
         updateTime_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 消息的更新时间，通常为 null（时间戳）
+       * 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
        * </pre>
        *
-       * <code>int64 update_time = 5;</code>
+       * <code>int64 update_time = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearUpdateTime() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         updateTime_ = 0L;
         onChanged();
         return this;
@@ -3877,10 +3621,10 @@ java.lang.String defaultValue) {
       private java.lang.Object status_ = "";
       /**
        * <pre>
-       * 消息的处理状态（如 "finished_successfully"）
+       * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
        * </pre>
        *
-       * <code>string status = 6;</code>
+       * <code>string status = 5;</code>
        * @return The status.
        */
       public java.lang.String getStatus() {
@@ -3897,10 +3641,10 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的处理状态（如 "finished_successfully"）
+       * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
        * </pre>
        *
-       * <code>string status = 6;</code>
+       * <code>string status = 5;</code>
        * @return The bytes for status.
        */
       public com.google.protobuf.ByteString
@@ -3918,10 +3662,10 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的处理状态（如 "finished_successfully"）
+       * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
        * </pre>
        *
-       * <code>string status = 6;</code>
+       * <code>string status = 5;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
@@ -3929,30 +3673,30 @@ java.lang.String defaultValue) {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         status_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 消息的处理状态（如 "finished_successfully"）
+       * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
        * </pre>
        *
-       * <code>string status = 6;</code>
+       * <code>string status = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
         status_ = getDefaultInstance().getStatus();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 消息的处理状态（如 "finished_successfully"）
+       * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
        * </pre>
        *
-       * <code>string status = 6;</code>
+       * <code>string status = 5;</code>
        * @param value The bytes for status to set.
        * @return This builder for chaining.
        */
@@ -3961,7 +3705,7 @@ java.lang.String defaultValue) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         status_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -3969,10 +3713,10 @@ java.lang.String defaultValue) {
       private boolean endTurn_ ;
       /**
        * <pre>
-       * 是否结束了当前回合
+       * 是否结束了当前回合（暂时未用到）
        * </pre>
        *
-       * <code>bool end_turn = 7;</code>
+       * <code>bool end_turn = 6;</code>
        * @return The endTurn.
        */
       @java.lang.Override
@@ -3981,30 +3725,30 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 是否结束了当前回合
+       * 是否结束了当前回合（暂时未用到）
        * </pre>
        *
-       * <code>bool end_turn = 7;</code>
+       * <code>bool end_turn = 6;</code>
        * @param value The endTurn to set.
        * @return This builder for chaining.
        */
       public Builder setEndTurn(boolean value) {
 
         endTurn_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 是否结束了当前回合
+       * 是否结束了当前回合（暂时未用到）
        * </pre>
        *
-       * <code>bool end_turn = 7;</code>
+       * <code>bool end_turn = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTurn() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000020);
         endTurn_ = false;
         onChanged();
         return this;
@@ -4013,10 +3757,10 @@ java.lang.String defaultValue) {
       private int weight_ ;
       /**
        * <pre>
-       * 消息的权重或优先级
+       * 消息的权重或优先级（暂时未用到）
        * </pre>
        *
-       * <code>int32 weight = 8;</code>
+       * <code>int32 weight = 7;</code>
        * @return The weight.
        */
       @java.lang.Override
@@ -4025,30 +3769,30 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的权重或优先级
+       * 消息的权重或优先级（暂时未用到）
        * </pre>
        *
-       * <code>int32 weight = 8;</code>
+       * <code>int32 weight = 7;</code>
        * @param value The weight to set.
        * @return This builder for chaining.
        */
       public Builder setWeight(int value) {
 
         weight_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 消息的权重或优先级
+       * 消息的权重或优先级（暂时未用到）
        * </pre>
        *
-       * <code>int32 weight = 8;</code>
+       * <code>int32 weight = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearWeight() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000040);
         weight_ = 0;
         onChanged();
         return this;
@@ -4057,10 +3801,10 @@ java.lang.String defaultValue) {
       private boolean isComplete_ ;
       /**
        * <pre>
-       * 消息是否完成
+       * 消息是否完成（暂时未用到）
        * </pre>
        *
-       * <code>bool is_complete = 9;</code>
+       * <code>bool is_complete = 8;</code>
        * @return The isComplete.
        */
       @java.lang.Override
@@ -4069,30 +3813,30 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息是否完成
+       * 消息是否完成（暂时未用到）
        * </pre>
        *
-       * <code>bool is_complete = 9;</code>
+       * <code>bool is_complete = 8;</code>
        * @param value The isComplete to set.
        * @return This builder for chaining.
        */
       public Builder setIsComplete(boolean value) {
 
         isComplete_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 消息是否完成
+       * 消息是否完成（暂时未用到）
        * </pre>
        *
-       * <code>bool is_complete = 9;</code>
+       * <code>bool is_complete = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsComplete() {
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000080);
         isComplete_ = false;
         onChanged();
         return this;
@@ -4167,7 +3911,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 内容的类型：text文本 record电子病历 diagnosis诊断
+     * 内容的类型：text文本 record电子病历 diagnosis诊断（后端自己赋值）
      * </pre>
      *
      * <code>string content_type = 1;</code>
@@ -4176,7 +3920,7 @@ java.lang.String defaultValue) {
     java.lang.String getContentType();
     /**
      * <pre>
-     * 内容的类型：text文本 record电子病历 diagnosis诊断
+     * 内容的类型：text文本 record电子病历 diagnosis诊断（后端自己赋值）
      * </pre>
      *
      * <code>string content_type = 1;</code>
@@ -4187,7 +3931,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 消息内容的部分，可能是多段文本
+     * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -4196,7 +3940,7 @@ java.lang.String defaultValue) {
         getPartsList();
     /**
      * <pre>
-     * 消息内容的部分，可能是多段文本
+     * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -4204,7 +3948,7 @@ java.lang.String defaultValue) {
     apollo.open_consultation.OpenConsultationOuterClass.Part getParts(int index);
     /**
      * <pre>
-     * 消息内容的部分，可能是多段文本
+     * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -4212,7 +3956,7 @@ java.lang.String defaultValue) {
     int getPartsCount();
     /**
      * <pre>
-     * 消息内容的部分，可能是多段文本
+     * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -4221,7 +3965,7 @@ java.lang.String defaultValue) {
         getPartsOrBuilderList();
     /**
      * <pre>
-     * 消息内容的部分，可能是多段文本
+     * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -4231,7 +3975,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 电子病历信息
+     * 电子病历信息（主动诊断时前端须传入数据）
      * </pre>
      *
      * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -4240,7 +3984,7 @@ java.lang.String defaultValue) {
     boolean hasAiMedicalRecord();
     /**
      * <pre>
-     * 电子病历信息
+     * 电子病历信息（主动诊断时前端须传入数据）
      * </pre>
      *
      * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -4249,7 +3993,7 @@ java.lang.String defaultValue) {
     apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecord getAiMedicalRecord();
     /**
      * <pre>
-     * 电子病历信息
+     * 电子病历信息（主动诊断时前端须传入数据）
      * </pre>
      *
      * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -4258,7 +4002,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 诊断结果
+     * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
      * </pre>
      *
      * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -4267,7 +4011,7 @@ java.lang.String defaultValue) {
     boolean hasDiagnosisResult();
     /**
      * <pre>
-     * 诊断结果
+     * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
      * </pre>
      *
      * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -4276,7 +4020,7 @@ java.lang.String defaultValue) {
     apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult getDiagnosisResult();
     /**
      * <pre>
-     * 诊断结果
+     * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
      * </pre>
      *
      * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -4329,7 +4073,7 @@ java.lang.String defaultValue) {
     private volatile java.lang.Object contentType_ = "";
     /**
      * <pre>
-     * 内容的类型：text文本 record电子病历 diagnosis诊断
+     * 内容的类型：text文本 record电子病历 diagnosis诊断（后端自己赋值）
      * </pre>
      *
      * <code>string content_type = 1;</code>
@@ -4350,7 +4094,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 内容的类型：text文本 record电子病历 diagnosis诊断
+     * 内容的类型：text文本 record电子病历 diagnosis诊断（后端自己赋值）
      * </pre>
      *
      * <code>string content_type = 1;</code>
@@ -4376,7 +4120,7 @@ java.lang.String defaultValue) {
     private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Part> parts_;
     /**
      * <pre>
-     * 消息内容的部分，可能是多段文本
+     * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -4387,7 +4131,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 消息内容的部分，可能是多段文本
+     * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -4399,7 +4143,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 消息内容的部分，可能是多段文本
+     * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -4410,7 +4154,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 消息内容的部分，可能是多段文本
+     * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -4421,7 +4165,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 消息内容的部分，可能是多段文本
+     * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
      * </pre>
      *
      * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -4436,7 +4180,7 @@ java.lang.String defaultValue) {
     private apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecord aiMedicalRecord_;
     /**
      * <pre>
-     * 电子病历信息
+     * 电子病历信息（主动诊断时前端须传入数据）
      * </pre>
      *
      * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -4448,7 +4192,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 电子病历信息
+     * 电子病历信息（主动诊断时前端须传入数据）
      * </pre>
      *
      * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -4460,7 +4204,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 电子病历信息
+     * 电子病历信息（主动诊断时前端须传入数据）
      * </pre>
      *
      * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -4474,7 +4218,7 @@ java.lang.String defaultValue) {
     private apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult diagnosisResult_;
     /**
      * <pre>
-     * 诊断结果
+     * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
      * </pre>
      *
      * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -4486,7 +4230,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 诊断结果
+     * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
      * </pre>
      *
      * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -4498,7 +4242,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 诊断结果
+     * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
      * </pre>
      *
      * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -4985,7 +4729,7 @@ java.lang.String defaultValue) {
       private java.lang.Object contentType_ = "";
       /**
        * <pre>
-       * 内容的类型：text文本 record电子病历 diagnosis诊断
+       * 内容的类型：text文本 record电子病历 diagnosis诊断（后端自己赋值）
        * </pre>
        *
        * <code>string content_type = 1;</code>
@@ -5005,7 +4749,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 内容的类型：text文本 record电子病历 diagnosis诊断
+       * 内容的类型：text文本 record电子病历 diagnosis诊断（后端自己赋值）
        * </pre>
        *
        * <code>string content_type = 1;</code>
@@ -5026,7 +4770,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 内容的类型：text文本 record电子病历 diagnosis诊断
+       * 内容的类型：text文本 record电子病历 diagnosis诊断（后端自己赋值）
        * </pre>
        *
        * <code>string content_type = 1;</code>
@@ -5043,7 +4787,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 内容的类型：text文本 record电子病历 diagnosis诊断
+       * 内容的类型：text文本 record电子病历 diagnosis诊断（后端自己赋值）
        * </pre>
        *
        * <code>string content_type = 1;</code>
@@ -5057,7 +4801,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 内容的类型：text文本 record电子病历 diagnosis诊断
+       * 内容的类型：text文本 record电子病历 diagnosis诊断（后端自己赋值）
        * </pre>
        *
        * <code>string content_type = 1;</code>
@@ -5088,7 +4832,7 @@ java.lang.String defaultValue) {
 
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5102,7 +4846,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5116,7 +4860,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5130,7 +4874,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5151,7 +4895,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5169,7 +4913,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5189,7 +4933,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5210,7 +4954,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5228,7 +4972,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5246,7 +4990,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5265,7 +5009,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5282,7 +5026,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5299,7 +5043,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5310,7 +5054,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5324,7 +5068,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5339,7 +5083,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5350,7 +5094,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5362,7 +5106,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息内容的部分，可能是多段文本
+       * 消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）
        * </pre>
        *
        * <code>repeated .apollo.open_consultation.Part parts = 2;</code>
@@ -5391,7 +5135,7 @@ java.lang.String defaultValue) {
           apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecord, apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecord.Builder, apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecordOrBuilder> aiMedicalRecordBuilder_;
       /**
        * <pre>
-       * 电子病历信息
+       * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
        * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -5402,7 +5146,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 电子病历信息
+       * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
        * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -5417,7 +5161,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 电子病历信息
+       * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
        * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -5437,7 +5181,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 电子病历信息
+       * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
        * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -5455,7 +5199,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 电子病历信息
+       * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
        * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -5478,7 +5222,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 电子病历信息
+       * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
        * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -5495,7 +5239,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 电子病历信息
+       * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
        * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -5507,7 +5251,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 电子病历信息
+       * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
        * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -5522,7 +5266,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 电子病历信息
+       * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
        * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 3;</code>
@@ -5546,7 +5290,7 @@ java.lang.String defaultValue) {
           apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult, apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult.Builder, apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResultOrBuilder> diagnosisResultBuilder_;
       /**
        * <pre>
-       * 诊断结果
+       * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
        * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -5557,7 +5301,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 诊断结果
+       * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
        * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -5572,7 +5316,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 诊断结果
+       * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
        * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -5592,7 +5336,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 诊断结果
+       * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
        * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -5610,7 +5354,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 诊断结果
+       * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
        * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -5633,7 +5377,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 诊断结果
+       * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
        * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -5650,7 +5394,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 诊断结果
+       * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
        * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -5662,7 +5406,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 诊断结果
+       * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
        * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -5677,7 +5421,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 诊断结果
+       * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
        * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 4;</code>
@@ -5765,7 +5509,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 消息的唯一标识符
+     * 消息的唯一标识符（后端自己赋值）
      * </pre>
      *
      * <code>string message_id = 1;</code>
@@ -5774,7 +5518,7 @@ java.lang.String defaultValue) {
     java.lang.String getMessageId();
     /**
      * <pre>
-     * 消息的唯一标识符
+     * 消息的唯一标识符（后端自己赋值）
      * </pre>
      *
      * <code>string message_id = 1;</code>
@@ -5785,7 +5529,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 父消息的ID，用于保持上下文
+     * 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
      * </pre>
      *
      * <code>string parent_message_id = 2;</code>
@@ -5794,7 +5538,7 @@ java.lang.String defaultValue) {
     java.lang.String getParentMessageId();
     /**
      * <pre>
-     * 父消息的ID，用于保持上下文
+     * 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
      * </pre>
      *
      * <code>string parent_message_id = 2;</code>
@@ -5805,7 +5549,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 用户输入
+     * 用户输入（只传最新的输入）
      * </pre>
      *
      * <code>string question = 3;</code>
@@ -5814,7 +5558,7 @@ java.lang.String defaultValue) {
     java.lang.String getQuestion();
     /**
      * <pre>
-     * 用户输入
+     * 用户输入（只传最新的输入）
      * </pre>
      *
      * <code>string question = 3;</code>
@@ -5825,7 +5569,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 标记用户的输入是否是有效信息，默认传入空字符串
+     * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
      * </pre>
      *
      * <code>string flag = 4;</code>
@@ -5834,7 +5578,7 @@ java.lang.String defaultValue) {
     java.lang.String getFlag();
     /**
      * <pre>
-     * 标记用户的输入是否是有效信息，默认传入空字符串
+     * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
      * </pre>
      *
      * <code>string flag = 4;</code>
@@ -5842,6 +5586,26 @@ java.lang.String defaultValue) {
      */
     com.google.protobuf.ByteString
         getFlagBytes();
+
+    /**
+     * <pre>
+     * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+     * </pre>
+     *
+     * <code>string role = 5;</code>
+     * @return The role.
+     */
+    java.lang.String getRole();
+    /**
+     * <pre>
+     * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+     * </pre>
+     *
+     * <code>string role = 5;</code>
+     * @return The bytes for role.
+     */
+    com.google.protobuf.ByteString
+        getRoleBytes();
   }
   /**
    * Protobuf type {@code apollo.open_consultation.Part}
@@ -5860,6 +5624,7 @@ java.lang.String defaultValue) {
       parentMessageId_ = "";
       question_ = "";
       flag_ = "";
+      role_ = "";
     }
 
     @java.lang.Override
@@ -5887,7 +5652,7 @@ java.lang.String defaultValue) {
     private volatile java.lang.Object messageId_ = "";
     /**
      * <pre>
-     * 消息的唯一标识符
+     * 消息的唯一标识符（后端自己赋值）
      * </pre>
      *
      * <code>string message_id = 1;</code>
@@ -5908,7 +5673,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 消息的唯一标识符
+     * 消息的唯一标识符（后端自己赋值）
      * </pre>
      *
      * <code>string message_id = 1;</code>
@@ -5934,7 +5699,7 @@ java.lang.String defaultValue) {
     private volatile java.lang.Object parentMessageId_ = "";
     /**
      * <pre>
-     * 父消息的ID，用于保持上下文
+     * 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
      * </pre>
      *
      * <code>string parent_message_id = 2;</code>
@@ -5955,7 +5720,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 父消息的ID，用于保持上下文
+     * 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
      * </pre>
      *
      * <code>string parent_message_id = 2;</code>
@@ -5981,7 +5746,7 @@ java.lang.String defaultValue) {
     private volatile java.lang.Object question_ = "";
     /**
      * <pre>
-     * 用户输入
+     * 用户输入（只传最新的输入）
      * </pre>
      *
      * <code>string question = 3;</code>
@@ -6002,7 +5767,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 用户输入
+     * 用户输入（只传最新的输入）
      * </pre>
      *
      * <code>string question = 3;</code>
@@ -6028,7 +5793,7 @@ java.lang.String defaultValue) {
     private volatile java.lang.Object flag_ = "";
     /**
      * <pre>
-     * 标记用户的输入是否是有效信息，默认传入空字符串
+     * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
      * </pre>
      *
      * <code>string flag = 4;</code>
@@ -6049,7 +5814,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 标记用户的输入是否是有效信息，默认传入空字符串
+     * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
      * </pre>
      *
      * <code>string flag = 4;</code>
@@ -6064,6 +5829,53 @@ java.lang.String defaultValue) {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         flag_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ROLE_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object role_ = "";
+    /**
+     * <pre>
+     * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+     * </pre>
+     *
+     * <code>string role = 5;</code>
+     * @return The role.
+     */
+    @java.lang.Override
+    public java.lang.String getRole() {
+      java.lang.Object ref = role_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        role_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+     * </pre>
+     *
+     * <code>string role = 5;</code>
+     * @return The bytes for role.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRoleBytes() {
+      java.lang.Object ref = role_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        role_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -6096,6 +5908,9 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(flag_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, flag_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(role_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, role_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -6116,6 +5931,9 @@ java.lang.String defaultValue) {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(flag_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, flag_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(role_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, role_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -6140,6 +5958,8 @@ java.lang.String defaultValue) {
           .equals(other.getQuestion())) return false;
       if (!getFlag()
           .equals(other.getFlag())) return false;
+      if (!getRole()
+          .equals(other.getRole())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6159,6 +5979,8 @@ java.lang.String defaultValue) {
       hash = (53 * hash) + getQuestion().hashCode();
       hash = (37 * hash) + FLAG_FIELD_NUMBER;
       hash = (53 * hash) + getFlag().hashCode();
+      hash = (37 * hash) + ROLE_FIELD_NUMBER;
+      hash = (53 * hash) + getRole().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6294,6 +6116,7 @@ java.lang.String defaultValue) {
         parentMessageId_ = "";
         question_ = "";
         flag_ = "";
+        role_ = "";
         return this;
       }
 
@@ -6338,6 +6161,9 @@ java.lang.String defaultValue) {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.flag_ = flag_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.role_ = role_;
         }
       }
 
@@ -6405,6 +6231,11 @@ java.lang.String defaultValue) {
           bitField0_ |= 0x00000008;
           onChanged();
         }
+        if (!other.getRole().isEmpty()) {
+          role_ = other.role_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -6451,6 +6282,11 @@ java.lang.String defaultValue) {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 42: {
+                role_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6471,7 +6307,7 @@ java.lang.String defaultValue) {
       private java.lang.Object messageId_ = "";
       /**
        * <pre>
-       * 消息的唯一标识符
+       * 消息的唯一标识符（后端自己赋值）
        * </pre>
        *
        * <code>string message_id = 1;</code>
@@ -6491,7 +6327,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的唯一标识符
+       * 消息的唯一标识符（后端自己赋值）
        * </pre>
        *
        * <code>string message_id = 1;</code>
@@ -6512,7 +6348,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的唯一标识符
+       * 消息的唯一标识符（后端自己赋值）
        * </pre>
        *
        * <code>string message_id = 1;</code>
@@ -6529,7 +6365,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的唯一标识符
+       * 消息的唯一标识符（后端自己赋值）
        * </pre>
        *
        * <code>string message_id = 1;</code>
@@ -6543,7 +6379,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的唯一标识符
+       * 消息的唯一标识符（后端自己赋值）
        * </pre>
        *
        * <code>string message_id = 1;</code>
@@ -6563,7 +6399,7 @@ java.lang.String defaultValue) {
       private java.lang.Object parentMessageId_ = "";
       /**
        * <pre>
-       * 父消息的ID，用于保持上下文
+       * 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
        * </pre>
        *
        * <code>string parent_message_id = 2;</code>
@@ -6583,7 +6419,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 父消息的ID，用于保持上下文
+       * 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
        * </pre>
        *
        * <code>string parent_message_id = 2;</code>
@@ -6604,7 +6440,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 父消息的ID，用于保持上下文
+       * 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
        * </pre>
        *
        * <code>string parent_message_id = 2;</code>
@@ -6621,7 +6457,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 父消息的ID，用于保持上下文
+       * 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
        * </pre>
        *
        * <code>string parent_message_id = 2;</code>
@@ -6635,7 +6471,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 父消息的ID，用于保持上下文
+       * 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
        * </pre>
        *
        * <code>string parent_message_id = 2;</code>
@@ -6655,7 +6491,7 @@ java.lang.String defaultValue) {
       private java.lang.Object question_ = "";
       /**
        * <pre>
-       * 用户输入
+       * 用户输入（只传最新的输入）
        * </pre>
        *
        * <code>string question = 3;</code>
@@ -6675,7 +6511,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 用户输入
+       * 用户输入（只传最新的输入）
        * </pre>
        *
        * <code>string question = 3;</code>
@@ -6696,7 +6532,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 用户输入
+       * 用户输入（只传最新的输入）
        * </pre>
        *
        * <code>string question = 3;</code>
@@ -6713,7 +6549,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 用户输入
+       * 用户输入（只传最新的输入）
        * </pre>
        *
        * <code>string question = 3;</code>
@@ -6727,7 +6563,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 用户输入
+       * 用户输入（只传最新的输入）
        * </pre>
        *
        * <code>string question = 3;</code>
@@ -6747,7 +6583,7 @@ java.lang.String defaultValue) {
       private java.lang.Object flag_ = "";
       /**
        * <pre>
-       * 标记用户的输入是否是有效信息，默认传入空字符串
+       * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
        * </pre>
        *
        * <code>string flag = 4;</code>
@@ -6767,7 +6603,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 标记用户的输入是否是有效信息，默认传入空字符串
+       * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
        * </pre>
        *
        * <code>string flag = 4;</code>
@@ -6788,7 +6624,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 标记用户的输入是否是有效信息，默认传入空字符串
+       * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
        * </pre>
        *
        * <code>string flag = 4;</code>
@@ -6805,7 +6641,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 标记用户的输入是否是有效信息，默认传入空字符串
+       * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
        * </pre>
        *
        * <code>string flag = 4;</code>
@@ -6819,7 +6655,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 标记用户的输入是否是有效信息，默认传入空字符串
+       * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
        * </pre>
        *
        * <code>string flag = 4;</code>
@@ -6832,6 +6668,98 @@ java.lang.String defaultValue) {
         checkByteStringIsUtf8(value);
         flag_ = value;
         bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object role_ = "";
+      /**
+       * <pre>
+       * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+       * </pre>
+       *
+       * <code>string role = 5;</code>
+       * @return The role.
+       */
+      public java.lang.String getRole() {
+        java.lang.Object ref = role_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          role_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+       * </pre>
+       *
+       * <code>string role = 5;</code>
+       * @return The bytes for role.
+       */
+      public com.google.protobuf.ByteString
+          getRoleBytes() {
+        java.lang.Object ref = role_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          role_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+       * </pre>
+       *
+       * <code>string role = 5;</code>
+       * @param value The role to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRole(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        role_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+       * </pre>
+       *
+       * <code>string role = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRole() {
+        role_ = getDefaultInstance().getRole();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+       * </pre>
+       *
+       * <code>string role = 5;</code>
+       * @param value The bytes for role to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRoleBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        role_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -42481,602 +42409,6 @@ java.lang.String defaultValue) {
 
   }
 
-  public interface AuthorOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.open_consultation.Author)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <pre>
-     * 作者的角色（如 "user" 或 "ai"）
-     * </pre>
-     *
-     * <code>string role = 1;</code>
-     * @return The role.
-     */
-    java.lang.String getRole();
-    /**
-     * <pre>
-     * 作者的角色（如 "user" 或 "ai"）
-     * </pre>
-     *
-     * <code>string role = 1;</code>
-     * @return The bytes for role.
-     */
-    com.google.protobuf.ByteString
-        getRoleBytes();
-  }
-  /**
-   * <pre>
-   * 问答作者信息
-   * </pre>
-   *
-   * Protobuf type {@code apollo.open_consultation.Author}
-   */
-  public static final class Author extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.open_consultation.Author)
-      AuthorOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use Author.newBuilder() to construct.
-    private Author(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private Author() {
-      role_ = "";
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new Author();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return apollo.open_consultation.OpenConsultationOuterClass.internal_static_apollo_open_consultation_Author_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return apollo.open_consultation.OpenConsultationOuterClass.internal_static_apollo_open_consultation_Author_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              apollo.open_consultation.OpenConsultationOuterClass.Author.class, apollo.open_consultation.OpenConsultationOuterClass.Author.Builder.class);
-    }
-
-    public static final int ROLE_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object role_ = "";
-    /**
-     * <pre>
-     * 作者的角色（如 "user" 或 "ai"）
-     * </pre>
-     *
-     * <code>string role = 1;</code>
-     * @return The role.
-     */
-    @java.lang.Override
-    public java.lang.String getRole() {
-      java.lang.Object ref = role_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        role_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 作者的角色（如 "user" 或 "ai"）
-     * </pre>
-     *
-     * <code>string role = 1;</code>
-     * @return The bytes for role.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getRoleBytes() {
-      java.lang.Object ref = role_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        role_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(role_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, role_);
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(role_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, role_);
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof apollo.open_consultation.OpenConsultationOuterClass.Author)) {
-        return super.equals(obj);
-      }
-      apollo.open_consultation.OpenConsultationOuterClass.Author other = (apollo.open_consultation.OpenConsultationOuterClass.Author) obj;
-
-      if (!getRole()
-          .equals(other.getRole())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ROLE_FIELD_NUMBER;
-      hash = (53 * hash) + getRole().hashCode();
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static apollo.open_consultation.OpenConsultationOuterClass.Author parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.open_consultation.OpenConsultationOuterClass.Author parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.open_consultation.OpenConsultationOuterClass.Author parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.open_consultation.OpenConsultationOuterClass.Author parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.open_consultation.OpenConsultationOuterClass.Author parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.open_consultation.OpenConsultationOuterClass.Author parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.open_consultation.OpenConsultationOuterClass.Author parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.open_consultation.OpenConsultationOuterClass.Author parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static apollo.open_consultation.OpenConsultationOuterClass.Author parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static apollo.open_consultation.OpenConsultationOuterClass.Author parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static apollo.open_consultation.OpenConsultationOuterClass.Author parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.open_consultation.OpenConsultationOuterClass.Author parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(apollo.open_consultation.OpenConsultationOuterClass.Author prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * <pre>
-     * 问答作者信息
-     * </pre>
-     *
-     * Protobuf type {@code apollo.open_consultation.Author}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.open_consultation.Author)
-        apollo.open_consultation.OpenConsultationOuterClass.AuthorOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return apollo.open_consultation.OpenConsultationOuterClass.internal_static_apollo_open_consultation_Author_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return apollo.open_consultation.OpenConsultationOuterClass.internal_static_apollo_open_consultation_Author_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                apollo.open_consultation.OpenConsultationOuterClass.Author.class, apollo.open_consultation.OpenConsultationOuterClass.Author.Builder.class);
-      }
-
-      // Construct using apollo.open_consultation.OpenConsultationOuterClass.Author.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        role_ = "";
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return apollo.open_consultation.OpenConsultationOuterClass.internal_static_apollo_open_consultation_Author_descriptor;
-      }
-
-      @java.lang.Override
-      public apollo.open_consultation.OpenConsultationOuterClass.Author getDefaultInstanceForType() {
-        return apollo.open_consultation.OpenConsultationOuterClass.Author.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public apollo.open_consultation.OpenConsultationOuterClass.Author build() {
-        apollo.open_consultation.OpenConsultationOuterClass.Author result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public apollo.open_consultation.OpenConsultationOuterClass.Author buildPartial() {
-        apollo.open_consultation.OpenConsultationOuterClass.Author result = new apollo.open_consultation.OpenConsultationOuterClass.Author(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(apollo.open_consultation.OpenConsultationOuterClass.Author result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.role_ = role_;
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.open_consultation.OpenConsultationOuterClass.Author) {
-          return mergeFrom((apollo.open_consultation.OpenConsultationOuterClass.Author)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(apollo.open_consultation.OpenConsultationOuterClass.Author other) {
-        if (other == apollo.open_consultation.OpenConsultationOuterClass.Author.getDefaultInstance()) return this;
-        if (!other.getRole().isEmpty()) {
-          role_ = other.role_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 10: {
-                role_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 10
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private java.lang.Object role_ = "";
-      /**
-       * <pre>
-       * 作者的角色（如 "user" 或 "ai"）
-       * </pre>
-       *
-       * <code>string role = 1;</code>
-       * @return The role.
-       */
-      public java.lang.String getRole() {
-        java.lang.Object ref = role_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          role_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 作者的角色（如 "user" 或 "ai"）
-       * </pre>
-       *
-       * <code>string role = 1;</code>
-       * @return The bytes for role.
-       */
-      public com.google.protobuf.ByteString
-          getRoleBytes() {
-        java.lang.Object ref = role_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          role_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 作者的角色（如 "user" 或 "ai"）
-       * </pre>
-       *
-       * <code>string role = 1;</code>
-       * @param value The role to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRole(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        role_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 作者的角色（如 "user" 或 "ai"）
-       * </pre>
-       *
-       * <code>string role = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRole() {
-        role_ = getDefaultInstance().getRole();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 作者的角色（如 "user" 或 "ai"）
-       * </pre>
-       *
-       * <code>string role = 1;</code>
-       * @param value The bytes for role to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRoleBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        role_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:apollo.open_consultation.Author)
-    }
-
-    // @@protoc_insertion_point(class_scope:apollo.open_consultation.Author)
-    private static final apollo.open_consultation.OpenConsultationOuterClass.Author DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new apollo.open_consultation.OpenConsultationOuterClass.Author();
-    }
-
-    public static apollo.open_consultation.OpenConsultationOuterClass.Author getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<Author>
-        PARSER = new com.google.protobuf.AbstractParser<Author>() {
-      @java.lang.Override
-      public Author parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<Author> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<Author> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.Author getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
   public interface ProperFoodOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.open_consultation.ProperFood)
       com.google.protobuf.MessageOrBuilder {
@@ -56130,11 +55462,6 @@ java.lang.String defaultValue) {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_open_consultation_OtherName_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_open_consultation_Author_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_open_consultation_Author_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_open_consultation_ProperFood_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -56208,158 +55535,157 @@ java.lang.String defaultValue) {
       "sultation.Context\022\023\n\013suggestions\030\005 \003(\t\022E" +
       "\n\021conversation_mode\030\006 \001(\0132*.apollo.open_" +
       "consultation.ConversationMode\022\033\n\023convers" +
-      "ation_origin\030\007 \001(\t\022\r\n\005error\030\010 \001(\t\"\324\002\n\007Me" +
-      "ssage\0220\n\006author\030\001 \001(\0132 .apollo.open_cons" +
-      "ultation.Author\0222\n\007content\030\002 \001(\0132!.apoll" +
-      "o.open_consultation.Content\022A\n\010metadata\030" +
-      "\003 \003(\0132/.apollo.open_consultation.Message" +
-      ".MetadataEntry\022\023\n\013create_time\030\004 \001(\003\022\023\n\013u" +
-      "pdate_time\030\005 \001(\003\022\016\n\006status\030\006 \001(\t\022\020\n\010end_" +
-      "turn\030\007 \001(\010\022\016\n\006weight\030\010 \001(\005\022\023\n\013is_complet" +
-      "e\030\t \001(\010\032/\n\rMetadataEntry\022\013\n\003key\030\001 \001(\t\022\r\n" +
-      "\005value\030\002 \001(\t:\0028\001\"\331\001\n\007Content\022\024\n\014content_" +
-      "type\030\001 \001(\t\022-\n\005parts\030\002 \003(\0132\036.apollo.open_" +
-      "consultation.Part\022D\n\021ai_medical_record\030\003" +
-      " \001(\0132).apollo.open_consultation.AiMedica" +
-      "lRecord\022C\n\020diagnosis_result\030\004 \001(\0132).apol" +
-      "lo.open_consultation.DiagnosisResult\"U\n\004" +
-      "Part\022\022\n\nmessage_id\030\001 \001(\t\022\031\n\021parent_messa" +
-      "ge_id\030\002 \001(\t\022\020\n\010question\030\003 \001(\t\022\014\n\004flag\030\004 " +
-      "\001(\t\"\313\001\n\017AiMedicalRecord\022\021\n\tmain_suit\030\001 \001" +
-      "(\t\022\027\n\017disease_history\030\002 \001(\t\022\030\n\020previous_" +
-      "history\030\003 \001(\t\022\016\n\006tongue\030\004 \001(\t\022\r\n\005pulse\030\005" +
-      " \001(\t\022\027\n\017four_diagnostic\030\006 \001(\t\022\034\n\024physica" +
-      "l_examination\030\007 \001(\t\022\034\n\024auxiliary_inspect" +
-      "ion\030\010 \001(\t\"\215\002\n\017DiagnosisResult\022T\n\031similar" +
-      "_medical_recommend\030\001 \003(\01321.apollo.open_c" +
-      "onsultation.SimilarMedicalRecommend\022;\n\014a" +
-      "i_recommend\030\002 \003(\0132%.apollo.open_consulta" +
-      "tion.AiRecommend\022E\n\021teaching_material\030\003 " +
-      "\003(\0132*.apollo.open_consultation.TeachingM" +
-      "aterial\022\017\n\007summary\030\004 \003(\t\022\017\n\007version\030\005 \001(" +
-      "\t\"\213\006\n\027SimilarMedicalRecommend\022\016\n\006coding\030" +
-      "\001 \003(\005\022\027\n\017medical_records\030\002 \001(\t\0222\n\007sympto" +
-      "m\030\003 \003(\0132!.apollo.open_consultation.Sympt" +
-      "om\022J\n\024western_disease_name\030\004 \003(\0132,.apoll" +
-      "o.open_consultation.WesternDiseaseName\022J" +
-      "\n\024chinese_disease_name\030\005 \003(\0132,.apollo.op" +
-      "en_consultation.ChineseDiseaseName\022\021\n\ttr" +
-      "eatment\030\006 \003(\t\022\022\n\nprovenance\030\007 \003(\t\022\025\n\rdoc" +
-      "tor_advice\030\010 \003(\t\022E\n\021prescription_info\030\t " +
-      "\003(\0132*.apollo.open_consultation.Prescript" +
-      "ionInfo\022T\n\031display_prescription_info\030\n \003" +
-      "(\01321.apollo.open_consultation.DisplayPre" +
-      "scriptionInfo\022\016\n\006report\030\013 \003(\t\022\037\n\027chinese" +
-      "_patent_medicine\030\014 \003(\t\022\032\n\022external_treat" +
-      "ment\030\r \003(\t\022\024\n\014diet_therapy\030\016 \003(\t\022\r\n\005scor" +
-      "e\030\017 \001(\001\022\021\n\tmain_suit\030\020 \003(\t\022\027\n\017disease_sy" +
-      "mptom\030\021 \003(\t\022\025\n\rcoated_tongue\030\022 \003(\t\022\026\n\016to" +
-      "ngue_quality\030\023 \003(\t\022\025\n\rpulse_pattern\030\024 \003(" +
-      "\t\022\026\n\016main_suit_text\030\025 \003(\t\022$\n\034present_ill" +
-      "ness_history_text\030\026 \003(\t\"#\n\007Symptom\022\014\n\004na" +
-      "me\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022WesternDiseaseNa" +
-      "me\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022ChineseD" +
-      "iseaseName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"}\n\020" +
-      "PrescriptionInfo\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001" +
-      "(\t\022\022\n\nprovenance\030\005 \001(\t\022,\n\004data\030\003 \003(\0132\036.a" +
-      "pollo.open_consultation.Data\022\r\n\005usage\030\004 " +
-      "\003(\t\"L\n\004Data\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\r\n" +
-      "\005value\030\003 \001(\001\022\r\n\005units\030\004 \001(\t\022\014\n\004mark\030\005 \001(" +
-      "\t\"5\n\027DisplayPrescriptionInfo\022\014\n\004name\030\001 \001" +
-      "(\t\022\014\n\004data\030\002 \001(\t\"\245\006\n\013AiRecommend\0222\n\007symp" +
-      "tom\030\001 \003(\0132!.apollo.open_consultation.Sym" +
-      "ptom\022J\n\024chinese_disease_name\030\002 \003(\0132,.apo" +
-      "llo.open_consultation.ChineseDiseaseName" +
-      "\022J\n\024western_disease_name\030\003 \003(\0132,.apollo." +
-      "open_consultation.WesternDiseaseName\022\021\n\t" +
-      "treatment\030\004 \003(\t\022\022\n\nprovenance\030\005 \003(\t\022E\n\021p" +
-      "rescription_info\030\006 \003(\0132*.apollo.open_con" +
-      "sultation.PrescriptionInfo\022T\n\031display_pr" +
-      "escription_info\030\007 \003(\01321.apollo.open_cons" +
-      "ultation.DisplayPrescriptionInfo\022\016\n\006codi" +
-      "ng\030\010 \003(\005\022\034\n\024psychological_advice\030\t \001(\t\022\033" +
-      "\n\023exercise_suggestion\030\n \001(\t\022G\n\022recommend" +
-      "ed_recipe\030\013 \003(\0132+.apollo.open_consultati" +
-      "on.RecommendedRecipe\022P\n\027chinese_patent_m" +
-      "edicine\030\014 \003(\0132/.apollo.open_consultation" +
-      ".ChinesePatentMedicine\0220\n\006teabag\030\r \003(\0132 " +
-      ".apollo.open_consultation.Teabag\022@\n\rpoin" +
-      "t_massage\030\016 \003(\0132).apollo.open_consultati" +
-      "on.AcupointMassage\022,\n\004diet\030\017 \003(\0132\036.apoll" +
-      "o.open_consultation.Diet\"r\n\021RecommendedR" +
-      "ecipe\022\014\n\004name\030\001 \001(\t\022\022\n\ningredient\030\002 \003(\t\022" +
-      "\020\n\010image_id\030\003 \001(\t\022\020\n\010efficacy\030\004 \001(\t\022\027\n\017c" +
-      "reation_method\030\005 \001(\t\"C\n\025ChinesePatentMed" +
-      "icine\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\020\n\010image" +
-      "_id\030\003 \001(\t\"p\n\006Teabag\022\014\n\004name\030\001 \001(\t\022\033\n\023app" +
-      "licable_symptome\030\002 \001(\t\022\020\n\010efficacy\030\003 \001(\t" +
-      "\022\027\n\017creation_method\030\004 \001(\t\022\020\n\010image_id\030\005 " +
-      "\001(\t\"\230\001\n\017AcupointMassage\022\014\n\004name\030\001 \001(\t\022\033\n" +
-      "\023applicable_symptome\030\002 \001(\t\022\020\n\010image_id\030\003" +
-      " \001(\t\022\020\n\010efficacy\030\004 \001(\t\022\020\n\010position\030\005 \001(\t" +
-      "\022\026\n\016massage_method\030\006 \001(\t\022\014\n\004time\030\007 \001(\t\"\211" +
-      "\001\n\004Diet\022\026\n\016dietary_advice\030\001 \001(\t\0229\n\013prope" +
-      "r_food\030\002 \003(\0132$.apollo.open_consultation." +
-      "ProperFood\022.\n\005avoid\030\003 \003(\0132\037.apollo.open_" +
-      "consultation.Avoid\"\354\003\n\020TeachingMaterial\022" +
-      "\016\n\006coding\030\001 \003(\005\022\034\n\024symptom_presentation\030" +
-      "\002 \001(\t\0222\n\007symptom\030\003 \003(\0132!.apollo.open_con" +
-      "sultation.Symptom\022\034\n\024western_disease_nam" +
-      "e\030\004 \003(\t\022J\n\024chinese_disease_name\030\005 \003(\0132,." +
-      "apollo.open_consultation.ChineseDiseaseN" +
-      "ame\0227\n\nother_name\030\006 \003(\0132#.apollo.open_co" +
-      "nsultation.OtherName\022\021\n\ttreatment\030\007 \003(\t\022" +
-      "\022\n\nprovenance\030\010 \003(\t\022E\n\021prescription_info" +
-      "\030\t \003(\0132*.apollo.open_consultation.Prescr" +
-      "iptionInfo\022T\n\031display_prescription_info\030" +
-      "\n \003(\01321.apollo.open_consultation.Display" +
-      "PrescriptionInfo\022\017\n\007add_sub\030\013 \003(\t\"%\n\tOth" +
-      "erName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"\026\n\006Auth" +
-      "or\022\014\n\004role\030\001 \001(\t\"L\n\nProperFood\022\020\n\010catego" +
-      "ry\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036.apollo.open_con" +
-      "sultation.Food\"G\n\005Avoid\022\020\n\010category\030\001 \001(" +
-      "\t\022,\n\004food\030\002 \003(\0132\036.apollo.open_consultati" +
-      "on.Food\"&\n\004Food\022\014\n\004name\030\001 \001(\t\022\020\n\010image_i" +
-      "d\030\002 \001(\t\"\271\001\n\007Context\0227\n\004base\030\001 \001(\0132).apol" +
-      "lo.open_consultation.BaseInformation\022A\n\017" +
-      "medical_history\030\002 \003(\0132(.apollo.open_cons" +
-      "ultation.MedicalHistory\0222\n\007inspect\030\003 \003(\013" +
-      "2!.apollo.open_consultation.Inspect\"g\n\017B" +
-      "aseInformation\022\022\n\npatient_id\030\001 \001(\t\022\016\n\006he" +
-      "ight\030\002 \001(\001\022\016\n\006weight\030\003 \001(\001\022\020\n\010birthday\030\004" +
-      " \001(\t\022\016\n\006gender\030\005 \001(\005\"\336\002\n\016MedicalHistory\022" +
-      "\031\n\021medical_record_id\030\001 \001(\003\022\025\n\routpatient" +
-      "_no\030\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003\022\021\n\tmain_su" +
-      "it\030\004 \001(\t\022\037\n\027current_medical_history\030\005 \001(" +
-      "\t\022\024\n\014past_history\030\006 \001(\t\022\034\n\024chinese_disea" +
-      "se_name\030\007 \001(\t\022\030\n\020chinese_syndrome\030\010 \001(\t\022" +
-      "\034\n\024western_disease_name\030\t \001(\t\022\034\n\024physica" +
-      "l_examination\030\n \001(\t\022\034\n\024auxiliary_inspect" +
-      "ion\030\013 \001(\t\022\027\n\017four_diagnostic\030\014 \001(\t\022\021\n\ttr" +
-      "eatment\030\r \001(\t\"\325\003\n\007Inspect\022\025\n\routpatient_" +
-      "no\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\ncheck_time" +
-      "\030\003 \001(\003\022\022\n\ncheck_type\030\004 \001(\t\022\022\n\ncheck_sign" +
-      "\030\005 \001(\t\022;\n\017infrared_result\030\010 \001(\0132\".apollo" +
-      ".open_consultation.AlgoData\0229\n\rtongue_re" +
-      "sult\030\t \001(\0132\".apollo.open_consultation.Al" +
-      "goData\0228\n\014pulse_result\030\n \001(\0132\".apollo.op" +
-      "en_consultation.AlgoData\0229\n\rsensor_resul" +
-      "t\030\013 \001(\0132\".apollo.open_consultation.AlgoD" +
-      "ata\022?\n\016blood_pressure\030\014 \001(\0132\'.apollo.ope" +
-      "n_consultation.BloodPressure\0227\n\nheart_ra" +
-      "te\030\r \001(\0132#.apollo.open_consultation.Hear" +
-      "tRate\"\032\n\010AlgoData\022\016\n\006result\030\001 \001(\t\"F\n\rBlo" +
-      "odPressure\022\031\n\021systolic_pressure\030\001 \001(\003\022\032\n" +
-      "\022diastolic_pressure\030\002 \001(\003\"\037\n\tHeartRate\022\022" +
-      "\n\nheart_rate\030\001 \001(\003\" \n\020ConversationMode\022\014" +
-      "\n\004kind\030\001 \001(\t2\250\001\n\027OpenConsultationService" +
-      "\022\214\001\n\020ConversationCall\022&.apollo.open_cons" +
-      "ultation.Conversation\032&.apollo.open_cons" +
-      "ultation.Conversation\"(\202\323\344\223\002\"\"\035/v1/open_" +
-      "consultation/process:\001*Br\n\030apollo.open_c" +
-      "onsultationB\032OpenConsultationOuterClassZ" +
-      ":gitlab.yzygs.com/physician/idl/go/apoll" +
-      "o/open_consultationb\006proto3"
+      "ation_origin\030\007 \001(\t\022\r\n\005error\030\010 \001(\t\"\242\002\n\007Me" +
+      "ssage\0222\n\007content\030\001 \001(\0132!.apollo.open_con" +
+      "sultation.Content\022A\n\010metadata\030\002 \003(\0132/.ap" +
+      "ollo.open_consultation.Message.MetadataE" +
+      "ntry\022\023\n\013create_time\030\003 \001(\003\022\023\n\013update_time" +
+      "\030\004 \001(\003\022\016\n\006status\030\005 \001(\t\022\020\n\010end_turn\030\006 \001(\010" +
+      "\022\016\n\006weight\030\007 \001(\005\022\023\n\013is_complete\030\010 \001(\010\032/\n" +
+      "\rMetadataEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001" +
+      "(\t:\0028\001\"\331\001\n\007Content\022\024\n\014content_type\030\001 \001(\t" +
+      "\022-\n\005parts\030\002 \003(\0132\036.apollo.open_consultati" +
+      "on.Part\022D\n\021ai_medical_record\030\003 \001(\0132).apo" +
+      "llo.open_consultation.AiMedicalRecord\022C\n" +
+      "\020diagnosis_result\030\004 \001(\0132).apollo.open_co" +
+      "nsultation.DiagnosisResult\"c\n\004Part\022\022\n\nme" +
+      "ssage_id\030\001 \001(\t\022\031\n\021parent_message_id\030\002 \001(" +
+      "\t\022\020\n\010question\030\003 \001(\t\022\014\n\004flag\030\004 \001(\t\022\014\n\004rol" +
+      "e\030\005 \001(\t\"\313\001\n\017AiMedicalRecord\022\021\n\tmain_suit" +
+      "\030\001 \001(\t\022\027\n\017disease_history\030\002 \001(\t\022\030\n\020previ" +
+      "ous_history\030\003 \001(\t\022\016\n\006tongue\030\004 \001(\t\022\r\n\005pul" +
+      "se\030\005 \001(\t\022\027\n\017four_diagnostic\030\006 \001(\t\022\034\n\024phy" +
+      "sical_examination\030\007 \001(\t\022\034\n\024auxiliary_ins" +
+      "pection\030\010 \001(\t\"\215\002\n\017DiagnosisResult\022T\n\031sim" +
+      "ilar_medical_recommend\030\001 \003(\01321.apollo.op" +
+      "en_consultation.SimilarMedicalRecommend\022" +
+      ";\n\014ai_recommend\030\002 \003(\0132%.apollo.open_cons" +
+      "ultation.AiRecommend\022E\n\021teaching_materia" +
+      "l\030\003 \003(\0132*.apollo.open_consultation.Teach" +
+      "ingMaterial\022\017\n\007summary\030\004 \003(\t\022\017\n\007version\030" +
+      "\005 \001(\t\"\213\006\n\027SimilarMedicalRecommend\022\016\n\006cod" +
+      "ing\030\001 \003(\005\022\027\n\017medical_records\030\002 \001(\t\0222\n\007sy" +
+      "mptom\030\003 \003(\0132!.apollo.open_consultation.S" +
+      "ymptom\022J\n\024western_disease_name\030\004 \003(\0132,.a" +
+      "pollo.open_consultation.WesternDiseaseNa" +
+      "me\022J\n\024chinese_disease_name\030\005 \003(\0132,.apoll" +
+      "o.open_consultation.ChineseDiseaseName\022\021" +
+      "\n\ttreatment\030\006 \003(\t\022\022\n\nprovenance\030\007 \003(\t\022\025\n" +
+      "\rdoctor_advice\030\010 \003(\t\022E\n\021prescription_inf" +
+      "o\030\t \003(\0132*.apollo.open_consultation.Presc" +
+      "riptionInfo\022T\n\031display_prescription_info" +
+      "\030\n \003(\01321.apollo.open_consultation.Displa" +
+      "yPrescriptionInfo\022\016\n\006report\030\013 \003(\t\022\037\n\027chi" +
+      "nese_patent_medicine\030\014 \003(\t\022\032\n\022external_t" +
+      "reatment\030\r \003(\t\022\024\n\014diet_therapy\030\016 \003(\t\022\r\n\005" +
+      "score\030\017 \001(\001\022\021\n\tmain_suit\030\020 \003(\t\022\027\n\017diseas" +
+      "e_symptom\030\021 \003(\t\022\025\n\rcoated_tongue\030\022 \003(\t\022\026" +
+      "\n\016tongue_quality\030\023 \003(\t\022\025\n\rpulse_pattern\030" +
+      "\024 \003(\t\022\026\n\016main_suit_text\030\025 \003(\t\022$\n\034present" +
+      "_illness_history_text\030\026 \003(\t\"#\n\007Symptom\022\014" +
+      "\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022WesternDisea" +
+      "seName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022Chin" +
+      "eseDiseaseName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t" +
+      "\"}\n\020PrescriptionInfo\022\014\n\004name\030\001 \001(\t\022\n\n\002id" +
+      "\030\002 \001(\t\022\022\n\nprovenance\030\005 \001(\t\022,\n\004data\030\003 \003(\013" +
+      "2\036.apollo.open_consultation.Data\022\r\n\005usag" +
+      "e\030\004 \003(\t\"L\n\004Data\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(" +
+      "\t\022\r\n\005value\030\003 \001(\001\022\r\n\005units\030\004 \001(\t\022\014\n\004mark\030" +
+      "\005 \001(\t\"5\n\027DisplayPrescriptionInfo\022\014\n\004name" +
+      "\030\001 \001(\t\022\014\n\004data\030\002 \001(\t\"\245\006\n\013AiRecommend\0222\n\007" +
+      "symptom\030\001 \003(\0132!.apollo.open_consultation" +
+      ".Symptom\022J\n\024chinese_disease_name\030\002 \003(\0132," +
+      ".apollo.open_consultation.ChineseDisease" +
+      "Name\022J\n\024western_disease_name\030\003 \003(\0132,.apo" +
+      "llo.open_consultation.WesternDiseaseName" +
+      "\022\021\n\ttreatment\030\004 \003(\t\022\022\n\nprovenance\030\005 \003(\t\022" +
+      "E\n\021prescription_info\030\006 \003(\0132*.apollo.open" +
+      "_consultation.PrescriptionInfo\022T\n\031displa" +
+      "y_prescription_info\030\007 \003(\01321.apollo.open_" +
+      "consultation.DisplayPrescriptionInfo\022\016\n\006" +
+      "coding\030\010 \003(\005\022\034\n\024psychological_advice\030\t \001" +
+      "(\t\022\033\n\023exercise_suggestion\030\n \001(\t\022G\n\022recom" +
+      "mended_recipe\030\013 \003(\0132+.apollo.open_consul" +
+      "tation.RecommendedRecipe\022P\n\027chinese_pate" +
+      "nt_medicine\030\014 \003(\0132/.apollo.open_consulta" +
+      "tion.ChinesePatentMedicine\0220\n\006teabag\030\r \003" +
+      "(\0132 .apollo.open_consultation.Teabag\022@\n\r" +
+      "point_massage\030\016 \003(\0132).apollo.open_consul" +
+      "tation.AcupointMassage\022,\n\004diet\030\017 \003(\0132\036.a" +
+      "pollo.open_consultation.Diet\"r\n\021Recommen" +
+      "dedRecipe\022\014\n\004name\030\001 \001(\t\022\022\n\ningredient\030\002 " +
+      "\003(\t\022\020\n\010image_id\030\003 \001(\t\022\020\n\010efficacy\030\004 \001(\t\022" +
+      "\027\n\017creation_method\030\005 \001(\t\"C\n\025ChinesePaten" +
+      "tMedicine\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\020\n\010i" +
+      "mage_id\030\003 \001(\t\"p\n\006Teabag\022\014\n\004name\030\001 \001(\t\022\033\n" +
+      "\023applicable_symptome\030\002 \001(\t\022\020\n\010efficacy\030\003" +
+      " \001(\t\022\027\n\017creation_method\030\004 \001(\t\022\020\n\010image_i" +
+      "d\030\005 \001(\t\"\230\001\n\017AcupointMassage\022\014\n\004name\030\001 \001(" +
+      "\t\022\033\n\023applicable_symptome\030\002 \001(\t\022\020\n\010image_" +
+      "id\030\003 \001(\t\022\020\n\010efficacy\030\004 \001(\t\022\020\n\010position\030\005" +
+      " \001(\t\022\026\n\016massage_method\030\006 \001(\t\022\014\n\004time\030\007 \001" +
+      "(\t\"\211\001\n\004Diet\022\026\n\016dietary_advice\030\001 \001(\t\0229\n\013p" +
+      "roper_food\030\002 \003(\0132$.apollo.open_consultat" +
+      "ion.ProperFood\022.\n\005avoid\030\003 \003(\0132\037.apollo.o" +
+      "pen_consultation.Avoid\"\354\003\n\020TeachingMater" +
+      "ial\022\016\n\006coding\030\001 \003(\005\022\034\n\024symptom_presentat" +
+      "ion\030\002 \001(\t\0222\n\007symptom\030\003 \003(\0132!.apollo.open" +
+      "_consultation.Symptom\022\034\n\024western_disease" +
+      "_name\030\004 \003(\t\022J\n\024chinese_disease_name\030\005 \003(" +
+      "\0132,.apollo.open_consultation.ChineseDise" +
+      "aseName\0227\n\nother_name\030\006 \003(\0132#.apollo.ope" +
+      "n_consultation.OtherName\022\021\n\ttreatment\030\007 " +
+      "\003(\t\022\022\n\nprovenance\030\010 \003(\t\022E\n\021prescription_" +
+      "info\030\t \003(\0132*.apollo.open_consultation.Pr" +
+      "escriptionInfo\022T\n\031display_prescription_i" +
+      "nfo\030\n \003(\01321.apollo.open_consultation.Dis" +
+      "playPrescriptionInfo\022\017\n\007add_sub\030\013 \003(\t\"%\n" +
+      "\tOtherName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"L\n\n" +
+      "ProperFood\022\020\n\010category\030\001 \001(\t\022,\n\004food\030\002 \003" +
+      "(\0132\036.apollo.open_consultation.Food\"G\n\005Av" +
+      "oid\022\020\n\010category\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036.ap" +
+      "ollo.open_consultation.Food\"&\n\004Food\022\014\n\004n" +
+      "ame\030\001 \001(\t\022\020\n\010image_id\030\002 \001(\t\"\271\001\n\007Context\022" +
+      "7\n\004base\030\001 \001(\0132).apollo.open_consultation" +
+      ".BaseInformation\022A\n\017medical_history\030\002 \003(" +
+      "\0132(.apollo.open_consultation.MedicalHist" +
+      "ory\0222\n\007inspect\030\003 \003(\0132!.apollo.open_consu" +
+      "ltation.Inspect\"g\n\017BaseInformation\022\022\n\npa" +
+      "tient_id\030\001 \001(\t\022\016\n\006height\030\002 \001(\001\022\016\n\006weight" +
+      "\030\003 \001(\001\022\020\n\010birthday\030\004 \001(\t\022\016\n\006gender\030\005 \001(\005" +
+      "\"\336\002\n\016MedicalHistory\022\031\n\021medical_record_id" +
+      "\030\001 \001(\003\022\025\n\routpatient_no\030\002 \001(\t\022\022\n\nvisit_t" +
+      "ime\030\003 \001(\003\022\021\n\tmain_suit\030\004 \001(\t\022\037\n\027current_" +
+      "medical_history\030\005 \001(\t\022\024\n\014past_history\030\006 " +
+      "\001(\t\022\034\n\024chinese_disease_name\030\007 \001(\t\022\030\n\020chi" +
+      "nese_syndrome\030\010 \001(\t\022\034\n\024western_disease_n" +
+      "ame\030\t \001(\t\022\034\n\024physical_examination\030\n \001(\t\022" +
+      "\034\n\024auxiliary_inspection\030\013 \001(\t\022\027\n\017four_di" +
+      "agnostic\030\014 \001(\t\022\021\n\ttreatment\030\r \001(\t\"\325\003\n\007In" +
+      "spect\022\025\n\routpatient_no\030\001 \001(\t\022\020\n\010check_id" +
+      "\030\002 \001(\t\022\022\n\ncheck_time\030\003 \001(\003\022\022\n\ncheck_type" +
+      "\030\004 \001(\t\022\022\n\ncheck_sign\030\005 \001(\t\022;\n\017infrared_r" +
+      "esult\030\010 \001(\0132\".apollo.open_consultation.A" +
+      "lgoData\0229\n\rtongue_result\030\t \001(\0132\".apollo." +
+      "open_consultation.AlgoData\0228\n\014pulse_resu" +
+      "lt\030\n \001(\0132\".apollo.open_consultation.Algo" +
+      "Data\0229\n\rsensor_result\030\013 \001(\0132\".apollo.ope" +
+      "n_consultation.AlgoData\022?\n\016blood_pressur" +
+      "e\030\014 \001(\0132\'.apollo.open_consultation.Blood" +
+      "Pressure\0227\n\nheart_rate\030\r \001(\0132#.apollo.op" +
+      "en_consultation.HeartRate\"\032\n\010AlgoData\022\016\n" +
+      "\006result\030\001 \001(\t\"F\n\rBloodPressure\022\031\n\021systol" +
+      "ic_pressure\030\001 \001(\003\022\032\n\022diastolic_pressure\030" +
+      "\002 \001(\003\"\037\n\tHeartRate\022\022\n\nheart_rate\030\001 \001(\003\" " +
+      "\n\020ConversationMode\022\014\n\004kind\030\001 \001(\t2\250\001\n\027Ope" +
+      "nConsultationService\022\214\001\n\020ConversationCal" +
+      "l\022&.apollo.open_consultation.Conversatio" +
+      "n\032&.apollo.open_consultation.Conversatio" +
+      "n\"(\202\323\344\223\002\"\"\035/v1/open_consultation/process" +
+      ":\001*Br\n\030apollo.open_consultationB\032OpenCon" +
+      "sultationOuterClassZ:gitlab.yzygs.com/ph" +
+      "ysician/idl/go/apollo/open_consultationb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -56378,7 +55704,7 @@ java.lang.String defaultValue) {
     internal_static_apollo_open_consultation_Message_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Message_descriptor,
-        new java.lang.String[] { "Author", "Content", "Metadata", "CreateTime", "UpdateTime", "Status", "EndTurn", "Weight", "IsComplete", });
+        new java.lang.String[] { "Content", "Metadata", "CreateTime", "UpdateTime", "Status", "EndTurn", "Weight", "IsComplete", });
     internal_static_apollo_open_consultation_Message_MetadataEntry_descriptor =
       internal_static_apollo_open_consultation_Message_descriptor.getNestedTypes().get(0);
     internal_static_apollo_open_consultation_Message_MetadataEntry_fieldAccessorTable = new
@@ -56396,7 +55722,7 @@ java.lang.String defaultValue) {
     internal_static_apollo_open_consultation_Part_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Part_descriptor,
-        new java.lang.String[] { "MessageId", "ParentMessageId", "Question", "Flag", });
+        new java.lang.String[] { "MessageId", "ParentMessageId", "Question", "Flag", "Role", });
     internal_static_apollo_open_consultation_AiMedicalRecord_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_open_consultation_AiMedicalRecord_fieldAccessorTable = new
@@ -56499,74 +55825,68 @@ java.lang.String defaultValue) {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_OtherName_descriptor,
         new java.lang.String[] { "Name", "Id", });
-    internal_static_apollo_open_consultation_Author_descriptor =
-      getDescriptor().getMessageTypes().get(21);
-    internal_static_apollo_open_consultation_Author_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_open_consultation_Author_descriptor,
-        new java.lang.String[] { "Role", });
     internal_static_apollo_open_consultation_ProperFood_descriptor =
-      getDescriptor().getMessageTypes().get(22);
+      getDescriptor().getMessageTypes().get(21);
     internal_static_apollo_open_consultation_ProperFood_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_ProperFood_descriptor,
         new java.lang.String[] { "Category", "Food", });
     internal_static_apollo_open_consultation_Avoid_descriptor =
-      getDescriptor().getMessageTypes().get(23);
+      getDescriptor().getMessageTypes().get(22);
     internal_static_apollo_open_consultation_Avoid_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Avoid_descriptor,
         new java.lang.String[] { "Category", "Food", });
     internal_static_apollo_open_consultation_Food_descriptor =
-      getDescriptor().getMessageTypes().get(24);
+      getDescriptor().getMessageTypes().get(23);
     internal_static_apollo_open_consultation_Food_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Food_descriptor,
         new java.lang.String[] { "Name", "ImageId", });
     internal_static_apollo_open_consultation_Context_descriptor =
-      getDescriptor().getMessageTypes().get(25);
+      getDescriptor().getMessageTypes().get(24);
     internal_static_apollo_open_consultation_Context_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Context_descriptor,
         new java.lang.String[] { "Base", "MedicalHistory", "Inspect", });
     internal_static_apollo_open_consultation_BaseInformation_descriptor =
-      getDescriptor().getMessageTypes().get(26);
+      getDescriptor().getMessageTypes().get(25);
     internal_static_apollo_open_consultation_BaseInformation_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_BaseInformation_descriptor,
         new java.lang.String[] { "PatientId", "Height", "Weight", "Birthday", "Gender", });
     internal_static_apollo_open_consultation_MedicalHistory_descriptor =
-      getDescriptor().getMessageTypes().get(27);
+      getDescriptor().getMessageTypes().get(26);
     internal_static_apollo_open_consultation_MedicalHistory_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_MedicalHistory_descriptor,
         new java.lang.String[] { "MedicalRecordId", "OutpatientNo", "VisitTime", "MainSuit", "CurrentMedicalHistory", "PastHistory", "ChineseDiseaseName", "ChineseSyndrome", "WesternDiseaseName", "PhysicalExamination", "AuxiliaryInspection", "FourDiagnostic", "Treatment", });
     internal_static_apollo_open_consultation_Inspect_descriptor =
-      getDescriptor().getMessageTypes().get(28);
+      getDescriptor().getMessageTypes().get(27);
     internal_static_apollo_open_consultation_Inspect_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Inspect_descriptor,
         new java.lang.String[] { "OutpatientNo", "CheckId", "CheckTime", "CheckType", "CheckSign", "InfraredResult", "TongueResult", "PulseResult", "SensorResult", "BloodPressure", "HeartRate", });
     internal_static_apollo_open_consultation_AlgoData_descriptor =
-      getDescriptor().getMessageTypes().get(29);
+      getDescriptor().getMessageTypes().get(28);
     internal_static_apollo_open_consultation_AlgoData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_AlgoData_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_apollo_open_consultation_BloodPressure_descriptor =
-      getDescriptor().getMessageTypes().get(30);
+      getDescriptor().getMessageTypes().get(29);
     internal_static_apollo_open_consultation_BloodPressure_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_BloodPressure_descriptor,
         new java.lang.String[] { "SystolicPressure", "DiastolicPressure", });
     internal_static_apollo_open_consultation_HeartRate_descriptor =
-      getDescriptor().getMessageTypes().get(31);
+      getDescriptor().getMessageTypes().get(30);
     internal_static_apollo_open_consultation_HeartRate_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_HeartRate_descriptor,
         new java.lang.String[] { "HeartRate", });
     internal_static_apollo_open_consultation_ConversationMode_descriptor =
-      getDescriptor().getMessageTypes().get(32);
+      getDescriptor().getMessageTypes().get(31);
     internal_static_apollo_open_consultation_ConversationMode_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_ConversationMode_descriptor,

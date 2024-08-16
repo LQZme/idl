@@ -251,35 +251,6 @@ func (m *Message) validate(all bool) error {
 	var errors []error
 
 	if all {
-		switch v := interface{}(m.GetAuthor()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, MessageValidationError{
-					field:  "Author",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, MessageValidationError{
-					field:  "Author",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetAuthor()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return MessageValidationError{
-				field:  "Author",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
-
-	if all {
 		switch v := interface{}(m.GetContent()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
@@ -619,6 +590,8 @@ func (m *Part) validate(all bool) error {
 	// no validation rules for Question
 
 	// no validation rules for Flag
+
+	// no validation rules for Role
 
 	if len(errors) > 0 {
 		return PartMultiError(errors)
@@ -3386,106 +3359,6 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = OtherNameValidationError{}
-
-// Validate checks the field values on Author with the rules defined in the
-// proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *Author) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on Author with the rules defined in the
-// proto definition for this message. If any rules are violated, the result is
-// a list of violation errors wrapped in AuthorMultiError, or nil if none found.
-func (m *Author) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *Author) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Role
-
-	if len(errors) > 0 {
-		return AuthorMultiError(errors)
-	}
-
-	return nil
-}
-
-// AuthorMultiError is an error wrapping multiple validation errors returned by
-// Author.ValidateAll() if the designated constraints aren't met.
-type AuthorMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m AuthorMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m AuthorMultiError) AllErrors() []error { return m }
-
-// AuthorValidationError is the validation error returned by Author.Validate if
-// the designated constraints aren't met.
-type AuthorValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e AuthorValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e AuthorValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e AuthorValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e AuthorValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e AuthorValidationError) ErrorName() string { return "AuthorValidationError" }
-
-// Error satisfies the builtin error interface
-func (e AuthorValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sAuthor.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = AuthorValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = AuthorValidationError{}
 
 // Validate checks the field values on ProperFood with the rules defined in the
 // proto definition for this message. If any rules are violated, the first

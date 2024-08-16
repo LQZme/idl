@@ -246,16 +246,6 @@
         }
       }
     },
-    "open_consultationAuthor": {
-      "type": "object",
-      "properties": {
-        "role": {
-          "type": "string",
-          "title": "作者的角色（如 \"user\" 或 \"ai\"）"
-        }
-      },
-      "title": "问答作者信息"
-    },
     "open_consultationAvoid": {
       "type": "object",
       "properties": {
@@ -349,7 +339,7 @@
       "properties": {
         "content_type": {
           "type": "string",
-          "title": "内容的类型：text文本 record电子病历 diagnosis诊断"
+          "title": "内容的类型：text文本 record电子病历 diagnosis诊断（后端自己赋值）"
         },
         "parts": {
           "type": "array",
@@ -357,15 +347,15 @@
             "type": "object",
             "$ref": "#/definitions/open_consultationPart"
           },
-          "title": "消息内容的部分，可能是多段文本"
+          "title": "消息内容的部分，可能是多段文本（前端传入只传本次用户的输入）"
         },
         "ai_medical_record": {
           "$ref": "#/definitions/open_consultationAiMedicalRecord",
-          "title": "电子病历信息"
+          "title": "电子病历信息（主动诊断时前端须传入数据）"
         },
         "diagnosis_result": {
           "$ref": "#/definitions/open_consultationDiagnosisResult",
-          "title": "诊断结果"
+          "title": "诊断结果（只有诊断时会给前端返回，前端无须赋值）"
         }
       },
       "title": "问答内容组装"
@@ -401,38 +391,38 @@
       "properties": {
         "conversation_id": {
           "type": "string",
-          "title": "对话的唯一标识符"
+          "title": "对话的唯一标识符（前端传）"
         },
         "messages": {
           "$ref": "#/definitions/open_consultationMessage",
-          "title": "对话中的消息列表"
+          "title": "对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）"
         },
         "model": {
           "type": "string",
-          "title": "使用的模型名称或标识 默认 auto"
+          "title": "使用的模型名称或标识 默认 auto（暂时未用到）"
         },
         "context": {
           "$ref": "#/definitions/open_consultationContext",
-          "title": "上下文"
+          "title": "上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）"
         },
         "suggestions": {
           "type": "array",
           "items": {
             "type": "string"
           },
-          "title": "系统提供的建议 默认空"
+          "title": "系统提供的建议 默认空（暂时未用到）"
         },
         "conversation_mode": {
           "$ref": "#/definitions/open_consultationConversationMode",
-          "title": "对话模式信息"
+          "title": "对话模式信息（暂时未用到）"
         },
         "conversation_origin": {
           "type": "string",
-          "title": "对话的起源或来源 web、mobile、api或者空"
+          "title": "对话的起源或来源 web、mobile、api或者空（后端自己赋值）"
         },
         "error": {
           "type": "string",
-          "title": "错误信息，如果有的话"
+          "title": "错误信息，如果有的话（后端自己赋值）"
         }
       },
       "title": "问答消息体"
@@ -681,47 +671,43 @@
     "open_consultationMessage": {
       "type": "object",
       "properties": {
-        "author": {
-          "$ref": "#/definitions/open_consultationAuthor",
-          "title": "消息的作者信息"
-        },
         "content": {
           "$ref": "#/definitions/open_consultationContent",
-          "title": "消息的内容"
+          "title": "消息的内容（消息只传用户本次输入，病历是诊断时须传）"
         },
         "metadata": {
           "type": "object",
           "additionalProperties": {
             "type": "string"
           },
-          "title": "额外的元数据"
+          "title": "额外的元数据（暂时未用到）"
         },
         "create_time": {
           "type": "string",
           "format": "int64",
-          "title": "消息的创建时间（时间戳）"
+          "title": "消息的创建时间（时间戳）（后端自己赋值）"
         },
         "update_time": {
           "type": "string",
           "format": "int64",
-          "title": "消息的更新时间，通常为 null（时间戳）"
+          "title": "消息的更新时间，通常为 null（时间戳）（后端自己赋值）"
         },
         "status": {
           "type": "string",
-          "title": "消息的处理状态（如 \"finished_successfully\"）"
+          "title": "消息的处理状态（如 \"finished_successfully\"）（暂时未用到）"
         },
         "end_turn": {
           "type": "boolean",
-          "title": "是否结束了当前回合"
+          "title": "是否结束了当前回合（暂时未用到）"
         },
         "weight": {
           "type": "integer",
           "format": "int32",
-          "title": "消息的权重或优先级"
+          "title": "消息的权重或优先级（暂时未用到）"
         },
         "is_complete": {
           "type": "boolean",
-          "title": "消息是否完成"
+          "title": "消息是否完成（暂时未用到）"
         }
       },
       "title": "问答消息体"
@@ -742,19 +728,23 @@
       "properties": {
         "message_id": {
           "type": "string",
-          "title": "消息的唯一标识符"
+          "title": "消息的唯一标识符（后端自己赋值）"
         },
         "parent_message_id": {
           "type": "string",
-          "title": "父消息的ID，用于保持上下文"
+          "title": "父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）"
         },
         "question": {
           "type": "string",
-          "title": "用户输入"
+          "title": "用户输入（只传最新的输入）"
         },
         "flag": {
           "type": "string",
-          "title": "标记用户的输入是否是有效信息，默认传入空字符串"
+          "title": "标记用户的输入是否是有效信息，默认传入空字符串（无需传入）"
+        },
+        "role": {
+          "type": "string",
+          "title": "作者的角色（如 \"user\" 或 \"ai\"）（后端自己赋值）"
         }
       }
     },
