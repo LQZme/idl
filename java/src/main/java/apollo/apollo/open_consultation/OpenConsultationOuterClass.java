@@ -45508,7 +45508,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 血压
+     * 血压（前端传）
      * </pre>
      *
      * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -45517,7 +45517,7 @@ java.lang.String defaultValue) {
     boolean hasBloodPressure();
     /**
      * <pre>
-     * 血压
+     * 血压（前端传）
      * </pre>
      *
      * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -45526,7 +45526,7 @@ java.lang.String defaultValue) {
     apollo.open_consultation.OpenConsultationOuterClass.BloodPressure getBloodPressure();
     /**
      * <pre>
-     * 血压
+     * 血压（前端传）
      * </pre>
      *
      * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -45535,7 +45535,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 心率
+     * 心率（前端传）
      * </pre>
      *
      * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
@@ -45544,7 +45544,7 @@ java.lang.String defaultValue) {
     boolean hasHeartRate();
     /**
      * <pre>
-     * 心率
+     * 心率（前端传）
      * </pre>
      *
      * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
@@ -45553,7 +45553,7 @@ java.lang.String defaultValue) {
     apollo.open_consultation.OpenConsultationOuterClass.HeartRate getHeartRate();
     /**
      * <pre>
-     * 心率
+     * 心率（前端传）
      * </pre>
      *
      * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
@@ -45765,7 +45765,7 @@ java.lang.String defaultValue) {
     private apollo.open_consultation.OpenConsultationOuterClass.BloodPressure bloodPressure_;
     /**
      * <pre>
-     * 血压
+     * 血压（前端传）
      * </pre>
      *
      * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -45777,7 +45777,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 血压
+     * 血压（前端传）
      * </pre>
      *
      * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -45789,7 +45789,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 血压
+     * 血压（前端传）
      * </pre>
      *
      * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -45803,7 +45803,7 @@ java.lang.String defaultValue) {
     private apollo.open_consultation.OpenConsultationOuterClass.HeartRate heartRate_;
     /**
      * <pre>
-     * 心率
+     * 心率（前端传）
      * </pre>
      *
      * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
@@ -45815,7 +45815,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 心率
+     * 心率（前端传）
      * </pre>
      *
      * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
@@ -45827,7 +45827,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 心率
+     * 心率（前端传）
      * </pre>
      *
      * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
@@ -47175,7 +47175,7 @@ java.lang.String defaultValue) {
           apollo.open_consultation.OpenConsultationOuterClass.BloodPressure, apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.Builder, apollo.open_consultation.OpenConsultationOuterClass.BloodPressureOrBuilder> bloodPressureBuilder_;
       /**
        * <pre>
-       * 血压
+       * 血压（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -47186,7 +47186,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 血压
+       * 血压（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -47201,7 +47201,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 血压
+       * 血压（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -47221,7 +47221,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 血压
+       * 血压（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -47239,7 +47239,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 血压
+       * 血压（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -47262,7 +47262,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 血压
+       * 血压（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -47279,7 +47279,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 血压
+       * 血压（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -47291,7 +47291,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 血压
+       * 血压（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -47306,7 +47306,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 血压
+       * 血压（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
@@ -47330,7 +47330,7 @@ java.lang.String defaultValue) {
           apollo.open_consultation.OpenConsultationOuterClass.HeartRate, apollo.open_consultation.OpenConsultationOuterClass.HeartRate.Builder, apollo.open_consultation.OpenConsultationOuterClass.HeartRateOrBuilder> heartRateBuilder_;
       /**
        * <pre>
-       * 心率
+       * 心率（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
@@ -47341,7 +47341,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 心率
+       * 心率（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
@@ -47356,7 +47356,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 心率
+       * 心率（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
@@ -47376,7 +47376,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 心率
+       * 心率（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
@@ -47394,7 +47394,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 心率
+       * 心率（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
@@ -47417,7 +47417,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 心率
+       * 心率（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
@@ -47434,7 +47434,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 心率
+       * 心率（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
@@ -47446,7 +47446,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 心率
+       * 心率（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
@@ -47461,7 +47461,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 心率
+       * 心率（前端传）
        * </pre>
        *
        * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>

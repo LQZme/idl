@@ -385,11 +385,11 @@
         },
         "blood_pressure": {
           "$ref": "#/definitions/open_consultationBloodPressure",
-          "title": "血压"
+          "title": "血压（前端传）"
         },
         "heart_rate": {
           "$ref": "#/definitions/open_consultationHeartRate",
-          "title": "心率"
+          "title": "心率（前端传）"
         }
       },
       "title": "上下文"

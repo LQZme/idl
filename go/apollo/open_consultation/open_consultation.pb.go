@@ -2060,8 +2060,8 @@ type Context struct {
 	Base           *BaseInformation  `protobuf:"bytes,1,opt,name=base,proto3" json:"base,omitempty"`                                           // 基础信息包
 	MedicalHistory []*MedicalHistory `protobuf:"bytes,2,rep,name=medical_history,json=medicalHistory,proto3" json:"medical_history,omitempty"` // 历史病历信息
 	Inspect        []*Inspect        `protobuf:"bytes,3,rep,name=inspect,proto3" json:"inspect,omitempty"`                                     // 历史检查信息
-	BloodPressure  *BloodPressure    `protobuf:"bytes,4,opt,name=blood_pressure,json=bloodPressure,proto3" json:"blood_pressure,omitempty"`    // 血压
-	HeartRate      *HeartRate        `protobuf:"bytes,5,opt,name=heart_rate,json=heartRate,proto3" json:"heart_rate,omitempty"`                // 心率
+	BloodPressure  *BloodPressure    `protobuf:"bytes,4,opt,name=blood_pressure,json=bloodPressure,proto3" json:"blood_pressure,omitempty"`    // 血压（前端传）
+	HeartRate      *HeartRate        `protobuf:"bytes,5,opt,name=heart_rate,json=heartRate,proto3" json:"heart_rate,omitempty"`                // 心率（前端传）
 }
 
 func (x *Context) Reset() {
