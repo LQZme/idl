@@ -296,3 +296,22 @@ message ConversationMode {
   string kind = 1; // 对话模式的种类：primary_assistant（主要助手）、secondary_assistant（次要助手）、creative_assistant（创意助手）、coding_assistant（编程助手）、task_oriented_assistant（任务导向助手）、exploratory_assistant（探索性助手）、debugging_assistant（调试助手）、learning_assistant（学习助手）
   // repeated string plugin_ids = 2; // 关联的插件 ID 列表（可以为空）
 }
+
+// 开放式问诊表
+message OpenConsultation {
+  int64 id = 1;
+  string message_id = 2; // 消息id
+  string parent_message_id = 3; // 父消息id
+  string conversation_id = 4; // 会话id
+  string role = 5; // 角色：user输入 ai大模型
+  string mechanism_code = 6; // 机构code
+  string mechanism_name = 7; // 机构名称
+  string outpatient_no = 8; // 门诊流水号
+  string dept_id = 9; // 科室ID
+  string dept_name = 10; // 科室名称
+  string creator = 11; // 创建人
+  string create_time = 12; // 创建时间
+  string updater = 13; // 修改人
+  string update_time = 14; // 更新时间
+  string part = 15; // 消息部分
+}
