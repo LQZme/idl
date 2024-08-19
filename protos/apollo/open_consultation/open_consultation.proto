@@ -237,8 +237,8 @@ message Context {
   BaseInformation base = 1; // 基础信息包
   repeated MedicalHistory medical_history = 2; // 历史病历信息
   repeated Inspect inspect = 3; // 历史检查信息
-  BloodPressure blood_pressure = 4; // 血压
-  HeartRate heart_rate = 5; // 心率
+  BloodPressure blood_pressure = 4; // 血压（前端传）
+  HeartRate heart_rate = 5; // 心率（前端传）
 }
 
 // 基础信息
