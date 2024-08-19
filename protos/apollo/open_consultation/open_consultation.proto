@@ -237,6 +237,8 @@ message Context {
   BaseInformation base = 1; // 基础信息包
   repeated MedicalHistory medical_history = 2; // 历史病历信息
   repeated Inspect inspect = 3; // 历史检查信息
+  BloodPressure blood_pressure = 4; // 血压
+  HeartRate heart_rate = 5; // 心率
 }
 
 // 基础信息
@@ -271,12 +273,7 @@ message Inspect {
   int64 check_time = 3; // 检查时间（时间戳）
   string check_type = 4; // 检查类型 红外、舌面、脉、经络、血压、心率
   string check_sign = 5; // 检查标志 全身、头面、舌面、脉、经络
-  AlgoData infrared_result = 8;// 红外数据
-  AlgoData tongue_result = 9; // 舌面数据
-  AlgoData pulse_result = 10; // 脉数据
-  AlgoData sensor_result = 11; // 经络数据
-  BloodPressure blood_pressure = 12; // 血压
-  HeartRate heart_rate = 13; // 心率
+  AlgoData algo_result = 8;// 检查的算法数据
 }
 
 message AlgoData {
