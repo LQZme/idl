@@ -4771,3 +4771,133 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ConversationModeValidationError{}
+
+// Validate checks the field values on OpenConsultation with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *OpenConsultation) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on OpenConsultation with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// OpenConsultationMultiError, or nil if none found.
+func (m *OpenConsultation) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *OpenConsultation) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for MessageId
+
+	// no validation rules for ParentMessageId
+
+	// no validation rules for ConversationId
+
+	// no validation rules for Role
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
+
+	// no validation rules for OutpatientNo
+
+	// no validation rules for DeptId
+
+	// no validation rules for DeptName
+
+	// no validation rules for Creator
+
+	// no validation rules for CreateTime
+
+	// no validation rules for Updater
+
+	// no validation rules for UpdateTime
+
+	// no validation rules for Part
+
+	if len(errors) > 0 {
+		return OpenConsultationMultiError(errors)
+	}
+
+	return nil
+}
+
+// OpenConsultationMultiError is an error wrapping multiple validation errors
+// returned by OpenConsultation.ValidateAll() if the designated constraints
+// aren't met.
+type OpenConsultationMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m OpenConsultationMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m OpenConsultationMultiError) AllErrors() []error { return m }
+
+// OpenConsultationValidationError is the validation error returned by
+// OpenConsultation.Validate if the designated constraints aren't met.
+type OpenConsultationValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e OpenConsultationValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e OpenConsultationValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e OpenConsultationValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e OpenConsultationValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e OpenConsultationValidationError) ErrorName() string { return "OpenConsultationValidationError" }
+
+// Error satisfies the builtin error interface
+func (e OpenConsultationValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sOpenConsultation.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = OpenConsultationValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = OpenConsultationValidationError{}
