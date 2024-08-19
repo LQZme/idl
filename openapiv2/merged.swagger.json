@@ -49557,6 +49557,14 @@
 					"$ref": "#/definitions/open_consultationBaseInformation",
 					"title": "基础信息包"
 				},
+				"blood_pressure": {
+					"$ref": "#/definitions/open_consultationBloodPressure",
+					"title": "血压"
+				},
+				"heart_rate": {
+					"$ref": "#/definitions/open_consultationHeartRate",
+					"title": "心率"
+				},
 				"inspect": {
 					"items": {
 						"$ref": "#/definitions/open_consultationInspect",
@@ -49755,9 +49763,9 @@
 		},
 		"open_consultationInspect": {
 			"properties": {
-				"blood_pressure": {
-					"$ref": "#/definitions/open_consultationBloodPressure",
-					"title": "血压"
+				"algo_result": {
+					"$ref": "#/definitions/open_consultationAlgoData",
+					"title": "检查的算法数据"
 				},
 				"check_id": {
 					"title": "检查号",
@@ -49776,29 +49784,9 @@
 					"title": "检查类型 红外、舌面、脉、经络、血压、心率",
 					"type": "string"
 				},
-				"heart_rate": {
-					"$ref": "#/definitions/open_consultationHeartRate",
-					"title": "心率"
-				},
-				"infrared_result": {
-					"$ref": "#/definitions/open_consultationAlgoData",
-					"title": "红外数据"
-				},
 				"outpatient_no": {
 					"title": "就诊流水号",
 					"type": "string"
-				},
-				"pulse_result": {
-					"$ref": "#/definitions/open_consultationAlgoData",
-					"title": "脉数据"
-				},
-				"sensor_result": {
-					"$ref": "#/definitions/open_consultationAlgoData",
-					"title": "经络数据"
-				},
-				"tongue_result": {
-					"$ref": "#/definitions/open_consultationAlgoData",
-					"title": "舌面数据"
 				}
 			},
 			"type": "object"

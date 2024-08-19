@@ -45505,6 +45505,60 @@ java.lang.String defaultValue) {
      */
     apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder getInspectOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 血压
+     * </pre>
+     *
+     * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+     * @return Whether the bloodPressure field is set.
+     */
+    boolean hasBloodPressure();
+    /**
+     * <pre>
+     * 血压
+     * </pre>
+     *
+     * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+     * @return The bloodPressure.
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.BloodPressure getBloodPressure();
+    /**
+     * <pre>
+     * 血压
+     * </pre>
+     *
+     * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.BloodPressureOrBuilder getBloodPressureOrBuilder();
+
+    /**
+     * <pre>
+     * 心率
+     * </pre>
+     *
+     * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+     * @return Whether the heartRate field is set.
+     */
+    boolean hasHeartRate();
+    /**
+     * <pre>
+     * 心率
+     * </pre>
+     *
+     * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+     * @return The heartRate.
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.HeartRate getHeartRate();
+    /**
+     * <pre>
+     * 心率
+     * </pre>
+     *
+     * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.HeartRateOrBuilder getHeartRateOrBuilder();
   }
   /**
    * <pre>
@@ -45707,6 +45761,82 @@ java.lang.String defaultValue) {
       return inspect_.get(index);
     }
 
+    public static final int BLOOD_PRESSURE_FIELD_NUMBER = 4;
+    private apollo.open_consultation.OpenConsultationOuterClass.BloodPressure bloodPressure_;
+    /**
+     * <pre>
+     * 血压
+     * </pre>
+     *
+     * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+     * @return Whether the bloodPressure field is set.
+     */
+    @java.lang.Override
+    public boolean hasBloodPressure() {
+      return bloodPressure_ != null;
+    }
+    /**
+     * <pre>
+     * 血压
+     * </pre>
+     *
+     * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+     * @return The bloodPressure.
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.BloodPressure getBloodPressure() {
+      return bloodPressure_ == null ? apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.getDefaultInstance() : bloodPressure_;
+    }
+    /**
+     * <pre>
+     * 血压
+     * </pre>
+     *
+     * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.BloodPressureOrBuilder getBloodPressureOrBuilder() {
+      return bloodPressure_ == null ? apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.getDefaultInstance() : bloodPressure_;
+    }
+
+    public static final int HEART_RATE_FIELD_NUMBER = 5;
+    private apollo.open_consultation.OpenConsultationOuterClass.HeartRate heartRate_;
+    /**
+     * <pre>
+     * 心率
+     * </pre>
+     *
+     * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+     * @return Whether the heartRate field is set.
+     */
+    @java.lang.Override
+    public boolean hasHeartRate() {
+      return heartRate_ != null;
+    }
+    /**
+     * <pre>
+     * 心率
+     * </pre>
+     *
+     * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+     * @return The heartRate.
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.HeartRate getHeartRate() {
+      return heartRate_ == null ? apollo.open_consultation.OpenConsultationOuterClass.HeartRate.getDefaultInstance() : heartRate_;
+    }
+    /**
+     * <pre>
+     * 心率
+     * </pre>
+     *
+     * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.HeartRateOrBuilder getHeartRateOrBuilder() {
+      return heartRate_ == null ? apollo.open_consultation.OpenConsultationOuterClass.HeartRate.getDefaultInstance() : heartRate_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -45730,6 +45860,12 @@ java.lang.String defaultValue) {
       for (int i = 0; i < inspect_.size(); i++) {
         output.writeMessage(3, inspect_.get(i));
       }
+      if (bloodPressure_ != null) {
+        output.writeMessage(4, getBloodPressure());
+      }
+      if (heartRate_ != null) {
+        output.writeMessage(5, getHeartRate());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -45750,6 +45886,14 @@ java.lang.String defaultValue) {
       for (int i = 0; i < inspect_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, inspect_.get(i));
+      }
+      if (bloodPressure_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getBloodPressure());
+      }
+      if (heartRate_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(5, getHeartRate());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -45775,6 +45919,16 @@ java.lang.String defaultValue) {
           .equals(other.getMedicalHistoryList())) return false;
       if (!getInspectList()
           .equals(other.getInspectList())) return false;
+      if (hasBloodPressure() != other.hasBloodPressure()) return false;
+      if (hasBloodPressure()) {
+        if (!getBloodPressure()
+            .equals(other.getBloodPressure())) return false;
+      }
+      if (hasHeartRate() != other.hasHeartRate()) return false;
+      if (hasHeartRate()) {
+        if (!getHeartRate()
+            .equals(other.getHeartRate())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -45797,6 +45951,14 @@ java.lang.String defaultValue) {
       if (getInspectCount() > 0) {
         hash = (37 * hash) + INSPECT_FIELD_NUMBER;
         hash = (53 * hash) + getInspectList().hashCode();
+      }
+      if (hasBloodPressure()) {
+        hash = (37 * hash) + BLOOD_PRESSURE_FIELD_NUMBER;
+        hash = (53 * hash) + getBloodPressure().hashCode();
+      }
+      if (hasHeartRate()) {
+        hash = (37 * hash) + HEART_RATE_FIELD_NUMBER;
+        hash = (53 * hash) + getHeartRate().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -45952,6 +46114,16 @@ java.lang.String defaultValue) {
           inspectBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
+        bloodPressure_ = null;
+        if (bloodPressureBuilder_ != null) {
+          bloodPressureBuilder_.dispose();
+          bloodPressureBuilder_ = null;
+        }
+        heartRate_ = null;
+        if (heartRateBuilder_ != null) {
+          heartRateBuilder_.dispose();
+          heartRateBuilder_ = null;
+        }
         return this;
       }
 
@@ -46011,6 +46183,16 @@ java.lang.String defaultValue) {
           result.base_ = baseBuilder_ == null
               ? base_
               : baseBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.bloodPressure_ = bloodPressureBuilder_ == null
+              ? bloodPressure_
+              : bloodPressureBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.heartRate_ = heartRateBuilder_ == null
+              ? heartRate_
+              : heartRateBuilder_.build();
         }
       }
 
@@ -46113,6 +46295,12 @@ java.lang.String defaultValue) {
             }
           }
         }
+        if (other.hasBloodPressure()) {
+          mergeBloodPressure(other.getBloodPressure());
+        }
+        if (other.hasHeartRate()) {
+          mergeHeartRate(other.getHeartRate());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -46172,6 +46360,20 @@ java.lang.String defaultValue) {
                 }
                 break;
               } // case 26
+              case 34: {
+                input.readMessage(
+                    getBloodPressureFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                input.readMessage(
+                    getHeartRateFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -46966,6 +47168,316 @@ java.lang.String defaultValue) {
           inspect_ = null;
         }
         return inspectBuilder_;
+      }
+
+      private apollo.open_consultation.OpenConsultationOuterClass.BloodPressure bloodPressure_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.BloodPressure, apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.Builder, apollo.open_consultation.OpenConsultationOuterClass.BloodPressureOrBuilder> bloodPressureBuilder_;
+      /**
+       * <pre>
+       * 血压
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+       * @return Whether the bloodPressure field is set.
+       */
+      public boolean hasBloodPressure() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 血压
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+       * @return The bloodPressure.
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.BloodPressure getBloodPressure() {
+        if (bloodPressureBuilder_ == null) {
+          return bloodPressure_ == null ? apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.getDefaultInstance() : bloodPressure_;
+        } else {
+          return bloodPressureBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 血压
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+       */
+      public Builder setBloodPressure(apollo.open_consultation.OpenConsultationOuterClass.BloodPressure value) {
+        if (bloodPressureBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          bloodPressure_ = value;
+        } else {
+          bloodPressureBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 血压
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+       */
+      public Builder setBloodPressure(
+          apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.Builder builderForValue) {
+        if (bloodPressureBuilder_ == null) {
+          bloodPressure_ = builderForValue.build();
+        } else {
+          bloodPressureBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 血压
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+       */
+      public Builder mergeBloodPressure(apollo.open_consultation.OpenConsultationOuterClass.BloodPressure value) {
+        if (bloodPressureBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            bloodPressure_ != null &&
+            bloodPressure_ != apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.getDefaultInstance()) {
+            getBloodPressureBuilder().mergeFrom(value);
+          } else {
+            bloodPressure_ = value;
+          }
+        } else {
+          bloodPressureBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 血压
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+       */
+      public Builder clearBloodPressure() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        bloodPressure_ = null;
+        if (bloodPressureBuilder_ != null) {
+          bloodPressureBuilder_.dispose();
+          bloodPressureBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 血压
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.Builder getBloodPressureBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return getBloodPressureFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 血压
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.BloodPressureOrBuilder getBloodPressureOrBuilder() {
+        if (bloodPressureBuilder_ != null) {
+          return bloodPressureBuilder_.getMessageOrBuilder();
+        } else {
+          return bloodPressure_ == null ?
+              apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.getDefaultInstance() : bloodPressure_;
+        }
+      }
+      /**
+       * <pre>
+       * 血压
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.BloodPressure, apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.Builder, apollo.open_consultation.OpenConsultationOuterClass.BloodPressureOrBuilder> 
+          getBloodPressureFieldBuilder() {
+        if (bloodPressureBuilder_ == null) {
+          bloodPressureBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.BloodPressure, apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.Builder, apollo.open_consultation.OpenConsultationOuterClass.BloodPressureOrBuilder>(
+                  getBloodPressure(),
+                  getParentForChildren(),
+                  isClean());
+          bloodPressure_ = null;
+        }
+        return bloodPressureBuilder_;
+      }
+
+      private apollo.open_consultation.OpenConsultationOuterClass.HeartRate heartRate_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.HeartRate, apollo.open_consultation.OpenConsultationOuterClass.HeartRate.Builder, apollo.open_consultation.OpenConsultationOuterClass.HeartRateOrBuilder> heartRateBuilder_;
+      /**
+       * <pre>
+       * 心率
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+       * @return Whether the heartRate field is set.
+       */
+      public boolean hasHeartRate() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * 心率
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+       * @return The heartRate.
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.HeartRate getHeartRate() {
+        if (heartRateBuilder_ == null) {
+          return heartRate_ == null ? apollo.open_consultation.OpenConsultationOuterClass.HeartRate.getDefaultInstance() : heartRate_;
+        } else {
+          return heartRateBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 心率
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+       */
+      public Builder setHeartRate(apollo.open_consultation.OpenConsultationOuterClass.HeartRate value) {
+        if (heartRateBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          heartRate_ = value;
+        } else {
+          heartRateBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 心率
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+       */
+      public Builder setHeartRate(
+          apollo.open_consultation.OpenConsultationOuterClass.HeartRate.Builder builderForValue) {
+        if (heartRateBuilder_ == null) {
+          heartRate_ = builderForValue.build();
+        } else {
+          heartRateBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 心率
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+       */
+      public Builder mergeHeartRate(apollo.open_consultation.OpenConsultationOuterClass.HeartRate value) {
+        if (heartRateBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            heartRate_ != null &&
+            heartRate_ != apollo.open_consultation.OpenConsultationOuterClass.HeartRate.getDefaultInstance()) {
+            getHeartRateBuilder().mergeFrom(value);
+          } else {
+            heartRate_ = value;
+          }
+        } else {
+          heartRateBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 心率
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+       */
+      public Builder clearHeartRate() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        heartRate_ = null;
+        if (heartRateBuilder_ != null) {
+          heartRateBuilder_.dispose();
+          heartRateBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 心率
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.HeartRate.Builder getHeartRateBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return getHeartRateFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 心率
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.HeartRateOrBuilder getHeartRateOrBuilder() {
+        if (heartRateBuilder_ != null) {
+          return heartRateBuilder_.getMessageOrBuilder();
+        } else {
+          return heartRate_ == null ?
+              apollo.open_consultation.OpenConsultationOuterClass.HeartRate.getDefaultInstance() : heartRate_;
+        }
+      }
+      /**
+       * <pre>
+       * 心率
+       * </pre>
+       *
+       * <code>.apollo.open_consultation.HeartRate heart_rate = 5;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.HeartRate, apollo.open_consultation.OpenConsultationOuterClass.HeartRate.Builder, apollo.open_consultation.OpenConsultationOuterClass.HeartRateOrBuilder> 
+          getHeartRateFieldBuilder() {
+        if (heartRateBuilder_ == null) {
+          heartRateBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.HeartRate, apollo.open_consultation.OpenConsultationOuterClass.HeartRate.Builder, apollo.open_consultation.OpenConsultationOuterClass.HeartRateOrBuilder>(
+                  getHeartRate(),
+                  getParentForChildren(),
+                  isClean());
+          heartRate_ = null;
+        }
+        return heartRateBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -50809,165 +51321,30 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 红外数据
+     * 检查的算法数据
      * </pre>
      *
-     * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
-     * @return Whether the infraredResult field is set.
+     * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
+     * @return Whether the algoResult field is set.
      */
-    boolean hasInfraredResult();
+    boolean hasAlgoResult();
     /**
      * <pre>
-     * 红外数据
+     * 检查的算法数据
      * </pre>
      *
-     * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
-     * @return The infraredResult.
+     * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
+     * @return The algoResult.
      */
-    apollo.open_consultation.OpenConsultationOuterClass.AlgoData getInfraredResult();
+    apollo.open_consultation.OpenConsultationOuterClass.AlgoData getAlgoResult();
     /**
      * <pre>
-     * 红外数据
+     * 检查的算法数据
      * </pre>
      *
-     * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
+     * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
      */
-    apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getInfraredResultOrBuilder();
-
-    /**
-     * <pre>
-     * 舌面数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-     * @return Whether the tongueResult field is set.
-     */
-    boolean hasTongueResult();
-    /**
-     * <pre>
-     * 舌面数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-     * @return The tongueResult.
-     */
-    apollo.open_consultation.OpenConsultationOuterClass.AlgoData getTongueResult();
-    /**
-     * <pre>
-     * 舌面数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-     */
-    apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getTongueResultOrBuilder();
-
-    /**
-     * <pre>
-     * 脉数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-     * @return Whether the pulseResult field is set.
-     */
-    boolean hasPulseResult();
-    /**
-     * <pre>
-     * 脉数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-     * @return The pulseResult.
-     */
-    apollo.open_consultation.OpenConsultationOuterClass.AlgoData getPulseResult();
-    /**
-     * <pre>
-     * 脉数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-     */
-    apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getPulseResultOrBuilder();
-
-    /**
-     * <pre>
-     * 经络数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-     * @return Whether the sensorResult field is set.
-     */
-    boolean hasSensorResult();
-    /**
-     * <pre>
-     * 经络数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-     * @return The sensorResult.
-     */
-    apollo.open_consultation.OpenConsultationOuterClass.AlgoData getSensorResult();
-    /**
-     * <pre>
-     * 经络数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-     */
-    apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getSensorResultOrBuilder();
-
-    /**
-     * <pre>
-     * 血压
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-     * @return Whether the bloodPressure field is set.
-     */
-    boolean hasBloodPressure();
-    /**
-     * <pre>
-     * 血压
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-     * @return The bloodPressure.
-     */
-    apollo.open_consultation.OpenConsultationOuterClass.BloodPressure getBloodPressure();
-    /**
-     * <pre>
-     * 血压
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-     */
-    apollo.open_consultation.OpenConsultationOuterClass.BloodPressureOrBuilder getBloodPressureOrBuilder();
-
-    /**
-     * <pre>
-     * 心率
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-     * @return Whether the heartRate field is set.
-     */
-    boolean hasHeartRate();
-    /**
-     * <pre>
-     * 心率
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-     * @return The heartRate.
-     */
-    apollo.open_consultation.OpenConsultationOuterClass.HeartRate getHeartRate();
-    /**
-     * <pre>
-     * 心率
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-     */
-    apollo.open_consultation.OpenConsultationOuterClass.HeartRateOrBuilder getHeartRateOrBuilder();
+    apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getAlgoResultOrBuilder();
   }
   /**
    * Protobuf type {@code apollo.open_consultation.Inspect}
@@ -51211,232 +51588,42 @@ java.lang.String defaultValue) {
       }
     }
 
-    public static final int INFRARED_RESULT_FIELD_NUMBER = 8;
-    private apollo.open_consultation.OpenConsultationOuterClass.AlgoData infraredResult_;
+    public static final int ALGO_RESULT_FIELD_NUMBER = 8;
+    private apollo.open_consultation.OpenConsultationOuterClass.AlgoData algoResult_;
     /**
      * <pre>
-     * 红外数据
+     * 检查的算法数据
      * </pre>
      *
-     * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
-     * @return Whether the infraredResult field is set.
+     * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
+     * @return Whether the algoResult field is set.
      */
     @java.lang.Override
-    public boolean hasInfraredResult() {
-      return infraredResult_ != null;
+    public boolean hasAlgoResult() {
+      return algoResult_ != null;
     }
     /**
      * <pre>
-     * 红外数据
+     * 检查的算法数据
      * </pre>
      *
-     * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
-     * @return The infraredResult.
+     * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
+     * @return The algoResult.
      */
     @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.AlgoData getInfraredResult() {
-      return infraredResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : infraredResult_;
+    public apollo.open_consultation.OpenConsultationOuterClass.AlgoData getAlgoResult() {
+      return algoResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : algoResult_;
     }
     /**
      * <pre>
-     * 红外数据
+     * 检查的算法数据
      * </pre>
      *
-     * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
+     * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
      */
     @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getInfraredResultOrBuilder() {
-      return infraredResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : infraredResult_;
-    }
-
-    public static final int TONGUE_RESULT_FIELD_NUMBER = 9;
-    private apollo.open_consultation.OpenConsultationOuterClass.AlgoData tongueResult_;
-    /**
-     * <pre>
-     * 舌面数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-     * @return Whether the tongueResult field is set.
-     */
-    @java.lang.Override
-    public boolean hasTongueResult() {
-      return tongueResult_ != null;
-    }
-    /**
-     * <pre>
-     * 舌面数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-     * @return The tongueResult.
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.AlgoData getTongueResult() {
-      return tongueResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : tongueResult_;
-    }
-    /**
-     * <pre>
-     * 舌面数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getTongueResultOrBuilder() {
-      return tongueResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : tongueResult_;
-    }
-
-    public static final int PULSE_RESULT_FIELD_NUMBER = 10;
-    private apollo.open_consultation.OpenConsultationOuterClass.AlgoData pulseResult_;
-    /**
-     * <pre>
-     * 脉数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-     * @return Whether the pulseResult field is set.
-     */
-    @java.lang.Override
-    public boolean hasPulseResult() {
-      return pulseResult_ != null;
-    }
-    /**
-     * <pre>
-     * 脉数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-     * @return The pulseResult.
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.AlgoData getPulseResult() {
-      return pulseResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : pulseResult_;
-    }
-    /**
-     * <pre>
-     * 脉数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getPulseResultOrBuilder() {
-      return pulseResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : pulseResult_;
-    }
-
-    public static final int SENSOR_RESULT_FIELD_NUMBER = 11;
-    private apollo.open_consultation.OpenConsultationOuterClass.AlgoData sensorResult_;
-    /**
-     * <pre>
-     * 经络数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-     * @return Whether the sensorResult field is set.
-     */
-    @java.lang.Override
-    public boolean hasSensorResult() {
-      return sensorResult_ != null;
-    }
-    /**
-     * <pre>
-     * 经络数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-     * @return The sensorResult.
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.AlgoData getSensorResult() {
-      return sensorResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : sensorResult_;
-    }
-    /**
-     * <pre>
-     * 经络数据
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getSensorResultOrBuilder() {
-      return sensorResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : sensorResult_;
-    }
-
-    public static final int BLOOD_PRESSURE_FIELD_NUMBER = 12;
-    private apollo.open_consultation.OpenConsultationOuterClass.BloodPressure bloodPressure_;
-    /**
-     * <pre>
-     * 血压
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-     * @return Whether the bloodPressure field is set.
-     */
-    @java.lang.Override
-    public boolean hasBloodPressure() {
-      return bloodPressure_ != null;
-    }
-    /**
-     * <pre>
-     * 血压
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-     * @return The bloodPressure.
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.BloodPressure getBloodPressure() {
-      return bloodPressure_ == null ? apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.getDefaultInstance() : bloodPressure_;
-    }
-    /**
-     * <pre>
-     * 血压
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.BloodPressureOrBuilder getBloodPressureOrBuilder() {
-      return bloodPressure_ == null ? apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.getDefaultInstance() : bloodPressure_;
-    }
-
-    public static final int HEART_RATE_FIELD_NUMBER = 13;
-    private apollo.open_consultation.OpenConsultationOuterClass.HeartRate heartRate_;
-    /**
-     * <pre>
-     * 心率
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-     * @return Whether the heartRate field is set.
-     */
-    @java.lang.Override
-    public boolean hasHeartRate() {
-      return heartRate_ != null;
-    }
-    /**
-     * <pre>
-     * 心率
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-     * @return The heartRate.
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.HeartRate getHeartRate() {
-      return heartRate_ == null ? apollo.open_consultation.OpenConsultationOuterClass.HeartRate.getDefaultInstance() : heartRate_;
-    }
-    /**
-     * <pre>
-     * 心率
-     * </pre>
-     *
-     * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.HeartRateOrBuilder getHeartRateOrBuilder() {
-      return heartRate_ == null ? apollo.open_consultation.OpenConsultationOuterClass.HeartRate.getDefaultInstance() : heartRate_;
+    public apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getAlgoResultOrBuilder() {
+      return algoResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : algoResult_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -51468,23 +51655,8 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkSign_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, checkSign_);
       }
-      if (infraredResult_ != null) {
-        output.writeMessage(8, getInfraredResult());
-      }
-      if (tongueResult_ != null) {
-        output.writeMessage(9, getTongueResult());
-      }
-      if (pulseResult_ != null) {
-        output.writeMessage(10, getPulseResult());
-      }
-      if (sensorResult_ != null) {
-        output.writeMessage(11, getSensorResult());
-      }
-      if (bloodPressure_ != null) {
-        output.writeMessage(12, getBloodPressure());
-      }
-      if (heartRate_ != null) {
-        output.writeMessage(13, getHeartRate());
+      if (algoResult_ != null) {
+        output.writeMessage(8, getAlgoResult());
       }
       getUnknownFields().writeTo(output);
     }
@@ -51511,29 +51683,9 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkSign_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, checkSign_);
       }
-      if (infraredResult_ != null) {
+      if (algoResult_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getInfraredResult());
-      }
-      if (tongueResult_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getTongueResult());
-      }
-      if (pulseResult_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getPulseResult());
-      }
-      if (sensorResult_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getSensorResult());
-      }
-      if (bloodPressure_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getBloodPressure());
-      }
-      if (heartRate_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getHeartRate());
+          .computeMessageSize(8, getAlgoResult());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -51560,35 +51712,10 @@ java.lang.String defaultValue) {
           .equals(other.getCheckType())) return false;
       if (!getCheckSign()
           .equals(other.getCheckSign())) return false;
-      if (hasInfraredResult() != other.hasInfraredResult()) return false;
-      if (hasInfraredResult()) {
-        if (!getInfraredResult()
-            .equals(other.getInfraredResult())) return false;
-      }
-      if (hasTongueResult() != other.hasTongueResult()) return false;
-      if (hasTongueResult()) {
-        if (!getTongueResult()
-            .equals(other.getTongueResult())) return false;
-      }
-      if (hasPulseResult() != other.hasPulseResult()) return false;
-      if (hasPulseResult()) {
-        if (!getPulseResult()
-            .equals(other.getPulseResult())) return false;
-      }
-      if (hasSensorResult() != other.hasSensorResult()) return false;
-      if (hasSensorResult()) {
-        if (!getSensorResult()
-            .equals(other.getSensorResult())) return false;
-      }
-      if (hasBloodPressure() != other.hasBloodPressure()) return false;
-      if (hasBloodPressure()) {
-        if (!getBloodPressure()
-            .equals(other.getBloodPressure())) return false;
-      }
-      if (hasHeartRate() != other.hasHeartRate()) return false;
-      if (hasHeartRate()) {
-        if (!getHeartRate()
-            .equals(other.getHeartRate())) return false;
+      if (hasAlgoResult() != other.hasAlgoResult()) return false;
+      if (hasAlgoResult()) {
+        if (!getAlgoResult()
+            .equals(other.getAlgoResult())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -51612,29 +51739,9 @@ java.lang.String defaultValue) {
       hash = (53 * hash) + getCheckType().hashCode();
       hash = (37 * hash) + CHECK_SIGN_FIELD_NUMBER;
       hash = (53 * hash) + getCheckSign().hashCode();
-      if (hasInfraredResult()) {
-        hash = (37 * hash) + INFRARED_RESULT_FIELD_NUMBER;
-        hash = (53 * hash) + getInfraredResult().hashCode();
-      }
-      if (hasTongueResult()) {
-        hash = (37 * hash) + TONGUE_RESULT_FIELD_NUMBER;
-        hash = (53 * hash) + getTongueResult().hashCode();
-      }
-      if (hasPulseResult()) {
-        hash = (37 * hash) + PULSE_RESULT_FIELD_NUMBER;
-        hash = (53 * hash) + getPulseResult().hashCode();
-      }
-      if (hasSensorResult()) {
-        hash = (37 * hash) + SENSOR_RESULT_FIELD_NUMBER;
-        hash = (53 * hash) + getSensorResult().hashCode();
-      }
-      if (hasBloodPressure()) {
-        hash = (37 * hash) + BLOOD_PRESSURE_FIELD_NUMBER;
-        hash = (53 * hash) + getBloodPressure().hashCode();
-      }
-      if (hasHeartRate()) {
-        hash = (37 * hash) + HEART_RATE_FIELD_NUMBER;
-        hash = (53 * hash) + getHeartRate().hashCode();
+      if (hasAlgoResult()) {
+        hash = (37 * hash) + ALGO_RESULT_FIELD_NUMBER;
+        hash = (53 * hash) + getAlgoResult().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -51772,35 +51879,10 @@ java.lang.String defaultValue) {
         checkTime_ = 0L;
         checkType_ = "";
         checkSign_ = "";
-        infraredResult_ = null;
-        if (infraredResultBuilder_ != null) {
-          infraredResultBuilder_.dispose();
-          infraredResultBuilder_ = null;
-        }
-        tongueResult_ = null;
-        if (tongueResultBuilder_ != null) {
-          tongueResultBuilder_.dispose();
-          tongueResultBuilder_ = null;
-        }
-        pulseResult_ = null;
-        if (pulseResultBuilder_ != null) {
-          pulseResultBuilder_.dispose();
-          pulseResultBuilder_ = null;
-        }
-        sensorResult_ = null;
-        if (sensorResultBuilder_ != null) {
-          sensorResultBuilder_.dispose();
-          sensorResultBuilder_ = null;
-        }
-        bloodPressure_ = null;
-        if (bloodPressureBuilder_ != null) {
-          bloodPressureBuilder_.dispose();
-          bloodPressureBuilder_ = null;
-        }
-        heartRate_ = null;
-        if (heartRateBuilder_ != null) {
-          heartRateBuilder_.dispose();
-          heartRateBuilder_ = null;
+        algoResult_ = null;
+        if (algoResultBuilder_ != null) {
+          algoResultBuilder_.dispose();
+          algoResultBuilder_ = null;
         }
         return this;
       }
@@ -51851,34 +51933,9 @@ java.lang.String defaultValue) {
           result.checkSign_ = checkSign_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.infraredResult_ = infraredResultBuilder_ == null
-              ? infraredResult_
-              : infraredResultBuilder_.build();
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.tongueResult_ = tongueResultBuilder_ == null
-              ? tongueResult_
-              : tongueResultBuilder_.build();
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.pulseResult_ = pulseResultBuilder_ == null
-              ? pulseResult_
-              : pulseResultBuilder_.build();
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.sensorResult_ = sensorResultBuilder_ == null
-              ? sensorResult_
-              : sensorResultBuilder_.build();
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.bloodPressure_ = bloodPressureBuilder_ == null
-              ? bloodPressure_
-              : bloodPressureBuilder_.build();
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.heartRate_ = heartRateBuilder_ == null
-              ? heartRate_
-              : heartRateBuilder_.build();
+          result.algoResult_ = algoResultBuilder_ == null
+              ? algoResult_
+              : algoResultBuilder_.build();
         }
       }
 
@@ -51949,23 +52006,8 @@ java.lang.String defaultValue) {
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (other.hasInfraredResult()) {
-          mergeInfraredResult(other.getInfraredResult());
-        }
-        if (other.hasTongueResult()) {
-          mergeTongueResult(other.getTongueResult());
-        }
-        if (other.hasPulseResult()) {
-          mergePulseResult(other.getPulseResult());
-        }
-        if (other.hasSensorResult()) {
-          mergeSensorResult(other.getSensorResult());
-        }
-        if (other.hasBloodPressure()) {
-          mergeBloodPressure(other.getBloodPressure());
-        }
-        if (other.hasHeartRate()) {
-          mergeHeartRate(other.getHeartRate());
+        if (other.hasAlgoResult()) {
+          mergeAlgoResult(other.getAlgoResult());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -52020,46 +52062,11 @@ java.lang.String defaultValue) {
               } // case 42
               case 66: {
                 input.readMessage(
-                    getInfraredResultFieldBuilder().getBuilder(),
+                    getAlgoResultFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000020;
                 break;
               } // case 66
-              case 74: {
-                input.readMessage(
-                    getTongueResultFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 74
-              case 82: {
-                input.readMessage(
-                    getPulseResultFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 82
-              case 90: {
-                input.readMessage(
-                    getSensorResultFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 90
-              case 98: {
-                input.readMessage(
-                    getBloodPressureFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 98
-              case 106: {
-                input.readMessage(
-                    getHeartRateFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -52489,50 +52496,50 @@ java.lang.String defaultValue) {
         return this;
       }
 
-      private apollo.open_consultation.OpenConsultationOuterClass.AlgoData infraredResult_;
+      private apollo.open_consultation.OpenConsultationOuterClass.AlgoData algoResult_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.AlgoData, apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder, apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder> infraredResultBuilder_;
+          apollo.open_consultation.OpenConsultationOuterClass.AlgoData, apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder, apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder> algoResultBuilder_;
       /**
        * <pre>
-       * 红外数据
+       * 检查的算法数据
        * </pre>
        *
-       * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
-       * @return Whether the infraredResult field is set.
+       * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
+       * @return Whether the algoResult field is set.
        */
-      public boolean hasInfraredResult() {
+      public boolean hasAlgoResult() {
         return ((bitField0_ & 0x00000020) != 0);
       }
       /**
        * <pre>
-       * 红外数据
+       * 检查的算法数据
        * </pre>
        *
-       * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
-       * @return The infraredResult.
+       * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
+       * @return The algoResult.
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.AlgoData getInfraredResult() {
-        if (infraredResultBuilder_ == null) {
-          return infraredResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : infraredResult_;
+      public apollo.open_consultation.OpenConsultationOuterClass.AlgoData getAlgoResult() {
+        if (algoResultBuilder_ == null) {
+          return algoResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : algoResult_;
         } else {
-          return infraredResultBuilder_.getMessage();
+          return algoResultBuilder_.getMessage();
         }
       }
       /**
        * <pre>
-       * 红外数据
+       * 检查的算法数据
        * </pre>
        *
-       * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
+       * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
        */
-      public Builder setInfraredResult(apollo.open_consultation.OpenConsultationOuterClass.AlgoData value) {
-        if (infraredResultBuilder_ == null) {
+      public Builder setAlgoResult(apollo.open_consultation.OpenConsultationOuterClass.AlgoData value) {
+        if (algoResultBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          infraredResult_ = value;
+          algoResult_ = value;
         } else {
-          infraredResultBuilder_.setMessage(value);
+          algoResultBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000020;
         onChanged();
@@ -52540,17 +52547,17 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 红外数据
+       * 检查的算法数据
        * </pre>
        *
-       * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
+       * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
        */
-      public Builder setInfraredResult(
+      public Builder setAlgoResult(
           apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder builderForValue) {
-        if (infraredResultBuilder_ == null) {
-          infraredResult_ = builderForValue.build();
+        if (algoResultBuilder_ == null) {
+          algoResult_ = builderForValue.build();
         } else {
-          infraredResultBuilder_.setMessage(builderForValue.build());
+          algoResultBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000020;
         onChanged();
@@ -52558,22 +52565,22 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 红外数据
+       * 检查的算法数据
        * </pre>
        *
-       * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
+       * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
        */
-      public Builder mergeInfraredResult(apollo.open_consultation.OpenConsultationOuterClass.AlgoData value) {
-        if (infraredResultBuilder_ == null) {
+      public Builder mergeAlgoResult(apollo.open_consultation.OpenConsultationOuterClass.AlgoData value) {
+        if (algoResultBuilder_ == null) {
           if (((bitField0_ & 0x00000020) != 0) &&
-            infraredResult_ != null &&
-            infraredResult_ != apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance()) {
-            getInfraredResultBuilder().mergeFrom(value);
+            algoResult_ != null &&
+            algoResult_ != apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance()) {
+            getAlgoResultBuilder().mergeFrom(value);
           } else {
-            infraredResult_ = value;
+            algoResult_ = value;
           }
         } else {
-          infraredResultBuilder_.mergeFrom(value);
+          algoResultBuilder_.mergeFrom(value);
         }
         bitField0_ |= 0x00000020;
         onChanged();
@@ -52581,842 +52588,67 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 红外数据
+       * 检查的算法数据
        * </pre>
        *
-       * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
+       * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
        */
-      public Builder clearInfraredResult() {
+      public Builder clearAlgoResult() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        infraredResult_ = null;
-        if (infraredResultBuilder_ != null) {
-          infraredResultBuilder_.dispose();
-          infraredResultBuilder_ = null;
+        algoResult_ = null;
+        if (algoResultBuilder_ != null) {
+          algoResultBuilder_.dispose();
+          algoResultBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 红外数据
+       * 检查的算法数据
        * </pre>
        *
-       * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
+       * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder getInfraredResultBuilder() {
+      public apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder getAlgoResultBuilder() {
         bitField0_ |= 0x00000020;
         onChanged();
-        return getInfraredResultFieldBuilder().getBuilder();
+        return getAlgoResultFieldBuilder().getBuilder();
       }
       /**
        * <pre>
-       * 红外数据
+       * 检查的算法数据
        * </pre>
        *
-       * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
+       * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getInfraredResultOrBuilder() {
-        if (infraredResultBuilder_ != null) {
-          return infraredResultBuilder_.getMessageOrBuilder();
+      public apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getAlgoResultOrBuilder() {
+        if (algoResultBuilder_ != null) {
+          return algoResultBuilder_.getMessageOrBuilder();
         } else {
-          return infraredResult_ == null ?
-              apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : infraredResult_;
+          return algoResult_ == null ?
+              apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : algoResult_;
         }
       }
       /**
        * <pre>
-       * 红外数据
+       * 检查的算法数据
        * </pre>
        *
-       * <code>.apollo.open_consultation.AlgoData infrared_result = 8;</code>
+       * <code>.apollo.open_consultation.AlgoData algo_result = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           apollo.open_consultation.OpenConsultationOuterClass.AlgoData, apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder, apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder> 
-          getInfraredResultFieldBuilder() {
-        if (infraredResultBuilder_ == null) {
-          infraredResultBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+          getAlgoResultFieldBuilder() {
+        if (algoResultBuilder_ == null) {
+          algoResultBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
               apollo.open_consultation.OpenConsultationOuterClass.AlgoData, apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder, apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder>(
-                  getInfraredResult(),
+                  getAlgoResult(),
                   getParentForChildren(),
                   isClean());
-          infraredResult_ = null;
+          algoResult_ = null;
         }
-        return infraredResultBuilder_;
-      }
-
-      private apollo.open_consultation.OpenConsultationOuterClass.AlgoData tongueResult_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.AlgoData, apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder, apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder> tongueResultBuilder_;
-      /**
-       * <pre>
-       * 舌面数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-       * @return Whether the tongueResult field is set.
-       */
-      public boolean hasTongueResult() {
-        return ((bitField0_ & 0x00000040) != 0);
-      }
-      /**
-       * <pre>
-       * 舌面数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-       * @return The tongueResult.
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.AlgoData getTongueResult() {
-        if (tongueResultBuilder_ == null) {
-          return tongueResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : tongueResult_;
-        } else {
-          return tongueResultBuilder_.getMessage();
-        }
-      }
-      /**
-       * <pre>
-       * 舌面数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-       */
-      public Builder setTongueResult(apollo.open_consultation.OpenConsultationOuterClass.AlgoData value) {
-        if (tongueResultBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          tongueResult_ = value;
-        } else {
-          tongueResultBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 舌面数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-       */
-      public Builder setTongueResult(
-          apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder builderForValue) {
-        if (tongueResultBuilder_ == null) {
-          tongueResult_ = builderForValue.build();
-        } else {
-          tongueResultBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 舌面数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-       */
-      public Builder mergeTongueResult(apollo.open_consultation.OpenConsultationOuterClass.AlgoData value) {
-        if (tongueResultBuilder_ == null) {
-          if (((bitField0_ & 0x00000040) != 0) &&
-            tongueResult_ != null &&
-            tongueResult_ != apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance()) {
-            getTongueResultBuilder().mergeFrom(value);
-          } else {
-            tongueResult_ = value;
-          }
-        } else {
-          tongueResultBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 舌面数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-       */
-      public Builder clearTongueResult() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        tongueResult_ = null;
-        if (tongueResultBuilder_ != null) {
-          tongueResultBuilder_.dispose();
-          tongueResultBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 舌面数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder getTongueResultBuilder() {
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return getTongueResultFieldBuilder().getBuilder();
-      }
-      /**
-       * <pre>
-       * 舌面数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getTongueResultOrBuilder() {
-        if (tongueResultBuilder_ != null) {
-          return tongueResultBuilder_.getMessageOrBuilder();
-        } else {
-          return tongueResult_ == null ?
-              apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : tongueResult_;
-        }
-      }
-      /**
-       * <pre>
-       * 舌面数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData tongue_result = 9;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.AlgoData, apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder, apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder> 
-          getTongueResultFieldBuilder() {
-        if (tongueResultBuilder_ == null) {
-          tongueResultBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.open_consultation.OpenConsultationOuterClass.AlgoData, apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder, apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder>(
-                  getTongueResult(),
-                  getParentForChildren(),
-                  isClean());
-          tongueResult_ = null;
-        }
-        return tongueResultBuilder_;
-      }
-
-      private apollo.open_consultation.OpenConsultationOuterClass.AlgoData pulseResult_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.AlgoData, apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder, apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder> pulseResultBuilder_;
-      /**
-       * <pre>
-       * 脉数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-       * @return Whether the pulseResult field is set.
-       */
-      public boolean hasPulseResult() {
-        return ((bitField0_ & 0x00000080) != 0);
-      }
-      /**
-       * <pre>
-       * 脉数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-       * @return The pulseResult.
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.AlgoData getPulseResult() {
-        if (pulseResultBuilder_ == null) {
-          return pulseResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : pulseResult_;
-        } else {
-          return pulseResultBuilder_.getMessage();
-        }
-      }
-      /**
-       * <pre>
-       * 脉数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-       */
-      public Builder setPulseResult(apollo.open_consultation.OpenConsultationOuterClass.AlgoData value) {
-        if (pulseResultBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          pulseResult_ = value;
-        } else {
-          pulseResultBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 脉数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-       */
-      public Builder setPulseResult(
-          apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder builderForValue) {
-        if (pulseResultBuilder_ == null) {
-          pulseResult_ = builderForValue.build();
-        } else {
-          pulseResultBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 脉数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-       */
-      public Builder mergePulseResult(apollo.open_consultation.OpenConsultationOuterClass.AlgoData value) {
-        if (pulseResultBuilder_ == null) {
-          if (((bitField0_ & 0x00000080) != 0) &&
-            pulseResult_ != null &&
-            pulseResult_ != apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance()) {
-            getPulseResultBuilder().mergeFrom(value);
-          } else {
-            pulseResult_ = value;
-          }
-        } else {
-          pulseResultBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 脉数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-       */
-      public Builder clearPulseResult() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        pulseResult_ = null;
-        if (pulseResultBuilder_ != null) {
-          pulseResultBuilder_.dispose();
-          pulseResultBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 脉数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder getPulseResultBuilder() {
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return getPulseResultFieldBuilder().getBuilder();
-      }
-      /**
-       * <pre>
-       * 脉数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getPulseResultOrBuilder() {
-        if (pulseResultBuilder_ != null) {
-          return pulseResultBuilder_.getMessageOrBuilder();
-        } else {
-          return pulseResult_ == null ?
-              apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : pulseResult_;
-        }
-      }
-      /**
-       * <pre>
-       * 脉数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData pulse_result = 10;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.AlgoData, apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder, apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder> 
-          getPulseResultFieldBuilder() {
-        if (pulseResultBuilder_ == null) {
-          pulseResultBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.open_consultation.OpenConsultationOuterClass.AlgoData, apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder, apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder>(
-                  getPulseResult(),
-                  getParentForChildren(),
-                  isClean());
-          pulseResult_ = null;
-        }
-        return pulseResultBuilder_;
-      }
-
-      private apollo.open_consultation.OpenConsultationOuterClass.AlgoData sensorResult_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.AlgoData, apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder, apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder> sensorResultBuilder_;
-      /**
-       * <pre>
-       * 经络数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-       * @return Whether the sensorResult field is set.
-       */
-      public boolean hasSensorResult() {
-        return ((bitField0_ & 0x00000100) != 0);
-      }
-      /**
-       * <pre>
-       * 经络数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-       * @return The sensorResult.
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.AlgoData getSensorResult() {
-        if (sensorResultBuilder_ == null) {
-          return sensorResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : sensorResult_;
-        } else {
-          return sensorResultBuilder_.getMessage();
-        }
-      }
-      /**
-       * <pre>
-       * 经络数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-       */
-      public Builder setSensorResult(apollo.open_consultation.OpenConsultationOuterClass.AlgoData value) {
-        if (sensorResultBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          sensorResult_ = value;
-        } else {
-          sensorResultBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 经络数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-       */
-      public Builder setSensorResult(
-          apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder builderForValue) {
-        if (sensorResultBuilder_ == null) {
-          sensorResult_ = builderForValue.build();
-        } else {
-          sensorResultBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 经络数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-       */
-      public Builder mergeSensorResult(apollo.open_consultation.OpenConsultationOuterClass.AlgoData value) {
-        if (sensorResultBuilder_ == null) {
-          if (((bitField0_ & 0x00000100) != 0) &&
-            sensorResult_ != null &&
-            sensorResult_ != apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance()) {
-            getSensorResultBuilder().mergeFrom(value);
-          } else {
-            sensorResult_ = value;
-          }
-        } else {
-          sensorResultBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 经络数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-       */
-      public Builder clearSensorResult() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        sensorResult_ = null;
-        if (sensorResultBuilder_ != null) {
-          sensorResultBuilder_.dispose();
-          sensorResultBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 经络数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder getSensorResultBuilder() {
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return getSensorResultFieldBuilder().getBuilder();
-      }
-      /**
-       * <pre>
-       * 经络数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder getSensorResultOrBuilder() {
-        if (sensorResultBuilder_ != null) {
-          return sensorResultBuilder_.getMessageOrBuilder();
-        } else {
-          return sensorResult_ == null ?
-              apollo.open_consultation.OpenConsultationOuterClass.AlgoData.getDefaultInstance() : sensorResult_;
-        }
-      }
-      /**
-       * <pre>
-       * 经络数据
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.AlgoData sensor_result = 11;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.AlgoData, apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder, apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder> 
-          getSensorResultFieldBuilder() {
-        if (sensorResultBuilder_ == null) {
-          sensorResultBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.open_consultation.OpenConsultationOuterClass.AlgoData, apollo.open_consultation.OpenConsultationOuterClass.AlgoData.Builder, apollo.open_consultation.OpenConsultationOuterClass.AlgoDataOrBuilder>(
-                  getSensorResult(),
-                  getParentForChildren(),
-                  isClean());
-          sensorResult_ = null;
-        }
-        return sensorResultBuilder_;
-      }
-
-      private apollo.open_consultation.OpenConsultationOuterClass.BloodPressure bloodPressure_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.BloodPressure, apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.Builder, apollo.open_consultation.OpenConsultationOuterClass.BloodPressureOrBuilder> bloodPressureBuilder_;
-      /**
-       * <pre>
-       * 血压
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-       * @return Whether the bloodPressure field is set.
-       */
-      public boolean hasBloodPressure() {
-        return ((bitField0_ & 0x00000200) != 0);
-      }
-      /**
-       * <pre>
-       * 血压
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-       * @return The bloodPressure.
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.BloodPressure getBloodPressure() {
-        if (bloodPressureBuilder_ == null) {
-          return bloodPressure_ == null ? apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.getDefaultInstance() : bloodPressure_;
-        } else {
-          return bloodPressureBuilder_.getMessage();
-        }
-      }
-      /**
-       * <pre>
-       * 血压
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-       */
-      public Builder setBloodPressure(apollo.open_consultation.OpenConsultationOuterClass.BloodPressure value) {
-        if (bloodPressureBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          bloodPressure_ = value;
-        } else {
-          bloodPressureBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 血压
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-       */
-      public Builder setBloodPressure(
-          apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.Builder builderForValue) {
-        if (bloodPressureBuilder_ == null) {
-          bloodPressure_ = builderForValue.build();
-        } else {
-          bloodPressureBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 血压
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-       */
-      public Builder mergeBloodPressure(apollo.open_consultation.OpenConsultationOuterClass.BloodPressure value) {
-        if (bloodPressureBuilder_ == null) {
-          if (((bitField0_ & 0x00000200) != 0) &&
-            bloodPressure_ != null &&
-            bloodPressure_ != apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.getDefaultInstance()) {
-            getBloodPressureBuilder().mergeFrom(value);
-          } else {
-            bloodPressure_ = value;
-          }
-        } else {
-          bloodPressureBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 血压
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-       */
-      public Builder clearBloodPressure() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        bloodPressure_ = null;
-        if (bloodPressureBuilder_ != null) {
-          bloodPressureBuilder_.dispose();
-          bloodPressureBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 血压
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.Builder getBloodPressureBuilder() {
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return getBloodPressureFieldBuilder().getBuilder();
-      }
-      /**
-       * <pre>
-       * 血压
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.BloodPressureOrBuilder getBloodPressureOrBuilder() {
-        if (bloodPressureBuilder_ != null) {
-          return bloodPressureBuilder_.getMessageOrBuilder();
-        } else {
-          return bloodPressure_ == null ?
-              apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.getDefaultInstance() : bloodPressure_;
-        }
-      }
-      /**
-       * <pre>
-       * 血压
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.BloodPressure blood_pressure = 12;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.BloodPressure, apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.Builder, apollo.open_consultation.OpenConsultationOuterClass.BloodPressureOrBuilder> 
-          getBloodPressureFieldBuilder() {
-        if (bloodPressureBuilder_ == null) {
-          bloodPressureBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.open_consultation.OpenConsultationOuterClass.BloodPressure, apollo.open_consultation.OpenConsultationOuterClass.BloodPressure.Builder, apollo.open_consultation.OpenConsultationOuterClass.BloodPressureOrBuilder>(
-                  getBloodPressure(),
-                  getParentForChildren(),
-                  isClean());
-          bloodPressure_ = null;
-        }
-        return bloodPressureBuilder_;
-      }
-
-      private apollo.open_consultation.OpenConsultationOuterClass.HeartRate heartRate_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.HeartRate, apollo.open_consultation.OpenConsultationOuterClass.HeartRate.Builder, apollo.open_consultation.OpenConsultationOuterClass.HeartRateOrBuilder> heartRateBuilder_;
-      /**
-       * <pre>
-       * 心率
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-       * @return Whether the heartRate field is set.
-       */
-      public boolean hasHeartRate() {
-        return ((bitField0_ & 0x00000400) != 0);
-      }
-      /**
-       * <pre>
-       * 心率
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-       * @return The heartRate.
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.HeartRate getHeartRate() {
-        if (heartRateBuilder_ == null) {
-          return heartRate_ == null ? apollo.open_consultation.OpenConsultationOuterClass.HeartRate.getDefaultInstance() : heartRate_;
-        } else {
-          return heartRateBuilder_.getMessage();
-        }
-      }
-      /**
-       * <pre>
-       * 心率
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-       */
-      public Builder setHeartRate(apollo.open_consultation.OpenConsultationOuterClass.HeartRate value) {
-        if (heartRateBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          heartRate_ = value;
-        } else {
-          heartRateBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 心率
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-       */
-      public Builder setHeartRate(
-          apollo.open_consultation.OpenConsultationOuterClass.HeartRate.Builder builderForValue) {
-        if (heartRateBuilder_ == null) {
-          heartRate_ = builderForValue.build();
-        } else {
-          heartRateBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 心率
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-       */
-      public Builder mergeHeartRate(apollo.open_consultation.OpenConsultationOuterClass.HeartRate value) {
-        if (heartRateBuilder_ == null) {
-          if (((bitField0_ & 0x00000400) != 0) &&
-            heartRate_ != null &&
-            heartRate_ != apollo.open_consultation.OpenConsultationOuterClass.HeartRate.getDefaultInstance()) {
-            getHeartRateBuilder().mergeFrom(value);
-          } else {
-            heartRate_ = value;
-          }
-        } else {
-          heartRateBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 心率
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-       */
-      public Builder clearHeartRate() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        heartRate_ = null;
-        if (heartRateBuilder_ != null) {
-          heartRateBuilder_.dispose();
-          heartRateBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 心率
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.HeartRate.Builder getHeartRateBuilder() {
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return getHeartRateFieldBuilder().getBuilder();
-      }
-      /**
-       * <pre>
-       * 心率
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.HeartRateOrBuilder getHeartRateOrBuilder() {
-        if (heartRateBuilder_ != null) {
-          return heartRateBuilder_.getMessageOrBuilder();
-        } else {
-          return heartRate_ == null ?
-              apollo.open_consultation.OpenConsultationOuterClass.HeartRate.getDefaultInstance() : heartRate_;
-        }
-      }
-      /**
-       * <pre>
-       * 心率
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.HeartRate heart_rate = 13;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.HeartRate, apollo.open_consultation.OpenConsultationOuterClass.HeartRate.Builder, apollo.open_consultation.OpenConsultationOuterClass.HeartRateOrBuilder> 
-          getHeartRateFieldBuilder() {
-        if (heartRateBuilder_ == null) {
-          heartRateBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.open_consultation.OpenConsultationOuterClass.HeartRate, apollo.open_consultation.OpenConsultationOuterClass.HeartRate.Builder, apollo.open_consultation.OpenConsultationOuterClass.HeartRateOrBuilder>(
-                  getHeartRate(),
-                  getParentForChildren(),
-                  isClean());
-          heartRate_ = null;
-        }
-        return heartRateBuilder_;
+        return algoResultBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -56064,46 +55296,42 @@ java.lang.String defaultValue) {
       "ation.Food\"G\n\005Avoid\022\020\n\010category\030\001 \001(\t\022,\n" +
       "\004food\030\002 \003(\0132\036.apollo.open_consultation.F" +
       "ood\"&\n\004Food\022\014\n\004name\030\001 \001(\t\022\020\n\010image_id\030\002 " +
-      "\001(\t\"\271\001\n\007Context\0227\n\004base\030\001 \001(\0132).apollo.o" +
+      "\001(\t\"\263\002\n\007Context\0227\n\004base\030\001 \001(\0132).apollo.o" +
       "pen_consultation.BaseInformation\022A\n\017medi" +
       "cal_history\030\002 \003(\0132(.apollo.open_consulta" +
       "tion.MedicalHistory\0222\n\007inspect\030\003 \003(\0132!.a" +
-      "pollo.open_consultation.Inspect\"g\n\017BaseI" +
-      "nformation\022\022\n\npatient_id\030\001 \001(\t\022\016\n\006height" +
-      "\030\002 \001(\001\022\016\n\006weight\030\003 \001(\001\022\020\n\010birthday\030\004 \001(\t" +
-      "\022\016\n\006gender\030\005 \001(\005\"\336\002\n\016MedicalHistory\022\031\n\021m" +
-      "edical_record_id\030\001 \001(\003\022\025\n\routpatient_no\030" +
-      "\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003\022\021\n\tmain_suit\030\004" +
-      " \001(\t\022\037\n\027current_medical_history\030\005 \001(\t\022\024\n" +
-      "\014past_history\030\006 \001(\t\022\034\n\024chinese_disease_n" +
-      "ame\030\007 \001(\t\022\030\n\020chinese_syndrome\030\010 \001(\t\022\034\n\024w" +
-      "estern_disease_name\030\t \001(\t\022\034\n\024physical_ex" +
-      "amination\030\n \001(\t\022\034\n\024auxiliary_inspection\030" +
-      "\013 \001(\t\022\027\n\017four_diagnostic\030\014 \001(\t\022\021\n\ttreatm" +
-      "ent\030\r \001(\t\"\325\003\n\007Inspect\022\025\n\routpatient_no\030\001" +
-      " \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\ncheck_time\030\003 \001" +
-      "(\003\022\022\n\ncheck_type\030\004 \001(\t\022\022\n\ncheck_sign\030\005 \001" +
-      "(\t\022;\n\017infrared_result\030\010 \001(\0132\".apollo.ope" +
-      "n_consultation.AlgoData\0229\n\rtongue_result" +
-      "\030\t \001(\0132\".apollo.open_consultation.AlgoDa" +
-      "ta\0228\n\014pulse_result\030\n \001(\0132\".apollo.open_c" +
-      "onsultation.AlgoData\0229\n\rsensor_result\030\013 " +
-      "\001(\0132\".apollo.open_consultation.AlgoData\022" +
-      "?\n\016blood_pressure\030\014 \001(\0132\'.apollo.open_co" +
-      "nsultation.BloodPressure\0227\n\nheart_rate\030\r" +
-      " \001(\0132#.apollo.open_consultation.HeartRat" +
-      "e\"\032\n\010AlgoData\022\016\n\006result\030\001 \001(\t\"F\n\rBloodPr" +
-      "essure\022\031\n\021systolic_pressure\030\001 \001(\003\022\032\n\022dia" +
-      "stolic_pressure\030\002 \001(\003\"\037\n\tHeartRate\022\022\n\nhe" +
-      "art_rate\030\001 \001(\003\" \n\020ConversationMode\022\014\n\004ki" +
-      "nd\030\001 \001(\t2\250\001\n\027OpenConsultationService\022\214\001\n" +
-      "\020ConversationCall\022&.apollo.open_consulta" +
-      "tion.Conversation\032&.apollo.open_consulta" +
-      "tion.Conversation\"(\202\323\344\223\002\"\"\035/v1/open_cons" +
-      "ultation/process:\001*Br\n\030apollo.open_consu" +
-      "ltationB\032OpenConsultationOuterClassZ:git" +
-      "lab.yzygs.com/physician/idl/go/apollo/op" +
-      "en_consultationb\006proto3"
+      "pollo.open_consultation.Inspect\022?\n\016blood" +
+      "_pressure\030\004 \001(\0132\'.apollo.open_consultati" +
+      "on.BloodPressure\0227\n\nheart_rate\030\005 \001(\0132#.a" +
+      "pollo.open_consultation.HeartRate\"g\n\017Bas" +
+      "eInformation\022\022\n\npatient_id\030\001 \001(\t\022\016\n\006heig" +
+      "ht\030\002 \001(\001\022\016\n\006weight\030\003 \001(\001\022\020\n\010birthday\030\004 \001" +
+      "(\t\022\016\n\006gender\030\005 \001(\005\"\336\002\n\016MedicalHistory\022\031\n" +
+      "\021medical_record_id\030\001 \001(\003\022\025\n\routpatient_n" +
+      "o\030\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003\022\021\n\tmain_suit" +
+      "\030\004 \001(\t\022\037\n\027current_medical_history\030\005 \001(\t\022" +
+      "\024\n\014past_history\030\006 \001(\t\022\034\n\024chinese_disease" +
+      "_name\030\007 \001(\t\022\030\n\020chinese_syndrome\030\010 \001(\t\022\034\n" +
+      "\024western_disease_name\030\t \001(\t\022\034\n\024physical_" +
+      "examination\030\n \001(\t\022\034\n\024auxiliary_inspectio" +
+      "n\030\013 \001(\t\022\027\n\017four_diagnostic\030\014 \001(\t\022\021\n\ttrea" +
+      "tment\030\r \001(\t\"\247\001\n\007Inspect\022\025\n\routpatient_no" +
+      "\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\ncheck_time\030\003" +
+      " \001(\003\022\022\n\ncheck_type\030\004 \001(\t\022\022\n\ncheck_sign\030\005" +
+      " \001(\t\0227\n\013algo_result\030\010 \001(\0132\".apollo.open_" +
+      "consultation.AlgoData\"\032\n\010AlgoData\022\016\n\006res" +
+      "ult\030\001 \001(\t\"F\n\rBloodPressure\022\031\n\021systolic_p" +
+      "ressure\030\001 \001(\003\022\032\n\022diastolic_pressure\030\002 \001(" +
+      "\003\"\037\n\tHeartRate\022\022\n\nheart_rate\030\001 \001(\003\" \n\020Co" +
+      "nversationMode\022\014\n\004kind\030\001 \001(\t2\250\001\n\027OpenCon" +
+      "sultationService\022\214\001\n\020ConversationCall\022&." +
+      "apollo.open_consultation.Conversation\032&." +
+      "apollo.open_consultation.Conversation\"(\202" +
+      "\323\344\223\002\"\"\035/v1/open_consultation/process:\001*B" +
+      "r\n\030apollo.open_consultationB\032OpenConsult" +
+      "ationOuterClassZ:gitlab.yzygs.com/physic" +
+      "ian/idl/go/apollo/open_consultationb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -56266,7 +55494,7 @@ java.lang.String defaultValue) {
     internal_static_apollo_open_consultation_Context_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Context_descriptor,
-        new java.lang.String[] { "Base", "MedicalHistory", "Inspect", });
+        new java.lang.String[] { "Base", "MedicalHistory", "Inspect", "BloodPressure", "HeartRate", });
     internal_static_apollo_open_consultation_BaseInformation_descriptor =
       getDescriptor().getMessageTypes().get(25);
     internal_static_apollo_open_consultation_BaseInformation_fieldAccessorTable = new
@@ -56284,7 +55512,7 @@ java.lang.String defaultValue) {
     internal_static_apollo_open_consultation_Inspect_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Inspect_descriptor,
-        new java.lang.String[] { "OutpatientNo", "CheckId", "CheckTime", "CheckType", "CheckSign", "InfraredResult", "TongueResult", "PulseResult", "SensorResult", "BloodPressure", "HeartRate", });
+        new java.lang.String[] { "OutpatientNo", "CheckId", "CheckTime", "CheckType", "CheckSign", "AlgoResult", });
     internal_static_apollo_open_consultation_AlgoData_descriptor =
       getDescriptor().getMessageTypes().get(28);
     internal_static_apollo_open_consultation_AlgoData_fieldAccessorTable = new

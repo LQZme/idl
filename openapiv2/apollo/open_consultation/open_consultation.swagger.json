@@ -382,6 +382,14 @@
             "$ref": "#/definitions/open_consultationInspect"
           },
           "title": "历史检查信息"
+        },
+        "blood_pressure": {
+          "$ref": "#/definitions/open_consultationBloodPressure",
+          "title": "血压"
+        },
+        "heart_rate": {
+          "$ref": "#/definitions/open_consultationHeartRate",
+          "title": "心率"
         }
       },
       "title": "上下文"
@@ -586,29 +594,9 @@
           "type": "string",
           "title": "检查标志 全身、头面、舌面、脉、经络"
         },
-        "infrared_result": {
+        "algo_result": {
           "$ref": "#/definitions/open_consultationAlgoData",
-          "title": "红外数据"
-        },
-        "tongue_result": {
-          "$ref": "#/definitions/open_consultationAlgoData",
-          "title": "舌面数据"
-        },
-        "pulse_result": {
-          "$ref": "#/definitions/open_consultationAlgoData",
-          "title": "脉数据"
-        },
-        "sensor_result": {
-          "$ref": "#/definitions/open_consultationAlgoData",
-          "title": "经络数据"
-        },
-        "blood_pressure": {
-          "$ref": "#/definitions/open_consultationBloodPressure",
-          "title": "血压"
-        },
-        "heart_rate": {
-          "$ref": "#/definitions/open_consultationHeartRate",
-          "title": "心率"
+          "title": "检查的算法数据"
         }
       }
     },

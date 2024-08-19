@@ -3856,6 +3856,64 @@ func (m *Context) validate(all bool) error {
 
 	}
 
+	if all {
+		switch v := interface{}(m.GetBloodPressure()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, ContextValidationError{
+					field:  "BloodPressure",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, ContextValidationError{
+					field:  "BloodPressure",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetBloodPressure()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return ContextValidationError{
+				field:  "BloodPressure",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if all {
+		switch v := interface{}(m.GetHeartRate()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, ContextValidationError{
+					field:  "HeartRate",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, ContextValidationError{
+					field:  "HeartRate",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetHeartRate()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return ContextValidationError{
+				field:  "HeartRate",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
 	if len(errors) > 0 {
 		return ContextMultiError(errors)
 	}
@@ -4201,11 +4259,11 @@ func (m *Inspect) validate(all bool) error {
 	// no validation rules for CheckSign
 
 	if all {
-		switch v := interface{}(m.GetInfraredResult()).(type) {
+		switch v := interface{}(m.GetAlgoResult()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
 				errors = append(errors, InspectValidationError{
-					field:  "InfraredResult",
+					field:  "AlgoResult",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
@@ -4213,161 +4271,16 @@ func (m *Inspect) validate(all bool) error {
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
 				errors = append(errors, InspectValidationError{
-					field:  "InfraredResult",
+					field:  "AlgoResult",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
 			}
 		}
-	} else if v, ok := interface{}(m.GetInfraredResult()).(interface{ Validate() error }); ok {
+	} else if v, ok := interface{}(m.GetAlgoResult()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
 			return InspectValidationError{
-				field:  "InfraredResult",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
-
-	if all {
-		switch v := interface{}(m.GetTongueResult()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, InspectValidationError{
-					field:  "TongueResult",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, InspectValidationError{
-					field:  "TongueResult",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetTongueResult()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return InspectValidationError{
-				field:  "TongueResult",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
-
-	if all {
-		switch v := interface{}(m.GetPulseResult()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, InspectValidationError{
-					field:  "PulseResult",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, InspectValidationError{
-					field:  "PulseResult",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetPulseResult()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return InspectValidationError{
-				field:  "PulseResult",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
-
-	if all {
-		switch v := interface{}(m.GetSensorResult()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, InspectValidationError{
-					field:  "SensorResult",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, InspectValidationError{
-					field:  "SensorResult",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetSensorResult()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return InspectValidationError{
-				field:  "SensorResult",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
-
-	if all {
-		switch v := interface{}(m.GetBloodPressure()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, InspectValidationError{
-					field:  "BloodPressure",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, InspectValidationError{
-					field:  "BloodPressure",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetBloodPressure()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return InspectValidationError{
-				field:  "BloodPressure",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
-
-	if all {
-		switch v := interface{}(m.GetHeartRate()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, InspectValidationError{
-					field:  "HeartRate",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, InspectValidationError{
-					field:  "HeartRate",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetHeartRate()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return InspectValidationError{
-				field:  "HeartRate",
+				field:  "AlgoResult",
 				reason: "embedded message failed validation",
 				cause:  err,
 			}
