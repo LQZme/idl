@@ -527,6 +527,10 @@ func (m *DtoParamRequest) validate(all bool) error {
 
 	// no validation rules for Size
 
+	if m.InspectProjectCode != nil {
+		// no validation rules for InspectProjectCode
+	}
+
 	if m.ClinicCode != nil {
 		// no validation rules for ClinicCode
 	}
