@@ -49455,7 +49455,8 @@
 		"open_consultationBaseInformation": {
 			"properties": {
 				"birthday": {
-					"title": "用户生日",
+					"format": "int64",
+					"title": "用户生日（时间戳）",
 					"type": "string"
 				},
 				"gender": {

@@ -47589,23 +47589,13 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 用户生日
+     * 用户生日（时间戳）
      * </pre>
      *
-     * <code>string birthday = 4;</code>
+     * <code>int64 birthday = 4;</code>
      * @return The birthday.
      */
-    java.lang.String getBirthday();
-    /**
-     * <pre>
-     * 用户生日
-     * </pre>
-     *
-     * <code>string birthday = 4;</code>
-     * @return The bytes for birthday.
-     */
-    com.google.protobuf.ByteString
-        getBirthdayBytes();
+    long getBirthday();
 
     /**
      * <pre>
@@ -47635,7 +47625,6 @@ java.lang.String defaultValue) {
     }
     private BaseInformation() {
       patientId_ = "";
-      birthday_ = "";
     }
 
     @java.lang.Override
@@ -47736,50 +47725,18 @@ java.lang.String defaultValue) {
     }
 
     public static final int BIRTHDAY_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object birthday_ = "";
+    private long birthday_ = 0L;
     /**
      * <pre>
-     * 用户生日
+     * 用户生日（时间戳）
      * </pre>
      *
-     * <code>string birthday = 4;</code>
+     * <code>int64 birthday = 4;</code>
      * @return The birthday.
      */
     @java.lang.Override
-    public java.lang.String getBirthday() {
-      java.lang.Object ref = birthday_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        birthday_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 用户生日
-     * </pre>
-     *
-     * <code>string birthday = 4;</code>
-     * @return The bytes for birthday.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getBirthdayBytes() {
-      java.lang.Object ref = birthday_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        birthday_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getBirthday() {
+      return birthday_;
     }
 
     public static final int GENDER_FIELD_NUMBER = 5;
@@ -47820,8 +47777,8 @@ java.lang.String defaultValue) {
       if (java.lang.Double.doubleToRawLongBits(weight_) != 0) {
         output.writeDouble(3, weight_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, birthday_);
+      if (birthday_ != 0L) {
+        output.writeInt64(4, birthday_);
       }
       if (gender_ != 0) {
         output.writeInt32(5, gender_);
@@ -47846,8 +47803,9 @@ java.lang.String defaultValue) {
         size += com.google.protobuf.CodedOutputStream
           .computeDoubleSize(3, weight_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, birthday_);
+      if (birthday_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, birthday_);
       }
       if (gender_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -47876,8 +47834,8 @@ java.lang.String defaultValue) {
       if (java.lang.Double.doubleToLongBits(getWeight())
           != java.lang.Double.doubleToLongBits(
               other.getWeight())) return false;
-      if (!getBirthday()
-          .equals(other.getBirthday())) return false;
+      if (getBirthday()
+          != other.getBirthday()) return false;
       if (getGender()
           != other.getGender()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -47900,7 +47858,8 @@ java.lang.String defaultValue) {
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           java.lang.Double.doubleToLongBits(getWeight()));
       hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
-      hash = (53 * hash) + getBirthday().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getBirthday());
       hash = (37 * hash) + GENDER_FIELD_NUMBER;
       hash = (53 * hash) + getGender();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -48041,7 +48000,7 @@ java.lang.String defaultValue) {
         patientId_ = "";
         height_ = 0D;
         weight_ = 0D;
-        birthday_ = "";
+        birthday_ = 0L;
         gender_ = 0;
         return this;
       }
@@ -48148,10 +48107,8 @@ java.lang.String defaultValue) {
         if (other.getWeight() != 0D) {
           setWeight(other.getWeight());
         }
-        if (!other.getBirthday().isEmpty()) {
-          birthday_ = other.birthday_;
-          bitField0_ |= 0x00000008;
-          onChanged();
+        if (other.getBirthday() != 0L) {
+          setBirthday(other.getBirthday());
         }
         if (other.getGender() != 0) {
           setGender(other.getGender());
@@ -48197,11 +48154,11 @@ java.lang.String defaultValue) {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 25
-              case 34: {
-                birthday_ = input.readStringRequireUtf8();
+              case 32: {
+                birthday_ = input.readInt64();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 34
+              } // case 32
               case 40: {
                 gender_ = input.readInt32();
                 bitField0_ |= 0x00000010;
@@ -48404,60 +48361,30 @@ java.lang.String defaultValue) {
         return this;
       }
 
-      private java.lang.Object birthday_ = "";
+      private long birthday_ ;
       /**
        * <pre>
-       * 用户生日
+       * 用户生日（时间戳）
        * </pre>
        *
-       * <code>string birthday = 4;</code>
+       * <code>int64 birthday = 4;</code>
        * @return The birthday.
        */
-      public java.lang.String getBirthday() {
-        java.lang.Object ref = birthday_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          birthday_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getBirthday() {
+        return birthday_;
       }
       /**
        * <pre>
-       * 用户生日
+       * 用户生日（时间戳）
        * </pre>
        *
-       * <code>string birthday = 4;</code>
-       * @return The bytes for birthday.
-       */
-      public com.google.protobuf.ByteString
-          getBirthdayBytes() {
-        java.lang.Object ref = birthday_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          birthday_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 用户生日
-       * </pre>
-       *
-       * <code>string birthday = 4;</code>
+       * <code>int64 birthday = 4;</code>
        * @param value The birthday to set.
        * @return This builder for chaining.
        */
-      public Builder setBirthday(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setBirthday(long value) {
+
         birthday_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
@@ -48465,33 +48392,15 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 用户生日
+       * 用户生日（时间戳）
        * </pre>
        *
-       * <code>string birthday = 4;</code>
+       * <code>int64 birthday = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearBirthday() {
-        birthday_ = getDefaultInstance().getBirthday();
         bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户生日
-       * </pre>
-       *
-       * <code>string birthday = 4;</code>
-       * @param value The bytes for birthday to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBirthdayBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        birthday_ = value;
-        bitField0_ |= 0x00000008;
+        birthday_ = 0L;
         onChanged();
         return this;
       }
@@ -58372,7 +58281,7 @@ java.lang.String defaultValue) {
       "pollo.open_consultation.HeartRate\"g\n\017Bas" +
       "eInformation\022\022\n\npatient_id\030\001 \001(\t\022\016\n\006heig" +
       "ht\030\002 \001(\001\022\016\n\006weight\030\003 \001(\001\022\020\n\010birthday\030\004 \001" +
-      "(\t\022\016\n\006gender\030\005 \001(\005\"\336\002\n\016MedicalHistory\022\031\n" +
+      "(\003\022\016\n\006gender\030\005 \001(\005\"\336\002\n\016MedicalHistory\022\031\n" +
       "\021medical_record_id\030\001 \001(\003\022\025\n\routpatient_n" +
       "o\030\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003\022\021\n\tmain_suit" +
       "\030\004 \001(\t\022\037\n\027current_medical_history\030\005 \001(\t\022" +
