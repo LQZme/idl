@@ -29,6 +29,11 @@ message Conversation {
   ConversationMode conversation_mode = 6; // 对话模式信息（暂时未用到）
   string conversation_origin = 7; // 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
   string error = 8; // 错误信息，如果有的话（后端自己赋值）
+  string mechanism_code = 9; // 机构code
+  string mechanism_name = 10; // 机构名称
+  string dept_id = 11; // 科室id
+  string dept_name = 12; // 科室名称
+  string operator = 13; // 操作人
 }
 
 // 问答消息体
