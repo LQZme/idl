@@ -246,7 +246,7 @@ message BaseInformation {
   string patient_id = 1; // 患者id（唯一标志）
   double height = 2; // 用户身高（cm）
   double weight = 3; // 用户体重（cm）
-  string birthday = 4; // 用户生日
+  int64 birthday = 4; // 用户生日（时间戳）
   int32 gender = 5; // 性别：1男 2女
 }
 
