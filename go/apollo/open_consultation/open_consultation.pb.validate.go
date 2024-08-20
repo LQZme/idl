@@ -157,6 +157,16 @@ func (m *Conversation) validate(all bool) error {
 
 	// no validation rules for Error
 
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
+
+	// no validation rules for DeptId
+
+	// no validation rules for DeptName
+
+	// no validation rules for Operator
+
 	if len(errors) > 0 {
 		return ConversationMultiError(errors)
 	}

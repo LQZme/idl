@@ -49603,8 +49603,24 @@
 					"title": "对话的起源或来源 web、mobile、api或者空（后端自己赋值）",
 					"type": "string"
 				},
+				"dept_id": {
+					"title": "科室id",
+					"type": "string"
+				},
+				"dept_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
 				"error": {
 					"title": "错误信息，如果有的话（后端自己赋值）",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
 					"type": "string"
 				},
 				"messages": {
@@ -49617,6 +49633,10 @@
 				},
 				"model": {
 					"title": "使用的模型名称或标识 默认 auto（暂时未用到）",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
 					"type": "string"
 				},
 				"suggestions": {

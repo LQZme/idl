@@ -435,6 +435,26 @@
         "error": {
           "type": "string",
           "title": "错误信息，如果有的话（后端自己赋值）"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "dept_id": {
+          "type": "string",
+          "title": "科室id"
+        },
+        "dept_name": {
+          "type": "string",
+          "title": "科室名称"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
         }
       },
       "title": "问答消息体"
