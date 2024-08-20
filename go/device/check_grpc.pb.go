@@ -26,6 +26,8 @@ type CheckServiceClient interface {
 	UploadInfrared(ctx context.Context, in *InfraredDataRequest, opts ...grpc.CallOption) (*InfraredVoResponse, error)
 	// 素问前台红外舌面检查列表
 	QueryClinicCheckList(ctx context.Context, in *ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
+	// 根据参数查询检查列表
+	QueryListByParam(ctx context.Context, in *DtoParamRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
 	// 设备端红外舌面检查列表
 	QueryDeviceCheckList(ctx context.Context, in *DeviceCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
 	// 判断检查是否符合退款条件
@@ -80,6 +82,15 @@ func (c *checkServiceClient) UploadInfrared(ctx context.Context, in *InfraredDat
 func (c *checkServiceClient) QueryClinicCheckList(ctx context.Context, in *ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error) {
 	out := new(CheckInfoListVoPageResponse)
 	err := c.cc.Invoke(ctx, "/device.CheckService/QueryClinicCheckList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *checkServiceClient) QueryListByParam(ctx context.Context, in *DtoParamRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error) {
+	out := new(CheckInfoListVoPageResponse)
+	err := c.cc.Invoke(ctx, "/device.CheckService/QueryListByParam", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -238,6 +249,8 @@ type CheckServiceServer interface {
 	UploadInfrared(context.Context, *InfraredDataRequest) (*InfraredVoResponse, error)
 	// 素问前台红外舌面检查列表
 	QueryClinicCheckList(context.Context, *ClinicCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error)
+	// 根据参数查询检查列表
+	QueryListByParam(context.Context, *DtoParamRequest) (*CheckInfoListVoPageResponse, error)
 	// 设备端红外舌面检查列表
 	QueryDeviceCheckList(context.Context, *DeviceCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error)
 	// 判断检查是否符合退款条件
@@ -282,6 +295,9 @@ func (UnimplementedCheckServiceServer) UploadInfrared(context.Context, *Infrared
 }
 func (UnimplementedCheckServiceServer) QueryClinicCheckList(context.Context, *ClinicCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryClinicCheckList not implemented")
+}
+func (UnimplementedCheckServiceServer) QueryListByParam(context.Context, *DtoParamRequest) (*CheckInfoListVoPageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryListByParam not implemented")
 }
 func (UnimplementedCheckServiceServer) QueryDeviceCheckList(context.Context, *DeviceCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryDeviceCheckList not implemented")
@@ -376,6 +392,24 @@ func _CheckService_QueryClinicCheckList_Handler(srv interface{}, ctx context.Con
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(CheckServiceServer).QueryClinicCheckList(ctx, req.(*ClinicCheckQueryDtoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _CheckService_QueryListByParam_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DtoParamRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).QueryListByParam(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/QueryListByParam",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).QueryListByParam(ctx, req.(*DtoParamRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -682,6 +716,10 @@ var CheckService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "QueryClinicCheckList",
 			Handler:    _CheckService_QueryClinicCheckList_Handler,
+		},
+		{
+			MethodName: "QueryListByParam",
+			Handler:    _CheckService_QueryListByParam_Handler,
 		},
 		{
 			MethodName: "QueryDeviceCheckList",
