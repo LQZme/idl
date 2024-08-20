@@ -280,8 +280,7 @@
         },
         "birthday": {
           "type": "string",
-          "format": "int64",
-          "title": "用户生日（时间戳）"
+          "title": "用户生日"
         },
         "gender": {
           "type": "integer",
