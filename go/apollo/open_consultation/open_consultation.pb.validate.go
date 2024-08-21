@@ -4520,6 +4520,10 @@ func (m *MedicalHistory) validate(all bool) error {
 
 	// no validation rules for Treatment
 
+	// no validation rules for TongueImage
+
+	// no validation rules for PulseCondition
+
 	if len(errors) > 0 {
 		return MedicalHistoryMultiError(errors)
 	}

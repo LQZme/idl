@@ -717,11 +717,19 @@
         },
         "four_diagnostic": {
           "type": "string",
-          "title": "中医四诊 舌 tongue、脉 pulse"
+          "title": "中医四诊"
         },
         "treatment": {
           "type": "string",
           "title": "治法治则"
+        },
+        "tongue_image": {
+          "type": "string",
+          "title": "舌 tongue"
+        },
+        "pulse_condition": {
+          "type": "string",
+          "title": "脉 pulse"
         }
       },
       "title": "历史病历"

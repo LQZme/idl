@@ -52989,7 +52989,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 中医四诊 舌 tongue、脉 pulse
+     * 中医四诊
      * </pre>
      *
      * <code>string four_diagnostic = 12;</code>
@@ -52998,7 +52998,7 @@ java.lang.String defaultValue) {
     java.lang.String getFourDiagnostic();
     /**
      * <pre>
-     * 中医四诊 舌 tongue、脉 pulse
+     * 中医四诊
      * </pre>
      *
      * <code>string four_diagnostic = 12;</code>
@@ -53026,6 +53026,46 @@ java.lang.String defaultValue) {
      */
     com.google.protobuf.ByteString
         getTreatmentBytes();
+
+    /**
+     * <pre>
+     * 舌 tongue
+     * </pre>
+     *
+     * <code>string tongue_image = 14;</code>
+     * @return The tongueImage.
+     */
+    java.lang.String getTongueImage();
+    /**
+     * <pre>
+     * 舌 tongue
+     * </pre>
+     *
+     * <code>string tongue_image = 14;</code>
+     * @return The bytes for tongueImage.
+     */
+    com.google.protobuf.ByteString
+        getTongueImageBytes();
+
+    /**
+     * <pre>
+     * 脉 pulse
+     * </pre>
+     *
+     * <code>string pulse_condition = 15;</code>
+     * @return The pulseCondition.
+     */
+    java.lang.String getPulseCondition();
+    /**
+     * <pre>
+     * 脉 pulse
+     * </pre>
+     *
+     * <code>string pulse_condition = 15;</code>
+     * @return The bytes for pulseCondition.
+     */
+    com.google.protobuf.ByteString
+        getPulseConditionBytes();
   }
   /**
    * <pre>
@@ -53055,6 +53095,8 @@ java.lang.String defaultValue) {
       auxiliaryInspection_ = "";
       fourDiagnostic_ = "";
       treatment_ = "";
+      tongueImage_ = "";
+      pulseCondition_ = "";
     }
 
     @java.lang.Override
@@ -53535,7 +53577,7 @@ java.lang.String defaultValue) {
     private volatile java.lang.Object fourDiagnostic_ = "";
     /**
      * <pre>
-     * 中医四诊 舌 tongue、脉 pulse
+     * 中医四诊
      * </pre>
      *
      * <code>string four_diagnostic = 12;</code>
@@ -53556,7 +53598,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 中医四诊 舌 tongue、脉 pulse
+     * 中医四诊
      * </pre>
      *
      * <code>string four_diagnostic = 12;</code>
@@ -53624,6 +53666,100 @@ java.lang.String defaultValue) {
       }
     }
 
+    public static final int TONGUE_IMAGE_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object tongueImage_ = "";
+    /**
+     * <pre>
+     * 舌 tongue
+     * </pre>
+     *
+     * <code>string tongue_image = 14;</code>
+     * @return The tongueImage.
+     */
+    @java.lang.Override
+    public java.lang.String getTongueImage() {
+      java.lang.Object ref = tongueImage_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tongueImage_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 舌 tongue
+     * </pre>
+     *
+     * <code>string tongue_image = 14;</code>
+     * @return The bytes for tongueImage.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTongueImageBytes() {
+      java.lang.Object ref = tongueImage_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tongueImage_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PULSE_CONDITION_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object pulseCondition_ = "";
+    /**
+     * <pre>
+     * 脉 pulse
+     * </pre>
+     *
+     * <code>string pulse_condition = 15;</code>
+     * @return The pulseCondition.
+     */
+    @java.lang.Override
+    public java.lang.String getPulseCondition() {
+      java.lang.Object ref = pulseCondition_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        pulseCondition_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 脉 pulse
+     * </pre>
+     *
+     * <code>string pulse_condition = 15;</code>
+     * @return The bytes for pulseCondition.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPulseConditionBytes() {
+      java.lang.Object ref = pulseCondition_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        pulseCondition_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -53677,6 +53813,12 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(treatment_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, treatment_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tongueImage_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, tongueImage_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pulseCondition_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, pulseCondition_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -53727,6 +53869,12 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(treatment_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, treatment_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tongueImage_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, tongueImage_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pulseCondition_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, pulseCondition_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -53768,6 +53916,10 @@ java.lang.String defaultValue) {
           .equals(other.getFourDiagnostic())) return false;
       if (!getTreatment()
           .equals(other.getTreatment())) return false;
+      if (!getTongueImage()
+          .equals(other.getTongueImage())) return false;
+      if (!getPulseCondition()
+          .equals(other.getPulseCondition())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -53807,6 +53959,10 @@ java.lang.String defaultValue) {
       hash = (53 * hash) + getFourDiagnostic().hashCode();
       hash = (37 * hash) + TREATMENT_FIELD_NUMBER;
       hash = (53 * hash) + getTreatment().hashCode();
+      hash = (37 * hash) + TONGUE_IMAGE_FIELD_NUMBER;
+      hash = (53 * hash) + getTongueImage().hashCode();
+      hash = (37 * hash) + PULSE_CONDITION_FIELD_NUMBER;
+      hash = (53 * hash) + getPulseCondition().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -53955,6 +54111,8 @@ java.lang.String defaultValue) {
         auxiliaryInspection_ = "";
         fourDiagnostic_ = "";
         treatment_ = "";
+        tongueImage_ = "";
+        pulseCondition_ = "";
         return this;
       }
 
@@ -54026,6 +54184,12 @@ java.lang.String defaultValue) {
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
           result.treatment_ = treatment_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.tongueImage_ = tongueImage_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.pulseCondition_ = pulseCondition_;
         }
       }
 
@@ -54134,6 +54298,16 @@ java.lang.String defaultValue) {
           bitField0_ |= 0x00001000;
           onChanged();
         }
+        if (!other.getTongueImage().isEmpty()) {
+          tongueImage_ = other.tongueImage_;
+          bitField0_ |= 0x00002000;
+          onChanged();
+        }
+        if (!other.getPulseCondition().isEmpty()) {
+          pulseCondition_ = other.pulseCondition_;
+          bitField0_ |= 0x00004000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -54225,6 +54399,16 @@ java.lang.String defaultValue) {
                 bitField0_ |= 0x00001000;
                 break;
               } // case 106
+              case 114: {
+                tongueImage_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 114
+              case 122: {
+                pulseCondition_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -55161,7 +55345,7 @@ java.lang.String defaultValue) {
       private java.lang.Object fourDiagnostic_ = "";
       /**
        * <pre>
-       * 中医四诊 舌 tongue、脉 pulse
+       * 中医四诊
        * </pre>
        *
        * <code>string four_diagnostic = 12;</code>
@@ -55181,7 +55365,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 中医四诊 舌 tongue、脉 pulse
+       * 中医四诊
        * </pre>
        *
        * <code>string four_diagnostic = 12;</code>
@@ -55202,7 +55386,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 中医四诊 舌 tongue、脉 pulse
+       * 中医四诊
        * </pre>
        *
        * <code>string four_diagnostic = 12;</code>
@@ -55219,7 +55403,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 中医四诊 舌 tongue、脉 pulse
+       * 中医四诊
        * </pre>
        *
        * <code>string four_diagnostic = 12;</code>
@@ -55233,7 +55417,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 中医四诊 舌 tongue、脉 pulse
+       * 中医四诊
        * </pre>
        *
        * <code>string four_diagnostic = 12;</code>
@@ -55338,6 +55522,190 @@ java.lang.String defaultValue) {
         checkByteStringIsUtf8(value);
         treatment_ = value;
         bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object tongueImage_ = "";
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>string tongue_image = 14;</code>
+       * @return The tongueImage.
+       */
+      public java.lang.String getTongueImage() {
+        java.lang.Object ref = tongueImage_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          tongueImage_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>string tongue_image = 14;</code>
+       * @return The bytes for tongueImage.
+       */
+      public com.google.protobuf.ByteString
+          getTongueImageBytes() {
+        java.lang.Object ref = tongueImage_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          tongueImage_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>string tongue_image = 14;</code>
+       * @param value The tongueImage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTongueImage(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        tongueImage_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>string tongue_image = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTongueImage() {
+        tongueImage_ = getDefaultInstance().getTongueImage();
+        bitField0_ = (bitField0_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>string tongue_image = 14;</code>
+       * @param value The bytes for tongueImage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTongueImageBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        tongueImage_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object pulseCondition_ = "";
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>string pulse_condition = 15;</code>
+       * @return The pulseCondition.
+       */
+      public java.lang.String getPulseCondition() {
+        java.lang.Object ref = pulseCondition_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          pulseCondition_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>string pulse_condition = 15;</code>
+       * @return The bytes for pulseCondition.
+       */
+      public com.google.protobuf.ByteString
+          getPulseConditionBytes() {
+        java.lang.Object ref = pulseCondition_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          pulseCondition_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>string pulse_condition = 15;</code>
+       * @param value The pulseCondition to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPulseCondition(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        pulseCondition_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>string pulse_condition = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPulseCondition() {
+        pulseCondition_ = getDefaultInstance().getPulseCondition();
+        bitField0_ = (bitField0_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>string pulse_condition = 15;</code>
+       * @param value The bytes for pulseCondition to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPulseConditionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        pulseCondition_ = value;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -62569,7 +62937,7 @@ java.lang.String defaultValue) {
       "#.apollo.open_consultation.HeartRate\"g\n\017" +
       "BaseInformation\022\022\n\npatient_id\030\001 \001(\t\022\016\n\006h" +
       "eight\030\002 \001(\001\022\016\n\006weight\030\003 \001(\001\022\020\n\010birthday\030" +
-      "\004 \001(\t\022\016\n\006gender\030\005 \001(\005\"\336\002\n\016MedicalHistory" +
+      "\004 \001(\t\022\016\n\006gender\030\005 \001(\005\"\215\003\n\016MedicalHistory" +
       "\022\031\n\021medical_record_id\030\001 \001(\003\022\025\n\routpatien" +
       "t_no\030\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003\022\021\n\tmain_s" +
       "uit\030\004 \001(\t\022\037\n\027current_medical_history\030\005 \001" +
@@ -62578,31 +62946,32 @@ java.lang.String defaultValue) {
       "\022\034\n\024western_disease_name\030\t \001(\t\022\034\n\024physic" +
       "al_examination\030\n \001(\t\022\034\n\024auxiliary_inspec" +
       "tion\030\013 \001(\t\022\027\n\017four_diagnostic\030\014 \001(\t\022\021\n\tt" +
-      "reatment\030\r \001(\t\"\247\001\n\007Inspect\022\025\n\routpatient" +
-      "_no\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\ncheck_tim" +
-      "e\030\003 \001(\003\022\022\n\ncheck_type\030\004 \001(\t\022\022\n\ncheck_sig" +
-      "n\030\005 \001(\t\0227\n\013algo_result\030\010 \001(\0132\".apollo.op" +
-      "en_consultation.AlgoData\"\032\n\010AlgoData\022\016\n\006" +
-      "result\030\001 \001(\t\"F\n\rBloodPressure\022\031\n\021systoli" +
-      "c_pressure\030\001 \001(\003\022\032\n\022diastolic_pressure\030\002" +
-      " \001(\003\"\037\n\tHeartRate\022\022\n\nheart_rate\030\001 \001(\003\" \n" +
-      "\020ConversationMode\022\014\n\004kind\030\001 \001(\t\"\271\002\n\020Open" +
-      "Consultation\022\n\n\002id\030\001 \001(\003\022\022\n\nmessage_id\030\002" +
-      " \001(\t\022\031\n\021parent_message_id\030\003 \001(\t\022\027\n\017conve" +
-      "rsation_id\030\004 \001(\t\022\014\n\004role\030\005 \001(\t\022\026\n\016mechan" +
-      "ism_code\030\006 \001(\t\022\026\n\016mechanism_name\030\007 \001(\t\022\025" +
-      "\n\routpatient_no\030\010 \001(\t\022\017\n\007dept_id\030\t \001(\t\022\021" +
-      "\n\tdept_name\030\n \001(\t\022\017\n\007creator\030\013 \001(\t\022\023\n\013cr" +
-      "eate_time\030\014 \001(\t\022\017\n\007updater\030\r \001(\t\022\023\n\013upda" +
-      "te_time\030\016 \001(\t\022\014\n\004part\030\017 \001(\t2\250\001\n\027OpenCons" +
-      "ultationService\022\214\001\n\020ConversationCall\022&.a" +
-      "pollo.open_consultation.Conversation\032&.a" +
-      "pollo.open_consultation.Conversation\"(\202\323" +
-      "\344\223\002\"\"\035/v1/open_consultation/process:\001*Br" +
-      "\n\030apollo.open_consultationB\032OpenConsulta" +
-      "tionOuterClassZ:gitlab.yzygs.com/physici" +
-      "an/idl/go/apollo/open_consultationb\006prot" +
-      "o3"
+      "reatment\030\r \001(\t\022\024\n\014tongue_image\030\016 \001(\t\022\027\n\017" +
+      "pulse_condition\030\017 \001(\t\"\247\001\n\007Inspect\022\025\n\rout" +
+      "patient_no\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\nch" +
+      "eck_time\030\003 \001(\003\022\022\n\ncheck_type\030\004 \001(\t\022\022\n\nch" +
+      "eck_sign\030\005 \001(\t\0227\n\013algo_result\030\010 \001(\0132\".ap" +
+      "ollo.open_consultation.AlgoData\"\032\n\010AlgoD" +
+      "ata\022\016\n\006result\030\001 \001(\t\"F\n\rBloodPressure\022\031\n\021" +
+      "systolic_pressure\030\001 \001(\003\022\032\n\022diastolic_pre" +
+      "ssure\030\002 \001(\003\"\037\n\tHeartRate\022\022\n\nheart_rate\030\001" +
+      " \001(\003\" \n\020ConversationMode\022\014\n\004kind\030\001 \001(\t\"\271" +
+      "\002\n\020OpenConsultation\022\n\n\002id\030\001 \001(\003\022\022\n\nmessa" +
+      "ge_id\030\002 \001(\t\022\031\n\021parent_message_id\030\003 \001(\t\022\027" +
+      "\n\017conversation_id\030\004 \001(\t\022\014\n\004role\030\005 \001(\t\022\026\n" +
+      "\016mechanism_code\030\006 \001(\t\022\026\n\016mechanism_name\030" +
+      "\007 \001(\t\022\025\n\routpatient_no\030\010 \001(\t\022\017\n\007dept_id\030" +
+      "\t \001(\t\022\021\n\tdept_name\030\n \001(\t\022\017\n\007creator\030\013 \001(" +
+      "\t\022\023\n\013create_time\030\014 \001(\t\022\017\n\007updater\030\r \001(\t\022" +
+      "\023\n\013update_time\030\016 \001(\t\022\014\n\004part\030\017 \001(\t2\250\001\n\027O" +
+      "penConsultationService\022\214\001\n\020ConversationC" +
+      "all\022&.apollo.open_consultation.Conversat" +
+      "ion\032&.apollo.open_consultation.Conversat" +
+      "ion\"(\202\323\344\223\002\"\"\035/v1/open_consultation/proce" +
+      "ss:\001*Br\n\030apollo.open_consultationB\032OpenC" +
+      "onsultationOuterClassZ:gitlab.yzygs.com/" +
+      "physician/idl/go/apollo/open_consultatio" +
+      "nb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -62783,7 +63152,7 @@ java.lang.String defaultValue) {
     internal_static_apollo_open_consultation_MedicalHistory_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_MedicalHistory_descriptor,
-        new java.lang.String[] { "MedicalRecordId", "OutpatientNo", "VisitTime", "MainSuit", "CurrentMedicalHistory", "PastHistory", "ChineseDiseaseName", "ChineseSyndrome", "WesternDiseaseName", "PhysicalExamination", "AuxiliaryInspection", "FourDiagnostic", "Treatment", });
+        new java.lang.String[] { "MedicalRecordId", "OutpatientNo", "VisitTime", "MainSuit", "CurrentMedicalHistory", "PastHistory", "ChineseDiseaseName", "ChineseSyndrome", "WesternDiseaseName", "PhysicalExamination", "AuxiliaryInspection", "FourDiagnostic", "Treatment", "TongueImage", "PulseCondition", });
     internal_static_apollo_open_consultation_Inspect_descriptor =
       getDescriptor().getMessageTypes().get(28);
     internal_static_apollo_open_consultation_Inspect_fieldAccessorTable = new
