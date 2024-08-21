@@ -126,7 +126,7 @@ message UpdateInspectByCheckIdRequest{
   //检查id
   string checkId = 1;
   //舌面检查来源  1汇医必达  2自研设备
-  optional string tongueSource = 2;
+  optional int32 tongueSource = 2;
   //报告版本
   optional string reportVersion = 3;
 }
