@@ -5371,7 +5371,7 @@ public final class MedicalRecordInspect {
      *舌面检查来源  1汇医必达  2自研设备
      * </pre>
      *
-     * <code>optional string tongueSource = 2;</code>
+     * <code>optional int32 tongueSource = 2;</code>
      * @return Whether the tongueSource field is set.
      */
     boolean hasTongueSource();
@@ -5380,20 +5380,10 @@ public final class MedicalRecordInspect {
      *舌面检查来源  1汇医必达  2自研设备
      * </pre>
      *
-     * <code>optional string tongueSource = 2;</code>
+     * <code>optional int32 tongueSource = 2;</code>
      * @return The tongueSource.
      */
-    java.lang.String getTongueSource();
-    /**
-     * <pre>
-     *舌面检查来源  1汇医必达  2自研设备
-     * </pre>
-     *
-     * <code>optional string tongueSource = 2;</code>
-     * @return The bytes for tongueSource.
-     */
-    com.google.protobuf.ByteString
-        getTongueSourceBytes();
+    int getTongueSource();
 
     /**
      * <pre>
@@ -5438,7 +5428,6 @@ public final class MedicalRecordInspect {
     }
     private UpdateInspectByCheckIdRequest() {
       checkId_ = "";
-      tongueSource_ = "";
       reportVersion_ = "";
     }
 
@@ -5511,14 +5500,13 @@ public final class MedicalRecordInspect {
     }
 
     public static final int TONGUESOURCE_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object tongueSource_ = "";
+    private int tongueSource_ = 0;
     /**
      * <pre>
      *舌面检查来源  1汇医必达  2自研设备
      * </pre>
      *
-     * <code>optional string tongueSource = 2;</code>
+     * <code>optional int32 tongueSource = 2;</code>
      * @return Whether the tongueSource field is set.
      */
     @java.lang.Override
@@ -5530,43 +5518,12 @@ public final class MedicalRecordInspect {
      *舌面检查来源  1汇医必达  2自研设备
      * </pre>
      *
-     * <code>optional string tongueSource = 2;</code>
+     * <code>optional int32 tongueSource = 2;</code>
      * @return The tongueSource.
      */
     @java.lang.Override
-    public java.lang.String getTongueSource() {
-      java.lang.Object ref = tongueSource_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        tongueSource_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *舌面检查来源  1汇医必达  2自研设备
-     * </pre>
-     *
-     * <code>optional string tongueSource = 2;</code>
-     * @return The bytes for tongueSource.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getTongueSourceBytes() {
-      java.lang.Object ref = tongueSource_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        tongueSource_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getTongueSource() {
+      return tongueSource_;
     }
 
     public static final int REPORTVERSION_FIELD_NUMBER = 3;
@@ -5646,7 +5603,7 @@ public final class MedicalRecordInspect {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, tongueSource_);
+        output.writeInt32(2, tongueSource_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, reportVersion_);
@@ -5664,7 +5621,8 @@ public final class MedicalRecordInspect {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, tongueSource_);
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, tongueSource_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, reportVersion_);
@@ -5688,8 +5646,8 @@ public final class MedicalRecordInspect {
           .equals(other.getCheckId())) return false;
       if (hasTongueSource() != other.hasTongueSource()) return false;
       if (hasTongueSource()) {
-        if (!getTongueSource()
-            .equals(other.getTongueSource())) return false;
+        if (getTongueSource()
+            != other.getTongueSource()) return false;
       }
       if (hasReportVersion() != other.hasReportVersion()) return false;
       if (hasReportVersion()) {
@@ -5711,7 +5669,7 @@ public final class MedicalRecordInspect {
       hash = (53 * hash) + getCheckId().hashCode();
       if (hasTongueSource()) {
         hash = (37 * hash) + TONGUESOURCE_FIELD_NUMBER;
-        hash = (53 * hash) + getTongueSource().hashCode();
+        hash = (53 * hash) + getTongueSource();
       }
       if (hasReportVersion()) {
         hash = (37 * hash) + REPORTVERSION_FIELD_NUMBER;
@@ -5849,7 +5807,7 @@ public final class MedicalRecordInspect {
         super.clear();
         bitField0_ = 0;
         checkId_ = "";
-        tongueSource_ = "";
+        tongueSource_ = 0;
         reportVersion_ = "";
         return this;
       }
@@ -5949,9 +5907,7 @@ public final class MedicalRecordInspect {
           onChanged();
         }
         if (other.hasTongueSource()) {
-          tongueSource_ = other.tongueSource_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+          setTongueSource(other.getTongueSource());
         }
         if (other.hasReportVersion()) {
           reportVersion_ = other.reportVersion_;
@@ -5989,11 +5945,11 @@ public final class MedicalRecordInspect {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
-                tongueSource_ = input.readStringRequireUtf8();
+              case 16: {
+                tongueSource_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 16
               case 26: {
                 reportVersion_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
@@ -6108,15 +6064,16 @@ public final class MedicalRecordInspect {
         return this;
       }
 
-      private java.lang.Object tongueSource_ = "";
+      private int tongueSource_ ;
       /**
        * <pre>
        *舌面检查来源  1汇医必达  2自研设备
        * </pre>
        *
-       * <code>optional string tongueSource = 2;</code>
+       * <code>optional int32 tongueSource = 2;</code>
        * @return Whether the tongueSource field is set.
        */
+      @java.lang.Override
       public boolean hasTongueSource() {
         return ((bitField0_ & 0x00000002) != 0);
       }
@@ -6125,54 +6082,24 @@ public final class MedicalRecordInspect {
        *舌面检查来源  1汇医必达  2自研设备
        * </pre>
        *
-       * <code>optional string tongueSource = 2;</code>
+       * <code>optional int32 tongueSource = 2;</code>
        * @return The tongueSource.
        */
-      public java.lang.String getTongueSource() {
-        java.lang.Object ref = tongueSource_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          tongueSource_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getTongueSource() {
+        return tongueSource_;
       }
       /**
        * <pre>
        *舌面检查来源  1汇医必达  2自研设备
        * </pre>
        *
-       * <code>optional string tongueSource = 2;</code>
-       * @return The bytes for tongueSource.
-       */
-      public com.google.protobuf.ByteString
-          getTongueSourceBytes() {
-        java.lang.Object ref = tongueSource_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          tongueSource_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *舌面检查来源  1汇医必达  2自研设备
-       * </pre>
-       *
-       * <code>optional string tongueSource = 2;</code>
+       * <code>optional int32 tongueSource = 2;</code>
        * @param value The tongueSource to set.
        * @return This builder for chaining.
        */
-      public Builder setTongueSource(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setTongueSource(int value) {
+
         tongueSource_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
@@ -6183,30 +6110,12 @@ public final class MedicalRecordInspect {
        *舌面检查来源  1汇医必达  2自研设备
        * </pre>
        *
-       * <code>optional string tongueSource = 2;</code>
+       * <code>optional int32 tongueSource = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearTongueSource() {
-        tongueSource_ = getDefaultInstance().getTongueSource();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *舌面检查来源  1汇医必达  2自研设备
-       * </pre>
-       *
-       * <code>optional string tongueSource = 2;</code>
-       * @param value The bytes for tongueSource to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTongueSourceBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        tongueSource_ = value;
-        bitField0_ |= 0x00000002;
+        tongueSource_ = 0;
         onChanged();
         return this;
       }
@@ -56861,7 +56770,7 @@ public final class MedicalRecordInspect {
       "YearB\t\n\007_idCardB\013\n\t_birthdayB\023\n\021_outpati" +
       "entNumberB\022\n\020_inpatientNumber\"\212\001\n\035Update" +
       "InspectByCheckIdRequest\022\017\n\007checkId\030\001 \001(\t" +
-      "\022\031\n\014tongueSource\030\002 \001(\tH\000\210\001\001\022\032\n\rreportVer" +
+      "\022\031\n\014tongueSource\030\002 \001(\005H\000\210\001\001\022\032\n\rreportVer" +
       "sion\030\003 \001(\tH\001\210\001\001B\017\n\r_tongueSourceB\020\n\016_rep" +
       "ortVersion\">\n,UpdateTMedicalRecordInspec" +
       "tByCheckIdResponse\022\016\n\006result\030\001 \001(\005\"$\n\021in" +
