@@ -2648,6 +2648,13 @@
 						"name": "checkStatus",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "舌面检查 传检查完成来源  1汇医必达  2自研设备",
+						"in": "query",
+						"name": "checkSource",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -28419,6 +28426,10 @@
 			"properties": {
 				"checkId": {
 					"title": "检查id",
+					"type": "string"
+				},
+				"checkSource": {
+					"title": "舌面检查 传检查完成来源  1汇医必达  2自研设备",
 					"type": "string"
 				},
 				"checkStatus": {

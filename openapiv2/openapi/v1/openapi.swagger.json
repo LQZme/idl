@@ -328,6 +328,13 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "checkSource",
+            "description": "舌面检查 传检查完成来源  1汇医必达  2自研设备",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
