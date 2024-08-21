@@ -62,6 +62,14 @@ service MedicalRecordInspectService {
       body: "*"
     };
   };
+
+  //更新检查记录部分属性数据
+  rpc UpdateInspectByCheckId(UpdateInspectByCheckIdRequest) returns (UpdateTMedicalRecordInspectResponse) {
+    option (google.api.http) = {
+      put: "/v1/medical/record/inspect/check_id"
+      body: "*"
+    };
+  };
 }
 message BatchUpdateTMedicalRecordInspectByCheckIdRequest {
   //检查id集合
@@ -112,6 +120,15 @@ message UpdateTMedicalRecordInspectByCheckIdRequest {
   //住院号
   optional string inpatientNumber = 9;
 
+}
+
+message UpdateInspectByCheckIdRequest{
+  //检查id
+  string checkId = 1;
+  //舌面检查来源  1汇医必达  2自研设备
+  optional string tongueSource = 2;
+  //报告版本
+  optional string reportVersion = 3;
 }
 
 message UpdateTMedicalRecordInspectByCheckIdResponse {
