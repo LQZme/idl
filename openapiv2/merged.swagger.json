@@ -1164,6 +1164,39 @@
 				]
 			}
 		},
+		"/infrared-check/clinicCheck/queryListByParam": {
+			"post": {
+				"operationId": "CheckService_QueryListByParam",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceDtoParamRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckInfoListVoPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据参数查询检查列表",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/infrared-check/clinicCheck/refundCheck": {
 			"get": {
 				"operationId": "CheckService_RefundCheck",
@@ -29736,6 +29769,51 @@
 					},
 					"title": "数组",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"deviceDtoParamRequest": {
+			"properties": {
+				"clinicCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"current": {
+					"format": "int32",
+					"title": "当前页  必填",
+					"type": "integer"
+				},
+				"endTime": {
+					"title": "结束时间  2023-09-11 19:33",
+					"type": "string"
+				},
+				"inspectProjectCode": {
+					"title": "检查类型编码  调用机构管理相关配置获取对应编码",
+					"type": "string"
+				},
+				"inspectTypeCodes": {
+					"items": {
+						"type": "string"
+					},
+					"title": "检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】",
+					"type": "array"
+				},
+				"patientIds": {
+					"items": {
+						"type": "string"
+					},
+					"title": "患者id集合",
+					"type": "array"
+				},
+				"size": {
+					"format": "int32",
+					"title": "每页显示条数  必填",
+					"type": "integer"
+				},
+				"startTime": {
+					"title": "开始时间  2023-09-11 15:33",
+					"type": "string"
 				}
 			},
 			"type": "object"
