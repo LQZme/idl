@@ -41634,7 +41634,7 @@ public final class Check {
      *舌面检查 传检查完成来源  1汇医必达  2自研设备
      * </pre>
      *
-     * <code>optional string checkSource = 3;</code>
+     * <code>optional int32 checkSource = 3;</code>
      * @return Whether the checkSource field is set.
      */
     boolean hasCheckSource();
@@ -41643,20 +41643,10 @@ public final class Check {
      *舌面检查 传检查完成来源  1汇医必达  2自研设备
      * </pre>
      *
-     * <code>optional string checkSource = 3;</code>
+     * <code>optional int32 checkSource = 3;</code>
      * @return The checkSource.
      */
-    java.lang.String getCheckSource();
-    /**
-     * <pre>
-     *舌面检查 传检查完成来源  1汇医必达  2自研设备
-     * </pre>
-     *
-     * <code>optional string checkSource = 3;</code>
-     * @return The bytes for checkSource.
-     */
-    com.google.protobuf.ByteString
-        getCheckSourceBytes();
+    int getCheckSource();
   }
   /**
    * Protobuf type {@code device.CheckIdStatusRequest}
@@ -41672,7 +41662,6 @@ public final class Check {
     }
     private CheckIdStatusRequest() {
       checkId_ = "";
-      checkSource_ = "";
     }
 
     @java.lang.Override
@@ -41762,14 +41751,13 @@ public final class Check {
     }
 
     public static final int CHECKSOURCE_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object checkSource_ = "";
+    private int checkSource_ = 0;
     /**
      * <pre>
      *舌面检查 传检查完成来源  1汇医必达  2自研设备
      * </pre>
      *
-     * <code>optional string checkSource = 3;</code>
+     * <code>optional int32 checkSource = 3;</code>
      * @return Whether the checkSource field is set.
      */
     @java.lang.Override
@@ -41781,43 +41769,12 @@ public final class Check {
      *舌面检查 传检查完成来源  1汇医必达  2自研设备
      * </pre>
      *
-     * <code>optional string checkSource = 3;</code>
+     * <code>optional int32 checkSource = 3;</code>
      * @return The checkSource.
      */
     @java.lang.Override
-    public java.lang.String getCheckSource() {
-      java.lang.Object ref = checkSource_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        checkSource_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *舌面检查 传检查完成来源  1汇医必达  2自研设备
-     * </pre>
-     *
-     * <code>optional string checkSource = 3;</code>
-     * @return The bytes for checkSource.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCheckSourceBytes() {
-      java.lang.Object ref = checkSource_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        checkSource_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getCheckSource() {
+      return checkSource_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -41841,7 +41798,7 @@ public final class Check {
         output.writeInt64(2, checkStatus_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, checkSource_);
+        output.writeInt32(3, checkSource_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -41860,7 +41817,8 @@ public final class Check {
           .computeInt64Size(2, checkStatus_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, checkSource_);
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(3, checkSource_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -41883,8 +41841,8 @@ public final class Check {
           != other.getCheckStatus()) return false;
       if (hasCheckSource() != other.hasCheckSource()) return false;
       if (hasCheckSource()) {
-        if (!getCheckSource()
-            .equals(other.getCheckSource())) return false;
+        if (getCheckSource()
+            != other.getCheckSource()) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -41904,7 +41862,7 @@ public final class Check {
           getCheckStatus());
       if (hasCheckSource()) {
         hash = (37 * hash) + CHECKSOURCE_FIELD_NUMBER;
-        hash = (53 * hash) + getCheckSource().hashCode();
+        hash = (53 * hash) + getCheckSource();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -42039,7 +41997,7 @@ public final class Check {
         bitField0_ = 0;
         checkId_ = "";
         checkStatus_ = 0L;
-        checkSource_ = "";
+        checkSource_ = 0;
         return this;
       }
 
@@ -42140,9 +42098,7 @@ public final class Check {
           setCheckStatus(other.getCheckStatus());
         }
         if (other.hasCheckSource()) {
-          checkSource_ = other.checkSource_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+          setCheckSource(other.getCheckSource());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -42180,11 +42136,11 @@ public final class Check {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 26: {
-                checkSource_ = input.readStringRequireUtf8();
+              case 24: {
+                checkSource_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -42346,15 +42302,16 @@ public final class Check {
         return this;
       }
 
-      private java.lang.Object checkSource_ = "";
+      private int checkSource_ ;
       /**
        * <pre>
        *舌面检查 传检查完成来源  1汇医必达  2自研设备
        * </pre>
        *
-       * <code>optional string checkSource = 3;</code>
+       * <code>optional int32 checkSource = 3;</code>
        * @return Whether the checkSource field is set.
        */
+      @java.lang.Override
       public boolean hasCheckSource() {
         return ((bitField0_ & 0x00000004) != 0);
       }
@@ -42363,54 +42320,24 @@ public final class Check {
        *舌面检查 传检查完成来源  1汇医必达  2自研设备
        * </pre>
        *
-       * <code>optional string checkSource = 3;</code>
+       * <code>optional int32 checkSource = 3;</code>
        * @return The checkSource.
        */
-      public java.lang.String getCheckSource() {
-        java.lang.Object ref = checkSource_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          checkSource_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getCheckSource() {
+        return checkSource_;
       }
       /**
        * <pre>
        *舌面检查 传检查完成来源  1汇医必达  2自研设备
        * </pre>
        *
-       * <code>optional string checkSource = 3;</code>
-       * @return The bytes for checkSource.
-       */
-      public com.google.protobuf.ByteString
-          getCheckSourceBytes() {
-        java.lang.Object ref = checkSource_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          checkSource_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *舌面检查 传检查完成来源  1汇医必达  2自研设备
-       * </pre>
-       *
-       * <code>optional string checkSource = 3;</code>
+       * <code>optional int32 checkSource = 3;</code>
        * @param value The checkSource to set.
        * @return This builder for chaining.
        */
-      public Builder setCheckSource(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setCheckSource(int value) {
+
         checkSource_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -42421,30 +42348,12 @@ public final class Check {
        *舌面检查 传检查完成来源  1汇医必达  2自研设备
        * </pre>
        *
-       * <code>optional string checkSource = 3;</code>
+       * <code>optional int32 checkSource = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckSource() {
-        checkSource_ = getDefaultInstance().getCheckSource();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *舌面检查 传检查完成来源  1汇医必达  2自研设备
-       * </pre>
-       *
-       * <code>optional string checkSource = 3;</code>
-       * @param value The bytes for checkSource to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCheckSourceBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        checkSource_ = value;
-        bitField0_ |= 0x00000004;
+        checkSource_ = 0;
         onChanged();
         return this;
       }
@@ -57025,7 +56934,7 @@ public final class Check {
       "\taliasCode\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\022\017\n\007p" +
       "roject\030\007 \001(\003\022\023\n\013projectName\030\010 \001(\t\"f\n\024Che" +
       "ckIdStatusRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013ch" +
-      "eckStatus\030\002 \001(\003\022\030\n\013checkSource\030\003 \001(\tH\000\210\001" +
+      "eckStatus\030\002 \001(\003\022\030\n\013checkSource\030\003 \001(\005H\000\210\001" +
       "\001B\016\n\014_checkSource\"\354\001\n\020CheckLastRequest\022\026" +
       "\n\tpatientId\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicCode\030\002 \001" +
       "(\tH\001\210\001\001\022\024\n\007visitNo\030\003 \001(\tH\002\210\001\001\022\034\n\017inspect" +

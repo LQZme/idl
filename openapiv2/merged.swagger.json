@@ -2651,10 +2651,11 @@
 					},
 					{
 						"description": "舌面检查 传检查完成来源  1汇医必达  2自研设备",
+						"format": "int32",
 						"in": "query",
 						"name": "checkSource",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -28429,8 +28430,9 @@
 					"type": "string"
 				},
 				"checkSource": {
+					"format": "int32",
 					"title": "舌面检查 传检查完成来源  1汇医必达  2自研设备",
-					"type": "string"
+					"type": "integer"
 				},
 				"checkStatus": {
 					"format": "int64",
