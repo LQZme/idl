@@ -88,23 +88,43 @@
       "type": "object",
       "properties": {
         "main_suit": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "主诉"
         },
         "disease_history": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "现病史"
         },
         "previous_history": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "既往史"
         },
         "tongue": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "舌诊"
         },
         "pulse": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "脉诊"
         },
         "four_diagnostic": {
@@ -112,11 +132,19 @@
           "title": "中医四诊"
         },
         "physical_examination": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "体格检查"
         },
         "auxiliary_inspection": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "辅助检查"
         }
       },
@@ -620,6 +648,24 @@
         }
       }
     },
+    "open_consultationLabelContent": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "title": "输入的标签或内容"
+        },
+        "origin": {
+          "type": "integer",
+          "format": "int32",
+          "title": "标签：1患者病历中引用 2会话过程中产生"
+        }
+      },
+      "title": "输入的结构体"
+    },
     "open_consultationMedicalHistory": {
       "type": "object",
       "properties": {
@@ -754,7 +800,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/open_consultationQuestion"
+            "$ref": "#/definitions/open_consultationLabelContent"
           },
           "title": "用户输入（只传最新的输入）"
         },
@@ -814,21 +860,6 @@
           }
         }
       }
-    },
-    "open_consultationQuestion": {
-      "type": "object",
-      "properties": {
-        "text": {
-          "type": "string",
-          "title": "输入的标签或内容"
-        },
-        "label": {
-          "type": "integer",
-          "format": "int32",
-          "title": "标签：1患者病历中引用 2会话过程中产生"
-        }
-      },
-      "title": "输入的结构体"
     },
     "open_consultationRecommendedRecipe": {
       "type": "object",

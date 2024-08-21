@@ -719,45 +719,47 @@ var _ interface {
 	ErrorName() string
 } = PartValidationError{}
 
-// Validate checks the field values on Question with the rules defined in the
-// proto definition for this message. If any rules are violated, the first
+// Validate checks the field values on LabelContent with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
-func (m *Question) Validate() error {
+func (m *LabelContent) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on Question with the rules defined in
-// the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in QuestionMultiError, or nil
-// if none found.
-func (m *Question) ValidateAll() error {
+// ValidateAll checks the field values on LabelContent with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in LabelContentMultiError, or
+// nil if none found.
+func (m *LabelContent) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *Question) validate(all bool) error {
+func (m *LabelContent) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-	// no validation rules for Text
+	// no validation rules for Code
 
-	// no validation rules for Label
+	// no validation rules for Name
+
+	// no validation rules for Origin
 
 	if len(errors) > 0 {
-		return QuestionMultiError(errors)
+		return LabelContentMultiError(errors)
 	}
 
 	return nil
 }
 
-// QuestionMultiError is an error wrapping multiple validation errors returned
-// by Question.ValidateAll() if the designated constraints aren't met.
-type QuestionMultiError []error
+// LabelContentMultiError is an error wrapping multiple validation errors
+// returned by LabelContent.ValidateAll() if the designated constraints aren't met.
+type LabelContentMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m QuestionMultiError) Error() string {
+func (m LabelContentMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -766,11 +768,11 @@ func (m QuestionMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m QuestionMultiError) AllErrors() []error { return m }
+func (m LabelContentMultiError) AllErrors() []error { return m }
 
-// QuestionValidationError is the validation error returned by
-// Question.Validate if the designated constraints aren't met.
-type QuestionValidationError struct {
+// LabelContentValidationError is the validation error returned by
+// LabelContent.Validate if the designated constraints aren't met.
+type LabelContentValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -778,22 +780,22 @@ type QuestionValidationError struct {
 }
 
 // Field function returns field value.
-func (e QuestionValidationError) Field() string { return e.field }
+func (e LabelContentValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e QuestionValidationError) Reason() string { return e.reason }
+func (e LabelContentValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e QuestionValidationError) Cause() error { return e.cause }
+func (e LabelContentValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e QuestionValidationError) Key() bool { return e.key }
+func (e LabelContentValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e QuestionValidationError) ErrorName() string { return "QuestionValidationError" }
+func (e LabelContentValidationError) ErrorName() string { return "LabelContentValidationError" }
 
 // Error satisfies the builtin error interface
-func (e QuestionValidationError) Error() string {
+func (e LabelContentValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -805,14 +807,14 @@ func (e QuestionValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sQuestion.%s: %s%s",
+		"invalid %sLabelContent.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = QuestionValidationError{}
+var _ error = LabelContentValidationError{}
 
 var _ interface {
 	Field() string
@@ -820,7 +822,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = QuestionValidationError{}
+} = LabelContentValidationError{}
 
 // Validate checks the field values on AiMedicalRecord with the rules defined
 // in the proto definition for this message. If any rules are violated, the
@@ -844,21 +846,245 @@ func (m *AiMedicalRecord) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for MainSuit
+	for idx, item := range m.GetMainSuit() {
+		_, _ = idx, item
 
-	// no validation rules for DiseaseHistory
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AiMedicalRecordValidationError{
+						field:  fmt.Sprintf("MainSuit[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AiMedicalRecordValidationError{
+						field:  fmt.Sprintf("MainSuit[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AiMedicalRecordValidationError{
+					field:  fmt.Sprintf("MainSuit[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
 
-	// no validation rules for PreviousHistory
+	}
 
-	// no validation rules for Tongue
+	for idx, item := range m.GetDiseaseHistory() {
+		_, _ = idx, item
 
-	// no validation rules for Pulse
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AiMedicalRecordValidationError{
+						field:  fmt.Sprintf("DiseaseHistory[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AiMedicalRecordValidationError{
+						field:  fmt.Sprintf("DiseaseHistory[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AiMedicalRecordValidationError{
+					field:  fmt.Sprintf("DiseaseHistory[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetPreviousHistory() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AiMedicalRecordValidationError{
+						field:  fmt.Sprintf("PreviousHistory[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AiMedicalRecordValidationError{
+						field:  fmt.Sprintf("PreviousHistory[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AiMedicalRecordValidationError{
+					field:  fmt.Sprintf("PreviousHistory[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetTongue() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AiMedicalRecordValidationError{
+						field:  fmt.Sprintf("Tongue[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AiMedicalRecordValidationError{
+						field:  fmt.Sprintf("Tongue[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AiMedicalRecordValidationError{
+					field:  fmt.Sprintf("Tongue[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetPulse() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AiMedicalRecordValidationError{
+						field:  fmt.Sprintf("Pulse[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AiMedicalRecordValidationError{
+						field:  fmt.Sprintf("Pulse[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AiMedicalRecordValidationError{
+					field:  fmt.Sprintf("Pulse[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
 
 	// no validation rules for FourDiagnostic
 
-	// no validation rules for PhysicalExamination
+	for idx, item := range m.GetPhysicalExamination() {
+		_, _ = idx, item
 
-	// no validation rules for AuxiliaryInspection
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AiMedicalRecordValidationError{
+						field:  fmt.Sprintf("PhysicalExamination[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AiMedicalRecordValidationError{
+						field:  fmt.Sprintf("PhysicalExamination[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AiMedicalRecordValidationError{
+					field:  fmt.Sprintf("PhysicalExamination[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetAuxiliaryInspection() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AiMedicalRecordValidationError{
+						field:  fmt.Sprintf("AuxiliaryInspection[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AiMedicalRecordValidationError{
+						field:  fmt.Sprintf("AuxiliaryInspection[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AiMedicalRecordValidationError{
+					field:  fmt.Sprintf("AuxiliaryInspection[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
 
 	if len(errors) > 0 {
 		return AiMedicalRecordMultiError(errors)
