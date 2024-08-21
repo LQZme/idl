@@ -52832,160 +52832,352 @@ java.lang.String defaultValue) {
      * 主诉
      * </pre>
      *
-     * <code>string main_suit = 4;</code>
-     * @return The mainSuit.
+     * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
      */
-    java.lang.String getMainSuit();
+    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> 
+        getMainSuitList();
     /**
      * <pre>
      * 主诉
      * </pre>
      *
-     * <code>string main_suit = 4;</code>
-     * @return The bytes for mainSuit.
+     * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
      */
-    com.google.protobuf.ByteString
-        getMainSuitBytes();
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContent getMainSuit(int index);
+    /**
+     * <pre>
+     * 主诉
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+     */
+    int getMainSuitCount();
+    /**
+     * <pre>
+     * 主诉
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+     */
+    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getMainSuitOrBuilderList();
+    /**
+     * <pre>
+     * 主诉
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getMainSuitOrBuilder(
+        int index);
 
     /**
      * <pre>
      * 现病史
      * </pre>
      *
-     * <code>string current_medical_history = 5;</code>
-     * @return The currentMedicalHistory.
+     * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
      */
-    java.lang.String getCurrentMedicalHistory();
+    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> 
+        getCurrentMedicalHistoryList();
     /**
      * <pre>
      * 现病史
      * </pre>
      *
-     * <code>string current_medical_history = 5;</code>
-     * @return The bytes for currentMedicalHistory.
+     * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
      */
-    com.google.protobuf.ByteString
-        getCurrentMedicalHistoryBytes();
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContent getCurrentMedicalHistory(int index);
+    /**
+     * <pre>
+     * 现病史
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+     */
+    int getCurrentMedicalHistoryCount();
+    /**
+     * <pre>
+     * 现病史
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+     */
+    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getCurrentMedicalHistoryOrBuilderList();
+    /**
+     * <pre>
+     * 现病史
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getCurrentMedicalHistoryOrBuilder(
+        int index);
 
     /**
      * <pre>
      * 既往史
      * </pre>
      *
-     * <code>string past_history = 6;</code>
-     * @return The pastHistory.
+     * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
      */
-    java.lang.String getPastHistory();
+    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> 
+        getPastHistoryList();
     /**
      * <pre>
      * 既往史
      * </pre>
      *
-     * <code>string past_history = 6;</code>
-     * @return The bytes for pastHistory.
+     * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
      */
-    com.google.protobuf.ByteString
-        getPastHistoryBytes();
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContent getPastHistory(int index);
+    /**
+     * <pre>
+     * 既往史
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+     */
+    int getPastHistoryCount();
+    /**
+     * <pre>
+     * 既往史
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+     */
+    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getPastHistoryOrBuilderList();
+    /**
+     * <pre>
+     * 既往史
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getPastHistoryOrBuilder(
+        int index);
 
     /**
      * <pre>
      * 中医诊断 chinese_disease_name
      * </pre>
      *
-     * <code>string chinese_disease_name = 7;</code>
-     * @return The chineseDiseaseName.
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
      */
-    java.lang.String getChineseDiseaseName();
+    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> 
+        getChineseDiseaseNameList();
     /**
      * <pre>
      * 中医诊断 chinese_disease_name
      * </pre>
      *
-     * <code>string chinese_disease_name = 7;</code>
-     * @return The bytes for chineseDiseaseName.
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
      */
-    com.google.protobuf.ByteString
-        getChineseDiseaseNameBytes();
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContent getChineseDiseaseName(int index);
+    /**
+     * <pre>
+     * 中医诊断 chinese_disease_name
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+     */
+    int getChineseDiseaseNameCount();
+    /**
+     * <pre>
+     * 中医诊断 chinese_disease_name
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+     */
+    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getChineseDiseaseNameOrBuilderList();
+    /**
+     * <pre>
+     * 中医诊断 chinese_disease_name
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getChineseDiseaseNameOrBuilder(
+        int index);
 
     /**
      * <pre>
      * 中医证候
      * </pre>
      *
-     * <code>string chinese_syndrome = 8;</code>
-     * @return The chineseSyndrome.
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
      */
-    java.lang.String getChineseSyndrome();
+    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> 
+        getChineseSyndromeList();
     /**
      * <pre>
      * 中医证候
      * </pre>
      *
-     * <code>string chinese_syndrome = 8;</code>
-     * @return The bytes for chineseSyndrome.
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
      */
-    com.google.protobuf.ByteString
-        getChineseSyndromeBytes();
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContent getChineseSyndrome(int index);
+    /**
+     * <pre>
+     * 中医证候
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+     */
+    int getChineseSyndromeCount();
+    /**
+     * <pre>
+     * 中医证候
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+     */
+    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getChineseSyndromeOrBuilderList();
+    /**
+     * <pre>
+     * 中医证候
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getChineseSyndromeOrBuilder(
+        int index);
 
     /**
      * <pre>
      * 西医诊断 western_disease_name
      * </pre>
      *
-     * <code>string western_disease_name = 9;</code>
-     * @return The westernDiseaseName.
+     * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
      */
-    java.lang.String getWesternDiseaseName();
+    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> 
+        getWesternDiseaseNameList();
     /**
      * <pre>
      * 西医诊断 western_disease_name
      * </pre>
      *
-     * <code>string western_disease_name = 9;</code>
-     * @return The bytes for westernDiseaseName.
+     * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
      */
-    com.google.protobuf.ByteString
-        getWesternDiseaseNameBytes();
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContent getWesternDiseaseName(int index);
+    /**
+     * <pre>
+     * 西医诊断 western_disease_name
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+     */
+    int getWesternDiseaseNameCount();
+    /**
+     * <pre>
+     * 西医诊断 western_disease_name
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+     */
+    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getWesternDiseaseNameOrBuilderList();
+    /**
+     * <pre>
+     * 西医诊断 western_disease_name
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getWesternDiseaseNameOrBuilder(
+        int index);
 
     /**
      * <pre>
      * 体格检查
      * </pre>
      *
-     * <code>string physical_examination = 10;</code>
-     * @return The physicalExamination.
+     * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
      */
-    java.lang.String getPhysicalExamination();
+    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> 
+        getPhysicalExaminationList();
     /**
      * <pre>
      * 体格检查
      * </pre>
      *
-     * <code>string physical_examination = 10;</code>
-     * @return The bytes for physicalExamination.
+     * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
      */
-    com.google.protobuf.ByteString
-        getPhysicalExaminationBytes();
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContent getPhysicalExamination(int index);
+    /**
+     * <pre>
+     * 体格检查
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+     */
+    int getPhysicalExaminationCount();
+    /**
+     * <pre>
+     * 体格检查
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+     */
+    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getPhysicalExaminationOrBuilderList();
+    /**
+     * <pre>
+     * 体格检查
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getPhysicalExaminationOrBuilder(
+        int index);
 
     /**
      * <pre>
-     *辅助检查
+     * 辅助检查
      * </pre>
      *
-     * <code>string auxiliary_inspection = 11;</code>
-     * @return The auxiliaryInspection.
+     * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
      */
-    java.lang.String getAuxiliaryInspection();
+    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> 
+        getAuxiliaryInspectionList();
     /**
      * <pre>
-     *辅助检查
+     * 辅助检查
      * </pre>
      *
-     * <code>string auxiliary_inspection = 11;</code>
-     * @return The bytes for auxiliaryInspection.
+     * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
      */
-    com.google.protobuf.ByteString
-        getAuxiliaryInspectionBytes();
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContent getAuxiliaryInspection(int index);
+    /**
+     * <pre>
+     * 辅助检查
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+     */
+    int getAuxiliaryInspectionCount();
+    /**
+     * <pre>
+     * 辅助检查
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+     */
+    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getAuxiliaryInspectionOrBuilderList();
+    /**
+     * <pre>
+     * 辅助检查
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getAuxiliaryInspectionOrBuilder(
+        int index);
 
     /**
      * <pre>
@@ -53012,60 +53204,132 @@ java.lang.String defaultValue) {
      * 治法治则
      * </pre>
      *
-     * <code>string treatment = 13;</code>
-     * @return The treatment.
+     * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
      */
-    java.lang.String getTreatment();
+    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> 
+        getTreatmentList();
     /**
      * <pre>
      * 治法治则
      * </pre>
      *
-     * <code>string treatment = 13;</code>
-     * @return The bytes for treatment.
+     * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
      */
-    com.google.protobuf.ByteString
-        getTreatmentBytes();
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContent getTreatment(int index);
+    /**
+     * <pre>
+     * 治法治则
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+     */
+    int getTreatmentCount();
+    /**
+     * <pre>
+     * 治法治则
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+     */
+    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getTreatmentOrBuilderList();
+    /**
+     * <pre>
+     * 治法治则
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getTreatmentOrBuilder(
+        int index);
 
     /**
      * <pre>
      * 舌 tongue
      * </pre>
      *
-     * <code>string tongue_image = 14;</code>
-     * @return The tongueImage.
+     * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
      */
-    java.lang.String getTongueImage();
+    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> 
+        getTongueImageList();
     /**
      * <pre>
      * 舌 tongue
      * </pre>
      *
-     * <code>string tongue_image = 14;</code>
-     * @return The bytes for tongueImage.
+     * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
      */
-    com.google.protobuf.ByteString
-        getTongueImageBytes();
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContent getTongueImage(int index);
+    /**
+     * <pre>
+     * 舌 tongue
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+     */
+    int getTongueImageCount();
+    /**
+     * <pre>
+     * 舌 tongue
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+     */
+    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getTongueImageOrBuilderList();
+    /**
+     * <pre>
+     * 舌 tongue
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getTongueImageOrBuilder(
+        int index);
 
     /**
      * <pre>
      * 脉 pulse
      * </pre>
      *
-     * <code>string pulse_condition = 15;</code>
-     * @return The pulseCondition.
+     * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
      */
-    java.lang.String getPulseCondition();
+    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> 
+        getPulseConditionList();
     /**
      * <pre>
      * 脉 pulse
      * </pre>
      *
-     * <code>string pulse_condition = 15;</code>
-     * @return The bytes for pulseCondition.
+     * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
      */
-    com.google.protobuf.ByteString
-        getPulseConditionBytes();
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContent getPulseCondition(int index);
+    /**
+     * <pre>
+     * 脉 pulse
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+     */
+    int getPulseConditionCount();
+    /**
+     * <pre>
+     * 脉 pulse
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+     */
+    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getPulseConditionOrBuilderList();
+    /**
+     * <pre>
+     * 脉 pulse
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getPulseConditionOrBuilder(
+        int index);
   }
   /**
    * <pre>
@@ -53085,18 +53349,18 @@ java.lang.String defaultValue) {
     }
     private MedicalHistory() {
       outpatientNo_ = "";
-      mainSuit_ = "";
-      currentMedicalHistory_ = "";
-      pastHistory_ = "";
-      chineseDiseaseName_ = "";
-      chineseSyndrome_ = "";
-      westernDiseaseName_ = "";
-      physicalExamination_ = "";
-      auxiliaryInspection_ = "";
+      mainSuit_ = java.util.Collections.emptyList();
+      currentMedicalHistory_ = java.util.Collections.emptyList();
+      pastHistory_ = java.util.Collections.emptyList();
+      chineseDiseaseName_ = java.util.Collections.emptyList();
+      chineseSyndrome_ = java.util.Collections.emptyList();
+      westernDiseaseName_ = java.util.Collections.emptyList();
+      physicalExamination_ = java.util.Collections.emptyList();
+      auxiliaryInspection_ = java.util.Collections.emptyList();
       fourDiagnostic_ = "";
-      treatment_ = "";
-      tongueImage_ = "";
-      pulseCondition_ = "";
+      treatment_ = java.util.Collections.emptyList();
+      tongueImage_ = java.util.Collections.emptyList();
+      pulseCondition_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -53198,378 +53462,490 @@ java.lang.String defaultValue) {
 
     public static final int MAIN_SUIT_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object mainSuit_ = "";
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> mainSuit_;
     /**
      * <pre>
      * 主诉
      * </pre>
      *
-     * <code>string main_suit = 4;</code>
-     * @return The mainSuit.
+     * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
      */
     @java.lang.Override
-    public java.lang.String getMainSuit() {
-      java.lang.Object ref = mainSuit_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        mainSuit_ = s;
-        return s;
-      }
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getMainSuitList() {
+      return mainSuit_;
     }
     /**
      * <pre>
      * 主诉
      * </pre>
      *
-     * <code>string main_suit = 4;</code>
-     * @return The bytes for mainSuit.
+     * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMainSuitBytes() {
-      java.lang.Object ref = mainSuit_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        mainSuit_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getMainSuitOrBuilderList() {
+      return mainSuit_;
+    }
+    /**
+     * <pre>
+     * 主诉
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+     */
+    @java.lang.Override
+    public int getMainSuitCount() {
+      return mainSuit_.size();
+    }
+    /**
+     * <pre>
+     * 主诉
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getMainSuit(int index) {
+      return mainSuit_.get(index);
+    }
+    /**
+     * <pre>
+     * 主诉
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getMainSuitOrBuilder(
+        int index) {
+      return mainSuit_.get(index);
     }
 
     public static final int CURRENT_MEDICAL_HISTORY_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object currentMedicalHistory_ = "";
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> currentMedicalHistory_;
     /**
      * <pre>
      * 现病史
      * </pre>
      *
-     * <code>string current_medical_history = 5;</code>
-     * @return The currentMedicalHistory.
+     * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
      */
     @java.lang.Override
-    public java.lang.String getCurrentMedicalHistory() {
-      java.lang.Object ref = currentMedicalHistory_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        currentMedicalHistory_ = s;
-        return s;
-      }
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getCurrentMedicalHistoryList() {
+      return currentMedicalHistory_;
     }
     /**
      * <pre>
      * 现病史
      * </pre>
      *
-     * <code>string current_medical_history = 5;</code>
-     * @return The bytes for currentMedicalHistory.
+     * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCurrentMedicalHistoryBytes() {
-      java.lang.Object ref = currentMedicalHistory_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        currentMedicalHistory_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getCurrentMedicalHistoryOrBuilderList() {
+      return currentMedicalHistory_;
+    }
+    /**
+     * <pre>
+     * 现病史
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+     */
+    @java.lang.Override
+    public int getCurrentMedicalHistoryCount() {
+      return currentMedicalHistory_.size();
+    }
+    /**
+     * <pre>
+     * 现病史
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getCurrentMedicalHistory(int index) {
+      return currentMedicalHistory_.get(index);
+    }
+    /**
+     * <pre>
+     * 现病史
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getCurrentMedicalHistoryOrBuilder(
+        int index) {
+      return currentMedicalHistory_.get(index);
     }
 
     public static final int PAST_HISTORY_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object pastHistory_ = "";
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> pastHistory_;
     /**
      * <pre>
      * 既往史
      * </pre>
      *
-     * <code>string past_history = 6;</code>
-     * @return The pastHistory.
+     * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
      */
     @java.lang.Override
-    public java.lang.String getPastHistory() {
-      java.lang.Object ref = pastHistory_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        pastHistory_ = s;
-        return s;
-      }
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getPastHistoryList() {
+      return pastHistory_;
     }
     /**
      * <pre>
      * 既往史
      * </pre>
      *
-     * <code>string past_history = 6;</code>
-     * @return The bytes for pastHistory.
+     * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPastHistoryBytes() {
-      java.lang.Object ref = pastHistory_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        pastHistory_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getPastHistoryOrBuilderList() {
+      return pastHistory_;
+    }
+    /**
+     * <pre>
+     * 既往史
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+     */
+    @java.lang.Override
+    public int getPastHistoryCount() {
+      return pastHistory_.size();
+    }
+    /**
+     * <pre>
+     * 既往史
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getPastHistory(int index) {
+      return pastHistory_.get(index);
+    }
+    /**
+     * <pre>
+     * 既往史
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getPastHistoryOrBuilder(
+        int index) {
+      return pastHistory_.get(index);
     }
 
     public static final int CHINESE_DISEASE_NAME_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object chineseDiseaseName_ = "";
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> chineseDiseaseName_;
     /**
      * <pre>
      * 中医诊断 chinese_disease_name
      * </pre>
      *
-     * <code>string chinese_disease_name = 7;</code>
-     * @return The chineseDiseaseName.
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
      */
     @java.lang.Override
-    public java.lang.String getChineseDiseaseName() {
-      java.lang.Object ref = chineseDiseaseName_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        chineseDiseaseName_ = s;
-        return s;
-      }
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getChineseDiseaseNameList() {
+      return chineseDiseaseName_;
     }
     /**
      * <pre>
      * 中医诊断 chinese_disease_name
      * </pre>
      *
-     * <code>string chinese_disease_name = 7;</code>
-     * @return The bytes for chineseDiseaseName.
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getChineseDiseaseNameBytes() {
-      java.lang.Object ref = chineseDiseaseName_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        chineseDiseaseName_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getChineseDiseaseNameOrBuilderList() {
+      return chineseDiseaseName_;
+    }
+    /**
+     * <pre>
+     * 中医诊断 chinese_disease_name
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+     */
+    @java.lang.Override
+    public int getChineseDiseaseNameCount() {
+      return chineseDiseaseName_.size();
+    }
+    /**
+     * <pre>
+     * 中医诊断 chinese_disease_name
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getChineseDiseaseName(int index) {
+      return chineseDiseaseName_.get(index);
+    }
+    /**
+     * <pre>
+     * 中医诊断 chinese_disease_name
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getChineseDiseaseNameOrBuilder(
+        int index) {
+      return chineseDiseaseName_.get(index);
     }
 
     public static final int CHINESE_SYNDROME_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object chineseSyndrome_ = "";
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> chineseSyndrome_;
     /**
      * <pre>
      * 中医证候
      * </pre>
      *
-     * <code>string chinese_syndrome = 8;</code>
-     * @return The chineseSyndrome.
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
      */
     @java.lang.Override
-    public java.lang.String getChineseSyndrome() {
-      java.lang.Object ref = chineseSyndrome_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        chineseSyndrome_ = s;
-        return s;
-      }
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getChineseSyndromeList() {
+      return chineseSyndrome_;
     }
     /**
      * <pre>
      * 中医证候
      * </pre>
      *
-     * <code>string chinese_syndrome = 8;</code>
-     * @return The bytes for chineseSyndrome.
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getChineseSyndromeBytes() {
-      java.lang.Object ref = chineseSyndrome_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        chineseSyndrome_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getChineseSyndromeOrBuilderList() {
+      return chineseSyndrome_;
+    }
+    /**
+     * <pre>
+     * 中医证候
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+     */
+    @java.lang.Override
+    public int getChineseSyndromeCount() {
+      return chineseSyndrome_.size();
+    }
+    /**
+     * <pre>
+     * 中医证候
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getChineseSyndrome(int index) {
+      return chineseSyndrome_.get(index);
+    }
+    /**
+     * <pre>
+     * 中医证候
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getChineseSyndromeOrBuilder(
+        int index) {
+      return chineseSyndrome_.get(index);
     }
 
     public static final int WESTERN_DISEASE_NAME_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object westernDiseaseName_ = "";
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> westernDiseaseName_;
     /**
      * <pre>
      * 西医诊断 western_disease_name
      * </pre>
      *
-     * <code>string western_disease_name = 9;</code>
-     * @return The westernDiseaseName.
+     * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
      */
     @java.lang.Override
-    public java.lang.String getWesternDiseaseName() {
-      java.lang.Object ref = westernDiseaseName_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        westernDiseaseName_ = s;
-        return s;
-      }
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getWesternDiseaseNameList() {
+      return westernDiseaseName_;
     }
     /**
      * <pre>
      * 西医诊断 western_disease_name
      * </pre>
      *
-     * <code>string western_disease_name = 9;</code>
-     * @return The bytes for westernDiseaseName.
+     * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getWesternDiseaseNameBytes() {
-      java.lang.Object ref = westernDiseaseName_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        westernDiseaseName_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getWesternDiseaseNameOrBuilderList() {
+      return westernDiseaseName_;
+    }
+    /**
+     * <pre>
+     * 西医诊断 western_disease_name
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+     */
+    @java.lang.Override
+    public int getWesternDiseaseNameCount() {
+      return westernDiseaseName_.size();
+    }
+    /**
+     * <pre>
+     * 西医诊断 western_disease_name
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getWesternDiseaseName(int index) {
+      return westernDiseaseName_.get(index);
+    }
+    /**
+     * <pre>
+     * 西医诊断 western_disease_name
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getWesternDiseaseNameOrBuilder(
+        int index) {
+      return westernDiseaseName_.get(index);
     }
 
     public static final int PHYSICAL_EXAMINATION_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object physicalExamination_ = "";
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> physicalExamination_;
     /**
      * <pre>
      * 体格检查
      * </pre>
      *
-     * <code>string physical_examination = 10;</code>
-     * @return The physicalExamination.
+     * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
      */
     @java.lang.Override
-    public java.lang.String getPhysicalExamination() {
-      java.lang.Object ref = physicalExamination_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        physicalExamination_ = s;
-        return s;
-      }
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getPhysicalExaminationList() {
+      return physicalExamination_;
     }
     /**
      * <pre>
      * 体格检查
      * </pre>
      *
-     * <code>string physical_examination = 10;</code>
-     * @return The bytes for physicalExamination.
+     * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPhysicalExaminationBytes() {
-      java.lang.Object ref = physicalExamination_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        physicalExamination_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getPhysicalExaminationOrBuilderList() {
+      return physicalExamination_;
+    }
+    /**
+     * <pre>
+     * 体格检查
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+     */
+    @java.lang.Override
+    public int getPhysicalExaminationCount() {
+      return physicalExamination_.size();
+    }
+    /**
+     * <pre>
+     * 体格检查
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getPhysicalExamination(int index) {
+      return physicalExamination_.get(index);
+    }
+    /**
+     * <pre>
+     * 体格检查
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getPhysicalExaminationOrBuilder(
+        int index) {
+      return physicalExamination_.get(index);
     }
 
     public static final int AUXILIARY_INSPECTION_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object auxiliaryInspection_ = "";
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> auxiliaryInspection_;
     /**
      * <pre>
-     *辅助检查
+     * 辅助检查
      * </pre>
      *
-     * <code>string auxiliary_inspection = 11;</code>
-     * @return The auxiliaryInspection.
+     * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
      */
     @java.lang.Override
-    public java.lang.String getAuxiliaryInspection() {
-      java.lang.Object ref = auxiliaryInspection_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        auxiliaryInspection_ = s;
-        return s;
-      }
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getAuxiliaryInspectionList() {
+      return auxiliaryInspection_;
     }
     /**
      * <pre>
-     *辅助检查
+     * 辅助检查
      * </pre>
      *
-     * <code>string auxiliary_inspection = 11;</code>
-     * @return The bytes for auxiliaryInspection.
+     * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getAuxiliaryInspectionBytes() {
-      java.lang.Object ref = auxiliaryInspection_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        auxiliaryInspection_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getAuxiliaryInspectionOrBuilderList() {
+      return auxiliaryInspection_;
+    }
+    /**
+     * <pre>
+     * 辅助检查
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+     */
+    @java.lang.Override
+    public int getAuxiliaryInspectionCount() {
+      return auxiliaryInspection_.size();
+    }
+    /**
+     * <pre>
+     * 辅助检查
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getAuxiliaryInspection(int index) {
+      return auxiliaryInspection_.get(index);
+    }
+    /**
+     * <pre>
+     * 辅助检查
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getAuxiliaryInspectionOrBuilder(
+        int index) {
+      return auxiliaryInspection_.get(index);
     }
 
     public static final int FOUR_DIAGNOSTIC_FIELD_NUMBER = 12;
@@ -53621,143 +53997,185 @@ java.lang.String defaultValue) {
 
     public static final int TREATMENT_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object treatment_ = "";
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> treatment_;
     /**
      * <pre>
      * 治法治则
      * </pre>
      *
-     * <code>string treatment = 13;</code>
-     * @return The treatment.
+     * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
      */
     @java.lang.Override
-    public java.lang.String getTreatment() {
-      java.lang.Object ref = treatment_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        treatment_ = s;
-        return s;
-      }
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getTreatmentList() {
+      return treatment_;
     }
     /**
      * <pre>
      * 治法治则
      * </pre>
      *
-     * <code>string treatment = 13;</code>
-     * @return The bytes for treatment.
+     * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getTreatmentBytes() {
-      java.lang.Object ref = treatment_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        treatment_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getTreatmentOrBuilderList() {
+      return treatment_;
+    }
+    /**
+     * <pre>
+     * 治法治则
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+     */
+    @java.lang.Override
+    public int getTreatmentCount() {
+      return treatment_.size();
+    }
+    /**
+     * <pre>
+     * 治法治则
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getTreatment(int index) {
+      return treatment_.get(index);
+    }
+    /**
+     * <pre>
+     * 治法治则
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getTreatmentOrBuilder(
+        int index) {
+      return treatment_.get(index);
     }
 
     public static final int TONGUE_IMAGE_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object tongueImage_ = "";
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> tongueImage_;
     /**
      * <pre>
      * 舌 tongue
      * </pre>
      *
-     * <code>string tongue_image = 14;</code>
-     * @return The tongueImage.
+     * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
      */
     @java.lang.Override
-    public java.lang.String getTongueImage() {
-      java.lang.Object ref = tongueImage_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        tongueImage_ = s;
-        return s;
-      }
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getTongueImageList() {
+      return tongueImage_;
     }
     /**
      * <pre>
      * 舌 tongue
      * </pre>
      *
-     * <code>string tongue_image = 14;</code>
-     * @return The bytes for tongueImage.
+     * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getTongueImageBytes() {
-      java.lang.Object ref = tongueImage_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        tongueImage_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getTongueImageOrBuilderList() {
+      return tongueImage_;
+    }
+    /**
+     * <pre>
+     * 舌 tongue
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+     */
+    @java.lang.Override
+    public int getTongueImageCount() {
+      return tongueImage_.size();
+    }
+    /**
+     * <pre>
+     * 舌 tongue
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getTongueImage(int index) {
+      return tongueImage_.get(index);
+    }
+    /**
+     * <pre>
+     * 舌 tongue
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getTongueImageOrBuilder(
+        int index) {
+      return tongueImage_.get(index);
     }
 
     public static final int PULSE_CONDITION_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object pulseCondition_ = "";
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> pulseCondition_;
     /**
      * <pre>
      * 脉 pulse
      * </pre>
      *
-     * <code>string pulse_condition = 15;</code>
-     * @return The pulseCondition.
+     * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
      */
     @java.lang.Override
-    public java.lang.String getPulseCondition() {
-      java.lang.Object ref = pulseCondition_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        pulseCondition_ = s;
-        return s;
-      }
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getPulseConditionList() {
+      return pulseCondition_;
     }
     /**
      * <pre>
      * 脉 pulse
      * </pre>
      *
-     * <code>string pulse_condition = 15;</code>
-     * @return The bytes for pulseCondition.
+     * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPulseConditionBytes() {
-      java.lang.Object ref = pulseCondition_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        pulseCondition_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+        getPulseConditionOrBuilderList() {
+      return pulseCondition_;
+    }
+    /**
+     * <pre>
+     * 脉 pulse
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+     */
+    @java.lang.Override
+    public int getPulseConditionCount() {
+      return pulseCondition_.size();
+    }
+    /**
+     * <pre>
+     * 脉 pulse
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getPulseCondition(int index) {
+      return pulseCondition_.get(index);
+    }
+    /**
+     * <pre>
+     * 脉 pulse
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getPulseConditionOrBuilder(
+        int index) {
+      return pulseCondition_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -53783,41 +54201,41 @@ java.lang.String defaultValue) {
       if (visitTime_ != 0L) {
         output.writeInt64(3, visitTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mainSuit_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, mainSuit_);
+      for (int i = 0; i < mainSuit_.size(); i++) {
+        output.writeMessage(4, mainSuit_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentMedicalHistory_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, currentMedicalHistory_);
+      for (int i = 0; i < currentMedicalHistory_.size(); i++) {
+        output.writeMessage(5, currentMedicalHistory_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pastHistory_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, pastHistory_);
+      for (int i = 0; i < pastHistory_.size(); i++) {
+        output.writeMessage(6, pastHistory_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(chineseDiseaseName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, chineseDiseaseName_);
+      for (int i = 0; i < chineseDiseaseName_.size(); i++) {
+        output.writeMessage(7, chineseDiseaseName_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(chineseSyndrome_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, chineseSyndrome_);
+      for (int i = 0; i < chineseSyndrome_.size(); i++) {
+        output.writeMessage(8, chineseSyndrome_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(westernDiseaseName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, westernDiseaseName_);
+      for (int i = 0; i < westernDiseaseName_.size(); i++) {
+        output.writeMessage(9, westernDiseaseName_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physicalExamination_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, physicalExamination_);
+      for (int i = 0; i < physicalExamination_.size(); i++) {
+        output.writeMessage(10, physicalExamination_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auxiliaryInspection_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, auxiliaryInspection_);
+      for (int i = 0; i < auxiliaryInspection_.size(); i++) {
+        output.writeMessage(11, auxiliaryInspection_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(fourDiagnostic_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 12, fourDiagnostic_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(treatment_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, treatment_);
+      for (int i = 0; i < treatment_.size(); i++) {
+        output.writeMessage(13, treatment_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tongueImage_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, tongueImage_);
+      for (int i = 0; i < tongueImage_.size(); i++) {
+        output.writeMessage(14, tongueImage_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pulseCondition_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, pulseCondition_);
+      for (int i = 0; i < pulseCondition_.size(); i++) {
+        output.writeMessage(15, pulseCondition_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -53839,41 +54257,52 @@ java.lang.String defaultValue) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(3, visitTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mainSuit_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, mainSuit_);
+      for (int i = 0; i < mainSuit_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, mainSuit_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentMedicalHistory_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, currentMedicalHistory_);
+      for (int i = 0; i < currentMedicalHistory_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(5, currentMedicalHistory_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pastHistory_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, pastHistory_);
+      for (int i = 0; i < pastHistory_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(6, pastHistory_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(chineseDiseaseName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, chineseDiseaseName_);
+      for (int i = 0; i < chineseDiseaseName_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(7, chineseDiseaseName_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(chineseSyndrome_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, chineseSyndrome_);
+      for (int i = 0; i < chineseSyndrome_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(8, chineseSyndrome_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(westernDiseaseName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, westernDiseaseName_);
+      for (int i = 0; i < westernDiseaseName_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(9, westernDiseaseName_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physicalExamination_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, physicalExamination_);
+      for (int i = 0; i < physicalExamination_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(10, physicalExamination_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auxiliaryInspection_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, auxiliaryInspection_);
+      for (int i = 0; i < auxiliaryInspection_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, auxiliaryInspection_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(fourDiagnostic_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, fourDiagnostic_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(treatment_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, treatment_);
+      for (int i = 0; i < treatment_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, treatment_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tongueImage_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, tongueImage_);
+      for (int i = 0; i < tongueImage_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(14, tongueImage_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pulseCondition_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, pulseCondition_);
+      for (int i = 0; i < pulseCondition_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(15, pulseCondition_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -53896,30 +54325,30 @@ java.lang.String defaultValue) {
           .equals(other.getOutpatientNo())) return false;
       if (getVisitTime()
           != other.getVisitTime()) return false;
-      if (!getMainSuit()
-          .equals(other.getMainSuit())) return false;
-      if (!getCurrentMedicalHistory()
-          .equals(other.getCurrentMedicalHistory())) return false;
-      if (!getPastHistory()
-          .equals(other.getPastHistory())) return false;
-      if (!getChineseDiseaseName()
-          .equals(other.getChineseDiseaseName())) return false;
-      if (!getChineseSyndrome()
-          .equals(other.getChineseSyndrome())) return false;
-      if (!getWesternDiseaseName()
-          .equals(other.getWesternDiseaseName())) return false;
-      if (!getPhysicalExamination()
-          .equals(other.getPhysicalExamination())) return false;
-      if (!getAuxiliaryInspection()
-          .equals(other.getAuxiliaryInspection())) return false;
+      if (!getMainSuitList()
+          .equals(other.getMainSuitList())) return false;
+      if (!getCurrentMedicalHistoryList()
+          .equals(other.getCurrentMedicalHistoryList())) return false;
+      if (!getPastHistoryList()
+          .equals(other.getPastHistoryList())) return false;
+      if (!getChineseDiseaseNameList()
+          .equals(other.getChineseDiseaseNameList())) return false;
+      if (!getChineseSyndromeList()
+          .equals(other.getChineseSyndromeList())) return false;
+      if (!getWesternDiseaseNameList()
+          .equals(other.getWesternDiseaseNameList())) return false;
+      if (!getPhysicalExaminationList()
+          .equals(other.getPhysicalExaminationList())) return false;
+      if (!getAuxiliaryInspectionList()
+          .equals(other.getAuxiliaryInspectionList())) return false;
       if (!getFourDiagnostic()
           .equals(other.getFourDiagnostic())) return false;
-      if (!getTreatment()
-          .equals(other.getTreatment())) return false;
-      if (!getTongueImage()
-          .equals(other.getTongueImage())) return false;
-      if (!getPulseCondition()
-          .equals(other.getPulseCondition())) return false;
+      if (!getTreatmentList()
+          .equals(other.getTreatmentList())) return false;
+      if (!getTongueImageList()
+          .equals(other.getTongueImageList())) return false;
+      if (!getPulseConditionList()
+          .equals(other.getPulseConditionList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -53939,30 +54368,52 @@ java.lang.String defaultValue) {
       hash = (37 * hash) + VISIT_TIME_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getVisitTime());
-      hash = (37 * hash) + MAIN_SUIT_FIELD_NUMBER;
-      hash = (53 * hash) + getMainSuit().hashCode();
-      hash = (37 * hash) + CURRENT_MEDICAL_HISTORY_FIELD_NUMBER;
-      hash = (53 * hash) + getCurrentMedicalHistory().hashCode();
-      hash = (37 * hash) + PAST_HISTORY_FIELD_NUMBER;
-      hash = (53 * hash) + getPastHistory().hashCode();
-      hash = (37 * hash) + CHINESE_DISEASE_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getChineseDiseaseName().hashCode();
-      hash = (37 * hash) + CHINESE_SYNDROME_FIELD_NUMBER;
-      hash = (53 * hash) + getChineseSyndrome().hashCode();
-      hash = (37 * hash) + WESTERN_DISEASE_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getWesternDiseaseName().hashCode();
-      hash = (37 * hash) + PHYSICAL_EXAMINATION_FIELD_NUMBER;
-      hash = (53 * hash) + getPhysicalExamination().hashCode();
-      hash = (37 * hash) + AUXILIARY_INSPECTION_FIELD_NUMBER;
-      hash = (53 * hash) + getAuxiliaryInspection().hashCode();
+      if (getMainSuitCount() > 0) {
+        hash = (37 * hash) + MAIN_SUIT_FIELD_NUMBER;
+        hash = (53 * hash) + getMainSuitList().hashCode();
+      }
+      if (getCurrentMedicalHistoryCount() > 0) {
+        hash = (37 * hash) + CURRENT_MEDICAL_HISTORY_FIELD_NUMBER;
+        hash = (53 * hash) + getCurrentMedicalHistoryList().hashCode();
+      }
+      if (getPastHistoryCount() > 0) {
+        hash = (37 * hash) + PAST_HISTORY_FIELD_NUMBER;
+        hash = (53 * hash) + getPastHistoryList().hashCode();
+      }
+      if (getChineseDiseaseNameCount() > 0) {
+        hash = (37 * hash) + CHINESE_DISEASE_NAME_FIELD_NUMBER;
+        hash = (53 * hash) + getChineseDiseaseNameList().hashCode();
+      }
+      if (getChineseSyndromeCount() > 0) {
+        hash = (37 * hash) + CHINESE_SYNDROME_FIELD_NUMBER;
+        hash = (53 * hash) + getChineseSyndromeList().hashCode();
+      }
+      if (getWesternDiseaseNameCount() > 0) {
+        hash = (37 * hash) + WESTERN_DISEASE_NAME_FIELD_NUMBER;
+        hash = (53 * hash) + getWesternDiseaseNameList().hashCode();
+      }
+      if (getPhysicalExaminationCount() > 0) {
+        hash = (37 * hash) + PHYSICAL_EXAMINATION_FIELD_NUMBER;
+        hash = (53 * hash) + getPhysicalExaminationList().hashCode();
+      }
+      if (getAuxiliaryInspectionCount() > 0) {
+        hash = (37 * hash) + AUXILIARY_INSPECTION_FIELD_NUMBER;
+        hash = (53 * hash) + getAuxiliaryInspectionList().hashCode();
+      }
       hash = (37 * hash) + FOUR_DIAGNOSTIC_FIELD_NUMBER;
       hash = (53 * hash) + getFourDiagnostic().hashCode();
-      hash = (37 * hash) + TREATMENT_FIELD_NUMBER;
-      hash = (53 * hash) + getTreatment().hashCode();
-      hash = (37 * hash) + TONGUE_IMAGE_FIELD_NUMBER;
-      hash = (53 * hash) + getTongueImage().hashCode();
-      hash = (37 * hash) + PULSE_CONDITION_FIELD_NUMBER;
-      hash = (53 * hash) + getPulseCondition().hashCode();
+      if (getTreatmentCount() > 0) {
+        hash = (37 * hash) + TREATMENT_FIELD_NUMBER;
+        hash = (53 * hash) + getTreatmentList().hashCode();
+      }
+      if (getTongueImageCount() > 0) {
+        hash = (37 * hash) + TONGUE_IMAGE_FIELD_NUMBER;
+        hash = (53 * hash) + getTongueImageList().hashCode();
+      }
+      if (getPulseConditionCount() > 0) {
+        hash = (37 * hash) + PULSE_CONDITION_FIELD_NUMBER;
+        hash = (53 * hash) + getPulseConditionList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -54101,18 +54552,84 @@ java.lang.String defaultValue) {
         medicalRecordId_ = 0L;
         outpatientNo_ = "";
         visitTime_ = 0L;
-        mainSuit_ = "";
-        currentMedicalHistory_ = "";
-        pastHistory_ = "";
-        chineseDiseaseName_ = "";
-        chineseSyndrome_ = "";
-        westernDiseaseName_ = "";
-        physicalExamination_ = "";
-        auxiliaryInspection_ = "";
+        if (mainSuitBuilder_ == null) {
+          mainSuit_ = java.util.Collections.emptyList();
+        } else {
+          mainSuit_ = null;
+          mainSuitBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
+        if (currentMedicalHistoryBuilder_ == null) {
+          currentMedicalHistory_ = java.util.Collections.emptyList();
+        } else {
+          currentMedicalHistory_ = null;
+          currentMedicalHistoryBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000010);
+        if (pastHistoryBuilder_ == null) {
+          pastHistory_ = java.util.Collections.emptyList();
+        } else {
+          pastHistory_ = null;
+          pastHistoryBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000020);
+        if (chineseDiseaseNameBuilder_ == null) {
+          chineseDiseaseName_ = java.util.Collections.emptyList();
+        } else {
+          chineseDiseaseName_ = null;
+          chineseDiseaseNameBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000040);
+        if (chineseSyndromeBuilder_ == null) {
+          chineseSyndrome_ = java.util.Collections.emptyList();
+        } else {
+          chineseSyndrome_ = null;
+          chineseSyndromeBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000080);
+        if (westernDiseaseNameBuilder_ == null) {
+          westernDiseaseName_ = java.util.Collections.emptyList();
+        } else {
+          westernDiseaseName_ = null;
+          westernDiseaseNameBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000100);
+        if (physicalExaminationBuilder_ == null) {
+          physicalExamination_ = java.util.Collections.emptyList();
+        } else {
+          physicalExamination_ = null;
+          physicalExaminationBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000200);
+        if (auxiliaryInspectionBuilder_ == null) {
+          auxiliaryInspection_ = java.util.Collections.emptyList();
+        } else {
+          auxiliaryInspection_ = null;
+          auxiliaryInspectionBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000400);
         fourDiagnostic_ = "";
-        treatment_ = "";
-        tongueImage_ = "";
-        pulseCondition_ = "";
+        if (treatmentBuilder_ == null) {
+          treatment_ = java.util.Collections.emptyList();
+        } else {
+          treatment_ = null;
+          treatmentBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00001000);
+        if (tongueImageBuilder_ == null) {
+          tongueImage_ = java.util.Collections.emptyList();
+        } else {
+          tongueImage_ = null;
+          tongueImageBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00002000);
+        if (pulseConditionBuilder_ == null) {
+          pulseCondition_ = java.util.Collections.emptyList();
+        } else {
+          pulseCondition_ = null;
+          pulseConditionBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00004000);
         return this;
       }
 
@@ -54139,9 +54656,112 @@ java.lang.String defaultValue) {
       @java.lang.Override
       public apollo.open_consultation.OpenConsultationOuterClass.MedicalHistory buildPartial() {
         apollo.open_consultation.OpenConsultationOuterClass.MedicalHistory result = new apollo.open_consultation.OpenConsultationOuterClass.MedicalHistory(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.open_consultation.OpenConsultationOuterClass.MedicalHistory result) {
+        if (mainSuitBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            mainSuit_ = java.util.Collections.unmodifiableList(mainSuit_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.mainSuit_ = mainSuit_;
+        } else {
+          result.mainSuit_ = mainSuitBuilder_.build();
+        }
+        if (currentMedicalHistoryBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0)) {
+            currentMedicalHistory_ = java.util.Collections.unmodifiableList(currentMedicalHistory_);
+            bitField0_ = (bitField0_ & ~0x00000010);
+          }
+          result.currentMedicalHistory_ = currentMedicalHistory_;
+        } else {
+          result.currentMedicalHistory_ = currentMedicalHistoryBuilder_.build();
+        }
+        if (pastHistoryBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0)) {
+            pastHistory_ = java.util.Collections.unmodifiableList(pastHistory_);
+            bitField0_ = (bitField0_ & ~0x00000020);
+          }
+          result.pastHistory_ = pastHistory_;
+        } else {
+          result.pastHistory_ = pastHistoryBuilder_.build();
+        }
+        if (chineseDiseaseNameBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0)) {
+            chineseDiseaseName_ = java.util.Collections.unmodifiableList(chineseDiseaseName_);
+            bitField0_ = (bitField0_ & ~0x00000040);
+          }
+          result.chineseDiseaseName_ = chineseDiseaseName_;
+        } else {
+          result.chineseDiseaseName_ = chineseDiseaseNameBuilder_.build();
+        }
+        if (chineseSyndromeBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0)) {
+            chineseSyndrome_ = java.util.Collections.unmodifiableList(chineseSyndrome_);
+            bitField0_ = (bitField0_ & ~0x00000080);
+          }
+          result.chineseSyndrome_ = chineseSyndrome_;
+        } else {
+          result.chineseSyndrome_ = chineseSyndromeBuilder_.build();
+        }
+        if (westernDiseaseNameBuilder_ == null) {
+          if (((bitField0_ & 0x00000100) != 0)) {
+            westernDiseaseName_ = java.util.Collections.unmodifiableList(westernDiseaseName_);
+            bitField0_ = (bitField0_ & ~0x00000100);
+          }
+          result.westernDiseaseName_ = westernDiseaseName_;
+        } else {
+          result.westernDiseaseName_ = westernDiseaseNameBuilder_.build();
+        }
+        if (physicalExaminationBuilder_ == null) {
+          if (((bitField0_ & 0x00000200) != 0)) {
+            physicalExamination_ = java.util.Collections.unmodifiableList(physicalExamination_);
+            bitField0_ = (bitField0_ & ~0x00000200);
+          }
+          result.physicalExamination_ = physicalExamination_;
+        } else {
+          result.physicalExamination_ = physicalExaminationBuilder_.build();
+        }
+        if (auxiliaryInspectionBuilder_ == null) {
+          if (((bitField0_ & 0x00000400) != 0)) {
+            auxiliaryInspection_ = java.util.Collections.unmodifiableList(auxiliaryInspection_);
+            bitField0_ = (bitField0_ & ~0x00000400);
+          }
+          result.auxiliaryInspection_ = auxiliaryInspection_;
+        } else {
+          result.auxiliaryInspection_ = auxiliaryInspectionBuilder_.build();
+        }
+        if (treatmentBuilder_ == null) {
+          if (((bitField0_ & 0x00001000) != 0)) {
+            treatment_ = java.util.Collections.unmodifiableList(treatment_);
+            bitField0_ = (bitField0_ & ~0x00001000);
+          }
+          result.treatment_ = treatment_;
+        } else {
+          result.treatment_ = treatmentBuilder_.build();
+        }
+        if (tongueImageBuilder_ == null) {
+          if (((bitField0_ & 0x00002000) != 0)) {
+            tongueImage_ = java.util.Collections.unmodifiableList(tongueImage_);
+            bitField0_ = (bitField0_ & ~0x00002000);
+          }
+          result.tongueImage_ = tongueImage_;
+        } else {
+          result.tongueImage_ = tongueImageBuilder_.build();
+        }
+        if (pulseConditionBuilder_ == null) {
+          if (((bitField0_ & 0x00004000) != 0)) {
+            pulseCondition_ = java.util.Collections.unmodifiableList(pulseCondition_);
+            bitField0_ = (bitField0_ & ~0x00004000);
+          }
+          result.pulseCondition_ = pulseCondition_;
+        } else {
+          result.pulseCondition_ = pulseConditionBuilder_.build();
+        }
       }
 
       private void buildPartial0(apollo.open_consultation.OpenConsultationOuterClass.MedicalHistory result) {
@@ -54155,41 +54775,8 @@ java.lang.String defaultValue) {
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.visitTime_ = visitTime_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.mainSuit_ = mainSuit_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.currentMedicalHistory_ = currentMedicalHistory_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.pastHistory_ = pastHistory_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.chineseDiseaseName_ = chineseDiseaseName_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.chineseSyndrome_ = chineseSyndrome_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.westernDiseaseName_ = westernDiseaseName_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.physicalExamination_ = physicalExamination_;
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.auxiliaryInspection_ = auxiliaryInspection_;
-        }
         if (((from_bitField0_ & 0x00000800) != 0)) {
           result.fourDiagnostic_ = fourDiagnostic_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.treatment_ = treatment_;
-        }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.tongueImage_ = tongueImage_;
-        }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.pulseCondition_ = pulseCondition_;
         }
       }
 
@@ -54248,65 +54835,296 @@ java.lang.String defaultValue) {
         if (other.getVisitTime() != 0L) {
           setVisitTime(other.getVisitTime());
         }
-        if (!other.getMainSuit().isEmpty()) {
-          mainSuit_ = other.mainSuit_;
-          bitField0_ |= 0x00000008;
-          onChanged();
+        if (mainSuitBuilder_ == null) {
+          if (!other.mainSuit_.isEmpty()) {
+            if (mainSuit_.isEmpty()) {
+              mainSuit_ = other.mainSuit_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureMainSuitIsMutable();
+              mainSuit_.addAll(other.mainSuit_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.mainSuit_.isEmpty()) {
+            if (mainSuitBuilder_.isEmpty()) {
+              mainSuitBuilder_.dispose();
+              mainSuitBuilder_ = null;
+              mainSuit_ = other.mainSuit_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              mainSuitBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getMainSuitFieldBuilder() : null;
+            } else {
+              mainSuitBuilder_.addAllMessages(other.mainSuit_);
+            }
+          }
         }
-        if (!other.getCurrentMedicalHistory().isEmpty()) {
-          currentMedicalHistory_ = other.currentMedicalHistory_;
-          bitField0_ |= 0x00000010;
-          onChanged();
+        if (currentMedicalHistoryBuilder_ == null) {
+          if (!other.currentMedicalHistory_.isEmpty()) {
+            if (currentMedicalHistory_.isEmpty()) {
+              currentMedicalHistory_ = other.currentMedicalHistory_;
+              bitField0_ = (bitField0_ & ~0x00000010);
+            } else {
+              ensureCurrentMedicalHistoryIsMutable();
+              currentMedicalHistory_.addAll(other.currentMedicalHistory_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.currentMedicalHistory_.isEmpty()) {
+            if (currentMedicalHistoryBuilder_.isEmpty()) {
+              currentMedicalHistoryBuilder_.dispose();
+              currentMedicalHistoryBuilder_ = null;
+              currentMedicalHistory_ = other.currentMedicalHistory_;
+              bitField0_ = (bitField0_ & ~0x00000010);
+              currentMedicalHistoryBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getCurrentMedicalHistoryFieldBuilder() : null;
+            } else {
+              currentMedicalHistoryBuilder_.addAllMessages(other.currentMedicalHistory_);
+            }
+          }
         }
-        if (!other.getPastHistory().isEmpty()) {
-          pastHistory_ = other.pastHistory_;
-          bitField0_ |= 0x00000020;
-          onChanged();
+        if (pastHistoryBuilder_ == null) {
+          if (!other.pastHistory_.isEmpty()) {
+            if (pastHistory_.isEmpty()) {
+              pastHistory_ = other.pastHistory_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+            } else {
+              ensurePastHistoryIsMutable();
+              pastHistory_.addAll(other.pastHistory_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.pastHistory_.isEmpty()) {
+            if (pastHistoryBuilder_.isEmpty()) {
+              pastHistoryBuilder_.dispose();
+              pastHistoryBuilder_ = null;
+              pastHistory_ = other.pastHistory_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+              pastHistoryBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getPastHistoryFieldBuilder() : null;
+            } else {
+              pastHistoryBuilder_.addAllMessages(other.pastHistory_);
+            }
+          }
         }
-        if (!other.getChineseDiseaseName().isEmpty()) {
-          chineseDiseaseName_ = other.chineseDiseaseName_;
-          bitField0_ |= 0x00000040;
-          onChanged();
+        if (chineseDiseaseNameBuilder_ == null) {
+          if (!other.chineseDiseaseName_.isEmpty()) {
+            if (chineseDiseaseName_.isEmpty()) {
+              chineseDiseaseName_ = other.chineseDiseaseName_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+            } else {
+              ensureChineseDiseaseNameIsMutable();
+              chineseDiseaseName_.addAll(other.chineseDiseaseName_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.chineseDiseaseName_.isEmpty()) {
+            if (chineseDiseaseNameBuilder_.isEmpty()) {
+              chineseDiseaseNameBuilder_.dispose();
+              chineseDiseaseNameBuilder_ = null;
+              chineseDiseaseName_ = other.chineseDiseaseName_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+              chineseDiseaseNameBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getChineseDiseaseNameFieldBuilder() : null;
+            } else {
+              chineseDiseaseNameBuilder_.addAllMessages(other.chineseDiseaseName_);
+            }
+          }
         }
-        if (!other.getChineseSyndrome().isEmpty()) {
-          chineseSyndrome_ = other.chineseSyndrome_;
-          bitField0_ |= 0x00000080;
-          onChanged();
+        if (chineseSyndromeBuilder_ == null) {
+          if (!other.chineseSyndrome_.isEmpty()) {
+            if (chineseSyndrome_.isEmpty()) {
+              chineseSyndrome_ = other.chineseSyndrome_;
+              bitField0_ = (bitField0_ & ~0x00000080);
+            } else {
+              ensureChineseSyndromeIsMutable();
+              chineseSyndrome_.addAll(other.chineseSyndrome_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.chineseSyndrome_.isEmpty()) {
+            if (chineseSyndromeBuilder_.isEmpty()) {
+              chineseSyndromeBuilder_.dispose();
+              chineseSyndromeBuilder_ = null;
+              chineseSyndrome_ = other.chineseSyndrome_;
+              bitField0_ = (bitField0_ & ~0x00000080);
+              chineseSyndromeBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getChineseSyndromeFieldBuilder() : null;
+            } else {
+              chineseSyndromeBuilder_.addAllMessages(other.chineseSyndrome_);
+            }
+          }
         }
-        if (!other.getWesternDiseaseName().isEmpty()) {
-          westernDiseaseName_ = other.westernDiseaseName_;
-          bitField0_ |= 0x00000100;
-          onChanged();
+        if (westernDiseaseNameBuilder_ == null) {
+          if (!other.westernDiseaseName_.isEmpty()) {
+            if (westernDiseaseName_.isEmpty()) {
+              westernDiseaseName_ = other.westernDiseaseName_;
+              bitField0_ = (bitField0_ & ~0x00000100);
+            } else {
+              ensureWesternDiseaseNameIsMutable();
+              westernDiseaseName_.addAll(other.westernDiseaseName_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.westernDiseaseName_.isEmpty()) {
+            if (westernDiseaseNameBuilder_.isEmpty()) {
+              westernDiseaseNameBuilder_.dispose();
+              westernDiseaseNameBuilder_ = null;
+              westernDiseaseName_ = other.westernDiseaseName_;
+              bitField0_ = (bitField0_ & ~0x00000100);
+              westernDiseaseNameBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getWesternDiseaseNameFieldBuilder() : null;
+            } else {
+              westernDiseaseNameBuilder_.addAllMessages(other.westernDiseaseName_);
+            }
+          }
         }
-        if (!other.getPhysicalExamination().isEmpty()) {
-          physicalExamination_ = other.physicalExamination_;
-          bitField0_ |= 0x00000200;
-          onChanged();
+        if (physicalExaminationBuilder_ == null) {
+          if (!other.physicalExamination_.isEmpty()) {
+            if (physicalExamination_.isEmpty()) {
+              physicalExamination_ = other.physicalExamination_;
+              bitField0_ = (bitField0_ & ~0x00000200);
+            } else {
+              ensurePhysicalExaminationIsMutable();
+              physicalExamination_.addAll(other.physicalExamination_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.physicalExamination_.isEmpty()) {
+            if (physicalExaminationBuilder_.isEmpty()) {
+              physicalExaminationBuilder_.dispose();
+              physicalExaminationBuilder_ = null;
+              physicalExamination_ = other.physicalExamination_;
+              bitField0_ = (bitField0_ & ~0x00000200);
+              physicalExaminationBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getPhysicalExaminationFieldBuilder() : null;
+            } else {
+              physicalExaminationBuilder_.addAllMessages(other.physicalExamination_);
+            }
+          }
         }
-        if (!other.getAuxiliaryInspection().isEmpty()) {
-          auxiliaryInspection_ = other.auxiliaryInspection_;
-          bitField0_ |= 0x00000400;
-          onChanged();
+        if (auxiliaryInspectionBuilder_ == null) {
+          if (!other.auxiliaryInspection_.isEmpty()) {
+            if (auxiliaryInspection_.isEmpty()) {
+              auxiliaryInspection_ = other.auxiliaryInspection_;
+              bitField0_ = (bitField0_ & ~0x00000400);
+            } else {
+              ensureAuxiliaryInspectionIsMutable();
+              auxiliaryInspection_.addAll(other.auxiliaryInspection_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.auxiliaryInspection_.isEmpty()) {
+            if (auxiliaryInspectionBuilder_.isEmpty()) {
+              auxiliaryInspectionBuilder_.dispose();
+              auxiliaryInspectionBuilder_ = null;
+              auxiliaryInspection_ = other.auxiliaryInspection_;
+              bitField0_ = (bitField0_ & ~0x00000400);
+              auxiliaryInspectionBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getAuxiliaryInspectionFieldBuilder() : null;
+            } else {
+              auxiliaryInspectionBuilder_.addAllMessages(other.auxiliaryInspection_);
+            }
+          }
         }
         if (!other.getFourDiagnostic().isEmpty()) {
           fourDiagnostic_ = other.fourDiagnostic_;
           bitField0_ |= 0x00000800;
           onChanged();
         }
-        if (!other.getTreatment().isEmpty()) {
-          treatment_ = other.treatment_;
-          bitField0_ |= 0x00001000;
-          onChanged();
+        if (treatmentBuilder_ == null) {
+          if (!other.treatment_.isEmpty()) {
+            if (treatment_.isEmpty()) {
+              treatment_ = other.treatment_;
+              bitField0_ = (bitField0_ & ~0x00001000);
+            } else {
+              ensureTreatmentIsMutable();
+              treatment_.addAll(other.treatment_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.treatment_.isEmpty()) {
+            if (treatmentBuilder_.isEmpty()) {
+              treatmentBuilder_.dispose();
+              treatmentBuilder_ = null;
+              treatment_ = other.treatment_;
+              bitField0_ = (bitField0_ & ~0x00001000);
+              treatmentBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getTreatmentFieldBuilder() : null;
+            } else {
+              treatmentBuilder_.addAllMessages(other.treatment_);
+            }
+          }
         }
-        if (!other.getTongueImage().isEmpty()) {
-          tongueImage_ = other.tongueImage_;
-          bitField0_ |= 0x00002000;
-          onChanged();
+        if (tongueImageBuilder_ == null) {
+          if (!other.tongueImage_.isEmpty()) {
+            if (tongueImage_.isEmpty()) {
+              tongueImage_ = other.tongueImage_;
+              bitField0_ = (bitField0_ & ~0x00002000);
+            } else {
+              ensureTongueImageIsMutable();
+              tongueImage_.addAll(other.tongueImage_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.tongueImage_.isEmpty()) {
+            if (tongueImageBuilder_.isEmpty()) {
+              tongueImageBuilder_.dispose();
+              tongueImageBuilder_ = null;
+              tongueImage_ = other.tongueImage_;
+              bitField0_ = (bitField0_ & ~0x00002000);
+              tongueImageBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getTongueImageFieldBuilder() : null;
+            } else {
+              tongueImageBuilder_.addAllMessages(other.tongueImage_);
+            }
+          }
         }
-        if (!other.getPulseCondition().isEmpty()) {
-          pulseCondition_ = other.pulseCondition_;
-          bitField0_ |= 0x00004000;
-          onChanged();
+        if (pulseConditionBuilder_ == null) {
+          if (!other.pulseCondition_.isEmpty()) {
+            if (pulseCondition_.isEmpty()) {
+              pulseCondition_ = other.pulseCondition_;
+              bitField0_ = (bitField0_ & ~0x00004000);
+            } else {
+              ensurePulseConditionIsMutable();
+              pulseCondition_.addAll(other.pulseCondition_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.pulseCondition_.isEmpty()) {
+            if (pulseConditionBuilder_.isEmpty()) {
+              pulseConditionBuilder_.dispose();
+              pulseConditionBuilder_ = null;
+              pulseCondition_ = other.pulseCondition_;
+              bitField0_ = (bitField0_ & ~0x00004000);
+              pulseConditionBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getPulseConditionFieldBuilder() : null;
+            } else {
+              pulseConditionBuilder_.addAllMessages(other.pulseCondition_);
+            }
+          }
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -54350,43 +55168,107 @@ java.lang.String defaultValue) {
                 break;
               } // case 24
               case 34: {
-                mainSuit_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                apollo.open_consultation.OpenConsultationOuterClass.LabelContent m =
+                    input.readMessage(
+                        apollo.open_consultation.OpenConsultationOuterClass.LabelContent.parser(),
+                        extensionRegistry);
+                if (mainSuitBuilder_ == null) {
+                  ensureMainSuitIsMutable();
+                  mainSuit_.add(m);
+                } else {
+                  mainSuitBuilder_.addMessage(m);
+                }
                 break;
               } // case 34
               case 42: {
-                currentMedicalHistory_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                apollo.open_consultation.OpenConsultationOuterClass.LabelContent m =
+                    input.readMessage(
+                        apollo.open_consultation.OpenConsultationOuterClass.LabelContent.parser(),
+                        extensionRegistry);
+                if (currentMedicalHistoryBuilder_ == null) {
+                  ensureCurrentMedicalHistoryIsMutable();
+                  currentMedicalHistory_.add(m);
+                } else {
+                  currentMedicalHistoryBuilder_.addMessage(m);
+                }
                 break;
               } // case 42
               case 50: {
-                pastHistory_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                apollo.open_consultation.OpenConsultationOuterClass.LabelContent m =
+                    input.readMessage(
+                        apollo.open_consultation.OpenConsultationOuterClass.LabelContent.parser(),
+                        extensionRegistry);
+                if (pastHistoryBuilder_ == null) {
+                  ensurePastHistoryIsMutable();
+                  pastHistory_.add(m);
+                } else {
+                  pastHistoryBuilder_.addMessage(m);
+                }
                 break;
               } // case 50
               case 58: {
-                chineseDiseaseName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                apollo.open_consultation.OpenConsultationOuterClass.LabelContent m =
+                    input.readMessage(
+                        apollo.open_consultation.OpenConsultationOuterClass.LabelContent.parser(),
+                        extensionRegistry);
+                if (chineseDiseaseNameBuilder_ == null) {
+                  ensureChineseDiseaseNameIsMutable();
+                  chineseDiseaseName_.add(m);
+                } else {
+                  chineseDiseaseNameBuilder_.addMessage(m);
+                }
                 break;
               } // case 58
               case 66: {
-                chineseSyndrome_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                apollo.open_consultation.OpenConsultationOuterClass.LabelContent m =
+                    input.readMessage(
+                        apollo.open_consultation.OpenConsultationOuterClass.LabelContent.parser(),
+                        extensionRegistry);
+                if (chineseSyndromeBuilder_ == null) {
+                  ensureChineseSyndromeIsMutable();
+                  chineseSyndrome_.add(m);
+                } else {
+                  chineseSyndromeBuilder_.addMessage(m);
+                }
                 break;
               } // case 66
               case 74: {
-                westernDiseaseName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                apollo.open_consultation.OpenConsultationOuterClass.LabelContent m =
+                    input.readMessage(
+                        apollo.open_consultation.OpenConsultationOuterClass.LabelContent.parser(),
+                        extensionRegistry);
+                if (westernDiseaseNameBuilder_ == null) {
+                  ensureWesternDiseaseNameIsMutable();
+                  westernDiseaseName_.add(m);
+                } else {
+                  westernDiseaseNameBuilder_.addMessage(m);
+                }
                 break;
               } // case 74
               case 82: {
-                physicalExamination_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                apollo.open_consultation.OpenConsultationOuterClass.LabelContent m =
+                    input.readMessage(
+                        apollo.open_consultation.OpenConsultationOuterClass.LabelContent.parser(),
+                        extensionRegistry);
+                if (physicalExaminationBuilder_ == null) {
+                  ensurePhysicalExaminationIsMutable();
+                  physicalExamination_.add(m);
+                } else {
+                  physicalExaminationBuilder_.addMessage(m);
+                }
                 break;
               } // case 82
               case 90: {
-                auxiliaryInspection_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000400;
+                apollo.open_consultation.OpenConsultationOuterClass.LabelContent m =
+                    input.readMessage(
+                        apollo.open_consultation.OpenConsultationOuterClass.LabelContent.parser(),
+                        extensionRegistry);
+                if (auxiliaryInspectionBuilder_ == null) {
+                  ensureAuxiliaryInspectionIsMutable();
+                  auxiliaryInspection_.add(m);
+                } else {
+                  auxiliaryInspectionBuilder_.addMessage(m);
+                }
                 break;
               } // case 90
               case 98: {
@@ -54395,18 +55277,42 @@ java.lang.String defaultValue) {
                 break;
               } // case 98
               case 106: {
-                treatment_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
+                apollo.open_consultation.OpenConsultationOuterClass.LabelContent m =
+                    input.readMessage(
+                        apollo.open_consultation.OpenConsultationOuterClass.LabelContent.parser(),
+                        extensionRegistry);
+                if (treatmentBuilder_ == null) {
+                  ensureTreatmentIsMutable();
+                  treatment_.add(m);
+                } else {
+                  treatmentBuilder_.addMessage(m);
+                }
                 break;
               } // case 106
               case 114: {
-                tongueImage_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00002000;
+                apollo.open_consultation.OpenConsultationOuterClass.LabelContent m =
+                    input.readMessage(
+                        apollo.open_consultation.OpenConsultationOuterClass.LabelContent.parser(),
+                        extensionRegistry);
+                if (tongueImageBuilder_ == null) {
+                  ensureTongueImageIsMutable();
+                  tongueImage_.add(m);
+                } else {
+                  tongueImageBuilder_.addMessage(m);
+                }
                 break;
               } // case 114
               case 122: {
-                pulseCondition_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00004000;
+                apollo.open_consultation.OpenConsultationOuterClass.LabelContent m =
+                    input.readMessage(
+                        apollo.open_consultation.OpenConsultationOuterClass.LabelContent.parser(),
+                        extensionRegistry);
+                if (pulseConditionBuilder_ == null) {
+                  ensurePulseConditionIsMutable();
+                  pulseCondition_.add(m);
+                } else {
+                  pulseConditionBuilder_.addMessage(m);
+                }
                 break;
               } // case 122
               default: {
@@ -54606,25 +55512,30 @@ java.lang.String defaultValue) {
         return this;
       }
 
-      private java.lang.Object mainSuit_ = "";
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> mainSuit_ =
+        java.util.Collections.emptyList();
+      private void ensureMainSuitIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          mainSuit_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(mainSuit_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> mainSuitBuilder_;
+
       /**
        * <pre>
        * 主诉
        * </pre>
        *
-       * <code>string main_suit = 4;</code>
-       * @return The mainSuit.
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
        */
-      public java.lang.String getMainSuit() {
-        java.lang.Object ref = mainSuit_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          mainSuit_ = s;
-          return s;
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getMainSuitList() {
+        if (mainSuitBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(mainSuit_);
         } else {
-          return (java.lang.String) ref;
+          return mainSuitBuilder_.getMessageList();
         }
       }
       /**
@@ -54632,20 +55543,13 @@ java.lang.String defaultValue) {
        * 主诉
        * </pre>
        *
-       * <code>string main_suit = 4;</code>
-       * @return The bytes for mainSuit.
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
        */
-      public com.google.protobuf.ByteString
-          getMainSuitBytes() {
-        java.lang.Object ref = mainSuit_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          mainSuit_ = b;
-          return b;
+      public int getMainSuitCount() {
+        if (mainSuitBuilder_ == null) {
+          return mainSuit_.size();
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          return mainSuitBuilder_.getCount();
         }
       }
       /**
@@ -54653,16 +55557,34 @@ java.lang.String defaultValue) {
        * 主诉
        * </pre>
        *
-       * <code>string main_suit = 4;</code>
-       * @param value The mainSuit to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getMainSuit(int index) {
+        if (mainSuitBuilder_ == null) {
+          return mainSuit_.get(index);
+        } else {
+          return mainSuitBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 主诉
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
        */
       public Builder setMainSuit(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        mainSuit_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (mainSuitBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMainSuitIsMutable();
+          mainSuit_.set(index, value);
+          onChanged();
+        } else {
+          mainSuitBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
@@ -54670,13 +55592,130 @@ java.lang.String defaultValue) {
        * 主诉
        * </pre>
        *
-       * <code>string main_suit = 4;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+       */
+      public Builder setMainSuit(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (mainSuitBuilder_ == null) {
+          ensureMainSuitIsMutable();
+          mainSuit_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          mainSuitBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 主诉
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+       */
+      public Builder addMainSuit(apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (mainSuitBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMainSuitIsMutable();
+          mainSuit_.add(value);
+          onChanged();
+        } else {
+          mainSuitBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 主诉
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+       */
+      public Builder addMainSuit(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (mainSuitBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMainSuitIsMutable();
+          mainSuit_.add(index, value);
+          onChanged();
+        } else {
+          mainSuitBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 主诉
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+       */
+      public Builder addMainSuit(
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (mainSuitBuilder_ == null) {
+          ensureMainSuitIsMutable();
+          mainSuit_.add(builderForValue.build());
+          onChanged();
+        } else {
+          mainSuitBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 主诉
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+       */
+      public Builder addMainSuit(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (mainSuitBuilder_ == null) {
+          ensureMainSuitIsMutable();
+          mainSuit_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          mainSuitBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 主诉
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+       */
+      public Builder addAllMainSuit(
+          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContent> values) {
+        if (mainSuitBuilder_ == null) {
+          ensureMainSuitIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, mainSuit_);
+          onChanged();
+        } else {
+          mainSuitBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 主诉
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
        */
       public Builder clearMainSuit() {
-        mainSuit_ = getDefaultInstance().getMainSuit();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
+        if (mainSuitBuilder_ == null) {
+          mainSuit_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          mainSuitBuilder_.clear();
+        }
         return this;
       }
       /**
@@ -54684,39 +55723,131 @@ java.lang.String defaultValue) {
        * 主诉
        * </pre>
        *
-       * <code>string main_suit = 4;</code>
-       * @param value The bytes for mainSuit to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
        */
-      public Builder setMainSuitBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        mainSuit_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
+      public Builder removeMainSuit(int index) {
+        if (mainSuitBuilder_ == null) {
+          ensureMainSuitIsMutable();
+          mainSuit_.remove(index);
+          onChanged();
+        } else {
+          mainSuitBuilder_.remove(index);
+        }
         return this;
       }
+      /**
+       * <pre>
+       * 主诉
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder getMainSuitBuilder(
+          int index) {
+        return getMainSuitFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 主诉
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getMainSuitOrBuilder(
+          int index) {
+        if (mainSuitBuilder_ == null) {
+          return mainSuit_.get(index);  } else {
+          return mainSuitBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 主诉
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+       */
+      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+           getMainSuitOrBuilderList() {
+        if (mainSuitBuilder_ != null) {
+          return mainSuitBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(mainSuit_);
+        }
+      }
+      /**
+       * <pre>
+       * 主诉
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addMainSuitBuilder() {
+        return getMainSuitFieldBuilder().addBuilder(
+            apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 主诉
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addMainSuitBuilder(
+          int index) {
+        return getMainSuitFieldBuilder().addBuilder(
+            index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 主诉
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent main_suit = 4;</code>
+       */
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder> 
+           getMainSuitBuilderList() {
+        return getMainSuitFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+          getMainSuitFieldBuilder() {
+        if (mainSuitBuilder_ == null) {
+          mainSuitBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
+                  mainSuit_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          mainSuit_ = null;
+        }
+        return mainSuitBuilder_;
+      }
 
-      private java.lang.Object currentMedicalHistory_ = "";
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> currentMedicalHistory_ =
+        java.util.Collections.emptyList();
+      private void ensureCurrentMedicalHistoryIsMutable() {
+        if (!((bitField0_ & 0x00000010) != 0)) {
+          currentMedicalHistory_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(currentMedicalHistory_);
+          bitField0_ |= 0x00000010;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> currentMedicalHistoryBuilder_;
+
       /**
        * <pre>
        * 现病史
        * </pre>
        *
-       * <code>string current_medical_history = 5;</code>
-       * @return The currentMedicalHistory.
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
        */
-      public java.lang.String getCurrentMedicalHistory() {
-        java.lang.Object ref = currentMedicalHistory_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          currentMedicalHistory_ = s;
-          return s;
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getCurrentMedicalHistoryList() {
+        if (currentMedicalHistoryBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(currentMedicalHistory_);
         } else {
-          return (java.lang.String) ref;
+          return currentMedicalHistoryBuilder_.getMessageList();
         }
       }
       /**
@@ -54724,20 +55855,13 @@ java.lang.String defaultValue) {
        * 现病史
        * </pre>
        *
-       * <code>string current_medical_history = 5;</code>
-       * @return The bytes for currentMedicalHistory.
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
        */
-      public com.google.protobuf.ByteString
-          getCurrentMedicalHistoryBytes() {
-        java.lang.Object ref = currentMedicalHistory_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          currentMedicalHistory_ = b;
-          return b;
+      public int getCurrentMedicalHistoryCount() {
+        if (currentMedicalHistoryBuilder_ == null) {
+          return currentMedicalHistory_.size();
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          return currentMedicalHistoryBuilder_.getCount();
         }
       }
       /**
@@ -54745,16 +55869,34 @@ java.lang.String defaultValue) {
        * 现病史
        * </pre>
        *
-       * <code>string current_medical_history = 5;</code>
-       * @param value The currentMedicalHistory to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getCurrentMedicalHistory(int index) {
+        if (currentMedicalHistoryBuilder_ == null) {
+          return currentMedicalHistory_.get(index);
+        } else {
+          return currentMedicalHistoryBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 现病史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
        */
       public Builder setCurrentMedicalHistory(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        currentMedicalHistory_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (currentMedicalHistoryBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCurrentMedicalHistoryIsMutable();
+          currentMedicalHistory_.set(index, value);
+          onChanged();
+        } else {
+          currentMedicalHistoryBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
@@ -54762,13 +55904,130 @@ java.lang.String defaultValue) {
        * 现病史
        * </pre>
        *
-       * <code>string current_medical_history = 5;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+       */
+      public Builder setCurrentMedicalHistory(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (currentMedicalHistoryBuilder_ == null) {
+          ensureCurrentMedicalHistoryIsMutable();
+          currentMedicalHistory_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          currentMedicalHistoryBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 现病史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+       */
+      public Builder addCurrentMedicalHistory(apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (currentMedicalHistoryBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCurrentMedicalHistoryIsMutable();
+          currentMedicalHistory_.add(value);
+          onChanged();
+        } else {
+          currentMedicalHistoryBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 现病史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+       */
+      public Builder addCurrentMedicalHistory(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (currentMedicalHistoryBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCurrentMedicalHistoryIsMutable();
+          currentMedicalHistory_.add(index, value);
+          onChanged();
+        } else {
+          currentMedicalHistoryBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 现病史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+       */
+      public Builder addCurrentMedicalHistory(
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (currentMedicalHistoryBuilder_ == null) {
+          ensureCurrentMedicalHistoryIsMutable();
+          currentMedicalHistory_.add(builderForValue.build());
+          onChanged();
+        } else {
+          currentMedicalHistoryBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 现病史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+       */
+      public Builder addCurrentMedicalHistory(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (currentMedicalHistoryBuilder_ == null) {
+          ensureCurrentMedicalHistoryIsMutable();
+          currentMedicalHistory_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          currentMedicalHistoryBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 现病史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+       */
+      public Builder addAllCurrentMedicalHistory(
+          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContent> values) {
+        if (currentMedicalHistoryBuilder_ == null) {
+          ensureCurrentMedicalHistoryIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, currentMedicalHistory_);
+          onChanged();
+        } else {
+          currentMedicalHistoryBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 现病史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
        */
       public Builder clearCurrentMedicalHistory() {
-        currentMedicalHistory_ = getDefaultInstance().getCurrentMedicalHistory();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
+        if (currentMedicalHistoryBuilder_ == null) {
+          currentMedicalHistory_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000010);
+          onChanged();
+        } else {
+          currentMedicalHistoryBuilder_.clear();
+        }
         return this;
       }
       /**
@@ -54776,39 +56035,131 @@ java.lang.String defaultValue) {
        * 现病史
        * </pre>
        *
-       * <code>string current_medical_history = 5;</code>
-       * @param value The bytes for currentMedicalHistory to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
        */
-      public Builder setCurrentMedicalHistoryBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        currentMedicalHistory_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
+      public Builder removeCurrentMedicalHistory(int index) {
+        if (currentMedicalHistoryBuilder_ == null) {
+          ensureCurrentMedicalHistoryIsMutable();
+          currentMedicalHistory_.remove(index);
+          onChanged();
+        } else {
+          currentMedicalHistoryBuilder_.remove(index);
+        }
         return this;
       }
+      /**
+       * <pre>
+       * 现病史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder getCurrentMedicalHistoryBuilder(
+          int index) {
+        return getCurrentMedicalHistoryFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 现病史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getCurrentMedicalHistoryOrBuilder(
+          int index) {
+        if (currentMedicalHistoryBuilder_ == null) {
+          return currentMedicalHistory_.get(index);  } else {
+          return currentMedicalHistoryBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 现病史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+       */
+      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+           getCurrentMedicalHistoryOrBuilderList() {
+        if (currentMedicalHistoryBuilder_ != null) {
+          return currentMedicalHistoryBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(currentMedicalHistory_);
+        }
+      }
+      /**
+       * <pre>
+       * 现病史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addCurrentMedicalHistoryBuilder() {
+        return getCurrentMedicalHistoryFieldBuilder().addBuilder(
+            apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 现病史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addCurrentMedicalHistoryBuilder(
+          int index) {
+        return getCurrentMedicalHistoryFieldBuilder().addBuilder(
+            index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 现病史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent current_medical_history = 5;</code>
+       */
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder> 
+           getCurrentMedicalHistoryBuilderList() {
+        return getCurrentMedicalHistoryFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+          getCurrentMedicalHistoryFieldBuilder() {
+        if (currentMedicalHistoryBuilder_ == null) {
+          currentMedicalHistoryBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
+                  currentMedicalHistory_,
+                  ((bitField0_ & 0x00000010) != 0),
+                  getParentForChildren(),
+                  isClean());
+          currentMedicalHistory_ = null;
+        }
+        return currentMedicalHistoryBuilder_;
+      }
 
-      private java.lang.Object pastHistory_ = "";
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> pastHistory_ =
+        java.util.Collections.emptyList();
+      private void ensurePastHistoryIsMutable() {
+        if (!((bitField0_ & 0x00000020) != 0)) {
+          pastHistory_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(pastHistory_);
+          bitField0_ |= 0x00000020;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> pastHistoryBuilder_;
+
       /**
        * <pre>
        * 既往史
        * </pre>
        *
-       * <code>string past_history = 6;</code>
-       * @return The pastHistory.
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
        */
-      public java.lang.String getPastHistory() {
-        java.lang.Object ref = pastHistory_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          pastHistory_ = s;
-          return s;
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getPastHistoryList() {
+        if (pastHistoryBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(pastHistory_);
         } else {
-          return (java.lang.String) ref;
+          return pastHistoryBuilder_.getMessageList();
         }
       }
       /**
@@ -54816,20 +56167,13 @@ java.lang.String defaultValue) {
        * 既往史
        * </pre>
        *
-       * <code>string past_history = 6;</code>
-       * @return The bytes for pastHistory.
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
        */
-      public com.google.protobuf.ByteString
-          getPastHistoryBytes() {
-        java.lang.Object ref = pastHistory_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          pastHistory_ = b;
-          return b;
+      public int getPastHistoryCount() {
+        if (pastHistoryBuilder_ == null) {
+          return pastHistory_.size();
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          return pastHistoryBuilder_.getCount();
         }
       }
       /**
@@ -54837,16 +56181,34 @@ java.lang.String defaultValue) {
        * 既往史
        * </pre>
        *
-       * <code>string past_history = 6;</code>
-       * @param value The pastHistory to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getPastHistory(int index) {
+        if (pastHistoryBuilder_ == null) {
+          return pastHistory_.get(index);
+        } else {
+          return pastHistoryBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 既往史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
        */
       public Builder setPastHistory(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        pastHistory_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (pastHistoryBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePastHistoryIsMutable();
+          pastHistory_.set(index, value);
+          onChanged();
+        } else {
+          pastHistoryBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
@@ -54854,13 +56216,130 @@ java.lang.String defaultValue) {
        * 既往史
        * </pre>
        *
-       * <code>string past_history = 6;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+       */
+      public Builder setPastHistory(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (pastHistoryBuilder_ == null) {
+          ensurePastHistoryIsMutable();
+          pastHistory_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          pastHistoryBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 既往史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+       */
+      public Builder addPastHistory(apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (pastHistoryBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePastHistoryIsMutable();
+          pastHistory_.add(value);
+          onChanged();
+        } else {
+          pastHistoryBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 既往史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+       */
+      public Builder addPastHistory(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (pastHistoryBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePastHistoryIsMutable();
+          pastHistory_.add(index, value);
+          onChanged();
+        } else {
+          pastHistoryBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 既往史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+       */
+      public Builder addPastHistory(
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (pastHistoryBuilder_ == null) {
+          ensurePastHistoryIsMutable();
+          pastHistory_.add(builderForValue.build());
+          onChanged();
+        } else {
+          pastHistoryBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 既往史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+       */
+      public Builder addPastHistory(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (pastHistoryBuilder_ == null) {
+          ensurePastHistoryIsMutable();
+          pastHistory_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          pastHistoryBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 既往史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+       */
+      public Builder addAllPastHistory(
+          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContent> values) {
+        if (pastHistoryBuilder_ == null) {
+          ensurePastHistoryIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, pastHistory_);
+          onChanged();
+        } else {
+          pastHistoryBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 既往史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
        */
       public Builder clearPastHistory() {
-        pastHistory_ = getDefaultInstance().getPastHistory();
-        bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
+        if (pastHistoryBuilder_ == null) {
+          pastHistory_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000020);
+          onChanged();
+        } else {
+          pastHistoryBuilder_.clear();
+        }
         return this;
       }
       /**
@@ -54868,39 +56347,131 @@ java.lang.String defaultValue) {
        * 既往史
        * </pre>
        *
-       * <code>string past_history = 6;</code>
-       * @param value The bytes for pastHistory to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
        */
-      public Builder setPastHistoryBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        pastHistory_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
+      public Builder removePastHistory(int index) {
+        if (pastHistoryBuilder_ == null) {
+          ensurePastHistoryIsMutable();
+          pastHistory_.remove(index);
+          onChanged();
+        } else {
+          pastHistoryBuilder_.remove(index);
+        }
         return this;
       }
+      /**
+       * <pre>
+       * 既往史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder getPastHistoryBuilder(
+          int index) {
+        return getPastHistoryFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 既往史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getPastHistoryOrBuilder(
+          int index) {
+        if (pastHistoryBuilder_ == null) {
+          return pastHistory_.get(index);  } else {
+          return pastHistoryBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 既往史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+       */
+      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+           getPastHistoryOrBuilderList() {
+        if (pastHistoryBuilder_ != null) {
+          return pastHistoryBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(pastHistory_);
+        }
+      }
+      /**
+       * <pre>
+       * 既往史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addPastHistoryBuilder() {
+        return getPastHistoryFieldBuilder().addBuilder(
+            apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 既往史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addPastHistoryBuilder(
+          int index) {
+        return getPastHistoryFieldBuilder().addBuilder(
+            index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 既往史
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent past_history = 6;</code>
+       */
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder> 
+           getPastHistoryBuilderList() {
+        return getPastHistoryFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+          getPastHistoryFieldBuilder() {
+        if (pastHistoryBuilder_ == null) {
+          pastHistoryBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
+                  pastHistory_,
+                  ((bitField0_ & 0x00000020) != 0),
+                  getParentForChildren(),
+                  isClean());
+          pastHistory_ = null;
+        }
+        return pastHistoryBuilder_;
+      }
 
-      private java.lang.Object chineseDiseaseName_ = "";
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> chineseDiseaseName_ =
+        java.util.Collections.emptyList();
+      private void ensureChineseDiseaseNameIsMutable() {
+        if (!((bitField0_ & 0x00000040) != 0)) {
+          chineseDiseaseName_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(chineseDiseaseName_);
+          bitField0_ |= 0x00000040;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> chineseDiseaseNameBuilder_;
+
       /**
        * <pre>
        * 中医诊断 chinese_disease_name
        * </pre>
        *
-       * <code>string chinese_disease_name = 7;</code>
-       * @return The chineseDiseaseName.
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
        */
-      public java.lang.String getChineseDiseaseName() {
-        java.lang.Object ref = chineseDiseaseName_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          chineseDiseaseName_ = s;
-          return s;
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getChineseDiseaseNameList() {
+        if (chineseDiseaseNameBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(chineseDiseaseName_);
         } else {
-          return (java.lang.String) ref;
+          return chineseDiseaseNameBuilder_.getMessageList();
         }
       }
       /**
@@ -54908,20 +56479,13 @@ java.lang.String defaultValue) {
        * 中医诊断 chinese_disease_name
        * </pre>
        *
-       * <code>string chinese_disease_name = 7;</code>
-       * @return The bytes for chineseDiseaseName.
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
        */
-      public com.google.protobuf.ByteString
-          getChineseDiseaseNameBytes() {
-        java.lang.Object ref = chineseDiseaseName_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          chineseDiseaseName_ = b;
-          return b;
+      public int getChineseDiseaseNameCount() {
+        if (chineseDiseaseNameBuilder_ == null) {
+          return chineseDiseaseName_.size();
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          return chineseDiseaseNameBuilder_.getCount();
         }
       }
       /**
@@ -54929,16 +56493,34 @@ java.lang.String defaultValue) {
        * 中医诊断 chinese_disease_name
        * </pre>
        *
-       * <code>string chinese_disease_name = 7;</code>
-       * @param value The chineseDiseaseName to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getChineseDiseaseName(int index) {
+        if (chineseDiseaseNameBuilder_ == null) {
+          return chineseDiseaseName_.get(index);
+        } else {
+          return chineseDiseaseNameBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 中医诊断 chinese_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
        */
       public Builder setChineseDiseaseName(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        chineseDiseaseName_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (chineseDiseaseNameBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureChineseDiseaseNameIsMutable();
+          chineseDiseaseName_.set(index, value);
+          onChanged();
+        } else {
+          chineseDiseaseNameBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
@@ -54946,13 +56528,130 @@ java.lang.String defaultValue) {
        * 中医诊断 chinese_disease_name
        * </pre>
        *
-       * <code>string chinese_disease_name = 7;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+       */
+      public Builder setChineseDiseaseName(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (chineseDiseaseNameBuilder_ == null) {
+          ensureChineseDiseaseNameIsMutable();
+          chineseDiseaseName_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          chineseDiseaseNameBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医诊断 chinese_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+       */
+      public Builder addChineseDiseaseName(apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (chineseDiseaseNameBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureChineseDiseaseNameIsMutable();
+          chineseDiseaseName_.add(value);
+          onChanged();
+        } else {
+          chineseDiseaseNameBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医诊断 chinese_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+       */
+      public Builder addChineseDiseaseName(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (chineseDiseaseNameBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureChineseDiseaseNameIsMutable();
+          chineseDiseaseName_.add(index, value);
+          onChanged();
+        } else {
+          chineseDiseaseNameBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医诊断 chinese_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+       */
+      public Builder addChineseDiseaseName(
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (chineseDiseaseNameBuilder_ == null) {
+          ensureChineseDiseaseNameIsMutable();
+          chineseDiseaseName_.add(builderForValue.build());
+          onChanged();
+        } else {
+          chineseDiseaseNameBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医诊断 chinese_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+       */
+      public Builder addChineseDiseaseName(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (chineseDiseaseNameBuilder_ == null) {
+          ensureChineseDiseaseNameIsMutable();
+          chineseDiseaseName_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          chineseDiseaseNameBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医诊断 chinese_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+       */
+      public Builder addAllChineseDiseaseName(
+          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContent> values) {
+        if (chineseDiseaseNameBuilder_ == null) {
+          ensureChineseDiseaseNameIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, chineseDiseaseName_);
+          onChanged();
+        } else {
+          chineseDiseaseNameBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医诊断 chinese_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
        */
       public Builder clearChineseDiseaseName() {
-        chineseDiseaseName_ = getDefaultInstance().getChineseDiseaseName();
-        bitField0_ = (bitField0_ & ~0x00000040);
-        onChanged();
+        if (chineseDiseaseNameBuilder_ == null) {
+          chineseDiseaseName_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000040);
+          onChanged();
+        } else {
+          chineseDiseaseNameBuilder_.clear();
+        }
         return this;
       }
       /**
@@ -54960,39 +56659,131 @@ java.lang.String defaultValue) {
        * 中医诊断 chinese_disease_name
        * </pre>
        *
-       * <code>string chinese_disease_name = 7;</code>
-       * @param value The bytes for chineseDiseaseName to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
        */
-      public Builder setChineseDiseaseNameBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        chineseDiseaseName_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
+      public Builder removeChineseDiseaseName(int index) {
+        if (chineseDiseaseNameBuilder_ == null) {
+          ensureChineseDiseaseNameIsMutable();
+          chineseDiseaseName_.remove(index);
+          onChanged();
+        } else {
+          chineseDiseaseNameBuilder_.remove(index);
+        }
         return this;
       }
+      /**
+       * <pre>
+       * 中医诊断 chinese_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder getChineseDiseaseNameBuilder(
+          int index) {
+        return getChineseDiseaseNameFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 中医诊断 chinese_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getChineseDiseaseNameOrBuilder(
+          int index) {
+        if (chineseDiseaseNameBuilder_ == null) {
+          return chineseDiseaseName_.get(index);  } else {
+          return chineseDiseaseNameBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 中医诊断 chinese_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+       */
+      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+           getChineseDiseaseNameOrBuilderList() {
+        if (chineseDiseaseNameBuilder_ != null) {
+          return chineseDiseaseNameBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(chineseDiseaseName_);
+        }
+      }
+      /**
+       * <pre>
+       * 中医诊断 chinese_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addChineseDiseaseNameBuilder() {
+        return getChineseDiseaseNameFieldBuilder().addBuilder(
+            apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 中医诊断 chinese_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addChineseDiseaseNameBuilder(
+          int index) {
+        return getChineseDiseaseNameFieldBuilder().addBuilder(
+            index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 中医诊断 chinese_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_disease_name = 7;</code>
+       */
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder> 
+           getChineseDiseaseNameBuilderList() {
+        return getChineseDiseaseNameFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+          getChineseDiseaseNameFieldBuilder() {
+        if (chineseDiseaseNameBuilder_ == null) {
+          chineseDiseaseNameBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
+                  chineseDiseaseName_,
+                  ((bitField0_ & 0x00000040) != 0),
+                  getParentForChildren(),
+                  isClean());
+          chineseDiseaseName_ = null;
+        }
+        return chineseDiseaseNameBuilder_;
+      }
 
-      private java.lang.Object chineseSyndrome_ = "";
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> chineseSyndrome_ =
+        java.util.Collections.emptyList();
+      private void ensureChineseSyndromeIsMutable() {
+        if (!((bitField0_ & 0x00000080) != 0)) {
+          chineseSyndrome_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(chineseSyndrome_);
+          bitField0_ |= 0x00000080;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> chineseSyndromeBuilder_;
+
       /**
        * <pre>
        * 中医证候
        * </pre>
        *
-       * <code>string chinese_syndrome = 8;</code>
-       * @return The chineseSyndrome.
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
        */
-      public java.lang.String getChineseSyndrome() {
-        java.lang.Object ref = chineseSyndrome_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          chineseSyndrome_ = s;
-          return s;
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getChineseSyndromeList() {
+        if (chineseSyndromeBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(chineseSyndrome_);
         } else {
-          return (java.lang.String) ref;
+          return chineseSyndromeBuilder_.getMessageList();
         }
       }
       /**
@@ -55000,20 +56791,13 @@ java.lang.String defaultValue) {
        * 中医证候
        * </pre>
        *
-       * <code>string chinese_syndrome = 8;</code>
-       * @return The bytes for chineseSyndrome.
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
        */
-      public com.google.protobuf.ByteString
-          getChineseSyndromeBytes() {
-        java.lang.Object ref = chineseSyndrome_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          chineseSyndrome_ = b;
-          return b;
+      public int getChineseSyndromeCount() {
+        if (chineseSyndromeBuilder_ == null) {
+          return chineseSyndrome_.size();
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          return chineseSyndromeBuilder_.getCount();
         }
       }
       /**
@@ -55021,16 +56805,34 @@ java.lang.String defaultValue) {
        * 中医证候
        * </pre>
        *
-       * <code>string chinese_syndrome = 8;</code>
-       * @param value The chineseSyndrome to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getChineseSyndrome(int index) {
+        if (chineseSyndromeBuilder_ == null) {
+          return chineseSyndrome_.get(index);
+        } else {
+          return chineseSyndromeBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 中医证候
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
        */
       public Builder setChineseSyndrome(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        chineseSyndrome_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (chineseSyndromeBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureChineseSyndromeIsMutable();
+          chineseSyndrome_.set(index, value);
+          onChanged();
+        } else {
+          chineseSyndromeBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
@@ -55038,13 +56840,130 @@ java.lang.String defaultValue) {
        * 中医证候
        * </pre>
        *
-       * <code>string chinese_syndrome = 8;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+       */
+      public Builder setChineseSyndrome(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (chineseSyndromeBuilder_ == null) {
+          ensureChineseSyndromeIsMutable();
+          chineseSyndrome_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          chineseSyndromeBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医证候
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+       */
+      public Builder addChineseSyndrome(apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (chineseSyndromeBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureChineseSyndromeIsMutable();
+          chineseSyndrome_.add(value);
+          onChanged();
+        } else {
+          chineseSyndromeBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医证候
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+       */
+      public Builder addChineseSyndrome(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (chineseSyndromeBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureChineseSyndromeIsMutable();
+          chineseSyndrome_.add(index, value);
+          onChanged();
+        } else {
+          chineseSyndromeBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医证候
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+       */
+      public Builder addChineseSyndrome(
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (chineseSyndromeBuilder_ == null) {
+          ensureChineseSyndromeIsMutable();
+          chineseSyndrome_.add(builderForValue.build());
+          onChanged();
+        } else {
+          chineseSyndromeBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医证候
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+       */
+      public Builder addChineseSyndrome(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (chineseSyndromeBuilder_ == null) {
+          ensureChineseSyndromeIsMutable();
+          chineseSyndrome_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          chineseSyndromeBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医证候
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+       */
+      public Builder addAllChineseSyndrome(
+          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContent> values) {
+        if (chineseSyndromeBuilder_ == null) {
+          ensureChineseSyndromeIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, chineseSyndrome_);
+          onChanged();
+        } else {
+          chineseSyndromeBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 中医证候
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
        */
       public Builder clearChineseSyndrome() {
-        chineseSyndrome_ = getDefaultInstance().getChineseSyndrome();
-        bitField0_ = (bitField0_ & ~0x00000080);
-        onChanged();
+        if (chineseSyndromeBuilder_ == null) {
+          chineseSyndrome_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000080);
+          onChanged();
+        } else {
+          chineseSyndromeBuilder_.clear();
+        }
         return this;
       }
       /**
@@ -55052,39 +56971,131 @@ java.lang.String defaultValue) {
        * 中医证候
        * </pre>
        *
-       * <code>string chinese_syndrome = 8;</code>
-       * @param value The bytes for chineseSyndrome to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
        */
-      public Builder setChineseSyndromeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        chineseSyndrome_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
+      public Builder removeChineseSyndrome(int index) {
+        if (chineseSyndromeBuilder_ == null) {
+          ensureChineseSyndromeIsMutable();
+          chineseSyndrome_.remove(index);
+          onChanged();
+        } else {
+          chineseSyndromeBuilder_.remove(index);
+        }
         return this;
       }
+      /**
+       * <pre>
+       * 中医证候
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder getChineseSyndromeBuilder(
+          int index) {
+        return getChineseSyndromeFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 中医证候
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getChineseSyndromeOrBuilder(
+          int index) {
+        if (chineseSyndromeBuilder_ == null) {
+          return chineseSyndrome_.get(index);  } else {
+          return chineseSyndromeBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 中医证候
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+       */
+      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+           getChineseSyndromeOrBuilderList() {
+        if (chineseSyndromeBuilder_ != null) {
+          return chineseSyndromeBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(chineseSyndrome_);
+        }
+      }
+      /**
+       * <pre>
+       * 中医证候
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addChineseSyndromeBuilder() {
+        return getChineseSyndromeFieldBuilder().addBuilder(
+            apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 中医证候
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addChineseSyndromeBuilder(
+          int index) {
+        return getChineseSyndromeFieldBuilder().addBuilder(
+            index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 中医证候
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent chinese_syndrome = 8;</code>
+       */
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder> 
+           getChineseSyndromeBuilderList() {
+        return getChineseSyndromeFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+          getChineseSyndromeFieldBuilder() {
+        if (chineseSyndromeBuilder_ == null) {
+          chineseSyndromeBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
+                  chineseSyndrome_,
+                  ((bitField0_ & 0x00000080) != 0),
+                  getParentForChildren(),
+                  isClean());
+          chineseSyndrome_ = null;
+        }
+        return chineseSyndromeBuilder_;
+      }
 
-      private java.lang.Object westernDiseaseName_ = "";
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> westernDiseaseName_ =
+        java.util.Collections.emptyList();
+      private void ensureWesternDiseaseNameIsMutable() {
+        if (!((bitField0_ & 0x00000100) != 0)) {
+          westernDiseaseName_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(westernDiseaseName_);
+          bitField0_ |= 0x00000100;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> westernDiseaseNameBuilder_;
+
       /**
        * <pre>
        * 西医诊断 western_disease_name
        * </pre>
        *
-       * <code>string western_disease_name = 9;</code>
-       * @return The westernDiseaseName.
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
        */
-      public java.lang.String getWesternDiseaseName() {
-        java.lang.Object ref = westernDiseaseName_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          westernDiseaseName_ = s;
-          return s;
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getWesternDiseaseNameList() {
+        if (westernDiseaseNameBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(westernDiseaseName_);
         } else {
-          return (java.lang.String) ref;
+          return westernDiseaseNameBuilder_.getMessageList();
         }
       }
       /**
@@ -55092,20 +57103,13 @@ java.lang.String defaultValue) {
        * 西医诊断 western_disease_name
        * </pre>
        *
-       * <code>string western_disease_name = 9;</code>
-       * @return The bytes for westernDiseaseName.
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
        */
-      public com.google.protobuf.ByteString
-          getWesternDiseaseNameBytes() {
-        java.lang.Object ref = westernDiseaseName_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          westernDiseaseName_ = b;
-          return b;
+      public int getWesternDiseaseNameCount() {
+        if (westernDiseaseNameBuilder_ == null) {
+          return westernDiseaseName_.size();
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          return westernDiseaseNameBuilder_.getCount();
         }
       }
       /**
@@ -55113,16 +57117,34 @@ java.lang.String defaultValue) {
        * 西医诊断 western_disease_name
        * </pre>
        *
-       * <code>string western_disease_name = 9;</code>
-       * @param value The westernDiseaseName to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getWesternDiseaseName(int index) {
+        if (westernDiseaseNameBuilder_ == null) {
+          return westernDiseaseName_.get(index);
+        } else {
+          return westernDiseaseNameBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 西医诊断 western_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
        */
       public Builder setWesternDiseaseName(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        westernDiseaseName_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (westernDiseaseNameBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureWesternDiseaseNameIsMutable();
+          westernDiseaseName_.set(index, value);
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
@@ -55130,13 +57152,130 @@ java.lang.String defaultValue) {
        * 西医诊断 western_disease_name
        * </pre>
        *
-       * <code>string western_disease_name = 9;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+       */
+      public Builder setWesternDiseaseName(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (westernDiseaseNameBuilder_ == null) {
+          ensureWesternDiseaseNameIsMutable();
+          westernDiseaseName_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 西医诊断 western_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+       */
+      public Builder addWesternDiseaseName(apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (westernDiseaseNameBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureWesternDiseaseNameIsMutable();
+          westernDiseaseName_.add(value);
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 西医诊断 western_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+       */
+      public Builder addWesternDiseaseName(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (westernDiseaseNameBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureWesternDiseaseNameIsMutable();
+          westernDiseaseName_.add(index, value);
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 西医诊断 western_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+       */
+      public Builder addWesternDiseaseName(
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (westernDiseaseNameBuilder_ == null) {
+          ensureWesternDiseaseNameIsMutable();
+          westernDiseaseName_.add(builderForValue.build());
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 西医诊断 western_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+       */
+      public Builder addWesternDiseaseName(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (westernDiseaseNameBuilder_ == null) {
+          ensureWesternDiseaseNameIsMutable();
+          westernDiseaseName_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 西医诊断 western_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+       */
+      public Builder addAllWesternDiseaseName(
+          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContent> values) {
+        if (westernDiseaseNameBuilder_ == null) {
+          ensureWesternDiseaseNameIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, westernDiseaseName_);
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 西医诊断 western_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
        */
       public Builder clearWesternDiseaseName() {
-        westernDiseaseName_ = getDefaultInstance().getWesternDiseaseName();
-        bitField0_ = (bitField0_ & ~0x00000100);
-        onChanged();
+        if (westernDiseaseNameBuilder_ == null) {
+          westernDiseaseName_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000100);
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.clear();
+        }
         return this;
       }
       /**
@@ -55144,39 +57283,131 @@ java.lang.String defaultValue) {
        * 西医诊断 western_disease_name
        * </pre>
        *
-       * <code>string western_disease_name = 9;</code>
-       * @param value The bytes for westernDiseaseName to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
        */
-      public Builder setWesternDiseaseNameBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        westernDiseaseName_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
+      public Builder removeWesternDiseaseName(int index) {
+        if (westernDiseaseNameBuilder_ == null) {
+          ensureWesternDiseaseNameIsMutable();
+          westernDiseaseName_.remove(index);
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.remove(index);
+        }
         return this;
       }
+      /**
+       * <pre>
+       * 西医诊断 western_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder getWesternDiseaseNameBuilder(
+          int index) {
+        return getWesternDiseaseNameFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 西医诊断 western_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getWesternDiseaseNameOrBuilder(
+          int index) {
+        if (westernDiseaseNameBuilder_ == null) {
+          return westernDiseaseName_.get(index);  } else {
+          return westernDiseaseNameBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 西医诊断 western_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+       */
+      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+           getWesternDiseaseNameOrBuilderList() {
+        if (westernDiseaseNameBuilder_ != null) {
+          return westernDiseaseNameBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(westernDiseaseName_);
+        }
+      }
+      /**
+       * <pre>
+       * 西医诊断 western_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addWesternDiseaseNameBuilder() {
+        return getWesternDiseaseNameFieldBuilder().addBuilder(
+            apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 西医诊断 western_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addWesternDiseaseNameBuilder(
+          int index) {
+        return getWesternDiseaseNameFieldBuilder().addBuilder(
+            index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 西医诊断 western_disease_name
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent western_disease_name = 9;</code>
+       */
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder> 
+           getWesternDiseaseNameBuilderList() {
+        return getWesternDiseaseNameFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+          getWesternDiseaseNameFieldBuilder() {
+        if (westernDiseaseNameBuilder_ == null) {
+          westernDiseaseNameBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
+                  westernDiseaseName_,
+                  ((bitField0_ & 0x00000100) != 0),
+                  getParentForChildren(),
+                  isClean());
+          westernDiseaseName_ = null;
+        }
+        return westernDiseaseNameBuilder_;
+      }
 
-      private java.lang.Object physicalExamination_ = "";
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> physicalExamination_ =
+        java.util.Collections.emptyList();
+      private void ensurePhysicalExaminationIsMutable() {
+        if (!((bitField0_ & 0x00000200) != 0)) {
+          physicalExamination_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(physicalExamination_);
+          bitField0_ |= 0x00000200;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> physicalExaminationBuilder_;
+
       /**
        * <pre>
        * 体格检查
        * </pre>
        *
-       * <code>string physical_examination = 10;</code>
-       * @return The physicalExamination.
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
        */
-      public java.lang.String getPhysicalExamination() {
-        java.lang.Object ref = physicalExamination_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          physicalExamination_ = s;
-          return s;
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getPhysicalExaminationList() {
+        if (physicalExaminationBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(physicalExamination_);
         } else {
-          return (java.lang.String) ref;
+          return physicalExaminationBuilder_.getMessageList();
         }
       }
       /**
@@ -55184,20 +57415,13 @@ java.lang.String defaultValue) {
        * 体格检查
        * </pre>
        *
-       * <code>string physical_examination = 10;</code>
-       * @return The bytes for physicalExamination.
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
        */
-      public com.google.protobuf.ByteString
-          getPhysicalExaminationBytes() {
-        java.lang.Object ref = physicalExamination_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          physicalExamination_ = b;
-          return b;
+      public int getPhysicalExaminationCount() {
+        if (physicalExaminationBuilder_ == null) {
+          return physicalExamination_.size();
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          return physicalExaminationBuilder_.getCount();
         }
       }
       /**
@@ -55205,16 +57429,34 @@ java.lang.String defaultValue) {
        * 体格检查
        * </pre>
        *
-       * <code>string physical_examination = 10;</code>
-       * @param value The physicalExamination to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getPhysicalExamination(int index) {
+        if (physicalExaminationBuilder_ == null) {
+          return physicalExamination_.get(index);
+        } else {
+          return physicalExaminationBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 体格检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
        */
       public Builder setPhysicalExamination(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        physicalExamination_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (physicalExaminationBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePhysicalExaminationIsMutable();
+          physicalExamination_.set(index, value);
+          onChanged();
+        } else {
+          physicalExaminationBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
@@ -55222,13 +57464,130 @@ java.lang.String defaultValue) {
        * 体格检查
        * </pre>
        *
-       * <code>string physical_examination = 10;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+       */
+      public Builder setPhysicalExamination(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (physicalExaminationBuilder_ == null) {
+          ensurePhysicalExaminationIsMutable();
+          physicalExamination_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          physicalExaminationBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 体格检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+       */
+      public Builder addPhysicalExamination(apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (physicalExaminationBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePhysicalExaminationIsMutable();
+          physicalExamination_.add(value);
+          onChanged();
+        } else {
+          physicalExaminationBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 体格检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+       */
+      public Builder addPhysicalExamination(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (physicalExaminationBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePhysicalExaminationIsMutable();
+          physicalExamination_.add(index, value);
+          onChanged();
+        } else {
+          physicalExaminationBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 体格检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+       */
+      public Builder addPhysicalExamination(
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (physicalExaminationBuilder_ == null) {
+          ensurePhysicalExaminationIsMutable();
+          physicalExamination_.add(builderForValue.build());
+          onChanged();
+        } else {
+          physicalExaminationBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 体格检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+       */
+      public Builder addPhysicalExamination(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (physicalExaminationBuilder_ == null) {
+          ensurePhysicalExaminationIsMutable();
+          physicalExamination_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          physicalExaminationBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 体格检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+       */
+      public Builder addAllPhysicalExamination(
+          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContent> values) {
+        if (physicalExaminationBuilder_ == null) {
+          ensurePhysicalExaminationIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, physicalExamination_);
+          onChanged();
+        } else {
+          physicalExaminationBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 体格检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
        */
       public Builder clearPhysicalExamination() {
-        physicalExamination_ = getDefaultInstance().getPhysicalExamination();
-        bitField0_ = (bitField0_ & ~0x00000200);
-        onChanged();
+        if (physicalExaminationBuilder_ == null) {
+          physicalExamination_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000200);
+          onChanged();
+        } else {
+          physicalExaminationBuilder_.clear();
+        }
         return this;
       }
       /**
@@ -55236,110 +57595,417 @@ java.lang.String defaultValue) {
        * 体格检查
        * </pre>
        *
-       * <code>string physical_examination = 10;</code>
-       * @param value The bytes for physicalExamination to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
        */
-      public Builder setPhysicalExaminationBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        physicalExamination_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
+      public Builder removePhysicalExamination(int index) {
+        if (physicalExaminationBuilder_ == null) {
+          ensurePhysicalExaminationIsMutable();
+          physicalExamination_.remove(index);
+          onChanged();
+        } else {
+          physicalExaminationBuilder_.remove(index);
+        }
         return this;
+      }
+      /**
+       * <pre>
+       * 体格检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder getPhysicalExaminationBuilder(
+          int index) {
+        return getPhysicalExaminationFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 体格检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getPhysicalExaminationOrBuilder(
+          int index) {
+        if (physicalExaminationBuilder_ == null) {
+          return physicalExamination_.get(index);  } else {
+          return physicalExaminationBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 体格检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+       */
+      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+           getPhysicalExaminationOrBuilderList() {
+        if (physicalExaminationBuilder_ != null) {
+          return physicalExaminationBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(physicalExamination_);
+        }
+      }
+      /**
+       * <pre>
+       * 体格检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addPhysicalExaminationBuilder() {
+        return getPhysicalExaminationFieldBuilder().addBuilder(
+            apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 体格检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addPhysicalExaminationBuilder(
+          int index) {
+        return getPhysicalExaminationFieldBuilder().addBuilder(
+            index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 体格检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent physical_examination = 10;</code>
+       */
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder> 
+           getPhysicalExaminationBuilderList() {
+        return getPhysicalExaminationFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+          getPhysicalExaminationFieldBuilder() {
+        if (physicalExaminationBuilder_ == null) {
+          physicalExaminationBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
+                  physicalExamination_,
+                  ((bitField0_ & 0x00000200) != 0),
+                  getParentForChildren(),
+                  isClean());
+          physicalExamination_ = null;
+        }
+        return physicalExaminationBuilder_;
       }
 
-      private java.lang.Object auxiliaryInspection_ = "";
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> auxiliaryInspection_ =
+        java.util.Collections.emptyList();
+      private void ensureAuxiliaryInspectionIsMutable() {
+        if (!((bitField0_ & 0x00000400) != 0)) {
+          auxiliaryInspection_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(auxiliaryInspection_);
+          bitField0_ |= 0x00000400;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> auxiliaryInspectionBuilder_;
+
       /**
        * <pre>
-       *辅助检查
+       * 辅助检查
        * </pre>
        *
-       * <code>string auxiliary_inspection = 11;</code>
-       * @return The auxiliaryInspection.
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
        */
-      public java.lang.String getAuxiliaryInspection() {
-        java.lang.Object ref = auxiliaryInspection_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          auxiliaryInspection_ = s;
-          return s;
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getAuxiliaryInspectionList() {
+        if (auxiliaryInspectionBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(auxiliaryInspection_);
         } else {
-          return (java.lang.String) ref;
+          return auxiliaryInspectionBuilder_.getMessageList();
         }
       }
       /**
        * <pre>
-       *辅助检查
+       * 辅助检查
        * </pre>
        *
-       * <code>string auxiliary_inspection = 11;</code>
-       * @return The bytes for auxiliaryInspection.
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
        */
-      public com.google.protobuf.ByteString
-          getAuxiliaryInspectionBytes() {
-        java.lang.Object ref = auxiliaryInspection_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          auxiliaryInspection_ = b;
-          return b;
+      public int getAuxiliaryInspectionCount() {
+        if (auxiliaryInspectionBuilder_ == null) {
+          return auxiliaryInspection_.size();
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          return auxiliaryInspectionBuilder_.getCount();
         }
       }
       /**
        * <pre>
-       *辅助检查
+       * 辅助检查
        * </pre>
        *
-       * <code>string auxiliary_inspection = 11;</code>
-       * @param value The auxiliaryInspection to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getAuxiliaryInspection(int index) {
+        if (auxiliaryInspectionBuilder_ == null) {
+          return auxiliaryInspection_.get(index);
+        } else {
+          return auxiliaryInspectionBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 辅助检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
        */
       public Builder setAuxiliaryInspection(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        auxiliaryInspection_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (auxiliaryInspectionBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAuxiliaryInspectionIsMutable();
+          auxiliaryInspection_.set(index, value);
+          onChanged();
+        } else {
+          auxiliaryInspectionBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
        * <pre>
-       *辅助检查
+       * 辅助检查
        * </pre>
        *
-       * <code>string auxiliary_inspection = 11;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+       */
+      public Builder setAuxiliaryInspection(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (auxiliaryInspectionBuilder_ == null) {
+          ensureAuxiliaryInspectionIsMutable();
+          auxiliaryInspection_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          auxiliaryInspectionBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 辅助检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+       */
+      public Builder addAuxiliaryInspection(apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (auxiliaryInspectionBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAuxiliaryInspectionIsMutable();
+          auxiliaryInspection_.add(value);
+          onChanged();
+        } else {
+          auxiliaryInspectionBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 辅助检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+       */
+      public Builder addAuxiliaryInspection(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (auxiliaryInspectionBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAuxiliaryInspectionIsMutable();
+          auxiliaryInspection_.add(index, value);
+          onChanged();
+        } else {
+          auxiliaryInspectionBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 辅助检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+       */
+      public Builder addAuxiliaryInspection(
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (auxiliaryInspectionBuilder_ == null) {
+          ensureAuxiliaryInspectionIsMutable();
+          auxiliaryInspection_.add(builderForValue.build());
+          onChanged();
+        } else {
+          auxiliaryInspectionBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 辅助检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+       */
+      public Builder addAuxiliaryInspection(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (auxiliaryInspectionBuilder_ == null) {
+          ensureAuxiliaryInspectionIsMutable();
+          auxiliaryInspection_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          auxiliaryInspectionBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 辅助检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+       */
+      public Builder addAllAuxiliaryInspection(
+          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContent> values) {
+        if (auxiliaryInspectionBuilder_ == null) {
+          ensureAuxiliaryInspectionIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, auxiliaryInspection_);
+          onChanged();
+        } else {
+          auxiliaryInspectionBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 辅助检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
        */
       public Builder clearAuxiliaryInspection() {
-        auxiliaryInspection_ = getDefaultInstance().getAuxiliaryInspection();
-        bitField0_ = (bitField0_ & ~0x00000400);
-        onChanged();
+        if (auxiliaryInspectionBuilder_ == null) {
+          auxiliaryInspection_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000400);
+          onChanged();
+        } else {
+          auxiliaryInspectionBuilder_.clear();
+        }
         return this;
       }
       /**
        * <pre>
-       *辅助检查
+       * 辅助检查
        * </pre>
        *
-       * <code>string auxiliary_inspection = 11;</code>
-       * @param value The bytes for auxiliaryInspection to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
        */
-      public Builder setAuxiliaryInspectionBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        auxiliaryInspection_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
+      public Builder removeAuxiliaryInspection(int index) {
+        if (auxiliaryInspectionBuilder_ == null) {
+          ensureAuxiliaryInspectionIsMutable();
+          auxiliaryInspection_.remove(index);
+          onChanged();
+        } else {
+          auxiliaryInspectionBuilder_.remove(index);
+        }
         return this;
+      }
+      /**
+       * <pre>
+       * 辅助检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder getAuxiliaryInspectionBuilder(
+          int index) {
+        return getAuxiliaryInspectionFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 辅助检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getAuxiliaryInspectionOrBuilder(
+          int index) {
+        if (auxiliaryInspectionBuilder_ == null) {
+          return auxiliaryInspection_.get(index);  } else {
+          return auxiliaryInspectionBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 辅助检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+       */
+      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+           getAuxiliaryInspectionOrBuilderList() {
+        if (auxiliaryInspectionBuilder_ != null) {
+          return auxiliaryInspectionBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(auxiliaryInspection_);
+        }
+      }
+      /**
+       * <pre>
+       * 辅助检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addAuxiliaryInspectionBuilder() {
+        return getAuxiliaryInspectionFieldBuilder().addBuilder(
+            apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 辅助检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addAuxiliaryInspectionBuilder(
+          int index) {
+        return getAuxiliaryInspectionFieldBuilder().addBuilder(
+            index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 辅助检查
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent auxiliary_inspection = 11;</code>
+       */
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder> 
+           getAuxiliaryInspectionBuilderList() {
+        return getAuxiliaryInspectionFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+          getAuxiliaryInspectionFieldBuilder() {
+        if (auxiliaryInspectionBuilder_ == null) {
+          auxiliaryInspectionBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
+                  auxiliaryInspection_,
+                  ((bitField0_ & 0x00000400) != 0),
+                  getParentForChildren(),
+                  isClean());
+          auxiliaryInspection_ = null;
+        }
+        return auxiliaryInspectionBuilder_;
       }
 
       private java.lang.Object fourDiagnostic_ = "";
@@ -55434,25 +58100,30 @@ java.lang.String defaultValue) {
         return this;
       }
 
-      private java.lang.Object treatment_ = "";
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> treatment_ =
+        java.util.Collections.emptyList();
+      private void ensureTreatmentIsMutable() {
+        if (!((bitField0_ & 0x00001000) != 0)) {
+          treatment_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(treatment_);
+          bitField0_ |= 0x00001000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> treatmentBuilder_;
+
       /**
        * <pre>
        * 治法治则
        * </pre>
        *
-       * <code>string treatment = 13;</code>
-       * @return The treatment.
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
        */
-      public java.lang.String getTreatment() {
-        java.lang.Object ref = treatment_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          treatment_ = s;
-          return s;
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getTreatmentList() {
+        if (treatmentBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(treatment_);
         } else {
-          return (java.lang.String) ref;
+          return treatmentBuilder_.getMessageList();
         }
       }
       /**
@@ -55460,20 +58131,13 @@ java.lang.String defaultValue) {
        * 治法治则
        * </pre>
        *
-       * <code>string treatment = 13;</code>
-       * @return The bytes for treatment.
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
        */
-      public com.google.protobuf.ByteString
-          getTreatmentBytes() {
-        java.lang.Object ref = treatment_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          treatment_ = b;
-          return b;
+      public int getTreatmentCount() {
+        if (treatmentBuilder_ == null) {
+          return treatment_.size();
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          return treatmentBuilder_.getCount();
         }
       }
       /**
@@ -55481,16 +58145,34 @@ java.lang.String defaultValue) {
        * 治法治则
        * </pre>
        *
-       * <code>string treatment = 13;</code>
-       * @param value The treatment to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getTreatment(int index) {
+        if (treatmentBuilder_ == null) {
+          return treatment_.get(index);
+        } else {
+          return treatmentBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 治法治则
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
        */
       public Builder setTreatment(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        treatment_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (treatmentBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTreatmentIsMutable();
+          treatment_.set(index, value);
+          onChanged();
+        } else {
+          treatmentBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
@@ -55498,13 +58180,130 @@ java.lang.String defaultValue) {
        * 治法治则
        * </pre>
        *
-       * <code>string treatment = 13;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+       */
+      public Builder setTreatment(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (treatmentBuilder_ == null) {
+          ensureTreatmentIsMutable();
+          treatment_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          treatmentBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 治法治则
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+       */
+      public Builder addTreatment(apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (treatmentBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTreatmentIsMutable();
+          treatment_.add(value);
+          onChanged();
+        } else {
+          treatmentBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 治法治则
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+       */
+      public Builder addTreatment(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (treatmentBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTreatmentIsMutable();
+          treatment_.add(index, value);
+          onChanged();
+        } else {
+          treatmentBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 治法治则
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+       */
+      public Builder addTreatment(
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (treatmentBuilder_ == null) {
+          ensureTreatmentIsMutable();
+          treatment_.add(builderForValue.build());
+          onChanged();
+        } else {
+          treatmentBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 治法治则
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+       */
+      public Builder addTreatment(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (treatmentBuilder_ == null) {
+          ensureTreatmentIsMutable();
+          treatment_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          treatmentBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 治法治则
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+       */
+      public Builder addAllTreatment(
+          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContent> values) {
+        if (treatmentBuilder_ == null) {
+          ensureTreatmentIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, treatment_);
+          onChanged();
+        } else {
+          treatmentBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 治法治则
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
        */
       public Builder clearTreatment() {
-        treatment_ = getDefaultInstance().getTreatment();
-        bitField0_ = (bitField0_ & ~0x00001000);
-        onChanged();
+        if (treatmentBuilder_ == null) {
+          treatment_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00001000);
+          onChanged();
+        } else {
+          treatmentBuilder_.clear();
+        }
         return this;
       }
       /**
@@ -55512,39 +58311,131 @@ java.lang.String defaultValue) {
        * 治法治则
        * </pre>
        *
-       * <code>string treatment = 13;</code>
-       * @param value The bytes for treatment to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
        */
-      public Builder setTreatmentBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        treatment_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
+      public Builder removeTreatment(int index) {
+        if (treatmentBuilder_ == null) {
+          ensureTreatmentIsMutable();
+          treatment_.remove(index);
+          onChanged();
+        } else {
+          treatmentBuilder_.remove(index);
+        }
         return this;
       }
+      /**
+       * <pre>
+       * 治法治则
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder getTreatmentBuilder(
+          int index) {
+        return getTreatmentFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 治法治则
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getTreatmentOrBuilder(
+          int index) {
+        if (treatmentBuilder_ == null) {
+          return treatment_.get(index);  } else {
+          return treatmentBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 治法治则
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+       */
+      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+           getTreatmentOrBuilderList() {
+        if (treatmentBuilder_ != null) {
+          return treatmentBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(treatment_);
+        }
+      }
+      /**
+       * <pre>
+       * 治法治则
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addTreatmentBuilder() {
+        return getTreatmentFieldBuilder().addBuilder(
+            apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 治法治则
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addTreatmentBuilder(
+          int index) {
+        return getTreatmentFieldBuilder().addBuilder(
+            index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 治法治则
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent treatment = 13;</code>
+       */
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder> 
+           getTreatmentBuilderList() {
+        return getTreatmentFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+          getTreatmentFieldBuilder() {
+        if (treatmentBuilder_ == null) {
+          treatmentBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
+                  treatment_,
+                  ((bitField0_ & 0x00001000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          treatment_ = null;
+        }
+        return treatmentBuilder_;
+      }
 
-      private java.lang.Object tongueImage_ = "";
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> tongueImage_ =
+        java.util.Collections.emptyList();
+      private void ensureTongueImageIsMutable() {
+        if (!((bitField0_ & 0x00002000) != 0)) {
+          tongueImage_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(tongueImage_);
+          bitField0_ |= 0x00002000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> tongueImageBuilder_;
+
       /**
        * <pre>
        * 舌 tongue
        * </pre>
        *
-       * <code>string tongue_image = 14;</code>
-       * @return The tongueImage.
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
        */
-      public java.lang.String getTongueImage() {
-        java.lang.Object ref = tongueImage_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          tongueImage_ = s;
-          return s;
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getTongueImageList() {
+        if (tongueImageBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(tongueImage_);
         } else {
-          return (java.lang.String) ref;
+          return tongueImageBuilder_.getMessageList();
         }
       }
       /**
@@ -55552,20 +58443,13 @@ java.lang.String defaultValue) {
        * 舌 tongue
        * </pre>
        *
-       * <code>string tongue_image = 14;</code>
-       * @return The bytes for tongueImage.
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
        */
-      public com.google.protobuf.ByteString
-          getTongueImageBytes() {
-        java.lang.Object ref = tongueImage_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          tongueImage_ = b;
-          return b;
+      public int getTongueImageCount() {
+        if (tongueImageBuilder_ == null) {
+          return tongueImage_.size();
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          return tongueImageBuilder_.getCount();
         }
       }
       /**
@@ -55573,16 +58457,34 @@ java.lang.String defaultValue) {
        * 舌 tongue
        * </pre>
        *
-       * <code>string tongue_image = 14;</code>
-       * @param value The tongueImage to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getTongueImage(int index) {
+        if (tongueImageBuilder_ == null) {
+          return tongueImage_.get(index);
+        } else {
+          return tongueImageBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
        */
       public Builder setTongueImage(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        tongueImage_ = value;
-        bitField0_ |= 0x00002000;
-        onChanged();
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (tongueImageBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTongueImageIsMutable();
+          tongueImage_.set(index, value);
+          onChanged();
+        } else {
+          tongueImageBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
@@ -55590,13 +58492,130 @@ java.lang.String defaultValue) {
        * 舌 tongue
        * </pre>
        *
-       * <code>string tongue_image = 14;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+       */
+      public Builder setTongueImage(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (tongueImageBuilder_ == null) {
+          ensureTongueImageIsMutable();
+          tongueImage_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          tongueImageBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+       */
+      public Builder addTongueImage(apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (tongueImageBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTongueImageIsMutable();
+          tongueImage_.add(value);
+          onChanged();
+        } else {
+          tongueImageBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+       */
+      public Builder addTongueImage(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (tongueImageBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTongueImageIsMutable();
+          tongueImage_.add(index, value);
+          onChanged();
+        } else {
+          tongueImageBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+       */
+      public Builder addTongueImage(
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (tongueImageBuilder_ == null) {
+          ensureTongueImageIsMutable();
+          tongueImage_.add(builderForValue.build());
+          onChanged();
+        } else {
+          tongueImageBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+       */
+      public Builder addTongueImage(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (tongueImageBuilder_ == null) {
+          ensureTongueImageIsMutable();
+          tongueImage_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          tongueImageBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+       */
+      public Builder addAllTongueImage(
+          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContent> values) {
+        if (tongueImageBuilder_ == null) {
+          ensureTongueImageIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, tongueImage_);
+          onChanged();
+        } else {
+          tongueImageBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
        */
       public Builder clearTongueImage() {
-        tongueImage_ = getDefaultInstance().getTongueImage();
-        bitField0_ = (bitField0_ & ~0x00002000);
-        onChanged();
+        if (tongueImageBuilder_ == null) {
+          tongueImage_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00002000);
+          onChanged();
+        } else {
+          tongueImageBuilder_.clear();
+        }
         return this;
       }
       /**
@@ -55604,39 +58623,131 @@ java.lang.String defaultValue) {
        * 舌 tongue
        * </pre>
        *
-       * <code>string tongue_image = 14;</code>
-       * @param value The bytes for tongueImage to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
        */
-      public Builder setTongueImageBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        tongueImage_ = value;
-        bitField0_ |= 0x00002000;
-        onChanged();
+      public Builder removeTongueImage(int index) {
+        if (tongueImageBuilder_ == null) {
+          ensureTongueImageIsMutable();
+          tongueImage_.remove(index);
+          onChanged();
+        } else {
+          tongueImageBuilder_.remove(index);
+        }
         return this;
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder getTongueImageBuilder(
+          int index) {
+        return getTongueImageFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getTongueImageOrBuilder(
+          int index) {
+        if (tongueImageBuilder_ == null) {
+          return tongueImage_.get(index);  } else {
+          return tongueImageBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+       */
+      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+           getTongueImageOrBuilderList() {
+        if (tongueImageBuilder_ != null) {
+          return tongueImageBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(tongueImage_);
+        }
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addTongueImageBuilder() {
+        return getTongueImageFieldBuilder().addBuilder(
+            apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addTongueImageBuilder(
+          int index) {
+        return getTongueImageFieldBuilder().addBuilder(
+            index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 舌 tongue
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent tongue_image = 14;</code>
+       */
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder> 
+           getTongueImageBuilderList() {
+        return getTongueImageFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+          getTongueImageFieldBuilder() {
+        if (tongueImageBuilder_ == null) {
+          tongueImageBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
+                  tongueImage_,
+                  ((bitField0_ & 0x00002000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          tongueImage_ = null;
+        }
+        return tongueImageBuilder_;
       }
 
-      private java.lang.Object pulseCondition_ = "";
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> pulseCondition_ =
+        java.util.Collections.emptyList();
+      private void ensurePulseConditionIsMutable() {
+        if (!((bitField0_ & 0x00004000) != 0)) {
+          pulseCondition_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(pulseCondition_);
+          bitField0_ |= 0x00004000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> pulseConditionBuilder_;
+
       /**
        * <pre>
        * 脉 pulse
        * </pre>
        *
-       * <code>string pulse_condition = 15;</code>
-       * @return The pulseCondition.
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
        */
-      public java.lang.String getPulseCondition() {
-        java.lang.Object ref = pulseCondition_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          pulseCondition_ = s;
-          return s;
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getPulseConditionList() {
+        if (pulseConditionBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(pulseCondition_);
         } else {
-          return (java.lang.String) ref;
+          return pulseConditionBuilder_.getMessageList();
         }
       }
       /**
@@ -55644,20 +58755,13 @@ java.lang.String defaultValue) {
        * 脉 pulse
        * </pre>
        *
-       * <code>string pulse_condition = 15;</code>
-       * @return The bytes for pulseCondition.
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
        */
-      public com.google.protobuf.ByteString
-          getPulseConditionBytes() {
-        java.lang.Object ref = pulseCondition_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          pulseCondition_ = b;
-          return b;
+      public int getPulseConditionCount() {
+        if (pulseConditionBuilder_ == null) {
+          return pulseCondition_.size();
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          return pulseConditionBuilder_.getCount();
         }
       }
       /**
@@ -55665,16 +58769,34 @@ java.lang.String defaultValue) {
        * 脉 pulse
        * </pre>
        *
-       * <code>string pulse_condition = 15;</code>
-       * @param value The pulseCondition to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getPulseCondition(int index) {
+        if (pulseConditionBuilder_ == null) {
+          return pulseCondition_.get(index);
+        } else {
+          return pulseConditionBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
        */
       public Builder setPulseCondition(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        pulseCondition_ = value;
-        bitField0_ |= 0x00004000;
-        onChanged();
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (pulseConditionBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePulseConditionIsMutable();
+          pulseCondition_.set(index, value);
+          onChanged();
+        } else {
+          pulseConditionBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
@@ -55682,13 +58804,130 @@ java.lang.String defaultValue) {
        * 脉 pulse
        * </pre>
        *
-       * <code>string pulse_condition = 15;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+       */
+      public Builder setPulseCondition(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (pulseConditionBuilder_ == null) {
+          ensurePulseConditionIsMutable();
+          pulseCondition_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          pulseConditionBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+       */
+      public Builder addPulseCondition(apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (pulseConditionBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePulseConditionIsMutable();
+          pulseCondition_.add(value);
+          onChanged();
+        } else {
+          pulseConditionBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+       */
+      public Builder addPulseCondition(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
+        if (pulseConditionBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePulseConditionIsMutable();
+          pulseCondition_.add(index, value);
+          onChanged();
+        } else {
+          pulseConditionBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+       */
+      public Builder addPulseCondition(
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (pulseConditionBuilder_ == null) {
+          ensurePulseConditionIsMutable();
+          pulseCondition_.add(builderForValue.build());
+          onChanged();
+        } else {
+          pulseConditionBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+       */
+      public Builder addPulseCondition(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
+        if (pulseConditionBuilder_ == null) {
+          ensurePulseConditionIsMutable();
+          pulseCondition_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          pulseConditionBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+       */
+      public Builder addAllPulseCondition(
+          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContent> values) {
+        if (pulseConditionBuilder_ == null) {
+          ensurePulseConditionIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, pulseCondition_);
+          onChanged();
+        } else {
+          pulseConditionBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
        */
       public Builder clearPulseCondition() {
-        pulseCondition_ = getDefaultInstance().getPulseCondition();
-        bitField0_ = (bitField0_ & ~0x00004000);
-        onChanged();
+        if (pulseConditionBuilder_ == null) {
+          pulseCondition_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00004000);
+          onChanged();
+        } else {
+          pulseConditionBuilder_.clear();
+        }
         return this;
       }
       /**
@@ -55696,18 +58935,105 @@ java.lang.String defaultValue) {
        * 脉 pulse
        * </pre>
        *
-       * <code>string pulse_condition = 15;</code>
-       * @param value The bytes for pulseCondition to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
        */
-      public Builder setPulseConditionBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        pulseCondition_ = value;
-        bitField0_ |= 0x00004000;
-        onChanged();
+      public Builder removePulseCondition(int index) {
+        if (pulseConditionBuilder_ == null) {
+          ensurePulseConditionIsMutable();
+          pulseCondition_.remove(index);
+          onChanged();
+        } else {
+          pulseConditionBuilder_.remove(index);
+        }
         return this;
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder getPulseConditionBuilder(
+          int index) {
+        return getPulseConditionFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getPulseConditionOrBuilder(
+          int index) {
+        if (pulseConditionBuilder_ == null) {
+          return pulseCondition_.get(index);  } else {
+          return pulseConditionBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+       */
+      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+           getPulseConditionOrBuilderList() {
+        if (pulseConditionBuilder_ != null) {
+          return pulseConditionBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(pulseCondition_);
+        }
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addPulseConditionBuilder() {
+        return getPulseConditionFieldBuilder().addBuilder(
+            apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addPulseConditionBuilder(
+          int index) {
+        return getPulseConditionFieldBuilder().addBuilder(
+            index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 脉 pulse
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.LabelContent pulse_condition = 15;</code>
+       */
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder> 
+           getPulseConditionBuilderList() {
+        return getPulseConditionFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
+          getPulseConditionFieldBuilder() {
+        if (pulseConditionBuilder_ == null) {
+          pulseConditionBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
+                  pulseCondition_,
+                  ((bitField0_ & 0x00004000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          pulseCondition_ = null;
+        }
+        return pulseConditionBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -62937,17 +66263,28 @@ java.lang.String defaultValue) {
       "#.apollo.open_consultation.HeartRate\"g\n\017" +
       "BaseInformation\022\022\n\npatient_id\030\001 \001(\t\022\016\n\006h" +
       "eight\030\002 \001(\001\022\016\n\006weight\030\003 \001(\001\022\020\n\010birthday\030" +
-      "\004 \001(\t\022\016\n\006gender\030\005 \001(\005\"\215\003\n\016MedicalHistory" +
+      "\004 \001(\t\022\016\n\006gender\030\005 \001(\005\"\305\006\n\016MedicalHistory" +
       "\022\031\n\021medical_record_id\030\001 \001(\003\022\025\n\routpatien" +
-      "t_no\030\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003\022\021\n\tmain_s" +
-      "uit\030\004 \001(\t\022\037\n\027current_medical_history\030\005 \001" +
-      "(\t\022\024\n\014past_history\030\006 \001(\t\022\034\n\024chinese_dise" +
-      "ase_name\030\007 \001(\t\022\030\n\020chinese_syndrome\030\010 \001(\t" +
-      "\022\034\n\024western_disease_name\030\t \001(\t\022\034\n\024physic" +
-      "al_examination\030\n \001(\t\022\034\n\024auxiliary_inspec" +
-      "tion\030\013 \001(\t\022\027\n\017four_diagnostic\030\014 \001(\t\022\021\n\tt" +
-      "reatment\030\r \001(\t\022\024\n\014tongue_image\030\016 \001(\t\022\027\n\017" +
-      "pulse_condition\030\017 \001(\t\"\247\001\n\007Inspect\022\025\n\rout" +
+      "t_no\030\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003\0229\n\tmain_s" +
+      "uit\030\004 \003(\0132&.apollo.open_consultation.Lab" +
+      "elContent\022G\n\027current_medical_history\030\005 \003" +
+      "(\0132&.apollo.open_consultation.LabelConte" +
+      "nt\022<\n\014past_history\030\006 \003(\0132&.apollo.open_c" +
+      "onsultation.LabelContent\022D\n\024chinese_dise" +
+      "ase_name\030\007 \003(\0132&.apollo.open_consultatio" +
+      "n.LabelContent\022@\n\020chinese_syndrome\030\010 \003(\013" +
+      "2&.apollo.open_consultation.LabelContent" +
+      "\022D\n\024western_disease_name\030\t \003(\0132&.apollo." +
+      "open_consultation.LabelContent\022D\n\024physic" +
+      "al_examination\030\n \003(\0132&.apollo.open_consu" +
+      "ltation.LabelContent\022D\n\024auxiliary_inspec" +
+      "tion\030\013 \003(\0132&.apollo.open_consultation.La" +
+      "belContent\022\027\n\017four_diagnostic\030\014 \001(\t\0229\n\tt" +
+      "reatment\030\r \003(\0132&.apollo.open_consultatio" +
+      "n.LabelContent\022<\n\014tongue_image\030\016 \003(\0132&.a" +
+      "pollo.open_consultation.LabelContent\022?\n\017" +
+      "pulse_condition\030\017 \003(\0132&.apollo.open_cons" +
+      "ultation.LabelContent\"\247\001\n\007Inspect\022\025\n\rout" +
       "patient_no\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\nch" +
       "eck_time\030\003 \001(\003\022\022\n\ncheck_type\030\004 \001(\t\022\022\n\nch" +
       "eck_sign\030\005 \001(\t\0227\n\013algo_result\030\010 \001(\0132\".ap" +

@@ -684,35 +684,67 @@
           "title": "就诊时间（时间戳）"
         },
         "main_suit": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "主诉"
         },
         "current_medical_history": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "现病史"
         },
         "past_history": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "既往史"
         },
         "chinese_disease_name": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "中医诊断 chinese_disease_name"
         },
         "chinese_syndrome": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "中医证候"
         },
         "western_disease_name": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "西医诊断 western_disease_name"
         },
         "physical_examination": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "体格检查"
         },
         "auxiliary_inspection": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "辅助检查"
         },
         "four_diagnostic": {
@@ -720,15 +752,27 @@
           "title": "中医四诊"
         },
         "treatment": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "治法治则"
         },
         "tongue_image": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "舌 tongue"
         },
         "pulse_condition": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationLabelContent"
+          },
           "title": "脉 pulse"
         }
       },

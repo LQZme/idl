@@ -50012,28 +50012,48 @@
 		"open_consultationMedicalHistory": {
 			"properties": {
 				"auxiliary_inspection": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "辅助检查",
-					"type": "string"
+					"type": "array"
 				},
 				"chinese_disease_name": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "中医诊断 chinese_disease_name",
-					"type": "string"
+					"type": "array"
 				},
 				"chinese_syndrome": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "中医证候",
-					"type": "string"
+					"type": "array"
 				},
 				"current_medical_history": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "现病史",
-					"type": "string"
+					"type": "array"
 				},
 				"four_diagnostic": {
 					"title": "中医四诊",
 					"type": "string"
 				},
 				"main_suit": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "主诉",
-					"type": "string"
+					"type": "array"
 				},
 				"medical_record_id": {
 					"format": "int64",
@@ -50045,24 +50065,44 @@
 					"type": "string"
 				},
 				"past_history": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "既往史",
-					"type": "string"
+					"type": "array"
 				},
 				"physical_examination": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "体格检查",
-					"type": "string"
+					"type": "array"
 				},
 				"pulse_condition": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "脉 pulse",
-					"type": "string"
+					"type": "array"
 				},
 				"tongue_image": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "舌 tongue",
-					"type": "string"
+					"type": "array"
 				},
 				"treatment": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "治法治则",
-					"type": "string"
+					"type": "array"
 				},
 				"visit_time": {
 					"format": "int64",
@@ -50070,8 +50110,12 @@
 					"type": "string"
 				},
 				"western_disease_name": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "西医诊断 western_disease_name",
-					"type": "string"
+					"type": "array"
 				}
 			},
 			"title": "历史病历",
