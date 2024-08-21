@@ -267,18 +267,18 @@ message MedicalHistory {
   int64 medical_record_id = 1; // 病历id
   string outpatient_no = 2; // 就诊流水号
   int64 visit_time = 3; // 就诊时间（时间戳）
-  string main_suit = 4; // 主诉
-  string current_medical_history = 5; // 现病史
-  string past_history = 6; // 既往史
-  string chinese_disease_name = 7; // 中医诊断 chinese_disease_name
-  string chinese_syndrome = 8; // 中医证候
-  string western_disease_name = 9; // 西医诊断 western_disease_name
-  string physical_examination = 10; // 体格检查
-  string auxiliary_inspection = 11; //辅助检查
+  repeated LabelContent main_suit = 4; // 主诉
+  repeated LabelContent current_medical_history = 5; // 现病史
+  repeated LabelContent past_history = 6; // 既往史
+  repeated LabelContent chinese_disease_name = 7; // 中医诊断 chinese_disease_name
+  repeated LabelContent chinese_syndrome = 8; // 中医证候
+  repeated LabelContent western_disease_name = 9; // 西医诊断 western_disease_name
+  repeated LabelContent physical_examination = 10; // 体格检查
+  repeated LabelContent auxiliary_inspection = 11; // 辅助检查
   string four_diagnostic = 12; // 中医四诊
-  string treatment = 13; // 治法治则
-  string tongue_image = 14; // 舌 tongue
-  string pulse_condition = 15; // 脉 pulse
+  repeated LabelContent treatment = 13; // 治法治则
+  repeated LabelContent tongue_image = 14; // 舌 tongue
+  repeated LabelContent pulse_condition = 15; // 脉 pulse
 }
 
 message Inspect {
