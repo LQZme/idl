@@ -1940,6 +1940,11 @@
           "type": "integer",
           "format": "int32",
           "title": "检查来源 1  快速问诊 2 病历开诊"
+        },
+        "tongueSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "舌面检查来源"
         }
       }
     },

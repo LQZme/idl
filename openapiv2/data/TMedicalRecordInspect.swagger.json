@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/v1/medical/record/inspect/any/check_id": {
+      "put": {
+        "summary": "更新检查记录部分属性数据",
+        "operationId": "MedicalRecordInspectService_UpdateInspectByCheckId",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTMedicalRecordInspectResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateInspectByCheckIdRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordInspectService"
+        ]
+      }
+    },
     "/v1/medical/record/inspect/check/{checkId}": {
       "get": {
         "operationId": "MedicalRecordInspectService_GetInspectByCheck",
@@ -1181,6 +1214,11 @@
           "type": "integer",
           "format": "int32",
           "title": "检查来源 1  快速问诊 2 病历开诊"
+        },
+        "tongueSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "舌面检查来源"
         }
       }
     },
@@ -1419,6 +1457,24 @@
         "domicileCountyId": {
           "type": "string",
           "title": "县(区) id"
+        }
+      }
+    },
+    "medicalUpdateInspectByCheckIdRequest": {
+      "type": "object",
+      "properties": {
+        "checkId": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "tongueSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "舌面检查来源  1汇医必达  2自研设备"
+        },
+        "reportVersion": {
+          "type": "string",
+          "title": "报告版本"
         }
       }
     },

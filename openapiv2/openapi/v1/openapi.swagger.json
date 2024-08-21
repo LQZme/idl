@@ -328,6 +328,14 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "checkSource",
+            "description": "舌面检查 传检查完成来源  1汇医必达  2自研设备",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
           }
         ],
         "tags": [
@@ -5901,6 +5909,11 @@
           "type": "integer",
           "format": "int32",
           "title": "检查来源 1  快速问诊 2 病历开诊"
+        },
+        "tongueSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "舌面检查来源"
         }
       }
     },

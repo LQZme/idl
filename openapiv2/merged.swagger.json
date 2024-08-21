@@ -2648,6 +2648,14 @@
 						"name": "checkStatus",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "舌面检查 传检查完成来源  1汇医必达  2自研设备",
+						"format": "int32",
+						"in": "query",
+						"name": "checkSource",
+						"required": false,
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -15549,6 +15557,39 @@
 				]
 			}
 		},
+		"/v1/medical/record/inspect/any/check_id": {
+			"put": {
+				"operationId": "MedicalRecordInspectService_UpdateInspectByCheckId",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateInspectByCheckIdRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordInspectResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新检查记录部分属性数据",
+				"tags": [
+					"MedicalRecordInspectService"
+				]
+			}
+		},
 		"/v1/medical/record/inspect/check/{checkId}": {
 			"get": {
 				"operationId": "MedicalRecordInspectService_GetInspectByCheck",
@@ -28421,6 +28462,11 @@
 					"title": "检查id",
 					"type": "string"
 				},
+				"checkSource": {
+					"format": "int32",
+					"title": "舌面检查 传检查完成来源  1汇医必达  2自研设备",
+					"type": "integer"
+				},
 				"checkStatus": {
 					"format": "int64",
 					"title": "检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
@@ -29775,6 +29821,11 @@
 		},
 		"deviceDtoParamRequest": {
 			"properties": {
+				"checkStatus": {
+					"format": "int64",
+					"title": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+					"type": "string"
+				},
 				"clinicCode": {
 					"title": "机构code",
 					"type": "string"
@@ -42153,6 +42204,11 @@
 					"title": "中医诊断",
 					"type": "string"
 				},
+				"tongueSource": {
+					"format": "int32",
+					"title": "舌面检查来源",
+					"type": "integer"
+				},
 				"updateTime": {
 					"title": "更新时间",
 					"type": "string"
@@ -44862,6 +44918,24 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalUpdateInspectByCheckIdRequest": {
+			"properties": {
+				"checkId": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"reportVersion": {
+					"title": "报告版本",
+					"type": "string"
+				},
+				"tongueSource": {
+					"format": "int32",
+					"title": "舌面检查来源  1汇医必达  2自研设备",
+					"type": "integer"
 				}
 			},
 			"type": "object"

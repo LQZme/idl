@@ -543,6 +543,10 @@ func (m *DtoParamRequest) validate(all bool) error {
 		// no validation rules for EndTime
 	}
 
+	if m.CheckStatus != nil {
+		// no validation rules for CheckStatus
+	}
+
 	if len(errors) > 0 {
 		return DtoParamRequestMultiError(errors)
 	}
@@ -3071,6 +3075,10 @@ func (m *CheckIdStatusRequest) validate(all bool) error {
 	// no validation rules for CheckId
 
 	// no validation rules for CheckStatus
+
+	if m.CheckSource != nil {
+		// no validation rules for CheckSource
+	}
 
 	if len(errors) > 0 {
 		return CheckIdStatusRequestMultiError(errors)
