@@ -6890,20 +6890,44 @@ java.lang.String defaultValue) {
      * 用户输入（只传最新的输入）
      * </pre>
      *
-     * <code>string question = 3;</code>
-     * @return The question.
+     * <code>repeated .apollo.open_consultation.Question question = 3;</code>
      */
-    java.lang.String getQuestion();
+    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Question> 
+        getQuestionList();
     /**
      * <pre>
      * 用户输入（只传最新的输入）
      * </pre>
      *
-     * <code>string question = 3;</code>
-     * @return The bytes for question.
+     * <code>repeated .apollo.open_consultation.Question question = 3;</code>
      */
-    com.google.protobuf.ByteString
-        getQuestionBytes();
+    apollo.open_consultation.OpenConsultationOuterClass.Question getQuestion(int index);
+    /**
+     * <pre>
+     * 用户输入（只传最新的输入）
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+     */
+    int getQuestionCount();
+    /**
+     * <pre>
+     * 用户输入（只传最新的输入）
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+     */
+    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.QuestionOrBuilder> 
+        getQuestionOrBuilderList();
+    /**
+     * <pre>
+     * 用户输入（只传最新的输入）
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.QuestionOrBuilder getQuestionOrBuilder(
+        int index);
 
     /**
      * <pre>
@@ -6960,7 +6984,7 @@ java.lang.String defaultValue) {
     private Part() {
       messageId_ = "";
       parentMessageId_ = "";
-      question_ = "";
+      question_ = java.util.Collections.emptyList();
       flag_ = "";
       role_ = "";
     }
@@ -7081,49 +7105,63 @@ java.lang.String defaultValue) {
 
     public static final int QUESTION_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object question_ = "";
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Question> question_;
     /**
      * <pre>
      * 用户输入（只传最新的输入）
      * </pre>
      *
-     * <code>string question = 3;</code>
-     * @return The question.
+     * <code>repeated .apollo.open_consultation.Question question = 3;</code>
      */
     @java.lang.Override
-    public java.lang.String getQuestion() {
-      java.lang.Object ref = question_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        question_ = s;
-        return s;
-      }
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Question> getQuestionList() {
+      return question_;
     }
     /**
      * <pre>
      * 用户输入（只传最新的输入）
      * </pre>
      *
-     * <code>string question = 3;</code>
-     * @return The bytes for question.
+     * <code>repeated .apollo.open_consultation.Question question = 3;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getQuestionBytes() {
-      java.lang.Object ref = question_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        question_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.QuestionOrBuilder> 
+        getQuestionOrBuilderList() {
+      return question_;
+    }
+    /**
+     * <pre>
+     * 用户输入（只传最新的输入）
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+     */
+    @java.lang.Override
+    public int getQuestionCount() {
+      return question_.size();
+    }
+    /**
+     * <pre>
+     * 用户输入（只传最新的输入）
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.Question getQuestion(int index) {
+      return question_.get(index);
+    }
+    /**
+     * <pre>
+     * 用户输入（只传最新的输入）
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.QuestionOrBuilder getQuestionOrBuilder(
+        int index) {
+      return question_.get(index);
     }
 
     public static final int FLAG_FIELD_NUMBER = 4;
@@ -7240,8 +7278,8 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(parentMessageId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, parentMessageId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(question_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, question_);
+      for (int i = 0; i < question_.size(); i++) {
+        output.writeMessage(3, question_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(flag_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, flag_);
@@ -7264,8 +7302,9 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(parentMessageId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, parentMessageId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(question_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, question_);
+      for (int i = 0; i < question_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, question_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(flag_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, flag_);
@@ -7292,8 +7331,8 @@ java.lang.String defaultValue) {
           .equals(other.getMessageId())) return false;
       if (!getParentMessageId()
           .equals(other.getParentMessageId())) return false;
-      if (!getQuestion()
-          .equals(other.getQuestion())) return false;
+      if (!getQuestionList()
+          .equals(other.getQuestionList())) return false;
       if (!getFlag()
           .equals(other.getFlag())) return false;
       if (!getRole()
@@ -7313,8 +7352,10 @@ java.lang.String defaultValue) {
       hash = (53 * hash) + getMessageId().hashCode();
       hash = (37 * hash) + PARENT_MESSAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getParentMessageId().hashCode();
-      hash = (37 * hash) + QUESTION_FIELD_NUMBER;
-      hash = (53 * hash) + getQuestion().hashCode();
+      if (getQuestionCount() > 0) {
+        hash = (37 * hash) + QUESTION_FIELD_NUMBER;
+        hash = (53 * hash) + getQuestionList().hashCode();
+      }
       hash = (37 * hash) + FLAG_FIELD_NUMBER;
       hash = (53 * hash) + getFlag().hashCode();
       hash = (37 * hash) + ROLE_FIELD_NUMBER;
@@ -7452,7 +7493,13 @@ java.lang.String defaultValue) {
         bitField0_ = 0;
         messageId_ = "";
         parentMessageId_ = "";
-        question_ = "";
+        if (questionBuilder_ == null) {
+          question_ = java.util.Collections.emptyList();
+        } else {
+          question_ = null;
+          questionBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000004);
         flag_ = "";
         role_ = "";
         return this;
@@ -7481,9 +7528,22 @@ java.lang.String defaultValue) {
       @java.lang.Override
       public apollo.open_consultation.OpenConsultationOuterClass.Part buildPartial() {
         apollo.open_consultation.OpenConsultationOuterClass.Part result = new apollo.open_consultation.OpenConsultationOuterClass.Part(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.open_consultation.OpenConsultationOuterClass.Part result) {
+        if (questionBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            question_ = java.util.Collections.unmodifiableList(question_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.question_ = question_;
+        } else {
+          result.question_ = questionBuilder_.build();
+        }
       }
 
       private void buildPartial0(apollo.open_consultation.OpenConsultationOuterClass.Part result) {
@@ -7493,9 +7553,6 @@ java.lang.String defaultValue) {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.parentMessageId_ = parentMessageId_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.question_ = question_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.flag_ = flag_;
@@ -7559,10 +7616,31 @@ java.lang.String defaultValue) {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getQuestion().isEmpty()) {
-          question_ = other.question_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (questionBuilder_ == null) {
+          if (!other.question_.isEmpty()) {
+            if (question_.isEmpty()) {
+              question_ = other.question_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureQuestionIsMutable();
+              question_.addAll(other.question_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.question_.isEmpty()) {
+            if (questionBuilder_.isEmpty()) {
+              questionBuilder_.dispose();
+              questionBuilder_ = null;
+              question_ = other.question_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              questionBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getQuestionFieldBuilder() : null;
+            } else {
+              questionBuilder_.addAllMessages(other.question_);
+            }
+          }
         }
         if (!other.getFlag().isEmpty()) {
           flag_ = other.flag_;
@@ -7611,8 +7689,16 @@ java.lang.String defaultValue) {
                 break;
               } // case 18
               case 26: {
-                question_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                apollo.open_consultation.OpenConsultationOuterClass.Question m =
+                    input.readMessage(
+                        apollo.open_consultation.OpenConsultationOuterClass.Question.parser(),
+                        extensionRegistry);
+                if (questionBuilder_ == null) {
+                  ensureQuestionIsMutable();
+                  question_.add(m);
+                } else {
+                  questionBuilder_.addMessage(m);
+                }
                 break;
               } // case 26
               case 34: {
@@ -7826,25 +7912,30 @@ java.lang.String defaultValue) {
         return this;
       }
 
-      private java.lang.Object question_ = "";
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Question> question_ =
+        java.util.Collections.emptyList();
+      private void ensureQuestionIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          question_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.Question>(question_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.Question, apollo.open_consultation.OpenConsultationOuterClass.Question.Builder, apollo.open_consultation.OpenConsultationOuterClass.QuestionOrBuilder> questionBuilder_;
+
       /**
        * <pre>
        * 用户输入（只传最新的输入）
        * </pre>
        *
-       * <code>string question = 3;</code>
-       * @return The question.
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
        */
-      public java.lang.String getQuestion() {
-        java.lang.Object ref = question_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          question_ = s;
-          return s;
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Question> getQuestionList() {
+        if (questionBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(question_);
         } else {
-          return (java.lang.String) ref;
+          return questionBuilder_.getMessageList();
         }
       }
       /**
@@ -7852,20 +7943,13 @@ java.lang.String defaultValue) {
        * 用户输入（只传最新的输入）
        * </pre>
        *
-       * <code>string question = 3;</code>
-       * @return The bytes for question.
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
        */
-      public com.google.protobuf.ByteString
-          getQuestionBytes() {
-        java.lang.Object ref = question_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          question_ = b;
-          return b;
+      public int getQuestionCount() {
+        if (questionBuilder_ == null) {
+          return question_.size();
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          return questionBuilder_.getCount();
         }
       }
       /**
@@ -7873,16 +7957,34 @@ java.lang.String defaultValue) {
        * 用户输入（只传最新的输入）
        * </pre>
        *
-       * <code>string question = 3;</code>
-       * @param value The question to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.Question getQuestion(int index) {
+        if (questionBuilder_ == null) {
+          return question_.get(index);
+        } else {
+          return questionBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 用户输入（只传最新的输入）
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
        */
       public Builder setQuestion(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        question_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
+          int index, apollo.open_consultation.OpenConsultationOuterClass.Question value) {
+        if (questionBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureQuestionIsMutable();
+          question_.set(index, value);
+          onChanged();
+        } else {
+          questionBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
@@ -7890,13 +7992,130 @@ java.lang.String defaultValue) {
        * 用户输入（只传最新的输入）
        * </pre>
        *
-       * <code>string question = 3;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+       */
+      public Builder setQuestion(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.Question.Builder builderForValue) {
+        if (questionBuilder_ == null) {
+          ensureQuestionIsMutable();
+          question_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          questionBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户输入（只传最新的输入）
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+       */
+      public Builder addQuestion(apollo.open_consultation.OpenConsultationOuterClass.Question value) {
+        if (questionBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureQuestionIsMutable();
+          question_.add(value);
+          onChanged();
+        } else {
+          questionBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户输入（只传最新的输入）
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+       */
+      public Builder addQuestion(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.Question value) {
+        if (questionBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureQuestionIsMutable();
+          question_.add(index, value);
+          onChanged();
+        } else {
+          questionBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户输入（只传最新的输入）
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+       */
+      public Builder addQuestion(
+          apollo.open_consultation.OpenConsultationOuterClass.Question.Builder builderForValue) {
+        if (questionBuilder_ == null) {
+          ensureQuestionIsMutable();
+          question_.add(builderForValue.build());
+          onChanged();
+        } else {
+          questionBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户输入（只传最新的输入）
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+       */
+      public Builder addQuestion(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.Question.Builder builderForValue) {
+        if (questionBuilder_ == null) {
+          ensureQuestionIsMutable();
+          question_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          questionBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户输入（只传最新的输入）
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+       */
+      public Builder addAllQuestion(
+          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.Question> values) {
+        if (questionBuilder_ == null) {
+          ensureQuestionIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, question_);
+          onChanged();
+        } else {
+          questionBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户输入（只传最新的输入）
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
        */
       public Builder clearQuestion() {
-        question_ = getDefaultInstance().getQuestion();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
+        if (questionBuilder_ == null) {
+          question_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          questionBuilder_.clear();
+        }
         return this;
       }
       /**
@@ -7904,18 +8123,105 @@ java.lang.String defaultValue) {
        * 用户输入（只传最新的输入）
        * </pre>
        *
-       * <code>string question = 3;</code>
-       * @param value The bytes for question to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
        */
-      public Builder setQuestionBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        question_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
+      public Builder removeQuestion(int index) {
+        if (questionBuilder_ == null) {
+          ensureQuestionIsMutable();
+          question_.remove(index);
+          onChanged();
+        } else {
+          questionBuilder_.remove(index);
+        }
         return this;
+      }
+      /**
+       * <pre>
+       * 用户输入（只传最新的输入）
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.Question.Builder getQuestionBuilder(
+          int index) {
+        return getQuestionFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 用户输入（只传最新的输入）
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.QuestionOrBuilder getQuestionOrBuilder(
+          int index) {
+        if (questionBuilder_ == null) {
+          return question_.get(index);  } else {
+          return questionBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 用户输入（只传最新的输入）
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+       */
+      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.QuestionOrBuilder> 
+           getQuestionOrBuilderList() {
+        if (questionBuilder_ != null) {
+          return questionBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(question_);
+        }
+      }
+      /**
+       * <pre>
+       * 用户输入（只传最新的输入）
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.Question.Builder addQuestionBuilder() {
+        return getQuestionFieldBuilder().addBuilder(
+            apollo.open_consultation.OpenConsultationOuterClass.Question.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 用户输入（只传最新的输入）
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.Question.Builder addQuestionBuilder(
+          int index) {
+        return getQuestionFieldBuilder().addBuilder(
+            index, apollo.open_consultation.OpenConsultationOuterClass.Question.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 用户输入（只传最新的输入）
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Question question = 3;</code>
+       */
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Question.Builder> 
+           getQuestionBuilderList() {
+        return getQuestionFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.Question, apollo.open_consultation.OpenConsultationOuterClass.Question.Builder, apollo.open_consultation.OpenConsultationOuterClass.QuestionOrBuilder> 
+          getQuestionFieldBuilder() {
+        if (questionBuilder_ == null) {
+          questionBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.Question, apollo.open_consultation.OpenConsultationOuterClass.Question.Builder, apollo.open_consultation.OpenConsultationOuterClass.QuestionOrBuilder>(
+                  question_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          question_ = null;
+        }
+        return questionBuilder_;
       }
 
       private java.lang.Object flag_ = "";
@@ -8160,6 +8466,694 @@ java.lang.String defaultValue) {
 
     @java.lang.Override
     public apollo.open_consultation.OpenConsultationOuterClass.Part getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface QuestionOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.open_consultation.Question)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 输入的标签或内容
+     * </pre>
+     *
+     * <code>string text = 1;</code>
+     * @return The text.
+     */
+    java.lang.String getText();
+    /**
+     * <pre>
+     * 输入的标签或内容
+     * </pre>
+     *
+     * <code>string text = 1;</code>
+     * @return The bytes for text.
+     */
+    com.google.protobuf.ByteString
+        getTextBytes();
+
+    /**
+     * <pre>
+     * 标签：1患者病历中引用 2会话过程中产生
+     * </pre>
+     *
+     * <code>int32 label = 2;</code>
+     * @return The label.
+     */
+    int getLabel();
+  }
+  /**
+   * <pre>
+   * 输入的结构体
+   * </pre>
+   *
+   * Protobuf type {@code apollo.open_consultation.Question}
+   */
+  public static final class Question extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.open_consultation.Question)
+      QuestionOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use Question.newBuilder() to construct.
+    private Question(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private Question() {
+      text_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new Question();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.open_consultation.OpenConsultationOuterClass.internal_static_apollo_open_consultation_Question_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.open_consultation.OpenConsultationOuterClass.internal_static_apollo_open_consultation_Question_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.open_consultation.OpenConsultationOuterClass.Question.class, apollo.open_consultation.OpenConsultationOuterClass.Question.Builder.class);
+    }
+
+    public static final int TEXT_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object text_ = "";
+    /**
+     * <pre>
+     * 输入的标签或内容
+     * </pre>
+     *
+     * <code>string text = 1;</code>
+     * @return The text.
+     */
+    @java.lang.Override
+    public java.lang.String getText() {
+      java.lang.Object ref = text_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        text_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 输入的标签或内容
+     * </pre>
+     *
+     * <code>string text = 1;</code>
+     * @return The bytes for text.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTextBytes() {
+      java.lang.Object ref = text_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        text_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int LABEL_FIELD_NUMBER = 2;
+    private int label_ = 0;
+    /**
+     * <pre>
+     * 标签：1患者病历中引用 2会话过程中产生
+     * </pre>
+     *
+     * <code>int32 label = 2;</code>
+     * @return The label.
+     */
+    @java.lang.Override
+    public int getLabel() {
+      return label_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(text_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, text_);
+      }
+      if (label_ != 0) {
+        output.writeInt32(2, label_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(text_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, text_);
+      }
+      if (label_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, label_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.open_consultation.OpenConsultationOuterClass.Question)) {
+        return super.equals(obj);
+      }
+      apollo.open_consultation.OpenConsultationOuterClass.Question other = (apollo.open_consultation.OpenConsultationOuterClass.Question) obj;
+
+      if (!getText()
+          .equals(other.getText())) return false;
+      if (getLabel()
+          != other.getLabel()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TEXT_FIELD_NUMBER;
+      hash = (53 * hash) + getText().hashCode();
+      hash = (37 * hash) + LABEL_FIELD_NUMBER;
+      hash = (53 * hash) + getLabel();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.open_consultation.OpenConsultationOuterClass.Question parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.open_consultation.OpenConsultationOuterClass.Question parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.open_consultation.OpenConsultationOuterClass.Question parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.open_consultation.OpenConsultationOuterClass.Question parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.open_consultation.OpenConsultationOuterClass.Question parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.open_consultation.OpenConsultationOuterClass.Question parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.open_consultation.OpenConsultationOuterClass.Question parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.open_consultation.OpenConsultationOuterClass.Question parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.open_consultation.OpenConsultationOuterClass.Question parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.open_consultation.OpenConsultationOuterClass.Question parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.open_consultation.OpenConsultationOuterClass.Question parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.open_consultation.OpenConsultationOuterClass.Question parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.open_consultation.OpenConsultationOuterClass.Question prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 输入的结构体
+     * </pre>
+     *
+     * Protobuf type {@code apollo.open_consultation.Question}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.open_consultation.Question)
+        apollo.open_consultation.OpenConsultationOuterClass.QuestionOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.open_consultation.OpenConsultationOuterClass.internal_static_apollo_open_consultation_Question_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.open_consultation.OpenConsultationOuterClass.internal_static_apollo_open_consultation_Question_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.open_consultation.OpenConsultationOuterClass.Question.class, apollo.open_consultation.OpenConsultationOuterClass.Question.Builder.class);
+      }
+
+      // Construct using apollo.open_consultation.OpenConsultationOuterClass.Question.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        text_ = "";
+        label_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.open_consultation.OpenConsultationOuterClass.internal_static_apollo_open_consultation_Question_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.open_consultation.OpenConsultationOuterClass.Question getDefaultInstanceForType() {
+        return apollo.open_consultation.OpenConsultationOuterClass.Question.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.open_consultation.OpenConsultationOuterClass.Question build() {
+        apollo.open_consultation.OpenConsultationOuterClass.Question result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.open_consultation.OpenConsultationOuterClass.Question buildPartial() {
+        apollo.open_consultation.OpenConsultationOuterClass.Question result = new apollo.open_consultation.OpenConsultationOuterClass.Question(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.open_consultation.OpenConsultationOuterClass.Question result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.text_ = text_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.label_ = label_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.open_consultation.OpenConsultationOuterClass.Question) {
+          return mergeFrom((apollo.open_consultation.OpenConsultationOuterClass.Question)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.open_consultation.OpenConsultationOuterClass.Question other) {
+        if (other == apollo.open_consultation.OpenConsultationOuterClass.Question.getDefaultInstance()) return this;
+        if (!other.getText().isEmpty()) {
+          text_ = other.text_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.getLabel() != 0) {
+          setLabel(other.getLabel());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                text_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 16: {
+                label_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object text_ = "";
+      /**
+       * <pre>
+       * 输入的标签或内容
+       * </pre>
+       *
+       * <code>string text = 1;</code>
+       * @return The text.
+       */
+      public java.lang.String getText() {
+        java.lang.Object ref = text_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          text_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 输入的标签或内容
+       * </pre>
+       *
+       * <code>string text = 1;</code>
+       * @return The bytes for text.
+       */
+      public com.google.protobuf.ByteString
+          getTextBytes() {
+        java.lang.Object ref = text_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          text_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 输入的标签或内容
+       * </pre>
+       *
+       * <code>string text = 1;</code>
+       * @param value The text to set.
+       * @return This builder for chaining.
+       */
+      public Builder setText(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        text_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 输入的标签或内容
+       * </pre>
+       *
+       * <code>string text = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearText() {
+        text_ = getDefaultInstance().getText();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 输入的标签或内容
+       * </pre>
+       *
+       * <code>string text = 1;</code>
+       * @param value The bytes for text to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTextBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        text_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private int label_ ;
+      /**
+       * <pre>
+       * 标签：1患者病历中引用 2会话过程中产生
+       * </pre>
+       *
+       * <code>int32 label = 2;</code>
+       * @return The label.
+       */
+      @java.lang.Override
+      public int getLabel() {
+        return label_;
+      }
+      /**
+       * <pre>
+       * 标签：1患者病历中引用 2会话过程中产生
+       * </pre>
+       *
+       * <code>int32 label = 2;</code>
+       * @param value The label to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLabel(int value) {
+
+        label_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 标签：1患者病历中引用 2会话过程中产生
+       * </pre>
+       *
+       * <code>int32 label = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLabel() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        label_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.open_consultation.Question)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.open_consultation.Question)
+    private static final apollo.open_consultation.OpenConsultationOuterClass.Question DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.open_consultation.OpenConsultationOuterClass.Question();
+    }
+
+    public static apollo.open_consultation.OpenConsultationOuterClass.Question getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<Question>
+        PARSER = new com.google.protobuf.AbstractParser<Question>() {
+      @java.lang.Override
+      public Question parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<Question> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<Question> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.Question getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -59008,6 +60002,11 @@ java.lang.String defaultValue) {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_open_consultation_Part_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_open_consultation_Question_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_open_consultation_Question_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_open_consultation_AiMedicalRecord_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -59187,147 +60186,149 @@ java.lang.String defaultValue) {
       ".Part\022D\n\021ai_medical_record\030\003 \001(\0132).apoll" +
       "o.open_consultation.AiMedicalRecord\022C\n\020d" +
       "iagnosis_result\030\004 \001(\0132).apollo.open_cons" +
-      "ultation.DiagnosisResult\"c\n\004Part\022\022\n\nmess" +
-      "age_id\030\001 \001(\t\022\031\n\021parent_message_id\030\002 \001(\t\022" +
-      "\020\n\010question\030\003 \001(\t\022\014\n\004flag\030\004 \001(\t\022\014\n\004role\030" +
-      "\005 \001(\t\"\313\001\n\017AiMedicalRecord\022\021\n\tmain_suit\030\001" +
-      " \001(\t\022\027\n\017disease_history\030\002 \001(\t\022\030\n\020previou" +
-      "s_history\030\003 \001(\t\022\016\n\006tongue\030\004 \001(\t\022\r\n\005pulse" +
-      "\030\005 \001(\t\022\027\n\017four_diagnostic\030\006 \001(\t\022\034\n\024physi" +
-      "cal_examination\030\007 \001(\t\022\034\n\024auxiliary_inspe" +
-      "ction\030\010 \001(\t\"\215\002\n\017DiagnosisResult\022T\n\031simil" +
-      "ar_medical_recommend\030\001 \003(\01321.apollo.open" +
-      "_consultation.SimilarMedicalRecommend\022;\n" +
-      "\014ai_recommend\030\002 \003(\0132%.apollo.open_consul" +
-      "tation.AiRecommend\022E\n\021teaching_material\030" +
-      "\003 \003(\0132*.apollo.open_consultation.Teachin" +
-      "gMaterial\022\017\n\007summary\030\004 \003(\t\022\017\n\007version\030\005 " +
-      "\001(\t\"\213\006\n\027SimilarMedicalRecommend\022\016\n\006codin" +
-      "g\030\001 \003(\005\022\027\n\017medical_records\030\002 \001(\t\0222\n\007symp" +
-      "tom\030\003 \003(\0132!.apollo.open_consultation.Sym" +
-      "ptom\022J\n\024western_disease_name\030\004 \003(\0132,.apo" +
-      "llo.open_consultation.WesternDiseaseName" +
-      "\022J\n\024chinese_disease_name\030\005 \003(\0132,.apollo." +
-      "open_consultation.ChineseDiseaseName\022\021\n\t" +
-      "treatment\030\006 \003(\t\022\022\n\nprovenance\030\007 \003(\t\022\025\n\rd" +
-      "octor_advice\030\010 \003(\t\022E\n\021prescription_info\030" +
-      "\t \003(\0132*.apollo.open_consultation.Prescri" +
-      "ptionInfo\022T\n\031display_prescription_info\030\n" +
-      " \003(\01321.apollo.open_consultation.DisplayP" +
-      "rescriptionInfo\022\016\n\006report\030\013 \003(\t\022\037\n\027chine" +
-      "se_patent_medicine\030\014 \003(\t\022\032\n\022external_tre" +
-      "atment\030\r \003(\t\022\024\n\014diet_therapy\030\016 \003(\t\022\r\n\005sc" +
-      "ore\030\017 \001(\001\022\021\n\tmain_suit\030\020 \003(\t\022\027\n\017disease_" +
-      "symptom\030\021 \003(\t\022\025\n\rcoated_tongue\030\022 \003(\t\022\026\n\016" +
-      "tongue_quality\030\023 \003(\t\022\025\n\rpulse_pattern\030\024 " +
-      "\003(\t\022\026\n\016main_suit_text\030\025 \003(\t\022$\n\034present_i" +
-      "llness_history_text\030\026 \003(\t\"#\n\007Symptom\022\014\n\004" +
-      "name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022WesternDisease" +
-      "Name\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022Chines" +
-      "eDiseaseName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"}" +
-      "\n\020PrescriptionInfo\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002" +
-      " \001(\t\022\022\n\nprovenance\030\005 \001(\t\022,\n\004data\030\003 \003(\0132\036" +
-      ".apollo.open_consultation.Data\022\r\n\005usage\030" +
-      "\004 \003(\t\"L\n\004Data\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022" +
-      "\r\n\005value\030\003 \001(\001\022\r\n\005units\030\004 \001(\t\022\014\n\004mark\030\005 " +
-      "\001(\t\"5\n\027DisplayPrescriptionInfo\022\014\n\004name\030\001" +
-      " \001(\t\022\014\n\004data\030\002 \001(\t\"\245\006\n\013AiRecommend\0222\n\007sy" +
-      "mptom\030\001 \003(\0132!.apollo.open_consultation.S" +
-      "ymptom\022J\n\024chinese_disease_name\030\002 \003(\0132,.a" +
-      "pollo.open_consultation.ChineseDiseaseNa" +
-      "me\022J\n\024western_disease_name\030\003 \003(\0132,.apoll" +
-      "o.open_consultation.WesternDiseaseName\022\021" +
-      "\n\ttreatment\030\004 \003(\t\022\022\n\nprovenance\030\005 \003(\t\022E\n" +
-      "\021prescription_info\030\006 \003(\0132*.apollo.open_c" +
-      "onsultation.PrescriptionInfo\022T\n\031display_" +
-      "prescription_info\030\007 \003(\01321.apollo.open_co" +
-      "nsultation.DisplayPrescriptionInfo\022\016\n\006co" +
-      "ding\030\010 \003(\005\022\034\n\024psychological_advice\030\t \001(\t" +
-      "\022\033\n\023exercise_suggestion\030\n \001(\t\022G\n\022recomme" +
-      "nded_recipe\030\013 \003(\0132+.apollo.open_consulta" +
-      "tion.RecommendedRecipe\022P\n\027chinese_patent" +
-      "_medicine\030\014 \003(\0132/.apollo.open_consultati" +
-      "on.ChinesePatentMedicine\0220\n\006teabag\030\r \003(\013" +
-      "2 .apollo.open_consultation.Teabag\022@\n\rpo" +
-      "int_massage\030\016 \003(\0132).apollo.open_consulta" +
-      "tion.AcupointMassage\022,\n\004diet\030\017 \003(\0132\036.apo" +
-      "llo.open_consultation.Diet\"r\n\021Recommende" +
-      "dRecipe\022\014\n\004name\030\001 \001(\t\022\022\n\ningredient\030\002 \003(" +
-      "\t\022\020\n\010image_id\030\003 \001(\t\022\020\n\010efficacy\030\004 \001(\t\022\027\n" +
-      "\017creation_method\030\005 \001(\t\"C\n\025ChinesePatentM" +
-      "edicine\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\020\n\010ima" +
-      "ge_id\030\003 \001(\t\"p\n\006Teabag\022\014\n\004name\030\001 \001(\t\022\033\n\023a" +
-      "pplicable_symptome\030\002 \001(\t\022\020\n\010efficacy\030\003 \001" +
-      "(\t\022\027\n\017creation_method\030\004 \001(\t\022\020\n\010image_id\030" +
-      "\005 \001(\t\"\230\001\n\017AcupointMassage\022\014\n\004name\030\001 \001(\t\022" +
-      "\033\n\023applicable_symptome\030\002 \001(\t\022\020\n\010image_id" +
-      "\030\003 \001(\t\022\020\n\010efficacy\030\004 \001(\t\022\020\n\010position\030\005 \001" +
-      "(\t\022\026\n\016massage_method\030\006 \001(\t\022\014\n\004time\030\007 \001(\t" +
-      "\"\211\001\n\004Diet\022\026\n\016dietary_advice\030\001 \001(\t\0229\n\013pro" +
-      "per_food\030\002 \003(\0132$.apollo.open_consultatio" +
-      "n.ProperFood\022.\n\005avoid\030\003 \003(\0132\037.apollo.ope" +
-      "n_consultation.Avoid\"\354\003\n\020TeachingMateria" +
-      "l\022\016\n\006coding\030\001 \003(\005\022\034\n\024symptom_presentatio" +
-      "n\030\002 \001(\t\0222\n\007symptom\030\003 \003(\0132!.apollo.open_c" +
-      "onsultation.Symptom\022\034\n\024western_disease_n" +
-      "ame\030\004 \003(\t\022J\n\024chinese_disease_name\030\005 \003(\0132" +
-      ",.apollo.open_consultation.ChineseDiseas" +
-      "eName\0227\n\nother_name\030\006 \003(\0132#.apollo.open_" +
-      "consultation.OtherName\022\021\n\ttreatment\030\007 \003(" +
-      "\t\022\022\n\nprovenance\030\010 \003(\t\022E\n\021prescription_in" +
-      "fo\030\t \003(\0132*.apollo.open_consultation.Pres" +
-      "criptionInfo\022T\n\031display_prescription_inf" +
-      "o\030\n \003(\01321.apollo.open_consultation.Displ" +
-      "ayPrescriptionInfo\022\017\n\007add_sub\030\013 \003(\t\"%\n\tO" +
-      "therName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"L\n\nPr" +
-      "operFood\022\020\n\010category\030\001 \001(\t\022,\n\004food\030\002 \003(\013" +
-      "2\036.apollo.open_consultation.Food\"G\n\005Avoi" +
-      "d\022\020\n\010category\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036.apol" +
-      "lo.open_consultation.Food\"&\n\004Food\022\014\n\004nam" +
-      "e\030\001 \001(\t\022\020\n\010image_id\030\002 \001(\t\"\263\002\n\007Context\0227\n" +
-      "\004base\030\001 \001(\0132).apollo.open_consultation.B" +
-      "aseInformation\022A\n\017medical_history\030\002 \003(\0132" +
-      "(.apollo.open_consultation.MedicalHistor" +
-      "y\0222\n\007inspect\030\003 \003(\0132!.apollo.open_consult" +
-      "ation.Inspect\022?\n\016blood_pressure\030\004 \001(\0132\'." +
-      "apollo.open_consultation.BloodPressure\0227" +
-      "\n\nheart_rate\030\005 \001(\0132#.apollo.open_consult" +
-      "ation.HeartRate\"g\n\017BaseInformation\022\022\n\npa" +
-      "tient_id\030\001 \001(\t\022\016\n\006height\030\002 \001(\001\022\016\n\006weight" +
-      "\030\003 \001(\001\022\020\n\010birthday\030\004 \001(\t\022\016\n\006gender\030\005 \001(\005" +
-      "\"\336\002\n\016MedicalHistory\022\031\n\021medical_record_id" +
-      "\030\001 \001(\003\022\025\n\routpatient_no\030\002 \001(\t\022\022\n\nvisit_t" +
-      "ime\030\003 \001(\003\022\021\n\tmain_suit\030\004 \001(\t\022\037\n\027current_" +
-      "medical_history\030\005 \001(\t\022\024\n\014past_history\030\006 " +
-      "\001(\t\022\034\n\024chinese_disease_name\030\007 \001(\t\022\030\n\020chi" +
-      "nese_syndrome\030\010 \001(\t\022\034\n\024western_disease_n" +
-      "ame\030\t \001(\t\022\034\n\024physical_examination\030\n \001(\t\022" +
-      "\034\n\024auxiliary_inspection\030\013 \001(\t\022\027\n\017four_di" +
-      "agnostic\030\014 \001(\t\022\021\n\ttreatment\030\r \001(\t\"\247\001\n\007In" +
-      "spect\022\025\n\routpatient_no\030\001 \001(\t\022\020\n\010check_id" +
-      "\030\002 \001(\t\022\022\n\ncheck_time\030\003 \001(\003\022\022\n\ncheck_type" +
-      "\030\004 \001(\t\022\022\n\ncheck_sign\030\005 \001(\t\0227\n\013algo_resul" +
-      "t\030\010 \001(\0132\".apollo.open_consultation.AlgoD" +
-      "ata\"\032\n\010AlgoData\022\016\n\006result\030\001 \001(\t\"F\n\rBlood" +
-      "Pressure\022\031\n\021systolic_pressure\030\001 \001(\003\022\032\n\022d" +
-      "iastolic_pressure\030\002 \001(\003\"\037\n\tHeartRate\022\022\n\n" +
-      "heart_rate\030\001 \001(\003\" \n\020ConversationMode\022\014\n\004" +
-      "kind\030\001 \001(\t\"\271\002\n\020OpenConsultation\022\n\n\002id\030\001 " +
-      "\001(\003\022\022\n\nmessage_id\030\002 \001(\t\022\031\n\021parent_messag" +
-      "e_id\030\003 \001(\t\022\027\n\017conversation_id\030\004 \001(\t\022\014\n\004r" +
-      "ole\030\005 \001(\t\022\026\n\016mechanism_code\030\006 \001(\t\022\026\n\016mec" +
-      "hanism_name\030\007 \001(\t\022\025\n\routpatient_no\030\010 \001(\t" +
-      "\022\017\n\007dept_id\030\t \001(\t\022\021\n\tdept_name\030\n \001(\t\022\017\n\007" +
-      "creator\030\013 \001(\t\022\023\n\013create_time\030\014 \001(\t\022\017\n\007up" +
-      "dater\030\r \001(\t\022\023\n\013update_time\030\016 \001(\t\022\014\n\004part" +
-      "\030\017 \001(\t2\250\001\n\027OpenConsultationService\022\214\001\n\020C" +
-      "onversationCall\022&.apollo.open_consultati" +
-      "on.Conversation\032&.apollo.open_consultati" +
-      "on.Conversation\"(\202\323\344\223\002\"\"\035/v1/open_consul" +
-      "tation/process:\001*Br\n\030apollo.open_consult" +
-      "ationB\032OpenConsultationOuterClassZ:gitla" +
-      "b.yzygs.com/physician/idl/go/apollo/open" +
-      "_consultationb\006proto3"
+      "ultation.DiagnosisResult\"\207\001\n\004Part\022\022\n\nmes" +
+      "sage_id\030\001 \001(\t\022\031\n\021parent_message_id\030\002 \001(\t" +
+      "\0224\n\010question\030\003 \003(\0132\".apollo.open_consult" +
+      "ation.Question\022\014\n\004flag\030\004 \001(\t\022\014\n\004role\030\005 \001" +
+      "(\t\"\'\n\010Question\022\014\n\004text\030\001 \001(\t\022\r\n\005label\030\002 " +
+      "\001(\005\"\313\001\n\017AiMedicalRecord\022\021\n\tmain_suit\030\001 \001" +
+      "(\t\022\027\n\017disease_history\030\002 \001(\t\022\030\n\020previous_" +
+      "history\030\003 \001(\t\022\016\n\006tongue\030\004 \001(\t\022\r\n\005pulse\030\005" +
+      " \001(\t\022\027\n\017four_diagnostic\030\006 \001(\t\022\034\n\024physica" +
+      "l_examination\030\007 \001(\t\022\034\n\024auxiliary_inspect" +
+      "ion\030\010 \001(\t\"\215\002\n\017DiagnosisResult\022T\n\031similar" +
+      "_medical_recommend\030\001 \003(\01321.apollo.open_c" +
+      "onsultation.SimilarMedicalRecommend\022;\n\014a" +
+      "i_recommend\030\002 \003(\0132%.apollo.open_consulta" +
+      "tion.AiRecommend\022E\n\021teaching_material\030\003 " +
+      "\003(\0132*.apollo.open_consultation.TeachingM" +
+      "aterial\022\017\n\007summary\030\004 \003(\t\022\017\n\007version\030\005 \001(" +
+      "\t\"\213\006\n\027SimilarMedicalRecommend\022\016\n\006coding\030" +
+      "\001 \003(\005\022\027\n\017medical_records\030\002 \001(\t\0222\n\007sympto" +
+      "m\030\003 \003(\0132!.apollo.open_consultation.Sympt" +
+      "om\022J\n\024western_disease_name\030\004 \003(\0132,.apoll" +
+      "o.open_consultation.WesternDiseaseName\022J" +
+      "\n\024chinese_disease_name\030\005 \003(\0132,.apollo.op" +
+      "en_consultation.ChineseDiseaseName\022\021\n\ttr" +
+      "eatment\030\006 \003(\t\022\022\n\nprovenance\030\007 \003(\t\022\025\n\rdoc" +
+      "tor_advice\030\010 \003(\t\022E\n\021prescription_info\030\t " +
+      "\003(\0132*.apollo.open_consultation.Prescript" +
+      "ionInfo\022T\n\031display_prescription_info\030\n \003" +
+      "(\01321.apollo.open_consultation.DisplayPre" +
+      "scriptionInfo\022\016\n\006report\030\013 \003(\t\022\037\n\027chinese" +
+      "_patent_medicine\030\014 \003(\t\022\032\n\022external_treat" +
+      "ment\030\r \003(\t\022\024\n\014diet_therapy\030\016 \003(\t\022\r\n\005scor" +
+      "e\030\017 \001(\001\022\021\n\tmain_suit\030\020 \003(\t\022\027\n\017disease_sy" +
+      "mptom\030\021 \003(\t\022\025\n\rcoated_tongue\030\022 \003(\t\022\026\n\016to" +
+      "ngue_quality\030\023 \003(\t\022\025\n\rpulse_pattern\030\024 \003(" +
+      "\t\022\026\n\016main_suit_text\030\025 \003(\t\022$\n\034present_ill" +
+      "ness_history_text\030\026 \003(\t\"#\n\007Symptom\022\014\n\004na" +
+      "me\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022WesternDiseaseNa" +
+      "me\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022ChineseD" +
+      "iseaseName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"}\n\020" +
+      "PrescriptionInfo\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001" +
+      "(\t\022\022\n\nprovenance\030\005 \001(\t\022,\n\004data\030\003 \003(\0132\036.a" +
+      "pollo.open_consultation.Data\022\r\n\005usage\030\004 " +
+      "\003(\t\"L\n\004Data\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\r\n" +
+      "\005value\030\003 \001(\001\022\r\n\005units\030\004 \001(\t\022\014\n\004mark\030\005 \001(" +
+      "\t\"5\n\027DisplayPrescriptionInfo\022\014\n\004name\030\001 \001" +
+      "(\t\022\014\n\004data\030\002 \001(\t\"\245\006\n\013AiRecommend\0222\n\007symp" +
+      "tom\030\001 \003(\0132!.apollo.open_consultation.Sym" +
+      "ptom\022J\n\024chinese_disease_name\030\002 \003(\0132,.apo" +
+      "llo.open_consultation.ChineseDiseaseName" +
+      "\022J\n\024western_disease_name\030\003 \003(\0132,.apollo." +
+      "open_consultation.WesternDiseaseName\022\021\n\t" +
+      "treatment\030\004 \003(\t\022\022\n\nprovenance\030\005 \003(\t\022E\n\021p" +
+      "rescription_info\030\006 \003(\0132*.apollo.open_con" +
+      "sultation.PrescriptionInfo\022T\n\031display_pr" +
+      "escription_info\030\007 \003(\01321.apollo.open_cons" +
+      "ultation.DisplayPrescriptionInfo\022\016\n\006codi" +
+      "ng\030\010 \003(\005\022\034\n\024psychological_advice\030\t \001(\t\022\033" +
+      "\n\023exercise_suggestion\030\n \001(\t\022G\n\022recommend" +
+      "ed_recipe\030\013 \003(\0132+.apollo.open_consultati" +
+      "on.RecommendedRecipe\022P\n\027chinese_patent_m" +
+      "edicine\030\014 \003(\0132/.apollo.open_consultation" +
+      ".ChinesePatentMedicine\0220\n\006teabag\030\r \003(\0132 " +
+      ".apollo.open_consultation.Teabag\022@\n\rpoin" +
+      "t_massage\030\016 \003(\0132).apollo.open_consultati" +
+      "on.AcupointMassage\022,\n\004diet\030\017 \003(\0132\036.apoll" +
+      "o.open_consultation.Diet\"r\n\021RecommendedR" +
+      "ecipe\022\014\n\004name\030\001 \001(\t\022\022\n\ningredient\030\002 \003(\t\022" +
+      "\020\n\010image_id\030\003 \001(\t\022\020\n\010efficacy\030\004 \001(\t\022\027\n\017c" +
+      "reation_method\030\005 \001(\t\"C\n\025ChinesePatentMed" +
+      "icine\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\020\n\010image" +
+      "_id\030\003 \001(\t\"p\n\006Teabag\022\014\n\004name\030\001 \001(\t\022\033\n\023app" +
+      "licable_symptome\030\002 \001(\t\022\020\n\010efficacy\030\003 \001(\t" +
+      "\022\027\n\017creation_method\030\004 \001(\t\022\020\n\010image_id\030\005 " +
+      "\001(\t\"\230\001\n\017AcupointMassage\022\014\n\004name\030\001 \001(\t\022\033\n" +
+      "\023applicable_symptome\030\002 \001(\t\022\020\n\010image_id\030\003" +
+      " \001(\t\022\020\n\010efficacy\030\004 \001(\t\022\020\n\010position\030\005 \001(\t" +
+      "\022\026\n\016massage_method\030\006 \001(\t\022\014\n\004time\030\007 \001(\t\"\211" +
+      "\001\n\004Diet\022\026\n\016dietary_advice\030\001 \001(\t\0229\n\013prope" +
+      "r_food\030\002 \003(\0132$.apollo.open_consultation." +
+      "ProperFood\022.\n\005avoid\030\003 \003(\0132\037.apollo.open_" +
+      "consultation.Avoid\"\354\003\n\020TeachingMaterial\022" +
+      "\016\n\006coding\030\001 \003(\005\022\034\n\024symptom_presentation\030" +
+      "\002 \001(\t\0222\n\007symptom\030\003 \003(\0132!.apollo.open_con" +
+      "sultation.Symptom\022\034\n\024western_disease_nam" +
+      "e\030\004 \003(\t\022J\n\024chinese_disease_name\030\005 \003(\0132,." +
+      "apollo.open_consultation.ChineseDiseaseN" +
+      "ame\0227\n\nother_name\030\006 \003(\0132#.apollo.open_co" +
+      "nsultation.OtherName\022\021\n\ttreatment\030\007 \003(\t\022" +
+      "\022\n\nprovenance\030\010 \003(\t\022E\n\021prescription_info" +
+      "\030\t \003(\0132*.apollo.open_consultation.Prescr" +
+      "iptionInfo\022T\n\031display_prescription_info\030" +
+      "\n \003(\01321.apollo.open_consultation.Display" +
+      "PrescriptionInfo\022\017\n\007add_sub\030\013 \003(\t\"%\n\tOth" +
+      "erName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"L\n\nProp" +
+      "erFood\022\020\n\010category\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036" +
+      ".apollo.open_consultation.Food\"G\n\005Avoid\022" +
+      "\020\n\010category\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036.apollo" +
+      ".open_consultation.Food\"&\n\004Food\022\014\n\004name\030" +
+      "\001 \001(\t\022\020\n\010image_id\030\002 \001(\t\"\263\002\n\007Context\0227\n\004b" +
+      "ase\030\001 \001(\0132).apollo.open_consultation.Bas" +
+      "eInformation\022A\n\017medical_history\030\002 \003(\0132(." +
+      "apollo.open_consultation.MedicalHistory\022" +
+      "2\n\007inspect\030\003 \003(\0132!.apollo.open_consultat" +
+      "ion.Inspect\022?\n\016blood_pressure\030\004 \001(\0132\'.ap" +
+      "ollo.open_consultation.BloodPressure\0227\n\n" +
+      "heart_rate\030\005 \001(\0132#.apollo.open_consultat" +
+      "ion.HeartRate\"g\n\017BaseInformation\022\022\n\npati" +
+      "ent_id\030\001 \001(\t\022\016\n\006height\030\002 \001(\001\022\016\n\006weight\030\003" +
+      " \001(\001\022\020\n\010birthday\030\004 \001(\t\022\016\n\006gender\030\005 \001(\005\"\336" +
+      "\002\n\016MedicalHistory\022\031\n\021medical_record_id\030\001" +
+      " \001(\003\022\025\n\routpatient_no\030\002 \001(\t\022\022\n\nvisit_tim" +
+      "e\030\003 \001(\003\022\021\n\tmain_suit\030\004 \001(\t\022\037\n\027current_me" +
+      "dical_history\030\005 \001(\t\022\024\n\014past_history\030\006 \001(" +
+      "\t\022\034\n\024chinese_disease_name\030\007 \001(\t\022\030\n\020chine" +
+      "se_syndrome\030\010 \001(\t\022\034\n\024western_disease_nam" +
+      "e\030\t \001(\t\022\034\n\024physical_examination\030\n \001(\t\022\034\n" +
+      "\024auxiliary_inspection\030\013 \001(\t\022\027\n\017four_diag" +
+      "nostic\030\014 \001(\t\022\021\n\ttreatment\030\r \001(\t\"\247\001\n\007Insp" +
+      "ect\022\025\n\routpatient_no\030\001 \001(\t\022\020\n\010check_id\030\002" +
+      " \001(\t\022\022\n\ncheck_time\030\003 \001(\003\022\022\n\ncheck_type\030\004" +
+      " \001(\t\022\022\n\ncheck_sign\030\005 \001(\t\0227\n\013algo_result\030" +
+      "\010 \001(\0132\".apollo.open_consultation.AlgoDat" +
+      "a\"\032\n\010AlgoData\022\016\n\006result\030\001 \001(\t\"F\n\rBloodPr" +
+      "essure\022\031\n\021systolic_pressure\030\001 \001(\003\022\032\n\022dia" +
+      "stolic_pressure\030\002 \001(\003\"\037\n\tHeartRate\022\022\n\nhe" +
+      "art_rate\030\001 \001(\003\" \n\020ConversationMode\022\014\n\004ki" +
+      "nd\030\001 \001(\t\"\271\002\n\020OpenConsultation\022\n\n\002id\030\001 \001(" +
+      "\003\022\022\n\nmessage_id\030\002 \001(\t\022\031\n\021parent_message_" +
+      "id\030\003 \001(\t\022\027\n\017conversation_id\030\004 \001(\t\022\014\n\004rol" +
+      "e\030\005 \001(\t\022\026\n\016mechanism_code\030\006 \001(\t\022\026\n\016mecha" +
+      "nism_name\030\007 \001(\t\022\025\n\routpatient_no\030\010 \001(\t\022\017" +
+      "\n\007dept_id\030\t \001(\t\022\021\n\tdept_name\030\n \001(\t\022\017\n\007cr" +
+      "eator\030\013 \001(\t\022\023\n\013create_time\030\014 \001(\t\022\017\n\007upda" +
+      "ter\030\r \001(\t\022\023\n\013update_time\030\016 \001(\t\022\014\n\004part\030\017" +
+      " \001(\t2\250\001\n\027OpenConsultationService\022\214\001\n\020Con" +
+      "versationCall\022&.apollo.open_consultation" +
+      ".Conversation\032&.apollo.open_consultation" +
+      ".Conversation\"(\202\323\344\223\002\"\"\035/v1/open_consulta" +
+      "tion/process:\001*Br\n\030apollo.open_consultat" +
+      "ionB\032OpenConsultationOuterClassZ:gitlab." +
+      "yzygs.com/physician/idl/go/apollo/open_c" +
+      "onsultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -59365,176 +60366,182 @@ java.lang.String defaultValue) {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Part_descriptor,
         new java.lang.String[] { "MessageId", "ParentMessageId", "Question", "Flag", "Role", });
-    internal_static_apollo_open_consultation_AiMedicalRecord_descriptor =
+    internal_static_apollo_open_consultation_Question_descriptor =
       getDescriptor().getMessageTypes().get(4);
+    internal_static_apollo_open_consultation_Question_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_open_consultation_Question_descriptor,
+        new java.lang.String[] { "Text", "Label", });
+    internal_static_apollo_open_consultation_AiMedicalRecord_descriptor =
+      getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_open_consultation_AiMedicalRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_AiMedicalRecord_descriptor,
         new java.lang.String[] { "MainSuit", "DiseaseHistory", "PreviousHistory", "Tongue", "Pulse", "FourDiagnostic", "PhysicalExamination", "AuxiliaryInspection", });
     internal_static_apollo_open_consultation_DiagnosisResult_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_open_consultation_DiagnosisResult_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_DiagnosisResult_descriptor,
         new java.lang.String[] { "SimilarMedicalRecommend", "AiRecommend", "TeachingMaterial", "Summary", "Version", });
     internal_static_apollo_open_consultation_SimilarMedicalRecommend_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_open_consultation_SimilarMedicalRecommend_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_SimilarMedicalRecommend_descriptor,
         new java.lang.String[] { "Coding", "MedicalRecords", "Symptom", "WesternDiseaseName", "ChineseDiseaseName", "Treatment", "Provenance", "DoctorAdvice", "PrescriptionInfo", "DisplayPrescriptionInfo", "Report", "ChinesePatentMedicine", "ExternalTreatment", "DietTherapy", "Score", "MainSuit", "DiseaseSymptom", "CoatedTongue", "TongueQuality", "PulsePattern", "MainSuitText", "PresentIllnessHistoryText", });
     internal_static_apollo_open_consultation_Symptom_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_open_consultation_Symptom_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Symptom_descriptor,
         new java.lang.String[] { "Name", "Id", });
     internal_static_apollo_open_consultation_WesternDiseaseName_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_open_consultation_WesternDiseaseName_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_WesternDiseaseName_descriptor,
         new java.lang.String[] { "Name", "Id", });
     internal_static_apollo_open_consultation_ChineseDiseaseName_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_open_consultation_ChineseDiseaseName_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_ChineseDiseaseName_descriptor,
         new java.lang.String[] { "Name", "Id", });
     internal_static_apollo_open_consultation_PrescriptionInfo_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_open_consultation_PrescriptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_PrescriptionInfo_descriptor,
         new java.lang.String[] { "Name", "Id", "Provenance", "Data", "Usage", });
     internal_static_apollo_open_consultation_Data_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_apollo_open_consultation_Data_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Data_descriptor,
         new java.lang.String[] { "Name", "Id", "Value", "Units", "Mark", });
     internal_static_apollo_open_consultation_DisplayPrescriptionInfo_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_apollo_open_consultation_DisplayPrescriptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_DisplayPrescriptionInfo_descriptor,
         new java.lang.String[] { "Name", "Data", });
     internal_static_apollo_open_consultation_AiRecommend_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_apollo_open_consultation_AiRecommend_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_AiRecommend_descriptor,
         new java.lang.String[] { "Symptom", "ChineseDiseaseName", "WesternDiseaseName", "Treatment", "Provenance", "PrescriptionInfo", "DisplayPrescriptionInfo", "Coding", "PsychologicalAdvice", "ExerciseSuggestion", "RecommendedRecipe", "ChinesePatentMedicine", "Teabag", "PointMassage", "Diet", });
     internal_static_apollo_open_consultation_RecommendedRecipe_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_apollo_open_consultation_RecommendedRecipe_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_RecommendedRecipe_descriptor,
         new java.lang.String[] { "Name", "Ingredient", "ImageId", "Efficacy", "CreationMethod", });
     internal_static_apollo_open_consultation_ChinesePatentMedicine_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_apollo_open_consultation_ChinesePatentMedicine_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_ChinesePatentMedicine_descriptor,
         new java.lang.String[] { "Name", "Id", "ImageId", });
     internal_static_apollo_open_consultation_Teabag_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_apollo_open_consultation_Teabag_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Teabag_descriptor,
         new java.lang.String[] { "Name", "ApplicableSymptome", "Efficacy", "CreationMethod", "ImageId", });
     internal_static_apollo_open_consultation_AcupointMassage_descriptor =
-      getDescriptor().getMessageTypes().get(17);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_apollo_open_consultation_AcupointMassage_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_AcupointMassage_descriptor,
         new java.lang.String[] { "Name", "ApplicableSymptome", "ImageId", "Efficacy", "Position", "MassageMethod", "Time", });
     internal_static_apollo_open_consultation_Diet_descriptor =
-      getDescriptor().getMessageTypes().get(18);
+      getDescriptor().getMessageTypes().get(19);
     internal_static_apollo_open_consultation_Diet_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Diet_descriptor,
         new java.lang.String[] { "DietaryAdvice", "ProperFood", "Avoid", });
     internal_static_apollo_open_consultation_TeachingMaterial_descriptor =
-      getDescriptor().getMessageTypes().get(19);
+      getDescriptor().getMessageTypes().get(20);
     internal_static_apollo_open_consultation_TeachingMaterial_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_TeachingMaterial_descriptor,
         new java.lang.String[] { "Coding", "SymptomPresentation", "Symptom", "WesternDiseaseName", "ChineseDiseaseName", "OtherName", "Treatment", "Provenance", "PrescriptionInfo", "DisplayPrescriptionInfo", "AddSub", });
     internal_static_apollo_open_consultation_OtherName_descriptor =
-      getDescriptor().getMessageTypes().get(20);
+      getDescriptor().getMessageTypes().get(21);
     internal_static_apollo_open_consultation_OtherName_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_OtherName_descriptor,
         new java.lang.String[] { "Name", "Id", });
     internal_static_apollo_open_consultation_ProperFood_descriptor =
-      getDescriptor().getMessageTypes().get(21);
+      getDescriptor().getMessageTypes().get(22);
     internal_static_apollo_open_consultation_ProperFood_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_ProperFood_descriptor,
         new java.lang.String[] { "Category", "Food", });
     internal_static_apollo_open_consultation_Avoid_descriptor =
-      getDescriptor().getMessageTypes().get(22);
+      getDescriptor().getMessageTypes().get(23);
     internal_static_apollo_open_consultation_Avoid_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Avoid_descriptor,
         new java.lang.String[] { "Category", "Food", });
     internal_static_apollo_open_consultation_Food_descriptor =
-      getDescriptor().getMessageTypes().get(23);
+      getDescriptor().getMessageTypes().get(24);
     internal_static_apollo_open_consultation_Food_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Food_descriptor,
         new java.lang.String[] { "Name", "ImageId", });
     internal_static_apollo_open_consultation_Context_descriptor =
-      getDescriptor().getMessageTypes().get(24);
+      getDescriptor().getMessageTypes().get(25);
     internal_static_apollo_open_consultation_Context_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Context_descriptor,
         new java.lang.String[] { "Base", "MedicalHistory", "Inspect", "BloodPressure", "HeartRate", });
     internal_static_apollo_open_consultation_BaseInformation_descriptor =
-      getDescriptor().getMessageTypes().get(25);
+      getDescriptor().getMessageTypes().get(26);
     internal_static_apollo_open_consultation_BaseInformation_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_BaseInformation_descriptor,
         new java.lang.String[] { "PatientId", "Height", "Weight", "Birthday", "Gender", });
     internal_static_apollo_open_consultation_MedicalHistory_descriptor =
-      getDescriptor().getMessageTypes().get(26);
+      getDescriptor().getMessageTypes().get(27);
     internal_static_apollo_open_consultation_MedicalHistory_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_MedicalHistory_descriptor,
         new java.lang.String[] { "MedicalRecordId", "OutpatientNo", "VisitTime", "MainSuit", "CurrentMedicalHistory", "PastHistory", "ChineseDiseaseName", "ChineseSyndrome", "WesternDiseaseName", "PhysicalExamination", "AuxiliaryInspection", "FourDiagnostic", "Treatment", });
     internal_static_apollo_open_consultation_Inspect_descriptor =
-      getDescriptor().getMessageTypes().get(27);
+      getDescriptor().getMessageTypes().get(28);
     internal_static_apollo_open_consultation_Inspect_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_Inspect_descriptor,
         new java.lang.String[] { "OutpatientNo", "CheckId", "CheckTime", "CheckType", "CheckSign", "AlgoResult", });
     internal_static_apollo_open_consultation_AlgoData_descriptor =
-      getDescriptor().getMessageTypes().get(28);
+      getDescriptor().getMessageTypes().get(29);
     internal_static_apollo_open_consultation_AlgoData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_AlgoData_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_apollo_open_consultation_BloodPressure_descriptor =
-      getDescriptor().getMessageTypes().get(29);
+      getDescriptor().getMessageTypes().get(30);
     internal_static_apollo_open_consultation_BloodPressure_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_BloodPressure_descriptor,
         new java.lang.String[] { "SystolicPressure", "DiastolicPressure", });
     internal_static_apollo_open_consultation_HeartRate_descriptor =
-      getDescriptor().getMessageTypes().get(30);
+      getDescriptor().getMessageTypes().get(31);
     internal_static_apollo_open_consultation_HeartRate_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_HeartRate_descriptor,
         new java.lang.String[] { "HeartRate", });
     internal_static_apollo_open_consultation_ConversationMode_descriptor =
-      getDescriptor().getMessageTypes().get(31);
+      getDescriptor().getMessageTypes().get(32);
     internal_static_apollo_open_consultation_ConversationMode_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_ConversationMode_descriptor,
         new java.lang.String[] { "Kind", });
     internal_static_apollo_open_consultation_OpenConsultation_descriptor =
-      getDescriptor().getMessageTypes().get(32);
+      getDescriptor().getMessageTypes().get(33);
     internal_static_apollo_open_consultation_OpenConsultation_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_OpenConsultation_descriptor,

@@ -50023,8 +50023,12 @@
 					"type": "string"
 				},
 				"question": {
+					"items": {
+						"$ref": "#/definitions/open_consultationQuestion",
+						"type": "object"
+					},
 					"title": "用户输入（只传最新的输入）",
-					"type": "string"
+					"type": "array"
 				},
 				"role": {
 					"title": "作者的角色（如 \"user\" 或 \"ai\"）（后端自己赋值）",
@@ -50078,6 +50082,21 @@
 					"type": "array"
 				}
 			},
+			"type": "object"
+		},
+		"open_consultationQuestion": {
+			"properties": {
+				"label": {
+					"format": "int32",
+					"title": "标签：1患者病历中引用 2会话过程中产生",
+					"type": "integer"
+				},
+				"text": {
+					"title": "输入的标签或内容",
+					"type": "string"
+				}
+			},
+			"title": "输入的结构体",
 			"type": "object"
 		},
 		"open_consultationRecommendedRecipe": {
