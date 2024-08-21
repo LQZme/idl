@@ -315,6 +315,8 @@ message TMedicalRecordInspect {
 
   //检查来源 1  快速问诊 2 病历开诊
   int32 inspectSource = 81;
+  //舌面检查来源
+  int32 tongueSource = 82;
 }
 
 
