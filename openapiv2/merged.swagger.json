@@ -15549,6 +15549,39 @@
 				]
 			}
 		},
+		"/v1/medical/record/inspect/any/check_id": {
+			"put": {
+				"operationId": "MedicalRecordInspectService_UpdateInspectByCheckId",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateInspectByCheckIdRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordInspectResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新检查记录部分属性数据",
+				"tags": [
+					"MedicalRecordInspectService"
+				]
+			}
+		},
 		"/v1/medical/record/inspect/check/{checkId}": {
 			"get": {
 				"operationId": "MedicalRecordInspectService_GetInspectByCheck",
@@ -44829,6 +44862,23 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalUpdateInspectByCheckIdRequest": {
+			"properties": {
+				"checkId": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"reportVersion": {
+					"title": "报告版本",
+					"type": "string"
+				},
+				"tongueSource": {
+					"title": "舌面检查来源  1汇医必达  2自研设备",
+					"type": "string"
 				}
 			},
 			"type": "object"
