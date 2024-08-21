@@ -44898,8 +44898,9 @@
 					"type": "string"
 				},
 				"tongueSource": {
+					"format": "int32",
 					"title": "舌面检查来源  1汇医必达  2自研设备",
-					"type": "string"
+					"type": "integer"
 				}
 			},
 			"type": "object"

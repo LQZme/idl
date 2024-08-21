@@ -1468,7 +1468,8 @@
           "title": "检查id"
         },
         "tongueSource": {
-          "type": "string",
+          "type": "integer",
+          "format": "int32",
           "title": "舌面检查来源  1汇医必达  2自研设备"
         },
         "reportVersion": {
