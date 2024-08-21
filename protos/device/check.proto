@@ -604,6 +604,8 @@ message CheckIdStatusRequest{
     // @gotags: binding:"required"
     //检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
     int64 checkStatus = 2;
+    //舌面检查 传检查完成来源  1汇医必达  2自研设备
+    optional string checkSource = 3;
 }
 
 // 查询最近一次检查参数
