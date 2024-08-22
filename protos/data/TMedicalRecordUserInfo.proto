@@ -61,7 +61,7 @@ service MedicalRecordUserInfoService {
 
 
   //获取档案相关id
-  rpc QueryArchivesRelation(QueryArchivesRelationRequest) returns (ArchivesRelationResponse) {
+  rpc QueryArchivesRelation(QueryArchivesRelationRequest) returns (QueryArchivesRelationResponse) {
     option (google.api.http) = {
       post: "/v1/medical/record/queryArchivesRelation"
       body: "*"
