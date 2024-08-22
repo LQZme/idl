@@ -166,6 +166,426 @@ var _ interface {
 	ErrorName() string
 } = UserInfoSubResponseValidationError{}
 
+// Validate checks the field values on ArchivesRelationRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ArchivesRelationRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ArchivesRelationRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ArchivesRelationRequestMultiError, or nil if none found.
+func (m *ArchivesRelationRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ArchivesRelationRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ArchivesId
+
+	// no validation rules for PatientId
+
+	if len(errors) > 0 {
+		return ArchivesRelationRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ArchivesRelationRequestMultiError is an error wrapping multiple validation
+// errors returned by ArchivesRelationRequest.ValidateAll() if the designated
+// constraints aren't met.
+type ArchivesRelationRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ArchivesRelationRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ArchivesRelationRequestMultiError) AllErrors() []error { return m }
+
+// ArchivesRelationRequestValidationError is the validation error returned by
+// ArchivesRelationRequest.Validate if the designated constraints aren't met.
+type ArchivesRelationRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ArchivesRelationRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ArchivesRelationRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ArchivesRelationRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ArchivesRelationRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ArchivesRelationRequestValidationError) ErrorName() string {
+	return "ArchivesRelationRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ArchivesRelationRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sArchivesRelationRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ArchivesRelationRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ArchivesRelationRequestValidationError{}
+
+// Validate checks the field values on ArchivesRelationResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ArchivesRelationResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ArchivesRelationResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ArchivesRelationResponseMultiError, or nil if none found.
+func (m *ArchivesRelationResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ArchivesRelationResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Result
+
+	if len(errors) > 0 {
+		return ArchivesRelationResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ArchivesRelationResponseMultiError is an error wrapping multiple validation
+// errors returned by ArchivesRelationResponse.ValidateAll() if the designated
+// constraints aren't met.
+type ArchivesRelationResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ArchivesRelationResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ArchivesRelationResponseMultiError) AllErrors() []error { return m }
+
+// ArchivesRelationResponseValidationError is the validation error returned by
+// ArchivesRelationResponse.Validate if the designated constraints aren't met.
+type ArchivesRelationResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ArchivesRelationResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ArchivesRelationResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ArchivesRelationResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ArchivesRelationResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ArchivesRelationResponseValidationError) ErrorName() string {
+	return "ArchivesRelationResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ArchivesRelationResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sArchivesRelationResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ArchivesRelationResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ArchivesRelationResponseValidationError{}
+
+// Validate checks the field values on QueryArchivesRelationRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *QueryArchivesRelationRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on QueryArchivesRelationRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// QueryArchivesRelationRequestMultiError, or nil if none found.
+func (m *QueryArchivesRelationRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *QueryArchivesRelationRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PatientId
+
+	if len(errors) > 0 {
+		return QueryArchivesRelationRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// QueryArchivesRelationRequestMultiError is an error wrapping multiple
+// validation errors returned by QueryArchivesRelationRequest.ValidateAll() if
+// the designated constraints aren't met.
+type QueryArchivesRelationRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m QueryArchivesRelationRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m QueryArchivesRelationRequestMultiError) AllErrors() []error { return m }
+
+// QueryArchivesRelationRequestValidationError is the validation error returned
+// by QueryArchivesRelationRequest.Validate if the designated constraints
+// aren't met.
+type QueryArchivesRelationRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e QueryArchivesRelationRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e QueryArchivesRelationRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e QueryArchivesRelationRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e QueryArchivesRelationRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e QueryArchivesRelationRequestValidationError) ErrorName() string {
+	return "QueryArchivesRelationRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e QueryArchivesRelationRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sQueryArchivesRelationRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = QueryArchivesRelationRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = QueryArchivesRelationRequestValidationError{}
+
+// Validate checks the field values on QueryArchivesRelationResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *QueryArchivesRelationResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on QueryArchivesRelationResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// QueryArchivesRelationResponseMultiError, or nil if none found.
+func (m *QueryArchivesRelationResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *QueryArchivesRelationResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ArchivesId
+
+	if len(errors) > 0 {
+		return QueryArchivesRelationResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// QueryArchivesRelationResponseMultiError is an error wrapping multiple
+// validation errors returned by QueryArchivesRelationResponse.ValidateAll()
+// if the designated constraints aren't met.
+type QueryArchivesRelationResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m QueryArchivesRelationResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m QueryArchivesRelationResponseMultiError) AllErrors() []error { return m }
+
+// QueryArchivesRelationResponseValidationError is the validation error
+// returned by QueryArchivesRelationResponse.Validate if the designated
+// constraints aren't met.
+type QueryArchivesRelationResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e QueryArchivesRelationResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e QueryArchivesRelationResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e QueryArchivesRelationResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e QueryArchivesRelationResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e QueryArchivesRelationResponseValidationError) ErrorName() string {
+	return "QueryArchivesRelationResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e QueryArchivesRelationResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sQueryArchivesRelationResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = QueryArchivesRelationResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = QueryArchivesRelationResponseValidationError{}
+
 // Validate checks the field values on TMedicalRecordUserInfo with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
