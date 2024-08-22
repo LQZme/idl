@@ -37,7 +37,7 @@ type MedicalRecordUserInfoServiceClient interface {
 	// 主从关联档案
 	ArchivesRelation(ctx context.Context, in *ArchivesRelationRequest, opts ...grpc.CallOption) (*ArchivesRelationResponse, error)
 	// 获取档案相关id
-	QueryArchivesRelation(ctx context.Context, in *QueryArchivesRelationRequest, opts ...grpc.CallOption) (*ArchivesRelationResponse, error)
+	QueryArchivesRelation(ctx context.Context, in *QueryArchivesRelationRequest, opts ...grpc.CallOption) (*QueryArchivesRelationResponse, error)
 	// 患者订阅接口
 	SubUserInfo(ctx context.Context, in *UserInfoSubRequest, opts ...grpc.CallOption) (MedicalRecordUserInfoService_SubUserInfoClient, error)
 }
@@ -113,8 +113,8 @@ func (c *medicalRecordUserInfoServiceClient) ArchivesRelation(ctx context.Contex
 	return out, nil
 }
 
-func (c *medicalRecordUserInfoServiceClient) QueryArchivesRelation(ctx context.Context, in *QueryArchivesRelationRequest, opts ...grpc.CallOption) (*ArchivesRelationResponse, error) {
-	out := new(ArchivesRelationResponse)
+func (c *medicalRecordUserInfoServiceClient) QueryArchivesRelation(ctx context.Context, in *QueryArchivesRelationRequest, opts ...grpc.CallOption) (*QueryArchivesRelationResponse, error) {
+	out := new(QueryArchivesRelationResponse)
 	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordUserInfoService/QueryArchivesRelation", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -173,7 +173,7 @@ type MedicalRecordUserInfoServiceServer interface {
 	// 主从关联档案
 	ArchivesRelation(context.Context, *ArchivesRelationRequest) (*ArchivesRelationResponse, error)
 	// 获取档案相关id
-	QueryArchivesRelation(context.Context, *QueryArchivesRelationRequest) (*ArchivesRelationResponse, error)
+	QueryArchivesRelation(context.Context, *QueryArchivesRelationRequest) (*QueryArchivesRelationResponse, error)
 	// 患者订阅接口
 	SubUserInfo(*UserInfoSubRequest, MedicalRecordUserInfoService_SubUserInfoServer) error
 	mustEmbedUnimplementedMedicalRecordUserInfoServiceServer()
@@ -204,7 +204,7 @@ func (UnimplementedMedicalRecordUserInfoServiceServer) QueryTMedicalRecordUserIn
 func (UnimplementedMedicalRecordUserInfoServiceServer) ArchivesRelation(context.Context, *ArchivesRelationRequest) (*ArchivesRelationResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ArchivesRelation not implemented")
 }
-func (UnimplementedMedicalRecordUserInfoServiceServer) QueryArchivesRelation(context.Context, *QueryArchivesRelationRequest) (*ArchivesRelationResponse, error) {
+func (UnimplementedMedicalRecordUserInfoServiceServer) QueryArchivesRelation(context.Context, *QueryArchivesRelationRequest) (*QueryArchivesRelationResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryArchivesRelation not implemented")
 }
 func (UnimplementedMedicalRecordUserInfoServiceServer) SubUserInfo(*UserInfoSubRequest, MedicalRecordUserInfoService_SubUserInfoServer) error {

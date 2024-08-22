@@ -41241,7 +41241,7 @@ public final class MedicalRecordUserInfo {
       "\004name\030\010 \001(\t\022\r\n\005phone\030\t \001(\t\022\022\n\nsearchBody" +
       "\030\n \001(\t\"g\n!ListMedicalRecordUserInfoRespo" +
       "nse\0223\n\005items\030\001 \003(\0132$.data.medical.TMedic" +
-      "alRecordUserInfo\022\r\n\005count\030\002 \001(\0032\333\013\n\034Medi" +
+      "alRecordUserInfo\022\r\n\005count\030\002 \001(\0032\340\013\n\034Medi" +
       "calRecordUserInfoService\022\234\001\n\031GetTMedical" +
       "RecordUserInfo\022..data.medical.GetTMedica" +
       "lRecordUserInfoRequest\032$.data.medical.TM" +
@@ -41273,15 +41273,15 @@ public final class MedicalRecordUserInfo {
       "ta.medical.ArchivesRelationRequest\032&.dat" +
       "a.medical.ArchivesRelationResponse\".\202\323\344\223" +
       "\002(\"#/v1/medical/record/archivesRelation:" +
-      "\001*\022\240\001\n\025QueryArchivesRelation\022*.data.medi" +
-      "cal.QueryArchivesRelationRequest\032&.data." +
-      "medical.ArchivesRelationResponse\"3\202\323\344\223\002-" +
-      "\"(/v1/medical/record/queryArchivesRelati" +
-      "on:\001*\022V\n\013subUserInfo\022 .data.medical.User" +
-      "InfoSubRequest\032!.data.medical.UserInfoSu" +
-      "bResponse\"\0000\001BM\n\014data.medicalB\025MedicalRe" +
-      "cordUserInfoZ&gitlab.yzygs.com/physician" +
-      "/idl/go/datab\006proto3"
+      "\001*\022\245\001\n\025QueryArchivesRelation\022*.data.medi" +
+      "cal.QueryArchivesRelationRequest\032+.data." +
+      "medical.QueryArchivesRelationResponse\"3\202" +
+      "\323\344\223\002-\"(/v1/medical/record/queryArchivesR" +
+      "elation:\001*\022V\n\013subUserInfo\022 .data.medical" +
+      ".UserInfoSubRequest\032!.data.medical.UserI" +
+      "nfoSubResponse\"\0000\001BM\n\014data.medicalB\025Medi" +
+      "calRecordUserInfoZ&gitlab.yzygs.com/phys" +
+      "ician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

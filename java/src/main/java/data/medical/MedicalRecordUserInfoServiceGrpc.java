@@ -236,28 +236,28 @@ public final class MedicalRecordUserInfoServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest,
-      data.medical.MedicalRecordUserInfo.ArchivesRelationResponse> getQueryArchivesRelationMethod;
+      data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse> getQueryArchivesRelationMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "QueryArchivesRelation",
       requestType = data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest.class,
-      responseType = data.medical.MedicalRecordUserInfo.ArchivesRelationResponse.class,
+      responseType = data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest,
-      data.medical.MedicalRecordUserInfo.ArchivesRelationResponse> getQueryArchivesRelationMethod() {
-    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest, data.medical.MedicalRecordUserInfo.ArchivesRelationResponse> getQueryArchivesRelationMethod;
+      data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse> getQueryArchivesRelationMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest, data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse> getQueryArchivesRelationMethod;
     if ((getQueryArchivesRelationMethod = MedicalRecordUserInfoServiceGrpc.getQueryArchivesRelationMethod) == null) {
       synchronized (MedicalRecordUserInfoServiceGrpc.class) {
         if ((getQueryArchivesRelationMethod = MedicalRecordUserInfoServiceGrpc.getQueryArchivesRelationMethod) == null) {
           MedicalRecordUserInfoServiceGrpc.getQueryArchivesRelationMethod = getQueryArchivesRelationMethod =
-              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest, data.medical.MedicalRecordUserInfo.ArchivesRelationResponse>newBuilder()
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest, data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryArchivesRelation"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.MedicalRecordUserInfo.ArchivesRelationResponse.getDefaultInstance()))
+                  data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicalRecordUserInfoServiceMethodDescriptorSupplier("QueryArchivesRelation"))
               .build();
         }
@@ -424,7 +424,7 @@ public final class MedicalRecordUserInfoServiceGrpc {
      * </pre>
      */
     public void queryArchivesRelation(data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest request,
-        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.ArchivesRelationResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryArchivesRelationMethod(), responseObserver);
     }
 
@@ -494,7 +494,7 @@ public final class MedicalRecordUserInfoServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest,
-                data.medical.MedicalRecordUserInfo.ArchivesRelationResponse>(
+                data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse>(
                   this, METHODID_QUERY_ARCHIVES_RELATION)))
           .addMethod(
             getSubUserInfoMethod(),
@@ -607,7 +607,7 @@ public final class MedicalRecordUserInfoServiceGrpc {
      * </pre>
      */
     public void queryArchivesRelation(data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest request,
-        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.ArchivesRelationResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getQueryArchivesRelationMethod(), getCallOptions()), request, responseObserver);
     }
@@ -716,7 +716,7 @@ public final class MedicalRecordUserInfoServiceGrpc {
      *获取档案相关id
      * </pre>
      */
-    public data.medical.MedicalRecordUserInfo.ArchivesRelationResponse queryArchivesRelation(data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest request) {
+    public data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse queryArchivesRelation(data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getQueryArchivesRelationMethod(), getCallOptions(), request);
     }
@@ -832,7 +832,7 @@ public final class MedicalRecordUserInfoServiceGrpc {
      *获取档案相关id
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.ArchivesRelationResponse> queryArchivesRelation(
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse> queryArchivesRelation(
         data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getQueryArchivesRelationMethod(), getCallOptions()), request);
@@ -896,7 +896,7 @@ public final class MedicalRecordUserInfoServiceGrpc {
           break;
         case METHODID_QUERY_ARCHIVES_RELATION:
           serviceImpl.queryArchivesRelation((data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest) request,
-              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.ArchivesRelationResponse>) responseObserver);
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse>) responseObserver);
           break;
         case METHODID_SUB_USER_INFO:
           serviceImpl.subUserInfo((data.medical.MedicalRecordUserInfo.UserInfoSubRequest) request,

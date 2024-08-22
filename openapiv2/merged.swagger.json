@@ -16396,7 +16396,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicalArchivesRelationResponse"
+							"$ref": "#/definitions/medicalQueryArchivesRelationResponse"
 						}
 					},
 					"default": {
@@ -40826,6 +40826,20 @@
 				"patientId": {
 					"title": "病人id",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalQueryArchivesRelationResponse": {
+			"properties": {
+				"archivesId": {
+					"type": "string"
+				},
+				"patientIds": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
