@@ -1180,7 +1180,7 @@
     },
     "/openapi/v1/external_treatment_plan_allocation": {
       "post": {
-        "summary": "授权外治方案",
+        "summary": "授权外治方案类型",
         "operationId": "Openapi_ExternalTreatmentEmpower",
         "responses": {
           "200": {

@@ -275,7 +275,7 @@ service Openapi{
       put: "/openapi/v1/external_treatment_plan/cancel/{code}"
     };
   };
-  //授权外治方案
+  //授权外治方案类型
   rpc ExternalTreatmentEmpower(thallo.AuthorizeCreate) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/openapi/v1/external_treatment_plan_allocation"
