@@ -26249,6 +26249,35 @@ public final class Check {
      */
     com.google.protobuf.ByteString
         getScoreBytes();
+
+    /**
+     * <pre>
+     *缴费金额
+     * </pre>
+     *
+     * <code>optional string money = 39;</code>
+     * @return Whether the money field is set.
+     */
+    boolean hasMoney();
+    /**
+     * <pre>
+     *缴费金额
+     * </pre>
+     *
+     * <code>optional string money = 39;</code>
+     * @return The money.
+     */
+    java.lang.String getMoney();
+    /**
+     * <pre>
+     *缴费金额
+     * </pre>
+     *
+     * <code>optional string money = 39;</code>
+     * @return The bytes for money.
+     */
+    com.google.protobuf.ByteString
+        getMoneyBytes();
   }
   /**
    * <pre>
@@ -26299,6 +26328,7 @@ public final class Check {
       projectName_ = "";
       content_ = "";
       score_ = "";
+      money_ = "";
     }
 
     @java.lang.Override
@@ -28373,6 +28403,65 @@ public final class Check {
       }
     }
 
+    public static final int MONEY_FIELD_NUMBER = 39;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object money_ = "";
+    /**
+     * <pre>
+     *缴费金额
+     * </pre>
+     *
+     * <code>optional string money = 39;</code>
+     * @return Whether the money field is set.
+     */
+    @java.lang.Override
+    public boolean hasMoney() {
+      return ((bitField1_ & 0x00000040) != 0);
+    }
+    /**
+     * <pre>
+     *缴费金额
+     * </pre>
+     *
+     * <code>optional string money = 39;</code>
+     * @return The money.
+     */
+    @java.lang.Override
+    public java.lang.String getMoney() {
+      java.lang.Object ref = money_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        money_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *缴费金额
+     * </pre>
+     *
+     * <code>optional string money = 39;</code>
+     * @return The bytes for money.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMoneyBytes() {
+      java.lang.Object ref = money_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        money_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -28500,6 +28589,9 @@ public final class Check {
       }
       if (((bitField1_ & 0x00000020) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 38, score_);
+      }
+      if (((bitField1_ & 0x00000040) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 39, money_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -28629,6 +28721,9 @@ public final class Check {
       }
       if (((bitField1_ & 0x00000020) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(38, score_);
+      }
+      if (((bitField1_ & 0x00000040) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(39, money_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -28835,6 +28930,11 @@ public final class Check {
         if (!getScore()
             .equals(other.getScore())) return false;
       }
+      if (hasMoney() != other.hasMoney()) return false;
+      if (hasMoney()) {
+        if (!getMoney()
+            .equals(other.getMoney())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -29003,6 +29103,10 @@ public final class Check {
       if (hasScore()) {
         hash = (37 * hash) + SCORE_FIELD_NUMBER;
         hash = (53 * hash) + getScore().hashCode();
+      }
+      if (hasMoney()) {
+        hash = (37 * hash) + MONEY_FIELD_NUMBER;
+        hash = (53 * hash) + getMoney().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -29178,6 +29282,7 @@ public final class Check {
         projectName_ = "";
         content_ = "";
         score_ = "";
+        money_ = "";
         return this;
       }
 
@@ -29370,6 +29475,10 @@ public final class Check {
         if (((from_bitField1_ & 0x00000020) != 0)) {
           result.score_ = score_;
           to_bitField1_ |= 0x00000020;
+        }
+        if (((from_bitField1_ & 0x00000040) != 0)) {
+          result.money_ = money_;
+          to_bitField1_ |= 0x00000040;
         }
         result.bitField1_ |= to_bitField1_;
       }
@@ -29596,6 +29705,11 @@ public final class Check {
           bitField1_ |= 0x00000020;
           onChanged();
         }
+        if (other.hasMoney()) {
+          money_ = other.money_;
+          bitField1_ |= 0x00000040;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -29812,6 +29926,11 @@ public final class Check {
                 bitField1_ |= 0x00000020;
                 break;
               } // case 306
+              case 314: {
+                money_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000040;
+                break;
+              } // case 314
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -33458,6 +33577,109 @@ public final class Check {
         checkByteStringIsUtf8(value);
         score_ = value;
         bitField1_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object money_ = "";
+      /**
+       * <pre>
+       *缴费金额
+       * </pre>
+       *
+       * <code>optional string money = 39;</code>
+       * @return Whether the money field is set.
+       */
+      public boolean hasMoney() {
+        return ((bitField1_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       *缴费金额
+       * </pre>
+       *
+       * <code>optional string money = 39;</code>
+       * @return The money.
+       */
+      public java.lang.String getMoney() {
+        java.lang.Object ref = money_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          money_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *缴费金额
+       * </pre>
+       *
+       * <code>optional string money = 39;</code>
+       * @return The bytes for money.
+       */
+      public com.google.protobuf.ByteString
+          getMoneyBytes() {
+        java.lang.Object ref = money_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          money_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *缴费金额
+       * </pre>
+       *
+       * <code>optional string money = 39;</code>
+       * @param value The money to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMoney(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        money_ = value;
+        bitField1_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *缴费金额
+       * </pre>
+       *
+       * <code>optional string money = 39;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMoney() {
+        money_ = getDefaultInstance().getMoney();
+        bitField1_ = (bitField1_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *缴费金额
+       * </pre>
+       *
+       * <code>optional string money = 39;</code>
+       * @param value The bytes for money to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMoneyBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        money_ = value;
+        bitField1_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -56865,7 +57087,7 @@ public final class Check {
       "onTimeB\020\n\016_checkRecordVoB\t\n\007_temMaxB\t\n\007_" +
       "temMinB\n\n\010_grayMaxB\n\n\010_grayMinB\t\n\007_temAv" +
       "gB\014\n\n_temPosDevB\014\n\n_temNegDevB\013\n\t_temRan" +
-      "ge\"\203\r\n\rCheckRecordVo\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\027\n" +
+      "ge\"\241\r\n\rCheckRecordVo\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\027\n" +
       "\nclinicCode\030\002 \001(\tH\001\210\001\001\022\026\n\tpatientId\030\003 \001(" +
       "\tH\002\210\001\001\022\024\n\007checkId\030\004 \001(\tH\003\210\001\001\022\024\n\007visitNo\030" +
       "\005 \001(\tH\004\210\001\001\022\025\n\010username\030\006 \001(\tH\005\210\001\001\022\022\n\005pho" +
@@ -56890,170 +57112,171 @@ public final class Check {
       "seAbstract\030\037 \001(\tH\037\210\001\001\022\023\n\006remark\030  \001(\tH \210" +
       "\001\001\022\026\n\tcheckType\030\" \001(\003H!\210\001\001\022\024\n\007project\030# " +
       "\001(\003H\"\210\001\001\022\030\n\013projectName\030$ \001(\tH#\210\001\001\022\024\n\007co" +
-      "ntent\030% \001(\tH$\210\001\001\022\022\n\005score\030& \001(\tH%\210\001\001B\005\n\003" +
-      "_idB\r\n\013_clinicCodeB\014\n\n_patientIdB\n\n\010_che" +
-      "ckIdB\n\n\010_visitNoB\013\n\t_usernameB\010\n\006_phoneB" +
-      "\t\n\007_genderB\006\n\004_ageB\022\n\020_inspectTypeCodeB\025" +
-      "\n\023_inspectProjectCodeB\025\n\023_inspectProject" +
-      "NameB\016\n\014_checkStatusB\022\n\020_applicationTime" +
-      "B\014\n\n_checkTimeB\014\n\n_aliasCodeB\014\n\n_aliasNa" +
-      "meB\017\n\r_errorMessageB\r\n\013_clinicNameB\022\n\020_i" +
-      "nspectTypeNameB\023\n\021_outpatientNumberB\022\n\020_" +
-      "inpatientNumberB\023\n\021_hospitalAreaNameB\014\n\n" +
-      "_bedNumberB\037\n\035_inspectMedicalDepartmentN" +
-      "ameB\033\n\031_inspectMedicalDoctorNameB\030\n\026_med" +
-      "icalDepartmentNameB\024\n\022_medicalDoctorName" +
-      "B\014\n\n_objectiveB\021\n\017_tmcDiseaseNameB\026\n\024_we" +
-      "sternMedicineNameB\022\n\020_diseaseAbstractB\t\n" +
-      "\007_remarkB\014\n\n_checkTypeB\n\n\010_projectB\016\n\014_p" +
-      "rojectNameB\n\n\010_contentB\010\n\006_score\"Y\n!Crea" +
-      "teCheckRecordInsertDtoRequest\022\n\n\002sn\030\001 \001(" +
-      "\t\022(\n\013checkRecord\030\002 \001(\0132\023.device.CheckRec" +
-      "ord\"\366\004\n\013CheckRecord\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\n" +
-      "clinicCode\030\002 \001(\t\022\021\n\tpatientId\030\003 \001(\t\022\024\n\007c" +
-      "heckId\030\004 \001(\tH\001\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\002\210\001\001\022" +
-      "\025\n\010username\030\006 \001(\tH\003\210\001\001\022\022\n\005phone\030\007 \001(\tH\004\210" +
-      "\001\001\022\023\n\006gender\030\010 \001(\003H\005\210\001\001\022\020\n\003age\030\t \001(\003H\006\210\001" +
-      "\001\022\034\n\017inspectTypeCode\030\n \001(\tH\007\210\001\001\022\034\n\017inspe" +
-      "ctTypeName\030\013 \001(\tH\010\210\001\001\022\030\n\013checkStatus\030\014 \001" +
-      "(\003H\t\210\001\001\022\037\n\022inspectProjectCode\030\r \001(\tH\n\210\001\001" +
-      "\022\037\n\022inspectProjectName\030\016 \001(\tH\013\210\001\001\022\026\n\tche" +
-      "ckType\030\017 \001(\003H\014\210\001\001\022\024\n\007project\030\020 \001(\003H\r\210\001\001\022" +
-      "\025\n\010birthday\030\021 \001(\tH\016\210\001\001B\005\n\003_idB\n\n\010_checkI" +
-      "dB\n\n\010_visitNoB\013\n\t_usernameB\010\n\006_phoneB\t\n\007" +
-      "_genderB\006\n\004_ageB\022\n\020_inspectTypeCodeB\022\n\020_" +
-      "inspectTypeNameB\016\n\014_checkStatusB\025\n\023_insp" +
-      "ectProjectCodeB\025\n\023_inspectProjectNameB\014\n" +
-      "\n_checkTypeB\n\n\010_projectB\013\n\t_birthday\"#\n\023" +
-      "CreateCheckResponse\022\014\n\004flag\030\001 \001(\010\"\035\n\017Dev" +
-      "iceSnRequest\022\n\n\002sn\030\001 \001(\t\"B\n\024CheckAliasVo" +
-      "Response\022*\n\014checkAliasVo\030\001 \003(\0132\024.device." +
-      "CheckAliasVo\"\262\001\n\014CheckAliasVo\022\n\n\002id\030\001 \001(" +
-      "\005\022\022\n\nclinicCode\030\002 \001(\t\022\032\n\022inspectProjectC" +
-      "ode\030\003 \001(\t\022\032\n\022inspectProjectName\030\004 \001(\t\022\021\n" +
-      "\taliasCode\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\022\017\n\007p" +
-      "roject\030\007 \001(\003\022\023\n\013projectName\030\010 \001(\t\"f\n\024Che" +
-      "ckIdStatusRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013ch" +
-      "eckStatus\030\002 \001(\003\022\030\n\013checkSource\030\003 \001(\005H\000\210\001" +
-      "\001B\016\n\014_checkSource\"\354\001\n\020CheckLastRequest\022\026" +
-      "\n\tpatientId\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicCode\030\002 \001" +
-      "(\tH\001\210\001\001\022\024\n\007visitNo\030\003 \001(\tH\002\210\001\001\022\034\n\017inspect" +
-      "TypeCode\030\004 \001(\tH\003\210\001\001\022\037\n\022inspectProjectCod" +
-      "e\030\005 \001(\tH\004\210\001\001B\014\n\n_patientIdB\r\n\013_clinicCod" +
-      "eB\n\n\010_visitNoB\022\n\020_inspectTypeCodeB\025\n\023_in" +
-      "spectProjectCode\"\356\001\n\022CheckParamsRequest\022" +
-      "\026\n\tpatientId\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicCode\030\002 " +
-      "\001(\tH\001\210\001\001\022\024\n\007visitNo\030\003 \001(\tH\002\210\001\001\022\034\n\017inspec" +
-      "tTypeCode\030\004 \001(\tH\003\210\001\001\022\037\n\022inspectProjectCo" +
-      "de\030\005 \001(\tH\004\210\001\001B\014\n\n_patientIdB\r\n\013_clinicCo" +
-      "deB\n\n\010_visitNoB\022\n\020_inspectTypeCodeB\025\n\023_i" +
-      "nspectProjectCode\"\233\002\n\033BatchUpdateCheckIn" +
-      "foRequest\022\025\n\010username\030\001 \001(\tH\000\210\001\001\022\022\n\005phon" +
-      "e\030\002 \001(\tH\001\210\001\001\022\023\n\006gender\030\003 \001(\003H\002\210\001\001\022\025\n\010bir" +
-      "thday\030\004 \001(\tH\003\210\001\001\022\035\n\020outpatientNumber\030\005 \001" +
-      "(\tH\004\210\001\001\022\034\n\017inpatientNumber\030\006 \001(\tH\005\210\001\001\022\020\n" +
-      "\010checkIds\030\007 \003(\tB\013\n\t_usernameB\010\n\006_phoneB\t" +
-      "\n\007_genderB\013\n\t_birthdayB\023\n\021_outpatientNum" +
-      "berB\022\n\020_inpatientNumber\"9\n\034BatchUpdateCh" +
-      "eckInfoResponse\022\014\n\004flag\030\001 \001(\010\022\013\n\003msg\030\002 \001" +
-      "(\t\"\331\002\n\032ConstitutionPatientRequest\022\027\n\ncli" +
-      "nicCode\030\001 \001(\tH\000\210\001\001\022\025\n\010username\030\002 \001(\tH\001\210\001" +
-      "\001\022\022\n\005phone\030\003 \001(\tH\002\210\001\001\022\033\n\016firstStartTime\030" +
-      "\004 \001(\tH\003\210\001\001\022\031\n\014firstEndTime\030\005 \001(\tH\004\210\001\001\022\032\n" +
-      "\rlastStartTime\030\006 \001(\tH\005\210\001\001\022\030\n\013lastEndTime" +
-      "\030\007 \001(\tH\006\210\001\001\022\017\n\007current\030\010 \001(\005\022\014\n\004size\030\t \001" +
-      "(\005B\r\n\013_clinicCodeB\013\n\t_usernameB\010\n\006_phone" +
-      "B\021\n\017_firstStartTimeB\017\n\r_firstEndTimeB\020\n\016" +
-      "_lastStartTimeB\016\n\014_lastEndTime\"=\n\034Consti" +
-      "tutionPatientIdRequest\022\035\n\025constitutionPa" +
-      "tientId\030\001 \001(\005\";\n\023CheckListVoResponse\022$\n\005" +
-      "items\030\001 \003(\0132\025.device.CheckRecordVo\"\235\001\n\037C" +
-      "onstitutionCheckListVoResponse\022\020\n\010userna" +
-      "me\030\001 \001(\t\022\r\n\005phone\030\002 \001(\t\022\016\n\006gender\030\003 \001(\003\022" +
-      "\013\n\003age\030\004 \001(\003\022\020\n\010birthday\030\005 \001(\t\022*\n\005items\030" +
-      "\006 \003(\0132\033.device.ConstitutionCheckVo\"\210\001\n\023C" +
-      "onstitutionCheckVo\022\n\n\002id\030\001 \001(\005\022\017\n\007checkI" +
-      "d\030\002 \001(\t\022\032\n\022inspectProjectName\030\003 \001(\t\022\022\n\nr" +
-      "eportName\030\004 \001(\t\022\021\n\treportUrl\030\005 \001(\t\022\021\n\tch" +
-      "eckTime\030\006 \001(\t\"%\n\025CheckIdStatusResponse\022\014" +
-      "\n\004flag\030\001 \001(\010\"!\n\016CheckIdRequest\022\017\n\007checkI" +
-      "d\030\001 \001(\t\"K\n\025CheckIdContentRequest\022\017\n\007chec" +
-      "kId\030\001 \001(\t\022\017\n\007content\030\002 \001(\t\022\020\n\010reportId\030\003" +
-      " \001(\t*\257\001\n\014Check_Status\022\013\n\007WAITING\020\000\022\010\n\004DO" +
-      "NE\020\n\022\026\n\022PENDING_EVALUATION\020\013\022\r\n\tCANCELLE" +
-      "D\020\024\022\025\n\021REPORT_GENERATING\020\036\022\032\n\026REPORT_GEN" +
-      "ERATE_FAILED\020(\022\030\n\024REPORT_WAITING_EDITE\0202" +
-      "\022\024\n\020REPORT_PUBLISHED\020<2\256\025\n\014CheckService\022" +
-      "u\n\016UploadInfrared\022\033.device.InfraredDataR" +
-      "equest\032\032.device.InfraredVoResponse\"*\202\323\344\223" +
-      "\002$\"\037/infrared-check/infrared/upload:\001*\022\214" +
-      "\001\n\024QueryClinicCheckList\022\".device.ClinicC" +
-      "heckQueryDtoRequest\032#.device.CheckInfoLi" +
-      "stVoPageResponse\"+\202\323\344\223\002%\" /infrared-chec" +
-      "k/clinicCheck/list:\001*\022\211\001\n\020QueryListByPar" +
-      "am\022\027.device.DtoParamRequest\032#.device.Che" +
-      "ckInfoListVoPageResponse\"7\202\323\344\223\0021\",/infra" +
-      "red-check/clinicCheck/queryListByParam:\001" +
-      "*\022\214\001\n\024QueryDeviceCheckList\022\".device.Devi" +
-      "ceCheckQueryDtoRequest\032#.device.CheckInf" +
-      "oListVoPageResponse\"+\202\323\344\223\002%\" /infrared-c" +
-      "heck/deviceCheck/list:\001*\022s\n\013RefundCheck\022" +
-      "\026.device.CheckIdRequest\032\033.device.RefundC" +
-      "heckResponse\"/\202\323\344\223\002)\022\'/infrared-check/cl" +
-      "inicCheck/refundCheck\022\200\001\n\027CreateClinicCh" +
-      "eckRecord\022\023.device.CheckRecord\032\033.device." +
-      "CreateCheckResponse\"3\202\323\344\223\002-\"(/infrared-c" +
-      "heck/clinicCheck/createRecord:\001*\022\220\001\n\027Cre" +
-      "ateDeviceCheckRecord\022).device.CreateChec" +
-      "kRecordInsertDtoRequest\032\025.device.CheckRe" +
-      "cordVo\"3\202\323\344\223\002-\"(/infrared-check/deviceCh" +
-      "eck/createRecord:\001*\022\177\n\023GetDeviceCheckAli" +
-      "as\022\027.device.DeviceSnRequest\032\034.device.Che" +
-      "ckAliasVoResponse\"1\202\323\344\223\002+\022)/infrared-che" +
-      "ck/deviceCheck/getCheckAlias\022q\n\rGetRecor" +
-      "dById\022\026.device.CheckIdRequest\032\025.device.C" +
-      "heckRecordVo\"1\202\323\344\223\002+\022)/infrared-check/cl" +
-      "inicCheck/getRecordById\022\206\001\n\025UpdateStatus" +
-      "ByCheckId\022\034.device.CheckIdStatusRequest\032" +
-      "\035.device.CheckIdStatusResponse\"0\202\323\344\223\002*\"%" +
-      "/infrared-check/updateStatusByCheckId:\001*" +
-      "\022q\n\014GetLastCheck\022\030.device.CheckLastReque" +
-      "st\032\025.device.CheckRecordVo\"0\202\323\344\223\002*\022(/infr" +
-      "ared-check/clinicCheck/getLastCheck\022\203\001\n\025" +
-      "GetLastCheckAllStatus\022\030.device.CheckLast" +
-      "Request\032\025.device.CheckRecordVo\"9\202\323\344\223\0023\0221" +
-      "/infrared-check/clinicCheck/getLastCheck" +
-      "AllStatus\022\214\001\n\024GetCheckListByParams\022\032.dev" +
-      "ice.CheckParamsRequest\032\033.device.CheckLis" +
-      "tVoResponse\";\202\323\344\223\0025\"0/infrared-check/cli" +
-      "nicCheck/getCheckListByParams:\001*\022\236\001\n\024Bat" +
-      "chUpdateCheckInfo\022#.device.BatchUpdateCh" +
-      "eckInfoRequest\032$.device.BatchUpdateCheck" +
-      "InfoResponse\";\202\323\344\223\0025\"0/infrared-check/cl" +
-      "inicCheck/batchUpdateCheckInfo:\001*\022\302\001\n\"Ge" +
-      "tConstitutionPatientListByParams\022\".devic" +
-      "e.ConstitutionPatientRequest\032-.device.Co" +
-      "nstitutionPatientListVoPageResponse\"I\202\323\344" +
-      "\223\002C\">/infrared-check/clinicCheck/getCons" +
-      "titutionPatientListByParams:\001*\022\330\001\n/GetCo" +
-      "nstitutionCheckListByConstitutionPatient" +
-      "Id\022$.device.ConstitutionPatientIdRequest" +
-      "\032\'.device.ConstitutionCheckListVoRespons" +
-      "e\"V\202\323\344\223\002P\"K/infrared-check/clinicCheck/g" +
-      "etConstitutionCheckListByConstitutionPat" +
-      "ientId:\001*\022\211\001\n\026UpdateContentByCheckId\022\035.d" +
-      "evice.CheckIdContentRequest\032\035.device.Che" +
-      "ckIdStatusResponse\"1\202\323\344\223\002+\"&/infrared-ch" +
-      "eck/UpdateContentByCheckId:\001*\022\221\001\n\026GetChe" +
-      "ckListByCheckIds\022\027.device.CheckIdsReques" +
-      "t\032\037.device.CheckInfoListVoResponse\"=\202\323\344\223" +
-      "\0027\"2/infrared-check/clinicCheck/getCheck" +
-      "ListByCheckIds:\001*\022\213\001\n\020SaveInfraredTemp\022\037" +
-      ".device.SaveInfraredTempRequest\032 .device" +
-      ".SaveInfraredTempResponse\"4\202\323\344\223\002.\")/infr" +
-      "ared-check/infrared/saveInfraredTemp:\001*B" +
-      "9\n\006deviceB\005CheckZ(gitlab.yzygs.com/physi" +
-      "cian/idl/go/deviceb\006proto3"
+      "ntent\030% \001(\tH$\210\001\001\022\022\n\005score\030& \001(\tH%\210\001\001\022\022\n\005" +
+      "money\030\' \001(\tH&\210\001\001B\005\n\003_idB\r\n\013_clinicCodeB\014" +
+      "\n\n_patientIdB\n\n\010_checkIdB\n\n\010_visitNoB\013\n\t" +
+      "_usernameB\010\n\006_phoneB\t\n\007_genderB\006\n\004_ageB\022" +
+      "\n\020_inspectTypeCodeB\025\n\023_inspectProjectCod" +
+      "eB\025\n\023_inspectProjectNameB\016\n\014_checkStatus" +
+      "B\022\n\020_applicationTimeB\014\n\n_checkTimeB\014\n\n_a" +
+      "liasCodeB\014\n\n_aliasNameB\017\n\r_errorMessageB" +
+      "\r\n\013_clinicNameB\022\n\020_inspectTypeNameB\023\n\021_o" +
+      "utpatientNumberB\022\n\020_inpatientNumberB\023\n\021_" +
+      "hospitalAreaNameB\014\n\n_bedNumberB\037\n\035_inspe" +
+      "ctMedicalDepartmentNameB\033\n\031_inspectMedic" +
+      "alDoctorNameB\030\n\026_medicalDepartmentNameB\024" +
+      "\n\022_medicalDoctorNameB\014\n\n_objectiveB\021\n\017_t" +
+      "mcDiseaseNameB\026\n\024_westernMedicineNameB\022\n" +
+      "\020_diseaseAbstractB\t\n\007_remarkB\014\n\n_checkTy" +
+      "peB\n\n\010_projectB\016\n\014_projectNameB\n\n\010_conte" +
+      "ntB\010\n\006_scoreB\010\n\006_money\"Y\n!CreateCheckRec" +
+      "ordInsertDtoRequest\022\n\n\002sn\030\001 \001(\t\022(\n\013check" +
+      "Record\030\002 \001(\0132\023.device.CheckRecord\"\366\004\n\013Ch" +
+      "eckRecord\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\nclinicCode" +
+      "\030\002 \001(\t\022\021\n\tpatientId\030\003 \001(\t\022\024\n\007checkId\030\004 \001" +
+      "(\tH\001\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\002\210\001\001\022\025\n\010usernam" +
+      "e\030\006 \001(\tH\003\210\001\001\022\022\n\005phone\030\007 \001(\tH\004\210\001\001\022\023\n\006gend" +
+      "er\030\010 \001(\003H\005\210\001\001\022\020\n\003age\030\t \001(\003H\006\210\001\001\022\034\n\017inspe" +
+      "ctTypeCode\030\n \001(\tH\007\210\001\001\022\034\n\017inspectTypeName" +
+      "\030\013 \001(\tH\010\210\001\001\022\030\n\013checkStatus\030\014 \001(\003H\t\210\001\001\022\037\n" +
+      "\022inspectProjectCode\030\r \001(\tH\n\210\001\001\022\037\n\022inspec" +
+      "tProjectName\030\016 \001(\tH\013\210\001\001\022\026\n\tcheckType\030\017 \001" +
+      "(\003H\014\210\001\001\022\024\n\007project\030\020 \001(\003H\r\210\001\001\022\025\n\010birthda" +
+      "y\030\021 \001(\tH\016\210\001\001B\005\n\003_idB\n\n\010_checkIdB\n\n\010_visi" +
+      "tNoB\013\n\t_usernameB\010\n\006_phoneB\t\n\007_genderB\006\n" +
+      "\004_ageB\022\n\020_inspectTypeCodeB\022\n\020_inspectTyp" +
+      "eNameB\016\n\014_checkStatusB\025\n\023_inspectProject" +
+      "CodeB\025\n\023_inspectProjectNameB\014\n\n_checkTyp" +
+      "eB\n\n\010_projectB\013\n\t_birthday\"#\n\023CreateChec" +
+      "kResponse\022\014\n\004flag\030\001 \001(\010\"\035\n\017DeviceSnReque" +
+      "st\022\n\n\002sn\030\001 \001(\t\"B\n\024CheckAliasVoResponse\022*" +
+      "\n\014checkAliasVo\030\001 \003(\0132\024.device.CheckAlias" +
+      "Vo\"\262\001\n\014CheckAliasVo\022\n\n\002id\030\001 \001(\005\022\022\n\nclini" +
+      "cCode\030\002 \001(\t\022\032\n\022inspectProjectCode\030\003 \001(\t\022" +
+      "\032\n\022inspectProjectName\030\004 \001(\t\022\021\n\taliasCode" +
+      "\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\022\017\n\007project\030\007 \001" +
+      "(\003\022\023\n\013projectName\030\010 \001(\t\"f\n\024CheckIdStatus" +
+      "Request\022\017\n\007checkId\030\001 \001(\t\022\023\n\013checkStatus\030" +
+      "\002 \001(\003\022\030\n\013checkSource\030\003 \001(\005H\000\210\001\001B\016\n\014_chec" +
+      "kSource\"\354\001\n\020CheckLastRequest\022\026\n\tpatientI" +
+      "d\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicCode\030\002 \001(\tH\001\210\001\001\022\024\n" +
+      "\007visitNo\030\003 \001(\tH\002\210\001\001\022\034\n\017inspectTypeCode\030\004" +
+      " \001(\tH\003\210\001\001\022\037\n\022inspectProjectCode\030\005 \001(\tH\004\210" +
+      "\001\001B\014\n\n_patientIdB\r\n\013_clinicCodeB\n\n\010_visi" +
+      "tNoB\022\n\020_inspectTypeCodeB\025\n\023_inspectProje" +
+      "ctCode\"\356\001\n\022CheckParamsRequest\022\026\n\tpatient" +
+      "Id\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicCode\030\002 \001(\tH\001\210\001\001\022\024" +
+      "\n\007visitNo\030\003 \001(\tH\002\210\001\001\022\034\n\017inspectTypeCode\030" +
+      "\004 \001(\tH\003\210\001\001\022\037\n\022inspectProjectCode\030\005 \001(\tH\004" +
+      "\210\001\001B\014\n\n_patientIdB\r\n\013_clinicCodeB\n\n\010_vis" +
+      "itNoB\022\n\020_inspectTypeCodeB\025\n\023_inspectProj" +
+      "ectCode\"\233\002\n\033BatchUpdateCheckInfoRequest\022" +
+      "\025\n\010username\030\001 \001(\tH\000\210\001\001\022\022\n\005phone\030\002 \001(\tH\001\210" +
+      "\001\001\022\023\n\006gender\030\003 \001(\003H\002\210\001\001\022\025\n\010birthday\030\004 \001(" +
+      "\tH\003\210\001\001\022\035\n\020outpatientNumber\030\005 \001(\tH\004\210\001\001\022\034\n" +
+      "\017inpatientNumber\030\006 \001(\tH\005\210\001\001\022\020\n\010checkIds\030" +
+      "\007 \003(\tB\013\n\t_usernameB\010\n\006_phoneB\t\n\007_genderB" +
+      "\013\n\t_birthdayB\023\n\021_outpatientNumberB\022\n\020_in" +
+      "patientNumber\"9\n\034BatchUpdateCheckInfoRes" +
+      "ponse\022\014\n\004flag\030\001 \001(\010\022\013\n\003msg\030\002 \001(\t\"\331\002\n\032Con" +
+      "stitutionPatientRequest\022\027\n\nclinicCode\030\001 " +
+      "\001(\tH\000\210\001\001\022\025\n\010username\030\002 \001(\tH\001\210\001\001\022\022\n\005phone" +
+      "\030\003 \001(\tH\002\210\001\001\022\033\n\016firstStartTime\030\004 \001(\tH\003\210\001\001" +
+      "\022\031\n\014firstEndTime\030\005 \001(\tH\004\210\001\001\022\032\n\rlastStart" +
+      "Time\030\006 \001(\tH\005\210\001\001\022\030\n\013lastEndTime\030\007 \001(\tH\006\210\001" +
+      "\001\022\017\n\007current\030\010 \001(\005\022\014\n\004size\030\t \001(\005B\r\n\013_cli" +
+      "nicCodeB\013\n\t_usernameB\010\n\006_phoneB\021\n\017_first" +
+      "StartTimeB\017\n\r_firstEndTimeB\020\n\016_lastStart" +
+      "TimeB\016\n\014_lastEndTime\"=\n\034ConstitutionPati" +
+      "entIdRequest\022\035\n\025constitutionPatientId\030\001 " +
+      "\001(\005\";\n\023CheckListVoResponse\022$\n\005items\030\001 \003(" +
+      "\0132\025.device.CheckRecordVo\"\235\001\n\037Constitutio" +
+      "nCheckListVoResponse\022\020\n\010username\030\001 \001(\t\022\r" +
+      "\n\005phone\030\002 \001(\t\022\016\n\006gender\030\003 \001(\003\022\013\n\003age\030\004 \001" +
+      "(\003\022\020\n\010birthday\030\005 \001(\t\022*\n\005items\030\006 \003(\0132\033.de" +
+      "vice.ConstitutionCheckVo\"\210\001\n\023Constitutio" +
+      "nCheckVo\022\n\n\002id\030\001 \001(\005\022\017\n\007checkId\030\002 \001(\t\022\032\n" +
+      "\022inspectProjectName\030\003 \001(\t\022\022\n\nreportName\030" +
+      "\004 \001(\t\022\021\n\treportUrl\030\005 \001(\t\022\021\n\tcheckTime\030\006 " +
+      "\001(\t\"%\n\025CheckIdStatusResponse\022\014\n\004flag\030\001 \001" +
+      "(\010\"!\n\016CheckIdRequest\022\017\n\007checkId\030\001 \001(\t\"K\n" +
+      "\025CheckIdContentRequest\022\017\n\007checkId\030\001 \001(\t\022" +
+      "\017\n\007content\030\002 \001(\t\022\020\n\010reportId\030\003 \001(\t*\257\001\n\014C" +
+      "heck_Status\022\013\n\007WAITING\020\000\022\010\n\004DONE\020\n\022\026\n\022PE" +
+      "NDING_EVALUATION\020\013\022\r\n\tCANCELLED\020\024\022\025\n\021REP" +
+      "ORT_GENERATING\020\036\022\032\n\026REPORT_GENERATE_FAIL" +
+      "ED\020(\022\030\n\024REPORT_WAITING_EDITE\0202\022\024\n\020REPORT" +
+      "_PUBLISHED\020<2\256\025\n\014CheckService\022u\n\016UploadI" +
+      "nfrared\022\033.device.InfraredDataRequest\032\032.d" +
+      "evice.InfraredVoResponse\"*\202\323\344\223\002$\"\037/infra" +
+      "red-check/infrared/upload:\001*\022\214\001\n\024QueryCl" +
+      "inicCheckList\022\".device.ClinicCheckQueryD" +
+      "toRequest\032#.device.CheckInfoListVoPageRe" +
+      "sponse\"+\202\323\344\223\002%\" /infrared-check/clinicCh" +
+      "eck/list:\001*\022\211\001\n\020QueryListByParam\022\027.devic" +
+      "e.DtoParamRequest\032#.device.CheckInfoList" +
+      "VoPageResponse\"7\202\323\344\223\0021\",/infrared-check/" +
+      "clinicCheck/queryListByParam:\001*\022\214\001\n\024Quer" +
+      "yDeviceCheckList\022\".device.DeviceCheckQue" +
+      "ryDtoRequest\032#.device.CheckInfoListVoPag" +
+      "eResponse\"+\202\323\344\223\002%\" /infrared-check/devic" +
+      "eCheck/list:\001*\022s\n\013RefundCheck\022\026.device.C" +
+      "heckIdRequest\032\033.device.RefundCheckRespon" +
+      "se\"/\202\323\344\223\002)\022\'/infrared-check/clinicCheck/" +
+      "refundCheck\022\200\001\n\027CreateClinicCheckRecord\022" +
+      "\023.device.CheckRecord\032\033.device.CreateChec" +
+      "kResponse\"3\202\323\344\223\002-\"(/infrared-check/clini" +
+      "cCheck/createRecord:\001*\022\220\001\n\027CreateDeviceC" +
+      "heckRecord\022).device.CreateCheckRecordIns" +
+      "ertDtoRequest\032\025.device.CheckRecordVo\"3\202\323" +
+      "\344\223\002-\"(/infrared-check/deviceCheck/create" +
+      "Record:\001*\022\177\n\023GetDeviceCheckAlias\022\027.devic" +
+      "e.DeviceSnRequest\032\034.device.CheckAliasVoR" +
+      "esponse\"1\202\323\344\223\002+\022)/infrared-check/deviceC" +
+      "heck/getCheckAlias\022q\n\rGetRecordById\022\026.de" +
+      "vice.CheckIdRequest\032\025.device.CheckRecord" +
+      "Vo\"1\202\323\344\223\002+\022)/infrared-check/clinicCheck/" +
+      "getRecordById\022\206\001\n\025UpdateStatusByCheckId\022" +
+      "\034.device.CheckIdStatusRequest\032\035.device.C" +
+      "heckIdStatusResponse\"0\202\323\344\223\002*\"%/infrared-" +
+      "check/updateStatusByCheckId:\001*\022q\n\014GetLas" +
+      "tCheck\022\030.device.CheckLastRequest\032\025.devic" +
+      "e.CheckRecordVo\"0\202\323\344\223\002*\022(/infrared-check" +
+      "/clinicCheck/getLastCheck\022\203\001\n\025GetLastChe" +
+      "ckAllStatus\022\030.device.CheckLastRequest\032\025." +
+      "device.CheckRecordVo\"9\202\323\344\223\0023\0221/infrared-" +
+      "check/clinicCheck/getLastCheckAllStatus\022" +
+      "\214\001\n\024GetCheckListByParams\022\032.device.CheckP" +
+      "aramsRequest\032\033.device.CheckListVoRespons" +
+      "e\";\202\323\344\223\0025\"0/infrared-check/clinicCheck/g" +
+      "etCheckListByParams:\001*\022\236\001\n\024BatchUpdateCh" +
+      "eckInfo\022#.device.BatchUpdateCheckInfoReq" +
+      "uest\032$.device.BatchUpdateCheckInfoRespon" +
+      "se\";\202\323\344\223\0025\"0/infrared-check/clinicCheck/" +
+      "batchUpdateCheckInfo:\001*\022\302\001\n\"GetConstitut" +
+      "ionPatientListByParams\022\".device.Constitu" +
+      "tionPatientRequest\032-.device.Constitution" +
+      "PatientListVoPageResponse\"I\202\323\344\223\002C\">/infr" +
+      "ared-check/clinicCheck/getConstitutionPa" +
+      "tientListByParams:\001*\022\330\001\n/GetConstitution" +
+      "CheckListByConstitutionPatientId\022$.devic" +
+      "e.ConstitutionPatientIdRequest\032\'.device." +
+      "ConstitutionCheckListVoResponse\"V\202\323\344\223\002P\"" +
+      "K/infrared-check/clinicCheck/getConstitu" +
+      "tionCheckListByConstitutionPatientId:\001*\022" +
+      "\211\001\n\026UpdateContentByCheckId\022\035.device.Chec" +
+      "kIdContentRequest\032\035.device.CheckIdStatus" +
+      "Response\"1\202\323\344\223\002+\"&/infrared-check/Update" +
+      "ContentByCheckId:\001*\022\221\001\n\026GetCheckListByCh" +
+      "eckIds\022\027.device.CheckIdsRequest\032\037.device" +
+      ".CheckInfoListVoResponse\"=\202\323\344\223\0027\"2/infra" +
+      "red-check/clinicCheck/getCheckListByChec" +
+      "kIds:\001*\022\213\001\n\020SaveInfraredTemp\022\037.device.Sa" +
+      "veInfraredTempRequest\032 .device.SaveInfra" +
+      "redTempResponse\"4\202\323\344\223\002.\")/infrared-check" +
+      "/infrared/saveInfraredTemp:\001*B9\n\006deviceB" +
+      "\005CheckZ(gitlab.yzygs.com/physician/idl/g" +
+      "o/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -57155,7 +57378,7 @@ public final class Check {
     internal_static_device_CheckRecordVo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckRecordVo_descriptor,
-        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "CheckType", "Project", "ProjectName", "Content", "Score", "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "CheckType", "Project", "ProjectName", "Content", "Score", });
+        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "CheckType", "Project", "ProjectName", "Content", "Score", "Money", "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "CheckType", "Project", "ProjectName", "Content", "Score", "Money", });
     internal_static_device_CreateCheckRecordInsertDtoRequest_descriptor =
       getDescriptor().getMessageTypes().get(16);
     internal_static_device_CreateCheckRecordInsertDtoRequest_fieldAccessorTable = new

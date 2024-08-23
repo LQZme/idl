@@ -28865,6 +28865,10 @@
 					"title": "执行医生",
 					"type": "string"
 				},
+				"money": {
+					"title": "缴费金额",
+					"type": "string"
+				},
 				"objective": {
 					"title": "检查目的",
 					"type": "string"
