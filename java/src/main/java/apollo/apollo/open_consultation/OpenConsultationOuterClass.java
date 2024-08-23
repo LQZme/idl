@@ -20,7 +20,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，生成电子病历或智能推荐）、reset（清空记录）
+     * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）
      * </pre>
      *
      * <code>string action = 1;</code>
@@ -29,7 +29,7 @@ public final class OpenConsultationOuterClass {
     java.lang.String getAction();
     /**
      * <pre>
-     * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，生成电子病历或智能推荐）、reset（清空记录）
+     * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）
      * </pre>
      *
      * <code>string action = 1;</code>
@@ -393,7 +393,7 @@ public final class OpenConsultationOuterClass {
     private volatile java.lang.Object action_ = "";
     /**
      * <pre>
-     * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，生成电子病历或智能推荐）、reset（清空记录）
+     * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）
      * </pre>
      *
      * <code>string action = 1;</code>
@@ -414,7 +414,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，生成电子病历或智能推荐）、reset（清空记录）
+     * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）
      * </pre>
      *
      * <code>string action = 1;</code>
@@ -1709,7 +1709,7 @@ public final class OpenConsultationOuterClass {
       private java.lang.Object action_ = "";
       /**
        * <pre>
-       * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，生成电子病历或智能推荐）、reset（清空记录）
+       * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）
        * </pre>
        *
        * <code>string action = 1;</code>
@@ -1729,7 +1729,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，生成电子病历或智能推荐）、reset（清空记录）
+       * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）
        * </pre>
        *
        * <code>string action = 1;</code>
@@ -1750,7 +1750,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，生成电子病历或智能推荐）、reset（清空记录）
+       * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）
        * </pre>
        *
        * <code>string action = 1;</code>
@@ -1767,7 +1767,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，生成电子病历或智能推荐）、reset（清空记录）
+       * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）
        * </pre>
        *
        * <code>string action = 1;</code>
@@ -1781,7 +1781,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交对话数据或请求。例如，生成电子病历或智能推荐）、reset（清空记录）
+       * 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）
        * </pre>
        *
        * <code>string action = 1;</code>
