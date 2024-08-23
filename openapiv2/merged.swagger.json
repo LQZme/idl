@@ -6248,6 +6248,39 @@
 				]
 			}
 		},
+		"/v1/archives_relation/merge": {
+			"post": {
+				"operationId": "MiniProgramService_ArchivesRelation",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalArchivesRelationRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalArchivesRelationResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "主从关联档案",
+				"tags": [
+					"MiniProgramService"
+				]
+			}
+		},
 		"/v1/artery_source": {
 			"get": {
 				"operationId": "MammaryDictService_ArterySource",

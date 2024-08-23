@@ -12318,7 +12318,7 @@ public final class MiniProgram {
       "oneCodeRequest\022\r\n\005phone\030\001 \001(\t\"5\n\026VerifyP" +
       "honeCodeRequest\022\r\n\005phone\030\001 \001(\t\022\014\n\004code\030\002" +
       " \001(\t\",\n\027VerifyPhoneCodeResponse\022\021\n\tis_ve" +
-      "rify\030\001 \001(\0102\232\n\n\022MiniProgramService\022c\n\005Log" +
+      "rify\030\001 \001(\0102\246\013\n\022MiniProgramService\022c\n\005Log" +
       "in\022 .hestia.mini_program.LoginParams\032\".h" +
       "estia.mini_program.LoginResponse\"\024\202\323\344\223\002\016" +
       "\"\t/v1/login:\001*\022Q\n\010LoginOut\022\026.google.prot" +
@@ -12350,9 +12350,13 @@ public final class MiniProgram {
       "de\022\232\001\n\017VerifyPhoneCode\022+.hestia.mini_pro" +
       "gram.VerifyPhoneCodeRequest\032,.hestia.min" +
       "i_program.VerifyPhoneCodeResponse\",\202\323\344\223\002" +
-      "&\022$/v1/patient/relationship/verify_codeB" +
-      "7Z5gitlab.yzygs.com/physician/idl/go/hes" +
-      "tia/mini_programb\006proto3"
+      "&\022$/v1/patient/relationship/verify_code\022" +
+      "\211\001\n\020ArchivesRelation\022%.data.medical.Arch" +
+      "ivesRelationRequest\032&.data.medical.Archi" +
+      "vesRelationResponse\"&\202\323\344\223\002 \"\033/v1/archive" +
+      "s_relation/merge:\001*B7Z5gitlab.yzygs.com/" +
+      "physician/idl/go/hestia/mini_programb\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

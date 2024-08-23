@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/v1/archives_relation/merge": {
+      "post": {
+        "summary": "主从关联档案",
+        "operationId": "MiniProgramService_ArchivesRelation",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalArchivesRelationResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalArchivesRelationRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MiniProgramService"
+        ]
+      }
+    },
     "/v1/check_list": {
       "get": {
         "summary": "获取检查列表",
@@ -1214,6 +1247,28 @@
         "superior": {
           "type": "string",
           "title": "上级机构"
+        }
+      }
+    },
+    "medicalArchivesRelationRequest": {
+      "type": "object",
+      "properties": {
+        "archivesId": {
+          "type": "string",
+          "title": "档案id"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        }
+      }
+    },
+    "medicalArchivesRelationResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32"
         }
       }
     },
