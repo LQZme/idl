@@ -2456,6 +2456,3578 @@ public final class MechanismModelConfigClass {
 
   }
 
+  public interface SaveWebhookConfigRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mechanism_model_config.SaveWebhookConfigRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The mechanismName.
+     */
+    java.lang.String getMechanismName();
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The bytes for mechanismName.
+     */
+    com.google.protobuf.ByteString
+        getMechanismNameBytes();
+
+    /**
+     * <pre>
+     * webhook配置
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+     */
+    java.util.List<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem> 
+        getItemsList();
+    /**
+     * <pre>
+     * webhook配置
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+     */
+    apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem getItems(int index);
+    /**
+     * <pre>
+     * webhook配置
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+     */
+    int getItemsCount();
+    /**
+     * <pre>
+     * webhook配置
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+     */
+    java.util.List<? extends apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItemOrBuilder> 
+        getItemsOrBuilderList();
+    /**
+     * <pre>
+     * webhook配置
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+     */
+    apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItemOrBuilder getItemsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code apollo.mechanism_model_config.SaveWebhookConfigRequest}
+   */
+  public static final class SaveWebhookConfigRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.mechanism_model_config.SaveWebhookConfigRequest)
+      SaveWebhookConfigRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SaveWebhookConfigRequest.newBuilder() to construct.
+    private SaveWebhookConfigRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SaveWebhookConfigRequest() {
+      mechanismCode_ = "";
+      mechanismName_ = "";
+      items_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SaveWebhookConfigRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_SaveWebhookConfigRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_SaveWebhookConfigRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest.class, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest.Builder.class);
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismName_ = "";
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The mechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismName() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The bytes for mechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismNameBytes() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem> items_;
+    /**
+     * <pre>
+     * webhook配置
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem> getItemsList() {
+      return items_;
+    }
+    /**
+     * <pre>
+     * webhook配置
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItemOrBuilder> 
+        getItemsOrBuilderList() {
+      return items_;
+    }
+    /**
+     * <pre>
+     * webhook配置
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+     */
+    @java.lang.Override
+    public int getItemsCount() {
+      return items_.size();
+    }
+    /**
+     * <pre>
+     * webhook配置
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+     */
+    @java.lang.Override
+    public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem getItems(int index) {
+      return items_.get(index);
+    }
+    /**
+     * <pre>
+     * webhook配置
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+     */
+    @java.lang.Override
+    public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItemOrBuilder getItemsOrBuilder(
+        int index) {
+      return items_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismName_);
+      }
+      for (int i = 0; i < items_.size(); i++) {
+        output.writeMessage(3, items_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismName_);
+      }
+      for (int i = 0; i < items_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, items_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest)) {
+        return super.equals(obj);
+      }
+      apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest other = (apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest) obj;
+
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getMechanismName()
+          .equals(other.getMechanismName())) return false;
+      if (!getItemsList()
+          .equals(other.getItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + MECHANISM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismName().hashCode();
+      if (getItemsCount() > 0) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.mechanism_model_config.SaveWebhookConfigRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.mechanism_model_config.SaveWebhookConfigRequest)
+        apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_SaveWebhookConfigRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_SaveWebhookConfigRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest.class, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest.Builder.class);
+      }
+
+      // Construct using apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismCode_ = "";
+        mechanismName_ = "";
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+        } else {
+          items_ = null;
+          itemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000004);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_SaveWebhookConfigRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest getDefaultInstanceForType() {
+        return apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest build() {
+        apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest buildPartial() {
+        apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest result = new apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest result) {
+        if (itemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            items_ = java.util.Collections.unmodifiableList(items_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.items_ = items_;
+        } else {
+          result.items_ = itemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.mechanismName_ = mechanismName_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest) {
+          return mergeFrom((apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest other) {
+        if (other == apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getMechanismName().isEmpty()) {
+          mechanismName_ = other.mechanismName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (itemsBuilder_ == null) {
+          if (!other.items_.isEmpty()) {
+            if (items_.isEmpty()) {
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureItemsIsMutable();
+              items_.addAll(other.items_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.items_.isEmpty()) {
+            if (itemsBuilder_.isEmpty()) {
+              itemsBuilder_.dispose();
+              itemsBuilder_ = null;
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              itemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getItemsFieldBuilder() : null;
+            } else {
+              itemsBuilder_.addAllMessages(other.items_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                mechanismName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem m =
+                    input.readMessage(
+                        apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.parser(),
+                        extensionRegistry);
+                if (itemsBuilder_ == null) {
+                  ensureItemsIsMutable();
+                  items_.add(m);
+                } else {
+                  itemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismName_ = "";
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return The mechanismName.
+       */
+      public java.lang.String getMechanismName() {
+        java.lang.Object ref = mechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return The bytes for mechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismNameBytes() {
+        java.lang.Object ref = mechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @param value The mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismName() {
+        mechanismName_ = getDefaultInstance().getMechanismName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @param value The bytes for mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem> items_ =
+        java.util.Collections.emptyList();
+      private void ensureItemsIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          items_ = new java.util.ArrayList<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem>(items_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.Builder, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItemOrBuilder> itemsBuilder_;
+
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public java.util.List<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem> getItemsList() {
+        if (itemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(items_);
+        } else {
+          return itemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public int getItemsCount() {
+        if (itemsBuilder_ == null) {
+          return items_.size();
+        } else {
+          return itemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem getItems(int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);
+        } else {
+          return itemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public Builder setItems(
+          int index, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.set(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public Builder setItems(
+          int index, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public Builder addItems(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public Builder addItems(
+          int index, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public Builder addItems(
+          apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public Builder addItems(
+          int index, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public Builder addAllItems(
+          java.lang.Iterable<? extends apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem> values) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, items_);
+          onChanged();
+        } else {
+          itemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public Builder clearItems() {
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          itemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public Builder removeItems(int index) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.remove(index);
+          onChanged();
+        } else {
+          itemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.Builder getItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItemOrBuilder getItemsOrBuilder(
+          int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);  } else {
+          return itemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public java.util.List<? extends apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItemOrBuilder> 
+           getItemsOrBuilderList() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(items_);
+        }
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.Builder addItemsBuilder() {
+        return getItemsFieldBuilder().addBuilder(
+            apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.Builder addItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().addBuilder(
+            index, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * webhook配置
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.SaveWebhookConfigItem items = 3;</code>
+       */
+      public java.util.List<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.Builder> 
+           getItemsBuilderList() {
+        return getItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.Builder, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItemOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.Builder, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItemOrBuilder>(
+                  items_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          items_ = null;
+        }
+        return itemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.mechanism_model_config.SaveWebhookConfigRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.mechanism_model_config.SaveWebhookConfigRequest)
+    private static final apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest();
+    }
+
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SaveWebhookConfigRequest>
+        PARSER = new com.google.protobuf.AbstractParser<SaveWebhookConfigRequest>() {
+      @java.lang.Override
+      public SaveWebhookConfigRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SaveWebhookConfigRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SaveWebhookConfigRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface SaveWebhookConfigItemOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mechanism_model_config.SaveWebhookConfigItem)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * webhook类型
+     * </pre>
+     *
+     * <code>string webhook_type = 3;</code>
+     * @return The webhookType.
+     */
+    java.lang.String getWebhookType();
+    /**
+     * <pre>
+     * webhook类型
+     * </pre>
+     *
+     * <code>string webhook_type = 3;</code>
+     * @return The bytes for webhookType.
+     */
+    com.google.protobuf.ByteString
+        getWebhookTypeBytes();
+
+    /**
+     * <pre>
+     * 请求方法
+     * </pre>
+     *
+     * <code>string request_method = 4;</code>
+     * @return The requestMethod.
+     */
+    java.lang.String getRequestMethod();
+    /**
+     * <pre>
+     * 请求方法
+     * </pre>
+     *
+     * <code>string request_method = 4;</code>
+     * @return The bytes for requestMethod.
+     */
+    com.google.protobuf.ByteString
+        getRequestMethodBytes();
+
+    /**
+     * <pre>
+     * 请求地址
+     * </pre>
+     *
+     * <code>string url = 5;</code>
+     * @return The url.
+     */
+    java.lang.String getUrl();
+    /**
+     * <pre>
+     * 请求地址
+     * </pre>
+     *
+     * <code>string url = 5;</code>
+     * @return The bytes for url.
+     */
+    com.google.protobuf.ByteString
+        getUrlBytes();
+
+    /**
+     * <pre>
+     * 请求头
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+     */
+    java.util.List<apollo.mechanism_model_config.MechanismModelConfigClass.Header> 
+        getHeaderList();
+    /**
+     * <pre>
+     * 请求头
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+     */
+    apollo.mechanism_model_config.MechanismModelConfigClass.Header getHeader(int index);
+    /**
+     * <pre>
+     * 请求头
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+     */
+    int getHeaderCount();
+    /**
+     * <pre>
+     * 请求头
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+     */
+    java.util.List<? extends apollo.mechanism_model_config.MechanismModelConfigClass.HeaderOrBuilder> 
+        getHeaderOrBuilderList();
+    /**
+     * <pre>
+     * 请求头
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+     */
+    apollo.mechanism_model_config.MechanismModelConfigClass.HeaderOrBuilder getHeaderOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     * 超时时间
+     * </pre>
+     *
+     * <code>int32 timeout = 7;</code>
+     * @return The timeout.
+     */
+    int getTimeout();
+  }
+  /**
+   * Protobuf type {@code apollo.mechanism_model_config.SaveWebhookConfigItem}
+   */
+  public static final class SaveWebhookConfigItem extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.mechanism_model_config.SaveWebhookConfigItem)
+      SaveWebhookConfigItemOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SaveWebhookConfigItem.newBuilder() to construct.
+    private SaveWebhookConfigItem(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SaveWebhookConfigItem() {
+      webhookType_ = "";
+      requestMethod_ = "";
+      url_ = "";
+      header_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SaveWebhookConfigItem();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_SaveWebhookConfigItem_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_SaveWebhookConfigItem_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.class, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.Builder.class);
+    }
+
+    public static final int WEBHOOK_TYPE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object webhookType_ = "";
+    /**
+     * <pre>
+     * webhook类型
+     * </pre>
+     *
+     * <code>string webhook_type = 3;</code>
+     * @return The webhookType.
+     */
+    @java.lang.Override
+    public java.lang.String getWebhookType() {
+      java.lang.Object ref = webhookType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        webhookType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * webhook类型
+     * </pre>
+     *
+     * <code>string webhook_type = 3;</code>
+     * @return The bytes for webhookType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getWebhookTypeBytes() {
+      java.lang.Object ref = webhookType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        webhookType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REQUEST_METHOD_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object requestMethod_ = "";
+    /**
+     * <pre>
+     * 请求方法
+     * </pre>
+     *
+     * <code>string request_method = 4;</code>
+     * @return The requestMethod.
+     */
+    @java.lang.Override
+    public java.lang.String getRequestMethod() {
+      java.lang.Object ref = requestMethod_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        requestMethod_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 请求方法
+     * </pre>
+     *
+     * <code>string request_method = 4;</code>
+     * @return The bytes for requestMethod.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRequestMethodBytes() {
+      java.lang.Object ref = requestMethod_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        requestMethod_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int URL_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object url_ = "";
+    /**
+     * <pre>
+     * 请求地址
+     * </pre>
+     *
+     * <code>string url = 5;</code>
+     * @return The url.
+     */
+    @java.lang.Override
+    public java.lang.String getUrl() {
+      java.lang.Object ref = url_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        url_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 请求地址
+     * </pre>
+     *
+     * <code>string url = 5;</code>
+     * @return The bytes for url.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUrlBytes() {
+      java.lang.Object ref = url_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        url_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int HEADER_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.mechanism_model_config.MechanismModelConfigClass.Header> header_;
+    /**
+     * <pre>
+     * 请求头
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.mechanism_model_config.MechanismModelConfigClass.Header> getHeaderList() {
+      return header_;
+    }
+    /**
+     * <pre>
+     * 请求头
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.mechanism_model_config.MechanismModelConfigClass.HeaderOrBuilder> 
+        getHeaderOrBuilderList() {
+      return header_;
+    }
+    /**
+     * <pre>
+     * 请求头
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+     */
+    @java.lang.Override
+    public int getHeaderCount() {
+      return header_.size();
+    }
+    /**
+     * <pre>
+     * 请求头
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+     */
+    @java.lang.Override
+    public apollo.mechanism_model_config.MechanismModelConfigClass.Header getHeader(int index) {
+      return header_.get(index);
+    }
+    /**
+     * <pre>
+     * 请求头
+     * </pre>
+     *
+     * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+     */
+    @java.lang.Override
+    public apollo.mechanism_model_config.MechanismModelConfigClass.HeaderOrBuilder getHeaderOrBuilder(
+        int index) {
+      return header_.get(index);
+    }
+
+    public static final int TIMEOUT_FIELD_NUMBER = 7;
+    private int timeout_ = 0;
+    /**
+     * <pre>
+     * 超时时间
+     * </pre>
+     *
+     * <code>int32 timeout = 7;</code>
+     * @return The timeout.
+     */
+    @java.lang.Override
+    public int getTimeout() {
+      return timeout_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(webhookType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, webhookType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(requestMethod_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, requestMethod_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(url_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, url_);
+      }
+      for (int i = 0; i < header_.size(); i++) {
+        output.writeMessage(6, header_.get(i));
+      }
+      if (timeout_ != 0) {
+        output.writeInt32(7, timeout_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(webhookType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, webhookType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(requestMethod_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, requestMethod_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(url_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, url_);
+      }
+      for (int i = 0; i < header_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(6, header_.get(i));
+      }
+      if (timeout_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(7, timeout_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem)) {
+        return super.equals(obj);
+      }
+      apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem other = (apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem) obj;
+
+      if (!getWebhookType()
+          .equals(other.getWebhookType())) return false;
+      if (!getRequestMethod()
+          .equals(other.getRequestMethod())) return false;
+      if (!getUrl()
+          .equals(other.getUrl())) return false;
+      if (!getHeaderList()
+          .equals(other.getHeaderList())) return false;
+      if (getTimeout()
+          != other.getTimeout()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + WEBHOOK_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getWebhookType().hashCode();
+      hash = (37 * hash) + REQUEST_METHOD_FIELD_NUMBER;
+      hash = (53 * hash) + getRequestMethod().hashCode();
+      hash = (37 * hash) + URL_FIELD_NUMBER;
+      hash = (53 * hash) + getUrl().hashCode();
+      if (getHeaderCount() > 0) {
+        hash = (37 * hash) + HEADER_FIELD_NUMBER;
+        hash = (53 * hash) + getHeaderList().hashCode();
+      }
+      hash = (37 * hash) + TIMEOUT_FIELD_NUMBER;
+      hash = (53 * hash) + getTimeout();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.mechanism_model_config.SaveWebhookConfigItem}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.mechanism_model_config.SaveWebhookConfigItem)
+        apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItemOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_SaveWebhookConfigItem_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_SaveWebhookConfigItem_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.class, apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.Builder.class);
+      }
+
+      // Construct using apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        webhookType_ = "";
+        requestMethod_ = "";
+        url_ = "";
+        if (headerBuilder_ == null) {
+          header_ = java.util.Collections.emptyList();
+        } else {
+          header_ = null;
+          headerBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
+        timeout_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_SaveWebhookConfigItem_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem getDefaultInstanceForType() {
+        return apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem build() {
+        apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem buildPartial() {
+        apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem result = new apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem result) {
+        if (headerBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            header_ = java.util.Collections.unmodifiableList(header_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.header_ = header_;
+        } else {
+          result.header_ = headerBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.webhookType_ = webhookType_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.requestMethod_ = requestMethod_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.url_ = url_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.timeout_ = timeout_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem) {
+          return mergeFrom((apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem other) {
+        if (other == apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem.getDefaultInstance()) return this;
+        if (!other.getWebhookType().isEmpty()) {
+          webhookType_ = other.webhookType_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getRequestMethod().isEmpty()) {
+          requestMethod_ = other.requestMethod_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getUrl().isEmpty()) {
+          url_ = other.url_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (headerBuilder_ == null) {
+          if (!other.header_.isEmpty()) {
+            if (header_.isEmpty()) {
+              header_ = other.header_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureHeaderIsMutable();
+              header_.addAll(other.header_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.header_.isEmpty()) {
+            if (headerBuilder_.isEmpty()) {
+              headerBuilder_.dispose();
+              headerBuilder_ = null;
+              header_ = other.header_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              headerBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getHeaderFieldBuilder() : null;
+            } else {
+              headerBuilder_.addAllMessages(other.header_);
+            }
+          }
+        }
+        if (other.getTimeout() != 0) {
+          setTimeout(other.getTimeout());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 26: {
+                webhookType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 26
+              case 34: {
+                requestMethod_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 34
+              case 42: {
+                url_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 42
+              case 50: {
+                apollo.mechanism_model_config.MechanismModelConfigClass.Header m =
+                    input.readMessage(
+                        apollo.mechanism_model_config.MechanismModelConfigClass.Header.parser(),
+                        extensionRegistry);
+                if (headerBuilder_ == null) {
+                  ensureHeaderIsMutable();
+                  header_.add(m);
+                } else {
+                  headerBuilder_.addMessage(m);
+                }
+                break;
+              } // case 50
+              case 56: {
+                timeout_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 56
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object webhookType_ = "";
+      /**
+       * <pre>
+       * webhook类型
+       * </pre>
+       *
+       * <code>string webhook_type = 3;</code>
+       * @return The webhookType.
+       */
+      public java.lang.String getWebhookType() {
+        java.lang.Object ref = webhookType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          webhookType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * webhook类型
+       * </pre>
+       *
+       * <code>string webhook_type = 3;</code>
+       * @return The bytes for webhookType.
+       */
+      public com.google.protobuf.ByteString
+          getWebhookTypeBytes() {
+        java.lang.Object ref = webhookType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          webhookType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * webhook类型
+       * </pre>
+       *
+       * <code>string webhook_type = 3;</code>
+       * @param value The webhookType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWebhookType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        webhookType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * webhook类型
+       * </pre>
+       *
+       * <code>string webhook_type = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWebhookType() {
+        webhookType_ = getDefaultInstance().getWebhookType();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * webhook类型
+       * </pre>
+       *
+       * <code>string webhook_type = 3;</code>
+       * @param value The bytes for webhookType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWebhookTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        webhookType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object requestMethod_ = "";
+      /**
+       * <pre>
+       * 请求方法
+       * </pre>
+       *
+       * <code>string request_method = 4;</code>
+       * @return The requestMethod.
+       */
+      public java.lang.String getRequestMethod() {
+        java.lang.Object ref = requestMethod_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          requestMethod_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求方法
+       * </pre>
+       *
+       * <code>string request_method = 4;</code>
+       * @return The bytes for requestMethod.
+       */
+      public com.google.protobuf.ByteString
+          getRequestMethodBytes() {
+        java.lang.Object ref = requestMethod_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          requestMethod_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求方法
+       * </pre>
+       *
+       * <code>string request_method = 4;</code>
+       * @param value The requestMethod to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRequestMethod(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        requestMethod_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求方法
+       * </pre>
+       *
+       * <code>string request_method = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRequestMethod() {
+        requestMethod_ = getDefaultInstance().getRequestMethod();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求方法
+       * </pre>
+       *
+       * <code>string request_method = 4;</code>
+       * @param value The bytes for requestMethod to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRequestMethodBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        requestMethod_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object url_ = "";
+      /**
+       * <pre>
+       * 请求地址
+       * </pre>
+       *
+       * <code>string url = 5;</code>
+       * @return The url.
+       */
+      public java.lang.String getUrl() {
+        java.lang.Object ref = url_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          url_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求地址
+       * </pre>
+       *
+       * <code>string url = 5;</code>
+       * @return The bytes for url.
+       */
+      public com.google.protobuf.ByteString
+          getUrlBytes() {
+        java.lang.Object ref = url_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          url_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求地址
+       * </pre>
+       *
+       * <code>string url = 5;</code>
+       * @param value The url to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUrl(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        url_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求地址
+       * </pre>
+       *
+       * <code>string url = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUrl() {
+        url_ = getDefaultInstance().getUrl();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求地址
+       * </pre>
+       *
+       * <code>string url = 5;</code>
+       * @param value The bytes for url to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUrlBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        url_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<apollo.mechanism_model_config.MechanismModelConfigClass.Header> header_ =
+        java.util.Collections.emptyList();
+      private void ensureHeaderIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          header_ = new java.util.ArrayList<apollo.mechanism_model_config.MechanismModelConfigClass.Header>(header_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.mechanism_model_config.MechanismModelConfigClass.Header, apollo.mechanism_model_config.MechanismModelConfigClass.Header.Builder, apollo.mechanism_model_config.MechanismModelConfigClass.HeaderOrBuilder> headerBuilder_;
+
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public java.util.List<apollo.mechanism_model_config.MechanismModelConfigClass.Header> getHeaderList() {
+        if (headerBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(header_);
+        } else {
+          return headerBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public int getHeaderCount() {
+        if (headerBuilder_ == null) {
+          return header_.size();
+        } else {
+          return headerBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public apollo.mechanism_model_config.MechanismModelConfigClass.Header getHeader(int index) {
+        if (headerBuilder_ == null) {
+          return header_.get(index);
+        } else {
+          return headerBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public Builder setHeader(
+          int index, apollo.mechanism_model_config.MechanismModelConfigClass.Header value) {
+        if (headerBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureHeaderIsMutable();
+          header_.set(index, value);
+          onChanged();
+        } else {
+          headerBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public Builder setHeader(
+          int index, apollo.mechanism_model_config.MechanismModelConfigClass.Header.Builder builderForValue) {
+        if (headerBuilder_ == null) {
+          ensureHeaderIsMutable();
+          header_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          headerBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public Builder addHeader(apollo.mechanism_model_config.MechanismModelConfigClass.Header value) {
+        if (headerBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureHeaderIsMutable();
+          header_.add(value);
+          onChanged();
+        } else {
+          headerBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public Builder addHeader(
+          int index, apollo.mechanism_model_config.MechanismModelConfigClass.Header value) {
+        if (headerBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureHeaderIsMutable();
+          header_.add(index, value);
+          onChanged();
+        } else {
+          headerBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public Builder addHeader(
+          apollo.mechanism_model_config.MechanismModelConfigClass.Header.Builder builderForValue) {
+        if (headerBuilder_ == null) {
+          ensureHeaderIsMutable();
+          header_.add(builderForValue.build());
+          onChanged();
+        } else {
+          headerBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public Builder addHeader(
+          int index, apollo.mechanism_model_config.MechanismModelConfigClass.Header.Builder builderForValue) {
+        if (headerBuilder_ == null) {
+          ensureHeaderIsMutable();
+          header_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          headerBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public Builder addAllHeader(
+          java.lang.Iterable<? extends apollo.mechanism_model_config.MechanismModelConfigClass.Header> values) {
+        if (headerBuilder_ == null) {
+          ensureHeaderIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, header_);
+          onChanged();
+        } else {
+          headerBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public Builder clearHeader() {
+        if (headerBuilder_ == null) {
+          header_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          headerBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public Builder removeHeader(int index) {
+        if (headerBuilder_ == null) {
+          ensureHeaderIsMutable();
+          header_.remove(index);
+          onChanged();
+        } else {
+          headerBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public apollo.mechanism_model_config.MechanismModelConfigClass.Header.Builder getHeaderBuilder(
+          int index) {
+        return getHeaderFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public apollo.mechanism_model_config.MechanismModelConfigClass.HeaderOrBuilder getHeaderOrBuilder(
+          int index) {
+        if (headerBuilder_ == null) {
+          return header_.get(index);  } else {
+          return headerBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public java.util.List<? extends apollo.mechanism_model_config.MechanismModelConfigClass.HeaderOrBuilder> 
+           getHeaderOrBuilderList() {
+        if (headerBuilder_ != null) {
+          return headerBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(header_);
+        }
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public apollo.mechanism_model_config.MechanismModelConfigClass.Header.Builder addHeaderBuilder() {
+        return getHeaderFieldBuilder().addBuilder(
+            apollo.mechanism_model_config.MechanismModelConfigClass.Header.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public apollo.mechanism_model_config.MechanismModelConfigClass.Header.Builder addHeaderBuilder(
+          int index) {
+        return getHeaderFieldBuilder().addBuilder(
+            index, apollo.mechanism_model_config.MechanismModelConfigClass.Header.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 请求头
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_model_config.Header header = 6;</code>
+       */
+      public java.util.List<apollo.mechanism_model_config.MechanismModelConfigClass.Header.Builder> 
+           getHeaderBuilderList() {
+        return getHeaderFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.mechanism_model_config.MechanismModelConfigClass.Header, apollo.mechanism_model_config.MechanismModelConfigClass.Header.Builder, apollo.mechanism_model_config.MechanismModelConfigClass.HeaderOrBuilder> 
+          getHeaderFieldBuilder() {
+        if (headerBuilder_ == null) {
+          headerBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.mechanism_model_config.MechanismModelConfigClass.Header, apollo.mechanism_model_config.MechanismModelConfigClass.Header.Builder, apollo.mechanism_model_config.MechanismModelConfigClass.HeaderOrBuilder>(
+                  header_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          header_ = null;
+        }
+        return headerBuilder_;
+      }
+
+      private int timeout_ ;
+      /**
+       * <pre>
+       * 超时时间
+       * </pre>
+       *
+       * <code>int32 timeout = 7;</code>
+       * @return The timeout.
+       */
+      @java.lang.Override
+      public int getTimeout() {
+        return timeout_;
+      }
+      /**
+       * <pre>
+       * 超时时间
+       * </pre>
+       *
+       * <code>int32 timeout = 7;</code>
+       * @param value The timeout to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTimeout(int value) {
+
+        timeout_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 超时时间
+       * </pre>
+       *
+       * <code>int32 timeout = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTimeout() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        timeout_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.mechanism_model_config.SaveWebhookConfigItem)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.mechanism_model_config.SaveWebhookConfigItem)
+    private static final apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem();
+    }
+
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SaveWebhookConfigItem>
+        PARSER = new com.google.protobuf.AbstractParser<SaveWebhookConfigItem>() {
+      @java.lang.Override
+      public SaveWebhookConfigItem parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SaveWebhookConfigItem> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SaveWebhookConfigItem> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigItem getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface HeaderOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mechanism_model_config.Header)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 请求头key
+     * </pre>
+     *
+     * <code>string key = 1;</code>
+     * @return The key.
+     */
+    java.lang.String getKey();
+    /**
+     * <pre>
+     * 请求头key
+     * </pre>
+     *
+     * <code>string key = 1;</code>
+     * @return The bytes for key.
+     */
+    com.google.protobuf.ByteString
+        getKeyBytes();
+
+    /**
+     * <pre>
+     * 请求头value
+     * </pre>
+     *
+     * <code>string value = 2;</code>
+     * @return The value.
+     */
+    java.lang.String getValue();
+    /**
+     * <pre>
+     * 请求头value
+     * </pre>
+     *
+     * <code>string value = 2;</code>
+     * @return The bytes for value.
+     */
+    com.google.protobuf.ByteString
+        getValueBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.mechanism_model_config.Header}
+   */
+  public static final class Header extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.mechanism_model_config.Header)
+      HeaderOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use Header.newBuilder() to construct.
+    private Header(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private Header() {
+      key_ = "";
+      value_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new Header();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_Header_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_Header_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.mechanism_model_config.MechanismModelConfigClass.Header.class, apollo.mechanism_model_config.MechanismModelConfigClass.Header.Builder.class);
+    }
+
+    public static final int KEY_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object key_ = "";
+    /**
+     * <pre>
+     * 请求头key
+     * </pre>
+     *
+     * <code>string key = 1;</code>
+     * @return The key.
+     */
+    @java.lang.Override
+    public java.lang.String getKey() {
+      java.lang.Object ref = key_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        key_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 请求头key
+     * </pre>
+     *
+     * <code>string key = 1;</code>
+     * @return The bytes for key.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getKeyBytes() {
+      java.lang.Object ref = key_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        key_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int VALUE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object value_ = "";
+    /**
+     * <pre>
+     * 请求头value
+     * </pre>
+     *
+     * <code>string value = 2;</code>
+     * @return The value.
+     */
+    @java.lang.Override
+    public java.lang.String getValue() {
+      java.lang.Object ref = value_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        value_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 请求头value
+     * </pre>
+     *
+     * <code>string value = 2;</code>
+     * @return The bytes for value.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getValueBytes() {
+      java.lang.Object ref = value_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        value_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(key_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, key_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, value_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(key_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, key_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, value_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.mechanism_model_config.MechanismModelConfigClass.Header)) {
+        return super.equals(obj);
+      }
+      apollo.mechanism_model_config.MechanismModelConfigClass.Header other = (apollo.mechanism_model_config.MechanismModelConfigClass.Header) obj;
+
+      if (!getKey()
+          .equals(other.getKey())) return false;
+      if (!getValue()
+          .equals(other.getValue())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + KEY_FIELD_NUMBER;
+      hash = (53 * hash) + getKey().hashCode();
+      hash = (37 * hash) + VALUE_FIELD_NUMBER;
+      hash = (53 * hash) + getValue().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.Header parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.Header parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.Header parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.Header parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.Header parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.Header parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.Header parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.Header parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.Header parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.Header parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.Header parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.Header parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.mechanism_model_config.MechanismModelConfigClass.Header prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.mechanism_model_config.Header}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.mechanism_model_config.Header)
+        apollo.mechanism_model_config.MechanismModelConfigClass.HeaderOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_Header_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_Header_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.mechanism_model_config.MechanismModelConfigClass.Header.class, apollo.mechanism_model_config.MechanismModelConfigClass.Header.Builder.class);
+      }
+
+      // Construct using apollo.mechanism_model_config.MechanismModelConfigClass.Header.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        key_ = "";
+        value_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.mechanism_model_config.MechanismModelConfigClass.internal_static_apollo_mechanism_model_config_Header_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_model_config.MechanismModelConfigClass.Header getDefaultInstanceForType() {
+        return apollo.mechanism_model_config.MechanismModelConfigClass.Header.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_model_config.MechanismModelConfigClass.Header build() {
+        apollo.mechanism_model_config.MechanismModelConfigClass.Header result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_model_config.MechanismModelConfigClass.Header buildPartial() {
+        apollo.mechanism_model_config.MechanismModelConfigClass.Header result = new apollo.mechanism_model_config.MechanismModelConfigClass.Header(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.mechanism_model_config.MechanismModelConfigClass.Header result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.key_ = key_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.value_ = value_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.mechanism_model_config.MechanismModelConfigClass.Header) {
+          return mergeFrom((apollo.mechanism_model_config.MechanismModelConfigClass.Header)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.mechanism_model_config.MechanismModelConfigClass.Header other) {
+        if (other == apollo.mechanism_model_config.MechanismModelConfigClass.Header.getDefaultInstance()) return this;
+        if (!other.getKey().isEmpty()) {
+          key_ = other.key_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getValue().isEmpty()) {
+          value_ = other.value_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                key_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                value_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object key_ = "";
+      /**
+       * <pre>
+       * 请求头key
+       * </pre>
+       *
+       * <code>string key = 1;</code>
+       * @return The key.
+       */
+      public java.lang.String getKey() {
+        java.lang.Object ref = key_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          key_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求头key
+       * </pre>
+       *
+       * <code>string key = 1;</code>
+       * @return The bytes for key.
+       */
+      public com.google.protobuf.ByteString
+          getKeyBytes() {
+        java.lang.Object ref = key_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          key_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求头key
+       * </pre>
+       *
+       * <code>string key = 1;</code>
+       * @param value The key to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKey(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        key_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求头key
+       * </pre>
+       *
+       * <code>string key = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearKey() {
+        key_ = getDefaultInstance().getKey();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求头key
+       * </pre>
+       *
+       * <code>string key = 1;</code>
+       * @param value The bytes for key to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKeyBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        key_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object value_ = "";
+      /**
+       * <pre>
+       * 请求头value
+       * </pre>
+       *
+       * <code>string value = 2;</code>
+       * @return The value.
+       */
+      public java.lang.String getValue() {
+        java.lang.Object ref = value_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          value_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求头value
+       * </pre>
+       *
+       * <code>string value = 2;</code>
+       * @return The bytes for value.
+       */
+      public com.google.protobuf.ByteString
+          getValueBytes() {
+        java.lang.Object ref = value_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          value_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求头value
+       * </pre>
+       *
+       * <code>string value = 2;</code>
+       * @param value The value to set.
+       * @return This builder for chaining.
+       */
+      public Builder setValue(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        value_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求头value
+       * </pre>
+       *
+       * <code>string value = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearValue() {
+        value_ = getDefaultInstance().getValue();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求头value
+       * </pre>
+       *
+       * <code>string value = 2;</code>
+       * @param value The bytes for value to set.
+       * @return This builder for chaining.
+       */
+      public Builder setValueBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        value_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.mechanism_model_config.Header)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.mechanism_model_config.Header)
+    private static final apollo.mechanism_model_config.MechanismModelConfigClass.Header DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.mechanism_model_config.MechanismModelConfigClass.Header();
+    }
+
+    public static apollo.mechanism_model_config.MechanismModelConfigClass.Header getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<Header>
+        PARSER = new com.google.protobuf.AbstractParser<Header>() {
+      @java.lang.Override
+      public Header parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<Header> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<Header> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.mechanism_model_config.MechanismModelConfigClass.Header getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface GetConfigRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.mechanism_model_config.GetConfigRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -3283,6 +6855,16 @@ public final class MechanismModelConfigClass {
      */
     com.google.protobuf.ByteString
         getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     *使用默认定位生成报告
+     * </pre>
+     *
+     * <code>int64 default_position = 3;</code>
+     * @return The defaultPosition.
+     */
+    long getDefaultPosition();
   }
   /**
    * <pre>
@@ -3413,6 +6995,21 @@ public final class MechanismModelConfigClass {
       }
     }
 
+    public static final int DEFAULT_POSITION_FIELD_NUMBER = 3;
+    private long defaultPosition_ = 0L;
+    /**
+     * <pre>
+     *使用默认定位生成报告
+     * </pre>
+     *
+     * <code>int64 default_position = 3;</code>
+     * @return The defaultPosition.
+     */
+    @java.lang.Override
+    public long getDefaultPosition() {
+      return defaultPosition_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3433,6 +7030,9 @@ public final class MechanismModelConfigClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismCode_);
       }
+      if (defaultPosition_ != 0L) {
+        output.writeInt64(3, defaultPosition_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3448,6 +7048,10 @@ public final class MechanismModelConfigClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismCode_);
+      }
+      if (defaultPosition_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, defaultPosition_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3468,6 +7072,8 @@ public final class MechanismModelConfigClass {
           .equals(other.getItemsList())) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
+      if (getDefaultPosition()
+          != other.getDefaultPosition()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3485,6 +7091,9 @@ public final class MechanismModelConfigClass {
       }
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + DEFAULT_POSITION_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getDefaultPosition());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3628,6 +7237,7 @@ public final class MechanismModelConfigClass {
         }
         bitField0_ = (bitField0_ & ~0x00000001);
         mechanismCode_ = "";
+        defaultPosition_ = 0L;
         return this;
       }
 
@@ -3676,6 +7286,9 @@ public final class MechanismModelConfigClass {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.defaultPosition_ = defaultPosition_;
         }
       }
 
@@ -3754,6 +7367,9 @@ public final class MechanismModelConfigClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (other.getDefaultPosition() != 0L) {
+          setDefaultPosition(other.getDefaultPosition());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3798,6 +7414,11 @@ public final class MechanismModelConfigClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 24: {
+                defaultPosition_ = input.readInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4143,6 +7764,50 @@ public final class MechanismModelConfigClass {
         checkByteStringIsUtf8(value);
         mechanismCode_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private long defaultPosition_ ;
+      /**
+       * <pre>
+       *使用默认定位生成报告
+       * </pre>
+       *
+       * <code>int64 default_position = 3;</code>
+       * @return The defaultPosition.
+       */
+      @java.lang.Override
+      public long getDefaultPosition() {
+        return defaultPosition_;
+      }
+      /**
+       * <pre>
+       *使用默认定位生成报告
+       * </pre>
+       *
+       * <code>int64 default_position = 3;</code>
+       * @param value The defaultPosition to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDefaultPosition(long value) {
+
+        defaultPosition_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *使用默认定位生成报告
+       * </pre>
+       *
+       * <code>int64 default_position = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDefaultPosition() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        defaultPosition_ = 0L;
         onChanged();
         return this;
       }
@@ -5292,6 +8957,16 @@ public final class MechanismModelConfigClass {
      */
     com.google.protobuf.ByteString
         getOperationTimeBytes();
+
+    /**
+     * <pre>
+     *是否自动发布
+     * </pre>
+     *
+     * <code>int64 auto_publish = 14;</code>
+     * @return The autoPublish.
+     */
+    long getAutoPublish();
   }
   /**
    * Protobuf type {@code apollo.mechanism_model_config.ConfigItems}
@@ -5789,6 +9464,21 @@ public final class MechanismModelConfigClass {
       }
     }
 
+    public static final int AUTO_PUBLISH_FIELD_NUMBER = 14;
+    private long autoPublish_ = 0L;
+    /**
+     * <pre>
+     *是否自动发布
+     * </pre>
+     *
+     * <code>int64 auto_publish = 14;</code>
+     * @return The autoPublish.
+     */
+    @java.lang.Override
+    public long getAutoPublish() {
+      return autoPublish_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5833,6 +9523,9 @@ public final class MechanismModelConfigClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, operationTime_);
       }
+      if (autoPublish_ != 0L) {
+        output.writeInt64(14, autoPublish_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5874,6 +9567,10 @@ public final class MechanismModelConfigClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, operationTime_);
       }
+      if (autoPublish_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(14, autoPublish_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5909,6 +9606,8 @@ public final class MechanismModelConfigClass {
           .equals(other.getOperator())) return false;
       if (!getOperationTime()
           .equals(other.getOperationTime())) return false;
+      if (getAutoPublish()
+          != other.getAutoPublish()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5943,6 +9642,9 @@ public final class MechanismModelConfigClass {
       hash = (53 * hash) + getOperator().hashCode();
       hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getOperationTime().hashCode();
+      hash = (37 * hash) + AUTO_PUBLISH_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAutoPublish());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6090,6 +9792,7 @@ public final class MechanismModelConfigClass {
         id_ = 0L;
         operator_ = "";
         operationTime_ = "";
+        autoPublish_ = 0L;
         return this;
       }
 
@@ -6162,6 +9865,9 @@ public final class MechanismModelConfigClass {
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.operationTime_ = operationTime_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.autoPublish_ = autoPublish_;
         }
       }
 
@@ -6278,6 +9984,9 @@ public final class MechanismModelConfigClass {
           bitField0_ |= 0x00000200;
           onChanged();
         }
+        if (other.getAutoPublish() != 0L) {
+          setAutoPublish(other.getAutoPublish());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -6362,6 +10071,11 @@ public final class MechanismModelConfigClass {
                 bitField0_ |= 0x00000200;
                 break;
               } // case 106
+              case 112: {
+                autoPublish_ = input.readInt64();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7467,6 +11181,50 @@ public final class MechanismModelConfigClass {
         checkByteStringIsUtf8(value);
         operationTime_ = value;
         bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private long autoPublish_ ;
+      /**
+       * <pre>
+       *是否自动发布
+       * </pre>
+       *
+       * <code>int64 auto_publish = 14;</code>
+       * @return The autoPublish.
+       */
+      @java.lang.Override
+      public long getAutoPublish() {
+        return autoPublish_;
+      }
+      /**
+       * <pre>
+       *是否自动发布
+       * </pre>
+       *
+       * <code>int64 auto_publish = 14;</code>
+       * @param value The autoPublish to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAutoPublish(long value) {
+
+        autoPublish_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *是否自动发布
+       * </pre>
+       *
+       * <code>int64 auto_publish = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAutoPublish() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        autoPublish_ = 0L;
         onChanged();
         return this;
       }
@@ -8905,6 +12663,21 @@ public final class MechanismModelConfigClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_mechanism_model_config_SaveConfigRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_mechanism_model_config_SaveWebhookConfigRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_mechanism_model_config_SaveWebhookConfigRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_mechanism_model_config_SaveWebhookConfigItem_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_mechanism_model_config_SaveWebhookConfigItem_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_mechanism_model_config_Header_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_mechanism_model_config_Header_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_mechanism_model_config_GetConfigRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -8954,44 +12727,58 @@ public final class MechanismModelConfigClass {
       "ime\030\005 \001(\t\"w\n\021SaveConfigRequest\022\n\n\002id\030\001 \001" +
       "(\003\022\026\n\016mechanism_code\030\002 \001(\t\022\026\n\016mechanism_" +
       "name\030\003 \001(\t\022\024\n\014config_value\030\004 \001(\t\022\020\n\010oper" +
-      "ator\030\005 \001(\t\"?\n\020GetConfigRequest\022\026\n\016mechan" +
-      "ism_code\030\001 \001(\t\022\023\n\013config_code\030\002 \001(\t\"k\n\026G" +
-      "etCheckConfigResponse\0229\n\005items\030\001 \003(\0132*.a" +
-      "pollo.mechanism_model_config.ConfigItems" +
-      "\022\026\n\016mechanism_code\030\002 \001(\t\"W\n\rReportVersio" +
-      "n\022\031\n\021report_version_id\030\001 \001(\003\022\026\n\016report_v" +
-      "ersion\030\002 \001(\t\022\023\n\013report_name\030\003 \001(\t\"\205\002\n\013Co" +
-      "nfigItems\022\023\n\013config_code\030\001 \001(\t\022\023\n\013config" +
-      "_type\030\002 \001(\t\022\023\n\013config_name\030\003 \001(\t\022\024\n\014conf" +
-      "ig_value\030\004 \001(\t\022\021\n\tdict_type\030\t \001(\t\022\021\n\tdic" +
-      "t_name\030\n \001(\t\022E\n\017report_versions\030\005 \003(\0132,." +
-      "apollo.mechanism_model_config.ReportVers" +
-      "ion\022\n\n\002id\030\007 \001(\003\022\020\n\010operator\030\014 \001(\t\022\026\n\016ope" +
-      "ration_time\030\r \001(\t\"A\n\027GetSystemConfigResp" +
-      "onse\022\016\n\006config\030\001 \001(\t\022\026\n\016mechanism_code\030\002" +
-      " \001(\t\"\'\n\rDeleteRequest\022\026\n\016mechanism_code\030" +
-      "\001 \001(\t2\343\005\n\033MechanismModelConfigService\022r\n" +
-      "\nSaveConfig\0220.apollo.mechanism_model_con" +
-      "fig.SaveConfigRequest\032\026.google.protobuf." +
-      "Empty\"\032\202\323\344\223\002\024\"\017/v1/save_config:\001*\022\211\001\n\tGe" +
-      "tConfig\022/.apollo.mechanism_model_config." +
-      "GetConfigRequest\0323.apollo.mechanism_mode" +
-      "l_config.MechanismModelConfig\"\026\202\323\344\223\002\020\022\016/" +
-      "v1/get_config\022\226\001\n\016GetCheckConfig\022/.apoll" +
-      "o.mechanism_model_config.GetConfigReques" +
-      "t\0325.apollo.mechanism_model_config.GetChe" +
-      "ckConfigResponse\"\034\202\323\344\223\002\026\022\024/v1/get_check_" +
-      "config\022\231\001\n\017GetSystemConfig\022/.apollo.mech" +
-      "anism_model_config.GetConfigRequest\0326.ap" +
-      "ollo.mechanism_model_config.GetSystemCon" +
-      "figResponse\"\035\202\323\344\223\002\027\022\025/v1/get_system_conf" +
-      "ig\022\216\001\n\032DeleteMechanismModelConfig\022,.apol" +
-      "lo.mechanism_model_config.DeleteRequest\032" +
-      "\026.google.protobuf.Empty\"*\202\323\344\223\002$*\"/v1/sys" +
-      "tem_config/{mechanism_code}B{\n\035apollo.me" +
-      "chanism_model_configB\031MechanismModelConf" +
-      "igClassZ?gitlab.yzygs.com/physician/idl/" +
-      "go/apollo/mechanism_model_configb\006proto3"
+      "ator\030\005 \001(\t\"\217\001\n\030SaveWebhookConfigRequest\022" +
+      "\026\n\016mechanism_code\030\001 \001(\t\022\026\n\016mechanism_nam" +
+      "e\030\002 \001(\t\022C\n\005items\030\003 \003(\01324.apollo.mechanis" +
+      "m_model_config.SaveWebhookConfigItem\"\232\001\n" +
+      "\025SaveWebhookConfigItem\022\024\n\014webhook_type\030\003" +
+      " \001(\t\022\026\n\016request_method\030\004 \001(\t\022\013\n\003url\030\005 \001(" +
+      "\t\0225\n\006header\030\006 \003(\0132%.apollo.mechanism_mod" +
+      "el_config.Header\022\017\n\007timeout\030\007 \001(\005\"$\n\006Hea" +
+      "der\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\"?\n\020GetCo" +
+      "nfigRequest\022\026\n\016mechanism_code\030\001 \001(\t\022\023\n\013c" +
+      "onfig_code\030\002 \001(\t\"\205\001\n\026GetCheckConfigRespo" +
+      "nse\0229\n\005items\030\001 \003(\0132*.apollo.mechanism_mo" +
+      "del_config.ConfigItems\022\026\n\016mechanism_code" +
+      "\030\002 \001(\t\022\030\n\020default_position\030\003 \001(\003\"W\n\rRepo" +
+      "rtVersion\022\031\n\021report_version_id\030\001 \001(\003\022\026\n\016" +
+      "report_version\030\002 \001(\t\022\023\n\013report_name\030\003 \001(" +
+      "\t\"\233\002\n\013ConfigItems\022\023\n\013config_code\030\001 \001(\t\022\023" +
+      "\n\013config_type\030\002 \001(\t\022\023\n\013config_name\030\003 \001(\t" +
+      "\022\024\n\014config_value\030\004 \001(\t\022\021\n\tdict_type\030\t \001(" +
+      "\t\022\021\n\tdict_name\030\n \001(\t\022E\n\017report_versions\030" +
+      "\005 \003(\0132,.apollo.mechanism_model_config.Re" +
+      "portVersion\022\n\n\002id\030\007 \001(\003\022\020\n\010operator\030\014 \001(" +
+      "\t\022\026\n\016operation_time\030\r \001(\t\022\024\n\014auto_publis" +
+      "h\030\016 \001(\003\"A\n\027GetSystemConfigResponse\022\016\n\006co" +
+      "nfig\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t\"\'\n\rDe" +
+      "leteRequest\022\026\n\016mechanism_code\030\001 \001(\t2\351\006\n\033" +
+      "MechanismModelConfigService\022r\n\nSaveConfi" +
+      "g\0220.apollo.mechanism_model_config.SaveCo" +
+      "nfigRequest\032\026.google.protobuf.Empty\"\032\202\323\344" +
+      "\223\002\024\"\017/v1/save_config:\001*\022\203\001\n\021SaveWebhookC" +
+      "onfig\0227.apollo.mechanism_model_config.Sa" +
+      "veWebhookConfigRequest\032\026.google.protobuf" +
+      ".Empty\"\035\202\323\344\223\002\027\"\022/v1/webhook_config:\001*\022\211\001" +
+      "\n\tGetConfig\022/.apollo.mechanism_model_con" +
+      "fig.GetConfigRequest\0323.apollo.mechanism_" +
+      "model_config.MechanismModelConfig\"\026\202\323\344\223\002" +
+      "\020\022\016/v1/get_config\022\226\001\n\016GetCheckConfig\022/.a" +
+      "pollo.mechanism_model_config.GetConfigRe" +
+      "quest\0325.apollo.mechanism_model_config.Ge" +
+      "tCheckConfigResponse\"\034\202\323\344\223\002\026\022\024/v1/get_ch" +
+      "eck_config\022\231\001\n\017GetSystemConfig\022/.apollo." +
+      "mechanism_model_config.GetConfigRequest\032" +
+      "6.apollo.mechanism_model_config.GetSyste" +
+      "mConfigResponse\"\035\202\323\344\223\002\027\022\025/v1/get_system_" +
+      "config\022\216\001\n\032DeleteMechanismModelConfig\022,." +
+      "apollo.mechanism_model_config.DeleteRequ" +
+      "est\032\026.google.protobuf.Empty\"*\202\323\344\223\002$*\"/v1" +
+      "/system_config/{mechanism_code}B{\n\035apoll" +
+      "o.mechanism_model_configB\031MechanismModel" +
+      "ConfigClassZ?gitlab.yzygs.com/physician/" +
+      "idl/go/apollo/mechanism_model_configb\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9013,38 +12800,56 @@ public final class MechanismModelConfigClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_model_config_SaveConfigRequest_descriptor,
         new java.lang.String[] { "Id", "MechanismCode", "MechanismName", "ConfigValue", "Operator", });
-    internal_static_apollo_mechanism_model_config_GetConfigRequest_descriptor =
+    internal_static_apollo_mechanism_model_config_SaveWebhookConfigRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
+    internal_static_apollo_mechanism_model_config_SaveWebhookConfigRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_mechanism_model_config_SaveWebhookConfigRequest_descriptor,
+        new java.lang.String[] { "MechanismCode", "MechanismName", "Items", });
+    internal_static_apollo_mechanism_model_config_SaveWebhookConfigItem_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_apollo_mechanism_model_config_SaveWebhookConfigItem_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_mechanism_model_config_SaveWebhookConfigItem_descriptor,
+        new java.lang.String[] { "WebhookType", "RequestMethod", "Url", "Header", "Timeout", });
+    internal_static_apollo_mechanism_model_config_Header_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_apollo_mechanism_model_config_Header_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_mechanism_model_config_Header_descriptor,
+        new java.lang.String[] { "Key", "Value", });
+    internal_static_apollo_mechanism_model_config_GetConfigRequest_descriptor =
+      getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_mechanism_model_config_GetConfigRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_model_config_GetConfigRequest_descriptor,
         new java.lang.String[] { "MechanismCode", "ConfigCode", });
     internal_static_apollo_mechanism_model_config_GetCheckConfigResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_mechanism_model_config_GetCheckConfigResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_model_config_GetCheckConfigResponse_descriptor,
-        new java.lang.String[] { "Items", "MechanismCode", });
+        new java.lang.String[] { "Items", "MechanismCode", "DefaultPosition", });
     internal_static_apollo_mechanism_model_config_ReportVersion_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_mechanism_model_config_ReportVersion_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_model_config_ReportVersion_descriptor,
         new java.lang.String[] { "ReportVersionId", "ReportVersion", "ReportName", });
     internal_static_apollo_mechanism_model_config_ConfigItems_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_mechanism_model_config_ConfigItems_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_model_config_ConfigItems_descriptor,
-        new java.lang.String[] { "ConfigCode", "ConfigType", "ConfigName", "ConfigValue", "DictType", "DictName", "ReportVersions", "Id", "Operator", "OperationTime", });
+        new java.lang.String[] { "ConfigCode", "ConfigType", "ConfigName", "ConfigValue", "DictType", "DictName", "ReportVersions", "Id", "Operator", "OperationTime", "AutoPublish", });
     internal_static_apollo_mechanism_model_config_GetSystemConfigResponse_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_mechanism_model_config_GetSystemConfigResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_model_config_GetSystemConfigResponse_descriptor,
         new java.lang.String[] { "Config", "MechanismCode", });
     internal_static_apollo_mechanism_model_config_DeleteRequest_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_mechanism_model_config_DeleteRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_model_config_DeleteRequest_descriptor,

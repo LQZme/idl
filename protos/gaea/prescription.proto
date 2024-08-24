@@ -362,6 +362,8 @@ message PrescriptionCreateUpdateRequest {
   bool is_end_consult = 41;
   // 处方单号
   string prescription_no = 42;
+  // 门诊流水号
+  string outpatientNo = 43;
 }
 
 

@@ -259,6 +259,392 @@ var _ interface {
 	ErrorName() string
 } = SaveConfigRequestValidationError{}
 
+// Validate checks the field values on SaveWebhookConfigRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SaveWebhookConfigRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SaveWebhookConfigRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SaveWebhookConfigRequestMultiError, or nil if none found.
+func (m *SaveWebhookConfigRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SaveWebhookConfigRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, SaveWebhookConfigRequestValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, SaveWebhookConfigRequestValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return SaveWebhookConfigRequestValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return SaveWebhookConfigRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// SaveWebhookConfigRequestMultiError is an error wrapping multiple validation
+// errors returned by SaveWebhookConfigRequest.ValidateAll() if the designated
+// constraints aren't met.
+type SaveWebhookConfigRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SaveWebhookConfigRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SaveWebhookConfigRequestMultiError) AllErrors() []error { return m }
+
+// SaveWebhookConfigRequestValidationError is the validation error returned by
+// SaveWebhookConfigRequest.Validate if the designated constraints aren't met.
+type SaveWebhookConfigRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SaveWebhookConfigRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SaveWebhookConfigRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SaveWebhookConfigRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SaveWebhookConfigRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SaveWebhookConfigRequestValidationError) ErrorName() string {
+	return "SaveWebhookConfigRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SaveWebhookConfigRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSaveWebhookConfigRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SaveWebhookConfigRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SaveWebhookConfigRequestValidationError{}
+
+// Validate checks the field values on SaveWebhookConfigItem with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SaveWebhookConfigItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SaveWebhookConfigItem with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SaveWebhookConfigItemMultiError, or nil if none found.
+func (m *SaveWebhookConfigItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SaveWebhookConfigItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for WebhookType
+
+	// no validation rules for RequestMethod
+
+	// no validation rules for Url
+
+	for idx, item := range m.GetHeader() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, SaveWebhookConfigItemValidationError{
+						field:  fmt.Sprintf("Header[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, SaveWebhookConfigItemValidationError{
+						field:  fmt.Sprintf("Header[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return SaveWebhookConfigItemValidationError{
+					field:  fmt.Sprintf("Header[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for Timeout
+
+	if len(errors) > 0 {
+		return SaveWebhookConfigItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// SaveWebhookConfigItemMultiError is an error wrapping multiple validation
+// errors returned by SaveWebhookConfigItem.ValidateAll() if the designated
+// constraints aren't met.
+type SaveWebhookConfigItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SaveWebhookConfigItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SaveWebhookConfigItemMultiError) AllErrors() []error { return m }
+
+// SaveWebhookConfigItemValidationError is the validation error returned by
+// SaveWebhookConfigItem.Validate if the designated constraints aren't met.
+type SaveWebhookConfigItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SaveWebhookConfigItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SaveWebhookConfigItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SaveWebhookConfigItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SaveWebhookConfigItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SaveWebhookConfigItemValidationError) ErrorName() string {
+	return "SaveWebhookConfigItemValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SaveWebhookConfigItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSaveWebhookConfigItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SaveWebhookConfigItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SaveWebhookConfigItemValidationError{}
+
+// Validate checks the field values on Header with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *Header) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on Header with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in HeaderMultiError, or nil if none found.
+func (m *Header) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *Header) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Key
+
+	// no validation rules for Value
+
+	if len(errors) > 0 {
+		return HeaderMultiError(errors)
+	}
+
+	return nil
+}
+
+// HeaderMultiError is an error wrapping multiple validation errors returned by
+// Header.ValidateAll() if the designated constraints aren't met.
+type HeaderMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m HeaderMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m HeaderMultiError) AllErrors() []error { return m }
+
+// HeaderValidationError is the validation error returned by Header.Validate if
+// the designated constraints aren't met.
+type HeaderValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e HeaderValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e HeaderValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e HeaderValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e HeaderValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e HeaderValidationError) ErrorName() string { return "HeaderValidationError" }
+
+// Error satisfies the builtin error interface
+func (e HeaderValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sHeader.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = HeaderValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = HeaderValidationError{}
+
 // Validate checks the field values on GetConfigRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
 // first error encountered is returned, or nil if there are no violations.
@@ -420,6 +806,8 @@ func (m *GetCheckConfigResponse) validate(all bool) error {
 	}
 
 	// no validation rules for MechanismCode
+
+	// no validation rules for DefaultPosition
 
 	if len(errors) > 0 {
 		return GetCheckConfigResponseMultiError(errors)
@@ -680,6 +1068,8 @@ func (m *ConfigItems) validate(all bool) error {
 	// no validation rules for Operator
 
 	// no validation rules for OperationTime
+
+	// no validation rules for AutoPublish
 
 	if len(errors) > 0 {
 		return ConfigItemsMultiError(errors)

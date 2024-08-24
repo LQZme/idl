@@ -25,6 +25,8 @@ const _ = grpc.SupportPackageIsVersion7
 type MechanismModelConfigServiceClient interface {
 	// 保存配置
 	SaveConfig(ctx context.Context, in *SaveConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 机构只保存webhook配置
+	SaveWebhookConfig(ctx context.Context, in *SaveWebhookConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取配置
 	GetConfig(ctx context.Context, in *GetConfigRequest, opts ...grpc.CallOption) (*MechanismModelConfig, error)
 	// 获取检查配置
@@ -46,6 +48,15 @@ func NewMechanismModelConfigServiceClient(cc grpc.ClientConnInterface) Mechanism
 func (c *mechanismModelConfigServiceClient) SaveConfig(ctx context.Context, in *SaveConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.mechanism_model_config.MechanismModelConfigService/SaveConfig", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *mechanismModelConfigServiceClient) SaveWebhookConfig(ctx context.Context, in *SaveWebhookConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.mechanism_model_config.MechanismModelConfigService/SaveWebhookConfig", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -94,6 +105,8 @@ func (c *mechanismModelConfigServiceClient) DeleteMechanismModelConfig(ctx conte
 type MechanismModelConfigServiceServer interface {
 	// 保存配置
 	SaveConfig(context.Context, *SaveConfigRequest) (*emptypb.Empty, error)
+	// 机构只保存webhook配置
+	SaveWebhookConfig(context.Context, *SaveWebhookConfigRequest) (*emptypb.Empty, error)
 	// 获取配置
 	GetConfig(context.Context, *GetConfigRequest) (*MechanismModelConfig, error)
 	// 获取检查配置
@@ -111,6 +124,9 @@ type UnimplementedMechanismModelConfigServiceServer struct {
 
 func (UnimplementedMechanismModelConfigServiceServer) SaveConfig(context.Context, *SaveConfigRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SaveConfig not implemented")
+}
+func (UnimplementedMechanismModelConfigServiceServer) SaveWebhookConfig(context.Context, *SaveWebhookConfigRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SaveWebhookConfig not implemented")
 }
 func (UnimplementedMechanismModelConfigServiceServer) GetConfig(context.Context, *GetConfigRequest) (*MechanismModelConfig, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetConfig not implemented")
@@ -152,6 +168,24 @@ func _MechanismModelConfigService_SaveConfig_Handler(srv interface{}, ctx contex
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MechanismModelConfigServiceServer).SaveConfig(ctx, req.(*SaveConfigRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MechanismModelConfigService_SaveWebhookConfig_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SaveWebhookConfigRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MechanismModelConfigServiceServer).SaveWebhookConfig(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.mechanism_model_config.MechanismModelConfigService/SaveWebhookConfig",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MechanismModelConfigServiceServer).SaveWebhookConfig(ctx, req.(*SaveWebhookConfigRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -238,6 +272,10 @@ var MechanismModelConfigService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "SaveConfig",
 			Handler:    _MechanismModelConfigService_SaveConfig_Handler,
+		},
+		{
+			MethodName: "SaveWebhookConfig",
+			Handler:    _MechanismModelConfigService_SaveWebhookConfig_Handler,
 		},
 		{
 			MethodName: "GetConfig",

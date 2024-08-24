@@ -458,6 +458,20 @@
     }
   },
   "definitions": {
+    "AuthExternalTreatmentPlanTypeRequestMechanismType": {
+      "type": "object",
+      "properties": {
+        "plan_type_id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "关联外治分类id"
+        },
+        "plan_type_name": {
+          "type": "string",
+          "title": "外治分类名称"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {

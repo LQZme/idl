@@ -18,6 +18,13 @@ rpc SaveConfig(SaveConfigRequest) returns(google.protobuf.Empty){
       body: "*"
     };
   };
+  // 机构只保存webhook配置
+  rpc SaveWebhookConfig(SaveWebhookConfigRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      post: "/v1/webhook_config"
+      body: "*"
+    };
+  };
 
 // 获取配置
 rpc GetConfig(GetConfigRequest) returns(MechanismModelConfig){
@@ -67,6 +74,26 @@ message SaveConfigRequest {
   string  operator = 5; //操作人
 }
 
+message SaveWebhookConfigRequest {
+  string mechanism_code = 1; // 机构code
+  string mechanism_name = 2; // 机构名称
+  repeated SaveWebhookConfigItem items = 3; // webhook配置
+}
+
+message SaveWebhookConfigItem {
+  string webhook_type = 3; // webhook类型
+  string request_method = 4; // 请求方法
+  string url = 5; // 请求地址
+  repeated Header header = 6; // 请求头
+  int32 timeout = 7; // 超时时间
+}
+
+message Header {
+  string key = 1; // 请求头key
+  string value = 2; // 请求头value
+}
+
+
 // 获取配置请求
 message GetConfigRequest {
   string mechanism_code = 1; // 机构code
@@ -77,6 +104,7 @@ message GetConfigRequest {
 message GetCheckConfigResponse {
   repeated ConfigItems items = 1;
   string mechanism_code = 2; //机构code
+  int64 default_position = 3; //使用默认定位生成报告
 }
 
 message ReportVersion {
@@ -96,6 +124,7 @@ message ConfigItems {
   int64 id  = 7; //id
   string  operator = 12; //操作人
   string  operation_time = 13; //操作时间
+  int64 auto_publish = 14; //是否自动发布
 }
 
 message GetSystemConfigResponse {

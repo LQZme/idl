@@ -35,6 +35,153 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on AuthExternalTreatmentPlanTypeRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the first error encountered is returned, or nil if
+// there are no violations.
+func (m *AuthExternalTreatmentPlanTypeRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AuthExternalTreatmentPlanTypeRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// AuthExternalTreatmentPlanTypeRequestMultiError, or nil if none found.
+func (m *AuthExternalTreatmentPlanTypeRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AuthExternalTreatmentPlanTypeRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
+
+	// no validation rules for Creator
+
+	// no validation rules for Updater
+
+	for idx, item := range m.GetTypeList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AuthExternalTreatmentPlanTypeRequestValidationError{
+						field:  fmt.Sprintf("TypeList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AuthExternalTreatmentPlanTypeRequestValidationError{
+						field:  fmt.Sprintf("TypeList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AuthExternalTreatmentPlanTypeRequestValidationError{
+					field:  fmt.Sprintf("TypeList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return AuthExternalTreatmentPlanTypeRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// AuthExternalTreatmentPlanTypeRequestMultiError is an error wrapping multiple
+// validation errors returned by
+// AuthExternalTreatmentPlanTypeRequest.ValidateAll() if the designated
+// constraints aren't met.
+type AuthExternalTreatmentPlanTypeRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AuthExternalTreatmentPlanTypeRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AuthExternalTreatmentPlanTypeRequestMultiError) AllErrors() []error { return m }
+
+// AuthExternalTreatmentPlanTypeRequestValidationError is the validation error
+// returned by AuthExternalTreatmentPlanTypeRequest.Validate if the designated
+// constraints aren't met.
+type AuthExternalTreatmentPlanTypeRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AuthExternalTreatmentPlanTypeRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AuthExternalTreatmentPlanTypeRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AuthExternalTreatmentPlanTypeRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AuthExternalTreatmentPlanTypeRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AuthExternalTreatmentPlanTypeRequestValidationError) ErrorName() string {
+	return "AuthExternalTreatmentPlanTypeRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AuthExternalTreatmentPlanTypeRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAuthExternalTreatmentPlanTypeRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AuthExternalTreatmentPlanTypeRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AuthExternalTreatmentPlanTypeRequestValidationError{}
+
 // Validate checks the field values on ExternalTreatmentPlanListByTypeRequest
 // with the rules defined in the proto definition for this message. If any
 // rules are violated, the first error encountered is returned, or nil if
@@ -391,3 +538,121 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ExternalTreatmentPlanCancelReqValidationError{}
+
+// Validate checks the field values on
+// AuthExternalTreatmentPlanTypeRequest_MechanismType with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *AuthExternalTreatmentPlanTypeRequest_MechanismType) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// AuthExternalTreatmentPlanTypeRequest_MechanismType with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in
+// AuthExternalTreatmentPlanTypeRequest_MechanismTypeMultiError, or nil if
+// none found.
+func (m *AuthExternalTreatmentPlanTypeRequest_MechanismType) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AuthExternalTreatmentPlanTypeRequest_MechanismType) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PlanTypeId
+
+	// no validation rules for PlanTypeName
+
+	if len(errors) > 0 {
+		return AuthExternalTreatmentPlanTypeRequest_MechanismTypeMultiError(errors)
+	}
+
+	return nil
+}
+
+// AuthExternalTreatmentPlanTypeRequest_MechanismTypeMultiError is an error
+// wrapping multiple validation errors returned by
+// AuthExternalTreatmentPlanTypeRequest_MechanismType.ValidateAll() if the
+// designated constraints aren't met.
+type AuthExternalTreatmentPlanTypeRequest_MechanismTypeMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AuthExternalTreatmentPlanTypeRequest_MechanismTypeMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AuthExternalTreatmentPlanTypeRequest_MechanismTypeMultiError) AllErrors() []error { return m }
+
+// AuthExternalTreatmentPlanTypeRequest_MechanismTypeValidationError is the
+// validation error returned by
+// AuthExternalTreatmentPlanTypeRequest_MechanismType.Validate if the
+// designated constraints aren't met.
+type AuthExternalTreatmentPlanTypeRequest_MechanismTypeValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AuthExternalTreatmentPlanTypeRequest_MechanismTypeValidationError) Field() string {
+	return e.field
+}
+
+// Reason function returns reason value.
+func (e AuthExternalTreatmentPlanTypeRequest_MechanismTypeValidationError) Reason() string {
+	return e.reason
+}
+
+// Cause function returns cause value.
+func (e AuthExternalTreatmentPlanTypeRequest_MechanismTypeValidationError) Cause() error {
+	return e.cause
+}
+
+// Key function returns key value.
+func (e AuthExternalTreatmentPlanTypeRequest_MechanismTypeValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AuthExternalTreatmentPlanTypeRequest_MechanismTypeValidationError) ErrorName() string {
+	return "AuthExternalTreatmentPlanTypeRequest_MechanismTypeValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AuthExternalTreatmentPlanTypeRequest_MechanismTypeValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAuthExternalTreatmentPlanTypeRequest_MechanismType.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AuthExternalTreatmentPlanTypeRequest_MechanismTypeValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AuthExternalTreatmentPlanTypeRequest_MechanismTypeValidationError{}

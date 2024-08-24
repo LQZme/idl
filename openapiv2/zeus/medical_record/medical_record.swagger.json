@@ -634,6 +634,10 @@
         "prescription_no": {
           "type": "string",
           "title": "处方单号"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
         }
       }
     },
