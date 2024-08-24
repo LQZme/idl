@@ -46,6 +46,37 @@ public final class MechanismModelConfigServiceGrpc {
     return getSaveConfigMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest,
+      com.google.protobuf.Empty> getSaveWebhookConfigMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "SaveWebhookConfig",
+      requestType = apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest,
+      com.google.protobuf.Empty> getSaveWebhookConfigMethod() {
+    io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest, com.google.protobuf.Empty> getSaveWebhookConfigMethod;
+    if ((getSaveWebhookConfigMethod = MechanismModelConfigServiceGrpc.getSaveWebhookConfigMethod) == null) {
+      synchronized (MechanismModelConfigServiceGrpc.class) {
+        if ((getSaveWebhookConfigMethod = MechanismModelConfigServiceGrpc.getSaveWebhookConfigMethod) == null) {
+          MechanismModelConfigServiceGrpc.getSaveWebhookConfigMethod = getSaveWebhookConfigMethod =
+              io.grpc.MethodDescriptor.<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SaveWebhookConfig"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new MechanismModelConfigServiceMethodDescriptorSupplier("SaveWebhookConfig"))
+              .build();
+        }
+      }
+    }
+    return getSaveWebhookConfigMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.GetConfigRequest,
       apollo.mechanism_model_config.MechanismModelConfigClass.MechanismModelConfig> getGetConfigMethod;
 
@@ -230,6 +261,16 @@ public final class MechanismModelConfigServiceGrpc {
 
     /**
      * <pre>
+     * 机构只保存webhook配置
+     * </pre>
+     */
+    public void saveWebhookConfig(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSaveWebhookConfigMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 获取配置
      * </pre>
      */
@@ -277,6 +318,13 @@ public final class MechanismModelConfigServiceGrpc {
                 apollo.mechanism_model_config.MechanismModelConfigClass.SaveConfigRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_SAVE_CONFIG)))
+          .addMethod(
+            getSaveWebhookConfigMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_SAVE_WEBHOOK_CONFIG)))
           .addMethod(
             getGetConfigMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -332,6 +380,17 @@ public final class MechanismModelConfigServiceGrpc {
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getSaveConfigMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 机构只保存webhook配置
+     * </pre>
+     */
+    public void saveWebhookConfig(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSaveWebhookConfigMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -405,6 +464,16 @@ public final class MechanismModelConfigServiceGrpc {
 
     /**
      * <pre>
+     * 机构只保存webhook配置
+     * </pre>
+     */
+    public com.google.protobuf.Empty saveWebhookConfig(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSaveWebhookConfigMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 获取配置
      * </pre>
      */
@@ -471,6 +540,17 @@ public final class MechanismModelConfigServiceGrpc {
 
     /**
      * <pre>
+     * 机构只保存webhook配置
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> saveWebhookConfig(
+        apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSaveWebhookConfigMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 获取配置
      * </pre>
      */
@@ -515,10 +595,11 @@ public final class MechanismModelConfigServiceGrpc {
   }
 
   private static final int METHODID_SAVE_CONFIG = 0;
-  private static final int METHODID_GET_CONFIG = 1;
-  private static final int METHODID_GET_CHECK_CONFIG = 2;
-  private static final int METHODID_GET_SYSTEM_CONFIG = 3;
-  private static final int METHODID_DELETE_MECHANISM_MODEL_CONFIG = 4;
+  private static final int METHODID_SAVE_WEBHOOK_CONFIG = 1;
+  private static final int METHODID_GET_CONFIG = 2;
+  private static final int METHODID_GET_CHECK_CONFIG = 3;
+  private static final int METHODID_GET_SYSTEM_CONFIG = 4;
+  private static final int METHODID_DELETE_MECHANISM_MODEL_CONFIG = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -539,6 +620,10 @@ public final class MechanismModelConfigServiceGrpc {
       switch (methodId) {
         case METHODID_SAVE_CONFIG:
           serviceImpl.saveConfig((apollo.mechanism_model_config.MechanismModelConfigClass.SaveConfigRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_SAVE_WEBHOOK_CONFIG:
+          serviceImpl.saveWebhookConfig((apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_GET_CONFIG:
@@ -619,6 +704,7 @@ public final class MechanismModelConfigServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new MechanismModelConfigServiceFileDescriptorSupplier())
               .addMethod(getSaveConfigMethod())
+              .addMethod(getSaveWebhookConfigMethod())
               .addMethod(getGetConfigMethod())
               .addMethod(getGetCheckConfigMethod())
               .addMethod(getGetSystemConfigMethod())

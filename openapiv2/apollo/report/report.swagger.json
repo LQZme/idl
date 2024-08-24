@@ -50,6 +50,14 @@
       },
       "additionalProperties": {}
     },
+    "reportGetByReportIdResp": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "string"
+        }
+      }
+    },
     "reportListResponse": {
       "type": "object",
       "properties": {

@@ -20,11 +20,13 @@ import "data/TMedicalRecordOutpatientChinesePrescription.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
 import "apollo/medical_record/medical_record.proto";
 import "apollo/syndrome/syndrome.proto";
+import "apollo/department/department.proto";
+import "apollo/mechanism_model_config/mechanism_model_config.proto";
 import "apollo/medicine_diagnosis/medicine_diagnosis.proto";
 import "apollo/external_treatment_execution_plan/external_treatment_execution_plan.proto";
 import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
-import "zeus/medical_record/medical_record.proto";
 import "apollo/report/report.proto";
+import "zeus/medical_record/medical_record.proto";
 import "device/check.proto";
 import "device/deviceModel.proto";
 import "device/device.proto";
@@ -275,8 +277,8 @@ service Openapi{
       put: "/openapi/v1/external_treatment_plan/cancel/{code}"
     };
   };
-  //授权外治方案
-  rpc ExternalTreatmentEmpower(thallo.AuthorizeCreate) returns(google.protobuf.Empty) {
+  //授权外治方案类型
+  rpc ExternalTreatmentEmpower(thallo.AuthExternalTreatmentPlanTypeRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/openapi/v1/external_treatment_plan_allocation"
       body: "*"
@@ -306,6 +308,13 @@ service Openapi{
   rpc InfraredMedicalReportPdf(data.medical.GetDetailRequest) returns (InfraredMedicalReportPdfResponse) {
     option (google.api.http) = {
       get: "/openapi/v1/report/pdf/{report_id}"
+    };
+  };
+
+  // 根据报告id获取报告结构化数据
+  rpc InfraredMedicalReport(apollo.report.GetByReportIdReq) returns (apollo.report.GetByReportIdResp) {
+    option (google.api.http) = {
+      get: "/openapi/v1/report/{report_id}"
     };
   };
 
@@ -415,6 +424,30 @@ service Openapi{
       body: "*"
     };
   };
+
+  // 创建科室
+  rpc DepartmentCreate(apollo.department.DepartmentAddRequest) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/openapi/v1/department/add"
+      body: "*"
+    };
+  };
+
+  // 机构只保存webhook配置
+  rpc SaveWebhookConfig(apollo.mechanism_model_config.SaveWebhookConfigRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      post: "/openapi/v1/webhook_config"
+      body: "*"
+    };
+  };
+  // 更新机构信息
+  rpc SaveMechanismInfo(apollo.mechanism_info.SaveMechanismInfoParams) returns (google.protobuf.Empty){
+    option (google.api.http) = {
+      post: "/openapi/v1/mechanism_info"
+      body: "*"
+    };
+  }
+
 }
 
 

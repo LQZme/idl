@@ -8533,6 +8533,16 @@ public final class MedicalRecordInspect {
      * @return The inspectSource.
      */
     int getInspectSource();
+
+    /**
+     * <pre>
+     *默认定位状态 1.使用 2.不使用
+     * </pre>
+     *
+     * <code>int32 positionStatus = 82;</code>
+     * @return The positionStatus.
+     */
+    int getPositionStatus();
   }
   /**
    * Protobuf type {@code data.medical.TMedicalRecordInspect}
@@ -12193,6 +12203,21 @@ public final class MedicalRecordInspect {
       return inspectSource_;
     }
 
+    public static final int POSITIONSTATUS_FIELD_NUMBER = 82;
+    private int positionStatus_ = 0;
+    /**
+     * <pre>
+     *默认定位状态 1.使用 2.不使用
+     * </pre>
+     *
+     * <code>int32 positionStatus = 82;</code>
+     * @return The positionStatus.
+     */
+    @java.lang.Override
+    public int getPositionStatus() {
+      return positionStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -12449,6 +12474,9 @@ public final class MedicalRecordInspect {
       }
       if (inspectSource_ != 0) {
         output.writeInt32(81, inspectSource_);
+      }
+      if (positionStatus_ != 0) {
+        output.writeInt32(82, positionStatus_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -12710,6 +12738,10 @@ public final class MedicalRecordInspect {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(81, inspectSource_);
       }
+      if (positionStatus_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(82, positionStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -12887,6 +12919,8 @@ public final class MedicalRecordInspect {
           .equals(other.getBirthday())) return false;
       if (getInspectSource()
           != other.getInspectSource()) return false;
+      if (getPositionStatus()
+          != other.getPositionStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13061,6 +13095,8 @@ public final class MedicalRecordInspect {
       hash = (53 * hash) + getBirthday().hashCode();
       hash = (37 * hash) + INSPECTSOURCE_FIELD_NUMBER;
       hash = (53 * hash) + getInspectSource();
+      hash = (37 * hash) + POSITIONSTATUS_FIELD_NUMBER;
+      hash = (53 * hash) + getPositionStatus();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -13275,6 +13311,7 @@ public final class MedicalRecordInspect {
         inspectStatus_ = 0;
         birthday_ = "";
         inspectSource_ = 0;
+        positionStatus_ = 0;
         return this;
       }
 
@@ -13560,6 +13597,9 @@ public final class MedicalRecordInspect {
         }
         if (((from_bitField2_ & 0x00010000) != 0)) {
           result.inspectSource_ = inspectSource_;
+        }
+        if (((from_bitField2_ & 0x00020000) != 0)) {
+          result.positionStatus_ = positionStatus_;
         }
       }
 
@@ -13996,6 +14036,9 @@ public final class MedicalRecordInspect {
         if (other.getInspectSource() != 0) {
           setInspectSource(other.getInspectSource());
         }
+        if (other.getPositionStatus() != 0) {
+          setPositionStatus(other.getPositionStatus());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -14427,6 +14470,11 @@ public final class MedicalRecordInspect {
                 bitField2_ |= 0x00010000;
                 break;
               } // case 648
+              case 656: {
+                positionStatus_ = input.readInt32();
+                bitField2_ |= 0x00020000;
+                break;
+              } // case 656
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -21513,6 +21561,50 @@ public final class MedicalRecordInspect {
         onChanged();
         return this;
       }
+
+      private int positionStatus_ ;
+      /**
+       * <pre>
+       *默认定位状态 1.使用 2.不使用
+       * </pre>
+       *
+       * <code>int32 positionStatus = 82;</code>
+       * @return The positionStatus.
+       */
+      @java.lang.Override
+      public int getPositionStatus() {
+        return positionStatus_;
+      }
+      /**
+       * <pre>
+       *默认定位状态 1.使用 2.不使用
+       * </pre>
+       *
+       * <code>int32 positionStatus = 82;</code>
+       * @param value The positionStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPositionStatus(int value) {
+
+        positionStatus_ = value;
+        bitField2_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *默认定位状态 1.使用 2.不使用
+       * </pre>
+       *
+       * <code>int32 positionStatus = 82;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPositionStatus() {
+        bitField2_ = (bitField2_ & ~0x00020000);
+        positionStatus_ = 0;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -24111,6 +24203,16 @@ public final class MedicalRecordInspect {
      * @return The inspectSource.
      */
     int getInspectSource();
+
+    /**
+     * <pre>
+     *默认定位状态 1.使用 2.不使用
+     * </pre>
+     *
+     * <code>int32 positionStatus = 80;</code>
+     * @return The positionStatus.
+     */
+    int getPositionStatus();
   }
   /**
    * Protobuf type {@code data.medical.CreateTMedicalRecordInspectRequest}
@@ -27700,6 +27802,21 @@ public final class MedicalRecordInspect {
       return inspectSource_;
     }
 
+    public static final int POSITIONSTATUS_FIELD_NUMBER = 80;
+    private int positionStatus_ = 0;
+    /**
+     * <pre>
+     *默认定位状态 1.使用 2.不使用
+     * </pre>
+     *
+     * <code>int32 positionStatus = 80;</code>
+     * @return The positionStatus.
+     */
+    @java.lang.Override
+    public int getPositionStatus() {
+      return positionStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -27950,6 +28067,9 @@ public final class MedicalRecordInspect {
       }
       if (inspectSource_ != 0) {
         output.writeInt32(79, inspectSource_);
+      }
+      if (positionStatus_ != 0) {
+        output.writeInt32(80, positionStatus_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -28204,6 +28324,10 @@ public final class MedicalRecordInspect {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(79, inspectSource_);
       }
+      if (positionStatus_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(80, positionStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -28377,6 +28501,8 @@ public final class MedicalRecordInspect {
           .equals(other.getBirthday())) return false;
       if (getInspectSource()
           != other.getInspectSource()) return false;
+      if (getPositionStatus()
+          != other.getPositionStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -28546,6 +28672,8 @@ public final class MedicalRecordInspect {
       hash = (53 * hash) + getBirthday().hashCode();
       hash = (37 * hash) + INSPECTSOURCE_FIELD_NUMBER;
       hash = (53 * hash) + getInspectSource();
+      hash = (37 * hash) + POSITIONSTATUS_FIELD_NUMBER;
+      hash = (53 * hash) + getPositionStatus();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -28758,6 +28886,7 @@ public final class MedicalRecordInspect {
         inspectStatus_ = 0;
         birthday_ = "";
         inspectSource_ = 0;
+        positionStatus_ = 0;
         return this;
       }
 
@@ -29037,6 +29166,9 @@ public final class MedicalRecordInspect {
         }
         if (((from_bitField2_ & 0x00004000) != 0)) {
           result.inspectSource_ = inspectSource_;
+        }
+        if (((from_bitField2_ & 0x00008000) != 0)) {
+          result.positionStatus_ = positionStatus_;
         }
       }
 
@@ -29465,6 +29597,9 @@ public final class MedicalRecordInspect {
         if (other.getInspectSource() != 0) {
           setInspectSource(other.getInspectSource());
         }
+        if (other.getPositionStatus() != 0) {
+          setPositionStatus(other.getPositionStatus());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -29886,6 +30021,11 @@ public final class MedicalRecordInspect {
                 bitField2_ |= 0x00004000;
                 break;
               } // case 632
+              case 640: {
+                positionStatus_ = input.readInt32();
+                bitField2_ |= 0x00008000;
+                break;
+              } // case 640
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -36813,6 +36953,50 @@ public final class MedicalRecordInspect {
       public Builder clearInspectSource() {
         bitField2_ = (bitField2_ & ~0x00004000);
         inspectSource_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int positionStatus_ ;
+      /**
+       * <pre>
+       *默认定位状态 1.使用 2.不使用
+       * </pre>
+       *
+       * <code>int32 positionStatus = 80;</code>
+       * @return The positionStatus.
+       */
+      @java.lang.Override
+      public int getPositionStatus() {
+        return positionStatus_;
+      }
+      /**
+       * <pre>
+       *默认定位状态 1.使用 2.不使用
+       * </pre>
+       *
+       * <code>int32 positionStatus = 80;</code>
+       * @param value The positionStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPositionStatus(int value) {
+
+        positionStatus_ = value;
+        bitField2_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *默认定位状态 1.使用 2.不使用
+       * </pre>
+       *
+       * <code>int32 positionStatus = 80;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPositionStatus() {
+        bitField2_ = (bitField2_ & ~0x00008000);
+        positionStatus_ = 0;
         onChanged();
         return this;
       }
@@ -55732,7 +55916,7 @@ public final class MedicalRecordInspect {
       "\006result\030\001 \001(\005\"$\n\021inspectSubRequest\022\017\n\007th" +
       "irdId\030\001 \001(\t\"J\n\022inspectSubResponse\0224\n\007ins" +
       "pect\030\001 \001(\0132#.data.medical.TMedicalRecord" +
-      "Inspect\"\372\017\n\025TMedicalRecordInspect\022\n\n\002id\030" +
+      "Inspect\"\222\020\n\025TMedicalRecordInspect\022\n\n\002id\030" +
       "\001 \001(\003\022\037\n\027medicalOrganizationCode\030\002 \001(\t\022\021" +
       "\n\tpatientId\030\003 \001(\t\022\017\n\007groupId\030\004 \001(\005\022\030\n\020ou" +
       "tpatientNumber\030\005 \001(\t\022\027\n\017inpatientNumber\030" +
@@ -55783,163 +55967,164 @@ public final class MedicalRecordInspect {
       "nspectTypeCode\030L \001(\t\022\027\n\017inspectTypeName\030" +
       "M \001(\t\022\025\n\rreportVersion\030N \001(\t\022\025\n\rinspectS" +
       "tatus\030O \001(\005\022\020\n\010birthday\030P \001(\t\022\025\n\rinspect" +
-      "Source\030Q \001(\005\"-\n\037GetTMedicalRecordInspect" +
-      "Request\022\n\n\002id\030\001 \001(\003\"9\n&GetTMedicalRecord" +
-      "InspectByCheckRequest\022\017\n\007checkId\030\001 \001(\t\"\364" +
-      "\017\n\"CreateTMedicalRecordInspectRequest\022\037\n" +
-      "\027medicalOrganizationCode\030\001 \001(\t\022\021\n\tpatien" +
-      "tId\030\002 \001(\t\022\017\n\007groupId\030\003 \001(\005\022\030\n\020outpatient" +
-      "Number\030\004 \001(\t\022\027\n\017inpatientNumber\030\005 \001(\t\022\023\n" +
-      "\013patientType\030\006 \001(\t\022\023\n\013patientName\030\007 \001(\t\022" +
-      "\013\n\003sex\030\010 \001(\t\022\017\n\007ageYear\030\t \001(\t\022\020\n\010ageMont" +
-      "h\030\n \001(\t\022\r\n\005phone\030\013 \001(\t\022\035\n\025medicalDepartm" +
-      "entName\030\014 \001(\t\022\033\n\023medicalDepartmentId\030\r \001" +
-      "(\t\022\030\n\020hospitalAreaName\030\016 \001(\t\022\022\n\nwardNumb" +
-      "er\030\017 \001(\t\022\021\n\tbedNumber\030\020 \001(\t\022\030\n\020electroni" +
-      "cNumber\030\021 \001(\t\022\036\n\026inspectInstitutionName\030" +
-      "\022 \001(\t\022$\n\034inspectMedicalDepartmentName\030\023 " +
-      "\001(\t\022\025\n\rdiseaseCoding\030\024 \001(\t\022 \n\030diagnosisI" +
-      "nstitutionName\030\025 \001(\t\022\025\n\rdiagnosisDate\030\026 " +
-      "\001(\t\022\016\n\006appeal\030\027 \001(\t\022\030\n\020symptomStartDate\030" +
-      "\030 \001(\t\022\026\n\016symptomEndDate\030\031 \001(\t\022\021\n\tcheckMa" +
-      "rk\030\032 \001(\005\022\025\n\roperationCode\030\033 \001(\t\022\025\n\ropera" +
-      "tionName\030\034 \001(\t\022\035\n\025operationPositionCode\030" +
-      "\035 \001(\t\022#\n\033interventionalMaterialsName\030\036 \001" +
-      "(\t\022\026\n\016operationCount\030\037 \001(\t\022\025\n\roperationD" +
-      "ate\030  \001(\t\022\025\n\rnarcotismCode\030! \001(\t\022\031\n\021narc" +
-      "otismMarkCode\030\" \001(\005\022\033\n\023narcotismDoctorNa" +
-      "me\030# \001(\t\022\020\n\010specimen\030$ \001(\t\022\024\n\014specimenCo" +
-      "de\030% \001(\t\022\026\n\016specimenStatus\030& \001(\t\022\032\n\022spec" +
-      "imenLiquidName\030\' \001(\t\022\024\n\014specimenDate\030( \001" +
-      "(\t\022\032\n\022acceptSpecimenDate\030) \001(\t\022\031\n\021inspec" +
-      "tMethodName\030* \001(\t\022\023\n\013inspectType\030+ \001(\t\022\032" +
-      "\n\022inspectProjectCode\030, \001(\t\022\031\n\021inspectRes" +
-      "ultCode\030- \001(\005\022\025\n\rinspectResult\030. \001(\t\022\031\n\021" +
-      "inspectResultUnit\030/ \001(\t\022\035\n\025inspectTechni" +
-      "cianName\0300 \001(\t\022\031\n\021inspectDoctorName\0301 \001(" +
-      "\t\022\023\n\013inspectDate\0302 \001(\t\022\033\n\023inspectReportN" +
-      "umber\0303 \001(\005\022$\n\034inspectReportInstitutionN" +
-      "ame\0304 \001(\t\022#\n\033inspectReportDepartmentName" +
-      "\0305 \001(\t\022$\n\034inspectReportObjectiveResult\0306" +
-      " \001(\t\022\'\n\037inspectReportSubjectivityResult\030" +
-      "7 \001(\t\022\031\n\021inspectReportNote\0308 \001(\t\022\031\n\021insp" +
-      "ectReportDate\0309 \001(\t\022\030\n\020reportDoctorName\030" +
-      ": \001(\t\022\031\n\021examineDoctorName\030; \001(\t\022\027\n\017symp" +
-      "tomDescribe\030< \001(\t\022\027\n\017operationMethod\030= \001" +
-      "(\t\022\027\n\017narcotismResult\030> \001(\t\022\023\n\013descripti" +
-      "on\030? \001(\t\022\025\n\rquantity_unit\030@ \001(\t\022\016\n\006remar" +
-      "k\030A \001(\t\022\027\n\017diseaseAbstract\030B \001(\t\022\021\n\tobje" +
-      "ctive\030C \001(\t\022\024\n\014outpatientNo\030D \001(\t\022\037\n\027med" +
-      "icalOrganizationName\030E \001(\t\022 \n\030inspectMed" +
-      "icalDoctorName\030F \001(\t\022\031\n\021medicalDoctorNam" +
-      "e\030G \001(\t\022\026\n\016tmcDiseaseName\030H \001(\t\022\033\n\023weste" +
-      "rnMedicineName\030I \001(\t\022\027\n\017inspectTypeCode\030" +
-      "J \001(\t\022\027\n\017inspectTypeName\030K \001(\t\022\025\n\rreport" +
-      "Version\030L \001(\t\022\025\n\rinspectStatus\030M \001(\005\022\020\n\010" +
-      "birthday\030N \001(\t\022\025\n\rinspectSource\030O \001(\005\"5\n" +
-      "#CreateTMedicalRecordInspectResponse\022\016\n\006" +
-      "result\030\001 \001(\005\"\200\020\n\"UpdateTMedicalRecordIns" +
-      "pectRequest\022\n\n\002id\030\001 \001(\003\022\037\n\027medicalOrgani" +
-      "zationCode\030\002 \001(\t\022\021\n\tpatientId\030\003 \001(\t\022\017\n\007g" +
-      "roupId\030\004 \001(\005\022\030\n\020outpatientNumber\030\005 \001(\t\022\027" +
-      "\n\017inpatientNumber\030\006 \001(\t\022\023\n\013patientType\030\007" +
-      " \001(\t\022\023\n\013patientName\030\010 \001(\t\022\013\n\003sex\030\t \001(\t\022\017" +
-      "\n\007ageYear\030\n \001(\t\022\020\n\010ageMonth\030\013 \001(\t\022\r\n\005pho" +
-      "ne\030\014 \001(\t\022\035\n\025medicalDepartmentName\030\r \001(\t\022" +
-      "\033\n\023medicalDepartmentId\030\016 \001(\t\022\030\n\020hospital" +
-      "AreaName\030\017 \001(\t\022\022\n\nwardNumber\030\020 \001(\t\022\021\n\tbe" +
-      "dNumber\030\021 \001(\t\022\030\n\020electronicNumber\030\022 \001(\t\022" +
-      "\036\n\026inspectInstitutionName\030\023 \001(\t\022$\n\034inspe" +
-      "ctMedicalDepartmentName\030\024 \001(\t\022\025\n\rdisease" +
-      "Coding\030\025 \001(\t\022 \n\030diagnosisInstitutionName" +
-      "\030\026 \001(\t\022\025\n\rdiagnosisDate\030\027 \001(\t\022\016\n\006appeal\030" +
-      "\030 \001(\t\022\030\n\020symptomStartDate\030\031 \001(\t\022\026\n\016sympt" +
-      "omEndDate\030\032 \001(\t\022\021\n\tcheckMark\030\033 \001(\005\022\025\n\rop" +
-      "erationCode\030\034 \001(\t\022\025\n\roperationName\030\035 \001(\t" +
-      "\022\035\n\025operationPositionCode\030\036 \001(\t\022#\n\033inter" +
-      "ventionalMaterialsName\030\037 \001(\t\022\026\n\016operatio" +
-      "nCount\030  \001(\t\022\025\n\roperationDate\030! \001(\t\022\025\n\rn" +
-      "arcotismCode\030\" \001(\t\022\031\n\021narcotismMarkCode\030" +
-      "# \001(\005\022\033\n\023narcotismDoctorName\030$ \001(\t\022\020\n\010sp" +
-      "ecimen\030% \001(\t\022\024\n\014specimenCode\030& \001(\t\022\026\n\016sp" +
-      "ecimenStatus\030\' \001(\t\022\032\n\022specimenLiquidName" +
-      "\030( \001(\t\022\024\n\014specimenDate\030) \001(\t\022\032\n\022acceptSp" +
-      "ecimenDate\030* \001(\t\022\031\n\021inspectMethodName\030+ " +
-      "\001(\t\022\023\n\013inspectType\030, \001(\t\022\032\n\022inspectProje" +
-      "ctCode\030- \001(\t\022\031\n\021inspectResultCode\030. \001(\005\022" +
-      "\025\n\rinspectResult\030/ \001(\t\022\031\n\021inspectResultU" +
-      "nit\0300 \001(\t\022\035\n\025inspectTechnicianName\0301 \001(\t" +
-      "\022\031\n\021inspectDoctorName\0302 \001(\t\022\023\n\013inspectDa" +
-      "te\0303 \001(\t\022\033\n\023inspectReportNumber\0304 \001(\005\022$\n" +
-      "\034inspectReportInstitutionName\0305 \001(\t\022#\n\033i" +
-      "nspectReportDepartmentName\0306 \001(\t\022$\n\034insp" +
-      "ectReportObjectiveResult\0307 \001(\t\022\'\n\037inspec" +
-      "tReportSubjectivityResult\0308 \001(\t\022\031\n\021inspe" +
-      "ctReportNote\0309 \001(\t\022\031\n\021inspectReportDate\030" +
-      ": \001(\t\022\030\n\020reportDoctorName\030; \001(\t\022\031\n\021exami" +
-      "neDoctorName\030< \001(\t\022\027\n\017symptomDescribe\030= " +
-      "\001(\t\022\027\n\017operationMethod\030> \001(\t\022\027\n\017narcotis" +
-      "mResult\030? \001(\t\022\023\n\013description\030@ \001(\t\022\025\n\rqu" +
-      "antity_unit\030A \001(\t\022\016\n\006remark\030B \001(\t\022\027\n\017dis" +
-      "easeAbstract\030C \001(\t\022\021\n\tobjective\030D \001(\t\022\024\n" +
-      "\014outpatientNo\030E \001(\t\022\037\n\027medicalOrganizati" +
-      "onName\030F \001(\t\022 \n\030inspectMedicalDoctorName" +
-      "\030G \001(\t\022\031\n\021medicalDoctorName\030H \001(\t\022\026\n\016tmc" +
-      "DiseaseName\030I \001(\t\022\033\n\023westernMedicineName" +
-      "\030J \001(\t\022\027\n\017inspectTypeCode\030K \001(\t\022\027\n\017inspe" +
-      "ctTypeName\030L \001(\t\022\025\n\rreportVersion\030M \001(\t\022" +
-      "\025\n\rinspectStatus\030N \001(\005\022\020\n\010birthday\030O \001(\t" +
-      "\022\025\n\rinspectSource\030P \001(\005\"5\n#UpdateTMedica" +
-      "lRecordInspectResponse\022\016\n\006result\030\001 \001(\005\"\237" +
-      "\001\n!QueryTMedicalRecordInspectRequest\022\n\n\002" +
-      "id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartTime" +
-      "\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005" +
-      "\022\020\n\010pageSize\030\006 \001(\005\022\024\n\014outpatientNo\030\007 \001(\t" +
-      "\"e\n ListMedicalRecordInspectResponse\0222\n\005" +
-      "items\030\001 \003(\0132#.data.medical.TMedicalRecor" +
-      "dInspect\022\r\n\005count\030\002 \001(\003\"\275\001\n\025inspectRepor" +
-      "tResponse\0224\n\007inspect\030\001 \001(\0132#.data.medica" +
-      "l.TMedicalRecordInspect\0226\n\010userInfo\030\002 \001(" +
-      "\0132$.data.medical.TMedicalRecordUserInfo\022" +
-      "6\n\005check\030\003 \001(\0132\'.data.medical.ListInfrar" +
-      "edCheckResponse2\347\n\n\033MedicalRecordInspect" +
-      "Service\022\227\001\n\030GetTMedicalRecordInspect\022-.d" +
-      "ata.medical.GetTMedicalRecordInspectRequ" +
-      "est\032#.data.medical.TMedicalRecordInspect" +
-      "\"\'\202\323\344\223\002!\022\037/v1/medical/record/inspect/{id" +
-      "}\022\256\001\n\033CreateTMedicalRecordInspect\0220.data" +
-      ".medical.CreateTMedicalRecordInspectRequ" +
-      "est\0321.data.medical.CreateTMedicalRecordI" +
-      "nspectResponse\"*\202\323\344\223\002$\"\037/v1/medical/reco" +
-      "rd/inspect/info:\001*\022\256\001\n\033UpdateTMedicalRec" +
-      "ordInspect\0220.data.medical.UpdateTMedical" +
-      "RecordInspectRequest\0321.data.medical.Upda" +
-      "teTMedicalRecordInspectResponse\"*\202\323\344\223\002$\032" +
-      "\037/v1/medical/record/inspect/info:\001*\022\251\001\n\032" +
-      "QueryTMedicalRecordInspect\022/.data.medica" +
-      "l.QueryTMedicalRecordInspectRequest\032..da" +
-      "ta.medical.ListMedicalRecordInspectRespo" +
-      "nse\"*\202\323\344\223\002$\"\037/v1/medical/record/inspect/" +
-      "list:\001*\022\242\001\n\021GetInspectByCheck\0224.data.med" +
-      "ical.GetTMedicalRecordInspectByCheckRequ" +
-      "est\032#.data.medical.inspectReportResponse" +
-      "\"2\202\323\344\223\002,\022*/v1/medical/record/inspect/che" +
-      "ck/{checkId}\022S\n\nsubInspect\022\037.data.medica" +
-      "l.inspectSubRequest\032 .data.medical.inspe" +
-      "ctSubResponse\"\0000\001\022\336\001\n*batchUpdateTMedica" +
-      "lRecordInspectByCheckIds\022>.data.medical." +
-      "BatchUpdateTMedicalRecordInspectByCheckI" +
-      "dRequest\032?.data.medical.BatchUpdateTMedi" +
-      "calRecordInspectByCheckIdResponse\"/\202\323\344\223\002" +
-      ")\032$/v1/medical/record/inspect/check_ids:" +
-      "\001*\022\304\001\n$UpdateTMedicalRecordInspectByChec" +
-      "kId\0229.data.medical.UpdateTMedicalRecordI" +
-      "nspectByCheckIdRequest\0321.data.medical.Up" +
-      "dateTMedicalRecordInspectResponse\".\202\323\344\223\002" +
-      "(\032#/v1/medical/record/inspect/check_id:\001" +
-      "*BL\n\014data.medicalB\024MedicalRecordInspectZ" +
-      "&gitlab.yzygs.com/physician/idl/go/datab" +
-      "\006proto3"
+      "Source\030Q \001(\005\022\026\n\016positionStatus\030R \001(\005\"-\n\037" +
+      "GetTMedicalRecordInspectRequest\022\n\n\002id\030\001 " +
+      "\001(\003\"9\n&GetTMedicalRecordInspectByCheckRe" +
+      "quest\022\017\n\007checkId\030\001 \001(\t\"\214\020\n\"CreateTMedica" +
+      "lRecordInspectRequest\022\037\n\027medicalOrganiza" +
+      "tionCode\030\001 \001(\t\022\021\n\tpatientId\030\002 \001(\t\022\017\n\007gro" +
+      "upId\030\003 \001(\005\022\030\n\020outpatientNumber\030\004 \001(\t\022\027\n\017" +
+      "inpatientNumber\030\005 \001(\t\022\023\n\013patientType\030\006 \001" +
+      "(\t\022\023\n\013patientName\030\007 \001(\t\022\013\n\003sex\030\010 \001(\t\022\017\n\007" +
+      "ageYear\030\t \001(\t\022\020\n\010ageMonth\030\n \001(\t\022\r\n\005phone" +
+      "\030\013 \001(\t\022\035\n\025medicalDepartmentName\030\014 \001(\t\022\033\n" +
+      "\023medicalDepartmentId\030\r \001(\t\022\030\n\020hospitalAr" +
+      "eaName\030\016 \001(\t\022\022\n\nwardNumber\030\017 \001(\t\022\021\n\tbedN" +
+      "umber\030\020 \001(\t\022\030\n\020electronicNumber\030\021 \001(\t\022\036\n" +
+      "\026inspectInstitutionName\030\022 \001(\t\022$\n\034inspect" +
+      "MedicalDepartmentName\030\023 \001(\t\022\025\n\rdiseaseCo" +
+      "ding\030\024 \001(\t\022 \n\030diagnosisInstitutionName\030\025" +
+      " \001(\t\022\025\n\rdiagnosisDate\030\026 \001(\t\022\016\n\006appeal\030\027 " +
+      "\001(\t\022\030\n\020symptomStartDate\030\030 \001(\t\022\026\n\016symptom" +
+      "EndDate\030\031 \001(\t\022\021\n\tcheckMark\030\032 \001(\005\022\025\n\roper" +
+      "ationCode\030\033 \001(\t\022\025\n\roperationName\030\034 \001(\t\022\035" +
+      "\n\025operationPositionCode\030\035 \001(\t\022#\n\033interve" +
+      "ntionalMaterialsName\030\036 \001(\t\022\026\n\016operationC" +
+      "ount\030\037 \001(\t\022\025\n\roperationDate\030  \001(\t\022\025\n\rnar" +
+      "cotismCode\030! \001(\t\022\031\n\021narcotismMarkCode\030\" " +
+      "\001(\005\022\033\n\023narcotismDoctorName\030# \001(\t\022\020\n\010spec" +
+      "imen\030$ \001(\t\022\024\n\014specimenCode\030% \001(\t\022\026\n\016spec" +
+      "imenStatus\030& \001(\t\022\032\n\022specimenLiquidName\030\'" +
+      " \001(\t\022\024\n\014specimenDate\030( \001(\t\022\032\n\022acceptSpec" +
+      "imenDate\030) \001(\t\022\031\n\021inspectMethodName\030* \001(" +
+      "\t\022\023\n\013inspectType\030+ \001(\t\022\032\n\022inspectProject" +
+      "Code\030, \001(\t\022\031\n\021inspectResultCode\030- \001(\005\022\025\n" +
+      "\rinspectResult\030. \001(\t\022\031\n\021inspectResultUni" +
+      "t\030/ \001(\t\022\035\n\025inspectTechnicianName\0300 \001(\t\022\031" +
+      "\n\021inspectDoctorName\0301 \001(\t\022\023\n\013inspectDate" +
+      "\0302 \001(\t\022\033\n\023inspectReportNumber\0303 \001(\005\022$\n\034i" +
+      "nspectReportInstitutionName\0304 \001(\t\022#\n\033ins" +
+      "pectReportDepartmentName\0305 \001(\t\022$\n\034inspec" +
+      "tReportObjectiveResult\0306 \001(\t\022\'\n\037inspectR" +
+      "eportSubjectivityResult\0307 \001(\t\022\031\n\021inspect" +
+      "ReportNote\0308 \001(\t\022\031\n\021inspectReportDate\0309 " +
+      "\001(\t\022\030\n\020reportDoctorName\030: \001(\t\022\031\n\021examine" +
+      "DoctorName\030; \001(\t\022\027\n\017symptomDescribe\030< \001(" +
+      "\t\022\027\n\017operationMethod\030= \001(\t\022\027\n\017narcotismR" +
+      "esult\030> \001(\t\022\023\n\013description\030? \001(\t\022\025\n\rquan" +
+      "tity_unit\030@ \001(\t\022\016\n\006remark\030A \001(\t\022\027\n\017disea" +
+      "seAbstract\030B \001(\t\022\021\n\tobjective\030C \001(\t\022\024\n\014o" +
+      "utpatientNo\030D \001(\t\022\037\n\027medicalOrganization" +
+      "Name\030E \001(\t\022 \n\030inspectMedicalDoctorName\030F" +
+      " \001(\t\022\031\n\021medicalDoctorName\030G \001(\t\022\026\n\016tmcDi" +
+      "seaseName\030H \001(\t\022\033\n\023westernMedicineName\030I" +
+      " \001(\t\022\027\n\017inspectTypeCode\030J \001(\t\022\027\n\017inspect" +
+      "TypeName\030K \001(\t\022\025\n\rreportVersion\030L \001(\t\022\025\n" +
+      "\rinspectStatus\030M \001(\005\022\020\n\010birthday\030N \001(\t\022\025" +
+      "\n\rinspectSource\030O \001(\005\022\026\n\016positionStatus\030" +
+      "P \001(\005\"5\n#CreateTMedicalRecordInspectResp" +
+      "onse\022\016\n\006result\030\001 \001(\005\"\200\020\n\"UpdateTMedicalR" +
+      "ecordInspectRequest\022\n\n\002id\030\001 \001(\003\022\037\n\027medic" +
+      "alOrganizationCode\030\002 \001(\t\022\021\n\tpatientId\030\003 " +
+      "\001(\t\022\017\n\007groupId\030\004 \001(\005\022\030\n\020outpatientNumber" +
+      "\030\005 \001(\t\022\027\n\017inpatientNumber\030\006 \001(\t\022\023\n\013patie" +
+      "ntType\030\007 \001(\t\022\023\n\013patientName\030\010 \001(\t\022\013\n\003sex" +
+      "\030\t \001(\t\022\017\n\007ageYear\030\n \001(\t\022\020\n\010ageMonth\030\013 \001(" +
+      "\t\022\r\n\005phone\030\014 \001(\t\022\035\n\025medicalDepartmentNam" +
+      "e\030\r \001(\t\022\033\n\023medicalDepartmentId\030\016 \001(\t\022\030\n\020" +
+      "hospitalAreaName\030\017 \001(\t\022\022\n\nwardNumber\030\020 \001" +
+      "(\t\022\021\n\tbedNumber\030\021 \001(\t\022\030\n\020electronicNumbe" +
+      "r\030\022 \001(\t\022\036\n\026inspectInstitutionName\030\023 \001(\t\022" +
+      "$\n\034inspectMedicalDepartmentName\030\024 \001(\t\022\025\n" +
+      "\rdiseaseCoding\030\025 \001(\t\022 \n\030diagnosisInstitu" +
+      "tionName\030\026 \001(\t\022\025\n\rdiagnosisDate\030\027 \001(\t\022\016\n" +
+      "\006appeal\030\030 \001(\t\022\030\n\020symptomStartDate\030\031 \001(\t\022" +
+      "\026\n\016symptomEndDate\030\032 \001(\t\022\021\n\tcheckMark\030\033 \001" +
+      "(\005\022\025\n\roperationCode\030\034 \001(\t\022\025\n\roperationNa" +
+      "me\030\035 \001(\t\022\035\n\025operationPositionCode\030\036 \001(\t\022" +
+      "#\n\033interventionalMaterialsName\030\037 \001(\t\022\026\n\016" +
+      "operationCount\030  \001(\t\022\025\n\roperationDate\030! " +
+      "\001(\t\022\025\n\rnarcotismCode\030\" \001(\t\022\031\n\021narcotismM" +
+      "arkCode\030# \001(\005\022\033\n\023narcotismDoctorName\030$ \001" +
+      "(\t\022\020\n\010specimen\030% \001(\t\022\024\n\014specimenCode\030& \001" +
+      "(\t\022\026\n\016specimenStatus\030\' \001(\t\022\032\n\022specimenLi" +
+      "quidName\030( \001(\t\022\024\n\014specimenDate\030) \001(\t\022\032\n\022" +
+      "acceptSpecimenDate\030* \001(\t\022\031\n\021inspectMetho" +
+      "dName\030+ \001(\t\022\023\n\013inspectType\030, \001(\t\022\032\n\022insp" +
+      "ectProjectCode\030- \001(\t\022\031\n\021inspectResultCod" +
+      "e\030. \001(\005\022\025\n\rinspectResult\030/ \001(\t\022\031\n\021inspec" +
+      "tResultUnit\0300 \001(\t\022\035\n\025inspectTechnicianNa" +
+      "me\0301 \001(\t\022\031\n\021inspectDoctorName\0302 \001(\t\022\023\n\013i" +
+      "nspectDate\0303 \001(\t\022\033\n\023inspectReportNumber\030" +
+      "4 \001(\005\022$\n\034inspectReportInstitutionName\0305 " +
+      "\001(\t\022#\n\033inspectReportDepartmentName\0306 \001(\t" +
+      "\022$\n\034inspectReportObjectiveResult\0307 \001(\t\022\'" +
+      "\n\037inspectReportSubjectivityResult\0308 \001(\t\022" +
+      "\031\n\021inspectReportNote\0309 \001(\t\022\031\n\021inspectRep" +
+      "ortDate\030: \001(\t\022\030\n\020reportDoctorName\030; \001(\t\022" +
+      "\031\n\021examineDoctorName\030< \001(\t\022\027\n\017symptomDes" +
+      "cribe\030= \001(\t\022\027\n\017operationMethod\030> \001(\t\022\027\n\017" +
+      "narcotismResult\030? \001(\t\022\023\n\013description\030@ \001" +
+      "(\t\022\025\n\rquantity_unit\030A \001(\t\022\016\n\006remark\030B \001(" +
+      "\t\022\027\n\017diseaseAbstract\030C \001(\t\022\021\n\tobjective\030" +
+      "D \001(\t\022\024\n\014outpatientNo\030E \001(\t\022\037\n\027medicalOr" +
+      "ganizationName\030F \001(\t\022 \n\030inspectMedicalDo" +
+      "ctorName\030G \001(\t\022\031\n\021medicalDoctorName\030H \001(" +
+      "\t\022\026\n\016tmcDiseaseName\030I \001(\t\022\033\n\023westernMedi" +
+      "cineName\030J \001(\t\022\027\n\017inspectTypeCode\030K \001(\t\022" +
+      "\027\n\017inspectTypeName\030L \001(\t\022\025\n\rreportVersio" +
+      "n\030M \001(\t\022\025\n\rinspectStatus\030N \001(\005\022\020\n\010birthd" +
+      "ay\030O \001(\t\022\025\n\rinspectSource\030P \001(\005\"5\n#Updat" +
+      "eTMedicalRecordInspectResponse\022\016\n\006result" +
+      "\030\001 \001(\005\"\237\001\n!QueryTMedicalRecordInspectReq" +
+      "uest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\ts" +
+      "tartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageN" +
+      "um\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\022\024\n\014outpatient" +
+      "No\030\007 \001(\t\"e\n ListMedicalRecordInspectResp" +
+      "onse\0222\n\005items\030\001 \003(\0132#.data.medical.TMedi" +
+      "calRecordInspect\022\r\n\005count\030\002 \001(\003\"\275\001\n\025insp" +
+      "ectReportResponse\0224\n\007inspect\030\001 \001(\0132#.dat" +
+      "a.medical.TMedicalRecordInspect\0226\n\010userI" +
+      "nfo\030\002 \001(\0132$.data.medical.TMedicalRecordU" +
+      "serInfo\0226\n\005check\030\003 \001(\0132\'.data.medical.Li" +
+      "stInfraredCheckResponse2\347\n\n\033MedicalRecor" +
+      "dInspectService\022\227\001\n\030GetTMedicalRecordIns" +
+      "pect\022-.data.medical.GetTMedicalRecordIns" +
+      "pectRequest\032#.data.medical.TMedicalRecor" +
+      "dInspect\"\'\202\323\344\223\002!\022\037/v1/medical/record/ins" +
+      "pect/{id}\022\256\001\n\033CreateTMedicalRecordInspec" +
+      "t\0220.data.medical.CreateTMedicalRecordIns" +
+      "pectRequest\0321.data.medical.CreateTMedica" +
+      "lRecordInspectResponse\"*\202\323\344\223\002$\"\037/v1/medi" +
+      "cal/record/inspect/info:\001*\022\256\001\n\033UpdateTMe" +
+      "dicalRecordInspect\0220.data.medical.Update" +
+      "TMedicalRecordInspectRequest\0321.data.medi" +
+      "cal.UpdateTMedicalRecordInspectResponse\"" +
+      "*\202\323\344\223\002$\032\037/v1/medical/record/inspect/info" +
+      ":\001*\022\251\001\n\032QueryTMedicalRecordInspect\022/.dat" +
+      "a.medical.QueryTMedicalRecordInspectRequ" +
+      "est\032..data.medical.ListMedicalRecordInsp" +
+      "ectResponse\"*\202\323\344\223\002$\"\037/v1/medical/record/" +
+      "inspect/list:\001*\022\242\001\n\021GetInspectByCheck\0224." +
+      "data.medical.GetTMedicalRecordInspectByC" +
+      "heckRequest\032#.data.medical.inspectReport" +
+      "Response\"2\202\323\344\223\002,\022*/v1/medical/record/ins" +
+      "pect/check/{checkId}\022S\n\nsubInspect\022\037.dat" +
+      "a.medical.inspectSubRequest\032 .data.medic" +
+      "al.inspectSubResponse\"\0000\001\022\336\001\n*batchUpdat" +
+      "eTMedicalRecordInspectByCheckIds\022>.data." +
+      "medical.BatchUpdateTMedicalRecordInspect" +
+      "ByCheckIdRequest\032?.data.medical.BatchUpd" +
+      "ateTMedicalRecordInspectByCheckIdRespons" +
+      "e\"/\202\323\344\223\002)\032$/v1/medical/record/inspect/ch" +
+      "eck_ids:\001*\022\304\001\n$UpdateTMedicalRecordInspe" +
+      "ctByCheckId\0229.data.medical.UpdateTMedica" +
+      "lRecordInspectByCheckIdRequest\0321.data.me" +
+      "dical.UpdateTMedicalRecordInspectRespons" +
+      "e\".\202\323\344\223\002(\032#/v1/medical/record/inspect/ch" +
+      "eck_id:\001*BL\n\014data.medicalB\024MedicalRecord" +
+      "InspectZ&gitlab.yzygs.com/physician/idl/" +
+      "go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -55989,7 +56174,7 @@ public final class MedicalRecordInspect {
     internal_static_data_medical_TMedicalRecordInspect_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TMedicalRecordInspect_descriptor,
-        new java.lang.String[] { "Id", "MedicalOrganizationCode", "PatientId", "GroupId", "OutpatientNumber", "InpatientNumber", "PatientType", "PatientName", "Sex", "AgeYear", "AgeMonth", "Phone", "MedicalDepartmentName", "MedicalDepartmentId", "HospitalAreaName", "WardNumber", "BedNumber", "ElectronicNumber", "InspectInstitutionName", "InspectMedicalDepartmentName", "DiseaseCoding", "DiagnosisInstitutionName", "DiagnosisDate", "Appeal", "SymptomStartDate", "SymptomEndDate", "CheckMark", "OperationCode", "OperationName", "OperationPositionCode", "InterventionalMaterialsName", "OperationCount", "OperationDate", "NarcotismCode", "NarcotismMarkCode", "NarcotismDoctorName", "Specimen", "SpecimenCode", "SpecimenStatus", "SpecimenLiquidName", "SpecimenDate", "AcceptSpecimenDate", "InspectMethodName", "InspectType", "InspectProjectCode", "InspectResultCode", "InspectResult", "InspectResultUnit", "InspectTechnicianName", "InspectDoctorName", "InspectDate", "InspectReportNumber", "InspectReportInstitutionName", "InspectReportDepartmentName", "InspectReportObjectiveResult", "InspectReportSubjectivityResult", "InspectReportNote", "InspectReportDate", "ReportDoctorName", "ExamineDoctorName", "SymptomDescribe", "OperationMethod", "NarcotismResult", "Description", "CreateTime", "UpdateTime", "QuantityUnit", "Remark", "DiseaseAbstract", "Objective", "OutpatientNo", "InspectMedicalDoctorName", "MedicalDoctorName", "TmcDiseaseName", "WesternMedicineName", "InspectTypeCode", "InspectTypeName", "ReportVersion", "InspectStatus", "Birthday", "InspectSource", });
+        new java.lang.String[] { "Id", "MedicalOrganizationCode", "PatientId", "GroupId", "OutpatientNumber", "InpatientNumber", "PatientType", "PatientName", "Sex", "AgeYear", "AgeMonth", "Phone", "MedicalDepartmentName", "MedicalDepartmentId", "HospitalAreaName", "WardNumber", "BedNumber", "ElectronicNumber", "InspectInstitutionName", "InspectMedicalDepartmentName", "DiseaseCoding", "DiagnosisInstitutionName", "DiagnosisDate", "Appeal", "SymptomStartDate", "SymptomEndDate", "CheckMark", "OperationCode", "OperationName", "OperationPositionCode", "InterventionalMaterialsName", "OperationCount", "OperationDate", "NarcotismCode", "NarcotismMarkCode", "NarcotismDoctorName", "Specimen", "SpecimenCode", "SpecimenStatus", "SpecimenLiquidName", "SpecimenDate", "AcceptSpecimenDate", "InspectMethodName", "InspectType", "InspectProjectCode", "InspectResultCode", "InspectResult", "InspectResultUnit", "InspectTechnicianName", "InspectDoctorName", "InspectDate", "InspectReportNumber", "InspectReportInstitutionName", "InspectReportDepartmentName", "InspectReportObjectiveResult", "InspectReportSubjectivityResult", "InspectReportNote", "InspectReportDate", "ReportDoctorName", "ExamineDoctorName", "SymptomDescribe", "OperationMethod", "NarcotismResult", "Description", "CreateTime", "UpdateTime", "QuantityUnit", "Remark", "DiseaseAbstract", "Objective", "OutpatientNo", "InspectMedicalDoctorName", "MedicalDoctorName", "TmcDiseaseName", "WesternMedicineName", "InspectTypeCode", "InspectTypeName", "ReportVersion", "InspectStatus", "Birthday", "InspectSource", "PositionStatus", });
     internal_static_data_medical_GetTMedicalRecordInspectRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_GetTMedicalRecordInspectRequest_fieldAccessorTable = new
@@ -56007,7 +56192,7 @@ public final class MedicalRecordInspect {
     internal_static_data_medical_CreateTMedicalRecordInspectRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordInspectRequest_descriptor,
-        new java.lang.String[] { "MedicalOrganizationCode", "PatientId", "GroupId", "OutpatientNumber", "InpatientNumber", "PatientType", "PatientName", "Sex", "AgeYear", "AgeMonth", "Phone", "MedicalDepartmentName", "MedicalDepartmentId", "HospitalAreaName", "WardNumber", "BedNumber", "ElectronicNumber", "InspectInstitutionName", "InspectMedicalDepartmentName", "DiseaseCoding", "DiagnosisInstitutionName", "DiagnosisDate", "Appeal", "SymptomStartDate", "SymptomEndDate", "CheckMark", "OperationCode", "OperationName", "OperationPositionCode", "InterventionalMaterialsName", "OperationCount", "OperationDate", "NarcotismCode", "NarcotismMarkCode", "NarcotismDoctorName", "Specimen", "SpecimenCode", "SpecimenStatus", "SpecimenLiquidName", "SpecimenDate", "AcceptSpecimenDate", "InspectMethodName", "InspectType", "InspectProjectCode", "InspectResultCode", "InspectResult", "InspectResultUnit", "InspectTechnicianName", "InspectDoctorName", "InspectDate", "InspectReportNumber", "InspectReportInstitutionName", "InspectReportDepartmentName", "InspectReportObjectiveResult", "InspectReportSubjectivityResult", "InspectReportNote", "InspectReportDate", "ReportDoctorName", "ExamineDoctorName", "SymptomDescribe", "OperationMethod", "NarcotismResult", "Description", "QuantityUnit", "Remark", "DiseaseAbstract", "Objective", "OutpatientNo", "MedicalOrganizationName", "InspectMedicalDoctorName", "MedicalDoctorName", "TmcDiseaseName", "WesternMedicineName", "InspectTypeCode", "InspectTypeName", "ReportVersion", "InspectStatus", "Birthday", "InspectSource", });
+        new java.lang.String[] { "MedicalOrganizationCode", "PatientId", "GroupId", "OutpatientNumber", "InpatientNumber", "PatientType", "PatientName", "Sex", "AgeYear", "AgeMonth", "Phone", "MedicalDepartmentName", "MedicalDepartmentId", "HospitalAreaName", "WardNumber", "BedNumber", "ElectronicNumber", "InspectInstitutionName", "InspectMedicalDepartmentName", "DiseaseCoding", "DiagnosisInstitutionName", "DiagnosisDate", "Appeal", "SymptomStartDate", "SymptomEndDate", "CheckMark", "OperationCode", "OperationName", "OperationPositionCode", "InterventionalMaterialsName", "OperationCount", "OperationDate", "NarcotismCode", "NarcotismMarkCode", "NarcotismDoctorName", "Specimen", "SpecimenCode", "SpecimenStatus", "SpecimenLiquidName", "SpecimenDate", "AcceptSpecimenDate", "InspectMethodName", "InspectType", "InspectProjectCode", "InspectResultCode", "InspectResult", "InspectResultUnit", "InspectTechnicianName", "InspectDoctorName", "InspectDate", "InspectReportNumber", "InspectReportInstitutionName", "InspectReportDepartmentName", "InspectReportObjectiveResult", "InspectReportSubjectivityResult", "InspectReportNote", "InspectReportDate", "ReportDoctorName", "ExamineDoctorName", "SymptomDescribe", "OperationMethod", "NarcotismResult", "Description", "QuantityUnit", "Remark", "DiseaseAbstract", "Objective", "OutpatientNo", "MedicalOrganizationName", "InspectMedicalDoctorName", "MedicalDoctorName", "TmcDiseaseName", "WesternMedicineName", "InspectTypeCode", "InspectTypeName", "ReportVersion", "InspectStatus", "Birthday", "InspectSource", "PositionStatus", });
     internal_static_data_medical_CreateTMedicalRecordInspectResponse_descriptor =
       getDescriptor().getMessageTypes().get(10);
     internal_static_data_medical_CreateTMedicalRecordInspectResponse_fieldAccessorTable = new

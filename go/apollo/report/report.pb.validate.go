@@ -378,3 +378,209 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MechanismCheckReqValidationError{}
+
+// Validate checks the field values on GetByReportIdReq with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *GetByReportIdReq) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetByReportIdReq with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetByReportIdReqMultiError, or nil if none found.
+func (m *GetByReportIdReq) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetByReportIdReq) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ReportId
+
+	if len(errors) > 0 {
+		return GetByReportIdReqMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetByReportIdReqMultiError is an error wrapping multiple validation errors
+// returned by GetByReportIdReq.ValidateAll() if the designated constraints
+// aren't met.
+type GetByReportIdReqMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetByReportIdReqMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetByReportIdReqMultiError) AllErrors() []error { return m }
+
+// GetByReportIdReqValidationError is the validation error returned by
+// GetByReportIdReq.Validate if the designated constraints aren't met.
+type GetByReportIdReqValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetByReportIdReqValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetByReportIdReqValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetByReportIdReqValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetByReportIdReqValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetByReportIdReqValidationError) ErrorName() string { return "GetByReportIdReqValidationError" }
+
+// Error satisfies the builtin error interface
+func (e GetByReportIdReqValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetByReportIdReq.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetByReportIdReqValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetByReportIdReqValidationError{}
+
+// Validate checks the field values on GetByReportIdResp with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *GetByReportIdResp) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetByReportIdResp with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetByReportIdRespMultiError, or nil if none found.
+func (m *GetByReportIdResp) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetByReportIdResp) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Result
+
+	if len(errors) > 0 {
+		return GetByReportIdRespMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetByReportIdRespMultiError is an error wrapping multiple validation errors
+// returned by GetByReportIdResp.ValidateAll() if the designated constraints
+// aren't met.
+type GetByReportIdRespMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetByReportIdRespMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetByReportIdRespMultiError) AllErrors() []error { return m }
+
+// GetByReportIdRespValidationError is the validation error returned by
+// GetByReportIdResp.Validate if the designated constraints aren't met.
+type GetByReportIdRespValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetByReportIdRespValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetByReportIdRespValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetByReportIdRespValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetByReportIdRespValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetByReportIdRespValidationError) ErrorName() string {
+	return "GetByReportIdRespValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetByReportIdRespValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetByReportIdResp.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetByReportIdRespValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetByReportIdRespValidationError{}

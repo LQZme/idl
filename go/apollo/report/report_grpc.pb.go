@@ -25,6 +25,8 @@ const _ = grpc.SupportPackageIsVersion7
 type ReportServiceClient interface {
 	// 报告列表
 	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error)
+	// 根据报告id获取报告信息
+	GetByReportId(ctx context.Context, in *GetByReportIdReq, opts ...grpc.CallOption) (*GetByReportIdResp, error)
 }
 
 type reportServiceClient struct {
@@ -44,12 +46,23 @@ func (c *reportServiceClient) List(ctx context.Context, in *emptypb.Empty, opts 
 	return out, nil
 }
 
+func (c *reportServiceClient) GetByReportId(ctx context.Context, in *GetByReportIdReq, opts ...grpc.CallOption) (*GetByReportIdResp, error) {
+	out := new(GetByReportIdResp)
+	err := c.cc.Invoke(ctx, "/apollo.report.ReportService/GetByReportId", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ReportServiceServer is the server API for ReportService service.
 // All implementations must embed UnimplementedReportServiceServer
 // for forward compatibility
 type ReportServiceServer interface {
 	// 报告列表
 	List(context.Context, *emptypb.Empty) (*ListResponse, error)
+	// 根据报告id获取报告信息
+	GetByReportId(context.Context, *GetByReportIdReq) (*GetByReportIdResp, error)
 	mustEmbedUnimplementedReportServiceServer()
 }
 
@@ -59,6 +72,9 @@ type UnimplementedReportServiceServer struct {
 
 func (UnimplementedReportServiceServer) List(context.Context, *emptypb.Empty) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
+}
+func (UnimplementedReportServiceServer) GetByReportId(context.Context, *GetByReportIdReq) (*GetByReportIdResp, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetByReportId not implemented")
 }
 func (UnimplementedReportServiceServer) mustEmbedUnimplementedReportServiceServer() {}
 
@@ -91,6 +107,24 @@ func _ReportService_List_Handler(srv interface{}, ctx context.Context, dec func(
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ReportService_GetByReportId_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetByReportIdReq)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ReportServiceServer).GetByReportId(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.report.ReportService/GetByReportId",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ReportServiceServer).GetByReportId(ctx, req.(*GetByReportIdReq))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ReportService_ServiceDesc is the grpc.ServiceDesc for ReportService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -101,6 +135,10 @@ var ReportService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "List",
 			Handler:    _ReportService_List_Handler,
+		},
+		{
+			MethodName: "GetByReportId",
+			Handler:    _ReportService_GetByReportId_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

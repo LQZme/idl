@@ -2865,6 +2865,40 @@
 				]
 			}
 		},
+		"/openapi/v1/department/add": {
+			"post": {
+				"operationId": "Openapi_DepartmentCreate",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/departmentDepartmentAddRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建科室",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/device/create_bind": {
 			"post": {
 				"operationId": "Openapi_AddDeviceAndBindMechanism",
@@ -3561,7 +3595,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/thalloAuthorizeCreate"
+							"$ref": "#/definitions/thalloAuthExternalTreatmentPlanTypeRequest"
 						}
 					}
 				],
@@ -3580,7 +3614,7 @@
 						}
 					}
 				},
-				"summary": "授权外治方案",
+				"summary": "授权外治方案类型",
 				"tags": [
 					"Openapi"
 				]
@@ -3706,6 +3740,40 @@
 					}
 				},
 				"summary": "获取机构信息",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/mechanism_info": {
+			"post": {
+				"operationId": "Openapi_SaveMechanismInfo",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mechanism_infoSaveMechanismInfoParams"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新机构信息",
 				"tags": [
 					"Openapi"
 				]
@@ -5034,6 +5102,38 @@
 				]
 			}
 		},
+		"/openapi/v1/report/{report_id}": {
+			"get": {
+				"operationId": "Openapi_InfraredMedicalReport",
+				"parameters": [
+					{
+						"description": "报告id",
+						"in": "path",
+						"name": "report_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/reportGetByReportIdResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据报告id获取报告结构化数据",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/syndrome/search": {
 			"get": {
 				"operationId": "Openapi_SyndromeSearch",
@@ -5060,6 +5160,40 @@
 					}
 				},
 				"summary": "证候字典搜索",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/webhook_config": {
+			"post": {
+				"operationId": "Openapi_SaveWebhookConfig",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mechanism_model_configSaveWebhookConfigRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构只保存webhook配置",
 				"tags": [
 					"Openapi"
 				]
@@ -23491,6 +23625,40 @@
 					"UserService"
 				]
 			}
+		},
+		"/v1/webhook_config": {
+			"post": {
+				"operationId": "MechanismModelConfigService_SaveWebhookConfig",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mechanism_model_configSaveWebhookConfigRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构只保存webhook配置",
+				"tags": [
+					"MechanismModelConfigService"
+				]
+			}
 		}
 	},
 	"definitions": {
@@ -23548,6 +23716,20 @@
 				},
 				"statusShow": {
 					"title": "执行状态描述",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"AuthExternalTreatmentPlanTypeRequestMechanismType": {
+			"properties": {
+				"plan_type_id": {
+					"format": "int32",
+					"title": "关联外治分类id",
+					"type": "integer"
+				},
+				"plan_type_name": {
+					"title": "外治分类名称",
 					"type": "string"
 				}
 			},
@@ -25318,6 +25500,74 @@
 				},
 				"remark": {
 					"title": "备注",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apollomechanism_configConfigItems": {
+			"properties": {
+				"config_code": {
+					"title": "配置唯一标识",
+					"type": "string"
+				},
+				"config_name": {
+					"title": "配置名称",
+					"type": "string"
+				},
+				"config_type": {
+					"title": "配置类型 'switch','select','text'",
+					"type": "string"
+				},
+				"config_value": {
+					"title": "配置值",
+					"type": "string"
+				},
+				"dict_name": {
+					"title": "字典名称",
+					"type": "string"
+				},
+				"dict_type": {
+					"title": "字典类型  'check' 检查",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "id",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "操作时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"report_versions": {
+					"items": {
+						"$ref": "#/definitions/apollomechanism_configReportVersion",
+						"type": "object"
+					},
+					"title": "关联报告 = 4;",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apollomechanism_configReportVersion": {
+			"properties": {
+				"report_name": {
+					"title": "报告名称",
+					"type": "string"
+				},
+				"report_version": {
+					"title": "报告版本",
+					"type": "string"
+				},
+				"report_version_id": {
+					"format": "int64",
+					"title": "报告id",
 					"type": "string"
 				}
 			},
@@ -33714,6 +33964,10 @@
 					"title": "处方名称",
 					"type": "string"
 				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
 				"prescription_doctor": {
 					"title": "处方医生",
 					"type": "string"
@@ -35557,7 +35811,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/mechanism_configConfigItems",
+						"$ref": "#/definitions/apollomechanism_configConfigItems",
 						"type": "object"
 					},
 					"type": "array"
@@ -35926,6 +36180,11 @@
 		},
 		"mechanism_model_configConfigItems": {
 			"properties": {
+				"auto_publish": {
+					"format": "int64",
+					"title": "是否自动发布",
+					"type": "string"
+				},
 				"config_code": {
 					"title": "配置唯一标识",
 					"type": "string"
@@ -35976,6 +36235,11 @@
 		},
 		"mechanism_model_configGetCheckConfigResponse": {
 			"properties": {
+				"default_position": {
+					"format": "int64",
+					"title": "使用默认定位生成报告",
+					"type": "string"
+				},
 				"items": {
 					"items": {
 						"$ref": "#/definitions/mechanism_model_configConfigItems",
@@ -35999,6 +36263,19 @@
 				},
 				"mechanism_code": {
 					"title": "机构code",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_model_configHeader": {
+			"properties": {
+				"key": {
+					"title": "请求头key",
+					"type": "string"
+				},
+				"value": {
+					"title": "请求头value",
 					"type": "string"
 				}
 			},
@@ -36072,6 +36349,57 @@
 				}
 			},
 			"title": "保存配置请求",
+			"type": "object"
+		},
+		"mechanism_model_configSaveWebhookConfigItem": {
+			"properties": {
+				"header": {
+					"items": {
+						"$ref": "#/definitions/mechanism_model_configHeader",
+						"type": "object"
+					},
+					"title": "请求头",
+					"type": "array"
+				},
+				"request_method": {
+					"title": "请求方法",
+					"type": "string"
+				},
+				"timeout": {
+					"format": "int32",
+					"title": "超时时间",
+					"type": "integer"
+				},
+				"url": {
+					"title": "请求地址",
+					"type": "string"
+				},
+				"webhook_type": {
+					"title": "webhook类型",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_model_configSaveWebhookConfigRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mechanism_model_configSaveWebhookConfigItem",
+						"type": "object"
+					},
+					"title": "webhook配置",
+					"type": "array"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"medicalAlgoReceiveFinishResponse": {
@@ -36993,6 +37321,11 @@
 				"phone": {
 					"title": "电话号码",
 					"type": "string"
+				},
+				"positionStatus": {
+					"format": "int32",
+					"title": "默认定位状态 1.使用 2.不使用",
+					"type": "integer"
 				},
 				"quantity_unit": {
 					"title": "数量单位",
@@ -41682,6 +42015,11 @@
 				"phone": {
 					"title": "电话号码",
 					"type": "string"
+				},
+				"positionStatus": {
+					"format": "int32",
+					"title": "默认定位状态 1.使用 2.不使用",
+					"type": "integer"
 				},
 				"quantity_unit": {
 					"title": "数量单位",
@@ -51815,6 +52153,14 @@
 			},
 			"type": "object"
 		},
+		"reportGetByReportIdResp": {
+			"properties": {
+				"result": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"reportGetPlatformReportAddressResp": {
 			"properties": {
 				"appToken": {
@@ -52772,6 +53118,49 @@
 					"format": "int32",
 					"title": "总数",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloAuthExternalTreatmentPlanTypeRequest": {
+			"properties": {
+				"creator": {
+					"title": "创建者",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构代码",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"type_list": {
+					"items": {
+						"$ref": "#/definitions/thalloAuthExternalTreatmentPlanTypeRequestMechanismType",
+						"type": "object"
+					},
+					"title": "方案类型列表",
+					"type": "array"
+				},
+				"updater": {
+					"title": "更新者",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloAuthExternalTreatmentPlanTypeRequestMechanismType": {
+			"properties": {
+				"plan_type_id": {
+					"format": "int32",
+					"title": "关联外治分类id",
+					"type": "integer"
+				},
+				"plan_type_name": {
+					"title": "外治分类名称",
+					"type": "string"
 				}
 			},
 			"type": "object"

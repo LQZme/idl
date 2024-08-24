@@ -25,6 +25,9 @@ service OpenApiService{
       get: "/openapi/v1/external_treatment_plan/listByType"
     };
   }
+  //机构授权外治类型
+  rpc AuthExternalTreatmentPlanType(AuthExternalTreatmentPlanTypeRequest) returns(google.protobuf.Empty){}
+
   //获取机构支持的外治方案列表
   rpc ExternalTreatmentPlanMechanism(thallo.SearchPlanRequest) returns (thallo.SearchPlanResponse) {
     option (google.api.http) = {
@@ -70,6 +73,18 @@ service OpenApiService{
       body: "*"
     };
   };
+}
+
+message AuthExternalTreatmentPlanTypeRequest {
+  string mechanism_code = 1; // 机构代码
+  string mechanism_name = 2; // 机构名称
+  string creator = 3;        // 创建者
+  string updater = 4;        // 更新者
+  repeated MechanismType type_list = 5; // 方案类型列表
+  message MechanismType {
+    int32 plan_type_id = 1;    // 关联外治分类id
+    string plan_type_name = 2; // 外治分类名称
+  }
 }
 
 message ExternalTreatmentPlanListByTypeRequest{

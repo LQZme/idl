@@ -1038,27 +1038,27 @@ public final class OpenapiGrpc {
     return getExternalTreatmentPlanCancelMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest,
       com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentEmpower",
-      requestType = thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.class,
+      requestType = thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
+  public static io.grpc.MethodDescriptor<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest,
       com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate, com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest, com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod;
     if ((getExternalTreatmentEmpowerMethod = OpenapiGrpc.getExternalTreatmentEmpowerMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getExternalTreatmentEmpowerMethod = OpenapiGrpc.getExternalTreatmentEmpowerMethod) == null) {
           OpenapiGrpc.getExternalTreatmentEmpowerMethod = getExternalTreatmentEmpowerMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentEmpower"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.getDefaultInstance()))
+                  thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentEmpower"))
@@ -1191,6 +1191,37 @@ public final class OpenapiGrpc {
       }
     }
     return getInfraredMedicalReportPdfMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.report.ReportOuterClass.GetByReportIdReq,
+      apollo.report.ReportOuterClass.GetByReportIdResp> getInfraredMedicalReportMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "InfraredMedicalReport",
+      requestType = apollo.report.ReportOuterClass.GetByReportIdReq.class,
+      responseType = apollo.report.ReportOuterClass.GetByReportIdResp.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.report.ReportOuterClass.GetByReportIdReq,
+      apollo.report.ReportOuterClass.GetByReportIdResp> getInfraredMedicalReportMethod() {
+    io.grpc.MethodDescriptor<apollo.report.ReportOuterClass.GetByReportIdReq, apollo.report.ReportOuterClass.GetByReportIdResp> getInfraredMedicalReportMethod;
+    if ((getInfraredMedicalReportMethod = OpenapiGrpc.getInfraredMedicalReportMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getInfraredMedicalReportMethod = OpenapiGrpc.getInfraredMedicalReportMethod) == null) {
+          OpenapiGrpc.getInfraredMedicalReportMethod = getInfraredMedicalReportMethod =
+              io.grpc.MethodDescriptor.<apollo.report.ReportOuterClass.GetByReportIdReq, apollo.report.ReportOuterClass.GetByReportIdResp>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "InfraredMedicalReport"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.report.ReportOuterClass.GetByReportIdReq.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.report.ReportOuterClass.GetByReportIdResp.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("InfraredMedicalReport"))
+              .build();
+        }
+      }
+    }
+    return getInfraredMedicalReportMethod;
   }
 
   private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest,
@@ -1627,6 +1658,99 @@ public final class OpenapiGrpc {
     return getPaymentTChargeMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.department.DepartmentClass.DepartmentAddRequest,
+      com.google.protobuf.Empty> getDepartmentCreateMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "DepartmentCreate",
+      requestType = apollo.department.DepartmentClass.DepartmentAddRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.department.DepartmentClass.DepartmentAddRequest,
+      com.google.protobuf.Empty> getDepartmentCreateMethod() {
+    io.grpc.MethodDescriptor<apollo.department.DepartmentClass.DepartmentAddRequest, com.google.protobuf.Empty> getDepartmentCreateMethod;
+    if ((getDepartmentCreateMethod = OpenapiGrpc.getDepartmentCreateMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getDepartmentCreateMethod = OpenapiGrpc.getDepartmentCreateMethod) == null) {
+          OpenapiGrpc.getDepartmentCreateMethod = getDepartmentCreateMethod =
+              io.grpc.MethodDescriptor.<apollo.department.DepartmentClass.DepartmentAddRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DepartmentCreate"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.department.DepartmentClass.DepartmentAddRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("DepartmentCreate"))
+              .build();
+        }
+      }
+    }
+    return getDepartmentCreateMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest,
+      com.google.protobuf.Empty> getSaveWebhookConfigMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "SaveWebhookConfig",
+      requestType = apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest,
+      com.google.protobuf.Empty> getSaveWebhookConfigMethod() {
+    io.grpc.MethodDescriptor<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest, com.google.protobuf.Empty> getSaveWebhookConfigMethod;
+    if ((getSaveWebhookConfigMethod = OpenapiGrpc.getSaveWebhookConfigMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getSaveWebhookConfigMethod = OpenapiGrpc.getSaveWebhookConfigMethod) == null) {
+          OpenapiGrpc.getSaveWebhookConfigMethod = getSaveWebhookConfigMethod =
+              io.grpc.MethodDescriptor.<apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SaveWebhookConfig"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("SaveWebhookConfig"))
+              .build();
+        }
+      }
+    }
+    return getSaveWebhookConfigMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams,
+      com.google.protobuf.Empty> getSaveMechanismInfoMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "SaveMechanismInfo",
+      requestType = apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams,
+      com.google.protobuf.Empty> getSaveMechanismInfoMethod() {
+    io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams, com.google.protobuf.Empty> getSaveMechanismInfoMethod;
+    if ((getSaveMechanismInfoMethod = OpenapiGrpc.getSaveMechanismInfoMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getSaveMechanismInfoMethod = OpenapiGrpc.getSaveMechanismInfoMethod) == null) {
+          OpenapiGrpc.getSaveMechanismInfoMethod = getSaveMechanismInfoMethod =
+              io.grpc.MethodDescriptor.<apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SaveMechanismInfo"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("SaveMechanismInfo"))
+              .build();
+        }
+      }
+    }
+    return getSaveMechanismInfoMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -2009,10 +2133,10 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *授权外治方案
+     *授权外治方案类型
      * </pre>
      */
-    public void externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
+    public void externalTreatmentEmpower(thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentEmpowerMethod(), responseObserver);
     }
@@ -2055,6 +2179,16 @@ public final class OpenapiGrpc {
     public void infraredMedicalReportPdf(data.medical.InfraredMedicalReportClass.GetDetailRequest request,
         io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getInfraredMedicalReportPdfMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 根据报告id获取报告结构化数据
+     * </pre>
+     */
+    public void infraredMedicalReport(apollo.report.ReportOuterClass.GetByReportIdReq request,
+        io.grpc.stub.StreamObserver<apollo.report.ReportOuterClass.GetByReportIdResp> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getInfraredMedicalReportMethod(), responseObserver);
     }
 
     /**
@@ -2195,6 +2329,36 @@ public final class OpenapiGrpc {
     public void paymentTCharge(data.medical.Charge.ListChargeRequest request,
         io.grpc.stub.StreamObserver<data.medical.Charge.ChargeResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPaymentTChargeMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 创建科室
+     * </pre>
+     */
+    public void departmentCreate(apollo.department.DepartmentClass.DepartmentAddRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDepartmentCreateMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 机构只保存webhook配置
+     * </pre>
+     */
+    public void saveWebhookConfig(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSaveWebhookConfigMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 更新机构信息
+     * </pre>
+     */
+    public void saveMechanismInfo(apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSaveMechanismInfoMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -2434,7 +2598,7 @@ public final class OpenapiGrpc {
             getExternalTreatmentEmpowerMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
+                thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_EXTERNAL_TREATMENT_EMPOWER)))
           .addMethod(
@@ -2465,6 +2629,13 @@ public final class OpenapiGrpc {
                 data.medical.InfraredMedicalReportClass.GetDetailRequest,
                 openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse>(
                   this, METHODID_INFRARED_MEDICAL_REPORT_PDF)))
+          .addMethod(
+            getInfraredMedicalReportMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.report.ReportOuterClass.GetByReportIdReq,
+                apollo.report.ReportOuterClass.GetByReportIdResp>(
+                  this, METHODID_INFRARED_MEDICAL_REPORT)))
           .addMethod(
             getAddDeviceAndBindMechanismMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -2563,6 +2734,27 @@ public final class OpenapiGrpc {
                 data.medical.Charge.ListChargeRequest,
                 data.medical.Charge.ChargeResponse>(
                   this, METHODID_PAYMENT_TCHARGE)))
+          .addMethod(
+            getDepartmentCreateMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.department.DepartmentClass.DepartmentAddRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_DEPARTMENT_CREATE)))
+          .addMethod(
+            getSaveWebhookConfigMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_SAVE_WEBHOOK_CONFIG)))
+          .addMethod(
+            getSaveMechanismInfoMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams,
+                com.google.protobuf.Empty>(
+                  this, METHODID_SAVE_MECHANISM_INFO)))
           .build();
     }
   }
@@ -2948,10 +3140,10 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *授权外治方案
+     *授权外治方案类型
      * </pre>
      */
-    public void externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
+    public void externalTreatmentEmpower(thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentEmpowerMethod(), getCallOptions()), request, responseObserver);
@@ -2999,6 +3191,17 @@ public final class OpenapiGrpc {
         io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getInfraredMedicalReportPdfMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 根据报告id获取报告结构化数据
+     * </pre>
+     */
+    public void infraredMedicalReport(apollo.report.ReportOuterClass.GetByReportIdReq request,
+        io.grpc.stub.StreamObserver<apollo.report.ReportOuterClass.GetByReportIdResp> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getInfraredMedicalReportMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -3153,6 +3356,39 @@ public final class OpenapiGrpc {
         io.grpc.stub.StreamObserver<data.medical.Charge.ChargeResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getPaymentTChargeMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 创建科室
+     * </pre>
+     */
+    public void departmentCreate(apollo.department.DepartmentClass.DepartmentAddRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getDepartmentCreateMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 机构只保存webhook配置
+     * </pre>
+     */
+    public void saveWebhookConfig(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSaveWebhookConfigMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 更新机构信息
+     * </pre>
+     */
+    public void saveMechanismInfo(apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSaveMechanismInfoMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -3504,10 +3740,10 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *授权外治方案
+     *授权外治方案类型
      * </pre>
      */
-    public com.google.protobuf.Empty externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
+    public com.google.protobuf.Empty externalTreatmentEmpower(thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentEmpowerMethod(), getCallOptions(), request);
     }
@@ -3550,6 +3786,16 @@ public final class OpenapiGrpc {
     public openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse infraredMedicalReportPdf(data.medical.InfraredMedicalReportClass.GetDetailRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getInfraredMedicalReportPdfMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 根据报告id获取报告结构化数据
+     * </pre>
+     */
+    public apollo.report.ReportOuterClass.GetByReportIdResp infraredMedicalReport(apollo.report.ReportOuterClass.GetByReportIdReq request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getInfraredMedicalReportMethod(), getCallOptions(), request);
     }
 
     /**
@@ -3690,6 +3936,36 @@ public final class OpenapiGrpc {
     public data.medical.Charge.ChargeResponse paymentTCharge(data.medical.Charge.ListChargeRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getPaymentTChargeMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 创建科室
+     * </pre>
+     */
+    public com.google.protobuf.Empty departmentCreate(apollo.department.DepartmentClass.DepartmentAddRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getDepartmentCreateMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 机构只保存webhook配置
+     * </pre>
+     */
+    public com.google.protobuf.Empty saveWebhookConfig(apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSaveWebhookConfigMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 更新机构信息
+     * </pre>
+     */
+    public com.google.protobuf.Empty saveMechanismInfo(apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSaveMechanismInfoMethod(), getCallOptions(), request);
     }
   }
 
@@ -4074,11 +4350,11 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *授权外治方案
+     *授权外治方案类型
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> externalTreatmentEmpower(
-        thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
+        thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExternalTreatmentEmpowerMethod(), getCallOptions()), request);
     }
@@ -4125,6 +4401,17 @@ public final class OpenapiGrpc {
         data.medical.InfraredMedicalReportClass.GetDetailRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getInfraredMedicalReportPdfMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 根据报告id获取报告结构化数据
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.report.ReportOuterClass.GetByReportIdResp> infraredMedicalReport(
+        apollo.report.ReportOuterClass.GetByReportIdReq request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getInfraredMedicalReportMethod(), getCallOptions()), request);
     }
 
     /**
@@ -4280,6 +4567,39 @@ public final class OpenapiGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getPaymentTChargeMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 创建科室
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> departmentCreate(
+        apollo.department.DepartmentClass.DepartmentAddRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getDepartmentCreateMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 机构只保存webhook配置
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> saveWebhookConfig(
+        apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSaveWebhookConfigMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 更新机构信息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> saveMechanismInfo(
+        apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSaveMechanismInfoMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_AUTH = 0;
@@ -4320,20 +4640,24 @@ public final class OpenapiGrpc {
   private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST_BY_TYPE = 35;
   private static final int METHODID_MEDICAL_REPORT_DETAIL = 36;
   private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 37;
-  private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 38;
-  private static final int METHODID_UNBIND_DEVICE = 39;
-  private static final int METHODID_UPDATE_DEVICE = 40;
-  private static final int METHODID_GET_MECHANISM_INFO = 41;
-  private static final int METHODID_CREATE_OR_UPDATE = 42;
-  private static final int METHODID_CREATE_PRESCRIPTION = 43;
-  private static final int METHODID_MEDICAL_ADVICE_UPDATE = 44;
-  private static final int METHODID_SYNDROME_SEARCH = 45;
-  private static final int METHODID_MEDICINE_DIAGNOSIS_SEARCH = 46;
-  private static final int METHODID_CHARGE_CREATE_TCHARGE = 47;
-  private static final int METHODID_SYNC_EXTERNAL_TREATMENT_CHARGE = 48;
-  private static final int METHODID_GET_TCHARGE_BY_THIRD_IDS = 49;
-  private static final int METHODID_REFUNDS_TCHARGE = 50;
-  private static final int METHODID_PAYMENT_TCHARGE = 51;
+  private static final int METHODID_INFRARED_MEDICAL_REPORT = 38;
+  private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 39;
+  private static final int METHODID_UNBIND_DEVICE = 40;
+  private static final int METHODID_UPDATE_DEVICE = 41;
+  private static final int METHODID_GET_MECHANISM_INFO = 42;
+  private static final int METHODID_CREATE_OR_UPDATE = 43;
+  private static final int METHODID_CREATE_PRESCRIPTION = 44;
+  private static final int METHODID_MEDICAL_ADVICE_UPDATE = 45;
+  private static final int METHODID_SYNDROME_SEARCH = 46;
+  private static final int METHODID_MEDICINE_DIAGNOSIS_SEARCH = 47;
+  private static final int METHODID_CHARGE_CREATE_TCHARGE = 48;
+  private static final int METHODID_SYNC_EXTERNAL_TREATMENT_CHARGE = 49;
+  private static final int METHODID_GET_TCHARGE_BY_THIRD_IDS = 50;
+  private static final int METHODID_REFUNDS_TCHARGE = 51;
+  private static final int METHODID_PAYMENT_TCHARGE = 52;
+  private static final int METHODID_DEPARTMENT_CREATE = 53;
+  private static final int METHODID_SAVE_WEBHOOK_CONFIG = 54;
+  private static final int METHODID_SAVE_MECHANISM_INFO = 55;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -4485,7 +4809,7 @@ public final class OpenapiGrpc {
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_EMPOWER:
-          serviceImpl.externalTreatmentEmpower((thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate) request,
+          serviceImpl.externalTreatmentEmpower((thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL:
@@ -4503,6 +4827,10 @@ public final class OpenapiGrpc {
         case METHODID_INFRARED_MEDICAL_REPORT_PDF:
           serviceImpl.infraredMedicalReportPdf((data.medical.InfraredMedicalReportClass.GetDetailRequest) request,
               (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse>) responseObserver);
+          break;
+        case METHODID_INFRARED_MEDICAL_REPORT:
+          serviceImpl.infraredMedicalReport((apollo.report.ReportOuterClass.GetByReportIdReq) request,
+              (io.grpc.stub.StreamObserver<apollo.report.ReportOuterClass.GetByReportIdResp>) responseObserver);
           break;
         case METHODID_ADD_DEVICE_AND_BIND_MECHANISM:
           serviceImpl.addDeviceAndBindMechanism((openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest) request,
@@ -4559,6 +4887,18 @@ public final class OpenapiGrpc {
         case METHODID_PAYMENT_TCHARGE:
           serviceImpl.paymentTCharge((data.medical.Charge.ListChargeRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.Charge.ChargeResponse>) responseObserver);
+          break;
+        case METHODID_DEPARTMENT_CREATE:
+          serviceImpl.departmentCreate((apollo.department.DepartmentClass.DepartmentAddRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_SAVE_WEBHOOK_CONFIG:
+          serviceImpl.saveWebhookConfig((apollo.mechanism_model_config.MechanismModelConfigClass.SaveWebhookConfigRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_SAVE_MECHANISM_INFO:
+          serviceImpl.saveMechanismInfo((apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -4659,6 +4999,7 @@ public final class OpenapiGrpc {
               .addMethod(getExternalTreatmentPlanListByTypeMethod())
               .addMethod(getMedicalReportDetailMethod())
               .addMethod(getInfraredMedicalReportPdfMethod())
+              .addMethod(getInfraredMedicalReportMethod())
               .addMethod(getAddDeviceAndBindMechanismMethod())
               .addMethod(getUnbindDeviceMethod())
               .addMethod(getUpdateDeviceMethod())
@@ -4673,6 +5014,9 @@ public final class OpenapiGrpc {
               .addMethod(getGetTChargeByThirdIdsMethod())
               .addMethod(getRefundsTChargeMethod())
               .addMethod(getPaymentTChargeMethod())
+              .addMethod(getDepartmentCreateMethod())
+              .addMethod(getSaveWebhookConfigMethod())
+              .addMethod(getSaveMechanismInfoMethod())
               .build();
         }
       }

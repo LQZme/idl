@@ -8,8 +8,10 @@ package v1
 
 import (
 	context "context"
+	department "gitlab.yzygs.com/physician/idl/go/apollo/department"
 	mechanism_config "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_config"
 	mechanism_info "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_info"
+	mechanism_model_config "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_model_config"
 	medical_record1 "gitlab.yzygs.com/physician/idl/go/apollo/medical_record"
 	medicine_diagnosis "gitlab.yzygs.com/physician/idl/go/apollo/medicine_diagnosis"
 	report "gitlab.yzygs.com/physician/idl/go/apollo/report"
@@ -17,7 +19,6 @@ import (
 	data "gitlab.yzygs.com/physician/idl/go/data"
 	device "gitlab.yzygs.com/physician/idl/go/device"
 	gaea "gitlab.yzygs.com/physician/idl/go/gaea"
-	external_authorize "gitlab.yzygs.com/physician/idl/go/thallo/external_authorize"
 	medicaladvice "gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	openapi "gitlab.yzygs.com/physician/idl/go/thallo/openapi"
 	order "gitlab.yzygs.com/physician/idl/go/thallo/order"
@@ -107,8 +108,8 @@ type OpenapiClient interface {
 	ExternalTreatmentPlanCreate(ctx context.Context, in *plan.ExternalTreatmentPlan, opts ...grpc.CallOption) (*plan.ExternalTreatmentPlan, error)
 	// 停用外治方案
 	ExternalTreatmentPlanCancel(ctx context.Context, in *openapi.ExternalTreatmentPlanCancelReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 授权外治方案
-	ExternalTreatmentEmpower(ctx context.Context, in *external_authorize.AuthorizeCreate, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 授权外治方案类型
+	ExternalTreatmentEmpower(ctx context.Context, in *openapi.AuthExternalTreatmentPlanTypeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 作废外治外治执行记录
 	ExternalTreatmentExecPlanCancel(ctx context.Context, in *order.InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 根据外治类型检索
@@ -117,6 +118,8 @@ type OpenapiClient interface {
 	MedicalReportDetail(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*MedicalReportDetailResp, error)
 	// 根据报告id获取报告pdf string
 	InfraredMedicalReportPdf(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*InfraredMedicalReportPdfResponse, error)
+	// 根据报告id获取报告结构化数据
+	InfraredMedicalReport(ctx context.Context, in *report.GetByReportIdReq, opts ...grpc.CallOption) (*report.GetByReportIdResp, error)
 	// 添加设备并绑定机构
 	AddDeviceAndBindMechanism(ctx context.Context, in *AddDeviceAndBindMechanismRequest, opts ...grpc.CallOption) (*AddDeviceAndBindMechanismResponse, error)
 	// 解除绑定
@@ -145,6 +148,12 @@ type OpenapiClient interface {
 	RefundsTCharge(ctx context.Context, in *data.RefundsRequest, opts ...grpc.CallOption) (*data.ChargeResponse, error)
 	// 批量缴费
 	PaymentTCharge(ctx context.Context, in *data.ListChargeRequest, opts ...grpc.CallOption) (*data.ChargeResponse, error)
+	// 创建科室
+	DepartmentCreate(ctx context.Context, in *department.DepartmentAddRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 机构只保存webhook配置
+	SaveWebhookConfig(ctx context.Context, in *mechanism_model_config.SaveWebhookConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 更新机构信息
+	SaveMechanismInfo(ctx context.Context, in *mechanism_info.SaveMechanismInfoParams, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type openapiClient struct {
@@ -452,7 +461,7 @@ func (c *openapiClient) ExternalTreatmentPlanCancel(ctx context.Context, in *ope
 	return out, nil
 }
 
-func (c *openapiClient) ExternalTreatmentEmpower(ctx context.Context, in *external_authorize.AuthorizeCreate, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *openapiClient) ExternalTreatmentEmpower(ctx context.Context, in *openapi.AuthExternalTreatmentPlanTypeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ExternalTreatmentEmpower", in, out, opts...)
 	if err != nil {
@@ -491,6 +500,15 @@ func (c *openapiClient) MedicalReportDetail(ctx context.Context, in *data.GetDet
 func (c *openapiClient) InfraredMedicalReportPdf(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*InfraredMedicalReportPdfResponse, error) {
 	out := new(InfraredMedicalReportPdfResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/InfraredMedicalReportPdf", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) InfraredMedicalReport(ctx context.Context, in *report.GetByReportIdReq, opts ...grpc.CallOption) (*report.GetByReportIdResp, error) {
+	out := new(report.GetByReportIdResp)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/InfraredMedicalReport", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -623,6 +641,33 @@ func (c *openapiClient) PaymentTCharge(ctx context.Context, in *data.ListChargeR
 	return out, nil
 }
 
+func (c *openapiClient) DepartmentCreate(ctx context.Context, in *department.DepartmentAddRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/DepartmentCreate", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) SaveWebhookConfig(ctx context.Context, in *mechanism_model_config.SaveWebhookConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/SaveWebhookConfig", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) SaveMechanismInfo(ctx context.Context, in *mechanism_info.SaveMechanismInfoParams, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/SaveMechanismInfo", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OpenapiServer is the server API for Openapi service.
 // All implementations must embed UnimplementedOpenapiServer
 // for forward compatibility
@@ -695,8 +740,8 @@ type OpenapiServer interface {
 	ExternalTreatmentPlanCreate(context.Context, *plan.ExternalTreatmentPlan) (*plan.ExternalTreatmentPlan, error)
 	// 停用外治方案
 	ExternalTreatmentPlanCancel(context.Context, *openapi.ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error)
-	// 授权外治方案
-	ExternalTreatmentEmpower(context.Context, *external_authorize.AuthorizeCreate) (*emptypb.Empty, error)
+	// 授权外治方案类型
+	ExternalTreatmentEmpower(context.Context, *openapi.AuthExternalTreatmentPlanTypeRequest) (*emptypb.Empty, error)
 	// 作废外治外治执行记录
 	ExternalTreatmentExecPlanCancel(context.Context, *order.InvalidRequest) (*emptypb.Empty, error)
 	// 根据外治类型检索
@@ -705,6 +750,8 @@ type OpenapiServer interface {
 	MedicalReportDetail(context.Context, *data.GetDetailRequest) (*MedicalReportDetailResp, error)
 	// 根据报告id获取报告pdf string
 	InfraredMedicalReportPdf(context.Context, *data.GetDetailRequest) (*InfraredMedicalReportPdfResponse, error)
+	// 根据报告id获取报告结构化数据
+	InfraredMedicalReport(context.Context, *report.GetByReportIdReq) (*report.GetByReportIdResp, error)
 	// 添加设备并绑定机构
 	AddDeviceAndBindMechanism(context.Context, *AddDeviceAndBindMechanismRequest) (*AddDeviceAndBindMechanismResponse, error)
 	// 解除绑定
@@ -733,6 +780,12 @@ type OpenapiServer interface {
 	RefundsTCharge(context.Context, *data.RefundsRequest) (*data.ChargeResponse, error)
 	// 批量缴费
 	PaymentTCharge(context.Context, *data.ListChargeRequest) (*data.ChargeResponse, error)
+	// 创建科室
+	DepartmentCreate(context.Context, *department.DepartmentAddRequest) (*emptypb.Empty, error)
+	// 机构只保存webhook配置
+	SaveWebhookConfig(context.Context, *mechanism_model_config.SaveWebhookConfigRequest) (*emptypb.Empty, error)
+	// 更新机构信息
+	SaveMechanismInfo(context.Context, *mechanism_info.SaveMechanismInfoParams) (*emptypb.Empty, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -839,7 +892,7 @@ func (UnimplementedOpenapiServer) ExternalTreatmentPlanCreate(context.Context, *
 func (UnimplementedOpenapiServer) ExternalTreatmentPlanCancel(context.Context, *openapi.ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanCancel not implemented")
 }
-func (UnimplementedOpenapiServer) ExternalTreatmentEmpower(context.Context, *external_authorize.AuthorizeCreate) (*emptypb.Empty, error) {
+func (UnimplementedOpenapiServer) ExternalTreatmentEmpower(context.Context, *openapi.AuthExternalTreatmentPlanTypeRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentEmpower not implemented")
 }
 func (UnimplementedOpenapiServer) ExternalTreatmentExecPlanCancel(context.Context, *order.InvalidRequest) (*emptypb.Empty, error) {
@@ -853,6 +906,9 @@ func (UnimplementedOpenapiServer) MedicalReportDetail(context.Context, *data.Get
 }
 func (UnimplementedOpenapiServer) InfraredMedicalReportPdf(context.Context, *data.GetDetailRequest) (*InfraredMedicalReportPdfResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method InfraredMedicalReportPdf not implemented")
+}
+func (UnimplementedOpenapiServer) InfraredMedicalReport(context.Context, *report.GetByReportIdReq) (*report.GetByReportIdResp, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method InfraredMedicalReport not implemented")
 }
 func (UnimplementedOpenapiServer) AddDeviceAndBindMechanism(context.Context, *AddDeviceAndBindMechanismRequest) (*AddDeviceAndBindMechanismResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method AddDeviceAndBindMechanism not implemented")
@@ -895,6 +951,15 @@ func (UnimplementedOpenapiServer) RefundsTCharge(context.Context, *data.RefundsR
 }
 func (UnimplementedOpenapiServer) PaymentTCharge(context.Context, *data.ListChargeRequest) (*data.ChargeResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PaymentTCharge not implemented")
+}
+func (UnimplementedOpenapiServer) DepartmentCreate(context.Context, *department.DepartmentAddRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method DepartmentCreate not implemented")
+}
+func (UnimplementedOpenapiServer) SaveWebhookConfig(context.Context, *mechanism_model_config.SaveWebhookConfigRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SaveWebhookConfig not implemented")
+}
+func (UnimplementedOpenapiServer) SaveMechanismInfo(context.Context, *mechanism_info.SaveMechanismInfoParams) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SaveMechanismInfo not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -1504,7 +1569,7 @@ func _Openapi_ExternalTreatmentPlanCancel_Handler(srv interface{}, ctx context.C
 }
 
 func _Openapi_ExternalTreatmentEmpower_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(external_authorize.AuthorizeCreate)
+	in := new(openapi.AuthExternalTreatmentPlanTypeRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -1516,7 +1581,7 @@ func _Openapi_ExternalTreatmentEmpower_Handler(srv interface{}, ctx context.Cont
 		FullMethod: "/openapi.v1.Openapi/ExternalTreatmentEmpower",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenapiServer).ExternalTreatmentEmpower(ctx, req.(*external_authorize.AuthorizeCreate))
+		return srv.(OpenapiServer).ExternalTreatmentEmpower(ctx, req.(*openapi.AuthExternalTreatmentPlanTypeRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -1589,6 +1654,24 @@ func _Openapi_InfraredMedicalReportPdf_Handler(srv interface{}, ctx context.Cont
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OpenapiServer).InfraredMedicalReportPdf(ctx, req.(*data.GetDetailRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_InfraredMedicalReport_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(report.GetByReportIdReq)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).InfraredMedicalReport(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/InfraredMedicalReport",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).InfraredMedicalReport(ctx, req.(*report.GetByReportIdReq))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -1845,6 +1928,60 @@ func _Openapi_PaymentTCharge_Handler(srv interface{}, ctx context.Context, dec f
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_DepartmentCreate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(department.DepartmentAddRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).DepartmentCreate(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/DepartmentCreate",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).DepartmentCreate(ctx, req.(*department.DepartmentAddRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_SaveWebhookConfig_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(mechanism_model_config.SaveWebhookConfigRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).SaveWebhookConfig(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/SaveWebhookConfig",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).SaveWebhookConfig(ctx, req.(*mechanism_model_config.SaveWebhookConfigRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_SaveMechanismInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(mechanism_info.SaveMechanismInfoParams)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).SaveMechanismInfo(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/SaveMechanismInfo",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).SaveMechanismInfo(ctx, req.(*mechanism_info.SaveMechanismInfoParams))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Openapi_ServiceDesc is the grpc.ServiceDesc for Openapi service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -2005,6 +2142,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _Openapi_InfraredMedicalReportPdf_Handler,
 		},
 		{
+			MethodName: "InfraredMedicalReport",
+			Handler:    _Openapi_InfraredMedicalReport_Handler,
+		},
+		{
 			MethodName: "AddDeviceAndBindMechanism",
 			Handler:    _Openapi_AddDeviceAndBindMechanism_Handler,
 		},
@@ -2059,6 +2200,18 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "PaymentTCharge",
 			Handler:    _Openapi_PaymentTCharge_Handler,
+		},
+		{
+			MethodName: "DepartmentCreate",
+			Handler:    _Openapi_DepartmentCreate_Handler,
+		},
+		{
+			MethodName: "SaveWebhookConfig",
+			Handler:    _Openapi_SaveWebhookConfig_Handler,
+		},
+		{
+			MethodName: "SaveMechanismInfo",
+			Handler:    _Openapi_SaveMechanismInfo_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
