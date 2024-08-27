@@ -15,6 +15,9 @@ service ReportService {
       get: "/v1/report"
     };
   };
+
+  // 根据报告id获取报告信息
+  rpc GetByReportId(GetByReportIdReq) returns(GetByReportIdResp) {};
 }
 
 message ListResponse {
@@ -30,4 +33,12 @@ message ReportItem {
 message MechanismCheckReq {
   string mechanism_code = 1; //机构code
   string check_type = 2; //检查类型
+}
+
+message GetByReportIdReq {
+  string report_id = 1; // 报告id
+}
+
+message GetByReportIdResp {
+  string result = 2;
 }

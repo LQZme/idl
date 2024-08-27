@@ -77,6 +77,37 @@ public final class OpenApiServiceGrpc {
     return getExternalTreatmentPlanListByTypeMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest,
+      com.google.protobuf.Empty> getAuthExternalTreatmentPlanTypeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "AuthExternalTreatmentPlanType",
+      requestType = thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest,
+      com.google.protobuf.Empty> getAuthExternalTreatmentPlanTypeMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest, com.google.protobuf.Empty> getAuthExternalTreatmentPlanTypeMethod;
+    if ((getAuthExternalTreatmentPlanTypeMethod = OpenApiServiceGrpc.getAuthExternalTreatmentPlanTypeMethod) == null) {
+      synchronized (OpenApiServiceGrpc.class) {
+        if ((getAuthExternalTreatmentPlanTypeMethod = OpenApiServiceGrpc.getAuthExternalTreatmentPlanTypeMethod) == null) {
+          OpenApiServiceGrpc.getAuthExternalTreatmentPlanTypeMethod = getAuthExternalTreatmentPlanTypeMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "AuthExternalTreatmentPlanType"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenApiServiceMethodDescriptorSupplier("AuthExternalTreatmentPlanType"))
+              .build();
+        }
+      }
+    }
+    return getAuthExternalTreatmentPlanTypeMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.SearchPlanRequest,
       thallo.ThalloMedicalAdvice.SearchPlanResponse> getExternalTreatmentPlanMechanismMethod;
 
@@ -364,6 +395,16 @@ public final class OpenApiServiceGrpc {
 
     /**
      * <pre>
+     *机构授权外治类型
+     * </pre>
+     */
+    public void authExternalTreatmentPlanType(thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAuthExternalTreatmentPlanTypeMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *获取机构支持的外治方案列表
      * </pre>
      */
@@ -448,6 +489,13 @@ public final class OpenApiServiceGrpc {
                 thallo.ThalloOpenApi.ExternalTreatmentPlanListByTypeRequest,
                 thallo.ThalloOpenApi.ExternalTreatmentPlanListByTypeResponse>(
                   this, METHODID_EXTERNAL_TREATMENT_PLAN_LIST_BY_TYPE)))
+          .addMethod(
+            getAuthExternalTreatmentPlanTypeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_AUTH_EXTERNAL_TREATMENT_PLAN_TYPE)))
           .addMethod(
             getExternalTreatmentPlanMechanismMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -535,6 +583,17 @@ public final class OpenApiServiceGrpc {
         io.grpc.stub.StreamObserver<thallo.ThalloOpenApi.ExternalTreatmentPlanListByTypeResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentPlanListByTypeMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *机构授权外治类型
+     * </pre>
+     */
+    public void authExternalTreatmentPlanType(thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getAuthExternalTreatmentPlanTypeMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -651,6 +710,16 @@ public final class OpenApiServiceGrpc {
 
     /**
      * <pre>
+     *机构授权外治类型
+     * </pre>
+     */
+    public com.google.protobuf.Empty authExternalTreatmentPlanType(thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getAuthExternalTreatmentPlanTypeMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      *获取机构支持的外治方案列表
      * </pre>
      */
@@ -758,6 +827,17 @@ public final class OpenApiServiceGrpc {
 
     /**
      * <pre>
+     *机构授权外治类型
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> authExternalTreatmentPlanType(
+        thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getAuthExternalTreatmentPlanTypeMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *获取机构支持的外治方案列表
      * </pre>
      */
@@ -836,13 +916,14 @@ public final class OpenApiServiceGrpc {
 
   private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 0;
   private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST_BY_TYPE = 1;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 2;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 3;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 4;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 5;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 6;
-  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CREATE = 7;
-  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL = 8;
+  private static final int METHODID_AUTH_EXTERNAL_TREATMENT_PLAN_TYPE = 2;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 3;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 4;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 5;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 6;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 7;
+  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CREATE = 8;
+  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL = 9;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -868,6 +949,10 @@ public final class OpenApiServiceGrpc {
         case METHODID_EXTERNAL_TREATMENT_PLAN_LIST_BY_TYPE:
           serviceImpl.externalTreatmentPlanListByType((thallo.ThalloOpenApi.ExternalTreatmentPlanListByTypeRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloOpenApi.ExternalTreatmentPlanListByTypeResponse>) responseObserver);
+          break;
+        case METHODID_AUTH_EXTERNAL_TREATMENT_PLAN_TYPE:
+          serviceImpl.authExternalTreatmentPlanType((thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM:
           serviceImpl.externalTreatmentPlanMechanism((thallo.ThalloMedicalAdvice.SearchPlanRequest) request,
@@ -960,6 +1045,7 @@ public final class OpenApiServiceGrpc {
               .setSchemaDescriptor(new OpenApiServiceFileDescriptorSupplier())
               .addMethod(getExternalTreatmentPlanTypeGetMethod())
               .addMethod(getExternalTreatmentPlanListByTypeMethod())
+              .addMethod(getAuthExternalTreatmentPlanTypeMethod())
               .addMethod(getExternalTreatmentPlanMechanismMethod())
               .addMethod(getExternalTreatmentPlanListMethod())
               .addMethod(getExternalTreatmentPlanInfoMethod())

@@ -315,8 +315,10 @@ message TMedicalRecordInspect {
 
   //检查来源 1  快速问诊 2 病历开诊
   int32 inspectSource = 81;
+  //默认定位状态 1.使用 2.不使用
+  int32 positionStatus = 82;
   //舌面检查来源
-  int32 tongueSource = 82;
+  int32 tongueSource = 83;
 }
 
 
@@ -497,6 +499,8 @@ message CreateTMedicalRecordInspectRequest {
 
   //检查来源 1  快速问诊 2 病历开诊
   int32 inspectSource = 79;
+  //默认定位状态 1.使用 2.不使用
+  int32 positionStatus = 80;
 }
 
 message CreateTMedicalRecordInspectResponse {
