@@ -26,11 +26,11 @@ service MedicamentSaleService {
   };
 
   // 出库类型列表
-  rpc GetSaleTypeList(google.protobuf.Empty) returns(SaleTypeListResponse) {
+ /* rpc GetSaleTypeList(google.protobuf.Empty) returns(SaleTypeListResponse) {
     option (google.api.http) = {
       get: "/v1/sale_batch/getSaleTypeList"
     };
-  };
+  };*/
 }
 
 message MedicamentSaleBatchPageRequest{
