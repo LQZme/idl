@@ -52,7 +52,7 @@ message Content {
   string content_type = 1;  // 内容的类型：text文本 record电子病历 diagnosis诊断（后端自己赋值）
   string message_id = 2; // 消息的唯一标识符（后端自己赋值）
   string parent_message_id = 3; // 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
-  repeated LabelContent question = 4; // 用户输入（只传最新的输入）
+  string question = 4; // 用户输入（只传最新的输入）
   string flag = 7; // 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
   string role = 5;  // 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
   AiMedicalRecord ai_medical_record = 6; // 电子病历信息（主动诊断时前端须传入数据）
