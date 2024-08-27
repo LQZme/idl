@@ -48,12 +48,57 @@ service MedicalRecordUserInfoService {
       body: "*"
     };
   };
+
+
+
+  //主从关联档案
+  rpc ArchivesRelation(ArchivesRelationRequest) returns (ArchivesRelationResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/archivesRelation"
+      body: "*"
+    };
+  };
+
+
+  //获取档案相关id
+  rpc QueryArchivesRelation(QueryArchivesRelationRequest) returns (QueryArchivesRelationResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/queryArchivesRelation"
+      body: "*"
+    };
+  };
+
   //患者订阅接口
   rpc subUserInfo (UserInfoSubRequest) returns (stream UserInfoSubResponse) {};
 }
 
 message UserInfoSubResponse{
   TMedicalRecordUserInfo userInfo = 1;
+}
+
+message ArchivesRelationRequest {
+  //档案id
+  string archivesId = 1;
+  //病人id
+  string patientId = 2;
+}
+
+
+message ArchivesRelationResponse {
+
+  int32 result = 1;
+}
+
+message QueryArchivesRelationRequest {
+  //病人id
+  string patientId = 1;
+}
+
+message QueryArchivesRelationResponse {
+
+  string archivesId = 1;
+
+  repeated string patientIds = 2;
 }
 
 

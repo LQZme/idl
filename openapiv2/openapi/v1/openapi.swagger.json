@@ -3170,6 +3170,10 @@
         "score": {
           "type": "string",
           "title": "检查得分"
+        },
+        "money": {
+          "type": "string",
+          "title": "缴费金额"
         }
       },
       "title": "检查记录信息"

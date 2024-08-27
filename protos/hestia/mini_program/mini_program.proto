@@ -99,6 +99,13 @@ service MiniProgramService {
   }
 
 
+  //主从关联档案
+  rpc ArchivesRelation(data.medical.ArchivesRelationRequest) returns (data.medical.ArchivesRelationResponse) {
+    option (google.api.http) = {
+      post: "/v1/archives_relation/merge"
+      body: "*"
+    };
+  };
 
 }
 

@@ -2216,6 +2216,10 @@ func (m *CheckRecordVo) validate(all bool) error {
 		// no validation rules for Score
 	}
 
+	if m.Money != nil {
+		// no validation rules for Money
+	}
+
 	if len(errors) > 0 {
 		return CheckRecordVoMultiError(errors)
 	}

@@ -516,6 +516,8 @@ message CheckRecordVo {
     optional  string content = 37;
     //检查得分
     optional string score = 38;
+    //缴费金额
+    optional string money = 39;
 }
 // 设备检查创建实体
 message CreateCheckRecordInsertDtoRequest {

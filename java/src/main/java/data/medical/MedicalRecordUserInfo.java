@@ -614,6 +614,2608 @@ public final class MedicalRecordUserInfo {
 
   }
 
+  public interface ArchivesRelationRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.ArchivesRelationRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *档案id
+     * </pre>
+     *
+     * <code>string archivesId = 1;</code>
+     * @return The archivesId.
+     */
+    java.lang.String getArchivesId();
+    /**
+     * <pre>
+     *档案id
+     * </pre>
+     *
+     * <code>string archivesId = 1;</code>
+     * @return The bytes for archivesId.
+     */
+    com.google.protobuf.ByteString
+        getArchivesIdBytes();
+
+    /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
+     * <code>string patientId = 2;</code>
+     * @return The patientId.
+     */
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
+     * <code>string patientId = 2;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
+  }
+  /**
+   * Protobuf type {@code data.medical.ArchivesRelationRequest}
+   */
+  public static final class ArchivesRelationRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.ArchivesRelationRequest)
+      ArchivesRelationRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ArchivesRelationRequest.newBuilder() to construct.
+    private ArchivesRelationRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ArchivesRelationRequest() {
+      archivesId_ = "";
+      patientId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ArchivesRelationRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.MedicalRecordUserInfo.internal_static_data_medical_ArchivesRelationRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.MedicalRecordUserInfo.internal_static_data_medical_ArchivesRelationRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.MedicalRecordUserInfo.ArchivesRelationRequest.class, data.medical.MedicalRecordUserInfo.ArchivesRelationRequest.Builder.class);
+    }
+
+    public static final int ARCHIVESID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object archivesId_ = "";
+    /**
+     * <pre>
+     *档案id
+     * </pre>
+     *
+     * <code>string archivesId = 1;</code>
+     * @return The archivesId.
+     */
+    @java.lang.Override
+    public java.lang.String getArchivesId() {
+      java.lang.Object ref = archivesId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        archivesId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *档案id
+     * </pre>
+     *
+     * <code>string archivesId = 1;</code>
+     * @return The bytes for archivesId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getArchivesIdBytes() {
+      java.lang.Object ref = archivesId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        archivesId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PATIENTID_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
+    /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
+     * <code>string patientId = 2;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
+     * <code>string patientId = 2;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(archivesId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, archivesId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, patientId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(archivesId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, archivesId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, patientId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.MedicalRecordUserInfo.ArchivesRelationRequest)) {
+        return super.equals(obj);
+      }
+      data.medical.MedicalRecordUserInfo.ArchivesRelationRequest other = (data.medical.MedicalRecordUserInfo.ArchivesRelationRequest) obj;
+
+      if (!getArchivesId()
+          .equals(other.getArchivesId())) return false;
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ARCHIVESID_FIELD_NUMBER;
+      hash = (53 * hash) + getArchivesId().hashCode();
+      hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientId().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.MedicalRecordUserInfo.ArchivesRelationRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.ArchivesRelationRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.ArchivesRelationRequest)
+        data.medical.MedicalRecordUserInfo.ArchivesRelationRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_ArchivesRelationRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_ArchivesRelationRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.MedicalRecordUserInfo.ArchivesRelationRequest.class, data.medical.MedicalRecordUserInfo.ArchivesRelationRequest.Builder.class);
+      }
+
+      // Construct using data.medical.MedicalRecordUserInfo.ArchivesRelationRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        archivesId_ = "";
+        patientId_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_ArchivesRelationRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.ArchivesRelationRequest getDefaultInstanceForType() {
+        return data.medical.MedicalRecordUserInfo.ArchivesRelationRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.ArchivesRelationRequest build() {
+        data.medical.MedicalRecordUserInfo.ArchivesRelationRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.ArchivesRelationRequest buildPartial() {
+        data.medical.MedicalRecordUserInfo.ArchivesRelationRequest result = new data.medical.MedicalRecordUserInfo.ArchivesRelationRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.MedicalRecordUserInfo.ArchivesRelationRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.archivesId_ = archivesId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.patientId_ = patientId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.MedicalRecordUserInfo.ArchivesRelationRequest) {
+          return mergeFrom((data.medical.MedicalRecordUserInfo.ArchivesRelationRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.MedicalRecordUserInfo.ArchivesRelationRequest other) {
+        if (other == data.medical.MedicalRecordUserInfo.ArchivesRelationRequest.getDefaultInstance()) return this;
+        if (!other.getArchivesId().isEmpty()) {
+          archivesId_ = other.archivesId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                archivesId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                patientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object archivesId_ = "";
+      /**
+       * <pre>
+       *档案id
+       * </pre>
+       *
+       * <code>string archivesId = 1;</code>
+       * @return The archivesId.
+       */
+      public java.lang.String getArchivesId() {
+        java.lang.Object ref = archivesId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          archivesId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *档案id
+       * </pre>
+       *
+       * <code>string archivesId = 1;</code>
+       * @return The bytes for archivesId.
+       */
+      public com.google.protobuf.ByteString
+          getArchivesIdBytes() {
+        java.lang.Object ref = archivesId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          archivesId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *档案id
+       * </pre>
+       *
+       * <code>string archivesId = 1;</code>
+       * @param value The archivesId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setArchivesId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        archivesId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *档案id
+       * </pre>
+       *
+       * <code>string archivesId = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearArchivesId() {
+        archivesId_ = getDefaultInstance().getArchivesId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *档案id
+       * </pre>
+       *
+       * <code>string archivesId = 1;</code>
+       * @param value The bytes for archivesId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setArchivesIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        archivesId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object patientId_ = "";
+      /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
+       * <code>string patientId = 2;</code>
+       * @return The patientId.
+       */
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
+       * <code>string patientId = 2;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
+       * <code>string patientId = 2;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
+       * <code>string patientId = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
+       * <code>string patientId = 2;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.ArchivesRelationRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.ArchivesRelationRequest)
+    private static final data.medical.MedicalRecordUserInfo.ArchivesRelationRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.MedicalRecordUserInfo.ArchivesRelationRequest();
+    }
+
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ArchivesRelationRequest>
+        PARSER = new com.google.protobuf.AbstractParser<ArchivesRelationRequest>() {
+      @java.lang.Override
+      public ArchivesRelationRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ArchivesRelationRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ArchivesRelationRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.MedicalRecordUserInfo.ArchivesRelationRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ArchivesRelationResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.ArchivesRelationResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int32 result = 1;</code>
+     * @return The result.
+     */
+    int getResult();
+  }
+  /**
+   * Protobuf type {@code data.medical.ArchivesRelationResponse}
+   */
+  public static final class ArchivesRelationResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.ArchivesRelationResponse)
+      ArchivesRelationResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ArchivesRelationResponse.newBuilder() to construct.
+    private ArchivesRelationResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ArchivesRelationResponse() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ArchivesRelationResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.MedicalRecordUserInfo.internal_static_data_medical_ArchivesRelationResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.MedicalRecordUserInfo.internal_static_data_medical_ArchivesRelationResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.MedicalRecordUserInfo.ArchivesRelationResponse.class, data.medical.MedicalRecordUserInfo.ArchivesRelationResponse.Builder.class);
+    }
+
+    public static final int RESULT_FIELD_NUMBER = 1;
+    private int result_ = 0;
+    /**
+     * <code>int32 result = 1;</code>
+     * @return The result.
+     */
+    @java.lang.Override
+    public int getResult() {
+      return result_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (result_ != 0) {
+        output.writeInt32(1, result_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (result_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, result_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.MedicalRecordUserInfo.ArchivesRelationResponse)) {
+        return super.equals(obj);
+      }
+      data.medical.MedicalRecordUserInfo.ArchivesRelationResponse other = (data.medical.MedicalRecordUserInfo.ArchivesRelationResponse) obj;
+
+      if (getResult()
+          != other.getResult()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RESULT_FIELD_NUMBER;
+      hash = (53 * hash) + getResult();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.MedicalRecordUserInfo.ArchivesRelationResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.ArchivesRelationResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.ArchivesRelationResponse)
+        data.medical.MedicalRecordUserInfo.ArchivesRelationResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_ArchivesRelationResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_ArchivesRelationResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.MedicalRecordUserInfo.ArchivesRelationResponse.class, data.medical.MedicalRecordUserInfo.ArchivesRelationResponse.Builder.class);
+      }
+
+      // Construct using data.medical.MedicalRecordUserInfo.ArchivesRelationResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        result_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_ArchivesRelationResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.ArchivesRelationResponse getDefaultInstanceForType() {
+        return data.medical.MedicalRecordUserInfo.ArchivesRelationResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.ArchivesRelationResponse build() {
+        data.medical.MedicalRecordUserInfo.ArchivesRelationResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.ArchivesRelationResponse buildPartial() {
+        data.medical.MedicalRecordUserInfo.ArchivesRelationResponse result = new data.medical.MedicalRecordUserInfo.ArchivesRelationResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.MedicalRecordUserInfo.ArchivesRelationResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.result_ = result_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.MedicalRecordUserInfo.ArchivesRelationResponse) {
+          return mergeFrom((data.medical.MedicalRecordUserInfo.ArchivesRelationResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.MedicalRecordUserInfo.ArchivesRelationResponse other) {
+        if (other == data.medical.MedicalRecordUserInfo.ArchivesRelationResponse.getDefaultInstance()) return this;
+        if (other.getResult() != 0) {
+          setResult(other.getResult());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                result_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int result_ ;
+      /**
+       * <code>int32 result = 1;</code>
+       * @return The result.
+       */
+      @java.lang.Override
+      public int getResult() {
+        return result_;
+      }
+      /**
+       * <code>int32 result = 1;</code>
+       * @param value The result to set.
+       * @return This builder for chaining.
+       */
+      public Builder setResult(int value) {
+
+        result_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 result = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearResult() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        result_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.ArchivesRelationResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.ArchivesRelationResponse)
+    private static final data.medical.MedicalRecordUserInfo.ArchivesRelationResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.MedicalRecordUserInfo.ArchivesRelationResponse();
+    }
+
+    public static data.medical.MedicalRecordUserInfo.ArchivesRelationResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ArchivesRelationResponse>
+        PARSER = new com.google.protobuf.AbstractParser<ArchivesRelationResponse>() {
+      @java.lang.Override
+      public ArchivesRelationResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ArchivesRelationResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ArchivesRelationResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.MedicalRecordUserInfo.ArchivesRelationResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface QueryArchivesRelationRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.QueryArchivesRelationRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
+     * <code>string patientId = 1;</code>
+     * @return The patientId.
+     */
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
+     * <code>string patientId = 1;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
+  }
+  /**
+   * Protobuf type {@code data.medical.QueryArchivesRelationRequest}
+   */
+  public static final class QueryArchivesRelationRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.QueryArchivesRelationRequest)
+      QueryArchivesRelationRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use QueryArchivesRelationRequest.newBuilder() to construct.
+    private QueryArchivesRelationRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private QueryArchivesRelationRequest() {
+      patientId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new QueryArchivesRelationRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.MedicalRecordUserInfo.internal_static_data_medical_QueryArchivesRelationRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.MedicalRecordUserInfo.internal_static_data_medical_QueryArchivesRelationRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest.class, data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest.Builder.class);
+    }
+
+    public static final int PATIENTID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
+    /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
+     * <code>string patientId = 1;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *病人id
+     * </pre>
+     *
+     * <code>string patientId = 1;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, patientId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, patientId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest)) {
+        return super.equals(obj);
+      }
+      data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest other = (data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest) obj;
+
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientId().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.QueryArchivesRelationRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.QueryArchivesRelationRequest)
+        data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_QueryArchivesRelationRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_QueryArchivesRelationRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest.class, data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest.Builder.class);
+      }
+
+      // Construct using data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        patientId_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_QueryArchivesRelationRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest getDefaultInstanceForType() {
+        return data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest build() {
+        data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest buildPartial() {
+        data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest result = new data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.patientId_ = patientId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest) {
+          return mergeFrom((data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest other) {
+        if (other == data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest.getDefaultInstance()) return this;
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                patientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object patientId_ = "";
+      /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
+       * <code>string patientId = 1;</code>
+       * @return The patientId.
+       */
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
+       * <code>string patientId = 1;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
+       * <code>string patientId = 1;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
+       * <code>string patientId = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *病人id
+       * </pre>
+       *
+       * <code>string patientId = 1;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.QueryArchivesRelationRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.QueryArchivesRelationRequest)
+    private static final data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest();
+    }
+
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<QueryArchivesRelationRequest>
+        PARSER = new com.google.protobuf.AbstractParser<QueryArchivesRelationRequest>() {
+      @java.lang.Override
+      public QueryArchivesRelationRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<QueryArchivesRelationRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<QueryArchivesRelationRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.MedicalRecordUserInfo.QueryArchivesRelationRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface QueryArchivesRelationResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.QueryArchivesRelationResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string archivesId = 1;</code>
+     * @return The archivesId.
+     */
+    java.lang.String getArchivesId();
+    /**
+     * <code>string archivesId = 1;</code>
+     * @return The bytes for archivesId.
+     */
+    com.google.protobuf.ByteString
+        getArchivesIdBytes();
+
+    /**
+     * <code>repeated string patientIds = 2;</code>
+     * @return A list containing the patientIds.
+     */
+    java.util.List<java.lang.String>
+        getPatientIdsList();
+    /**
+     * <code>repeated string patientIds = 2;</code>
+     * @return The count of patientIds.
+     */
+    int getPatientIdsCount();
+    /**
+     * <code>repeated string patientIds = 2;</code>
+     * @param index The index of the element to return.
+     * @return The patientIds at the given index.
+     */
+    java.lang.String getPatientIds(int index);
+    /**
+     * <code>repeated string patientIds = 2;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the patientIds at the given index.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdsBytes(int index);
+  }
+  /**
+   * Protobuf type {@code data.medical.QueryArchivesRelationResponse}
+   */
+  public static final class QueryArchivesRelationResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.QueryArchivesRelationResponse)
+      QueryArchivesRelationResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use QueryArchivesRelationResponse.newBuilder() to construct.
+    private QueryArchivesRelationResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private QueryArchivesRelationResponse() {
+      archivesId_ = "";
+      patientIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new QueryArchivesRelationResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.MedicalRecordUserInfo.internal_static_data_medical_QueryArchivesRelationResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.MedicalRecordUserInfo.internal_static_data_medical_QueryArchivesRelationResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse.class, data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse.Builder.class);
+    }
+
+    public static final int ARCHIVESID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object archivesId_ = "";
+    /**
+     * <code>string archivesId = 1;</code>
+     * @return The archivesId.
+     */
+    @java.lang.Override
+    public java.lang.String getArchivesId() {
+      java.lang.Object ref = archivesId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        archivesId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string archivesId = 1;</code>
+     * @return The bytes for archivesId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getArchivesIdBytes() {
+      java.lang.Object ref = archivesId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        archivesId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PATIENTIDS_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList patientIds_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <code>repeated string patientIds = 2;</code>
+     * @return A list containing the patientIds.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getPatientIdsList() {
+      return patientIds_;
+    }
+    /**
+     * <code>repeated string patientIds = 2;</code>
+     * @return The count of patientIds.
+     */
+    public int getPatientIdsCount() {
+      return patientIds_.size();
+    }
+    /**
+     * <code>repeated string patientIds = 2;</code>
+     * @param index The index of the element to return.
+     * @return The patientIds at the given index.
+     */
+    public java.lang.String getPatientIds(int index) {
+      return patientIds_.get(index);
+    }
+    /**
+     * <code>repeated string patientIds = 2;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the patientIds at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getPatientIdsBytes(int index) {
+      return patientIds_.getByteString(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(archivesId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, archivesId_);
+      }
+      for (int i = 0; i < patientIds_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, patientIds_.getRaw(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(archivesId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, archivesId_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < patientIds_.size(); i++) {
+          dataSize += computeStringSizeNoTag(patientIds_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getPatientIdsList().size();
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse)) {
+        return super.equals(obj);
+      }
+      data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse other = (data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse) obj;
+
+      if (!getArchivesId()
+          .equals(other.getArchivesId())) return false;
+      if (!getPatientIdsList()
+          .equals(other.getPatientIdsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ARCHIVESID_FIELD_NUMBER;
+      hash = (53 * hash) + getArchivesId().hashCode();
+      if (getPatientIdsCount() > 0) {
+        hash = (37 * hash) + PATIENTIDS_FIELD_NUMBER;
+        hash = (53 * hash) + getPatientIdsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.QueryArchivesRelationResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.QueryArchivesRelationResponse)
+        data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_QueryArchivesRelationResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_QueryArchivesRelationResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse.class, data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse.Builder.class);
+      }
+
+      // Construct using data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        archivesId_ = "";
+        patientIds_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_QueryArchivesRelationResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse getDefaultInstanceForType() {
+        return data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse build() {
+        data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse buildPartial() {
+        data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse result = new data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.archivesId_ = archivesId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          patientIds_.makeImmutable();
+          result.patientIds_ = patientIds_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse) {
+          return mergeFrom((data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse other) {
+        if (other == data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse.getDefaultInstance()) return this;
+        if (!other.getArchivesId().isEmpty()) {
+          archivesId_ = other.archivesId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.patientIds_.isEmpty()) {
+          if (patientIds_.isEmpty()) {
+            patientIds_ = other.patientIds_;
+            bitField0_ |= 0x00000002;
+          } else {
+            ensurePatientIdsIsMutable();
+            patientIds_.addAll(other.patientIds_);
+          }
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                archivesId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensurePatientIdsIsMutable();
+                patientIds_.add(s);
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object archivesId_ = "";
+      /**
+       * <code>string archivesId = 1;</code>
+       * @return The archivesId.
+       */
+      public java.lang.String getArchivesId() {
+        java.lang.Object ref = archivesId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          archivesId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string archivesId = 1;</code>
+       * @return The bytes for archivesId.
+       */
+      public com.google.protobuf.ByteString
+          getArchivesIdBytes() {
+        java.lang.Object ref = archivesId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          archivesId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string archivesId = 1;</code>
+       * @param value The archivesId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setArchivesId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        archivesId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string archivesId = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearArchivesId() {
+        archivesId_ = getDefaultInstance().getArchivesId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string archivesId = 1;</code>
+       * @param value The bytes for archivesId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setArchivesIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        archivesId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList patientIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensurePatientIdsIsMutable() {
+        if (!patientIds_.isModifiable()) {
+          patientIds_ = new com.google.protobuf.LazyStringArrayList(patientIds_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated string patientIds = 2;</code>
+       * @return A list containing the patientIds.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getPatientIdsList() {
+        patientIds_.makeImmutable();
+        return patientIds_;
+      }
+      /**
+       * <code>repeated string patientIds = 2;</code>
+       * @return The count of patientIds.
+       */
+      public int getPatientIdsCount() {
+        return patientIds_.size();
+      }
+      /**
+       * <code>repeated string patientIds = 2;</code>
+       * @param index The index of the element to return.
+       * @return The patientIds at the given index.
+       */
+      public java.lang.String getPatientIds(int index) {
+        return patientIds_.get(index);
+      }
+      /**
+       * <code>repeated string patientIds = 2;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the patientIds at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdsBytes(int index) {
+        return patientIds_.getByteString(index);
+      }
+      /**
+       * <code>repeated string patientIds = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The patientIds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIds(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensurePatientIdsIsMutable();
+        patientIds_.set(index, value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string patientIds = 2;</code>
+       * @param value The patientIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPatientIds(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensurePatientIdsIsMutable();
+        patientIds_.add(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string patientIds = 2;</code>
+       * @param values The patientIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllPatientIds(
+          java.lang.Iterable<java.lang.String> values) {
+        ensurePatientIdsIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, patientIds_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string patientIds = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientIds() {
+        patientIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000002);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string patientIds = 2;</code>
+       * @param value The bytes of the patientIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPatientIdsBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensurePatientIdsIsMutable();
+        patientIds_.add(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.QueryArchivesRelationResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.QueryArchivesRelationResponse)
+    private static final data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse();
+    }
+
+    public static data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<QueryArchivesRelationResponse>
+        PARSER = new com.google.protobuf.AbstractParser<QueryArchivesRelationResponse>() {
+      @java.lang.Override
+      public QueryArchivesRelationResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<QueryArchivesRelationResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<QueryArchivesRelationResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.MedicalRecordUserInfo.QueryArchivesRelationResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface TMedicalRecordUserInfoOrBuilder extends
       // @@protoc_insertion_point(interface_extends:data.medical.TMedicalRecordUserInfo)
       com.google.protobuf.MessageOrBuilder {
@@ -38444,6 +41046,26 @@ public final class MedicalRecordUserInfo {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_UserInfoSubResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_ArchivesRelationRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_ArchivesRelationRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_ArchivesRelationResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_ArchivesRelationResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_QueryArchivesRelationRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_QueryArchivesRelationRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_QueryArchivesRelationResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_QueryArchivesRelationResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_TMedicalRecordUserInfo_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -38505,147 +41127,161 @@ public final class MedicalRecordUserInfo {
       "\n!data/TMedicalRecordUserInfo.proto\022\014dat" +
       "a.medical\032\034google/api/annotations.proto\"" +
       "M\n\023UserInfoSubResponse\0226\n\010userInfo\030\001 \001(\013" +
-      "2$.data.medical.TMedicalRecordUserInfo\"\354" +
-      "\t\n\026TMedicalRecordUserInfo\022\n\n\002id\030\001 \001(\003\022\021\n" +
-      "\tpatientId\030\002 \001(\t\022\022\n\nhealthCode\030\003 \001(\t\022\022\n\n" +
-      "idCardCode\030\004 \001(\t\022\022\n\nidCardType\030\005 \001(\t\022\030\n\020" +
-      "healthCardNumber\030\006 \001(\t\022\022\n\ninsureType\030\007 \001" +
-      "(\t\022\014\n\004name\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\013\n\003se" +
-      "x\030\n \001(\t\022\025\n\rmaritalStatus\030\013 \001(\t\022\016\n\006nation" +
-      "\030\014 \001(\t\022\022\n\nemployment\030\r \001(\t\022\023\n\013companyNam" +
-      "e\030\016 \001(\t\022\024\n\014companyPhone\030\017 \001(\t\022\023\n\013address" +
-      "Type\030\020 \001(\t\022\020\n\010province\030\021 \001(\t\022\014\n\004city\030\022 \001" +
-      "(\t\022\016\n\006county\030\023 \001(\t\022\017\n\007village\030\024 \001(\t\022\016\n\006h" +
-      "amlet\030\025 \001(\t\022\023\n\013houseNumber\030\026 \001(\t\022\022\n\npost" +
-      "alCode\030\027 \001(\t\022\r\n\005phone\030\030 \001(\t\022\024\n\014contactsN" +
-      "ame\030\031 \001(\t\022\025\n\rcontactsPhone\030\032 \001(\t\022\024\n\014arch" +
-      "ivesDate\030\033 \001(\t\022\037\n\027medicalOrganizationCod" +
-      "e\030\034 \001(\t\022\030\n\020archivesUserName\030\035 \001(\t\022\030\n\020out" +
-      "patientNumber\030\036 \001(\t\022\027\n\017inpatientNumber\030\037" +
-      " \001(\t\022\022\n\ncreateTime\030  \001(\t\022\022\n\nupdateTime\030!" +
-      " \001(\t\022\017\n\007address\030\" \001(\t\022\021\n\teducation\030# \001(\t" +
-      "\022\022\n\nbirthPlace\030$ \001(\t\022\020\n\010hometown\030% \001(\t\022\026" +
-      "\n\016currentAddress\030& \001(\t\022\031\n\021currentAddress" +
-      "Add\030\' \001(\t\022\027\n\017hometownAddress\030( \001(\t\022\032\n\022ho" +
-      "metownAddressAdd\030) \001(\t\022\023\n\013nationality\030* " +
-      "\001(\t\022\r\n\005email\030+ \001(\t\022\024\n\014relationship\030, \001(\t" +
-      "\022\030\n\020domicileProvince\030- \001(\t\022\024\n\014domicileCi" +
-      "ty\030. \001(\t\022\026\n\016domicileCounty\030/ \001(\t\022\027\n\017domi" +
-      "cileVillage\0300 \001(\t\022\026\n\016domicileHamlet\0301 \001(" +
-      "\t\022\033\n\023domicileHouseNumber\0302 \001(\t\022\032\n\022domici" +
-      "lePostalCode\0303 \001(\t\022\035\n\025relationshipPatien" +
-      "tId\0304 \001(\t\022\022\n\nprovinceId\0305 \001(\t\022\016\n\006cityId\030" +
-      "6 \001(\t\022\020\n\010countyId\0307 \001(\t\022\032\n\022domicileProvi" +
-      "nceId\0308 \001(\t\022\026\n\016domicileCityId\0309 \001(\t\022\030\n\020d" +
-      "omicileCountyId\030: \001(\t\"A\n GetTMedicalReco" +
-      "rdUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatient" +
-      "Id\030\002 \001(\t\"%\n\022UserInfoSubRequest\022\017\n\007thirdI" +
-      "d\030\001 \001(\t\"=\n\034RelationshipPatientIdRequest\022" +
-      "\035\n\025relationshipPatientId\030\001 \001(\t\"\305\t\n#Creat" +
-      "eTMedicalRecordUserInfoRequest\022\021\n\tpatien" +
-      "tId\030\001 \001(\t\022\022\n\nhealthCode\030\002 \001(\t\022\022\n\nidCardC" +
-      "ode\030\003 \001(\t\022\022\n\nidCardType\030\004 \001(\t\022\030\n\020healthC" +
-      "ardNumber\030\005 \001(\t\022\022\n\ninsureType\030\006 \001(\t\022\014\n\004n" +
-      "ame\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\013\n\003sex\030\t \001(\t" +
-      "\022\025\n\rmaritalStatus\030\n \001(\t\022\016\n\006nation\030\013 \001(\t\022" +
-      "\022\n\nemployment\030\014 \001(\t\022\023\n\013companyName\030\r \001(\t" +
-      "\022\024\n\014companyPhone\030\016 \001(\t\022\023\n\013addressType\030\017 " +
-      "\001(\t\022\020\n\010province\030\020 \001(\t\022\014\n\004city\030\021 \001(\t\022\016\n\006c" +
-      "ounty\030\022 \001(\t\022\017\n\007village\030\023 \001(\t\022\016\n\006hamlet\030\024" +
-      " \001(\t\022\023\n\013houseNumber\030\025 \001(\t\022\022\n\npostalCode\030" +
-      "\026 \001(\t\022\r\n\005phone\030\027 \001(\t\022\024\n\014contactsName\030\030 \001" +
-      "(\t\022\025\n\rcontactsPhone\030\031 \001(\t\022\024\n\014archivesDat" +
-      "e\030\032 \001(\t\022\037\n\027medicalOrganizationCode\030\033 \001(\t" +
-      "\022\030\n\020archivesUserName\030\034 \001(\t\022\030\n\020outpatient" +
-      "Number\030\035 \001(\t\022\027\n\017inpatientNumber\030\036 \001(\t\022\017\n" +
-      "\007address\030\037 \001(\t\022\021\n\teducation\030  \001(\t\022\022\n\nbir" +
-      "thPlace\030! \001(\t\022\020\n\010hometown\030\" \001(\t\022\026\n\016curre" +
-      "ntAddress\030# \001(\t\022\031\n\021currentAddressAdd\030$ \001" +
-      "(\t\022\027\n\017hometownAddress\030% \001(\t\022\032\n\022hometownA" +
-      "ddressAdd\030& \001(\t\022\023\n\013nationality\030\' \001(\t\022\r\n\005" +
-      "email\030( \001(\t\022\024\n\014relationship\030) \001(\t\022\030\n\020dom" +
-      "icileProvince\030* \001(\t\022\024\n\014domicileCity\030+ \001(" +
-      "\t\022\026\n\016domicileCounty\030, \001(\t\022\027\n\017domicileVil" +
-      "lage\030- \001(\t\022\026\n\016domicileHamlet\030. \001(\t\022\033\n\023do" +
-      "micileHouseNumber\030/ \001(\t\022\032\n\022domicilePosta" +
-      "lCode\0300 \001(\t\022\035\n\025relationshipPatientId\0301 \001" +
-      "(\t\022\022\n\nprovinceId\0302 \001(\t\022\016\n\006cityId\0303 \001(\t\022\020" +
-      "\n\010countyId\0304 \001(\t\022\032\n\022domicileProvinceId\0305" +
-      " \001(\t\022\026\n\016domicileCityId\0306 \001(\t\022\030\n\020domicile" +
-      "CountyId\0307 \001(\t\"6\n$CreateTMedicalRecordUs" +
-      "erInfoResponse\022\016\n\006result\030\001 \001(\005\"\321\t\n#Updat" +
-      "eTMedicalRecordUserInfoRequest\022\n\n\002id\030\001 \001" +
-      "(\003\022\021\n\tpatientId\030\002 \001(\t\022\022\n\nhealthCode\030\003 \001(" +
-      "\t\022\022\n\nidCardCode\030\004 \001(\t\022\022\n\nidCardType\030\005 \001(" +
-      "\t\022\030\n\020healthCardNumber\030\006 \001(\t\022\022\n\ninsureTyp" +
-      "e\030\007 \001(\t\022\014\n\004name\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022" +
-      "\013\n\003sex\030\n \001(\t\022\025\n\rmaritalStatus\030\013 \001(\t\022\016\n\006n" +
-      "ation\030\014 \001(\t\022\022\n\nemployment\030\r \001(\t\022\023\n\013compa" +
-      "nyName\030\016 \001(\t\022\024\n\014companyPhone\030\017 \001(\t\022\023\n\013ad" +
-      "dressType\030\020 \001(\t\022\020\n\010province\030\021 \001(\t\022\014\n\004cit" +
-      "y\030\022 \001(\t\022\016\n\006county\030\023 \001(\t\022\017\n\007village\030\024 \001(\t" +
-      "\022\016\n\006hamlet\030\025 \001(\t\022\023\n\013houseNumber\030\026 \001(\t\022\022\n" +
-      "\npostalCode\030\027 \001(\t\022\r\n\005phone\030\030 \001(\t\022\024\n\014cont" +
-      "actsName\030\031 \001(\t\022\025\n\rcontactsPhone\030\032 \001(\t\022\024\n" +
-      "\014archivesDate\030\033 \001(\t\022\037\n\027medicalOrganizati" +
-      "onCode\030\034 \001(\t\022\030\n\020archivesUserName\030\035 \001(\t\022\030" +
-      "\n\020outpatientNumber\030\036 \001(\t\022\027\n\017inpatientNum" +
-      "ber\030\037 \001(\t\022\017\n\007address\030  \001(\t\022\021\n\teducation\030" +
-      "! \001(\t\022\022\n\nbirthPlace\030\" \001(\t\022\020\n\010hometown\030# " +
-      "\001(\t\022\026\n\016currentAddress\030$ \001(\t\022\031\n\021currentAd" +
-      "dressAdd\030% \001(\t\022\027\n\017hometownAddress\030& \001(\t\022" +
-      "\032\n\022hometownAddressAdd\030\' \001(\t\022\023\n\013nationali" +
-      "ty\030( \001(\t\022\r\n\005email\030) \001(\t\022\024\n\014relationship\030" +
-      "* \001(\t\022\030\n\020domicileProvince\030+ \001(\t\022\024\n\014domic" +
-      "ileCity\030, \001(\t\022\026\n\016domicileCounty\030- \001(\t\022\027\n" +
-      "\017domicileVillage\030. \001(\t\022\026\n\016domicileHamlet" +
-      "\030/ \001(\t\022\033\n\023domicileHouseNumber\0300 \001(\t\022\032\n\022d" +
-      "omicilePostalCode\0301 \001(\t\022\035\n\025relationshipP" +
-      "atientId\0302 \001(\t\022\022\n\nprovinceId\0303 \001(\t\022\016\n\006ci" +
-      "tyId\0304 \001(\t\022\020\n\010countyId\0305 \001(\t\022\032\n\022domicile" +
-      "ProvinceId\0306 \001(\t\022\026\n\016domicileCityId\0307 \001(\t" +
-      "\022\030\n\020domicileCountyId\0308 \001(\t\"6\n$UpdateTMed" +
-      "icalRecordUserInfoResponse\022\016\n\006result\030\001 \001" +
-      "(\005\"\317\001\n\"QueryTMedicalRecordUserInfoReques" +
-      "t\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstar" +
-      "tTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030" +
-      "\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\022\022\n\nidCardCode\030\007 " +
-      "\001(\t\022\014\n\004name\030\010 \001(\t\022\r\n\005phone\030\t \001(\t\022\022\n\nsear" +
-      "chBody\030\n \001(\t\"g\n!ListMedicalRecordUserInf" +
-      "oResponse\0223\n\005items\030\001 \003(\0132$.data.medical." +
-      "TMedicalRecordUserInfo\022\r\n\005count\030\002 \001(\0032\244\t" +
-      "\n\034MedicalRecordUserInfoService\022\234\001\n\031GetTM" +
-      "edicalRecordUserInfo\022..data.medical.GetT" +
-      "MedicalRecordUserInfoRequest\032$.data.medi" +
-      "cal.TMedicalRecordUserInfo\")\202\323\344\223\002#\022!/v1/" +
-      "medical/record/user/info/{id}\022\270\001\n$GetTMe" +
-      "dicalRecordUserInfoByPatientId\022..data.me" +
-      "dical.GetTMedicalRecordUserInfoRequest\032$" +
-      ".data.medical.TMedicalRecordUserInfo\":\202\323" +
-      "\344\223\0024\0222/v1/medical/record/user/info/patie" +
-      "ntId/{patientId}\022\303\001\n\036GetTMedicalRecordUs" +
-      "erInfoByPid\022*.data.medical.RelationshipP" +
-      "atientIdRequest\032/.data.medical.ListMedic" +
-      "alRecordUserInfoResponse\"D\202\323\344\223\002>\022</v1/me" +
-      "dical/record/user/relationship/{relation" +
-      "shipPatientId}\022\256\001\n\034CreateTMedicalRecordU" +
-      "serInfo\0221.data.medical.CreateTMedicalRec" +
-      "ordUserInfoRequest\0322.data.medical.Create" +
-      "TMedicalRecordUserInfoResponse\"\'\202\323\344\223\002!\"\034" +
-      "/v1/medical/record/user/info:\001*\022\256\001\n\034Upda" +
-      "teTMedicalRecordUserInfo\0221.data.medical." +
-      "UpdateTMedicalRecordUserInfoRequest\0322.da" +
-      "ta.medical.UpdateTMedicalRecordUserInfoR" +
-      "esponse\"\'\202\323\344\223\002!\032\034/v1/medical/record/user" +
-      "/info:\001*\022\251\001\n\033QueryTMedicalRecordUserInfo" +
-      "\0220.data.medical.QueryTMedicalRecordUserI" +
-      "nfoRequest\032/.data.medical.ListMedicalRec" +
-      "ordUserInfoResponse\"\'\202\323\344\223\002!\"\034/v1/medical" +
-      "/record/user/list:\001*\022V\n\013subUserInfo\022 .da" +
-      "ta.medical.UserInfoSubRequest\032!.data.med" +
-      "ical.UserInfoSubResponse\"\0000\001BM\n\014data.med" +
-      "icalB\025MedicalRecordUserInfoZ&gitlab.yzyg" +
-      "s.com/physician/idl/go/datab\006proto3"
+      "2$.data.medical.TMedicalRecordUserInfo\"@" +
+      "\n\027ArchivesRelationRequest\022\022\n\narchivesId\030" +
+      "\001 \001(\t\022\021\n\tpatientId\030\002 \001(\t\"*\n\030ArchivesRela" +
+      "tionResponse\022\016\n\006result\030\001 \001(\005\"1\n\034QueryArc" +
+      "hivesRelationRequest\022\021\n\tpatientId\030\001 \001(\t\"" +
+      "G\n\035QueryArchivesRelationResponse\022\022\n\narch" +
+      "ivesId\030\001 \001(\t\022\022\n\npatientIds\030\002 \003(\t\"\354\t\n\026TMe" +
+      "dicalRecordUserInfo\022\n\n\002id\030\001 \001(\003\022\021\n\tpatie" +
+      "ntId\030\002 \001(\t\022\022\n\nhealthCode\030\003 \001(\t\022\022\n\nidCard" +
+      "Code\030\004 \001(\t\022\022\n\nidCardType\030\005 \001(\t\022\030\n\020health" +
+      "CardNumber\030\006 \001(\t\022\022\n\ninsureType\030\007 \001(\t\022\014\n\004" +
+      "name\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\013\n\003sex\030\n \001(" +
+      "\t\022\025\n\rmaritalStatus\030\013 \001(\t\022\016\n\006nation\030\014 \001(\t" +
+      "\022\022\n\nemployment\030\r \001(\t\022\023\n\013companyName\030\016 \001(" +
+      "\t\022\024\n\014companyPhone\030\017 \001(\t\022\023\n\013addressType\030\020" +
+      " \001(\t\022\020\n\010province\030\021 \001(\t\022\014\n\004city\030\022 \001(\t\022\016\n\006" +
+      "county\030\023 \001(\t\022\017\n\007village\030\024 \001(\t\022\016\n\006hamlet\030" +
+      "\025 \001(\t\022\023\n\013houseNumber\030\026 \001(\t\022\022\n\npostalCode" +
+      "\030\027 \001(\t\022\r\n\005phone\030\030 \001(\t\022\024\n\014contactsName\030\031 " +
+      "\001(\t\022\025\n\rcontactsPhone\030\032 \001(\t\022\024\n\014archivesDa" +
+      "te\030\033 \001(\t\022\037\n\027medicalOrganizationCode\030\034 \001(" +
+      "\t\022\030\n\020archivesUserName\030\035 \001(\t\022\030\n\020outpatien" +
+      "tNumber\030\036 \001(\t\022\027\n\017inpatientNumber\030\037 \001(\t\022\022" +
+      "\n\ncreateTime\030  \001(\t\022\022\n\nupdateTime\030! \001(\t\022\017" +
+      "\n\007address\030\" \001(\t\022\021\n\teducation\030# \001(\t\022\022\n\nbi" +
+      "rthPlace\030$ \001(\t\022\020\n\010hometown\030% \001(\t\022\026\n\016curr" +
+      "entAddress\030& \001(\t\022\031\n\021currentAddressAdd\030\' " +
+      "\001(\t\022\027\n\017hometownAddress\030( \001(\t\022\032\n\022hometown" +
+      "AddressAdd\030) \001(\t\022\023\n\013nationality\030* \001(\t\022\r\n" +
+      "\005email\030+ \001(\t\022\024\n\014relationship\030, \001(\t\022\030\n\020do" +
+      "micileProvince\030- \001(\t\022\024\n\014domicileCity\030. \001" +
+      "(\t\022\026\n\016domicileCounty\030/ \001(\t\022\027\n\017domicileVi" +
+      "llage\0300 \001(\t\022\026\n\016domicileHamlet\0301 \001(\t\022\033\n\023d" +
+      "omicileHouseNumber\0302 \001(\t\022\032\n\022domicilePost" +
+      "alCode\0303 \001(\t\022\035\n\025relationshipPatientId\0304 " +
+      "\001(\t\022\022\n\nprovinceId\0305 \001(\t\022\016\n\006cityId\0306 \001(\t\022" +
+      "\020\n\010countyId\0307 \001(\t\022\032\n\022domicileProvinceId\030" +
+      "8 \001(\t\022\026\n\016domicileCityId\0309 \001(\t\022\030\n\020domicil" +
+      "eCountyId\030: \001(\t\"A\n GetTMedicalRecordUser" +
+      "InfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001" +
+      "(\t\"%\n\022UserInfoSubRequest\022\017\n\007thirdId\030\001 \001(" +
+      "\t\"=\n\034RelationshipPatientIdRequest\022\035\n\025rel" +
+      "ationshipPatientId\030\001 \001(\t\"\305\t\n#CreateTMedi" +
+      "calRecordUserInfoRequest\022\021\n\tpatientId\030\001 " +
+      "\001(\t\022\022\n\nhealthCode\030\002 \001(\t\022\022\n\nidCardCode\030\003 " +
+      "\001(\t\022\022\n\nidCardType\030\004 \001(\t\022\030\n\020healthCardNum" +
+      "ber\030\005 \001(\t\022\022\n\ninsureType\030\006 \001(\t\022\014\n\004name\030\007 " +
+      "\001(\t\022\020\n\010birthday\030\010 \001(\t\022\013\n\003sex\030\t \001(\t\022\025\n\rma" +
+      "ritalStatus\030\n \001(\t\022\016\n\006nation\030\013 \001(\t\022\022\n\nemp" +
+      "loyment\030\014 \001(\t\022\023\n\013companyName\030\r \001(\t\022\024\n\014co" +
+      "mpanyPhone\030\016 \001(\t\022\023\n\013addressType\030\017 \001(\t\022\020\n" +
+      "\010province\030\020 \001(\t\022\014\n\004city\030\021 \001(\t\022\016\n\006county\030" +
+      "\022 \001(\t\022\017\n\007village\030\023 \001(\t\022\016\n\006hamlet\030\024 \001(\t\022\023" +
+      "\n\013houseNumber\030\025 \001(\t\022\022\n\npostalCode\030\026 \001(\t\022" +
+      "\r\n\005phone\030\027 \001(\t\022\024\n\014contactsName\030\030 \001(\t\022\025\n\r" +
+      "contactsPhone\030\031 \001(\t\022\024\n\014archivesDate\030\032 \001(" +
+      "\t\022\037\n\027medicalOrganizationCode\030\033 \001(\t\022\030\n\020ar" +
+      "chivesUserName\030\034 \001(\t\022\030\n\020outpatientNumber" +
+      "\030\035 \001(\t\022\027\n\017inpatientNumber\030\036 \001(\t\022\017\n\007addre" +
+      "ss\030\037 \001(\t\022\021\n\teducation\030  \001(\t\022\022\n\nbirthPlac" +
+      "e\030! \001(\t\022\020\n\010hometown\030\" \001(\t\022\026\n\016currentAddr" +
+      "ess\030# \001(\t\022\031\n\021currentAddressAdd\030$ \001(\t\022\027\n\017" +
+      "hometownAddress\030% \001(\t\022\032\n\022hometownAddress" +
+      "Add\030& \001(\t\022\023\n\013nationality\030\' \001(\t\022\r\n\005email\030" +
+      "( \001(\t\022\024\n\014relationship\030) \001(\t\022\030\n\020domicileP" +
+      "rovince\030* \001(\t\022\024\n\014domicileCity\030+ \001(\t\022\026\n\016d" +
+      "omicileCounty\030, \001(\t\022\027\n\017domicileVillage\030-" +
+      " \001(\t\022\026\n\016domicileHamlet\030. \001(\t\022\033\n\023domicile" +
+      "HouseNumber\030/ \001(\t\022\032\n\022domicilePostalCode\030" +
+      "0 \001(\t\022\035\n\025relationshipPatientId\0301 \001(\t\022\022\n\n" +
+      "provinceId\0302 \001(\t\022\016\n\006cityId\0303 \001(\t\022\020\n\010coun" +
+      "tyId\0304 \001(\t\022\032\n\022domicileProvinceId\0305 \001(\t\022\026" +
+      "\n\016domicileCityId\0306 \001(\t\022\030\n\020domicileCounty" +
+      "Id\0307 \001(\t\"6\n$CreateTMedicalRecordUserInfo" +
+      "Response\022\016\n\006result\030\001 \001(\005\"\321\t\n#UpdateTMedi" +
+      "calRecordUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\t" +
+      "patientId\030\002 \001(\t\022\022\n\nhealthCode\030\003 \001(\t\022\022\n\ni" +
+      "dCardCode\030\004 \001(\t\022\022\n\nidCardType\030\005 \001(\t\022\030\n\020h" +
+      "ealthCardNumber\030\006 \001(\t\022\022\n\ninsureType\030\007 \001(" +
+      "\t\022\014\n\004name\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\013\n\003sex" +
+      "\030\n \001(\t\022\025\n\rmaritalStatus\030\013 \001(\t\022\016\n\006nation\030" +
+      "\014 \001(\t\022\022\n\nemployment\030\r \001(\t\022\023\n\013companyName" +
+      "\030\016 \001(\t\022\024\n\014companyPhone\030\017 \001(\t\022\023\n\013addressT" +
+      "ype\030\020 \001(\t\022\020\n\010province\030\021 \001(\t\022\014\n\004city\030\022 \001(" +
+      "\t\022\016\n\006county\030\023 \001(\t\022\017\n\007village\030\024 \001(\t\022\016\n\006ha" +
+      "mlet\030\025 \001(\t\022\023\n\013houseNumber\030\026 \001(\t\022\022\n\nposta" +
+      "lCode\030\027 \001(\t\022\r\n\005phone\030\030 \001(\t\022\024\n\014contactsNa" +
+      "me\030\031 \001(\t\022\025\n\rcontactsPhone\030\032 \001(\t\022\024\n\014archi" +
+      "vesDate\030\033 \001(\t\022\037\n\027medicalOrganizationCode" +
+      "\030\034 \001(\t\022\030\n\020archivesUserName\030\035 \001(\t\022\030\n\020outp" +
+      "atientNumber\030\036 \001(\t\022\027\n\017inpatientNumber\030\037 " +
+      "\001(\t\022\017\n\007address\030  \001(\t\022\021\n\teducation\030! \001(\t\022" +
+      "\022\n\nbirthPlace\030\" \001(\t\022\020\n\010hometown\030# \001(\t\022\026\n" +
+      "\016currentAddress\030$ \001(\t\022\031\n\021currentAddressA" +
+      "dd\030% \001(\t\022\027\n\017hometownAddress\030& \001(\t\022\032\n\022hom" +
+      "etownAddressAdd\030\' \001(\t\022\023\n\013nationality\030( \001" +
+      "(\t\022\r\n\005email\030) \001(\t\022\024\n\014relationship\030* \001(\t\022" +
+      "\030\n\020domicileProvince\030+ \001(\t\022\024\n\014domicileCit" +
+      "y\030, \001(\t\022\026\n\016domicileCounty\030- \001(\t\022\027\n\017domic" +
+      "ileVillage\030. \001(\t\022\026\n\016domicileHamlet\030/ \001(\t" +
+      "\022\033\n\023domicileHouseNumber\0300 \001(\t\022\032\n\022domicil" +
+      "ePostalCode\0301 \001(\t\022\035\n\025relationshipPatient" +
+      "Id\0302 \001(\t\022\022\n\nprovinceId\0303 \001(\t\022\016\n\006cityId\0304" +
+      " \001(\t\022\020\n\010countyId\0305 \001(\t\022\032\n\022domicileProvin" +
+      "ceId\0306 \001(\t\022\026\n\016domicileCityId\0307 \001(\t\022\030\n\020do" +
+      "micileCountyId\0308 \001(\t\"6\n$UpdateTMedicalRe" +
+      "cordUserInfoResponse\022\016\n\006result\030\001 \001(\005\"\317\001\n" +
+      "\"QueryTMedicalRecordUserInfoRequest\022\n\n\002i" +
+      "d\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartTime\030" +
+      "\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022" +
+      "\020\n\010pageSize\030\006 \001(\005\022\022\n\nidCardCode\030\007 \001(\t\022\014\n" +
+      "\004name\030\010 \001(\t\022\r\n\005phone\030\t \001(\t\022\022\n\nsearchBody" +
+      "\030\n \001(\t\"g\n!ListMedicalRecordUserInfoRespo" +
+      "nse\0223\n\005items\030\001 \003(\0132$.data.medical.TMedic" +
+      "alRecordUserInfo\022\r\n\005count\030\002 \001(\0032\340\013\n\034Medi" +
+      "calRecordUserInfoService\022\234\001\n\031GetTMedical" +
+      "RecordUserInfo\022..data.medical.GetTMedica" +
+      "lRecordUserInfoRequest\032$.data.medical.TM" +
+      "edicalRecordUserInfo\")\202\323\344\223\002#\022!/v1/medica" +
+      "l/record/user/info/{id}\022\270\001\n$GetTMedicalR" +
+      "ecordUserInfoByPatientId\022..data.medical." +
+      "GetTMedicalRecordUserInfoRequest\032$.data." +
+      "medical.TMedicalRecordUserInfo\":\202\323\344\223\0024\0222" +
+      "/v1/medical/record/user/info/patientId/{" +
+      "patientId}\022\303\001\n\036GetTMedicalRecordUserInfo" +
+      "ByPid\022*.data.medical.RelationshipPatient" +
+      "IdRequest\032/.data.medical.ListMedicalReco" +
+      "rdUserInfoResponse\"D\202\323\344\223\002>\022</v1/medical/" +
+      "record/user/relationship/{relationshipPa" +
+      "tientId}\022\256\001\n\034CreateTMedicalRecordUserInf" +
+      "o\0221.data.medical.CreateTMedicalRecordUse" +
+      "rInfoRequest\0322.data.medical.CreateTMedic" +
+      "alRecordUserInfoResponse\"\'\202\323\344\223\002!\"\034/v1/me" +
+      "dical/record/user/info:\001*\022\256\001\n\034UpdateTMed" +
+      "icalRecordUserInfo\0221.data.medical.Update" +
+      "TMedicalRecordUserInfoRequest\0322.data.med" +
+      "ical.UpdateTMedicalRecordUserInfoRespons" +
+      "e\"\'\202\323\344\223\002!\032\034/v1/medical/record/user/info:" +
+      "\001*\022\251\001\n\033QueryTMedicalRecordUserInfo\0220.dat" +
+      "a.medical.QueryTMedicalRecordUserInfoReq" +
+      "uest\032/.data.medical.ListMedicalRecordUse" +
+      "rInfoResponse\"\'\202\323\344\223\002!\"\034/v1/medical/recor" +
+      "d/user/list:\001*\022\221\001\n\020ArchivesRelation\022%.da" +
+      "ta.medical.ArchivesRelationRequest\032&.dat" +
+      "a.medical.ArchivesRelationResponse\".\202\323\344\223" +
+      "\002(\"#/v1/medical/record/archivesRelation:" +
+      "\001*\022\245\001\n\025QueryArchivesRelation\022*.data.medi" +
+      "cal.QueryArchivesRelationRequest\032+.data." +
+      "medical.QueryArchivesRelationResponse\"3\202" +
+      "\323\344\223\002-\"(/v1/medical/record/queryArchivesR" +
+      "elation:\001*\022V\n\013subUserInfo\022 .data.medical" +
+      ".UserInfoSubRequest\032!.data.medical.UserI" +
+      "nfoSubResponse\"\0000\001BM\n\014data.medicalB\025Medi" +
+      "calRecordUserInfoZ&gitlab.yzygs.com/phys" +
+      "ician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -38658,62 +41294,86 @@ public final class MedicalRecordUserInfo {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UserInfoSubResponse_descriptor,
         new java.lang.String[] { "UserInfo", });
-    internal_static_data_medical_TMedicalRecordUserInfo_descriptor =
+    internal_static_data_medical_ArchivesRelationRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
+    internal_static_data_medical_ArchivesRelationRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_ArchivesRelationRequest_descriptor,
+        new java.lang.String[] { "ArchivesId", "PatientId", });
+    internal_static_data_medical_ArchivesRelationResponse_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_data_medical_ArchivesRelationResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_ArchivesRelationResponse_descriptor,
+        new java.lang.String[] { "Result", });
+    internal_static_data_medical_QueryArchivesRelationRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_data_medical_QueryArchivesRelationRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_QueryArchivesRelationRequest_descriptor,
+        new java.lang.String[] { "PatientId", });
+    internal_static_data_medical_QueryArchivesRelationResponse_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_data_medical_QueryArchivesRelationResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_QueryArchivesRelationResponse_descriptor,
+        new java.lang.String[] { "ArchivesId", "PatientIds", });
+    internal_static_data_medical_TMedicalRecordUserInfo_descriptor =
+      getDescriptor().getMessageTypes().get(5);
     internal_static_data_medical_TMedicalRecordUserInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TMedicalRecordUserInfo_descriptor,
         new java.lang.String[] { "Id", "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "CreateTime", "UpdateTime", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddress", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "DomicileVillage", "DomicileHamlet", "DomicileHouseNumber", "DomicilePostalCode", "RelationshipPatientId", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", });
     internal_static_data_medical_GetTMedicalRecordUserInfoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_GetTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetTMedicalRecordUserInfoRequest_descriptor,
         new java.lang.String[] { "Id", "PatientId", });
     internal_static_data_medical_UserInfoSubRequest_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_UserInfoSubRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UserInfoSubRequest_descriptor,
         new java.lang.String[] { "ThirdId", });
     internal_static_data_medical_RelationshipPatientIdRequest_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_data_medical_RelationshipPatientIdRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_RelationshipPatientIdRequest_descriptor,
         new java.lang.String[] { "RelationshipPatientId", });
     internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_descriptor,
         new java.lang.String[] { "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddress", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "DomicileVillage", "DomicileHamlet", "DomicileHouseNumber", "DomicilePostalCode", "RelationshipPatientId", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", });
     internal_static_data_medical_CreateTMedicalRecordUserInfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_data_medical_CreateTMedicalRecordUserInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordUserInfoResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_data_medical_UpdateTMedicalRecordUserInfoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_data_medical_UpdateTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordUserInfoRequest_descriptor,
         new java.lang.String[] { "Id", "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddress", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "DomicileVillage", "DomicileHamlet", "DomicileHouseNumber", "DomicilePostalCode", "RelationshipPatientId", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", });
     internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_descriptor,
         new java.lang.String[] { "Id", "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", "IdCardCode", "Name", "Phone", "SearchBody", });
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListMedicalRecordUserInfoResponse_descriptor,

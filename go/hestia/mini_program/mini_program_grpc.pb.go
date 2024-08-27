@@ -49,6 +49,8 @@ type MiniProgramServiceClient interface {
 	GetReportPhoneCode(ctx context.Context, in *GetReportPhoneCodeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 校验报告手机号验证码
 	VerifyPhoneCode(ctx context.Context, in *VerifyPhoneCodeRequest, opts ...grpc.CallOption) (*VerifyPhoneCodeResponse, error)
+	// 主从关联档案
+	ArchivesRelation(ctx context.Context, in *data.ArchivesRelationRequest, opts ...grpc.CallOption) (*data.ArchivesRelationResponse, error)
 }
 
 type miniProgramServiceClient struct {
@@ -158,6 +160,15 @@ func (c *miniProgramServiceClient) VerifyPhoneCode(ctx context.Context, in *Veri
 	return out, nil
 }
 
+func (c *miniProgramServiceClient) ArchivesRelation(ctx context.Context, in *data.ArchivesRelationRequest, opts ...grpc.CallOption) (*data.ArchivesRelationResponse, error) {
+	out := new(data.ArchivesRelationResponse)
+	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/ArchivesRelation", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MiniProgramServiceServer is the server API for MiniProgramService service.
 // All implementations must embed UnimplementedMiniProgramServiceServer
 // for forward compatibility
@@ -184,6 +195,8 @@ type MiniProgramServiceServer interface {
 	GetReportPhoneCode(context.Context, *GetReportPhoneCodeRequest) (*emptypb.Empty, error)
 	// 校验报告手机号验证码
 	VerifyPhoneCode(context.Context, *VerifyPhoneCodeRequest) (*VerifyPhoneCodeResponse, error)
+	// 主从关联档案
+	ArchivesRelation(context.Context, *data.ArchivesRelationRequest) (*data.ArchivesRelationResponse, error)
 	mustEmbedUnimplementedMiniProgramServiceServer()
 }
 
@@ -223,6 +236,9 @@ func (UnimplementedMiniProgramServiceServer) GetReportPhoneCode(context.Context,
 }
 func (UnimplementedMiniProgramServiceServer) VerifyPhoneCode(context.Context, *VerifyPhoneCodeRequest) (*VerifyPhoneCodeResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method VerifyPhoneCode not implemented")
+}
+func (UnimplementedMiniProgramServiceServer) ArchivesRelation(context.Context, *data.ArchivesRelationRequest) (*data.ArchivesRelationResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ArchivesRelation not implemented")
 }
 func (UnimplementedMiniProgramServiceServer) mustEmbedUnimplementedMiniProgramServiceServer() {}
 
@@ -435,6 +451,24 @@ func _MiniProgramService_VerifyPhoneCode_Handler(srv interface{}, ctx context.Co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MiniProgramService_ArchivesRelation_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.ArchivesRelationRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MiniProgramServiceServer).ArchivesRelation(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hestia.mini_program.MiniProgramService/ArchivesRelation",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MiniProgramServiceServer).ArchivesRelation(ctx, req.(*data.ArchivesRelationRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MiniProgramService_ServiceDesc is the grpc.ServiceDesc for MiniProgramService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -485,6 +519,10 @@ var MiniProgramService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "VerifyPhoneCode",
 			Handler:    _MiniProgramService_VerifyPhoneCode_Handler,
+		},
+		{
+			MethodName: "ArchivesRelation",
+			Handler:    _MiniProgramService_ArchivesRelation_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
