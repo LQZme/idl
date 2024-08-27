@@ -267,40 +267,41 @@ func (m *Message) validate(all bool) error {
 
 	// no validation rules for ConversationId
 
-	if all {
-		switch v := interface{}(m.GetContent()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, MessageValidationError{
-					field:  "Content",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
+	for idx, item := range m.GetContent() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, MessageValidationError{
+						field:  fmt.Sprintf("Content[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, MessageValidationError{
+						field:  fmt.Sprintf("Content[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
 			}
-		case interface{ Validate() error }:
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				errors = append(errors, MessageValidationError{
-					field:  "Content",
+				return MessageValidationError{
+					field:  fmt.Sprintf("Content[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
-				})
+				}
 			}
 		}
-	} else if v, ok := interface{}(m.GetContent()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return MessageValidationError{
-				field:  "Content",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
+
 	}
 
 	// no validation rules for Metadata
-
-	// no validation rules for CreateTime
-
-	// no validation rules for UpdateTime
 
 	// no validation rules for Status
 
@@ -410,7 +411,11 @@ func (m *Content) validate(all bool) error {
 
 	// no validation rules for ContentType
 
-	for idx, item := range m.GetParts() {
+	// no validation rules for MessageId
+
+	// no validation rules for ParentMessageId
+
+	for idx, item := range m.GetQuestion() {
 		_, _ = idx, item
 
 		if all {
@@ -418,7 +423,7 @@ func (m *Content) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, ContentValidationError{
-						field:  fmt.Sprintf("Parts[%v]", idx),
+						field:  fmt.Sprintf("Question[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -426,7 +431,7 @@ func (m *Content) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, ContentValidationError{
-						field:  fmt.Sprintf("Parts[%v]", idx),
+						field:  fmt.Sprintf("Question[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -435,7 +440,7 @@ func (m *Content) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return ContentValidationError{
-					field:  fmt.Sprintf("Parts[%v]", idx),
+					field:  fmt.Sprintf("Question[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -443,6 +448,10 @@ func (m *Content) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for Flag
+
+	// no validation rules for Role
 
 	if all {
 		switch v := interface{}(m.GetAiMedicalRecord()).(type) {
@@ -501,6 +510,8 @@ func (m *Content) validate(all bool) error {
 			}
 		}
 	}
+
+	// no validation rules for UpdateTime
 
 	if len(errors) > 0 {
 		return ContentMultiError(errors)
@@ -599,48 +610,6 @@ func (m *Part) validate(all bool) error {
 	}
 
 	var errors []error
-
-	// no validation rules for MessageId
-
-	// no validation rules for ParentMessageId
-
-	for idx, item := range m.GetQuestion() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, PartValidationError{
-						field:  fmt.Sprintf("Question[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, PartValidationError{
-						field:  fmt.Sprintf("Question[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return PartValidationError{
-					field:  fmt.Sprintf("Question[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	// no validation rules for Flag
-
-	// no validation rules for Role
 
 	if len(errors) > 0 {
 		return PartMultiError(errors)
