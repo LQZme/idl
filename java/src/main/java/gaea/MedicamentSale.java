@@ -11909,15 +11909,17 @@ public final class MedicamentSale {
       " \001(\t\"?\n\024SaleTypeListResponse\022\'\n\005items\030\001 " +
       "\003(\0132\030.gaea.SaleTypeVOResponse\"0\n\022SaleTyp" +
       "eVOResponse\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t2" +
-      "\375\001\n\025MedicamentSaleService\022}\n\tQueryPage\022$" +
+      "\354\002\n\025MedicamentSaleService\022}\n\tQueryPage\022$" +
       ".gaea.MedicamentSaleBatchPageRequest\032%.g" +
       "aea.MedicamentSaleBatchPageResponse\"#\202\323\344" +
       "\223\002\035\"\030/v1/sale_batch/queryPage:\001*\022e\n\tGetS" +
       "ingle\022\023.gaea.SaleIdRequest\032!.gaea.Medica" +
       "mentSaleAllVOResponse\" \202\323\344\223\002\032\022\030/v1/sale_" +
-      "batch/getSingleB>\n\004gaeaB\016MedicamentSaleZ" +
-      "&gitlab.yzygs.com/physician/idl/go/gaeab" +
-      "\006proto3"
+      "batch/getSingle\022m\n\017GetSaleTypeList\022\026.goo" +
+      "gle.protobuf.Empty\032\032.gaea.SaleTypeListRe" +
+      "sponse\"&\202\323\344\223\002 \022\036/v1/sale_batch/getSaleTy" +
+      "peListB>\n\004gaeaB\016MedicamentSaleZ&gitlab.y" +
+      "zygs.com/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

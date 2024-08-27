@@ -16,6 +16,29 @@
     "application/json"
   ],
   "paths": {
+    "/v1/sale_batch/getSaleTypeList": {
+      "get": {
+        "summary": "出库类型列表",
+        "operationId": "MedicamentSaleService_GetSaleTypeList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaSaleTypeListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "MedicamentSaleService"
+        ]
+      }
+    },
     "/v1/sale_batch/getSingle": {
       "get": {
         "summary": "获取单个记录",
@@ -275,6 +298,30 @@
         "expirationDate": {
           "type": "string",
           "title": "有效期至"
+        }
+      }
+    },
+    "gaeaSaleTypeListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaSaleTypeVOResponse"
+          },
+          "title": "集合列表"
+        }
+      }
+    },
+    "gaeaSaleTypeVOResponse": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
         }
       }
     },

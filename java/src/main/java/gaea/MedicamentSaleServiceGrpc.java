@@ -77,6 +77,37 @@ public final class MedicamentSaleServiceGrpc {
     return getGetSingleMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      gaea.MedicamentSale.SaleTypeListResponse> getGetSaleTypeListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetSaleTypeList",
+      requestType = com.google.protobuf.Empty.class,
+      responseType = gaea.MedicamentSale.SaleTypeListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      gaea.MedicamentSale.SaleTypeListResponse> getGetSaleTypeListMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, gaea.MedicamentSale.SaleTypeListResponse> getGetSaleTypeListMethod;
+    if ((getGetSaleTypeListMethod = MedicamentSaleServiceGrpc.getGetSaleTypeListMethod) == null) {
+      synchronized (MedicamentSaleServiceGrpc.class) {
+        if ((getGetSaleTypeListMethod = MedicamentSaleServiceGrpc.getGetSaleTypeListMethod) == null) {
+          MedicamentSaleServiceGrpc.getGetSaleTypeListMethod = getGetSaleTypeListMethod =
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, gaea.MedicamentSale.SaleTypeListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetSaleTypeList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentSale.SaleTypeListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicamentSaleServiceMethodDescriptorSupplier("GetSaleTypeList"))
+              .build();
+        }
+      }
+    }
+    return getGetSaleTypeListMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -145,6 +176,16 @@ public final class MedicamentSaleServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetSingleMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 出库类型列表
+     * </pre>
+     */
+    public void getSaleTypeList(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentSale.SaleTypeListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetSaleTypeListMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -161,6 +202,13 @@ public final class MedicamentSaleServiceGrpc {
                 gaea.MedicamentSale.SaleIdRequest,
                 gaea.MedicamentSale.MedicamentSaleAllVOResponse>(
                   this, METHODID_GET_SINGLE)))
+          .addMethod(
+            getGetSaleTypeListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                com.google.protobuf.Empty,
+                gaea.MedicamentSale.SaleTypeListResponse>(
+                  this, METHODID_GET_SALE_TYPE_LIST)))
           .build();
     }
   }
@@ -200,6 +248,17 @@ public final class MedicamentSaleServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetSingleMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 出库类型列表
+     * </pre>
+     */
+    public void getSaleTypeList(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentSale.SaleTypeListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetSaleTypeListMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -234,6 +293,16 @@ public final class MedicamentSaleServiceGrpc {
     public gaea.MedicamentSale.MedicamentSaleAllVOResponse getSingle(gaea.MedicamentSale.SaleIdRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetSingleMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 出库类型列表
+     * </pre>
+     */
+    public gaea.MedicamentSale.SaleTypeListResponse getSaleTypeList(com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetSaleTypeListMethod(), getCallOptions(), request);
     }
   }
 
@@ -272,10 +341,22 @@ public final class MedicamentSaleServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetSingleMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 出库类型列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.MedicamentSale.SaleTypeListResponse> getSaleTypeList(
+        com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetSaleTypeListMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_QUERY_PAGE = 0;
   private static final int METHODID_GET_SINGLE = 1;
+  private static final int METHODID_GET_SALE_TYPE_LIST = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -301,6 +382,10 @@ public final class MedicamentSaleServiceGrpc {
         case METHODID_GET_SINGLE:
           serviceImpl.getSingle((gaea.MedicamentSale.SaleIdRequest) request,
               (io.grpc.stub.StreamObserver<gaea.MedicamentSale.MedicamentSaleAllVOResponse>) responseObserver);
+          break;
+        case METHODID_GET_SALE_TYPE_LIST:
+          serviceImpl.getSaleTypeList((com.google.protobuf.Empty) request,
+              (io.grpc.stub.StreamObserver<gaea.MedicamentSale.SaleTypeListResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -365,6 +450,7 @@ public final class MedicamentSaleServiceGrpc {
               .setSchemaDescriptor(new MedicamentSaleServiceFileDescriptorSupplier())
               .addMethod(getQueryPageMethod())
               .addMethod(getGetSingleMethod())
+              .addMethod(getGetSaleTypeListMethod())
               .build();
         }
       }
