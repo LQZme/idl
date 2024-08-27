@@ -49732,12 +49732,8 @@
 					"type": "string"
 				},
 				"question": {
-					"items": {
-						"$ref": "#/definitions/open_consultationLabelContent",
-						"type": "object"
-					},
 					"title": "用户输入（只传最新的输入）",
-					"type": "array"
+					"type": "string"
 				},
 				"role": {
 					"title": "作者的角色（如 \"user\" 或 \"ai\"）（后端自己赋值）",

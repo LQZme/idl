@@ -5360,44 +5360,20 @@ java.lang.String defaultValue) {
      * 用户输入（只传最新的输入）
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
+     * <code>string question = 4;</code>
+     * @return The question.
      */
-    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> 
-        getQuestionList();
+    java.lang.String getQuestion();
     /**
      * <pre>
      * 用户输入（只传最新的输入）
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
+     * <code>string question = 4;</code>
+     * @return The bytes for question.
      */
-    apollo.open_consultation.OpenConsultationOuterClass.LabelContent getQuestion(int index);
-    /**
-     * <pre>
-     * 用户输入（只传最新的输入）
-     * </pre>
-     *
-     * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-     */
-    int getQuestionCount();
-    /**
-     * <pre>
-     * 用户输入（只传最新的输入）
-     * </pre>
-     *
-     * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-     */
-    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
-        getQuestionOrBuilderList();
-    /**
-     * <pre>
-     * 用户输入（只传最新的输入）
-     * </pre>
-     *
-     * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-     */
-    apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getQuestionOrBuilder(
-        int index);
+    com.google.protobuf.ByteString
+        getQuestionBytes();
 
     /**
      * <pre>
@@ -5523,7 +5499,7 @@ java.lang.String defaultValue) {
       contentType_ = "";
       messageId_ = "";
       parentMessageId_ = "";
-      question_ = java.util.Collections.emptyList();
+      question_ = "";
       flag_ = "";
       role_ = "";
     }
@@ -5691,63 +5667,49 @@ java.lang.String defaultValue) {
 
     public static final int QUESTION_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> question_;
+    private volatile java.lang.Object question_ = "";
     /**
      * <pre>
      * 用户输入（只传最新的输入）
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
+     * <code>string question = 4;</code>
+     * @return The question.
      */
     @java.lang.Override
-    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getQuestionList() {
-      return question_;
+    public java.lang.String getQuestion() {
+      java.lang.Object ref = question_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        question_ = s;
+        return s;
+      }
     }
     /**
      * <pre>
      * 用户输入（只传最新的输入）
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
+     * <code>string question = 4;</code>
+     * @return The bytes for question.
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
-        getQuestionOrBuilderList() {
-      return question_;
-    }
-    /**
-     * <pre>
-     * 用户输入（只传最新的输入）
-     * </pre>
-     *
-     * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-     */
-    @java.lang.Override
-    public int getQuestionCount() {
-      return question_.size();
-    }
-    /**
-     * <pre>
-     * 用户输入（只传最新的输入）
-     * </pre>
-     *
-     * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getQuestion(int index) {
-      return question_.get(index);
-    }
-    /**
-     * <pre>
-     * 用户输入（只传最新的输入）
-     * </pre>
-     *
-     * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-     */
-    @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getQuestionOrBuilder(
-        int index) {
-      return question_.get(index);
+    public com.google.protobuf.ByteString
+        getQuestionBytes() {
+      java.lang.Object ref = question_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        question_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int FLAG_FIELD_NUMBER = 7;
@@ -5958,8 +5920,8 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(parentMessageId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, parentMessageId_);
       }
-      for (int i = 0; i < question_.size(); i++) {
-        output.writeMessage(4, question_.get(i));
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(question_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, question_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(role_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, role_);
@@ -5994,9 +5956,8 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(parentMessageId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, parentMessageId_);
       }
-      for (int i = 0; i < question_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, question_.get(i));
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(question_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, question_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(role_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, role_);
@@ -6037,8 +5998,8 @@ java.lang.String defaultValue) {
           .equals(other.getMessageId())) return false;
       if (!getParentMessageId()
           .equals(other.getParentMessageId())) return false;
-      if (!getQuestionList()
-          .equals(other.getQuestionList())) return false;
+      if (!getQuestion()
+          .equals(other.getQuestion())) return false;
       if (!getFlag()
           .equals(other.getFlag())) return false;
       if (!getRole()
@@ -6072,10 +6033,8 @@ java.lang.String defaultValue) {
       hash = (53 * hash) + getMessageId().hashCode();
       hash = (37 * hash) + PARENT_MESSAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getParentMessageId().hashCode();
-      if (getQuestionCount() > 0) {
-        hash = (37 * hash) + QUESTION_FIELD_NUMBER;
-        hash = (53 * hash) + getQuestionList().hashCode();
-      }
+      hash = (37 * hash) + QUESTION_FIELD_NUMBER;
+      hash = (53 * hash) + getQuestion().hashCode();
       hash = (37 * hash) + FLAG_FIELD_NUMBER;
       hash = (53 * hash) + getFlag().hashCode();
       hash = (37 * hash) + ROLE_FIELD_NUMBER;
@@ -6229,13 +6188,7 @@ java.lang.String defaultValue) {
         contentType_ = "";
         messageId_ = "";
         parentMessageId_ = "";
-        if (questionBuilder_ == null) {
-          question_ = java.util.Collections.emptyList();
-        } else {
-          question_ = null;
-          questionBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000008);
+        question_ = "";
         flag_ = "";
         role_ = "";
         aiMedicalRecord_ = null;
@@ -6275,22 +6228,9 @@ java.lang.String defaultValue) {
       @java.lang.Override
       public apollo.open_consultation.OpenConsultationOuterClass.Content buildPartial() {
         apollo.open_consultation.OpenConsultationOuterClass.Content result = new apollo.open_consultation.OpenConsultationOuterClass.Content(this);
-        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
-      }
-
-      private void buildPartialRepeatedFields(apollo.open_consultation.OpenConsultationOuterClass.Content result) {
-        if (questionBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0)) {
-            question_ = java.util.Collections.unmodifiableList(question_);
-            bitField0_ = (bitField0_ & ~0x00000008);
-          }
-          result.question_ = question_;
-        } else {
-          result.question_ = questionBuilder_.build();
-        }
       }
 
       private void buildPartial0(apollo.open_consultation.OpenConsultationOuterClass.Content result) {
@@ -6303,6 +6243,9 @@ java.lang.String defaultValue) {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.parentMessageId_ = parentMessageId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.question_ = question_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.flag_ = flag_;
@@ -6384,31 +6327,10 @@ java.lang.String defaultValue) {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (questionBuilder_ == null) {
-          if (!other.question_.isEmpty()) {
-            if (question_.isEmpty()) {
-              question_ = other.question_;
-              bitField0_ = (bitField0_ & ~0x00000008);
-            } else {
-              ensureQuestionIsMutable();
-              question_.addAll(other.question_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.question_.isEmpty()) {
-            if (questionBuilder_.isEmpty()) {
-              questionBuilder_.dispose();
-              questionBuilder_ = null;
-              question_ = other.question_;
-              bitField0_ = (bitField0_ & ~0x00000008);
-              questionBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getQuestionFieldBuilder() : null;
-            } else {
-              questionBuilder_.addAllMessages(other.question_);
-            }
-          }
+        if (!other.getQuestion().isEmpty()) {
+          question_ = other.question_;
+          bitField0_ |= 0x00000008;
+          onChanged();
         }
         if (!other.getFlag().isEmpty()) {
           flag_ = other.flag_;
@@ -6471,16 +6393,8 @@ java.lang.String defaultValue) {
                 break;
               } // case 26
               case 34: {
-                apollo.open_consultation.OpenConsultationOuterClass.LabelContent m =
-                    input.readMessage(
-                        apollo.open_consultation.OpenConsultationOuterClass.LabelContent.parser(),
-                        extensionRegistry);
-                if (questionBuilder_ == null) {
-                  ensureQuestionIsMutable();
-                  question_.add(m);
-                } else {
-                  questionBuilder_.addMessage(m);
-                }
+                question_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 42: {
@@ -6805,30 +6719,25 @@ java.lang.String defaultValue) {
         return this;
       }
 
-      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> question_ =
-        java.util.Collections.emptyList();
-      private void ensureQuestionIsMutable() {
-        if (!((bitField0_ & 0x00000008) != 0)) {
-          question_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(question_);
-          bitField0_ |= 0x00000008;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> questionBuilder_;
-
+      private java.lang.Object question_ = "";
       /**
        * <pre>
        * 用户输入（只传最新的输入）
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
+       * <code>string question = 4;</code>
+       * @return The question.
        */
-      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> getQuestionList() {
-        if (questionBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(question_);
+      public java.lang.String getQuestion() {
+        java.lang.Object ref = question_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          question_ = s;
+          return s;
         } else {
-          return questionBuilder_.getMessageList();
+          return (java.lang.String) ref;
         }
       }
       /**
@@ -6836,13 +6745,20 @@ java.lang.String defaultValue) {
        * 用户输入（只传最新的输入）
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
+       * <code>string question = 4;</code>
+       * @return The bytes for question.
        */
-      public int getQuestionCount() {
-        if (questionBuilder_ == null) {
-          return question_.size();
+      public com.google.protobuf.ByteString
+          getQuestionBytes() {
+        java.lang.Object ref = question_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          question_ = b;
+          return b;
         } else {
-          return questionBuilder_.getCount();
+          return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
@@ -6850,34 +6766,16 @@ java.lang.String defaultValue) {
        * 用户输入（只传最新的输入）
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent getQuestion(int index) {
-        if (questionBuilder_ == null) {
-          return question_.get(index);
-        } else {
-          return questionBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <pre>
-       * 用户输入（只传最新的输入）
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
+       * <code>string question = 4;</code>
+       * @param value The question to set.
+       * @return This builder for chaining.
        */
       public Builder setQuestion(
-          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
-        if (questionBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureQuestionIsMutable();
-          question_.set(index, value);
-          onChanged();
-        } else {
-          questionBuilder_.setMessage(index, value);
-        }
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        question_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
         return this;
       }
       /**
@@ -6885,130 +6783,13 @@ java.lang.String defaultValue) {
        * 用户输入（只传最新的输入）
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-       */
-      public Builder setQuestion(
-          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
-        if (questionBuilder_ == null) {
-          ensureQuestionIsMutable();
-          question_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          questionBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户输入（只传最新的输入）
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-       */
-      public Builder addQuestion(apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
-        if (questionBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureQuestionIsMutable();
-          question_.add(value);
-          onChanged();
-        } else {
-          questionBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户输入（只传最新的输入）
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-       */
-      public Builder addQuestion(
-          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent value) {
-        if (questionBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureQuestionIsMutable();
-          question_.add(index, value);
-          onChanged();
-        } else {
-          questionBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户输入（只传最新的输入）
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-       */
-      public Builder addQuestion(
-          apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
-        if (questionBuilder_ == null) {
-          ensureQuestionIsMutable();
-          question_.add(builderForValue.build());
-          onChanged();
-        } else {
-          questionBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户输入（只传最新的输入）
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-       */
-      public Builder addQuestion(
-          int index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder builderForValue) {
-        if (questionBuilder_ == null) {
-          ensureQuestionIsMutable();
-          question_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          questionBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户输入（只传最新的输入）
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-       */
-      public Builder addAllQuestion(
-          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContent> values) {
-        if (questionBuilder_ == null) {
-          ensureQuestionIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, question_);
-          onChanged();
-        } else {
-          questionBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <pre>
-       * 用户输入（只传最新的输入）
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
+       * <code>string question = 4;</code>
+       * @return This builder for chaining.
        */
       public Builder clearQuestion() {
-        if (questionBuilder_ == null) {
-          question_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000008);
-          onChanged();
-        } else {
-          questionBuilder_.clear();
-        }
+        question_ = getDefaultInstance().getQuestion();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
         return this;
       }
       /**
@@ -7016,105 +6797,18 @@ java.lang.String defaultValue) {
        * 用户输入（只传最新的输入）
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
+       * <code>string question = 4;</code>
+       * @param value The bytes for question to set.
+       * @return This builder for chaining.
        */
-      public Builder removeQuestion(int index) {
-        if (questionBuilder_ == null) {
-          ensureQuestionIsMutable();
-          question_.remove(index);
-          onChanged();
-        } else {
-          questionBuilder_.remove(index);
-        }
+      public Builder setQuestionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        question_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
         return this;
-      }
-      /**
-       * <pre>
-       * 用户输入（只传最新的输入）
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder getQuestionBuilder(
-          int index) {
-        return getQuestionFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <pre>
-       * 用户输入（只传最新的输入）
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getQuestionOrBuilder(
-          int index) {
-        if (questionBuilder_ == null) {
-          return question_.get(index);  } else {
-          return questionBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <pre>
-       * 用户输入（只传最新的输入）
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-       */
-      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
-           getQuestionOrBuilderList() {
-        if (questionBuilder_ != null) {
-          return questionBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(question_);
-        }
-      }
-      /**
-       * <pre>
-       * 用户输入（只传最新的输入）
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addQuestionBuilder() {
-        return getQuestionFieldBuilder().addBuilder(
-            apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 用户输入（只传最新的输入）
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-       */
-      public apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder addQuestionBuilder(
-          int index) {
-        return getQuestionFieldBuilder().addBuilder(
-            index, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.getDefaultInstance());
-      }
-      /**
-       * <pre>
-       * 用户输入（只传最新的输入）
-       * </pre>
-       *
-       * <code>repeated .apollo.open_consultation.LabelContent question = 4;</code>
-       */
-      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder> 
-           getQuestionBuilderList() {
-        return getQuestionFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder> 
-          getQuestionFieldBuilder() {
-        if (questionBuilder_ == null) {
-          questionBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
-                  question_,
-                  ((bitField0_ & 0x00000008) != 0),
-                  getParentForChildren(),
-                  isClean());
-          question_ = null;
-        }
-        return questionBuilder_;
       }
 
       private java.lang.Object flag_ = "";
@@ -65784,10 +65478,9 @@ java.lang.String defaultValue) {
       "ry\022\016\n\006status\030\006 \001(\t\022\020\n\010end_turn\030\007 \001(\010\022\016\n\006" +
       "weight\030\010 \001(\005\022\023\n\013is_complete\030\t \001(\010\032/\n\rMet" +
       "adataEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\002" +
-      "8\001\"\304\002\n\007Content\022\024\n\014content_type\030\001 \001(\t\022\022\n\n" +
+      "8\001\"\234\002\n\007Content\022\024\n\014content_type\030\001 \001(\t\022\022\n\n" +
       "message_id\030\002 \001(\t\022\031\n\021parent_message_id\030\003 " +
-      "\001(\t\0228\n\010question\030\004 \003(\0132&.apollo.open_cons" +
-      "ultation.LabelContent\022\014\n\004flag\030\007 \001(\t\022\014\n\004r" +
+      "\001(\t\022\020\n\010question\030\004 \001(\t\022\014\n\004flag\030\007 \001(\t\022\014\n\004r" +
       "ole\030\005 \001(\t\022D\n\021ai_medical_record\030\006 \001(\0132).a" +
       "pollo.open_consultation.AiMedicalRecord\022" +
       "C\n\020diagnosis_result\030\010 \001(\0132).apollo.open_" +
