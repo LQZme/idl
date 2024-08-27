@@ -21417,29 +21417,6 @@
 				]
 			}
 		},
-		"/v1/sale_batch/getSaleTypeList": {
-			"get": {
-				"operationId": "MedicamentSaleService_GetSaleTypeList",
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/gaeaSaleTypeListResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "出库类型列表",
-				"tags": [
-					"MedicamentSaleService"
-				]
-			}
-		},
 		"/v1/sale_batch/getSingle": {
 			"get": {
 				"operationId": "MedicamentSaleService_GetSingle",
@@ -35082,30 +35059,6 @@
 				"flag": {
 					"title": "释放是否成功",
 					"type": "boolean"
-				}
-			},
-			"type": "object"
-		},
-		"gaeaSaleTypeListResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/gaeaSaleTypeVOResponse",
-						"type": "object"
-					},
-					"title": "集合列表",
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"gaeaSaleTypeVOResponse": {
-			"properties": {
-				"code": {
-					"type": "string"
-				},
-				"name": {
-					"type": "string"
 				}
 			},
 			"type": "object"
