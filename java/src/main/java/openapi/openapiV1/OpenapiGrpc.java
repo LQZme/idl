@@ -1038,27 +1038,27 @@ public final class OpenapiGrpc {
     return getExternalTreatmentPlanCancelMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
       com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentEmpower",
-      requestType = thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest.class,
+      requestType = thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest,
+  public static io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
       com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest, com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate, com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod;
     if ((getExternalTreatmentEmpowerMethod = OpenapiGrpc.getExternalTreatmentEmpowerMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getExternalTreatmentEmpowerMethod = OpenapiGrpc.getExternalTreatmentEmpowerMethod) == null) {
           OpenapiGrpc.getExternalTreatmentEmpowerMethod = getExternalTreatmentEmpowerMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentEmpower"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest.getDefaultInstance()))
+                  thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentEmpower"))
@@ -2136,7 +2136,7 @@ public final class OpenapiGrpc {
      *授权外治方案类型
      * </pre>
      */
-    public void externalTreatmentEmpower(thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request,
+    public void externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentEmpowerMethod(), responseObserver);
     }
@@ -2598,7 +2598,7 @@ public final class OpenapiGrpc {
             getExternalTreatmentEmpowerMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest,
+                thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
                 com.google.protobuf.Empty>(
                   this, METHODID_EXTERNAL_TREATMENT_EMPOWER)))
           .addMethod(
@@ -3143,7 +3143,7 @@ public final class OpenapiGrpc {
      *授权外治方案类型
      * </pre>
      */
-    public void externalTreatmentEmpower(thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request,
+    public void externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentEmpowerMethod(), getCallOptions()), request, responseObserver);
@@ -3743,7 +3743,7 @@ public final class OpenapiGrpc {
      *授权外治方案类型
      * </pre>
      */
-    public com.google.protobuf.Empty externalTreatmentEmpower(thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request) {
+    public com.google.protobuf.Empty externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentEmpowerMethod(), getCallOptions(), request);
     }
@@ -4354,7 +4354,7 @@ public final class OpenapiGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> externalTreatmentEmpower(
-        thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request) {
+        thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExternalTreatmentEmpowerMethod(), getCallOptions()), request);
     }
@@ -4809,7 +4809,7 @@ public final class OpenapiGrpc {
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_EMPOWER:
-          serviceImpl.externalTreatmentEmpower((thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest) request,
+          serviceImpl.externalTreatmentEmpower((thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL:

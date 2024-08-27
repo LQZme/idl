@@ -1750,6 +1750,11 @@
           "format": "int32",
           "title": "检查来源 1  快速问诊 2 病历开诊"
         },
+        "positionStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "默认定位状态 1.使用 2.不使用"
+        },
         "tongueSource": {
           "type": "integer",
           "format": "int32",

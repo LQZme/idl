@@ -3636,7 +3636,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/thalloAuthExternalTreatmentPlanTypeRequest"
+							"$ref": "#/definitions/thalloAuthorizeCreate"
 						}
 					}
 				],
@@ -55040,49 +55040,6 @@
 					"format": "int32",
 					"title": "总数",
 					"type": "integer"
-				}
-			},
-			"type": "object"
-		},
-		"thalloAuthExternalTreatmentPlanTypeRequest": {
-			"properties": {
-				"creator": {
-					"title": "创建者",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构代码",
-					"type": "string"
-				},
-				"mechanism_name": {
-					"title": "机构名称",
-					"type": "string"
-				},
-				"type_list": {
-					"items": {
-						"$ref": "#/definitions/thalloAuthExternalTreatmentPlanTypeRequestMechanismType",
-						"type": "object"
-					},
-					"title": "方案类型列表",
-					"type": "array"
-				},
-				"updater": {
-					"title": "更新者",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"thalloAuthExternalTreatmentPlanTypeRequestMechanismType": {
-			"properties": {
-				"plan_type_id": {
-					"format": "int32",
-					"title": "关联外治分类id",
-					"type": "integer"
-				},
-				"plan_type_name": {
-					"title": "外治分类名称",
-					"type": "string"
 				}
 			},
 			"type": "object"

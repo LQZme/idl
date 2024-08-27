@@ -26,6 +26,7 @@ import (
 	"gitlab.yzygs.com/physician/idl/go/data"
 	"gitlab.yzygs.com/physician/idl/go/device"
 	"gitlab.yzygs.com/physician/idl/go/gaea"
+	"gitlab.yzygs.com/physician/idl/go/thallo/external_authorize"
 	"gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	"gitlab.yzygs.com/physician/idl/go/thallo/openapi"
 	"gitlab.yzygs.com/physician/idl/go/thallo/order"
@@ -1411,7 +1412,7 @@ func local_request_Openapi_ExternalTreatmentPlanCancel_0(ctx context.Context, ma
 }
 
 func request_Openapi_ExternalTreatmentEmpower_0(ctx context.Context, marshaler runtime.Marshaler, client OpenapiClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq openapi.AuthExternalTreatmentPlanTypeRequest
+	var protoReq external_authorize.AuthorizeCreate
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -1428,7 +1429,7 @@ func request_Openapi_ExternalTreatmentEmpower_0(ctx context.Context, marshaler r
 }
 
 func local_request_Openapi_ExternalTreatmentEmpower_0(ctx context.Context, marshaler runtime.Marshaler, server OpenapiServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq openapi.AuthExternalTreatmentPlanTypeRequest
+	var protoReq external_authorize.AuthorizeCreate
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

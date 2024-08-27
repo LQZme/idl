@@ -18861,7 +18861,7 @@ public final class OpenapiV1Class {
       "nt\030\010 \001(\002\022\026\n\016discountAmount\030\t \001(\002\022\023\n\013paym" +
       "entDate\030\n \001(\t\022\022\n\ndoctorCode\030\013 \001(\t\022\022\n\ndoc" +
       "torName\030\014 \001(\t\022\023\n\013cashierCode\030\r \001(\t\022\023\n\013ca" +
-      "shierName\030\016 \001(\t\022\025\n\rpaymentSource\030\017 \001(\0052\326" +
+      "shierName\030\016 \001(\t\022\025\n\rpaymentSource\030\017 \001(\0052\301" +
       "=\n\007Openapi\022V\n\004Auth\022\027.openapi.v1.AuthRequ" +
       "est\032\030.openapi.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/" +
       "openapi/v1/auth:\001*\022\202\001\n\013GetAuthCode\022\'.ope" +
@@ -18981,87 +18981,86 @@ public final class OpenapiV1Class {
       "cel\022&.thallo.ExternalTreatmentPlanCancel" +
       "Req\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\0321/op" +
       "enapi/v1/external_treatment_plan/cancel/" +
-      "{code}\022\233\001\n\030ExternalTreatmentEmpower\022,.th" +
-      "allo.AuthExternalTreatmentPlanTypeReques" +
-      "t\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\"./open" +
-      "api/v1/external_treatment_plan_allocatio" +
-      "n:\001*\022\232\001\n\037ExternalTreatmentExecPlanCancel" +
-      "\022\026.thallo.InvalidRequest\032\026.google.protob" +
-      "uf.Empty\"G\202\323\344\223\002A\"</openapi/v1/external_t" +
-      "reatment_execution_plan/record/invalid:\001" +
-      "*\022\274\001\n\037ExternalTreatmentPlanListByType\022.." +
-      "thallo.ExternalTreatmentPlanListByTypeRe" +
-      "quest\032/.thallo.ExternalTreatmentPlanList" +
-      "ByTypeResponse\"8\202\323\344\223\0022\0220/openapi/v1/exte" +
-      "rnal_treatment_plan/list_by_type\022\211\001\n\023Med" +
-      "icalReportDetail\022\036.data.medical.GetDetai" +
-      "lRequest\032#.openapi.v1.MedicalReportDetai" +
-      "lResp\"-\202\323\344\223\002\'\022%/openapi/v1/report/detail" +
-      "/{report_id}\022\224\001\n\030InfraredMedicalReportPd" +
-      "f\022\036.data.medical.GetDetailRequest\032,.open" +
-      "api.v1.InfraredMedicalReportPdfResponse\"" +
-      "*\202\323\344\223\002$\022\"/openapi/v1/report/pdf/{report_" +
-      "id}\022\202\001\n\025InfraredMedicalReport\022\037.apollo.r" +
-      "eport.GetByReportIdReq\032 .apollo.report.G" +
-      "etByReportIdResp\"&\202\323\344\223\002 \022\036/openapi/v1/re" +
-      "port/{report_id}\022\243\001\n\031AddDeviceAndBindMec" +
-      "hanism\022,.openapi.v1.AddDeviceAndBindMech" +
-      "anismRequest\032-.openapi.v1.AddDeviceAndBi" +
-      "ndMechanismResponse\")\202\323\344\223\002#\"\036/openapi/v1" +
-      "/device/create_bind:\001*\022c\n\014UnbindDevice\022\025" +
-      ".device.UnBindRequest\032\026.device.UnBindRes" +
-      "ponse\"$\202\323\344\223\002\036\"\031/openapi/v1/device/unbind" +
-      ":\001*\022o\n\014UpdateDevice\022\033.device.UpdateDevic" +
-      "eRequest\032\034.device.UpdateDeviceResponse\"$" +
-      "\202\323\344\223\002\036\"\031/openapi/v1/device/update:\001*\022\221\001\n" +
-      "\020GetMechanismInfo\022/.apollo.mechanism_inf" +
-      "o.QueryMechanismInfoParams\032(.apollo.mech" +
-      "anism_info.MechanismInfoItem\"\"\202\323\344\223\002\034\022\032/o" +
-      "penapi/v1/mechanism/info\022u\n\016CreateOrUpda" +
-      "te\022\'.gaea.MedicamentStoreFromOutsideRequ" +
-      "est\032\026.google.protobuf.Empty\"\"\202\323\344\223\002\034\"\027/op" +
-      "enapi/v1/drug/update:\001*\022x\n\022CreatePrescri" +
-      "ption\022%.openapi.v1.CreatePrescriptionReq" +
-      "uest\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/o" +
-      "penapi/v1/prescription:\001*\022\216\001\n\023MedicalAdv" +
-      "iceUpdate\022,.thallo.ExternalTreatmentMedi" +
-      "calAdviceDetail\032\034.thallo.CreateUpdateRes" +
-      "ponse\"+\202\323\344\223\002%\" /openapi/v1/medicalAdvice" +
-      "/update:\001*\022t\n\016SyndromeSearch\022\036.apollo.sy" +
-      "ndrome.SearchRequest\032\035.apollo.syndrome.L" +
-      "istResponse\"#\202\323\344\223\002\035\022\033/openapi/v1/syndrom" +
-      "e/search\022\233\001\n\027MedicineDiagnosisSearch\022(.a" +
-      "pollo.medicine_diagnosis.SearchRequest\032\'" +
-      ".apollo.medicine_diagnosis.ListResponse\"" +
-      "-\202\323\344\223\002\'\022%/openapi/v1/medicine_diagnosis/" +
-      "search\022i\n\023ChargeCreateTCharge\022\025.data.med" +
-      "ical.TCharge\032\034.data.medical.ChargeRespon" +
-      "se\"\035\202\323\344\223\002\027\"\022/openapi/v1/charge:\001*\022\220\001\n\033Sy" +
-      "ncExternalTreatmentCharge\022(.openapi.v1.E" +
-      "xternalTreatmentChargeParam\032\026.google.pro" +
-      "tobuf.Empty\"/\202\323\344\223\002)\"$/openapi/v1/externa" +
-      "lTreatment/charge:\001*\022x\n\024GetTChargeByThir" +
-      "dIds\022\032.data.medical.ThirdRequest\032\037.data." +
-      "medical.ListChargeRequest\"#\202\323\344\223\002\035\"\030/open" +
-      "api/v1/charge/third:\001*\022p\n\016RefundsTCharge" +
-      "\022\034.data.medical.RefundsRequest\032\034.data.me" +
-      "dical.ChargeResponse\"\"\202\323\344\223\002\034\022\032/openapi/v" +
-      "1/charge/refunds\022v\n\016PaymentTCharge\022\037.dat" +
-      "a.medical.ListChargeRequest\032\034.data.medic" +
-      "al.ChargeResponse\"%\202\323\344\223\002\037\032\032/openapi/v1/c" +
-      "harge/payment:\001*\022z\n\020DepartmentCreate\022\'.a" +
-      "pollo.department.DepartmentAddRequest\032\026." +
-      "google.protobuf.Empty\"%\202\323\344\223\002\037\"\032/openapi/" +
-      "v1/department/add:\001*\022\213\001\n\021SaveWebhookConf" +
-      "ig\0227.apollo.mechanism_model_config.SaveW" +
-      "ebhookConfigRequest\032\026.google.protobuf.Em" +
-      "pty\"%\202\323\344\223\002\037\"\032/openapi/v1/webhook_config:" +
-      "\001*\022\202\001\n\021SaveMechanismInfo\022..apollo.mechan" +
-      "ism_info.SaveMechanismInfoParams\032\026.googl" +
-      "e.protobuf.Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/me" +
-      "chanism_info:\001*BI\n\topenapiV1B\016OpenapiV1C" +
-      "lassZ,gitlab.yzygs.com/physician/idl/go/" +
-      "openapi/v1b\006proto3"
+      "{code}\022\206\001\n\030ExternalTreatmentEmpower\022\027.th" +
+      "allo.AuthorizeCreate\032\026.google.protobuf.E" +
+      "mpty\"9\202\323\344\223\0023\"./openapi/v1/external_treat" +
+      "ment_plan_allocation:\001*\022\232\001\n\037ExternalTrea" +
+      "tmentExecPlanCancel\022\026.thallo.InvalidRequ" +
+      "est\032\026.google.protobuf.Empty\"G\202\323\344\223\002A\"</op" +
+      "enapi/v1/external_treatment_execution_pl" +
+      "an/record/invalid:\001*\022\274\001\n\037ExternalTreatme" +
+      "ntPlanListByType\022..thallo.ExternalTreatm" +
+      "entPlanListByTypeRequest\032/.thallo.Extern" +
+      "alTreatmentPlanListByTypeResponse\"8\202\323\344\223\002" +
+      "2\0220/openapi/v1/external_treatment_plan/l" +
+      "ist_by_type\022\211\001\n\023MedicalReportDetail\022\036.da" +
+      "ta.medical.GetDetailRequest\032#.openapi.v1" +
+      ".MedicalReportDetailResp\"-\202\323\344\223\002\'\022%/opena" +
+      "pi/v1/report/detail/{report_id}\022\224\001\n\030Infr" +
+      "aredMedicalReportPdf\022\036.data.medical.GetD" +
+      "etailRequest\032,.openapi.v1.InfraredMedica" +
+      "lReportPdfResponse\"*\202\323\344\223\002$\022\"/openapi/v1/" +
+      "report/pdf/{report_id}\022\202\001\n\025InfraredMedic" +
+      "alReport\022\037.apollo.report.GetByReportIdRe" +
+      "q\032 .apollo.report.GetByReportIdResp\"&\202\323\344" +
+      "\223\002 \022\036/openapi/v1/report/{report_id}\022\243\001\n\031" +
+      "AddDeviceAndBindMechanism\022,.openapi.v1.A" +
+      "ddDeviceAndBindMechanismRequest\032-.openap" +
+      "i.v1.AddDeviceAndBindMechanismResponse\")" +
+      "\202\323\344\223\002#\"\036/openapi/v1/device/create_bind:\001" +
+      "*\022c\n\014UnbindDevice\022\025.device.UnBindRequest" +
+      "\032\026.device.UnBindResponse\"$\202\323\344\223\002\036\"\031/opena" +
+      "pi/v1/device/unbind:\001*\022o\n\014UpdateDevice\022\033" +
+      ".device.UpdateDeviceRequest\032\034.device.Upd" +
+      "ateDeviceResponse\"$\202\323\344\223\002\036\"\031/openapi/v1/d" +
+      "evice/update:\001*\022\221\001\n\020GetMechanismInfo\022/.a" +
+      "pollo.mechanism_info.QueryMechanismInfoP" +
+      "arams\032(.apollo.mechanism_info.MechanismI" +
+      "nfoItem\"\"\202\323\344\223\002\034\022\032/openapi/v1/mechanism/i" +
+      "nfo\022u\n\016CreateOrUpdate\022\'.gaea.MedicamentS" +
+      "toreFromOutsideRequest\032\026.google.protobuf" +
+      ".Empty\"\"\202\323\344\223\002\034\"\027/openapi/v1/drug/update:" +
+      "\001*\022x\n\022CreatePrescription\022%.openapi.v1.Cr" +
+      "eatePrescriptionRequest\032\026.google.protobu" +
+      "f.Empty\"#\202\323\344\223\002\035\"\030/openapi/v1/prescriptio" +
+      "n:\001*\022\216\001\n\023MedicalAdviceUpdate\022,.thallo.Ex" +
+      "ternalTreatmentMedicalAdviceDetail\032\034.tha" +
+      "llo.CreateUpdateResponse\"+\202\323\344\223\002%\" /opena" +
+      "pi/v1/medicalAdvice/update:\001*\022t\n\016Syndrom" +
+      "eSearch\022\036.apollo.syndrome.SearchRequest\032" +
+      "\035.apollo.syndrome.ListResponse\"#\202\323\344\223\002\035\022\033" +
+      "/openapi/v1/syndrome/search\022\233\001\n\027Medicine" +
+      "DiagnosisSearch\022(.apollo.medicine_diagno" +
+      "sis.SearchRequest\032\'.apollo.medicine_diag" +
+      "nosis.ListResponse\"-\202\323\344\223\002\'\022%/openapi/v1/" +
+      "medicine_diagnosis/search\022i\n\023ChargeCreat" +
+      "eTCharge\022\025.data.medical.TCharge\032\034.data.m" +
+      "edical.ChargeResponse\"\035\202\323\344\223\002\027\"\022/openapi/" +
+      "v1/charge:\001*\022\220\001\n\033SyncExternalTreatmentCh" +
+      "arge\022(.openapi.v1.ExternalTreatmentCharg" +
+      "eParam\032\026.google.protobuf.Empty\"/\202\323\344\223\002)\"$" +
+      "/openapi/v1/externalTreatment/charge:\001*\022" +
+      "x\n\024GetTChargeByThirdIds\022\032.data.medical.T" +
+      "hirdRequest\032\037.data.medical.ListChargeReq" +
+      "uest\"#\202\323\344\223\002\035\"\030/openapi/v1/charge/third:\001" +
+      "*\022p\n\016RefundsTCharge\022\034.data.medical.Refun" +
+      "dsRequest\032\034.data.medical.ChargeResponse\"" +
+      "\"\202\323\344\223\002\034\022\032/openapi/v1/charge/refunds\022v\n\016P" +
+      "aymentTCharge\022\037.data.medical.ListChargeR" +
+      "equest\032\034.data.medical.ChargeResponse\"%\202\323" +
+      "\344\223\002\037\032\032/openapi/v1/charge/payment:\001*\022z\n\020D" +
+      "epartmentCreate\022\'.apollo.department.Depa" +
+      "rtmentAddRequest\032\026.google.protobuf.Empty" +
+      "\"%\202\323\344\223\002\037\"\032/openapi/v1/department/add:\001*\022" +
+      "\213\001\n\021SaveWebhookConfig\0227.apollo.mechanism" +
+      "_model_config.SaveWebhookConfigRequest\032\026" +
+      ".google.protobuf.Empty\"%\202\323\344\223\002\037\"\032/openapi" +
+      "/v1/webhook_config:\001*\022\202\001\n\021SaveMechanismI" +
+      "nfo\022..apollo.mechanism_info.SaveMechanis" +
+      "mInfoParams\032\026.google.protobuf.Empty\"%\202\323\344" +
+      "\223\002\037\"\032/openapi/v1/mechanism_info:\001*BI\n\top" +
+      "enapiV1B\016OpenapiV1ClassZ,gitlab.yzygs.co" +
+      "m/physician/idl/go/openapi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
