@@ -367,7 +367,7 @@
       "properties": {
         "content_type": {
           "type": "string",
-          "title": "内容的类型：text文本 智能分析 record电子病历 diagnosis诊断（后端自己赋值）"
+          "title": "内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）"
         },
         "message_id": {
           "type": "string",

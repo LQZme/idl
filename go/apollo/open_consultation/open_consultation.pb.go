@@ -268,7 +268,7 @@ type Content struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	ContentType     string           `protobuf:"bytes,1,opt,name=content_type,json=contentType,proto3" json:"content_type,omitempty"`               // 内容的类型：text文本 智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+	ContentType     string           `protobuf:"bytes,1,opt,name=content_type,json=contentType,proto3" json:"content_type,omitempty"`               // 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
 	MessageId       string           `protobuf:"bytes,2,opt,name=message_id,json=messageId,proto3" json:"message_id,omitempty"`                     // 消息的唯一标识符（后端自己赋值）
 	ParentMessageId string           `protobuf:"bytes,3,opt,name=parent_message_id,json=parentMessageId,proto3" json:"parent_message_id,omitempty"` // 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
 	Question        string           `protobuf:"bytes,4,opt,name=question,proto3" json:"question,omitempty"`                                        // 用户输入（只传最新的输入）

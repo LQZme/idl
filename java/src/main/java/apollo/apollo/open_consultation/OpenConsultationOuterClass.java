@@ -5297,7 +5297,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 内容的类型：text文本 智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+     * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
      * </pre>
      *
      * <code>string content_type = 1;</code>
@@ -5306,7 +5306,7 @@ java.lang.String defaultValue) {
     java.lang.String getContentType();
     /**
      * <pre>
-     * 内容的类型：text文本 智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+     * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
      * </pre>
      *
      * <code>string content_type = 1;</code>
@@ -5529,7 +5529,7 @@ java.lang.String defaultValue) {
     private volatile java.lang.Object contentType_ = "";
     /**
      * <pre>
-     * 内容的类型：text文本 智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+     * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
      * </pre>
      *
      * <code>string content_type = 1;</code>
@@ -5550,7 +5550,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 内容的类型：text文本 智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+     * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
      * </pre>
      *
      * <code>string content_type = 1;</code>
@@ -6446,7 +6446,7 @@ java.lang.String defaultValue) {
       private java.lang.Object contentType_ = "";
       /**
        * <pre>
-       * 内容的类型：text文本 智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
        * </pre>
        *
        * <code>string content_type = 1;</code>
@@ -6466,7 +6466,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 内容的类型：text文本 智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
        * </pre>
        *
        * <code>string content_type = 1;</code>
@@ -6487,7 +6487,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 内容的类型：text文本 智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
        * </pre>
        *
        * <code>string content_type = 1;</code>
@@ -6504,7 +6504,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 内容的类型：text文本 智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
        * </pre>
        *
        * <code>string content_type = 1;</code>
@@ -6518,7 +6518,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 内容的类型：text文本 智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
        * </pre>
        *
        * <code>string content_type = 1;</code>
