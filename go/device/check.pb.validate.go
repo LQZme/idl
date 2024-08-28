@@ -547,6 +547,10 @@ func (m *DtoParamRequest) validate(all bool) error {
 		// no validation rules for CheckStatus
 	}
 
+	if m.VisitNo != nil {
+		// no validation rules for VisitNo
+	}
+
 	if len(errors) > 0 {
 		return DtoParamRequestMultiError(errors)
 	}

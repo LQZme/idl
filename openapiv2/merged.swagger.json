@@ -30218,6 +30218,10 @@
 				"startTime": {
 					"title": "开始时间  2023-09-11 15:33",
 					"type": "string"
+				},
+				"visitNo": {
+					"title": "就诊单号",
+					"type": "string"
 				}
 			},
 			"type": "object"
