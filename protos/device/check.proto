@@ -230,6 +230,8 @@ message DtoParamRequest{
     int32 size = 7;
     //检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
     optional int64 checkStatus = 9;
+    //就诊单号
+    optional string visitNo = 10;
 }
 
 // 设备端红外舌面检查请求参数
