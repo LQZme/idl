@@ -501,6 +501,8 @@ message CreateTMedicalRecordInspectRequest {
   int32 inspectSource = 79;
   //默认定位状态 1.使用 2.不使用
   int32 positionStatus = 80;
+  //舌面检查来源
+  int32 tongueSource = 81;
 }
 
 message CreateTMedicalRecordInspectResponse {
