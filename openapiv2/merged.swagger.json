@@ -37973,6 +37973,11 @@
 					"title": "中医诊断",
 					"type": "string"
 				},
+				"tongueSource": {
+					"format": "int32",
+					"title": "舌面检查来源",
+					"type": "integer"
+				},
 				"wardNumber": {
 					"title": "病房号",
 					"type": "string"
