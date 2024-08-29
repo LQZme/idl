@@ -7503,7 +7503,7 @@
 			}
 		},
 		"/v1/check_patient_data_exist": {
-			"get": {
+			"post": {
 				"operationId": "CheckPatientDataExistService_CheckPatientDataExist",
 				"parameters": [
 					{

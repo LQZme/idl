@@ -3143,7 +3143,7 @@ public final class CheckPatientDataExistClass {
       "aExist\022=.apollo.check_patient_data_exist" +
       ".CheckPatientDataExistRequest\032>.apollo.c" +
       "heck_patient_data_exist.CheckPatientData" +
-      "ExistResponse\"$\202\323\344\223\002\036\022\034/v1/check_patient" +
+      "ExistResponse\"$\202\323\344\223\002\036\"\034/v1/check_patient" +
       "_data_existB\200\001\n\037apollo.check_patient_dat" +
       "a_existB\032CheckPatientDataExistClassZAgit" +
       "lab.yzygs.com/physician/idl/go/apollo/ch" +

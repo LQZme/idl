@@ -73,7 +73,7 @@ func local_request_CheckPatientDataExistService_CheckPatientDataExist_0(ctx cont
 // Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterCheckPatientDataExistServiceHandlerFromEndpoint instead.
 func RegisterCheckPatientDataExistServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server CheckPatientDataExistServiceServer) error {
 
-	mux.Handle("GET", pattern_CheckPatientDataExistService_CheckPatientDataExist_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_CheckPatientDataExistService_CheckPatientDataExist_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -139,7 +139,7 @@ func RegisterCheckPatientDataExistServiceHandler(ctx context.Context, mux *runti
 // "CheckPatientDataExistServiceClient" to call the correct interceptors.
 func RegisterCheckPatientDataExistServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client CheckPatientDataExistServiceClient) error {
 
-	mux.Handle("GET", pattern_CheckPatientDataExistService_CheckPatientDataExist_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_CheckPatientDataExistService_CheckPatientDataExist_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
