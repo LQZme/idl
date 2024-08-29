@@ -32,6 +32,7 @@ import "device/deviceModel.proto";
 import "device/device.proto";
 import "apollo/mechanism_config/mechanism_config.proto";
 import "apollo/mechanism_info/mechanism_info.proto";
+import "apollo/open_consultation/open_consultation.proto";
 import "thallo/openapi/openApi.proto";
 import "thallo/plan/plan.proto";
 import "thallo/external_authorize/external_authorize.proto";
@@ -448,6 +449,14 @@ service Openapi{
     };
   }
 
+
+  // 开放式问诊
+  rpc OpenConsultation(OpenConsultationRequest) returns (apollo.open_consultation.Conversation) {
+    option (google.api.http) = {
+      post: "/openapi/v1/open_consultation"
+      body: "*"
+    };
+  };
 }
 
 
@@ -569,4 +578,16 @@ message ExternalTreatmentChargeList {
   string cashierCode = 13;//收费者 code
   string cashierName = 14;//收费者 name
   int32 paymentSource = 15;//支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+}
+
+message OpenConsultationRequest {
+  string action = 1; // 业务标识：next对话 submit生成电子病历 diagnosis诊断
+  string outpatient_no = 2; // 问诊流水号
+  string patient_id = 3; // 患者id
+  string conversation_id = 4; // 会话id
+  apollo.open_consultation.Content content = 5; // 消息内容
+  string mechanism_code = 6; // 机构code
+  string mechanism_name = 7; // 机构名称
+  string dept_id = 8; // 科室id
+  string dept_name = 9; // 科室名称
 }

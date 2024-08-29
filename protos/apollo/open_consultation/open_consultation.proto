@@ -41,10 +41,10 @@ message Message {
   string conversation_id = 1; // 对话的唯一标识符（第一次无须传，后端生成，后续前端传）
   repeated Content content = 2; // 消息的内容（消息只传用户本次输入，病历是诊断时须传）
   map<string, string> metadata = 3; // 额外的元数据（暂时未用到）
-  string status = 6; // 消息的处理状态（如 "finished_successfully"）（暂时未用到）
-  bool end_turn = 7; // 是否结束了当前回合（暂时未用到）
-  int32 weight = 8; // 消息的权重或优先级（暂时未用到）
-  bool is_complete = 9; // 消息是否完成（暂时未用到）
+  string status = 4; // 消息的处理状态（如 "finished_successfully"）（暂时未用到）
+  bool end_turn = 5; // 是否结束了当前回合（暂时未用到）
+  int32 weight = 6; // 消息的权重或优先级（暂时未用到）
+  bool is_complete = 7; // 消息是否完成（暂时未用到）
 }
 
 // 问答内容组装
@@ -53,9 +53,9 @@ message Content {
   string message_id = 2; // 消息的唯一标识符（后端自己赋值）
   string parent_message_id = 3; // 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
   string question = 4; // 用户输入（只传最新的输入）
-  string flag = 7; // 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
-  string role = 5;  // 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
-  AiMedicalRecord ai_medical_record = 6; // 电子病历信息（主动诊断时前端须传入数据）
+  string flag = 5; // 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
+  string role = 6;  // 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+  AiMedicalRecord ai_medical_record = 7; // 电子病历信息（主动诊断时前端须传入数据）
   DiagnosisResult diagnosis_result = 8; // 诊断结果（只有诊断时会给前端返回，前端无须赋值）
   int64 update_time = 9; // 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
 }
