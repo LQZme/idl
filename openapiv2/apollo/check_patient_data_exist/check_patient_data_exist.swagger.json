@@ -36,67 +36,12 @@
         },
         "parameters": [
           {
-            "name": "patient_id",
-            "description": "患者id",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "id_card",
-            "description": "身份证号",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "outpatient_id",
-            "description": "门诊号",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "inpatient_id",
-            "description": "住院ID",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "id_card_type",
-            "description": "证件号类型",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "name",
-            "description": "姓名",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "phone",
-            "description": "手机号",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "gender",
-            "description": "性别, 1男 2女",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "birthday",
-            "description": "生日（出生日期）",
-            "in": "query",
-            "required": false,
-            "type": "string"
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/check_patient_data_existCheckPatientDataExistRequest"
+            }
           }
         ],
         "tags": [
@@ -106,6 +51,47 @@
     }
   },
   "definitions": {
+    "check_patient_data_existCheckPatientDataExistRequest": {
+      "type": "object",
+      "properties": {
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        }
+      }
+    },
     "check_patient_data_existCheckPatientDataExistResponse": {
       "type": "object",
       "properties": {
