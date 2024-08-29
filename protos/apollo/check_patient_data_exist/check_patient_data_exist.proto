@@ -14,6 +14,7 @@ service CheckPatientDataExistService {
   rpc CheckPatientDataExist(CheckPatientDataExistRequest) returns (CheckPatientDataExistResponse) {
     option (google.api.http) = {
       post: "/v1/check_patient_data_exist"
+      body: "*"
     };
   };
 
