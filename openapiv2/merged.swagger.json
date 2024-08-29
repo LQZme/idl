@@ -3959,6 +3959,39 @@
 				]
 			}
 		},
+		"/openapi/v1/open_consultation": {
+			"post": {
+				"operationId": "Openapi_OpenConsultation",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1OpenConsultationRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/open_consultationConversation"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "开放式问诊",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/organization": {
 			"post": {
 				"operationId": "Openapi_CreateOrganization",
@@ -26181,6 +26214,60 @@
 				"total": {
 					"format": "int64",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloopen_consultationData": {
+			"properties": {
+				"id": {
+					"type": "string"
+				},
+				"mark": {
+					"title": "标记",
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"units": {
+					"type": "string"
+				},
+				"value": {
+					"format": "double",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
+		"apolloopen_consultationPrescriptionInfo": {
+			"properties": {
+				"data": {
+					"items": {
+						"$ref": "#/definitions/apolloopen_consultationData",
+						"type": "object"
+					},
+					"title": "草药数量",
+					"type": "array"
+				},
+				"id": {
+					"title": "草药id",
+					"type": "string"
+				},
+				"name": {
+					"title": "草药名称",
+					"type": "string"
+				},
+				"provenance": {
+					"title": "处方出处",
+					"type": "string"
+				},
+				"usage": {
+					"items": {
+						"type": "string"
+					},
+					"title": "草药单位",
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -50044,7 +50131,7 @@
 				},
 				"prescription_info": {
 					"items": {
-						"$ref": "#/definitions/open_consultationPrescriptionInfo",
+						"$ref": "#/definitions/apolloopen_consultationPrescriptionInfo",
 						"type": "object"
 					},
 					"title": "引用处方信息（实际使用）",
@@ -50849,7 +50936,7 @@
 				},
 				"prescription_info": {
 					"items": {
-						"$ref": "#/definitions/open_consultationPrescriptionInfo",
+						"$ref": "#/definitions/apolloopen_consultationPrescriptionInfo",
 						"type": "object"
 					},
 					"title": "引用处方信息",
@@ -50999,7 +51086,7 @@
 				},
 				"prescription_info": {
 					"items": {
-						"$ref": "#/definitions/open_consultationPrescriptionInfo",
+						"$ref": "#/definitions/apolloopen_consultationPrescriptionInfo",
 						"type": "object"
 					},
 					"title": "引用处方信息",
@@ -58607,6 +58694,47 @@
 			"properties": {
 				"report_detail_data": {
 					"title": "报告数据",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1OpenConsultationRequest": {
+			"properties": {
+				"action": {
+					"title": "业务标识：next对话 submit生成电子病历 diagnosis诊断",
+					"type": "string"
+				},
+				"content": {
+					"$ref": "#/definitions/open_consultationContent",
+					"title": "消息内容"
+				},
+				"conversation_id": {
+					"title": "会话id",
+					"type": "string"
+				},
+				"dept_id": {
+					"title": "科室id",
+					"type": "string"
+				},
+				"dept_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "问诊流水号",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
 					"type": "string"
 				}
 			},

@@ -3493,7 +3493,7 @@ java.lang.String defaultValue);
      * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
      * </pre>
      *
-     * <code>string status = 6;</code>
+     * <code>string status = 4;</code>
      * @return The status.
      */
     java.lang.String getStatus();
@@ -3502,7 +3502,7 @@ java.lang.String defaultValue);
      * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
      * </pre>
      *
-     * <code>string status = 6;</code>
+     * <code>string status = 4;</code>
      * @return The bytes for status.
      */
     com.google.protobuf.ByteString
@@ -3513,7 +3513,7 @@ java.lang.String defaultValue);
      * 是否结束了当前回合（暂时未用到）
      * </pre>
      *
-     * <code>bool end_turn = 7;</code>
+     * <code>bool end_turn = 5;</code>
      * @return The endTurn.
      */
     boolean getEndTurn();
@@ -3523,7 +3523,7 @@ java.lang.String defaultValue);
      * 消息的权重或优先级（暂时未用到）
      * </pre>
      *
-     * <code>int32 weight = 8;</code>
+     * <code>int32 weight = 6;</code>
      * @return The weight.
      */
     int getWeight();
@@ -3533,7 +3533,7 @@ java.lang.String defaultValue);
      * 消息是否完成（暂时未用到）
      * </pre>
      *
-     * <code>bool is_complete = 9;</code>
+     * <code>bool is_complete = 7;</code>
      * @return The isComplete.
      */
     boolean getIsComplete();
@@ -3795,7 +3795,7 @@ java.lang.String defaultValue) {
       return map.get(key);
     }
 
-    public static final int STATUS_FIELD_NUMBER = 6;
+    public static final int STATUS_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object status_ = "";
     /**
@@ -3803,7 +3803,7 @@ java.lang.String defaultValue) {
      * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
      * </pre>
      *
-     * <code>string status = 6;</code>
+     * <code>string status = 4;</code>
      * @return The status.
      */
     @java.lang.Override
@@ -3824,7 +3824,7 @@ java.lang.String defaultValue) {
      * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
      * </pre>
      *
-     * <code>string status = 6;</code>
+     * <code>string status = 4;</code>
      * @return The bytes for status.
      */
     @java.lang.Override
@@ -3842,14 +3842,14 @@ java.lang.String defaultValue) {
       }
     }
 
-    public static final int END_TURN_FIELD_NUMBER = 7;
+    public static final int END_TURN_FIELD_NUMBER = 5;
     private boolean endTurn_ = false;
     /**
      * <pre>
      * 是否结束了当前回合（暂时未用到）
      * </pre>
      *
-     * <code>bool end_turn = 7;</code>
+     * <code>bool end_turn = 5;</code>
      * @return The endTurn.
      */
     @java.lang.Override
@@ -3857,14 +3857,14 @@ java.lang.String defaultValue) {
       return endTurn_;
     }
 
-    public static final int WEIGHT_FIELD_NUMBER = 8;
+    public static final int WEIGHT_FIELD_NUMBER = 6;
     private int weight_ = 0;
     /**
      * <pre>
      * 消息的权重或优先级（暂时未用到）
      * </pre>
      *
-     * <code>int32 weight = 8;</code>
+     * <code>int32 weight = 6;</code>
      * @return The weight.
      */
     @java.lang.Override
@@ -3872,14 +3872,14 @@ java.lang.String defaultValue) {
       return weight_;
     }
 
-    public static final int IS_COMPLETE_FIELD_NUMBER = 9;
+    public static final int IS_COMPLETE_FIELD_NUMBER = 7;
     private boolean isComplete_ = false;
     /**
      * <pre>
      * 消息是否完成（暂时未用到）
      * </pre>
      *
-     * <code>bool is_complete = 9;</code>
+     * <code>bool is_complete = 7;</code>
      * @return The isComplete.
      */
     @java.lang.Override
@@ -3914,16 +3914,16 @@ java.lang.String defaultValue) {
           MetadataDefaultEntryHolder.defaultEntry,
           3);
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(status_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, status_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, status_);
       }
       if (endTurn_ != false) {
-        output.writeBool(7, endTurn_);
+        output.writeBool(5, endTurn_);
       }
       if (weight_ != 0) {
-        output.writeInt32(8, weight_);
+        output.writeInt32(6, weight_);
       }
       if (isComplete_ != false) {
-        output.writeBool(9, isComplete_);
+        output.writeBool(7, isComplete_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -3952,19 +3952,19 @@ java.lang.String defaultValue) {
             .computeMessageSize(3, metadata__);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(status_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, status_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, status_);
       }
       if (endTurn_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, endTurn_);
+          .computeBoolSize(5, endTurn_);
       }
       if (weight_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, weight_);
+          .computeInt32Size(6, weight_);
       }
       if (isComplete_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isComplete_);
+          .computeBoolSize(7, isComplete_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4408,26 +4408,26 @@ java.lang.String defaultValue) {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
-              case 50: {
+              case 34: {
                 status_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 50
-              case 56: {
+              } // case 34
+              case 40: {
                 endTurn_ = input.readBool();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 56
-              case 64: {
+              } // case 40
+              case 48: {
                 weight_ = input.readInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 64
-              case 72: {
+              } // case 48
+              case 56: {
                 isComplete_ = input.readBool();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 72
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5010,7 +5010,7 @@ java.lang.String defaultValue) {
        * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
        * </pre>
        *
-       * <code>string status = 6;</code>
+       * <code>string status = 4;</code>
        * @return The status.
        */
       public java.lang.String getStatus() {
@@ -5030,7 +5030,7 @@ java.lang.String defaultValue) {
        * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
        * </pre>
        *
-       * <code>string status = 6;</code>
+       * <code>string status = 4;</code>
        * @return The bytes for status.
        */
       public com.google.protobuf.ByteString
@@ -5051,7 +5051,7 @@ java.lang.String defaultValue) {
        * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
        * </pre>
        *
-       * <code>string status = 6;</code>
+       * <code>string status = 4;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
@@ -5068,7 +5068,7 @@ java.lang.String defaultValue) {
        * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
        * </pre>
        *
-       * <code>string status = 6;</code>
+       * <code>string status = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
@@ -5082,7 +5082,7 @@ java.lang.String defaultValue) {
        * 消息的处理状态（如 "finished_successfully"）（暂时未用到）
        * </pre>
        *
-       * <code>string status = 6;</code>
+       * <code>string status = 4;</code>
        * @param value The bytes for status to set.
        * @return This builder for chaining.
        */
@@ -5102,7 +5102,7 @@ java.lang.String defaultValue) {
        * 是否结束了当前回合（暂时未用到）
        * </pre>
        *
-       * <code>bool end_turn = 7;</code>
+       * <code>bool end_turn = 5;</code>
        * @return The endTurn.
        */
       @java.lang.Override
@@ -5114,7 +5114,7 @@ java.lang.String defaultValue) {
        * 是否结束了当前回合（暂时未用到）
        * </pre>
        *
-       * <code>bool end_turn = 7;</code>
+       * <code>bool end_turn = 5;</code>
        * @param value The endTurn to set.
        * @return This builder for chaining.
        */
@@ -5130,7 +5130,7 @@ java.lang.String defaultValue) {
        * 是否结束了当前回合（暂时未用到）
        * </pre>
        *
-       * <code>bool end_turn = 7;</code>
+       * <code>bool end_turn = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTurn() {
@@ -5146,7 +5146,7 @@ java.lang.String defaultValue) {
        * 消息的权重或优先级（暂时未用到）
        * </pre>
        *
-       * <code>int32 weight = 8;</code>
+       * <code>int32 weight = 6;</code>
        * @return The weight.
        */
       @java.lang.Override
@@ -5158,7 +5158,7 @@ java.lang.String defaultValue) {
        * 消息的权重或优先级（暂时未用到）
        * </pre>
        *
-       * <code>int32 weight = 8;</code>
+       * <code>int32 weight = 6;</code>
        * @param value The weight to set.
        * @return This builder for chaining.
        */
@@ -5174,7 +5174,7 @@ java.lang.String defaultValue) {
        * 消息的权重或优先级（暂时未用到）
        * </pre>
        *
-       * <code>int32 weight = 8;</code>
+       * <code>int32 weight = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearWeight() {
@@ -5190,7 +5190,7 @@ java.lang.String defaultValue) {
        * 消息是否完成（暂时未用到）
        * </pre>
        *
-       * <code>bool is_complete = 9;</code>
+       * <code>bool is_complete = 7;</code>
        * @return The isComplete.
        */
       @java.lang.Override
@@ -5202,7 +5202,7 @@ java.lang.String defaultValue) {
        * 消息是否完成（暂时未用到）
        * </pre>
        *
-       * <code>bool is_complete = 9;</code>
+       * <code>bool is_complete = 7;</code>
        * @param value The isComplete to set.
        * @return This builder for chaining.
        */
@@ -5218,7 +5218,7 @@ java.lang.String defaultValue) {
        * 消息是否完成（暂时未用到）
        * </pre>
        *
-       * <code>bool is_complete = 9;</code>
+       * <code>bool is_complete = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsComplete() {
@@ -5380,7 +5380,7 @@ java.lang.String defaultValue) {
      * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
      * </pre>
      *
-     * <code>string flag = 7;</code>
+     * <code>string flag = 5;</code>
      * @return The flag.
      */
     java.lang.String getFlag();
@@ -5389,7 +5389,7 @@ java.lang.String defaultValue) {
      * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
      * </pre>
      *
-     * <code>string flag = 7;</code>
+     * <code>string flag = 5;</code>
      * @return The bytes for flag.
      */
     com.google.protobuf.ByteString
@@ -5400,7 +5400,7 @@ java.lang.String defaultValue) {
      * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
      * </pre>
      *
-     * <code>string role = 5;</code>
+     * <code>string role = 6;</code>
      * @return The role.
      */
     java.lang.String getRole();
@@ -5409,7 +5409,7 @@ java.lang.String defaultValue) {
      * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
      * </pre>
      *
-     * <code>string role = 5;</code>
+     * <code>string role = 6;</code>
      * @return The bytes for role.
      */
     com.google.protobuf.ByteString
@@ -5420,7 +5420,7 @@ java.lang.String defaultValue) {
      * 电子病历信息（主动诊断时前端须传入数据）
      * </pre>
      *
-     * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+     * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
      * @return Whether the aiMedicalRecord field is set.
      */
     boolean hasAiMedicalRecord();
@@ -5429,7 +5429,7 @@ java.lang.String defaultValue) {
      * 电子病历信息（主动诊断时前端须传入数据）
      * </pre>
      *
-     * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+     * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
      * @return The aiMedicalRecord.
      */
     apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecord getAiMedicalRecord();
@@ -5438,7 +5438,7 @@ java.lang.String defaultValue) {
      * 电子病历信息（主动诊断时前端须传入数据）
      * </pre>
      *
-     * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+     * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
      */
     apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecordOrBuilder getAiMedicalRecordOrBuilder();
 
@@ -5712,7 +5712,7 @@ java.lang.String defaultValue) {
       }
     }
 
-    public static final int FLAG_FIELD_NUMBER = 7;
+    public static final int FLAG_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object flag_ = "";
     /**
@@ -5720,7 +5720,7 @@ java.lang.String defaultValue) {
      * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
      * </pre>
      *
-     * <code>string flag = 7;</code>
+     * <code>string flag = 5;</code>
      * @return The flag.
      */
     @java.lang.Override
@@ -5741,7 +5741,7 @@ java.lang.String defaultValue) {
      * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
      * </pre>
      *
-     * <code>string flag = 7;</code>
+     * <code>string flag = 5;</code>
      * @return The bytes for flag.
      */
     @java.lang.Override
@@ -5759,7 +5759,7 @@ java.lang.String defaultValue) {
       }
     }
 
-    public static final int ROLE_FIELD_NUMBER = 5;
+    public static final int ROLE_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object role_ = "";
     /**
@@ -5767,7 +5767,7 @@ java.lang.String defaultValue) {
      * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
      * </pre>
      *
-     * <code>string role = 5;</code>
+     * <code>string role = 6;</code>
      * @return The role.
      */
     @java.lang.Override
@@ -5788,7 +5788,7 @@ java.lang.String defaultValue) {
      * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
      * </pre>
      *
-     * <code>string role = 5;</code>
+     * <code>string role = 6;</code>
      * @return The bytes for role.
      */
     @java.lang.Override
@@ -5806,14 +5806,14 @@ java.lang.String defaultValue) {
       }
     }
 
-    public static final int AI_MEDICAL_RECORD_FIELD_NUMBER = 6;
+    public static final int AI_MEDICAL_RECORD_FIELD_NUMBER = 7;
     private apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecord aiMedicalRecord_;
     /**
      * <pre>
      * 电子病历信息（主动诊断时前端须传入数据）
      * </pre>
      *
-     * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+     * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
      * @return Whether the aiMedicalRecord field is set.
      */
     @java.lang.Override
@@ -5825,7 +5825,7 @@ java.lang.String defaultValue) {
      * 电子病历信息（主动诊断时前端须传入数据）
      * </pre>
      *
-     * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+     * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
      * @return The aiMedicalRecord.
      */
     @java.lang.Override
@@ -5837,7 +5837,7 @@ java.lang.String defaultValue) {
      * 电子病历信息（主动诊断时前端须传入数据）
      * </pre>
      *
-     * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+     * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
      */
     @java.lang.Override
     public apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecordOrBuilder getAiMedicalRecordOrBuilder() {
@@ -5923,14 +5923,14 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(question_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, question_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(flag_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, flag_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(role_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, role_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, role_);
       }
       if (aiMedicalRecord_ != null) {
-        output.writeMessage(6, getAiMedicalRecord());
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(flag_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, flag_);
+        output.writeMessage(7, getAiMedicalRecord());
       }
       if (diagnosisResult_ != null) {
         output.writeMessage(8, getDiagnosisResult());
@@ -5959,15 +5959,15 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(question_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, question_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(flag_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, flag_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(role_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, role_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, role_);
       }
       if (aiMedicalRecord_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getAiMedicalRecord());
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(flag_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, flag_);
+          .computeMessageSize(7, getAiMedicalRecord());
       }
       if (diagnosisResult_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -6398,20 +6398,20 @@ java.lang.String defaultValue) {
                 break;
               } // case 34
               case 42: {
-                role_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                flag_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
               case 50: {
+                role_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
                 input.readMessage(
                     getAiMedicalRecordFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000040;
-                break;
-              } // case 50
-              case 58: {
-                flag_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
                 break;
               } // case 58
               case 66: {
@@ -6817,7 +6817,7 @@ java.lang.String defaultValue) {
        * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
        * </pre>
        *
-       * <code>string flag = 7;</code>
+       * <code>string flag = 5;</code>
        * @return The flag.
        */
       public java.lang.String getFlag() {
@@ -6837,7 +6837,7 @@ java.lang.String defaultValue) {
        * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
        * </pre>
        *
-       * <code>string flag = 7;</code>
+       * <code>string flag = 5;</code>
        * @return The bytes for flag.
        */
       public com.google.protobuf.ByteString
@@ -6858,7 +6858,7 @@ java.lang.String defaultValue) {
        * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
        * </pre>
        *
-       * <code>string flag = 7;</code>
+       * <code>string flag = 5;</code>
        * @param value The flag to set.
        * @return This builder for chaining.
        */
@@ -6875,7 +6875,7 @@ java.lang.String defaultValue) {
        * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
        * </pre>
        *
-       * <code>string flag = 7;</code>
+       * <code>string flag = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearFlag() {
@@ -6889,7 +6889,7 @@ java.lang.String defaultValue) {
        * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
        * </pre>
        *
-       * <code>string flag = 7;</code>
+       * <code>string flag = 5;</code>
        * @param value The bytes for flag to set.
        * @return This builder for chaining.
        */
@@ -6909,7 +6909,7 @@ java.lang.String defaultValue) {
        * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
        * </pre>
        *
-       * <code>string role = 5;</code>
+       * <code>string role = 6;</code>
        * @return The role.
        */
       public java.lang.String getRole() {
@@ -6929,7 +6929,7 @@ java.lang.String defaultValue) {
        * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
        * </pre>
        *
-       * <code>string role = 5;</code>
+       * <code>string role = 6;</code>
        * @return The bytes for role.
        */
       public com.google.protobuf.ByteString
@@ -6950,7 +6950,7 @@ java.lang.String defaultValue) {
        * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
        * </pre>
        *
-       * <code>string role = 5;</code>
+       * <code>string role = 6;</code>
        * @param value The role to set.
        * @return This builder for chaining.
        */
@@ -6967,7 +6967,7 @@ java.lang.String defaultValue) {
        * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
        * </pre>
        *
-       * <code>string role = 5;</code>
+       * <code>string role = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearRole() {
@@ -6981,7 +6981,7 @@ java.lang.String defaultValue) {
        * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
        * </pre>
        *
-       * <code>string role = 5;</code>
+       * <code>string role = 6;</code>
        * @param value The bytes for role to set.
        * @return This builder for chaining.
        */
@@ -7003,7 +7003,7 @@ java.lang.String defaultValue) {
        * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
-       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
        * @return Whether the aiMedicalRecord field is set.
        */
       public boolean hasAiMedicalRecord() {
@@ -7014,7 +7014,7 @@ java.lang.String defaultValue) {
        * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
-       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
        * @return The aiMedicalRecord.
        */
       public apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecord getAiMedicalRecord() {
@@ -7029,7 +7029,7 @@ java.lang.String defaultValue) {
        * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
-       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
        */
       public Builder setAiMedicalRecord(apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecord value) {
         if (aiMedicalRecordBuilder_ == null) {
@@ -7049,7 +7049,7 @@ java.lang.String defaultValue) {
        * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
-       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
        */
       public Builder setAiMedicalRecord(
           apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecord.Builder builderForValue) {
@@ -7067,7 +7067,7 @@ java.lang.String defaultValue) {
        * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
-       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
        */
       public Builder mergeAiMedicalRecord(apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecord value) {
         if (aiMedicalRecordBuilder_ == null) {
@@ -7090,7 +7090,7 @@ java.lang.String defaultValue) {
        * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
-       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
        */
       public Builder clearAiMedicalRecord() {
         bitField0_ = (bitField0_ & ~0x00000040);
@@ -7107,7 +7107,7 @@ java.lang.String defaultValue) {
        * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
-       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
        */
       public apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecord.Builder getAiMedicalRecordBuilder() {
         bitField0_ |= 0x00000040;
@@ -7119,7 +7119,7 @@ java.lang.String defaultValue) {
        * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
-       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
        */
       public apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecordOrBuilder getAiMedicalRecordOrBuilder() {
         if (aiMedicalRecordBuilder_ != null) {
@@ -7134,7 +7134,7 @@ java.lang.String defaultValue) {
        * 电子病历信息（主动诊断时前端须传入数据）
        * </pre>
        *
-       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 6;</code>
+       * <code>.apollo.open_consultation.AiMedicalRecord ai_medical_record = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecord, apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecord.Builder, apollo.open_consultation.OpenConsultationOuterClass.AiMedicalRecordOrBuilder> 
@@ -65073,13 +65073,13 @@ java.lang.String defaultValue) {
       "\001(\t\0222\n\007content\030\002 \003(\0132!.apollo.open_consu" +
       "ltation.Content\022A\n\010metadata\030\003 \003(\0132/.apol" +
       "lo.open_consultation.Message.MetadataEnt" +
-      "ry\022\016\n\006status\030\006 \001(\t\022\020\n\010end_turn\030\007 \001(\010\022\016\n\006" +
-      "weight\030\010 \001(\005\022\023\n\013is_complete\030\t \001(\010\032/\n\rMet" +
+      "ry\022\016\n\006status\030\004 \001(\t\022\020\n\010end_turn\030\005 \001(\010\022\016\n\006" +
+      "weight\030\006 \001(\005\022\023\n\013is_complete\030\007 \001(\010\032/\n\rMet" +
       "adataEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\002" +
       "8\001\"\234\002\n\007Content\022\024\n\014content_type\030\001 \001(\t\022\022\n\n" +
       "message_id\030\002 \001(\t\022\031\n\021parent_message_id\030\003 " +
-      "\001(\t\022\020\n\010question\030\004 \001(\t\022\014\n\004flag\030\007 \001(\t\022\014\n\004r" +
-      "ole\030\005 \001(\t\022D\n\021ai_medical_record\030\006 \001(\0132).a" +
+      "\001(\t\022\020\n\010question\030\004 \001(\t\022\014\n\004flag\030\005 \001(\t\022\014\n\004r" +
+      "ole\030\006 \001(\t\022D\n\021ai_medical_record\030\007 \001(\0132).a" +
       "pollo.open_consultation.AiMedicalRecord\022" +
       "C\n\020diagnosis_result\030\010 \001(\0132).apollo.open_" +
       "consultation.DiagnosisResult\022\023\n\013update_t" +

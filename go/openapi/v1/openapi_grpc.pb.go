@@ -14,6 +14,7 @@ import (
 	mechanism_model_config "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_model_config"
 	medical_record1 "gitlab.yzygs.com/physician/idl/go/apollo/medical_record"
 	medicine_diagnosis "gitlab.yzygs.com/physician/idl/go/apollo/medicine_diagnosis"
+	open_consultation "gitlab.yzygs.com/physician/idl/go/apollo/open_consultation"
 	report "gitlab.yzygs.com/physician/idl/go/apollo/report"
 	syndrome "gitlab.yzygs.com/physician/idl/go/apollo/syndrome"
 	data "gitlab.yzygs.com/physician/idl/go/data"
@@ -155,6 +156,8 @@ type OpenapiClient interface {
 	SaveWebhookConfig(ctx context.Context, in *mechanism_model_config.SaveWebhookConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新机构信息
 	SaveMechanismInfo(ctx context.Context, in *mechanism_info.SaveMechanismInfoParams, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 开放式问诊
+	OpenConsultation(ctx context.Context, in *OpenConsultationRequest, opts ...grpc.CallOption) (*open_consultation.Conversation, error)
 }
 
 type openapiClient struct {
@@ -669,6 +672,15 @@ func (c *openapiClient) SaveMechanismInfo(ctx context.Context, in *mechanism_inf
 	return out, nil
 }
 
+func (c *openapiClient) OpenConsultation(ctx context.Context, in *OpenConsultationRequest, opts ...grpc.CallOption) (*open_consultation.Conversation, error) {
+	out := new(open_consultation.Conversation)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/OpenConsultation", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OpenapiServer is the server API for Openapi service.
 // All implementations must embed UnimplementedOpenapiServer
 // for forward compatibility
@@ -787,6 +799,8 @@ type OpenapiServer interface {
 	SaveWebhookConfig(context.Context, *mechanism_model_config.SaveWebhookConfigRequest) (*emptypb.Empty, error)
 	// 更新机构信息
 	SaveMechanismInfo(context.Context, *mechanism_info.SaveMechanismInfoParams) (*emptypb.Empty, error)
+	// 开放式问诊
+	OpenConsultation(context.Context, *OpenConsultationRequest) (*open_consultation.Conversation, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -961,6 +975,9 @@ func (UnimplementedOpenapiServer) SaveWebhookConfig(context.Context, *mechanism_
 }
 func (UnimplementedOpenapiServer) SaveMechanismInfo(context.Context, *mechanism_info.SaveMechanismInfoParams) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SaveMechanismInfo not implemented")
+}
+func (UnimplementedOpenapiServer) OpenConsultation(context.Context, *OpenConsultationRequest) (*open_consultation.Conversation, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method OpenConsultation not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -1983,6 +2000,24 @@ func _Openapi_SaveMechanismInfo_Handler(srv interface{}, ctx context.Context, de
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_OpenConsultation_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(OpenConsultationRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).OpenConsultation(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/OpenConsultation",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).OpenConsultation(ctx, req.(*OpenConsultationRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Openapi_ServiceDesc is the grpc.ServiceDesc for Openapi service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -2213,6 +2248,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "SaveMechanismInfo",
 			Handler:    _Openapi_SaveMechanismInfo_Handler,
+		},
+		{
+			MethodName: "OpenConsultation",
+			Handler:    _Openapi_OpenConsultation_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

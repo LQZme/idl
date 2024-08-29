@@ -1751,6 +1751,37 @@ public final class OpenapiGrpc {
     return getSaveMechanismInfoMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.OpenConsultationRequest,
+      apollo.open_consultation.OpenConsultationOuterClass.Conversation> getOpenConsultationMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "OpenConsultation",
+      requestType = openapiV1.OpenapiV1Class.OpenConsultationRequest.class,
+      responseType = apollo.open_consultation.OpenConsultationOuterClass.Conversation.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.OpenConsultationRequest,
+      apollo.open_consultation.OpenConsultationOuterClass.Conversation> getOpenConsultationMethod() {
+    io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.OpenConsultationRequest, apollo.open_consultation.OpenConsultationOuterClass.Conversation> getOpenConsultationMethod;
+    if ((getOpenConsultationMethod = OpenapiGrpc.getOpenConsultationMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getOpenConsultationMethod = OpenapiGrpc.getOpenConsultationMethod) == null) {
+          OpenapiGrpc.getOpenConsultationMethod = getOpenConsultationMethod =
+              io.grpc.MethodDescriptor.<openapiV1.OpenapiV1Class.OpenConsultationRequest, apollo.open_consultation.OpenConsultationOuterClass.Conversation>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "OpenConsultation"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.OpenConsultationRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.open_consultation.OpenConsultationOuterClass.Conversation.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("OpenConsultation"))
+              .build();
+        }
+      }
+    }
+    return getOpenConsultationMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -2361,6 +2392,16 @@ public final class OpenapiGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSaveMechanismInfoMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 开放式问诊
+     * </pre>
+     */
+    public void openConsultation(openapiV1.OpenapiV1Class.OpenConsultationRequest request,
+        io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.Conversation> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOpenConsultationMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -2755,6 +2796,13 @@ public final class OpenapiGrpc {
                 apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams,
                 com.google.protobuf.Empty>(
                   this, METHODID_SAVE_MECHANISM_INFO)))
+          .addMethod(
+            getOpenConsultationMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                openapiV1.OpenapiV1Class.OpenConsultationRequest,
+                apollo.open_consultation.OpenConsultationOuterClass.Conversation>(
+                  this, METHODID_OPEN_CONSULTATION)))
           .build();
     }
   }
@@ -3390,6 +3438,17 @@ public final class OpenapiGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getSaveMechanismInfoMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 开放式问诊
+     * </pre>
+     */
+    public void openConsultation(openapiV1.OpenapiV1Class.OpenConsultationRequest request,
+        io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.Conversation> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getOpenConsultationMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -3966,6 +4025,16 @@ public final class OpenapiGrpc {
     public com.google.protobuf.Empty saveMechanismInfo(apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getSaveMechanismInfoMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 开放式问诊
+     * </pre>
+     */
+    public apollo.open_consultation.OpenConsultationOuterClass.Conversation openConsultation(openapiV1.OpenapiV1Class.OpenConsultationRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getOpenConsultationMethod(), getCallOptions(), request);
     }
   }
 
@@ -4600,6 +4669,17 @@ public final class OpenapiGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getSaveMechanismInfoMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 开放式问诊
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.open_consultation.OpenConsultationOuterClass.Conversation> openConsultation(
+        openapiV1.OpenapiV1Class.OpenConsultationRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getOpenConsultationMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_AUTH = 0;
@@ -4658,6 +4738,7 @@ public final class OpenapiGrpc {
   private static final int METHODID_DEPARTMENT_CREATE = 53;
   private static final int METHODID_SAVE_WEBHOOK_CONFIG = 54;
   private static final int METHODID_SAVE_MECHANISM_INFO = 55;
+  private static final int METHODID_OPEN_CONSULTATION = 56;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -4900,6 +4981,10 @@ public final class OpenapiGrpc {
           serviceImpl.saveMechanismInfo((apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
+        case METHODID_OPEN_CONSULTATION:
+          serviceImpl.openConsultation((openapiV1.OpenapiV1Class.OpenConsultationRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.Conversation>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -5017,6 +5102,7 @@ public final class OpenapiGrpc {
               .addMethod(getDepartmentCreateMethod())
               .addMethod(getSaveWebhookConfigMethod())
               .addMethod(getSaveMechanismInfoMethod())
+              .addMethod(getOpenConsultationMethod())
               .build();
         }
       }
