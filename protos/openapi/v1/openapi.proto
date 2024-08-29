@@ -449,7 +449,6 @@ service Openapi{
     };
   }
 
-
   // 开放式问诊
   rpc OpenConsultation(OpenConsultationRequest) returns (apollo.open_consultation.Conversation) {
     option (google.api.http) = {
