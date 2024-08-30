@@ -210,7 +210,7 @@ message TeachingMaterial {
   repeated int32 coding = 1; // 医案编码
   string symptom_presentation = 2; // 证候表现
   repeated Symptom symptom = 3; // 证型
-  repeated string western_disease_name = 4; // 西医病名
+  repeated WesternDiseaseName western_disease_name = 4; // 西医病名
   repeated ChineseDiseaseName chinese_disease_name = 5; // 中医病名
   repeated OtherName other_name = 6; // 別名
   repeated string treatment = 7; // 治法治则
