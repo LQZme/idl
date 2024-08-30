@@ -99,10 +99,10 @@ message SimilarMedicalRecommend {
   repeated string doctor_advice = 8; // 医嘱
   repeated PrescriptionInfo prescription_info = 9; // 引用处方信息
   repeated DisplayPrescriptionInfo display_prescription_info = 10; // 展示处方信息
-  repeated string report = 11; // 报告
-  repeated string chinese_patent_medicine = 12; // 中成药
-  repeated string external_treatment = 13; // 外治方案
-  repeated string diet_therapy = 14; // 食疗方案
+  repeated string report = 11; // 报告                    *
+  repeated string chinese_patent_medicine = 12; // 中成药  *
+  repeated string external_treatment = 13; // 外治方案      *
+  repeated string diet_therapy = 14; // 食疗方案            *
   double score = 15; // 分数
   repeated string main_suit = 16; // 主诉
   repeated string disease_symptom = 17; // 症状
@@ -171,7 +171,7 @@ message RecommendedRecipe {
   string name = 1; // 食物名称
   repeated string ingredient = 2; // 组成成分
   string image_id = 3; // 匹配图片地址
-  string efficacy = 4; // 功效
+  repeated string efficacy = 4; // 功效
   string creation_method = 5; // 制作方法
 }
 
