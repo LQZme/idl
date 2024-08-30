@@ -26169,6 +26169,7 @@
 					"type": "string"
 				},
 				"mark": {
+					"format": "int64",
 					"title": "标记",
 					"type": "string"
 				},
@@ -50063,6 +50064,14 @@
 		},
 		"open_consultationAiRecommend": {
 			"properties": {
+				"acupointmassag": {
+					"items": {
+						"$ref": "#/definitions/open_consultationAcupointMassage",
+						"type": "object"
+					},
+					"title": "穴位按摩",
+					"type": "array"
+				},
 				"chinese_disease_name": {
 					"items": {
 						"$ref": "#/definitions/open_consultationChineseDiseaseName",
@@ -50106,14 +50115,6 @@
 				"exercise_suggestion": {
 					"title": "运动建议",
 					"type": "string"
-				},
-				"point_massage": {
-					"items": {
-						"$ref": "#/definitions/open_consultationAcupointMassage",
-						"type": "object"
-					},
-					"title": "穴位按摩",
-					"type": "array"
 				},
 				"prescription_info": {
 					"items": {
@@ -50431,6 +50432,7 @@
 					"type": "string"
 				},
 				"mark": {
+					"format": "int64",
 					"title": "标记",
 					"type": "string"
 				},
@@ -51109,7 +51111,8 @@
 				},
 				"western_disease_name": {
 					"items": {
-						"type": "string"
+						"$ref": "#/definitions/open_consultationWesternDiseaseName",
+						"type": "object"
 					},
 					"title": "西医病名",
 					"type": "array"

@@ -247,7 +247,7 @@
           },
           "title": "茶饮"
         },
-        "point_massage": {
+        "acupointmassag": {
           "type": "array",
           "items": {
             "type": "object",
@@ -532,6 +532,7 @@
         },
         "mark": {
           "type": "string",
+          "format": "int64",
           "title": "标记"
         }
       }
@@ -1148,7 +1149,8 @@
         "western_disease_name": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "object",
+            "$ref": "#/definitions/open_consultationWesternDiseaseName"
           },
           "title": "西医病名"
         },

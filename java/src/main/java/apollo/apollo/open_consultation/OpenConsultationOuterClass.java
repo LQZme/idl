@@ -25773,20 +25773,10 @@ java.lang.String defaultValue) {
      * 标记
      * </pre>
      *
-     * <code>string mark = 5;</code>
+     * <code>int64 mark = 5;</code>
      * @return The mark.
      */
-    java.lang.String getMark();
-    /**
-     * <pre>
-     * 标记
-     * </pre>
-     *
-     * <code>string mark = 5;</code>
-     * @return The bytes for mark.
-     */
-    com.google.protobuf.ByteString
-        getMarkBytes();
+    long getMark();
   }
   /**
    * Protobuf type {@code apollo.open_consultation.Data}
@@ -25804,7 +25794,6 @@ java.lang.String defaultValue) {
       name_ = "";
       id_ = "";
       units_ = "";
-      mark_ = "";
     }
 
     @java.lang.Override
@@ -25956,50 +25945,18 @@ java.lang.String defaultValue) {
     }
 
     public static final int MARK_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object mark_ = "";
+    private long mark_ = 0L;
     /**
      * <pre>
      * 标记
      * </pre>
      *
-     * <code>string mark = 5;</code>
+     * <code>int64 mark = 5;</code>
      * @return The mark.
      */
     @java.lang.Override
-    public java.lang.String getMark() {
-      java.lang.Object ref = mark_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        mark_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 标记
-     * </pre>
-     *
-     * <code>string mark = 5;</code>
-     * @return The bytes for mark.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMarkBytes() {
-      java.lang.Object ref = mark_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        mark_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getMark() {
+      return mark_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -26028,8 +25985,8 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(units_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, units_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mark_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, mark_);
+      if (mark_ != 0L) {
+        output.writeInt64(5, mark_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -26053,8 +26010,9 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(units_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, units_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mark_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, mark_);
+      if (mark_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, mark_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -26080,8 +26038,8 @@ java.lang.String defaultValue) {
               other.getValue())) return false;
       if (!getUnits()
           .equals(other.getUnits())) return false;
-      if (!getMark()
-          .equals(other.getMark())) return false;
+      if (getMark()
+          != other.getMark()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -26103,7 +26061,8 @@ java.lang.String defaultValue) {
       hash = (37 * hash) + UNITS_FIELD_NUMBER;
       hash = (53 * hash) + getUnits().hashCode();
       hash = (37 * hash) + MARK_FIELD_NUMBER;
-      hash = (53 * hash) + getMark().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getMark());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -26239,7 +26198,7 @@ java.lang.String defaultValue) {
         id_ = "";
         value_ = 0D;
         units_ = "";
-        mark_ = "";
+        mark_ = 0L;
         return this;
       }
 
@@ -26352,10 +26311,8 @@ java.lang.String defaultValue) {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getMark().isEmpty()) {
-          mark_ = other.mark_;
-          bitField0_ |= 0x00000010;
-          onChanged();
+        if (other.getMark() != 0L) {
+          setMark(other.getMark());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -26403,11 +26360,11 @@ java.lang.String defaultValue) {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
-              case 42: {
-                mark_ = input.readStringRequireUtf8();
+              case 40: {
+                mark_ = input.readInt64();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 42
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -26673,60 +26630,30 @@ java.lang.String defaultValue) {
         return this;
       }
 
-      private java.lang.Object mark_ = "";
+      private long mark_ ;
       /**
        * <pre>
        * 标记
        * </pre>
        *
-       * <code>string mark = 5;</code>
+       * <code>int64 mark = 5;</code>
        * @return The mark.
        */
-      public java.lang.String getMark() {
-        java.lang.Object ref = mark_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          mark_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getMark() {
+        return mark_;
       }
       /**
        * <pre>
        * 标记
        * </pre>
        *
-       * <code>string mark = 5;</code>
-       * @return The bytes for mark.
-       */
-      public com.google.protobuf.ByteString
-          getMarkBytes() {
-        java.lang.Object ref = mark_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          mark_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 标记
-       * </pre>
-       *
-       * <code>string mark = 5;</code>
+       * <code>int64 mark = 5;</code>
        * @param value The mark to set.
        * @return This builder for chaining.
        */
-      public Builder setMark(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setMark(long value) {
+
         mark_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
@@ -26737,30 +26664,12 @@ java.lang.String defaultValue) {
        * 标记
        * </pre>
        *
-       * <code>string mark = 5;</code>
+       * <code>int64 mark = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearMark() {
-        mark_ = getDefaultInstance().getMark();
         bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 标记
-       * </pre>
-       *
-       * <code>string mark = 5;</code>
-       * @param value The bytes for mark to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMarkBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        mark_ = value;
-        bitField0_ |= 0x00000010;
+        mark_ = 0L;
         onChanged();
         return this;
       }
@@ -28040,43 +27949,43 @@ java.lang.String defaultValue) {
      * 穴位按摩
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+     * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
      */
     java.util.List<apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage> 
-        getPointMassageList();
+        getAcupointmassagList();
     /**
      * <pre>
      * 穴位按摩
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+     * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
      */
-    apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage getPointMassage(int index);
+    apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage getAcupointmassag(int index);
     /**
      * <pre>
      * 穴位按摩
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+     * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
      */
-    int getPointMassageCount();
+    int getAcupointmassagCount();
     /**
      * <pre>
      * 穴位按摩
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+     * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
      */
     java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.AcupointMassageOrBuilder> 
-        getPointMassageOrBuilderList();
+        getAcupointmassagOrBuilderList();
     /**
      * <pre>
      * 穴位按摩
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+     * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
      */
-    apollo.open_consultation.OpenConsultationOuterClass.AcupointMassageOrBuilder getPointMassageOrBuilder(
+    apollo.open_consultation.OpenConsultationOuterClass.AcupointMassageOrBuilder getAcupointmassagOrBuilder(
         int index);
 
     /**
@@ -28151,7 +28060,7 @@ java.lang.String defaultValue) {
       recommendedRecipe_ = java.util.Collections.emptyList();
       chinesePatentMedicine_ = java.util.Collections.emptyList();
       teabag_ = java.util.Collections.emptyList();
-      pointMassage_ = java.util.Collections.emptyList();
+      acupointmassag_ = java.util.Collections.emptyList();
       diet_ = java.util.Collections.emptyList();
     }
 
@@ -28904,65 +28813,65 @@ java.lang.String defaultValue) {
       return teabag_.get(index);
     }
 
-    public static final int POINT_MASSAGE_FIELD_NUMBER = 14;
+    public static final int ACUPOINTMASSAG_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage> pointMassage_;
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage> acupointmassag_;
     /**
      * <pre>
      * 穴位按摩
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+     * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage> getPointMassageList() {
-      return pointMassage_;
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage> getAcupointmassagList() {
+      return acupointmassag_;
     }
     /**
      * <pre>
      * 穴位按摩
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+     * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
      */
     @java.lang.Override
     public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.AcupointMassageOrBuilder> 
-        getPointMassageOrBuilderList() {
-      return pointMassage_;
+        getAcupointmassagOrBuilderList() {
+      return acupointmassag_;
     }
     /**
      * <pre>
      * 穴位按摩
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+     * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
      */
     @java.lang.Override
-    public int getPointMassageCount() {
-      return pointMassage_.size();
+    public int getAcupointmassagCount() {
+      return acupointmassag_.size();
     }
     /**
      * <pre>
      * 穴位按摩
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+     * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
      */
     @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage getPointMassage(int index) {
-      return pointMassage_.get(index);
+    public apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage getAcupointmassag(int index) {
+      return acupointmassag_.get(index);
     }
     /**
      * <pre>
      * 穴位按摩
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+     * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
      */
     @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.AcupointMassageOrBuilder getPointMassageOrBuilder(
+    public apollo.open_consultation.OpenConsultationOuterClass.AcupointMassageOrBuilder getAcupointmassagOrBuilder(
         int index) {
-      return pointMassage_.get(index);
+      return acupointmassag_.get(index);
     }
 
     public static final int DIET_FIELD_NUMBER = 15;
@@ -29084,8 +28993,8 @@ java.lang.String defaultValue) {
       for (int i = 0; i < teabag_.size(); i++) {
         output.writeMessage(13, teabag_.get(i));
       }
-      for (int i = 0; i < pointMassage_.size(); i++) {
-        output.writeMessage(14, pointMassage_.get(i));
+      for (int i = 0; i < acupointmassag_.size(); i++) {
+        output.writeMessage(14, acupointmassag_.get(i));
       }
       for (int i = 0; i < diet_.size(); i++) {
         output.writeMessage(15, diet_.get(i));
@@ -29167,9 +29076,9 @@ java.lang.String defaultValue) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(13, teabag_.get(i));
       }
-      for (int i = 0; i < pointMassage_.size(); i++) {
+      for (int i = 0; i < acupointmassag_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, pointMassage_.get(i));
+          .computeMessageSize(14, acupointmassag_.get(i));
       }
       for (int i = 0; i < diet_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -29216,8 +29125,8 @@ java.lang.String defaultValue) {
           .equals(other.getChinesePatentMedicineList())) return false;
       if (!getTeabagList()
           .equals(other.getTeabagList())) return false;
-      if (!getPointMassageList()
-          .equals(other.getPointMassageList())) return false;
+      if (!getAcupointmassagList()
+          .equals(other.getAcupointmassagList())) return false;
       if (!getDietList()
           .equals(other.getDietList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -29279,9 +29188,9 @@ java.lang.String defaultValue) {
         hash = (37 * hash) + TEABAG_FIELD_NUMBER;
         hash = (53 * hash) + getTeabagList().hashCode();
       }
-      if (getPointMassageCount() > 0) {
-        hash = (37 * hash) + POINT_MASSAGE_FIELD_NUMBER;
-        hash = (53 * hash) + getPointMassageList().hashCode();
+      if (getAcupointmassagCount() > 0) {
+        hash = (37 * hash) + ACUPOINTMASSAG_FIELD_NUMBER;
+        hash = (53 * hash) + getAcupointmassagList().hashCode();
       }
       if (getDietCount() > 0) {
         hash = (37 * hash) + DIET_FIELD_NUMBER;
@@ -29481,11 +29390,11 @@ java.lang.String defaultValue) {
           teabagBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00001000);
-        if (pointMassageBuilder_ == null) {
-          pointMassage_ = java.util.Collections.emptyList();
+        if (acupointmassagBuilder_ == null) {
+          acupointmassag_ = java.util.Collections.emptyList();
         } else {
-          pointMassage_ = null;
-          pointMassageBuilder_.clear();
+          acupointmassag_ = null;
+          acupointmassagBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00002000);
         if (dietBuilder_ == null) {
@@ -29605,14 +29514,14 @@ java.lang.String defaultValue) {
         } else {
           result.teabag_ = teabagBuilder_.build();
         }
-        if (pointMassageBuilder_ == null) {
+        if (acupointmassagBuilder_ == null) {
           if (((bitField0_ & 0x00002000) != 0)) {
-            pointMassage_ = java.util.Collections.unmodifiableList(pointMassage_);
+            acupointmassag_ = java.util.Collections.unmodifiableList(acupointmassag_);
             bitField0_ = (bitField0_ & ~0x00002000);
           }
-          result.pointMassage_ = pointMassage_;
+          result.acupointmassag_ = acupointmassag_;
         } else {
-          result.pointMassage_ = pointMassageBuilder_.build();
+          result.acupointmassag_ = acupointmassagBuilder_.build();
         }
         if (dietBuilder_ == null) {
           if (((bitField0_ & 0x00004000) != 0)) {
@@ -29935,29 +29844,29 @@ java.lang.String defaultValue) {
             }
           }
         }
-        if (pointMassageBuilder_ == null) {
-          if (!other.pointMassage_.isEmpty()) {
-            if (pointMassage_.isEmpty()) {
-              pointMassage_ = other.pointMassage_;
+        if (acupointmassagBuilder_ == null) {
+          if (!other.acupointmassag_.isEmpty()) {
+            if (acupointmassag_.isEmpty()) {
+              acupointmassag_ = other.acupointmassag_;
               bitField0_ = (bitField0_ & ~0x00002000);
             } else {
-              ensurePointMassageIsMutable();
-              pointMassage_.addAll(other.pointMassage_);
+              ensureAcupointmassagIsMutable();
+              acupointmassag_.addAll(other.acupointmassag_);
             }
             onChanged();
           }
         } else {
-          if (!other.pointMassage_.isEmpty()) {
-            if (pointMassageBuilder_.isEmpty()) {
-              pointMassageBuilder_.dispose();
-              pointMassageBuilder_ = null;
-              pointMassage_ = other.pointMassage_;
+          if (!other.acupointmassag_.isEmpty()) {
+            if (acupointmassagBuilder_.isEmpty()) {
+              acupointmassagBuilder_.dispose();
+              acupointmassagBuilder_ = null;
+              acupointmassag_ = other.acupointmassag_;
               bitField0_ = (bitField0_ & ~0x00002000);
-              pointMassageBuilder_ = 
+              acupointmassagBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getPointMassageFieldBuilder() : null;
+                   getAcupointmassagFieldBuilder() : null;
             } else {
-              pointMassageBuilder_.addAllMessages(other.pointMassage_);
+              acupointmassagBuilder_.addAllMessages(other.acupointmassag_);
             }
           }
         }
@@ -30160,11 +30069,11 @@ java.lang.String defaultValue) {
                     input.readMessage(
                         apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.parser(),
                         extensionRegistry);
-                if (pointMassageBuilder_ == null) {
-                  ensurePointMassageIsMutable();
-                  pointMassage_.add(m);
+                if (acupointmassagBuilder_ == null) {
+                  ensureAcupointmassagIsMutable();
+                  acupointmassag_.add(m);
                 } else {
-                  pointMassageBuilder_.addMessage(m);
+                  acupointmassagBuilder_.addMessage(m);
                 }
                 break;
               } // case 114
@@ -33281,30 +33190,30 @@ java.lang.String defaultValue) {
         return teabagBuilder_;
       }
 
-      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage> pointMassage_ =
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage> acupointmassag_ =
         java.util.Collections.emptyList();
-      private void ensurePointMassageIsMutable() {
+      private void ensureAcupointmassagIsMutable() {
         if (!((bitField0_ & 0x00002000) != 0)) {
-          pointMassage_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage>(pointMassage_);
+          acupointmassag_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage>(acupointmassag_);
           bitField0_ |= 0x00002000;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage, apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.Builder, apollo.open_consultation.OpenConsultationOuterClass.AcupointMassageOrBuilder> pointMassageBuilder_;
+          apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage, apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.Builder, apollo.open_consultation.OpenConsultationOuterClass.AcupointMassageOrBuilder> acupointmassagBuilder_;
 
       /**
        * <pre>
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage> getPointMassageList() {
-        if (pointMassageBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(pointMassage_);
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage> getAcupointmassagList() {
+        if (acupointmassagBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(acupointmassag_);
         } else {
-          return pointMassageBuilder_.getMessageList();
+          return acupointmassagBuilder_.getMessageList();
         }
       }
       /**
@@ -33312,13 +33221,13 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public int getPointMassageCount() {
-        if (pointMassageBuilder_ == null) {
-          return pointMassage_.size();
+      public int getAcupointmassagCount() {
+        if (acupointmassagBuilder_ == null) {
+          return acupointmassag_.size();
         } else {
-          return pointMassageBuilder_.getCount();
+          return acupointmassagBuilder_.getCount();
         }
       }
       /**
@@ -33326,13 +33235,13 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage getPointMassage(int index) {
-        if (pointMassageBuilder_ == null) {
-          return pointMassage_.get(index);
+      public apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage getAcupointmassag(int index) {
+        if (acupointmassagBuilder_ == null) {
+          return acupointmassag_.get(index);
         } else {
-          return pointMassageBuilder_.getMessage(index);
+          return acupointmassagBuilder_.getMessage(index);
         }
       }
       /**
@@ -33340,19 +33249,19 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public Builder setPointMassage(
+      public Builder setAcupointmassag(
           int index, apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage value) {
-        if (pointMassageBuilder_ == null) {
+        if (acupointmassagBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensurePointMassageIsMutable();
-          pointMassage_.set(index, value);
+          ensureAcupointmassagIsMutable();
+          acupointmassag_.set(index, value);
           onChanged();
         } else {
-          pointMassageBuilder_.setMessage(index, value);
+          acupointmassagBuilder_.setMessage(index, value);
         }
         return this;
       }
@@ -33361,16 +33270,16 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public Builder setPointMassage(
+      public Builder setAcupointmassag(
           int index, apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.Builder builderForValue) {
-        if (pointMassageBuilder_ == null) {
-          ensurePointMassageIsMutable();
-          pointMassage_.set(index, builderForValue.build());
+        if (acupointmassagBuilder_ == null) {
+          ensureAcupointmassagIsMutable();
+          acupointmassag_.set(index, builderForValue.build());
           onChanged();
         } else {
-          pointMassageBuilder_.setMessage(index, builderForValue.build());
+          acupointmassagBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -33379,18 +33288,18 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public Builder addPointMassage(apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage value) {
-        if (pointMassageBuilder_ == null) {
+      public Builder addAcupointmassag(apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage value) {
+        if (acupointmassagBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensurePointMassageIsMutable();
-          pointMassage_.add(value);
+          ensureAcupointmassagIsMutable();
+          acupointmassag_.add(value);
           onChanged();
         } else {
-          pointMassageBuilder_.addMessage(value);
+          acupointmassagBuilder_.addMessage(value);
         }
         return this;
       }
@@ -33399,19 +33308,19 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public Builder addPointMassage(
+      public Builder addAcupointmassag(
           int index, apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage value) {
-        if (pointMassageBuilder_ == null) {
+        if (acupointmassagBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensurePointMassageIsMutable();
-          pointMassage_.add(index, value);
+          ensureAcupointmassagIsMutable();
+          acupointmassag_.add(index, value);
           onChanged();
         } else {
-          pointMassageBuilder_.addMessage(index, value);
+          acupointmassagBuilder_.addMessage(index, value);
         }
         return this;
       }
@@ -33420,16 +33329,16 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public Builder addPointMassage(
+      public Builder addAcupointmassag(
           apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.Builder builderForValue) {
-        if (pointMassageBuilder_ == null) {
-          ensurePointMassageIsMutable();
-          pointMassage_.add(builderForValue.build());
+        if (acupointmassagBuilder_ == null) {
+          ensureAcupointmassagIsMutable();
+          acupointmassag_.add(builderForValue.build());
           onChanged();
         } else {
-          pointMassageBuilder_.addMessage(builderForValue.build());
+          acupointmassagBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
@@ -33438,16 +33347,16 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public Builder addPointMassage(
+      public Builder addAcupointmassag(
           int index, apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.Builder builderForValue) {
-        if (pointMassageBuilder_ == null) {
-          ensurePointMassageIsMutable();
-          pointMassage_.add(index, builderForValue.build());
+        if (acupointmassagBuilder_ == null) {
+          ensureAcupointmassagIsMutable();
+          acupointmassag_.add(index, builderForValue.build());
           onChanged();
         } else {
-          pointMassageBuilder_.addMessage(index, builderForValue.build());
+          acupointmassagBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -33456,17 +33365,17 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public Builder addAllPointMassage(
+      public Builder addAllAcupointmassag(
           java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage> values) {
-        if (pointMassageBuilder_ == null) {
-          ensurePointMassageIsMutable();
+        if (acupointmassagBuilder_ == null) {
+          ensureAcupointmassagIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, pointMassage_);
+              values, acupointmassag_);
           onChanged();
         } else {
-          pointMassageBuilder_.addAllMessages(values);
+          acupointmassagBuilder_.addAllMessages(values);
         }
         return this;
       }
@@ -33475,15 +33384,15 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public Builder clearPointMassage() {
-        if (pointMassageBuilder_ == null) {
-          pointMassage_ = java.util.Collections.emptyList();
+      public Builder clearAcupointmassag() {
+        if (acupointmassagBuilder_ == null) {
+          acupointmassag_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00002000);
           onChanged();
         } else {
-          pointMassageBuilder_.clear();
+          acupointmassagBuilder_.clear();
         }
         return this;
       }
@@ -33492,15 +33401,15 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public Builder removePointMassage(int index) {
-        if (pointMassageBuilder_ == null) {
-          ensurePointMassageIsMutable();
-          pointMassage_.remove(index);
+      public Builder removeAcupointmassag(int index) {
+        if (acupointmassagBuilder_ == null) {
+          ensureAcupointmassagIsMutable();
+          acupointmassag_.remove(index);
           onChanged();
         } else {
-          pointMassageBuilder_.remove(index);
+          acupointmassagBuilder_.remove(index);
         }
         return this;
       }
@@ -33509,24 +33418,24 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.Builder getPointMassageBuilder(
+      public apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.Builder getAcupointmassagBuilder(
           int index) {
-        return getPointMassageFieldBuilder().getBuilder(index);
+        return getAcupointmassagFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.AcupointMassageOrBuilder getPointMassageOrBuilder(
+      public apollo.open_consultation.OpenConsultationOuterClass.AcupointMassageOrBuilder getAcupointmassagOrBuilder(
           int index) {
-        if (pointMassageBuilder_ == null) {
-          return pointMassage_.get(index);  } else {
-          return pointMassageBuilder_.getMessageOrBuilder(index);
+        if (acupointmassagBuilder_ == null) {
+          return acupointmassag_.get(index);  } else {
+          return acupointmassagBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -33534,14 +33443,14 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
       public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.AcupointMassageOrBuilder> 
-           getPointMassageOrBuilderList() {
-        if (pointMassageBuilder_ != null) {
-          return pointMassageBuilder_.getMessageOrBuilderList();
+           getAcupointmassagOrBuilderList() {
+        if (acupointmassagBuilder_ != null) {
+          return acupointmassagBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(pointMassage_);
+          return java.util.Collections.unmodifiableList(acupointmassag_);
         }
       }
       /**
@@ -33549,10 +33458,10 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.Builder addPointMassageBuilder() {
-        return getPointMassageFieldBuilder().addBuilder(
+      public apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.Builder addAcupointmassagBuilder() {
+        return getAcupointmassagFieldBuilder().addBuilder(
             apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.getDefaultInstance());
       }
       /**
@@ -33560,11 +33469,11 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.Builder addPointMassageBuilder(
+      public apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.Builder addAcupointmassagBuilder(
           int index) {
-        return getPointMassageFieldBuilder().addBuilder(
+        return getAcupointmassagFieldBuilder().addBuilder(
             index, apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.getDefaultInstance());
       }
       /**
@@ -33572,25 +33481,25 @@ java.lang.String defaultValue) {
        * 穴位按摩
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.AcupointMassage point_massage = 14;</code>
+       * <code>repeated .apollo.open_consultation.AcupointMassage acupointmassag = 14;</code>
        */
       public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.Builder> 
-           getPointMassageBuilderList() {
-        return getPointMassageFieldBuilder().getBuilderList();
+           getAcupointmassagBuilderList() {
+        return getAcupointmassagFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
           apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage, apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.Builder, apollo.open_consultation.OpenConsultationOuterClass.AcupointMassageOrBuilder> 
-          getPointMassageFieldBuilder() {
-        if (pointMassageBuilder_ == null) {
-          pointMassageBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+          getAcupointmassagFieldBuilder() {
+        if (acupointmassagBuilder_ == null) {
+          acupointmassagBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage, apollo.open_consultation.OpenConsultationOuterClass.AcupointMassage.Builder, apollo.open_consultation.OpenConsultationOuterClass.AcupointMassageOrBuilder>(
-                  pointMassage_,
+                  acupointmassag_,
                   ((bitField0_ & 0x00002000) != 0),
                   getParentForChildren(),
                   isClean());
-          pointMassage_ = null;
+          acupointmassag_ = null;
         }
-        return pointMassageBuilder_;
+        return acupointmassagBuilder_;
       }
 
       private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Diet> diet_ =
@@ -41126,18 +41035,24 @@ java.lang.String defaultValue) {
      * 西医病名
      * </pre>
      *
-     * <code>repeated string western_disease_name = 4;</code>
-     * @return A list containing the westernDiseaseName.
+     * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
      */
-    java.util.List<java.lang.String>
+    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName> 
         getWesternDiseaseNameList();
     /**
      * <pre>
      * 西医病名
      * </pre>
      *
-     * <code>repeated string western_disease_name = 4;</code>
-     * @return The count of westernDiseaseName.
+     * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName getWesternDiseaseName(int index);
+    /**
+     * <pre>
+     * 西医病名
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
      */
     int getWesternDiseaseNameCount();
     /**
@@ -41145,22 +41060,19 @@ java.lang.String defaultValue) {
      * 西医病名
      * </pre>
      *
-     * <code>repeated string western_disease_name = 4;</code>
-     * @param index The index of the element to return.
-     * @return The westernDiseaseName at the given index.
+     * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
      */
-    java.lang.String getWesternDiseaseName(int index);
+    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseNameOrBuilder> 
+        getWesternDiseaseNameOrBuilderList();
     /**
      * <pre>
      * 西医病名
      * </pre>
      *
-     * <code>repeated string western_disease_name = 4;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the westernDiseaseName at the given index.
+     * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
      */
-    com.google.protobuf.ByteString
-        getWesternDiseaseNameBytes(int index);
+    apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseNameOrBuilder getWesternDiseaseNameOrBuilder(
+        int index);
 
     /**
      * <pre>
@@ -41461,8 +41373,7 @@ java.lang.String defaultValue) {
       coding_ = emptyIntList();
       symptomPresentation_ = "";
       symptom_ = java.util.Collections.emptyList();
-      westernDiseaseName_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      westernDiseaseName_ = java.util.Collections.emptyList();
       chineseDiseaseName_ = java.util.Collections.emptyList();
       otherName_ = java.util.Collections.emptyList();
       treatment_ =
@@ -41646,18 +41557,16 @@ java.lang.String defaultValue) {
 
     public static final int WESTERN_DISEASE_NAME_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList westernDiseaseName_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName> westernDiseaseName_;
     /**
      * <pre>
      * 西医病名
      * </pre>
      *
-     * <code>repeated string western_disease_name = 4;</code>
-     * @return A list containing the westernDiseaseName.
+     * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
      */
-    public com.google.protobuf.ProtocolStringList
-        getWesternDiseaseNameList() {
+    @java.lang.Override
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName> getWesternDiseaseNameList() {
       return westernDiseaseName_;
     }
     /**
@@ -41665,9 +41574,21 @@ java.lang.String defaultValue) {
      * 西医病名
      * </pre>
      *
-     * <code>repeated string western_disease_name = 4;</code>
-     * @return The count of westernDiseaseName.
+     * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
      */
+    @java.lang.Override
+    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseNameOrBuilder> 
+        getWesternDiseaseNameOrBuilderList() {
+      return westernDiseaseName_;
+    }
+    /**
+     * <pre>
+     * 西医病名
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
+     */
+    @java.lang.Override
     public int getWesternDiseaseNameCount() {
       return westernDiseaseName_.size();
     }
@@ -41676,11 +41597,10 @@ java.lang.String defaultValue) {
      * 西医病名
      * </pre>
      *
-     * <code>repeated string western_disease_name = 4;</code>
-     * @param index The index of the element to return.
-     * @return The westernDiseaseName at the given index.
+     * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
      */
-    public java.lang.String getWesternDiseaseName(int index) {
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName getWesternDiseaseName(int index) {
       return westernDiseaseName_.get(index);
     }
     /**
@@ -41688,13 +41608,12 @@ java.lang.String defaultValue) {
      * 西医病名
      * </pre>
      *
-     * <code>repeated string western_disease_name = 4;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the westernDiseaseName at the given index.
+     * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
      */
-    public com.google.protobuf.ByteString
-        getWesternDiseaseNameBytes(int index) {
-      return westernDiseaseName_.getByteString(index);
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseNameOrBuilder getWesternDiseaseNameOrBuilder(
+        int index) {
+      return westernDiseaseName_.get(index);
     }
 
     public static final int CHINESE_DISEASE_NAME_FIELD_NUMBER = 5;
@@ -42113,7 +42032,7 @@ java.lang.String defaultValue) {
         output.writeMessage(3, symptom_.get(i));
       }
       for (int i = 0; i < westernDiseaseName_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, westernDiseaseName_.getRaw(i));
+        output.writeMessage(4, westernDiseaseName_.get(i));
       }
       for (int i = 0; i < chineseDiseaseName_.size(); i++) {
         output.writeMessage(5, chineseDiseaseName_.get(i));
@@ -42166,13 +42085,9 @@ java.lang.String defaultValue) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, symptom_.get(i));
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < westernDiseaseName_.size(); i++) {
-          dataSize += computeStringSizeNoTag(westernDiseaseName_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getWesternDiseaseNameList().size();
+      for (int i = 0; i < westernDiseaseName_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, westernDiseaseName_.get(i));
       }
       for (int i = 0; i < chineseDiseaseName_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -42444,8 +42359,13 @@ java.lang.String defaultValue) {
           symptomBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
-        westernDiseaseName_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+        if (westernDiseaseNameBuilder_ == null) {
+          westernDiseaseName_ = java.util.Collections.emptyList();
+        } else {
+          westernDiseaseName_ = null;
+          westernDiseaseNameBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
         if (chineseDiseaseNameBuilder_ == null) {
           chineseDiseaseName_ = java.util.Collections.emptyList();
         } else {
@@ -42527,6 +42447,15 @@ java.lang.String defaultValue) {
         } else {
           result.symptom_ = symptomBuilder_.build();
         }
+        if (westernDiseaseNameBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            westernDiseaseName_ = java.util.Collections.unmodifiableList(westernDiseaseName_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.westernDiseaseName_ = westernDiseaseName_;
+        } else {
+          result.westernDiseaseName_ = westernDiseaseNameBuilder_.build();
+        }
         if (chineseDiseaseNameBuilder_ == null) {
           if (((bitField0_ & 0x00000010) != 0)) {
             chineseDiseaseName_ = java.util.Collections.unmodifiableList(chineseDiseaseName_);
@@ -42569,10 +42498,6 @@ java.lang.String defaultValue) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.symptomPresentation_ = symptomPresentation_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          westernDiseaseName_.makeImmutable();
-          result.westernDiseaseName_ = westernDiseaseName_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           treatment_.makeImmutable();
@@ -42673,15 +42598,31 @@ java.lang.String defaultValue) {
             }
           }
         }
-        if (!other.westernDiseaseName_.isEmpty()) {
-          if (westernDiseaseName_.isEmpty()) {
-            westernDiseaseName_ = other.westernDiseaseName_;
-            bitField0_ |= 0x00000008;
-          } else {
-            ensureWesternDiseaseNameIsMutable();
-            westernDiseaseName_.addAll(other.westernDiseaseName_);
+        if (westernDiseaseNameBuilder_ == null) {
+          if (!other.westernDiseaseName_.isEmpty()) {
+            if (westernDiseaseName_.isEmpty()) {
+              westernDiseaseName_ = other.westernDiseaseName_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureWesternDiseaseNameIsMutable();
+              westernDiseaseName_.addAll(other.westernDiseaseName_);
+            }
+            onChanged();
           }
-          onChanged();
+        } else {
+          if (!other.westernDiseaseName_.isEmpty()) {
+            if (westernDiseaseNameBuilder_.isEmpty()) {
+              westernDiseaseNameBuilder_.dispose();
+              westernDiseaseNameBuilder_ = null;
+              westernDiseaseName_ = other.westernDiseaseName_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              westernDiseaseNameBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getWesternDiseaseNameFieldBuilder() : null;
+            } else {
+              westernDiseaseNameBuilder_.addAllMessages(other.westernDiseaseName_);
+            }
+          }
         }
         if (chineseDiseaseNameBuilder_ == null) {
           if (!other.chineseDiseaseName_.isEmpty()) {
@@ -42878,9 +42819,16 @@ java.lang.String defaultValue) {
                 break;
               } // case 26
               case 34: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensureWesternDiseaseNameIsMutable();
-                westernDiseaseName_.add(s);
+                apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName m =
+                    input.readMessage(
+                        apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName.parser(),
+                        extensionRegistry);
+                if (westernDiseaseNameBuilder_ == null) {
+                  ensureWesternDiseaseNameIsMutable();
+                  westernDiseaseName_.add(m);
+                } else {
+                  westernDiseaseNameBuilder_.addMessage(m);
+                }
                 break;
               } // case 34
               case 42: {
@@ -43483,80 +43431,79 @@ java.lang.String defaultValue) {
         return symptomBuilder_;
       }
 
-      private com.google.protobuf.LazyStringArrayList westernDiseaseName_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName> westernDiseaseName_ =
+        java.util.Collections.emptyList();
       private void ensureWesternDiseaseNameIsMutable() {
-        if (!westernDiseaseName_.isModifiable()) {
-          westernDiseaseName_ = new com.google.protobuf.LazyStringArrayList(westernDiseaseName_);
-        }
-        bitField0_ |= 0x00000008;
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          westernDiseaseName_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName>(westernDiseaseName_);
+          bitField0_ |= 0x00000008;
+         }
       }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName, apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName.Builder, apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseNameOrBuilder> westernDiseaseNameBuilder_;
+
       /**
        * <pre>
        * 西医病名
        * </pre>
        *
-       * <code>repeated string western_disease_name = 4;</code>
-       * @return A list containing the westernDiseaseName.
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
        */
-      public com.google.protobuf.ProtocolStringList
-          getWesternDiseaseNameList() {
-        westernDiseaseName_.makeImmutable();
-        return westernDiseaseName_;
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName> getWesternDiseaseNameList() {
+        if (westernDiseaseNameBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(westernDiseaseName_);
+        } else {
+          return westernDiseaseNameBuilder_.getMessageList();
+        }
       }
       /**
        * <pre>
        * 西医病名
        * </pre>
        *
-       * <code>repeated string western_disease_name = 4;</code>
-       * @return The count of westernDiseaseName.
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
        */
       public int getWesternDiseaseNameCount() {
-        return westernDiseaseName_.size();
+        if (westernDiseaseNameBuilder_ == null) {
+          return westernDiseaseName_.size();
+        } else {
+          return westernDiseaseNameBuilder_.getCount();
+        }
       }
       /**
        * <pre>
        * 西医病名
        * </pre>
        *
-       * <code>repeated string western_disease_name = 4;</code>
-       * @param index The index of the element to return.
-       * @return The westernDiseaseName at the given index.
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
        */
-      public java.lang.String getWesternDiseaseName(int index) {
-        return westernDiseaseName_.get(index);
+      public apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName getWesternDiseaseName(int index) {
+        if (westernDiseaseNameBuilder_ == null) {
+          return westernDiseaseName_.get(index);
+        } else {
+          return westernDiseaseNameBuilder_.getMessage(index);
+        }
       }
       /**
        * <pre>
        * 西医病名
        * </pre>
        *
-       * <code>repeated string western_disease_name = 4;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the westernDiseaseName at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getWesternDiseaseNameBytes(int index) {
-        return westernDiseaseName_.getByteString(index);
-      }
-      /**
-       * <pre>
-       * 西医病名
-       * </pre>
-       *
-       * <code>repeated string western_disease_name = 4;</code>
-       * @param index The index to set the value at.
-       * @param value The westernDiseaseName to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
        */
       public Builder setWesternDiseaseName(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureWesternDiseaseNameIsMutable();
-        westernDiseaseName_.set(index, value);
-        bitField0_ |= 0x00000008;
-        onChanged();
+          int index, apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName value) {
+        if (westernDiseaseNameBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureWesternDiseaseNameIsMutable();
+          westernDiseaseName_.set(index, value);
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
@@ -43564,17 +43511,58 @@ java.lang.String defaultValue) {
        * 西医病名
        * </pre>
        *
-       * <code>repeated string western_disease_name = 4;</code>
-       * @param value The westernDiseaseName to add.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
+       */
+      public Builder setWesternDiseaseName(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName.Builder builderForValue) {
+        if (westernDiseaseNameBuilder_ == null) {
+          ensureWesternDiseaseNameIsMutable();
+          westernDiseaseName_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 西医病名
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
+       */
+      public Builder addWesternDiseaseName(apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName value) {
+        if (westernDiseaseNameBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureWesternDiseaseNameIsMutable();
+          westernDiseaseName_.add(value);
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 西医病名
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
        */
       public Builder addWesternDiseaseName(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureWesternDiseaseNameIsMutable();
-        westernDiseaseName_.add(value);
-        bitField0_ |= 0x00000008;
-        onChanged();
+          int index, apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName value) {
+        if (westernDiseaseNameBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureWesternDiseaseNameIsMutable();
+          westernDiseaseName_.add(index, value);
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.addMessage(index, value);
+        }
         return this;
       }
       /**
@@ -43582,17 +43570,54 @@ java.lang.String defaultValue) {
        * 西医病名
        * </pre>
        *
-       * <code>repeated string western_disease_name = 4;</code>
-       * @param values The westernDiseaseName to add.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
+       */
+      public Builder addWesternDiseaseName(
+          apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName.Builder builderForValue) {
+        if (westernDiseaseNameBuilder_ == null) {
+          ensureWesternDiseaseNameIsMutable();
+          westernDiseaseName_.add(builderForValue.build());
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 西医病名
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
+       */
+      public Builder addWesternDiseaseName(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName.Builder builderForValue) {
+        if (westernDiseaseNameBuilder_ == null) {
+          ensureWesternDiseaseNameIsMutable();
+          westernDiseaseName_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 西医病名
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
        */
       public Builder addAllWesternDiseaseName(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureWesternDiseaseNameIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, westernDiseaseName_);
-        bitField0_ |= 0x00000008;
-        onChanged();
+          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName> values) {
+        if (westernDiseaseNameBuilder_ == null) {
+          ensureWesternDiseaseNameIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, westernDiseaseName_);
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.addAllMessages(values);
+        }
         return this;
       }
       /**
@@ -43600,14 +43625,16 @@ java.lang.String defaultValue) {
        * 西医病名
        * </pre>
        *
-       * <code>repeated string western_disease_name = 4;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
        */
       public Builder clearWesternDiseaseName() {
-        westernDiseaseName_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000008);;
-        onChanged();
+        if (westernDiseaseNameBuilder_ == null) {
+          westernDiseaseName_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.clear();
+        }
         return this;
       }
       /**
@@ -43615,19 +43642,105 @@ java.lang.String defaultValue) {
        * 西医病名
        * </pre>
        *
-       * <code>repeated string western_disease_name = 4;</code>
-       * @param value The bytes of the westernDiseaseName to add.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
        */
-      public Builder addWesternDiseaseNameBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureWesternDiseaseNameIsMutable();
-        westernDiseaseName_.add(value);
-        bitField0_ |= 0x00000008;
-        onChanged();
+      public Builder removeWesternDiseaseName(int index) {
+        if (westernDiseaseNameBuilder_ == null) {
+          ensureWesternDiseaseNameIsMutable();
+          westernDiseaseName_.remove(index);
+          onChanged();
+        } else {
+          westernDiseaseNameBuilder_.remove(index);
+        }
         return this;
+      }
+      /**
+       * <pre>
+       * 西医病名
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName.Builder getWesternDiseaseNameBuilder(
+          int index) {
+        return getWesternDiseaseNameFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 西医病名
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseNameOrBuilder getWesternDiseaseNameOrBuilder(
+          int index) {
+        if (westernDiseaseNameBuilder_ == null) {
+          return westernDiseaseName_.get(index);  } else {
+          return westernDiseaseNameBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 西医病名
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
+       */
+      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseNameOrBuilder> 
+           getWesternDiseaseNameOrBuilderList() {
+        if (westernDiseaseNameBuilder_ != null) {
+          return westernDiseaseNameBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(westernDiseaseName_);
+        }
+      }
+      /**
+       * <pre>
+       * 西医病名
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName.Builder addWesternDiseaseNameBuilder() {
+        return getWesternDiseaseNameFieldBuilder().addBuilder(
+            apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 西医病名
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName.Builder addWesternDiseaseNameBuilder(
+          int index) {
+        return getWesternDiseaseNameFieldBuilder().addBuilder(
+            index, apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 西医病名
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.WesternDiseaseName western_disease_name = 4;</code>
+       */
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName.Builder> 
+           getWesternDiseaseNameBuilderList() {
+        return getWesternDiseaseNameFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName, apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName.Builder, apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseNameOrBuilder> 
+          getWesternDiseaseNameFieldBuilder() {
+        if (westernDiseaseNameBuilder_ == null) {
+          westernDiseaseNameBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName, apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseName.Builder, apollo.open_consultation.OpenConsultationOuterClass.WesternDiseaseNameOrBuilder>(
+                  westernDiseaseName_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          westernDiseaseName_ = null;
+        }
+        return westernDiseaseNameBuilder_;
       }
 
       private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.ChineseDiseaseName> chineseDiseaseName_ =
@@ -65229,9 +65342,9 @@ java.lang.String defaultValue) {
       "ce\030\005 \001(\t\022,\n\004data\030\003 \003(\0132\036.apollo.open_con" +
       "sultation.Data\022\r\n\005usage\030\004 \003(\t\"L\n\004Data\022\014\n" +
       "\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\r\n\005value\030\003 \001(\001\022\r" +
-      "\n\005units\030\004 \001(\t\022\014\n\004mark\030\005 \001(\t\"5\n\027DisplayPr" +
+      "\n\005units\030\004 \001(\t\022\014\n\004mark\030\005 \001(\003\"5\n\027DisplayPr" +
       "escriptionInfo\022\014\n\004name\030\001 \001(\t\022\014\n\004data\030\002 \001" +
-      "(\t\"\245\006\n\013AiRecommend\0222\n\007symptom\030\001 \003(\0132!.ap" +
+      "(\t\"\246\006\n\013AiRecommend\0222\n\007symptom\030\001 \003(\0132!.ap" +
       "ollo.open_consultation.Symptom\022J\n\024chines" +
       "e_disease_name\030\002 \003(\0132,.apollo.open_consu" +
       "ltation.ChineseDiseaseName\022J\n\024western_di" +
@@ -65248,98 +65361,99 @@ java.lang.String defaultValue) {
       "Recipe\022P\n\027chinese_patent_medicine\030\014 \003(\0132" +
       "/.apollo.open_consultation.ChinesePatent" +
       "Medicine\0220\n\006teabag\030\r \003(\0132 .apollo.open_c" +
-      "onsultation.Teabag\022@\n\rpoint_massage\030\016 \003(" +
-      "\0132).apollo.open_consultation.AcupointMas" +
-      "sage\022,\n\004diet\030\017 \003(\0132\036.apollo.open_consult" +
-      "ation.Diet\"r\n\021RecommendedRecipe\022\014\n\004name\030" +
-      "\001 \001(\t\022\022\n\ningredient\030\002 \003(\t\022\020\n\010image_id\030\003 " +
-      "\001(\t\022\020\n\010efficacy\030\004 \003(\t\022\027\n\017creation_method" +
-      "\030\005 \001(\t\"C\n\025ChinesePatentMedicine\022\014\n\004name\030" +
-      "\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\020\n\010image_id\030\003 \001(\t\"p\n\006T" +
-      "eabag\022\014\n\004name\030\001 \001(\t\022\033\n\023applicable_sympto" +
-      "me\030\002 \001(\t\022\020\n\010efficacy\030\003 \001(\t\022\027\n\017creation_m" +
-      "ethod\030\004 \001(\t\022\020\n\010image_id\030\005 \001(\t\"\230\001\n\017Acupoi" +
-      "ntMassage\022\014\n\004name\030\001 \001(\t\022\033\n\023applicable_sy" +
-      "mptome\030\002 \001(\t\022\020\n\010image_id\030\003 \001(\t\022\020\n\010effica" +
-      "cy\030\004 \001(\t\022\020\n\010position\030\005 \001(\t\022\026\n\016massage_me" +
-      "thod\030\006 \001(\t\022\014\n\004time\030\007 \001(\t\"\211\001\n\004Diet\022\026\n\016die" +
-      "tary_advice\030\001 \001(\t\0229\n\013proper_food\030\002 \003(\0132$" +
-      ".apollo.open_consultation.ProperFood\022.\n\005" +
-      "avoid\030\003 \003(\0132\037.apollo.open_consultation.A" +
-      "void\"\354\003\n\020TeachingMaterial\022\016\n\006coding\030\001 \003(" +
-      "\005\022\034\n\024symptom_presentation\030\002 \001(\t\0222\n\007sympt" +
-      "om\030\003 \003(\0132!.apollo.open_consultation.Symp" +
-      "tom\022\034\n\024western_disease_name\030\004 \003(\t\022J\n\024chi" +
-      "nese_disease_name\030\005 \003(\0132,.apollo.open_co" +
-      "nsultation.ChineseDiseaseName\0227\n\nother_n" +
-      "ame\030\006 \003(\0132#.apollo.open_consultation.Oth" +
-      "erName\022\021\n\ttreatment\030\007 \003(\t\022\022\n\nprovenance\030" +
-      "\010 \003(\t\022E\n\021prescription_info\030\t \003(\0132*.apoll" +
-      "o.open_consultation.PrescriptionInfo\022T\n\031" +
-      "display_prescription_info\030\n \003(\01321.apollo" +
-      ".open_consultation.DisplayPrescriptionIn" +
-      "fo\022\017\n\007add_sub\030\013 \003(\t\"%\n\tOtherName\022\014\n\004name" +
-      "\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"L\n\nProperFood\022\020\n\010cate" +
+      "onsultation.Teabag\022A\n\016acupointmassag\030\016 \003" +
+      "(\0132).apollo.open_consultation.AcupointMa" +
+      "ssage\022,\n\004diet\030\017 \003(\0132\036.apollo.open_consul" +
+      "tation.Diet\"r\n\021RecommendedRecipe\022\014\n\004name" +
+      "\030\001 \001(\t\022\022\n\ningredient\030\002 \003(\t\022\020\n\010image_id\030\003" +
+      " \001(\t\022\020\n\010efficacy\030\004 \003(\t\022\027\n\017creation_metho" +
+      "d\030\005 \001(\t\"C\n\025ChinesePatentMedicine\022\014\n\004name" +
+      "\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\020\n\010image_id\030\003 \001(\t\"p\n\006" +
+      "Teabag\022\014\n\004name\030\001 \001(\t\022\033\n\023applicable_sympt" +
+      "ome\030\002 \001(\t\022\020\n\010efficacy\030\003 \001(\t\022\027\n\017creation_" +
+      "method\030\004 \001(\t\022\020\n\010image_id\030\005 \001(\t\"\230\001\n\017Acupo" +
+      "intMassage\022\014\n\004name\030\001 \001(\t\022\033\n\023applicable_s" +
+      "ymptome\030\002 \001(\t\022\020\n\010image_id\030\003 \001(\t\022\020\n\010effic" +
+      "acy\030\004 \001(\t\022\020\n\010position\030\005 \001(\t\022\026\n\016massage_m" +
+      "ethod\030\006 \001(\t\022\014\n\004time\030\007 \001(\t\"\211\001\n\004Diet\022\026\n\016di" +
+      "etary_advice\030\001 \001(\t\0229\n\013proper_food\030\002 \003(\0132" +
+      "$.apollo.open_consultation.ProperFood\022.\n" +
+      "\005avoid\030\003 \003(\0132\037.apollo.open_consultation." +
+      "Avoid\"\232\004\n\020TeachingMaterial\022\016\n\006coding\030\001 \003" +
+      "(\005\022\034\n\024symptom_presentation\030\002 \001(\t\0222\n\007symp" +
+      "tom\030\003 \003(\0132!.apollo.open_consultation.Sym" +
+      "ptom\022J\n\024western_disease_name\030\004 \003(\0132,.apo" +
+      "llo.open_consultation.WesternDiseaseName" +
+      "\022J\n\024chinese_disease_name\030\005 \003(\0132,.apollo." +
+      "open_consultation.ChineseDiseaseName\0227\n\n" +
+      "other_name\030\006 \003(\0132#.apollo.open_consultat" +
+      "ion.OtherName\022\021\n\ttreatment\030\007 \003(\t\022\022\n\nprov" +
+      "enance\030\010 \003(\t\022E\n\021prescription_info\030\t \003(\0132" +
+      "*.apollo.open_consultation.PrescriptionI" +
+      "nfo\022T\n\031display_prescription_info\030\n \003(\01321" +
+      ".apollo.open_consultation.DisplayPrescri" +
+      "ptionInfo\022\017\n\007add_sub\030\013 \003(\t\"%\n\tOtherName\022" +
+      "\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"L\n\nProperFood\022" +
+      "\020\n\010category\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036.apollo" +
+      ".open_consultation.Food\"G\n\005Avoid\022\020\n\010cate" +
       "gory\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036.apollo.open_c" +
-      "onsultation.Food\"G\n\005Avoid\022\020\n\010category\030\001 " +
-      "\001(\t\022,\n\004food\030\002 \003(\0132\036.apollo.open_consulta" +
-      "tion.Food\"&\n\004Food\022\014\n\004name\030\001 \001(\t\022\020\n\010image" +
-      "_id\030\002 \001(\t\"\263\002\n\007Context\0227\n\004base\030\001 \001(\0132).ap" +
-      "ollo.open_consultation.BaseInformation\022A" +
-      "\n\017medical_history\030\002 \003(\0132(.apollo.open_co" +
-      "nsultation.MedicalHistory\0222\n\007inspect\030\003 \003" +
-      "(\0132!.apollo.open_consultation.Inspect\022?\n" +
-      "\016blood_pressure\030\004 \001(\0132\'.apollo.open_cons" +
-      "ultation.BloodPressure\0227\n\nheart_rate\030\005 \001" +
-      "(\0132#.apollo.open_consultation.HeartRate\"" +
-      "g\n\017BaseInformation\022\022\n\npatient_id\030\001 \001(\t\022\016" +
-      "\n\006height\030\002 \001(\001\022\016\n\006weight\030\003 \001(\001\022\020\n\010birthd" +
-      "ay\030\004 \001(\t\022\016\n\006gender\030\005 \001(\005\"\305\006\n\016MedicalHist" +
-      "ory\022\031\n\021medical_record_id\030\001 \001(\003\022\025\n\routpat" +
-      "ient_no\030\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003\0229\n\tmai" +
-      "n_suit\030\004 \003(\0132&.apollo.open_consultation." +
-      "LabelContent\022G\n\027current_medical_history\030" +
-      "\005 \003(\0132&.apollo.open_consultation.LabelCo" +
-      "ntent\022<\n\014past_history\030\006 \003(\0132&.apollo.ope" +
-      "n_consultation.LabelContent\022D\n\024chinese_d" +
-      "isease_name\030\007 \003(\0132&.apollo.open_consulta" +
-      "tion.LabelContent\022@\n\020chinese_syndrome\030\010 " +
-      "\003(\0132&.apollo.open_consultation.LabelCont" +
-      "ent\022D\n\024western_disease_name\030\t \003(\0132&.apol" +
-      "lo.open_consultation.LabelContent\022D\n\024phy" +
-      "sical_examination\030\n \003(\0132&.apollo.open_co" +
-      "nsultation.LabelContent\022D\n\024auxiliary_ins" +
-      "pection\030\013 \003(\0132&.apollo.open_consultation" +
-      ".LabelContent\022\027\n\017four_diagnostic\030\014 \001(\t\0229" +
-      "\n\ttreatment\030\r \003(\0132&.apollo.open_consulta" +
-      "tion.LabelContent\022<\n\014tongue_image\030\016 \003(\0132" +
-      "&.apollo.open_consultation.LabelContent\022" +
-      "?\n\017pulse_condition\030\017 \003(\0132&.apollo.open_c" +
-      "onsultation.LabelContent\"\247\001\n\007Inspect\022\025\n\r" +
-      "outpatient_no\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n" +
-      "\ncheck_time\030\003 \001(\003\022\022\n\ncheck_type\030\004 \001(\t\022\022\n" +
-      "\ncheck_sign\030\005 \001(\t\0227\n\013algo_result\030\010 \001(\0132\"" +
-      ".apollo.open_consultation.AlgoData\"\032\n\010Al" +
-      "goData\022\016\n\006result\030\001 \001(\t\"F\n\rBloodPressure\022" +
-      "\031\n\021systolic_pressure\030\001 \001(\003\022\032\n\022diastolic_" +
-      "pressure\030\002 \001(\003\"\037\n\tHeartRate\022\022\n\nheart_rat" +
-      "e\030\001 \001(\003\" \n\020ConversationMode\022\014\n\004kind\030\001 \001(" +
-      "\t\"\271\002\n\020OpenConsultation\022\n\n\002id\030\001 \001(\003\022\022\n\nme" +
-      "ssage_id\030\002 \001(\t\022\031\n\021parent_message_id\030\003 \001(" +
-      "\t\022\027\n\017conversation_id\030\004 \001(\t\022\014\n\004role\030\005 \001(\t" +
-      "\022\026\n\016mechanism_code\030\006 \001(\t\022\026\n\016mechanism_na" +
-      "me\030\007 \001(\t\022\025\n\routpatient_no\030\010 \001(\t\022\017\n\007dept_" +
-      "id\030\t \001(\t\022\021\n\tdept_name\030\n \001(\t\022\017\n\007creator\030\013" +
-      " \001(\t\022\023\n\013create_time\030\014 \001(\t\022\017\n\007updater\030\r \001" +
-      "(\t\022\023\n\013update_time\030\016 \001(\t\022\014\n\004part\030\017 \001(\t2\250\001" +
-      "\n\027OpenConsultationService\022\214\001\n\020Conversati" +
-      "onCall\022&.apollo.open_consultation.Conver" +
-      "sation\032&.apollo.open_consultation.Conver" +
-      "sation\"(\202\323\344\223\002\"\"\035/v1/open_consultation/pr" +
-      "ocess:\001*Br\n\030apollo.open_consultationB\032Op" +
-      "enConsultationOuterClassZ:gitlab.yzygs.c" +
-      "om/physician/idl/go/apollo/open_consulta" +
-      "tionb\006proto3"
+      "onsultation.Food\"&\n\004Food\022\014\n\004name\030\001 \001(\t\022\020" +
+      "\n\010image_id\030\002 \001(\t\"\263\002\n\007Context\0227\n\004base\030\001 \001" +
+      "(\0132).apollo.open_consultation.BaseInform" +
+      "ation\022A\n\017medical_history\030\002 \003(\0132(.apollo." +
+      "open_consultation.MedicalHistory\0222\n\007insp" +
+      "ect\030\003 \003(\0132!.apollo.open_consultation.Ins" +
+      "pect\022?\n\016blood_pressure\030\004 \001(\0132\'.apollo.op" +
+      "en_consultation.BloodPressure\0227\n\nheart_r" +
+      "ate\030\005 \001(\0132#.apollo.open_consultation.Hea" +
+      "rtRate\"g\n\017BaseInformation\022\022\n\npatient_id\030" +
+      "\001 \001(\t\022\016\n\006height\030\002 \001(\001\022\016\n\006weight\030\003 \001(\001\022\020\n" +
+      "\010birthday\030\004 \001(\t\022\016\n\006gender\030\005 \001(\005\"\305\006\n\016Medi" +
+      "calHistory\022\031\n\021medical_record_id\030\001 \001(\003\022\025\n" +
+      "\routpatient_no\030\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003" +
+      "\0229\n\tmain_suit\030\004 \003(\0132&.apollo.open_consul" +
+      "tation.LabelContent\022G\n\027current_medical_h" +
+      "istory\030\005 \003(\0132&.apollo.open_consultation." +
+      "LabelContent\022<\n\014past_history\030\006 \003(\0132&.apo" +
+      "llo.open_consultation.LabelContent\022D\n\024ch" +
+      "inese_disease_name\030\007 \003(\0132&.apollo.open_c" +
+      "onsultation.LabelContent\022@\n\020chinese_synd" +
+      "rome\030\010 \003(\0132&.apollo.open_consultation.La" +
+      "belContent\022D\n\024western_disease_name\030\t \003(\013" +
+      "2&.apollo.open_consultation.LabelContent" +
+      "\022D\n\024physical_examination\030\n \003(\0132&.apollo." +
+      "open_consultation.LabelContent\022D\n\024auxili" +
+      "ary_inspection\030\013 \003(\0132&.apollo.open_consu" +
+      "ltation.LabelContent\022\027\n\017four_diagnostic\030" +
+      "\014 \001(\t\0229\n\ttreatment\030\r \003(\0132&.apollo.open_c" +
+      "onsultation.LabelContent\022<\n\014tongue_image" +
+      "\030\016 \003(\0132&.apollo.open_consultation.LabelC" +
+      "ontent\022?\n\017pulse_condition\030\017 \003(\0132&.apollo" +
+      ".open_consultation.LabelContent\"\247\001\n\007Insp" +
+      "ect\022\025\n\routpatient_no\030\001 \001(\t\022\020\n\010check_id\030\002" +
+      " \001(\t\022\022\n\ncheck_time\030\003 \001(\003\022\022\n\ncheck_type\030\004" +
+      " \001(\t\022\022\n\ncheck_sign\030\005 \001(\t\0227\n\013algo_result\030" +
+      "\010 \001(\0132\".apollo.open_consultation.AlgoDat" +
+      "a\"\032\n\010AlgoData\022\016\n\006result\030\001 \001(\t\"F\n\rBloodPr" +
+      "essure\022\031\n\021systolic_pressure\030\001 \001(\003\022\032\n\022dia" +
+      "stolic_pressure\030\002 \001(\003\"\037\n\tHeartRate\022\022\n\nhe" +
+      "art_rate\030\001 \001(\003\" \n\020ConversationMode\022\014\n\004ki" +
+      "nd\030\001 \001(\t\"\271\002\n\020OpenConsultation\022\n\n\002id\030\001 \001(" +
+      "\003\022\022\n\nmessage_id\030\002 \001(\t\022\031\n\021parent_message_" +
+      "id\030\003 \001(\t\022\027\n\017conversation_id\030\004 \001(\t\022\014\n\004rol" +
+      "e\030\005 \001(\t\022\026\n\016mechanism_code\030\006 \001(\t\022\026\n\016mecha" +
+      "nism_name\030\007 \001(\t\022\025\n\routpatient_no\030\010 \001(\t\022\017" +
+      "\n\007dept_id\030\t \001(\t\022\021\n\tdept_name\030\n \001(\t\022\017\n\007cr" +
+      "eator\030\013 \001(\t\022\023\n\013create_time\030\014 \001(\t\022\017\n\007upda" +
+      "ter\030\r \001(\t\022\023\n\013update_time\030\016 \001(\t\022\014\n\004part\030\017" +
+      " \001(\t2\250\001\n\027OpenConsultationService\022\214\001\n\020Con" +
+      "versationCall\022&.apollo.open_consultation" +
+      ".Conversation\032&.apollo.open_consultation" +
+      ".Conversation\"(\202\323\344\223\002\"\"\035/v1/open_consulta" +
+      "tion/process:\001*Br\n\030apollo.open_consultat" +
+      "ionB\032OpenConsultationOuterClassZ:gitlab." +
+      "yzygs.com/physician/idl/go/apollo/open_c" +
+      "onsultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -65436,7 +65550,7 @@ java.lang.String defaultValue) {
     internal_static_apollo_open_consultation_AiRecommend_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_AiRecommend_descriptor,
-        new java.lang.String[] { "Symptom", "ChineseDiseaseName", "WesternDiseaseName", "Treatment", "Provenance", "PrescriptionInfo", "DisplayPrescriptionInfo", "Coding", "PsychologicalAdvice", "ExerciseSuggestion", "RecommendedRecipe", "ChinesePatentMedicine", "Teabag", "PointMassage", "Diet", });
+        new java.lang.String[] { "Symptom", "ChineseDiseaseName", "WesternDiseaseName", "Treatment", "Provenance", "PrescriptionInfo", "DisplayPrescriptionInfo", "Coding", "PsychologicalAdvice", "ExerciseSuggestion", "RecommendedRecipe", "ChinesePatentMedicine", "Teabag", "Acupointmassag", "Diet", });
     internal_static_apollo_open_consultation_RecommendedRecipe_descriptor =
       getDescriptor().getMessageTypes().get(14);
     internal_static_apollo_open_consultation_RecommendedRecipe_fieldAccessorTable = new

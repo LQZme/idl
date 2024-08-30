@@ -2449,7 +2449,7 @@ func (m *AiRecommend) validate(all bool) error {
 
 	}
 
-	for idx, item := range m.GetPointMassage() {
+	for idx, item := range m.GetAcupointmassag() {
 		_, _ = idx, item
 
 		if all {
@@ -2457,7 +2457,7 @@ func (m *AiRecommend) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, AiRecommendValidationError{
-						field:  fmt.Sprintf("PointMassage[%v]", idx),
+						field:  fmt.Sprintf("Acupointmassag[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -2465,7 +2465,7 @@ func (m *AiRecommend) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, AiRecommendValidationError{
-						field:  fmt.Sprintf("PointMassage[%v]", idx),
+						field:  fmt.Sprintf("Acupointmassag[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -2474,7 +2474,7 @@ func (m *AiRecommend) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return AiRecommendValidationError{
-					field:  fmt.Sprintf("PointMassage[%v]", idx),
+					field:  fmt.Sprintf("Acupointmassag[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -3250,6 +3250,40 @@ func (m *TeachingMaterial) validate(all bool) error {
 			if err := v.Validate(); err != nil {
 				return TeachingMaterialValidationError{
 					field:  fmt.Sprintf("Symptom[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetWesternDiseaseName() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, TeachingMaterialValidationError{
+						field:  fmt.Sprintf("WesternDiseaseName[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, TeachingMaterialValidationError{
+						field:  fmt.Sprintf("WesternDiseaseName[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return TeachingMaterialValidationError{
+					field:  fmt.Sprintf("WesternDiseaseName[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
