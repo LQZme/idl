@@ -637,10 +637,10 @@ type SimilarMedicalRecommend struct {
 	DoctorAdvice              []string                   `protobuf:"bytes,8,rep,name=doctor_advice,json=doctorAdvice,proto3" json:"doctor_advice,omitempty"`                                             // 医嘱
 	PrescriptionInfo          []*PrescriptionInfo        `protobuf:"bytes,9,rep,name=prescription_info,json=prescriptionInfo,proto3" json:"prescription_info,omitempty"`                                 // 引用处方信息
 	DisplayPrescriptionInfo   []*DisplayPrescriptionInfo `protobuf:"bytes,10,rep,name=display_prescription_info,json=displayPrescriptionInfo,proto3" json:"display_prescription_info,omitempty"`         // 展示处方信息
-	Report                    []string                   `protobuf:"bytes,11,rep,name=report,proto3" json:"report,omitempty"`                                                                            // 报告
-	ChinesePatentMedicine     []string                   `protobuf:"bytes,12,rep,name=chinese_patent_medicine,json=chinesePatentMedicine,proto3" json:"chinese_patent_medicine,omitempty"`               // 中成药
-	ExternalTreatment         []string                   `protobuf:"bytes,13,rep,name=external_treatment,json=externalTreatment,proto3" json:"external_treatment,omitempty"`                             // 外治方案
-	DietTherapy               []string                   `protobuf:"bytes,14,rep,name=diet_therapy,json=dietTherapy,proto3" json:"diet_therapy,omitempty"`                                               // 食疗方案
+	Report                    []string                   `protobuf:"bytes,11,rep,name=report,proto3" json:"report,omitempty"`                                                                            // 报告                    *
+	ChinesePatentMedicine     []string                   `protobuf:"bytes,12,rep,name=chinese_patent_medicine,json=chinesePatentMedicine,proto3" json:"chinese_patent_medicine,omitempty"`               // 中成药  *
+	ExternalTreatment         []string                   `protobuf:"bytes,13,rep,name=external_treatment,json=externalTreatment,proto3" json:"external_treatment,omitempty"`                             // 外治方案      *
+	DietTherapy               []string                   `protobuf:"bytes,14,rep,name=diet_therapy,json=dietTherapy,proto3" json:"diet_therapy,omitempty"`                                               // 食疗方案            *
 	Score                     float64                    `protobuf:"fixed64,15,opt,name=score,proto3" json:"score,omitempty"`                                                                            // 分数
 	MainSuit                  []string                   `protobuf:"bytes,16,rep,name=main_suit,json=mainSuit,proto3" json:"main_suit,omitempty"`                                                        // 主诉
 	DiseaseSymptom            []string                   `protobuf:"bytes,17,rep,name=disease_symptom,json=diseaseSymptom,proto3" json:"disease_symptom,omitempty"`                                      // 症状
@@ -1382,7 +1382,7 @@ type RecommendedRecipe struct {
 	Name           string   `protobuf:"bytes,1,opt,name=name,proto3" json:"name,omitempty"`                                           // 食物名称
 	Ingredient     []string `protobuf:"bytes,2,rep,name=ingredient,proto3" json:"ingredient,omitempty"`                               // 组成成分
 	ImageId        string   `protobuf:"bytes,3,opt,name=image_id,json=imageId,proto3" json:"image_id,omitempty"`                      // 匹配图片地址
-	Efficacy       string   `protobuf:"bytes,4,opt,name=efficacy,proto3" json:"efficacy,omitempty"`                                   // 功效
+	Efficacy       []string `protobuf:"bytes,4,rep,name=efficacy,proto3" json:"efficacy,omitempty"`                                   // 功效
 	CreationMethod string   `protobuf:"bytes,5,opt,name=creation_method,json=creationMethod,proto3" json:"creation_method,omitempty"` // 制作方法
 }
 
@@ -1439,11 +1439,11 @@ func (x *RecommendedRecipe) GetImageId() string {
 	return ""
 }
 
-func (x *RecommendedRecipe) GetEfficacy() string {
+func (x *RecommendedRecipe) GetEfficacy() []string {
 	if x != nil {
 		return x.Efficacy
 	}
-	return ""
+	return nil
 }
 
 func (x *RecommendedRecipe) GetCreationMethod() string {
@@ -3196,7 +3196,7 @@ var file_apollo_open_consultation_open_consultation_proto_rawDesc = []byte{
 	0x67, 0x72, 0x65, 0x64, 0x69, 0x65, 0x6e, 0x74, 0x12, 0x19, 0x0a, 0x08, 0x69, 0x6d, 0x61, 0x67,
 	0x65, 0x5f, 0x69, 0x64, 0x18, 0x03, 0x20, 0x01, 0x28, 0x09, 0x52, 0x07, 0x69, 0x6d, 0x61, 0x67,
 	0x65, 0x49, 0x64, 0x12, 0x1a, 0x0a, 0x08, 0x65, 0x66, 0x66, 0x69, 0x63, 0x61, 0x63, 0x79, 0x18,
-	0x04, 0x20, 0x01, 0x28, 0x09, 0x52, 0x08, 0x65, 0x66, 0x66, 0x69, 0x63, 0x61, 0x63, 0x79, 0x12,
+	0x04, 0x20, 0x03, 0x28, 0x09, 0x52, 0x08, 0x65, 0x66, 0x66, 0x69, 0x63, 0x61, 0x63, 0x79, 0x12,
 	0x27, 0x0a, 0x0f, 0x63, 0x72, 0x65, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x5f, 0x6d, 0x65, 0x74, 0x68,
 	0x6f, 0x64, 0x18, 0x05, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0e, 0x63, 0x72, 0x65, 0x61, 0x74, 0x69,
 	0x6f, 0x6e, 0x4d, 0x65, 0x74, 0x68, 0x6f, 0x64, 0x22, 0x56, 0x0a, 0x15, 0x43, 0x68, 0x69, 0x6e,

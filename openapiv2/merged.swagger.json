@@ -50813,8 +50813,11 @@
 					"type": "string"
 				},
 				"efficacy": {
+					"items": {
+						"type": "string"
+					},
 					"title": "功效",
-					"type": "string"
+					"type": "array"
 				},
 				"image_id": {
 					"title": "匹配图片地址",
@@ -50848,7 +50851,7 @@
 					"items": {
 						"type": "string"
 					},
-					"title": "中成药",
+					"title": "中成药  *",
 					"type": "array"
 				},
 				"coated_tongue": {
@@ -50870,7 +50873,7 @@
 					"items": {
 						"type": "string"
 					},
-					"title": "食疗方案",
+					"title": "食疗方案            *",
 					"type": "array"
 				},
 				"disease_symptom": {
@@ -50899,7 +50902,7 @@
 					"items": {
 						"type": "string"
 					},
-					"title": "外治方案",
+					"title": "外治方案      *",
 					"type": "array"
 				},
 				"main_suit": {
@@ -50953,7 +50956,7 @@
 					"items": {
 						"type": "string"
 					},
-					"title": "报告",
+					"title": "报告                    *",
 					"type": "array"
 				},
 				"score": {
