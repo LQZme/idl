@@ -141,7 +141,8 @@ message Data {
   string id = 2;
   double value = 3;
   string units = 4;
-  string mark = 5; // 标记
+  int64 mark = 5; // 标记
+//  string mark = 5; // 标记
 }
 
 message DisplayPrescriptionInfo {
@@ -163,7 +164,7 @@ message AiRecommend {
   repeated RecommendedRecipe recommended_recipe = 11; // 推荐食谱
   repeated ChinesePatentMedicine chinese_patent_medicine = 12; // 中成药
   repeated Teabag teabag = 13; // 茶饮
-  repeated AcupointMassage point_massage = 14; // 穴位按摩
+  repeated AcupointMassage acupointmassag = 14; // 穴位按摩
   repeated Diet diet = 15; // 饮食
 }
 
