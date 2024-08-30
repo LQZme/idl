@@ -914,7 +914,10 @@
           "title": "匹配图片地址"
         },
         "efficacy": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "功效"
         },
         "creation_method": {
@@ -1004,28 +1007,28 @@
           "items": {
             "type": "string"
           },
-          "title": "报告"
+          "title": "报告                    *"
         },
         "chinese_patent_medicine": {
           "type": "array",
           "items": {
             "type": "string"
           },
-          "title": "中成药"
+          "title": "中成药  *"
         },
         "external_treatment": {
           "type": "array",
           "items": {
             "type": "string"
           },
-          "title": "外治方案"
+          "title": "外治方案      *"
         },
         "diet_therapy": {
           "type": "array",
           "items": {
             "type": "string"
           },
-          "title": "食疗方案"
+          "title": "食疗方案            *"
         },
         "score": {
           "type": "number",

@@ -14988,7 +14988,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 报告
+     * 报告                    *
      * </pre>
      *
      * <code>repeated string report = 11;</code>
@@ -14998,7 +14998,7 @@ java.lang.String defaultValue) {
         getReportList();
     /**
      * <pre>
-     * 报告
+     * 报告                    *
      * </pre>
      *
      * <code>repeated string report = 11;</code>
@@ -15007,7 +15007,7 @@ java.lang.String defaultValue) {
     int getReportCount();
     /**
      * <pre>
-     * 报告
+     * 报告                    *
      * </pre>
      *
      * <code>repeated string report = 11;</code>
@@ -15017,7 +15017,7 @@ java.lang.String defaultValue) {
     java.lang.String getReport(int index);
     /**
      * <pre>
-     * 报告
+     * 报告                    *
      * </pre>
      *
      * <code>repeated string report = 11;</code>
@@ -15029,7 +15029,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 中成药
+     * 中成药  *
      * </pre>
      *
      * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -15039,7 +15039,7 @@ java.lang.String defaultValue) {
         getChinesePatentMedicineList();
     /**
      * <pre>
-     * 中成药
+     * 中成药  *
      * </pre>
      *
      * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -15048,7 +15048,7 @@ java.lang.String defaultValue) {
     int getChinesePatentMedicineCount();
     /**
      * <pre>
-     * 中成药
+     * 中成药  *
      * </pre>
      *
      * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -15058,7 +15058,7 @@ java.lang.String defaultValue) {
     java.lang.String getChinesePatentMedicine(int index);
     /**
      * <pre>
-     * 中成药
+     * 中成药  *
      * </pre>
      *
      * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -15070,7 +15070,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 外治方案
+     * 外治方案      *
      * </pre>
      *
      * <code>repeated string external_treatment = 13;</code>
@@ -15080,7 +15080,7 @@ java.lang.String defaultValue) {
         getExternalTreatmentList();
     /**
      * <pre>
-     * 外治方案
+     * 外治方案      *
      * </pre>
      *
      * <code>repeated string external_treatment = 13;</code>
@@ -15089,7 +15089,7 @@ java.lang.String defaultValue) {
     int getExternalTreatmentCount();
     /**
      * <pre>
-     * 外治方案
+     * 外治方案      *
      * </pre>
      *
      * <code>repeated string external_treatment = 13;</code>
@@ -15099,7 +15099,7 @@ java.lang.String defaultValue) {
     java.lang.String getExternalTreatment(int index);
     /**
      * <pre>
-     * 外治方案
+     * 外治方案      *
      * </pre>
      *
      * <code>repeated string external_treatment = 13;</code>
@@ -15111,7 +15111,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 食疗方案
+     * 食疗方案            *
      * </pre>
      *
      * <code>repeated string diet_therapy = 14;</code>
@@ -15121,7 +15121,7 @@ java.lang.String defaultValue) {
         getDietTherapyList();
     /**
      * <pre>
-     * 食疗方案
+     * 食疗方案            *
      * </pre>
      *
      * <code>repeated string diet_therapy = 14;</code>
@@ -15130,7 +15130,7 @@ java.lang.String defaultValue) {
     int getDietTherapyCount();
     /**
      * <pre>
-     * 食疗方案
+     * 食疗方案            *
      * </pre>
      *
      * <code>repeated string diet_therapy = 14;</code>
@@ -15140,7 +15140,7 @@ java.lang.String defaultValue) {
     java.lang.String getDietTherapy(int index);
     /**
      * <pre>
-     * 食疗方案
+     * 食疗方案            *
      * </pre>
      *
      * <code>repeated string diet_therapy = 14;</code>
@@ -16075,7 +16075,7 @@ java.lang.String defaultValue) {
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
-     * 报告
+     * 报告                    *
      * </pre>
      *
      * <code>repeated string report = 11;</code>
@@ -16087,7 +16087,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 报告
+     * 报告                    *
      * </pre>
      *
      * <code>repeated string report = 11;</code>
@@ -16098,7 +16098,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 报告
+     * 报告                    *
      * </pre>
      *
      * <code>repeated string report = 11;</code>
@@ -16110,7 +16110,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 报告
+     * 报告                    *
      * </pre>
      *
      * <code>repeated string report = 11;</code>
@@ -16128,7 +16128,7 @@ java.lang.String defaultValue) {
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
-     * 中成药
+     * 中成药  *
      * </pre>
      *
      * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -16140,7 +16140,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 中成药
+     * 中成药  *
      * </pre>
      *
      * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -16151,7 +16151,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 中成药
+     * 中成药  *
      * </pre>
      *
      * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -16163,7 +16163,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 中成药
+     * 中成药  *
      * </pre>
      *
      * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -16181,7 +16181,7 @@ java.lang.String defaultValue) {
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
-     * 外治方案
+     * 外治方案      *
      * </pre>
      *
      * <code>repeated string external_treatment = 13;</code>
@@ -16193,7 +16193,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 外治方案
+     * 外治方案      *
      * </pre>
      *
      * <code>repeated string external_treatment = 13;</code>
@@ -16204,7 +16204,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 外治方案
+     * 外治方案      *
      * </pre>
      *
      * <code>repeated string external_treatment = 13;</code>
@@ -16216,7 +16216,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 外治方案
+     * 外治方案      *
      * </pre>
      *
      * <code>repeated string external_treatment = 13;</code>
@@ -16234,7 +16234,7 @@ java.lang.String defaultValue) {
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
-     * 食疗方案
+     * 食疗方案            *
      * </pre>
      *
      * <code>repeated string diet_therapy = 14;</code>
@@ -16246,7 +16246,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 食疗方案
+     * 食疗方案            *
      * </pre>
      *
      * <code>repeated string diet_therapy = 14;</code>
@@ -16257,7 +16257,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 食疗方案
+     * 食疗方案            *
      * </pre>
      *
      * <code>repeated string diet_therapy = 14;</code>
@@ -16269,7 +16269,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 食疗方案
+     * 食疗方案            *
      * </pre>
      *
      * <code>repeated string diet_therapy = 14;</code>
@@ -20180,7 +20180,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 报告
+       * 报告                    *
        * </pre>
        *
        * <code>repeated string report = 11;</code>
@@ -20193,7 +20193,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 报告
+       * 报告                    *
        * </pre>
        *
        * <code>repeated string report = 11;</code>
@@ -20204,7 +20204,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 报告
+       * 报告                    *
        * </pre>
        *
        * <code>repeated string report = 11;</code>
@@ -20216,7 +20216,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 报告
+       * 报告                    *
        * </pre>
        *
        * <code>repeated string report = 11;</code>
@@ -20229,7 +20229,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 报告
+       * 报告                    *
        * </pre>
        *
        * <code>repeated string report = 11;</code>
@@ -20248,7 +20248,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 报告
+       * 报告                    *
        * </pre>
        *
        * <code>repeated string report = 11;</code>
@@ -20266,7 +20266,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 报告
+       * 报告                    *
        * </pre>
        *
        * <code>repeated string report = 11;</code>
@@ -20284,7 +20284,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 报告
+       * 报告                    *
        * </pre>
        *
        * <code>repeated string report = 11;</code>
@@ -20299,7 +20299,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 报告
+       * 报告                    *
        * </pre>
        *
        * <code>repeated string report = 11;</code>
@@ -20327,7 +20327,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 中成药
+       * 中成药  *
        * </pre>
        *
        * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -20340,7 +20340,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 中成药
+       * 中成药  *
        * </pre>
        *
        * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -20351,7 +20351,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 中成药
+       * 中成药  *
        * </pre>
        *
        * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -20363,7 +20363,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 中成药
+       * 中成药  *
        * </pre>
        *
        * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -20376,7 +20376,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 中成药
+       * 中成药  *
        * </pre>
        *
        * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -20395,7 +20395,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 中成药
+       * 中成药  *
        * </pre>
        *
        * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -20413,7 +20413,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 中成药
+       * 中成药  *
        * </pre>
        *
        * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -20431,7 +20431,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 中成药
+       * 中成药  *
        * </pre>
        *
        * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -20446,7 +20446,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 中成药
+       * 中成药  *
        * </pre>
        *
        * <code>repeated string chinese_patent_medicine = 12;</code>
@@ -20474,7 +20474,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 外治方案
+       * 外治方案      *
        * </pre>
        *
        * <code>repeated string external_treatment = 13;</code>
@@ -20487,7 +20487,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 外治方案
+       * 外治方案      *
        * </pre>
        *
        * <code>repeated string external_treatment = 13;</code>
@@ -20498,7 +20498,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 外治方案
+       * 外治方案      *
        * </pre>
        *
        * <code>repeated string external_treatment = 13;</code>
@@ -20510,7 +20510,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 外治方案
+       * 外治方案      *
        * </pre>
        *
        * <code>repeated string external_treatment = 13;</code>
@@ -20523,7 +20523,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 外治方案
+       * 外治方案      *
        * </pre>
        *
        * <code>repeated string external_treatment = 13;</code>
@@ -20542,7 +20542,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 外治方案
+       * 外治方案      *
        * </pre>
        *
        * <code>repeated string external_treatment = 13;</code>
@@ -20560,7 +20560,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 外治方案
+       * 外治方案      *
        * </pre>
        *
        * <code>repeated string external_treatment = 13;</code>
@@ -20578,7 +20578,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 外治方案
+       * 外治方案      *
        * </pre>
        *
        * <code>repeated string external_treatment = 13;</code>
@@ -20593,7 +20593,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 外治方案
+       * 外治方案      *
        * </pre>
        *
        * <code>repeated string external_treatment = 13;</code>
@@ -20621,7 +20621,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 食疗方案
+       * 食疗方案            *
        * </pre>
        *
        * <code>repeated string diet_therapy = 14;</code>
@@ -20634,7 +20634,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 食疗方案
+       * 食疗方案            *
        * </pre>
        *
        * <code>repeated string diet_therapy = 14;</code>
@@ -20645,7 +20645,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 食疗方案
+       * 食疗方案            *
        * </pre>
        *
        * <code>repeated string diet_therapy = 14;</code>
@@ -20657,7 +20657,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 食疗方案
+       * 食疗方案            *
        * </pre>
        *
        * <code>repeated string diet_therapy = 14;</code>
@@ -20670,7 +20670,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 食疗方案
+       * 食疗方案            *
        * </pre>
        *
        * <code>repeated string diet_therapy = 14;</code>
@@ -20689,7 +20689,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 食疗方案
+       * 食疗方案            *
        * </pre>
        *
        * <code>repeated string diet_therapy = 14;</code>
@@ -20707,7 +20707,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 食疗方案
+       * 食疗方案            *
        * </pre>
        *
        * <code>repeated string diet_therapy = 14;</code>
@@ -20725,7 +20725,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 食疗方案
+       * 食疗方案            *
        * </pre>
        *
        * <code>repeated string diet_therapy = 14;</code>
@@ -20740,7 +20740,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 食疗方案
+       * 食疗方案            *
        * </pre>
        *
        * <code>repeated string diet_therapy = 14;</code>
@@ -34058,20 +34058,41 @@ java.lang.String defaultValue) {
      * 功效
      * </pre>
      *
-     * <code>string efficacy = 4;</code>
-     * @return The efficacy.
+     * <code>repeated string efficacy = 4;</code>
+     * @return A list containing the efficacy.
      */
-    java.lang.String getEfficacy();
+    java.util.List<java.lang.String>
+        getEfficacyList();
     /**
      * <pre>
      * 功效
      * </pre>
      *
-     * <code>string efficacy = 4;</code>
-     * @return The bytes for efficacy.
+     * <code>repeated string efficacy = 4;</code>
+     * @return The count of efficacy.
+     */
+    int getEfficacyCount();
+    /**
+     * <pre>
+     * 功效
+     * </pre>
+     *
+     * <code>repeated string efficacy = 4;</code>
+     * @param index The index of the element to return.
+     * @return The efficacy at the given index.
+     */
+    java.lang.String getEfficacy(int index);
+    /**
+     * <pre>
+     * 功效
+     * </pre>
+     *
+     * <code>repeated string efficacy = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the efficacy at the given index.
      */
     com.google.protobuf.ByteString
-        getEfficacyBytes();
+        getEfficacyBytes(int index);
 
     /**
      * <pre>
@@ -34110,7 +34131,8 @@ java.lang.String defaultValue) {
       ingredient_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       imageId_ = "";
-      efficacy_ = "";
+      efficacy_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       creationMethod_ = "";
     }
 
@@ -34283,49 +34305,55 @@ java.lang.String defaultValue) {
 
     public static final int EFFICACY_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object efficacy_ = "";
+    private com.google.protobuf.LazyStringArrayList efficacy_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 功效
      * </pre>
      *
-     * <code>string efficacy = 4;</code>
-     * @return The efficacy.
+     * <code>repeated string efficacy = 4;</code>
+     * @return A list containing the efficacy.
      */
-    @java.lang.Override
-    public java.lang.String getEfficacy() {
-      java.lang.Object ref = efficacy_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        efficacy_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getEfficacyList() {
+      return efficacy_;
     }
     /**
      * <pre>
      * 功效
      * </pre>
      *
-     * <code>string efficacy = 4;</code>
-     * @return The bytes for efficacy.
+     * <code>repeated string efficacy = 4;</code>
+     * @return The count of efficacy.
      */
-    @java.lang.Override
+    public int getEfficacyCount() {
+      return efficacy_.size();
+    }
+    /**
+     * <pre>
+     * 功效
+     * </pre>
+     *
+     * <code>repeated string efficacy = 4;</code>
+     * @param index The index of the element to return.
+     * @return The efficacy at the given index.
+     */
+    public java.lang.String getEfficacy(int index) {
+      return efficacy_.get(index);
+    }
+    /**
+     * <pre>
+     * 功效
+     * </pre>
+     *
+     * <code>repeated string efficacy = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the efficacy at the given index.
+     */
     public com.google.protobuf.ByteString
-        getEfficacyBytes() {
-      java.lang.Object ref = efficacy_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        efficacy_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getEfficacyBytes(int index) {
+      return efficacy_.getByteString(index);
     }
 
     public static final int CREATION_METHOD_FIELD_NUMBER = 5;
@@ -34398,8 +34426,8 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imageId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, imageId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(efficacy_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, efficacy_);
+      for (int i = 0; i < efficacy_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, efficacy_.getRaw(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creationMethod_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, creationMethod_);
@@ -34427,8 +34455,13 @@ java.lang.String defaultValue) {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imageId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, imageId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(efficacy_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, efficacy_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < efficacy_.size(); i++) {
+          dataSize += computeStringSizeNoTag(efficacy_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getEfficacyList().size();
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creationMethod_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, creationMethod_);
@@ -34454,8 +34487,8 @@ java.lang.String defaultValue) {
           .equals(other.getIngredientList())) return false;
       if (!getImageId()
           .equals(other.getImageId())) return false;
-      if (!getEfficacy()
-          .equals(other.getEfficacy())) return false;
+      if (!getEfficacyList()
+          .equals(other.getEfficacyList())) return false;
       if (!getCreationMethod()
           .equals(other.getCreationMethod())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -34477,8 +34510,10 @@ java.lang.String defaultValue) {
       }
       hash = (37 * hash) + IMAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getImageId().hashCode();
-      hash = (37 * hash) + EFFICACY_FIELD_NUMBER;
-      hash = (53 * hash) + getEfficacy().hashCode();
+      if (getEfficacyCount() > 0) {
+        hash = (37 * hash) + EFFICACY_FIELD_NUMBER;
+        hash = (53 * hash) + getEfficacyList().hashCode();
+      }
       hash = (37 * hash) + CREATION_METHOD_FIELD_NUMBER;
       hash = (53 * hash) + getCreationMethod().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -34616,7 +34651,8 @@ java.lang.String defaultValue) {
         ingredient_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
         imageId_ = "";
-        efficacy_ = "";
+        efficacy_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         creationMethod_ = "";
         return this;
       }
@@ -34662,6 +34698,7 @@ java.lang.String defaultValue) {
           result.imageId_ = imageId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
+          efficacy_.makeImmutable();
           result.efficacy_ = efficacy_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -34733,9 +34770,14 @@ java.lang.String defaultValue) {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (!other.getEfficacy().isEmpty()) {
-          efficacy_ = other.efficacy_;
-          bitField0_ |= 0x00000008;
+        if (!other.efficacy_.isEmpty()) {
+          if (efficacy_.isEmpty()) {
+            efficacy_ = other.efficacy_;
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureEfficacyIsMutable();
+            efficacy_.addAll(other.efficacy_);
+          }
           onChanged();
         }
         if (!other.getCreationMethod().isEmpty()) {
@@ -34786,8 +34828,9 @@ java.lang.String defaultValue) {
                 break;
               } // case 26
               case 34: {
-                efficacy_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureEfficacyIsMutable();
+                efficacy_.add(s);
                 break;
               } // case 34
               case 42: {
@@ -35143,61 +35186,78 @@ java.lang.String defaultValue) {
         return this;
       }
 
-      private java.lang.Object efficacy_ = "";
-      /**
-       * <pre>
-       * 功效
-       * </pre>
-       *
-       * <code>string efficacy = 4;</code>
-       * @return The efficacy.
-       */
-      public java.lang.String getEfficacy() {
-        java.lang.Object ref = efficacy_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          efficacy_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList efficacy_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureEfficacyIsMutable() {
+        if (!efficacy_.isModifiable()) {
+          efficacy_ = new com.google.protobuf.LazyStringArrayList(efficacy_);
         }
+        bitField0_ |= 0x00000008;
       }
       /**
        * <pre>
        * 功效
        * </pre>
        *
-       * <code>string efficacy = 4;</code>
-       * @return The bytes for efficacy.
+       * <code>repeated string efficacy = 4;</code>
+       * @return A list containing the efficacy.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getEfficacyList() {
+        efficacy_.makeImmutable();
+        return efficacy_;
+      }
+      /**
+       * <pre>
+       * 功效
+       * </pre>
+       *
+       * <code>repeated string efficacy = 4;</code>
+       * @return The count of efficacy.
+       */
+      public int getEfficacyCount() {
+        return efficacy_.size();
+      }
+      /**
+       * <pre>
+       * 功效
+       * </pre>
+       *
+       * <code>repeated string efficacy = 4;</code>
+       * @param index The index of the element to return.
+       * @return The efficacy at the given index.
+       */
+      public java.lang.String getEfficacy(int index) {
+        return efficacy_.get(index);
+      }
+      /**
+       * <pre>
+       * 功效
+       * </pre>
+       *
+       * <code>repeated string efficacy = 4;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the efficacy at the given index.
        */
       public com.google.protobuf.ByteString
-          getEfficacyBytes() {
-        java.lang.Object ref = efficacy_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          efficacy_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getEfficacyBytes(int index) {
+        return efficacy_.getByteString(index);
       }
       /**
        * <pre>
        * 功效
        * </pre>
        *
-       * <code>string efficacy = 4;</code>
+       * <code>repeated string efficacy = 4;</code>
+       * @param index The index to set the value at.
        * @param value The efficacy to set.
        * @return This builder for chaining.
        */
       public Builder setEfficacy(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        efficacy_ = value;
+        ensureEfficacyIsMutable();
+        efficacy_.set(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -35207,12 +35267,16 @@ java.lang.String defaultValue) {
        * 功效
        * </pre>
        *
-       * <code>string efficacy = 4;</code>
+       * <code>repeated string efficacy = 4;</code>
+       * @param value The efficacy to add.
        * @return This builder for chaining.
        */
-      public Builder clearEfficacy() {
-        efficacy_ = getDefaultInstance().getEfficacy();
-        bitField0_ = (bitField0_ & ~0x00000008);
+      public Builder addEfficacy(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureEfficacyIsMutable();
+        efficacy_.add(value);
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -35221,15 +35285,49 @@ java.lang.String defaultValue) {
        * 功效
        * </pre>
        *
-       * <code>string efficacy = 4;</code>
-       * @param value The bytes for efficacy to set.
+       * <code>repeated string efficacy = 4;</code>
+       * @param values The efficacy to add.
        * @return This builder for chaining.
        */
-      public Builder setEfficacyBytes(
+      public Builder addAllEfficacy(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureEfficacyIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, efficacy_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 功效
+       * </pre>
+       *
+       * <code>repeated string efficacy = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEfficacy() {
+        efficacy_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000008);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 功效
+       * </pre>
+       *
+       * <code>repeated string efficacy = 4;</code>
+       * @param value The bytes of the efficacy to add.
+       * @return This builder for chaining.
+       */
+      public Builder addEfficacyBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        efficacy_ = value;
+        ensureEfficacyIsMutable();
+        efficacy_.add(value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -65155,7 +65253,7 @@ java.lang.String defaultValue) {
       "sage\022,\n\004diet\030\017 \003(\0132\036.apollo.open_consult" +
       "ation.Diet\"r\n\021RecommendedRecipe\022\014\n\004name\030" +
       "\001 \001(\t\022\022\n\ningredient\030\002 \003(\t\022\020\n\010image_id\030\003 " +
-      "\001(\t\022\020\n\010efficacy\030\004 \001(\t\022\027\n\017creation_method" +
+      "\001(\t\022\020\n\010efficacy\030\004 \003(\t\022\027\n\017creation_method" +
       "\030\005 \001(\t\"C\n\025ChinesePatentMedicine\022\014\n\004name\030" +
       "\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\020\n\010image_id\030\003 \001(\t\"p\n\006T" +
       "eabag\022\014\n\004name\030\001 \001(\t\022\033\n\023applicable_sympto" +

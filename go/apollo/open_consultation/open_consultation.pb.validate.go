@@ -2620,8 +2620,6 @@ func (m *RecommendedRecipe) validate(all bool) error {
 
 	// no validation rules for ImageId
 
-	// no validation rules for Efficacy
-
 	// no validation rules for CreationMethod
 
 	if len(errors) > 0 {
