@@ -448,6 +448,15 @@ service Openapi{
     };
   }
 
+
+  // 获取素问报告及his报告
+  rpc GetSuWenAndHisReport(GetSuWenAndHisReportRequest) returns (GetSuWenAndHisReportResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/report/summary_list"
+      body: "*"
+    };
+  };
+
 }
 
 
@@ -569,4 +578,15 @@ message ExternalTreatmentChargeList {
   string cashierCode = 13;//收费者 code
   string cashierName = 14;//收费者 name
   int32 paymentSource = 15;//支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+}
+
+
+message GetSuWenAndHisReportRequest{
+  string uuid = 1; //素问患者id
+  string phone = 2; //his 患者手机号
+}
+
+
+message GetSuWenAndHisReportResponse{
+  repeated  data.medical.InfraredMedicalReport reports = 1;//报告主体
 }
