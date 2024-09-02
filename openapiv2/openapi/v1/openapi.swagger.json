@@ -2720,6 +2720,39 @@
         ]
       }
     },
+    "/openapi/v1/report/summary_list": {
+      "post": {
+        "summary": "获取素问报告及his报告",
+        "operationId": "Openapi_GetSuWenAndHisReport",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/v1GetSuWenAndHisReportResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/v1GetSuWenAndHisReportRequest"
+            }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/report/{report_id}": {
       "get": {
         "summary": "根据报告id获取报告结构化数据",
@@ -8660,6 +8693,32 @@
         },
         "redirect_uri": {
           "type": "string"
+        }
+      }
+    },
+    "v1GetSuWenAndHisReportRequest": {
+      "type": "object",
+      "properties": {
+        "uuid": {
+          "type": "string",
+          "title": "素问患者id"
+        },
+        "phone": {
+          "type": "string",
+          "title": "his 患者手机号"
+        }
+      }
+    },
+    "v1GetSuWenAndHisReportResponse": {
+      "type": "object",
+      "properties": {
+        "reports": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalInfraredMedicalReport"
+          },
+          "title": "报告主体"
         }
       }
     },
