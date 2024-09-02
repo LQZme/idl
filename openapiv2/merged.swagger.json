@@ -58338,7 +58338,11 @@
 					"type": "string"
 				},
 				"id_card": {
-					"title": "身份证号",
+					"title": "证件号",
+					"type": "string"
+				},
+				"id_card_type": {
+					"title": "证件号类型",
 					"type": "string"
 				},
 				"name": {

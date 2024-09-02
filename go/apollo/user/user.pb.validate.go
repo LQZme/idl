@@ -66,6 +66,8 @@ func (m *User) validate(all bool) error {
 
 	// no validation rules for IdCard
 
+	// no validation rules for IdCardType
+
 	// no validation rules for Birthday
 
 	// no validation rules for Phone
