@@ -132,6 +132,8 @@ message PrescriptionInfo {
   string name = 1; // 草药名称
   string id = 2; // 草药id
   string provenance = 5; // 处方出处
+  string efficacy = 6; // 功效
+  string functions = 7; // 主治
   repeated Data data = 3; // 草药数量
   repeated string usage = 4; // 草药单位
 }
@@ -142,7 +144,6 @@ message Data {
   double value = 3;
   string units = 4;
   int64 mark = 5; // 标记
-//  string mark = 5; // 标记
 }
 
 message DisplayPrescriptionInfo {
