@@ -2982,6 +2982,14 @@
           "type": "string",
           "title": "处方出处"
         },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "functions": {
+          "type": "string",
+          "title": "主治"
+        },
         "data": {
           "type": "array",
           "items": {

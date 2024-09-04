@@ -1825,6 +1825,10 @@ func (m *PrescriptionInfo) validate(all bool) error {
 
 	// no validation rules for Provenance
 
+	// no validation rules for Efficacy
+
+	// no validation rules for Functions
+
 	for idx, item := range m.GetData() {
 		_, _ = idx, item
 

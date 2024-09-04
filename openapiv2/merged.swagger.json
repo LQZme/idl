@@ -26196,6 +26196,14 @@
 					"title": "草药数量",
 					"type": "array"
 				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"functions": {
+					"title": "主治",
+					"type": "string"
+				},
 				"id": {
 					"title": "草药id",
 					"type": "string"
@@ -50799,6 +50807,14 @@
 					},
 					"title": "草药数量",
 					"type": "array"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"functions": {
+					"title": "主治",
+					"type": "string"
 				},
 				"id": {
 					"title": "草药id",
