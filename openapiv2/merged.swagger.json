@@ -50135,6 +50135,14 @@
 					"title": "心理建议",
 					"type": "string"
 				},
+				"recommend_exercise": {
+					"items": {
+						"$ref": "#/definitions/open_consultationRecommendExercise",
+						"type": "object"
+					},
+					"title": "推荐运动",
+					"type": "array"
+				},
 				"recommended_recipe": {
 					"items": {
 						"$ref": "#/definitions/open_consultationRecommendedRecipe",
@@ -50325,11 +50333,11 @@
 				},
 				"blood_pressure": {
 					"$ref": "#/definitions/open_consultationBloodPressure",
-					"title": "血压（前端传）"
+					"title": "血压"
 				},
 				"heart_rate": {
 					"$ref": "#/definitions/open_consultationHeartRate",
-					"title": "心率（前端传）"
+					"title": "心率"
 				},
 				"inspect": {
 					"items": {
@@ -50445,6 +50453,27 @@
 				"value": {
 					"format": "double",
 					"type": "number"
+				}
+			},
+			"type": "object"
+		},
+		"open_consultationDetail": {
+			"properties": {
+				"duration": {
+					"title": "持续时间",
+					"type": "string"
+				},
+				"frequency": {
+					"title": "频率",
+					"type": "string"
+				},
+				"id": {
+					"title": "编码",
+					"type": "string"
+				},
+				"subject": {
+					"title": "科目",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -50803,6 +50832,23 @@
 						"$ref": "#/definitions/open_consultationFood",
 						"type": "object"
 					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"open_consultationRecommendExercise": {
+			"properties": {
+				"category": {
+					"title": "类别",
+					"type": "string"
+				},
+				"detail": {
+					"items": {
+						"$ref": "#/definitions/open_consultationDetail",
+						"type": "object"
+					},
+					"title": "细节",
 					"type": "array"
 				}
 			},

@@ -7555,6 +7555,14 @@
             "$ref": "#/definitions/open_consultationDiet"
           },
           "title": "饮食"
+        },
+        "recommend_exercise": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationRecommendExercise"
+          },
+          "title": "推荐运动"
         }
       }
     },
@@ -7723,11 +7731,11 @@
         },
         "blood_pressure": {
           "$ref": "#/definitions/open_consultationBloodPressure",
-          "title": "血压（前端传）"
+          "title": "血压"
         },
         "heart_rate": {
           "$ref": "#/definitions/open_consultationHeartRate",
-          "title": "心率（前端传）"
+          "title": "心率"
         }
       },
       "title": "上下文"
@@ -7806,6 +7814,27 @@
         }
       },
       "title": "问答模式信息"
+    },
+    "open_consultationDetail": {
+      "type": "object",
+      "properties": {
+        "subject": {
+          "type": "string",
+          "title": "科目"
+        },
+        "duration": {
+          "type": "string",
+          "title": "持续时间"
+        },
+        "frequency": {
+          "type": "string",
+          "title": "频率"
+        },
+        "id": {
+          "type": "string",
+          "title": "编码"
+        }
+      }
     },
     "open_consultationDiagnosisResult": {
       "type": "object",
@@ -8131,6 +8160,23 @@
             "type": "object",
             "$ref": "#/definitions/open_consultationFood"
           }
+        }
+      }
+    },
+    "open_consultationRecommendExercise": {
+      "type": "object",
+      "properties": {
+        "category": {
+          "type": "string",
+          "title": "类别"
+        },
+        "detail": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/open_consultationDetail"
+          },
+          "title": "细节"
         }
       }
     },
