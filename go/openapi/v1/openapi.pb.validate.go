@@ -2306,3 +2306,120 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = GetSuWenAndHisReportResponseValidationError{}
+
+// Validate checks the field values on ReportInfo with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *ReportInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ReportInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in ReportInfoMultiError, or
+// nil if none found.
+func (m *ReportInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ReportInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ReportId
+
+	// no validation rules for CheckId
+
+	// no validation rules for PatientId
+
+	// no validation rules for PdfUrl
+
+	// no validation rules for Status
+
+	// no validation rules for CheckType
+
+	// no validation rules for ReportTime
+
+	// no validation rules for ReportVersion
+
+	// no validation rules for ReportName
+
+	if len(errors) > 0 {
+		return ReportInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// ReportInfoMultiError is an error wrapping multiple validation errors
+// returned by ReportInfo.ValidateAll() if the designated constraints aren't met.
+type ReportInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ReportInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ReportInfoMultiError) AllErrors() []error { return m }
+
+// ReportInfoValidationError is the validation error returned by
+// ReportInfo.Validate if the designated constraints aren't met.
+type ReportInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ReportInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ReportInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ReportInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ReportInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ReportInfoValidationError) ErrorName() string { return "ReportInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e ReportInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sReportInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ReportInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ReportInfoValidationError{}

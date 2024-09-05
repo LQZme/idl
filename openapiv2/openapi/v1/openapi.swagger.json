@@ -8716,7 +8716,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/medicalInfraredMedicalReport"
+            "$ref": "#/definitions/v1ReportInfo"
           },
           "title": "报告主体"
         }
@@ -8780,6 +8780,48 @@
         "report_detail_data": {
           "type": "string",
           "title": "报告数据"
+        }
+      }
+    },
+    "v1ReportInfo": {
+      "type": "object",
+      "properties": {
+        "report_id": {
+          "type": "string",
+          "title": "报告id"
+        },
+        "check_id": {
+          "type": "string",
+          "title": "检查id（包含his、素问）"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id（包含his、素问）"
+        },
+        "pdf_url": {
+          "type": "string",
+          "title": "报告url"
+        },
+        "status": {
+          "type": "string",
+          "title": "发布状态"
+        },
+        "check_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查类型"
+        },
+        "report_time": {
+          "type": "string",
+          "title": "报告发布时间"
+        },
+        "report_version": {
+          "type": "string",
+          "title": "报告版本"
+        },
+        "report_name": {
+          "type": "string",
+          "title": "报告名称、his无"
         }
       }
     },
