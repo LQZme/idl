@@ -588,5 +588,17 @@ message GetSuWenAndHisReportRequest{
 
 
 message GetSuWenAndHisReportResponse{
-  repeated  data.medical.InfraredMedicalReport reports = 1;//报告主体
+  repeated  ReportInfo reports = 1;//报告主体
+}
+
+message ReportInfo {
+  string report_id = 1;//报告id
+  string check_id = 2;//检查id（包含his、素问）
+  string patient_id = 12;//患者id（包含his、素问）
+  string pdf_url = 3;//报告url
+  string status = 4;//发布状态
+  int64 check_type = 5; //检查类型
+  string report_time = 7;//报告发布时间
+  string report_version = 10;//报告版本
+  string report_name = 11;//报告名称、his无
 }
