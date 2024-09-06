@@ -590,6 +590,7 @@ message GetSuWenAndHisReportRequest{
 
 
 message GetSuWenAndHisReportResponse{
+  int64 total = 1; // 总数
   repeated  ReportInfo reports = 1;//报告主体
 }
 
