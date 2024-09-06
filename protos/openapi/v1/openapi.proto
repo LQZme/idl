@@ -584,6 +584,8 @@ message ExternalTreatmentChargeList {
 message GetSuWenAndHisReportRequest{
   string uuid = 1; //素问患者id
   string phone = 2; //his 患者手机号
+  int64 page = 3;//页码
+  int64 page_size = 4;//页大小
 }
 
 
