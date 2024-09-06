@@ -56806,7 +56806,7 @@
 				},
 				"check_type": {
 					"format": "int64",
-					"title": "检查类型",
+					"title": "检查类型 3:头面 5：全身 10舌面 11脉诊 12经络 13脑卒中 14乳腺",
 					"type": "string"
 				},
 				"patient_id": {
@@ -56834,6 +56834,7 @@
 					"type": "string"
 				},
 				"status": {
+					"format": "int64",
 					"title": "发布状态",
 					"type": "string"
 				}

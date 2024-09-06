@@ -1339,8 +1339,8 @@ type ReportInfo struct {
 	CheckId       string `protobuf:"bytes,2,opt,name=check_id,json=checkId,proto3" json:"check_id,omitempty"`                    //检查id（包含his、素问）
 	PatientId     string `protobuf:"bytes,12,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`             //患者id（包含his、素问）
 	PdfUrl        string `protobuf:"bytes,3,opt,name=pdf_url,json=pdfUrl,proto3" json:"pdf_url,omitempty"`                       //报告url
-	Status        string `protobuf:"bytes,4,opt,name=status,proto3" json:"status,omitempty"`                                     //发布状态
-	CheckType     int64  `protobuf:"varint,5,opt,name=check_type,json=checkType,proto3" json:"check_type,omitempty"`             //检查类型
+	Status        int64  `protobuf:"varint,4,opt,name=status,proto3" json:"status,omitempty"`                                    //发布状态
+	CheckType     int64  `protobuf:"varint,5,opt,name=check_type,json=checkType,proto3" json:"check_type,omitempty"`             //检查类型 3:头面 5：全身 10舌面 11脉诊 12经络 13脑卒中 14乳腺
 	ReportTime    string `protobuf:"bytes,7,opt,name=report_time,json=reportTime,proto3" json:"report_time,omitempty"`           //报告发布时间
 	ReportVersion string `protobuf:"bytes,10,opt,name=report_version,json=reportVersion,proto3" json:"report_version,omitempty"` //报告版本
 	ReportName    string `protobuf:"bytes,11,opt,name=report_name,json=reportName,proto3" json:"report_name,omitempty"`          //报告名称、his无
@@ -1406,11 +1406,11 @@ func (x *ReportInfo) GetPdfUrl() string {
 	return ""
 }
 
-func (x *ReportInfo) GetStatus() string {
+func (x *ReportInfo) GetStatus() int64 {
 	if x != nil {
 		return x.Status
 	}
-	return ""
+	return 0
 }
 
 func (x *ReportInfo) GetCheckType() int64 {
@@ -1726,7 +1726,7 @@ var file_openapi_v1_openapi_proto_rawDesc = []byte{
 	0x0c, 0x20, 0x01, 0x28, 0x09, 0x52, 0x09, 0x70, 0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x49, 0x64,
 	0x12, 0x17, 0x0a, 0x07, 0x70, 0x64, 0x66, 0x5f, 0x75, 0x72, 0x6c, 0x18, 0x03, 0x20, 0x01, 0x28,
 	0x09, 0x52, 0x06, 0x70, 0x64, 0x66, 0x55, 0x72, 0x6c, 0x12, 0x16, 0x0a, 0x06, 0x73, 0x74, 0x61,
-	0x74, 0x75, 0x73, 0x18, 0x04, 0x20, 0x01, 0x28, 0x09, 0x52, 0x06, 0x73, 0x74, 0x61, 0x74, 0x75,
+	0x74, 0x75, 0x73, 0x18, 0x04, 0x20, 0x01, 0x28, 0x03, 0x52, 0x06, 0x73, 0x74, 0x61, 0x74, 0x75,
 	0x73, 0x12, 0x1d, 0x0a, 0x0a, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x74, 0x79, 0x70, 0x65, 0x18,
 	0x05, 0x20, 0x01, 0x28, 0x03, 0x52, 0x09, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x54, 0x79, 0x70, 0x65,
 	0x12, 0x1f, 0x0a, 0x0b, 0x72, 0x65, 0x70, 0x6f, 0x72, 0x74, 0x5f, 0x74, 0x69, 0x6d, 0x65, 0x18,

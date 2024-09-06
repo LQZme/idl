@@ -20717,24 +20717,14 @@ public final class OpenapiV1Class {
      *发布状态
      * </pre>
      *
-     * <code>string status = 4;</code>
+     * <code>int64 status = 4;</code>
      * @return The status.
      */
-    java.lang.String getStatus();
-    /**
-     * <pre>
-     *发布状态
-     * </pre>
-     *
-     * <code>string status = 4;</code>
-     * @return The bytes for status.
-     */
-    com.google.protobuf.ByteString
-        getStatusBytes();
+    long getStatus();
 
     /**
      * <pre>
-     *检查类型
+     *检查类型 3:头面 5：全身 10舌面 11脉诊 12经络 13脑卒中 14乳腺
      * </pre>
      *
      * <code>int64 check_type = 5;</code>
@@ -20819,7 +20809,6 @@ public final class OpenapiV1Class {
       checkId_ = "";
       patientId_ = "";
       pdfUrl_ = "";
-      status_ = "";
       reportTime_ = "";
       reportVersion_ = "";
       reportName_ = "";
@@ -21034,57 +21023,25 @@ public final class OpenapiV1Class {
     }
 
     public static final int STATUS_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object status_ = "";
+    private long status_ = 0L;
     /**
      * <pre>
      *发布状态
      * </pre>
      *
-     * <code>string status = 4;</code>
+     * <code>int64 status = 4;</code>
      * @return The status.
      */
     @java.lang.Override
-    public java.lang.String getStatus() {
-      java.lang.Object ref = status_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        status_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *发布状态
-     * </pre>
-     *
-     * <code>string status = 4;</code>
-     * @return The bytes for status.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getStatusBytes() {
-      java.lang.Object ref = status_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        status_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getStatus() {
+      return status_;
     }
 
     public static final int CHECK_TYPE_FIELD_NUMBER = 5;
     private long checkType_ = 0L;
     /**
      * <pre>
-     *检查类型
+     *检查类型 3:头面 5：全身 10舌面 11脉诊 12经络 13脑卒中 14乳腺
      * </pre>
      *
      * <code>int64 check_type = 5;</code>
@@ -21259,8 +21216,8 @@ public final class OpenapiV1Class {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pdfUrl_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, pdfUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(status_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, status_);
+      if (status_ != 0L) {
+        output.writeInt64(4, status_);
       }
       if (checkType_ != 0L) {
         output.writeInt64(5, checkType_);
@@ -21295,8 +21252,9 @@ public final class OpenapiV1Class {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pdfUrl_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, pdfUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(status_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, status_);
+      if (status_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, status_);
       }
       if (checkType_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -21337,8 +21295,8 @@ public final class OpenapiV1Class {
           .equals(other.getPatientId())) return false;
       if (!getPdfUrl()
           .equals(other.getPdfUrl())) return false;
-      if (!getStatus()
-          .equals(other.getStatus())) return false;
+      if (getStatus()
+          != other.getStatus()) return false;
       if (getCheckType()
           != other.getCheckType()) return false;
       if (!getReportTime()
@@ -21367,7 +21325,8 @@ public final class OpenapiV1Class {
       hash = (37 * hash) + PDF_URL_FIELD_NUMBER;
       hash = (53 * hash) + getPdfUrl().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getStatus().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getStatus());
       hash = (37 * hash) + CHECK_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getCheckType());
@@ -21512,7 +21471,7 @@ public final class OpenapiV1Class {
         checkId_ = "";
         patientId_ = "";
         pdfUrl_ = "";
-        status_ = "";
+        status_ = 0L;
         checkType_ = 0L;
         reportTime_ = "";
         reportVersion_ = "";
@@ -21643,10 +21602,8 @@ public final class OpenapiV1Class {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getStatus().isEmpty()) {
-          status_ = other.status_;
-          bitField0_ |= 0x00000010;
-          onChanged();
+        if (other.getStatus() != 0L) {
+          setStatus(other.getStatus());
         }
         if (other.getCheckType() != 0L) {
           setCheckType(other.getCheckType());
@@ -21707,11 +21664,11 @@ public final class OpenapiV1Class {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 26
-              case 34: {
-                status_ = input.readStringRequireUtf8();
+              case 32: {
+                status_ = input.readInt64();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 34
+              } // case 32
               case 40: {
                 checkType_ = input.readInt64();
                 bitField0_ |= 0x00000020;
@@ -22122,60 +22079,30 @@ public final class OpenapiV1Class {
         return this;
       }
 
-      private java.lang.Object status_ = "";
+      private long status_ ;
       /**
        * <pre>
        *发布状态
        * </pre>
        *
-       * <code>string status = 4;</code>
+       * <code>int64 status = 4;</code>
        * @return The status.
        */
-      public java.lang.String getStatus() {
-        java.lang.Object ref = status_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          status_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getStatus() {
+        return status_;
       }
       /**
        * <pre>
        *发布状态
        * </pre>
        *
-       * <code>string status = 4;</code>
-       * @return The bytes for status.
-       */
-      public com.google.protobuf.ByteString
-          getStatusBytes() {
-        java.lang.Object ref = status_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          status_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *发布状态
-       * </pre>
-       *
-       * <code>string status = 4;</code>
+       * <code>int64 status = 4;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setStatus(long value) {
+
         status_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
@@ -22186,30 +22113,12 @@ public final class OpenapiV1Class {
        *发布状态
        * </pre>
        *
-       * <code>string status = 4;</code>
+       * <code>int64 status = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        status_ = getDefaultInstance().getStatus();
         bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *发布状态
-       * </pre>
-       *
-       * <code>string status = 4;</code>
-       * @param value The bytes for status to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStatusBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        status_ = value;
-        bitField0_ |= 0x00000010;
+        status_ = 0L;
         onChanged();
         return this;
       }
@@ -22217,7 +22126,7 @@ public final class OpenapiV1Class {
       private long checkType_ ;
       /**
        * <pre>
-       *检查类型
+       *检查类型 3:头面 5：全身 10舌面 11脉诊 12经络 13脑卒中 14乳腺
        * </pre>
        *
        * <code>int64 check_type = 5;</code>
@@ -22229,7 +22138,7 @@ public final class OpenapiV1Class {
       }
       /**
        * <pre>
-       *检查类型
+       *检查类型 3:头面 5：全身 10舌面 11脉诊 12经络 13脑卒中 14乳腺
        * </pre>
        *
        * <code>int64 check_type = 5;</code>
@@ -22245,7 +22154,7 @@ public final class OpenapiV1Class {
       }
       /**
        * <pre>
-       *检查类型
+       *检查类型 3:头面 5：全身 10舌面 11脉诊 12经络 13脑卒中 14乳腺
        * </pre>
        *
        * <code>int64 check_type = 5;</code>
@@ -22798,7 +22707,7 @@ public final class OpenapiV1Class {
       "enapi.v1.ReportInfo\"\274\001\n\nReportInfo\022\021\n\tre" +
       "port_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\npatie" +
       "nt_id\030\014 \001(\t\022\017\n\007pdf_url\030\003 \001(\t\022\016\n\006status\030\004" +
-      " \001(\t\022\022\n\ncheck_type\030\005 \001(\003\022\023\n\013report_time\030" +
+      " \001(\003\022\022\n\ncheck_type\030\005 \001(\003\022\023\n\013report_time\030" +
       "\007 \001(\t\022\026\n\016report_version\030\n \001(\t\022\023\n\013report_" +
       "name\030\013 \001(\t2\356>\n\007Openapi\022V\n\004Auth\022\027.openapi" +
       ".v1.AuthRequest\032\030.openapi.v1.AuthRespons" +

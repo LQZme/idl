@@ -8819,12 +8819,13 @@
         },
         "status": {
           "type": "string",
+          "format": "int64",
           "title": "发布状态"
         },
         "check_type": {
           "type": "string",
           "format": "int64",
-          "title": "检查类型"
+          "title": "检查类型 3:头面 5：全身 10舌面 11脉诊 12经络 13脑卒中 14乳腺"
         },
         "report_time": {
           "type": "string",
