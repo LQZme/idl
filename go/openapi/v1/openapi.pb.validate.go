@@ -2089,6 +2089,10 @@ func (m *GetSuWenAndHisReportRequest) validate(all bool) error {
 
 	// no validation rules for Phone
 
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
 	if len(errors) > 0 {
 		return GetSuWenAndHisReportRequestMultiError(errors)
 	}

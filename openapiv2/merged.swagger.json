@@ -56698,6 +56698,16 @@
 		},
 		"v1GetSuWenAndHisReportRequest": {
 			"properties": {
+				"page": {
+					"format": "int64",
+					"title": "页码",
+					"type": "string"
+				},
+				"page_size": {
+					"format": "int64",
+					"title": "页大小",
+					"type": "string"
+				},
 				"phone": {
 					"title": "his 患者手机号",
 					"type": "string"

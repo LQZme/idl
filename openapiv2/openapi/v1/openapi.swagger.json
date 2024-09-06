@@ -8706,6 +8706,16 @@
         "phone": {
           "type": "string",
           "title": "his 患者手机号"
+        },
+        "page": {
+          "type": "string",
+          "format": "int64",
+          "title": "页码"
+        },
+        "page_size": {
+          "type": "string",
+          "format": "int64",
+          "title": "页大小"
         }
       }
     },
