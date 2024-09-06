@@ -19647,10 +19647,20 @@ public final class OpenapiV1Class {
 
     /**
      * <pre>
+     * 总数
+     * </pre>
+     *
+     * <code>int64 total = 1;</code>
+     * @return The total.
+     */
+    long getTotal();
+
+    /**
+     * <pre>
      *报告主体
      * </pre>
      *
-     * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+     * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
      */
     java.util.List<openapiV1.OpenapiV1Class.ReportInfo> 
         getReportsList();
@@ -19659,7 +19669,7 @@ public final class OpenapiV1Class {
      *报告主体
      * </pre>
      *
-     * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+     * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
      */
     openapiV1.OpenapiV1Class.ReportInfo getReports(int index);
     /**
@@ -19667,7 +19677,7 @@ public final class OpenapiV1Class {
      *报告主体
      * </pre>
      *
-     * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+     * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
      */
     int getReportsCount();
     /**
@@ -19675,7 +19685,7 @@ public final class OpenapiV1Class {
      *报告主体
      * </pre>
      *
-     * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+     * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
      */
     java.util.List<? extends openapiV1.OpenapiV1Class.ReportInfoOrBuilder> 
         getReportsOrBuilderList();
@@ -19684,7 +19694,7 @@ public final class OpenapiV1Class {
      *报告主体
      * </pre>
      *
-     * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+     * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
      */
     openapiV1.OpenapiV1Class.ReportInfoOrBuilder getReportsOrBuilder(
         int index);
@@ -19725,7 +19735,22 @@ public final class OpenapiV1Class {
               openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse.class, openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse.Builder.class);
     }
 
-    public static final int REPORTS_FIELD_NUMBER = 1;
+    public static final int TOTAL_FIELD_NUMBER = 1;
+    private long total_ = 0L;
+    /**
+     * <pre>
+     * 总数
+     * </pre>
+     *
+     * <code>int64 total = 1;</code>
+     * @return The total.
+     */
+    @java.lang.Override
+    public long getTotal() {
+      return total_;
+    }
+
+    public static final int REPORTS_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<openapiV1.OpenapiV1Class.ReportInfo> reports_;
     /**
@@ -19733,7 +19758,7 @@ public final class OpenapiV1Class {
      *报告主体
      * </pre>
      *
-     * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+     * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
      */
     @java.lang.Override
     public java.util.List<openapiV1.OpenapiV1Class.ReportInfo> getReportsList() {
@@ -19744,7 +19769,7 @@ public final class OpenapiV1Class {
      *报告主体
      * </pre>
      *
-     * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+     * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends openapiV1.OpenapiV1Class.ReportInfoOrBuilder> 
@@ -19756,7 +19781,7 @@ public final class OpenapiV1Class {
      *报告主体
      * </pre>
      *
-     * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+     * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
      */
     @java.lang.Override
     public int getReportsCount() {
@@ -19767,7 +19792,7 @@ public final class OpenapiV1Class {
      *报告主体
      * </pre>
      *
-     * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+     * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
      */
     @java.lang.Override
     public openapiV1.OpenapiV1Class.ReportInfo getReports(int index) {
@@ -19778,7 +19803,7 @@ public final class OpenapiV1Class {
      *报告主体
      * </pre>
      *
-     * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+     * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
      */
     @java.lang.Override
     public openapiV1.OpenapiV1Class.ReportInfoOrBuilder getReportsOrBuilder(
@@ -19800,8 +19825,11 @@ public final class OpenapiV1Class {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (total_ != 0L) {
+        output.writeInt64(1, total_);
+      }
       for (int i = 0; i < reports_.size(); i++) {
-        output.writeMessage(1, reports_.get(i));
+        output.writeMessage(2, reports_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -19812,9 +19840,13 @@ public final class OpenapiV1Class {
       if (size != -1) return size;
 
       size = 0;
+      if (total_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, total_);
+      }
       for (int i = 0; i < reports_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, reports_.get(i));
+          .computeMessageSize(2, reports_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -19831,6 +19863,8 @@ public final class OpenapiV1Class {
       }
       openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse other = (openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse) obj;
 
+      if (getTotal()
+          != other.getTotal()) return false;
       if (!getReportsList()
           .equals(other.getReportsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -19844,6 +19878,9 @@ public final class OpenapiV1Class {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TOTAL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getTotal());
       if (getReportsCount() > 0) {
         hash = (37 * hash) + REPORTS_FIELD_NUMBER;
         hash = (53 * hash) + getReportsList().hashCode();
@@ -19979,13 +20016,14 @@ public final class OpenapiV1Class {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        total_ = 0L;
         if (reportsBuilder_ == null) {
           reports_ = java.util.Collections.emptyList();
         } else {
           reports_ = null;
           reportsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -20020,9 +20058,9 @@ public final class OpenapiV1Class {
 
       private void buildPartialRepeatedFields(openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse result) {
         if (reportsBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             reports_ = java.util.Collections.unmodifiableList(reports_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.reports_ = reports_;
         } else {
@@ -20032,6 +20070,9 @@ public final class OpenapiV1Class {
 
       private void buildPartial0(openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.total_ = total_;
+        }
       }
 
       @java.lang.Override
@@ -20078,11 +20119,14 @@ public final class OpenapiV1Class {
 
       public Builder mergeFrom(openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse other) {
         if (other == openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse.getDefaultInstance()) return this;
+        if (other.getTotal() != 0L) {
+          setTotal(other.getTotal());
+        }
         if (reportsBuilder_ == null) {
           if (!other.reports_.isEmpty()) {
             if (reports_.isEmpty()) {
               reports_ = other.reports_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureReportsIsMutable();
               reports_.addAll(other.reports_);
@@ -20095,7 +20139,7 @@ public final class OpenapiV1Class {
               reportsBuilder_.dispose();
               reportsBuilder_ = null;
               reports_ = other.reports_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               reportsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getReportsFieldBuilder() : null;
@@ -20130,7 +20174,12 @@ public final class OpenapiV1Class {
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 8: {
+                total_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
                 openapiV1.OpenapiV1Class.ReportInfo m =
                     input.readMessage(
                         openapiV1.OpenapiV1Class.ReportInfo.parser(),
@@ -20142,7 +20191,7 @@ public final class OpenapiV1Class {
                   reportsBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -20160,12 +20209,56 @@ public final class OpenapiV1Class {
       }
       private int bitField0_;
 
+      private long total_ ;
+      /**
+       * <pre>
+       * 总数
+       * </pre>
+       *
+       * <code>int64 total = 1;</code>
+       * @return The total.
+       */
+      @java.lang.Override
+      public long getTotal() {
+        return total_;
+      }
+      /**
+       * <pre>
+       * 总数
+       * </pre>
+       *
+       * <code>int64 total = 1;</code>
+       * @param value The total to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotal(long value) {
+
+        total_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 总数
+       * </pre>
+       *
+       * <code>int64 total = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotal() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        total_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<openapiV1.OpenapiV1Class.ReportInfo> reports_ =
         java.util.Collections.emptyList();
       private void ensureReportsIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           reports_ = new java.util.ArrayList<openapiV1.OpenapiV1Class.ReportInfo>(reports_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -20177,7 +20270,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public java.util.List<openapiV1.OpenapiV1Class.ReportInfo> getReportsList() {
         if (reportsBuilder_ == null) {
@@ -20191,7 +20284,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public int getReportsCount() {
         if (reportsBuilder_ == null) {
@@ -20205,7 +20298,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public openapiV1.OpenapiV1Class.ReportInfo getReports(int index) {
         if (reportsBuilder_ == null) {
@@ -20219,7 +20312,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public Builder setReports(
           int index, openapiV1.OpenapiV1Class.ReportInfo value) {
@@ -20240,7 +20333,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public Builder setReports(
           int index, openapiV1.OpenapiV1Class.ReportInfo.Builder builderForValue) {
@@ -20258,7 +20351,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public Builder addReports(openapiV1.OpenapiV1Class.ReportInfo value) {
         if (reportsBuilder_ == null) {
@@ -20278,7 +20371,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public Builder addReports(
           int index, openapiV1.OpenapiV1Class.ReportInfo value) {
@@ -20299,7 +20392,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public Builder addReports(
           openapiV1.OpenapiV1Class.ReportInfo.Builder builderForValue) {
@@ -20317,7 +20410,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public Builder addReports(
           int index, openapiV1.OpenapiV1Class.ReportInfo.Builder builderForValue) {
@@ -20335,7 +20428,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public Builder addAllReports(
           java.lang.Iterable<? extends openapiV1.OpenapiV1Class.ReportInfo> values) {
@@ -20354,12 +20447,12 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public Builder clearReports() {
         if (reportsBuilder_ == null) {
           reports_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           reportsBuilder_.clear();
@@ -20371,7 +20464,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public Builder removeReports(int index) {
         if (reportsBuilder_ == null) {
@@ -20388,7 +20481,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public openapiV1.OpenapiV1Class.ReportInfo.Builder getReportsBuilder(
           int index) {
@@ -20399,7 +20492,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public openapiV1.OpenapiV1Class.ReportInfoOrBuilder getReportsOrBuilder(
           int index) {
@@ -20413,7 +20506,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public java.util.List<? extends openapiV1.OpenapiV1Class.ReportInfoOrBuilder> 
            getReportsOrBuilderList() {
@@ -20428,7 +20521,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public openapiV1.OpenapiV1Class.ReportInfo.Builder addReportsBuilder() {
         return getReportsFieldBuilder().addBuilder(
@@ -20439,7 +20532,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public openapiV1.OpenapiV1Class.ReportInfo.Builder addReportsBuilder(
           int index) {
@@ -20451,7 +20544,7 @@ public final class OpenapiV1Class {
        *报告主体
        * </pre>
        *
-       * <code>repeated .openapi.v1.ReportInfo reports = 1;</code>
+       * <code>repeated .openapi.v1.ReportInfo reports = 2;</code>
        */
       public java.util.List<openapiV1.OpenapiV1Class.ReportInfo.Builder> 
            getReportsBuilderList() {
@@ -20464,7 +20557,7 @@ public final class OpenapiV1Class {
           reportsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               openapiV1.OpenapiV1Class.ReportInfo, openapiV1.OpenapiV1Class.ReportInfo.Builder, openapiV1.OpenapiV1Class.ReportInfoOrBuilder>(
                   reports_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           reports_ = null;
@@ -22700,217 +22793,217 @@ public final class OpenapiV1Class {
       "shierName\030\016 \001(\t\022\025\n\rpaymentSource\030\017 \001(\005\"[" +
       "\n\033GetSuWenAndHisReportRequest\022\014\n\004uuid\030\001 " +
       "\001(\t\022\r\n\005phone\030\002 \001(\t\022\014\n\004page\030\003 \001(\003\022\021\n\tpage" +
-      "_size\030\004 \001(\003\"G\n\034GetSuWenAndHisReportRespo" +
-      "nse\022\'\n\007reports\030\001 \003(\0132\026.openapi.v1.Report" +
-      "Info\"\274\001\n\nReportInfo\022\021\n\treport_id\030\001 \001(\t\022\020" +
-      "\n\010check_id\030\002 \001(\t\022\022\n\npatient_id\030\014 \001(\t\022\017\n\007" +
-      "pdf_url\030\003 \001(\t\022\016\n\006status\030\004 \001(\t\022\022\n\ncheck_t" +
-      "ype\030\005 \001(\003\022\023\n\013report_time\030\007 \001(\t\022\026\n\016report" +
-      "_version\030\n \001(\t\022\023\n\013report_name\030\013 \001(\t2\356>\n\007" +
-      "Openapi\022V\n\004Auth\022\027.openapi.v1.AuthRequest" +
-      "\032\030.openapi.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/ope" +
-      "napi/v1/auth:\001*\022\202\001\n\013GetAuthCode\022\'.openap" +
-      "i.v1.GenAuthorizationCodeRequest\032(.opena" +
-      "pi.v1.GenAuthorizationCodeResponse\" \202\323\344\223" +
-      "\002\032\"\025/openapi/v1/oidc/code:\001*\022t\n\022CreateOr" +
-      "ganization\022!.openapi.v1.CreateOrganizati" +
-      "onReq\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/" +
-      "openapi/v1/organization:\001*\022|\n\026UpdateOrga" +
-      "nizationName\022%.openapi.v1.UpdateOrganiza" +
-      "tionNameReq\032\026.google.protobuf.Empty\"#\202\323\344" +
-      "\223\002\035\032\030/openapi/v1/organization:\001*\022\226\001\n\rPat" +
-      "ientCreate\0221.data.medical.CreateTMedical" +
-      "RecordUserInfoRequest\0322.data.medical.Cre" +
-      "ateTMedicalRecordUserInfoResponse\"\036\202\323\344\223\002" +
-      "\030\"\023/openapi/v1/patient:\001*\022\242\001\n\rPatientUpd" +
-      "ate\0221.data.medical.UpdateTMedicalRecordU" +
-      "serInfoRequest\0322.data.medical.UpdateTMed" +
-      "icalRecordUserInfoResponse\"*\202\323\344\223\002$\032\037/ope" +
-      "napi/v1/patient/{patientId}:\001*\022\213\001\n\nPatie" +
-      "ntGet\022..data.medical.GetTMedicalRecordUs" +
-      "erInfoRequest\032$.data.medical.TMedicalRec" +
-      "ordUserInfo\"\'\202\323\344\223\002!\022\037/openapi/v1/patient" +
-      "/{patientId}\022\215\001\n\013PatientList\0220.data.medi" +
-      "cal.QueryTMedicalRecordUserInfoRequest\032/" +
-      ".data.medical.ListMedicalRecordUserInfoR" +
-      "esponse\"\033\202\323\344\223\002\025\022\023/openapi/v1/patient\022\266\001\n" +
-      "\032PatientMedicalRecordCreate\0223.data.medic" +
-      "al.CreateTMedicalRecordOutpatientRequest" +
-      "\0324.data.medical.CreateTMedicalRecordOutp" +
-      "atientResponse\"-\202\323\344\223\002\'\"\"/openapi/v1/pati" +
-      "ent/medical/record:\001*\022\305\001\n\032PatientMedical" +
-      "RecordUpdate\0223.data.medical.UpdateTMedic" +
-      "alRecordOutpatientRequest\0324.data.medical" +
-      ".UpdateTMedicalRecordOutpatientResponse\"" +
-      "<\202\323\344\223\0026\0321/openapi/v1/patient/medical/rec" +
-      "ord/{outpatientId}:\001*\022\256\001\n\027PatientMedical" +
-      "RecordGet\0220.data.medical.GetTMedicalReco" +
-      "rdOutpatientRequest\032&.data.medical.TMedi" +
-      "calRecordOutpatient\"9\202\323\344\223\0023\0221/openapi/v1" +
-      "/patient/medical/record/{outpatientId}\022\255" +
-      "\001\n\030PatientMedicalRecordList\0222.data.medic" +
-      "al.QueryTMedicalRecordOutpatientRequest\032" +
-      "1.data.medical.ListMedicalRecordOutpatie" +
-      "ntResponse\"*\202\323\344\223\002$\022\"/openapi/v1/patient/" +
-      "medical/record\022\220\001\n\021MedicalRecordFile\022/.z" +
-      "eus.medical_record.UpdateMedicalRecordRe" +
-      "quest\032\026.google.protobuf.Empty\"2\202\323\344\223\002,\"\'/" +
-      "openapi/v1/patient/medical/record/file:\001" +
-      "*\022z\n\023UpdateMedicalRecord\022$.apollo.medica" +
-      "l_record.MedicalRecord\032\026.google.protobuf" +
-      ".Empty\"%\202\323\344\223\002\037\032\032/openapi/v1/medical_reco" +
-      "rd:\001*\022\250\001\n\026CheckTypeFromMechanism\0223.apoll" +
-      "o.mechanism_config.MechanismConfigListRe" +
-      "quest\0324.apollo.mechanism_config.Mechanis" +
-      "mConfigListResponse\"#\202\323\344\223\002\035\022\033/openapi/v1" +
-      "/check/mechanism\022\205\001\n\030CheckReportFromMech" +
-      "anism\022 .apollo.report.MechanismCheckReq\032" +
-      "\033.apollo.report.ListResponse\"*\202\323\344\223\002$\022\"/o" +
-      "penapi/v1/check/mechanism/report\022\227\001\n\022Cre" +
-      "atePatientCheck\0220.data.medical.CreateTMe" +
-      "dicalRecordInspectRequest\0321.data.medical" +
-      ".CreateTMedicalRecordInspectResponse\"\034\202\323" +
-      "\344\223\002\026\"\021/openapi/v1/check:\001*\022s\n\022CancelPati" +
-      "entCheck\022\034.device.CheckIdStatusRequest\032\035" +
-      ".device.CheckIdStatusResponse\" \202\323\344\223\002\032\022\030/" +
-      "openapi/v1/check/cancel\022Z\n\tCheckInfo\022\026.d" +
-      "evice.CheckIdRequest\032\025.device.CheckRecor" +
-      "dVo\"\036\202\323\344\223\002\030\022\026/openapi/v1/check/info\022u\n\tC" +
-      "heckList\022\".device.ClinicCheckQueryDtoReq" +
-      "uest\032#.device.CheckInfoListVoPageRespons" +
-      "e\"\037\202\323\344\223\002\031\022\027/openapi/v1/check/query\022\225\001\n\034Q" +
-      "ueryEnableDeviceModelByType\022%.device.Que" +
-      "ryDeviceModelByTypeRequest\032&.device.Quer" +
-      "yDeviceModelByTypeResponse\"&\202\323\344\223\002 \022\036/ope" +
-      "napi/v1/device/enable_list\022\203\001\n\007GetList\022\034" +
-      ".data.medical.GetListRequest\032\035.data.medi" +
-      "cal.GetListResponse\";\202\323\344\223\0025\0223/openapi/v1" +
-      "/infrared/medical/report/list/{check_id}" +
-      "\022\216\001\n\rInfraredImage\022&.data.medical.GetTIn" +
-      "fraredCheckRequest\032\'.data.medical.ListIn" +
-      "fraredCheckResponse\",\202\323\344\223\002&\022$/openapi/v1" +
-      "/infrared/check/{checkId}\022\200\001\n\rTPatientIm" +
-      "age\022%.data.medical.GetTPatientImageReque" +
-      "st\032\033.data.medical.TPatientImage\"+\202\323\344\223\002%\022" +
-      "#/openapi/v1/patient/image/{checkId}\022q\n\016" +
-      "GetTAlgoRecord\022#.data.medical.GetTAlgoRe" +
-      "cordRequest\032\031.data.medical.TAlgoRecord\"\037" +
-      "\202\323\344\223\002\031\022\027/openapi/v1/algo/record\022\307\001\n(GetI" +
-      "nfraredDetectionReportByOutpatientNo\022/.a" +
-      "pollo.medical_record.GetByOutpatientNoRe" +
-      "quest\032+.openapi.v1.InfraredDetectionRepo" +
-      "rtListResp\"=\202\323\344\223\0027\0225/openapi/v1/infrared" +
-      "/detection/report/{outpatient_no}\022\220\001\n\022Ge" +
-      "tTAlgoRecordData\022#.data.medical.GetTAlgo" +
-      "RecordRequest\032\".openapi.v1.GetTAlgoRecor" +
-      "dDataResp\"1\202\323\344\223\002+\022)/openapi/v1/algorithm" +
-      "/prescription/record\022\217\001\n\034ExternalTreatme" +
-      "ntPlanTypeGet\022\026.google.protobuf.Empty\032%." +
-      "thallo.ExternalTreatmentPlanTypeResp\"0\202\323" +
-      "\344\223\002*\022(/openapi/v1/external_treatment_pla" +
-      "n/type\022\216\001\n\036ExternalTreatmentPlanMechanis" +
-      "m\022\031.thallo.SearchPlanRequest\032\032.thallo.Se" +
-      "archPlanResponse\"5\202\323\344\223\002/\022-/openapi/v1/ex" +
-      "ternal_treatment_plan/mechanism\022\200\001\n\031Exte" +
-      "rnalTreatmentPlanList\022\027.thallo.ListPlanR" +
-      "equest\032\030.thallo.ListPlanResponse\"0\202\323\344\223\002*" +
-      "\022(/openapi/v1/external_treatment_plan/li" +
-      "st\022\215\001\n\031ExternalTreatmentPlanInfo\022$.thall" +
-      "o.ExternalTreatmentPlanInfoReq\032\030.thallo." +
-      "ListPlanResponse\"0\202\323\344\223\002*\022(/openapi/v1/ex" +
-      "ternal_treatment_plan/info\022\213\001\n\033ExternalT" +
-      "reatmentPlanCreate\022\035.thallo.ExternalTrea" +
-      "tmentPlan\032\035.thallo.ExternalTreatmentPlan" +
-      "\".\202\323\344\223\002(\"#/openapi/v1/external_treatment" +
-      "_plan:\001*\022\230\001\n\033ExternalTreatmentPlanCancel" +
-      "\022&.thallo.ExternalTreatmentPlanCancelReq" +
-      "\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\0321/opena" +
-      "pi/v1/external_treatment_plan/cancel/{co" +
-      "de}\022\233\001\n\030ExternalTreatmentEmpower\022,.thall" +
-      "o.AuthExternalTreatmentPlanTypeRequest\032\026" +
-      ".google.protobuf.Empty\"9\202\323\344\223\0023\"./openapi" +
-      "/v1/external_treatment_plan_allocation:\001" +
-      "*\022\232\001\n\037ExternalTreatmentExecPlanCancel\022\026." +
-      "thallo.InvalidRequest\032\026.google.protobuf." +
-      "Empty\"G\202\323\344\223\002A\"</openapi/v1/external_trea" +
-      "tment_execution_plan/record/invalid:\001*\022\274" +
-      "\001\n\037ExternalTreatmentPlanListByType\022..tha" +
-      "llo.ExternalTreatmentPlanListByTypeReque" +
-      "st\032/.thallo.ExternalTreatmentPlanListByT" +
-      "ypeResponse\"8\202\323\344\223\0022\0220/openapi/v1/externa" +
-      "l_treatment_plan/list_by_type\022\211\001\n\023Medica" +
-      "lReportDetail\022\036.data.medical.GetDetailRe" +
-      "quest\032#.openapi.v1.MedicalReportDetailRe" +
-      "sp\"-\202\323\344\223\002\'\022%/openapi/v1/report/detail/{r" +
-      "eport_id}\022\224\001\n\030InfraredMedicalReportPdf\022\036" +
-      ".data.medical.GetDetailRequest\032,.openapi" +
-      ".v1.InfraredMedicalReportPdfResponse\"*\202\323" +
-      "\344\223\002$\022\"/openapi/v1/report/pdf/{report_id}" +
-      "\022\202\001\n\025InfraredMedicalReport\022\037.apollo.repo" +
-      "rt.GetByReportIdReq\032 .apollo.report.GetB" +
-      "yReportIdResp\"&\202\323\344\223\002 \022\036/openapi/v1/repor" +
-      "t/{report_id}\022\243\001\n\031AddDeviceAndBindMechan" +
-      "ism\022,.openapi.v1.AddDeviceAndBindMechani" +
-      "smRequest\032-.openapi.v1.AddDeviceAndBindM" +
-      "echanismResponse\")\202\323\344\223\002#\"\036/openapi/v1/de" +
-      "vice/create_bind:\001*\022c\n\014UnbindDevice\022\025.de" +
-      "vice.UnBindRequest\032\026.device.UnBindRespon" +
-      "se\"$\202\323\344\223\002\036\"\031/openapi/v1/device/unbind:\001*" +
-      "\022o\n\014UpdateDevice\022\033.device.UpdateDeviceRe" +
-      "quest\032\034.device.UpdateDeviceResponse\"$\202\323\344" +
-      "\223\002\036\"\031/openapi/v1/device/update:\001*\022\221\001\n\020Ge" +
-      "tMechanismInfo\022/.apollo.mechanism_info.Q" +
-      "ueryMechanismInfoParams\032(.apollo.mechani" +
-      "sm_info.MechanismInfoItem\"\"\202\323\344\223\002\034\022\032/open" +
-      "api/v1/mechanism/info\022u\n\016CreateOrUpdate\022" +
-      "\'.gaea.MedicamentStoreFromOutsideRequest" +
-      "\032\026.google.protobuf.Empty\"\"\202\323\344\223\002\034\"\027/opena" +
-      "pi/v1/drug/update:\001*\022x\n\022CreatePrescripti" +
-      "on\022%.openapi.v1.CreatePrescriptionReques" +
-      "t\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/open" +
-      "api/v1/prescription:\001*\022\216\001\n\023MedicalAdvice" +
-      "Update\022,.thallo.ExternalTreatmentMedical" +
-      "AdviceDetail\032\034.thallo.CreateUpdateRespon" +
-      "se\"+\202\323\344\223\002%\" /openapi/v1/medicalAdvice/up" +
-      "date:\001*\022t\n\016SyndromeSearch\022\036.apollo.syndr" +
-      "ome.SearchRequest\032\035.apollo.syndrome.List" +
-      "Response\"#\202\323\344\223\002\035\022\033/openapi/v1/syndrome/s" +
-      "earch\022\233\001\n\027MedicineDiagnosisSearch\022(.apol" +
-      "lo.medicine_diagnosis.SearchRequest\032\'.ap" +
-      "ollo.medicine_diagnosis.ListResponse\"-\202\323" +
-      "\344\223\002\'\022%/openapi/v1/medicine_diagnosis/sea" +
-      "rch\022i\n\023ChargeCreateTCharge\022\025.data.medica" +
-      "l.TCharge\032\034.data.medical.ChargeResponse\"" +
-      "\035\202\323\344\223\002\027\"\022/openapi/v1/charge:\001*\022\220\001\n\033SyncE" +
-      "xternalTreatmentCharge\022(.openapi.v1.Exte" +
-      "rnalTreatmentChargeParam\032\026.google.protob" +
-      "uf.Empty\"/\202\323\344\223\002)\"$/openapi/v1/externalTr" +
-      "eatment/charge:\001*\022x\n\024GetTChargeByThirdId" +
-      "s\022\032.data.medical.ThirdRequest\032\037.data.med" +
-      "ical.ListChargeRequest\"#\202\323\344\223\002\035\"\030/openapi" +
-      "/v1/charge/third:\001*\022p\n\016RefundsTCharge\022\034." +
-      "data.medical.RefundsRequest\032\034.data.medic" +
-      "al.ChargeResponse\"\"\202\323\344\223\002\034\022\032/openapi/v1/c" +
-      "harge/refunds\022v\n\016PaymentTCharge\022\037.data.m" +
-      "edical.ListChargeRequest\032\034.data.medical." +
-      "ChargeResponse\"%\202\323\344\223\002\037\032\032/openapi/v1/char" +
-      "ge/payment:\001*\022z\n\020DepartmentCreate\022\'.apol" +
-      "lo.department.DepartmentAddRequest\032\026.goo" +
-      "gle.protobuf.Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/" +
-      "department/add:\001*\022\213\001\n\021SaveWebhookConfig\022" +
-      "7.apollo.mechanism_model_config.SaveWebh" +
-      "ookConfigRequest\032\026.google.protobuf.Empty" +
-      "\"%\202\323\344\223\002\037\"\032/openapi/v1/webhook_config:\001*\022" +
-      "\202\001\n\021SaveMechanismInfo\022..apollo.mechanism" +
-      "_info.SaveMechanismInfoParams\032\026.google.p" +
-      "rotobuf.Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/mecha" +
-      "nism_info:\001*\022\225\001\n\024GetSuWenAndHisReport\022\'." +
-      "openapi.v1.GetSuWenAndHisReportRequest\032(" +
-      ".openapi.v1.GetSuWenAndHisReportResponse" +
-      "\"*\202\323\344\223\002$\"\037/openapi/v1/report/summary_lis" +
-      "t:\001*BI\n\topenapiV1B\016OpenapiV1ClassZ,gitla" +
-      "b.yzygs.com/physician/idl/go/openapi/v1b" +
-      "\006proto3"
+      "_size\030\004 \001(\003\"V\n\034GetSuWenAndHisReportRespo" +
+      "nse\022\r\n\005total\030\001 \001(\003\022\'\n\007reports\030\002 \003(\0132\026.op" +
+      "enapi.v1.ReportInfo\"\274\001\n\nReportInfo\022\021\n\tre" +
+      "port_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\npatie" +
+      "nt_id\030\014 \001(\t\022\017\n\007pdf_url\030\003 \001(\t\022\016\n\006status\030\004" +
+      " \001(\t\022\022\n\ncheck_type\030\005 \001(\003\022\023\n\013report_time\030" +
+      "\007 \001(\t\022\026\n\016report_version\030\n \001(\t\022\023\n\013report_" +
+      "name\030\013 \001(\t2\356>\n\007Openapi\022V\n\004Auth\022\027.openapi" +
+      ".v1.AuthRequest\032\030.openapi.v1.AuthRespons" +
+      "e\"\033\202\323\344\223\002\025\"\020/openapi/v1/auth:\001*\022\202\001\n\013GetAu" +
+      "thCode\022\'.openapi.v1.GenAuthorizationCode" +
+      "Request\032(.openapi.v1.GenAuthorizationCod" +
+      "eResponse\" \202\323\344\223\002\032\"\025/openapi/v1/oidc/code" +
+      ":\001*\022t\n\022CreateOrganization\022!.openapi.v1.C" +
+      "reateOrganizationReq\032\026.google.protobuf.E" +
+      "mpty\"#\202\323\344\223\002\035\"\030/openapi/v1/organization:\001" +
+      "*\022|\n\026UpdateOrganizationName\022%.openapi.v1" +
+      ".UpdateOrganizationNameReq\032\026.google.prot" +
+      "obuf.Empty\"#\202\323\344\223\002\035\032\030/openapi/v1/organiza" +
+      "tion:\001*\022\226\001\n\rPatientCreate\0221.data.medical" +
+      ".CreateTMedicalRecordUserInfoRequest\0322.d" +
+      "ata.medical.CreateTMedicalRecordUserInfo" +
+      "Response\"\036\202\323\344\223\002\030\"\023/openapi/v1/patient:\001*" +
+      "\022\242\001\n\rPatientUpdate\0221.data.medical.Update" +
+      "TMedicalRecordUserInfoRequest\0322.data.med" +
+      "ical.UpdateTMedicalRecordUserInfoRespons" +
+      "e\"*\202\323\344\223\002$\032\037/openapi/v1/patient/{patientI" +
+      "d}:\001*\022\213\001\n\nPatientGet\022..data.medical.GetT" +
+      "MedicalRecordUserInfoRequest\032$.data.medi" +
+      "cal.TMedicalRecordUserInfo\"\'\202\323\344\223\002!\022\037/ope" +
+      "napi/v1/patient/{patientId}\022\215\001\n\013PatientL" +
+      "ist\0220.data.medical.QueryTMedicalRecordUs" +
+      "erInfoRequest\032/.data.medical.ListMedical" +
+      "RecordUserInfoResponse\"\033\202\323\344\223\002\025\022\023/openapi" +
+      "/v1/patient\022\266\001\n\032PatientMedicalRecordCrea" +
+      "te\0223.data.medical.CreateTMedicalRecordOu" +
+      "tpatientRequest\0324.data.medical.CreateTMe" +
+      "dicalRecordOutpatientResponse\"-\202\323\344\223\002\'\"\"/" +
+      "openapi/v1/patient/medical/record:\001*\022\305\001\n" +
+      "\032PatientMedicalRecordUpdate\0223.data.medic" +
+      "al.UpdateTMedicalRecordOutpatientRequest" +
+      "\0324.data.medical.UpdateTMedicalRecordOutp" +
+      "atientResponse\"<\202\323\344\223\0026\0321/openapi/v1/pati" +
+      "ent/medical/record/{outpatientId}:\001*\022\256\001\n" +
+      "\027PatientMedicalRecordGet\0220.data.medical." +
+      "GetTMedicalRecordOutpatientRequest\032&.dat" +
+      "a.medical.TMedicalRecordOutpatient\"9\202\323\344\223" +
+      "\0023\0221/openapi/v1/patient/medical/record/{" +
+      "outpatientId}\022\255\001\n\030PatientMedicalRecordLi" +
+      "st\0222.data.medical.QueryTMedicalRecordOut" +
+      "patientRequest\0321.data.medical.ListMedica" +
+      "lRecordOutpatientResponse\"*\202\323\344\223\002$\022\"/open" +
+      "api/v1/patient/medical/record\022\220\001\n\021Medica" +
+      "lRecordFile\022/.zeus.medical_record.Update" +
+      "MedicalRecordRequest\032\026.google.protobuf.E" +
+      "mpty\"2\202\323\344\223\002,\"\'/openapi/v1/patient/medica" +
+      "l/record/file:\001*\022z\n\023UpdateMedicalRecord\022" +
+      "$.apollo.medical_record.MedicalRecord\032\026." +
+      "google.protobuf.Empty\"%\202\323\344\223\002\037\032\032/openapi/" +
+      "v1/medical_record:\001*\022\250\001\n\026CheckTypeFromMe" +
+      "chanism\0223.apollo.mechanism_config.Mechan" +
+      "ismConfigListRequest\0324.apollo.mechanism_" +
+      "config.MechanismConfigListResponse\"#\202\323\344\223" +
+      "\002\035\022\033/openapi/v1/check/mechanism\022\205\001\n\030Chec" +
+      "kReportFromMechanism\022 .apollo.report.Mec" +
+      "hanismCheckReq\032\033.apollo.report.ListRespo" +
+      "nse\"*\202\323\344\223\002$\022\"/openapi/v1/check/mechanism" +
+      "/report\022\227\001\n\022CreatePatientCheck\0220.data.me" +
+      "dical.CreateTMedicalRecordInspectRequest" +
+      "\0321.data.medical.CreateTMedicalRecordInsp" +
+      "ectResponse\"\034\202\323\344\223\002\026\"\021/openapi/v1/check:\001" +
+      "*\022s\n\022CancelPatientCheck\022\034.device.CheckId" +
+      "StatusRequest\032\035.device.CheckIdStatusResp" +
+      "onse\" \202\323\344\223\002\032\022\030/openapi/v1/check/cancel\022Z" +
+      "\n\tCheckInfo\022\026.device.CheckIdRequest\032\025.de" +
+      "vice.CheckRecordVo\"\036\202\323\344\223\002\030\022\026/openapi/v1/" +
+      "check/info\022u\n\tCheckList\022\".device.ClinicC" +
+      "heckQueryDtoRequest\032#.device.CheckInfoLi" +
+      "stVoPageResponse\"\037\202\323\344\223\002\031\022\027/openapi/v1/ch" +
+      "eck/query\022\225\001\n\034QueryEnableDeviceModelByTy" +
+      "pe\022%.device.QueryDeviceModelByTypeReques" +
+      "t\032&.device.QueryDeviceModelByTypeRespons" +
+      "e\"&\202\323\344\223\002 \022\036/openapi/v1/device/enable_lis" +
+      "t\022\203\001\n\007GetList\022\034.data.medical.GetListRequ" +
+      "est\032\035.data.medical.GetListResponse\";\202\323\344\223" +
+      "\0025\0223/openapi/v1/infrared/medical/report/" +
+      "list/{check_id}\022\216\001\n\rInfraredImage\022&.data" +
+      ".medical.GetTInfraredCheckRequest\032\'.data" +
+      ".medical.ListInfraredCheckResponse\",\202\323\344\223" +
+      "\002&\022$/openapi/v1/infrared/check/{checkId}" +
+      "\022\200\001\n\rTPatientImage\022%.data.medical.GetTPa" +
+      "tientImageRequest\032\033.data.medical.TPatien" +
+      "tImage\"+\202\323\344\223\002%\022#/openapi/v1/patient/imag" +
+      "e/{checkId}\022q\n\016GetTAlgoRecord\022#.data.med" +
+      "ical.GetTAlgoRecordRequest\032\031.data.medica" +
+      "l.TAlgoRecord\"\037\202\323\344\223\002\031\022\027/openapi/v1/algo/" +
+      "record\022\307\001\n(GetInfraredDetectionReportByO" +
+      "utpatientNo\022/.apollo.medical_record.GetB" +
+      "yOutpatientNoRequest\032+.openapi.v1.Infrar" +
+      "edDetectionReportListResp\"=\202\323\344\223\0027\0225/open" +
+      "api/v1/infrared/detection/report/{outpat" +
+      "ient_no}\022\220\001\n\022GetTAlgoRecordData\022#.data.m" +
+      "edical.GetTAlgoRecordRequest\032\".openapi.v" +
+      "1.GetTAlgoRecordDataResp\"1\202\323\344\223\002+\022)/opena" +
+      "pi/v1/algorithm/prescription/record\022\217\001\n\034" +
+      "ExternalTreatmentPlanTypeGet\022\026.google.pr" +
+      "otobuf.Empty\032%.thallo.ExternalTreatmentP" +
+      "lanTypeResp\"0\202\323\344\223\002*\022(/openapi/v1/externa" +
+      "l_treatment_plan/type\022\216\001\n\036ExternalTreatm" +
+      "entPlanMechanism\022\031.thallo.SearchPlanRequ" +
+      "est\032\032.thallo.SearchPlanResponse\"5\202\323\344\223\002/\022" +
+      "-/openapi/v1/external_treatment_plan/mec" +
+      "hanism\022\200\001\n\031ExternalTreatmentPlanList\022\027.t" +
+      "hallo.ListPlanRequest\032\030.thallo.ListPlanR" +
+      "esponse\"0\202\323\344\223\002*\022(/openapi/v1/external_tr" +
+      "eatment_plan/list\022\215\001\n\031ExternalTreatmentP" +
+      "lanInfo\022$.thallo.ExternalTreatmentPlanIn" +
+      "foReq\032\030.thallo.ListPlanResponse\"0\202\323\344\223\002*\022" +
+      "(/openapi/v1/external_treatment_plan/inf" +
+      "o\022\213\001\n\033ExternalTreatmentPlanCreate\022\035.thal" +
+      "lo.ExternalTreatmentPlan\032\035.thallo.Extern" +
+      "alTreatmentPlan\".\202\323\344\223\002(\"#/openapi/v1/ext" +
+      "ernal_treatment_plan:\001*\022\230\001\n\033ExternalTrea" +
+      "tmentPlanCancel\022&.thallo.ExternalTreatme" +
+      "ntPlanCancelReq\032\026.google.protobuf.Empty\"" +
+      "9\202\323\344\223\0023\0321/openapi/v1/external_treatment_" +
+      "plan/cancel/{code}\022\233\001\n\030ExternalTreatment" +
+      "Empower\022,.thallo.AuthExternalTreatmentPl" +
+      "anTypeRequest\032\026.google.protobuf.Empty\"9\202" +
+      "\323\344\223\0023\"./openapi/v1/external_treatment_pl" +
+      "an_allocation:\001*\022\232\001\n\037ExternalTreatmentEx" +
+      "ecPlanCancel\022\026.thallo.InvalidRequest\032\026.g" +
+      "oogle.protobuf.Empty\"G\202\323\344\223\002A\"</openapi/v" +
+      "1/external_treatment_execution_plan/reco" +
+      "rd/invalid:\001*\022\274\001\n\037ExternalTreatmentPlanL" +
+      "istByType\022..thallo.ExternalTreatmentPlan" +
+      "ListByTypeRequest\032/.thallo.ExternalTreat" +
+      "mentPlanListByTypeResponse\"8\202\323\344\223\0022\0220/ope" +
+      "napi/v1/external_treatment_plan/list_by_" +
+      "type\022\211\001\n\023MedicalReportDetail\022\036.data.medi" +
+      "cal.GetDetailRequest\032#.openapi.v1.Medica" +
+      "lReportDetailResp\"-\202\323\344\223\002\'\022%/openapi/v1/r" +
+      "eport/detail/{report_id}\022\224\001\n\030InfraredMed" +
+      "icalReportPdf\022\036.data.medical.GetDetailRe" +
+      "quest\032,.openapi.v1.InfraredMedicalReport" +
+      "PdfResponse\"*\202\323\344\223\002$\022\"/openapi/v1/report/" +
+      "pdf/{report_id}\022\202\001\n\025InfraredMedicalRepor" +
+      "t\022\037.apollo.report.GetByReportIdReq\032 .apo" +
+      "llo.report.GetByReportIdResp\"&\202\323\344\223\002 \022\036/o" +
+      "penapi/v1/report/{report_id}\022\243\001\n\031AddDevi" +
+      "ceAndBindMechanism\022,.openapi.v1.AddDevic" +
+      "eAndBindMechanismRequest\032-.openapi.v1.Ad" +
+      "dDeviceAndBindMechanismResponse\")\202\323\344\223\002#\"" +
+      "\036/openapi/v1/device/create_bind:\001*\022c\n\014Un" +
+      "bindDevice\022\025.device.UnBindRequest\032\026.devi" +
+      "ce.UnBindResponse\"$\202\323\344\223\002\036\"\031/openapi/v1/d" +
+      "evice/unbind:\001*\022o\n\014UpdateDevice\022\033.device" +
+      ".UpdateDeviceRequest\032\034.device.UpdateDevi" +
+      "ceResponse\"$\202\323\344\223\002\036\"\031/openapi/v1/device/u" +
+      "pdate:\001*\022\221\001\n\020GetMechanismInfo\022/.apollo.m" +
+      "echanism_info.QueryMechanismInfoParams\032(" +
+      ".apollo.mechanism_info.MechanismInfoItem" +
+      "\"\"\202\323\344\223\002\034\022\032/openapi/v1/mechanism/info\022u\n\016" +
+      "CreateOrUpdate\022\'.gaea.MedicamentStoreFro" +
+      "mOutsideRequest\032\026.google.protobuf.Empty\"" +
+      "\"\202\323\344\223\002\034\"\027/openapi/v1/drug/update:\001*\022x\n\022C" +
+      "reatePrescription\022%.openapi.v1.CreatePre" +
+      "scriptionRequest\032\026.google.protobuf.Empty" +
+      "\"#\202\323\344\223\002\035\"\030/openapi/v1/prescription:\001*\022\216\001" +
+      "\n\023MedicalAdviceUpdate\022,.thallo.ExternalT" +
+      "reatmentMedicalAdviceDetail\032\034.thallo.Cre" +
+      "ateUpdateResponse\"+\202\323\344\223\002%\" /openapi/v1/m" +
+      "edicalAdvice/update:\001*\022t\n\016SyndromeSearch" +
+      "\022\036.apollo.syndrome.SearchRequest\032\035.apoll" +
+      "o.syndrome.ListResponse\"#\202\323\344\223\002\035\022\033/openap" +
+      "i/v1/syndrome/search\022\233\001\n\027MedicineDiagnos" +
+      "isSearch\022(.apollo.medicine_diagnosis.Sea" +
+      "rchRequest\032\'.apollo.medicine_diagnosis.L" +
+      "istResponse\"-\202\323\344\223\002\'\022%/openapi/v1/medicin" +
+      "e_diagnosis/search\022i\n\023ChargeCreateTCharg" +
+      "e\022\025.data.medical.TCharge\032\034.data.medical." +
+      "ChargeResponse\"\035\202\323\344\223\002\027\"\022/openapi/v1/char" +
+      "ge:\001*\022\220\001\n\033SyncExternalTreatmentCharge\022(." +
+      "openapi.v1.ExternalTreatmentChargeParam\032" +
+      "\026.google.protobuf.Empty\"/\202\323\344\223\002)\"$/openap" +
+      "i/v1/externalTreatment/charge:\001*\022x\n\024GetT" +
+      "ChargeByThirdIds\022\032.data.medical.ThirdReq" +
+      "uest\032\037.data.medical.ListChargeRequest\"#\202" +
+      "\323\344\223\002\035\"\030/openapi/v1/charge/third:\001*\022p\n\016Re" +
+      "fundsTCharge\022\034.data.medical.RefundsReque" +
+      "st\032\034.data.medical.ChargeResponse\"\"\202\323\344\223\002\034" +
+      "\022\032/openapi/v1/charge/refunds\022v\n\016PaymentT" +
+      "Charge\022\037.data.medical.ListChargeRequest\032" +
+      "\034.data.medical.ChargeResponse\"%\202\323\344\223\002\037\032\032/" +
+      "openapi/v1/charge/payment:\001*\022z\n\020Departme" +
+      "ntCreate\022\'.apollo.department.DepartmentA" +
+      "ddRequest\032\026.google.protobuf.Empty\"%\202\323\344\223\002" +
+      "\037\"\032/openapi/v1/department/add:\001*\022\213\001\n\021Sav" +
+      "eWebhookConfig\0227.apollo.mechanism_model_" +
+      "config.SaveWebhookConfigRequest\032\026.google" +
+      ".protobuf.Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/web" +
+      "hook_config:\001*\022\202\001\n\021SaveMechanismInfo\022..a" +
+      "pollo.mechanism_info.SaveMechanismInfoPa" +
+      "rams\032\026.google.protobuf.Empty\"%\202\323\344\223\002\037\"\032/o" +
+      "penapi/v1/mechanism_info:\001*\022\225\001\n\024GetSuWen" +
+      "AndHisReport\022\'.openapi.v1.GetSuWenAndHis" +
+      "ReportRequest\032(.openapi.v1.GetSuWenAndHi" +
+      "sReportResponse\"*\202\323\344\223\002$\"\037/openapi/v1/rep" +
+      "ort/summary_list:\001*BI\n\topenapiV1B\016Openap" +
+      "iV1ClassZ,gitlab.yzygs.com/physician/idl" +
+      "/go/openapi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -23063,7 +23156,7 @@ public final class OpenapiV1Class {
     internal_static_openapi_v1_GetSuWenAndHisReportResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_GetSuWenAndHisReportResponse_descriptor,
-        new java.lang.String[] { "Reports", });
+        new java.lang.String[] { "Total", "Reports", });
     internal_static_openapi_v1_ReportInfo_descriptor =
       getDescriptor().getMessageTypes().get(19);
     internal_static_openapi_v1_ReportInfo_fieldAccessorTable = new

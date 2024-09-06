@@ -2196,6 +2196,8 @@ func (m *GetSuWenAndHisReportResponse) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for Total
+
 	for idx, item := range m.GetReports() {
 		_, _ = idx, item
 

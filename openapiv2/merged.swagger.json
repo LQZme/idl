@@ -56728,6 +56728,11 @@
 					},
 					"title": "报告主体",
 					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
 				}
 			},
 			"type": "object"

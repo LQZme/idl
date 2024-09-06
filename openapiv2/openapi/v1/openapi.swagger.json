@@ -8722,6 +8722,11 @@
     "v1GetSuWenAndHisReportResponse": {
       "type": "object",
       "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
         "reports": {
           "type": "array",
           "items": {
