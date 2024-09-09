@@ -637,6 +637,134 @@ var _ interface {
 	ErrorName() string
 } = DeviceCheckQueryDtoRequestValidationError{}
 
+// Validate checks the field values on DtoParamRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *DtoParamRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DtoParamRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// DtoParamRequestMultiError, or nil if none found.
+func (m *DtoParamRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DtoParamRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Current
+
+	// no validation rules for Size
+
+	if m.InspectProjectCode != nil {
+		// no validation rules for InspectProjectCode
+	}
+
+	if m.ClinicCode != nil {
+		// no validation rules for ClinicCode
+	}
+
+	if m.StartTime != nil {
+		// no validation rules for StartTime
+	}
+
+	if m.EndTime != nil {
+		// no validation rules for EndTime
+	}
+
+	if m.CheckStatus != nil {
+		// no validation rules for CheckStatus
+	}
+
+	if m.VisitNo != nil {
+		// no validation rules for VisitNo
+	}
+
+	if len(errors) > 0 {
+		return DtoParamRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// DtoParamRequestMultiError is an error wrapping multiple validation errors
+// returned by DtoParamRequest.ValidateAll() if the designated constraints
+// aren't met.
+type DtoParamRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DtoParamRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DtoParamRequestMultiError) AllErrors() []error { return m }
+
+// DtoParamRequestValidationError is the validation error returned by
+// DtoParamRequest.Validate if the designated constraints aren't met.
+type DtoParamRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DtoParamRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DtoParamRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DtoParamRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DtoParamRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DtoParamRequestValidationError) ErrorName() string { return "DtoParamRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e DtoParamRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDtoParamRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DtoParamRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DtoParamRequestValidationError{}
+
 // Validate checks the field values on CheckInfoListVoPageResponse with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
