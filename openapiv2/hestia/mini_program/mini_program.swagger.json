@@ -818,6 +818,10 @@
         "score": {
           "type": "string",
           "title": "检查得分"
+        },
+        "money": {
+          "type": "string",
+          "title": "缴费金额"
         }
       },
       "title": "检查记录信息"
@@ -1834,6 +1838,11 @@
           "type": "integer",
           "format": "int32",
           "title": "默认定位状态 1.使用 2.不使用"
+        },
+        "tongueSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "舌面检查来源"
         }
       }
     },
