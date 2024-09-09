@@ -42252,6 +42252,11 @@
 					"title": "中医诊断",
 					"type": "string"
 				},
+				"tongueSource": {
+					"format": "int32",
+					"title": "舌面检查来源",
+					"type": "integer"
+				},
 				"updateTime": {
 					"title": "更新时间",
 					"type": "string"
