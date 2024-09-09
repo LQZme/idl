@@ -188,7 +188,39 @@ func (m *Data) validate(all bool) error {
 
 	}
 
-	// no validation rules for OriginalData
+	for idx, item := range m.GetOriginalData() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, DataValidationError{
+						field:  fmt.Sprintf("OriginalData[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, DataValidationError{
+						field:  fmt.Sprintf("OriginalData[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return DataValidationError{
+					field:  fmt.Sprintf("OriginalData[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
 
 	if len(errors) > 0 {
 		return DataMultiError(errors)
@@ -861,3 +893,106 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MainIssuesValidationError{}
+
+// Validate checks the field values on Resistance with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *Resistance) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on Resistance with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in ResistanceMultiError, or
+// nil if none found.
+func (m *Resistance) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *Resistance) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Source
+
+	// no validation rules for Value
+
+	if len(errors) > 0 {
+		return ResistanceMultiError(errors)
+	}
+
+	return nil
+}
+
+// ResistanceMultiError is an error wrapping multiple validation errors
+// returned by Resistance.ValidateAll() if the designated constraints aren't met.
+type ResistanceMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ResistanceMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ResistanceMultiError) AllErrors() []error { return m }
+
+// ResistanceValidationError is the validation error returned by
+// Resistance.Validate if the designated constraints aren't met.
+type ResistanceValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ResistanceValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ResistanceValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ResistanceValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ResistanceValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ResistanceValidationError) ErrorName() string { return "ResistanceValidationError" }
+
+// Error satisfies the builtin error interface
+func (e ResistanceValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sResistance.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ResistanceValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ResistanceValidationError{}
