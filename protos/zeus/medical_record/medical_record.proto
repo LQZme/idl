@@ -14,6 +14,7 @@ import "apollo/examination_medical_advice/examination_medical_advice.proto";
 import "apollo/patient/patient.proto";
 import "thallo/medicaladvice/MedicalAdviceService.proto";
 import "gaea/prescription.proto";
+import "device/check.proto";
 
 service MedicalRecordService {
   // 新建病历
@@ -51,6 +52,8 @@ service MedicalRecordService {
 
   // 根据患者id获取详情
   rpc GetByPatientId(apollo.medical_record.GetByPatientIdRequest) returns(apollo.medical_record.MedicalRecord) {};
+
+  rpc GetCheckList(device.DtoParamRequest) returns(device.CheckInfoListVoPageResponse){};
 }
 
 message CreateMedicalRecordRequest {
@@ -93,6 +96,10 @@ message UpdateMedicalRecordResponse {
   repeated gaea.PrescriptionCreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
   thallo.CreateUpdateResponse external_treatment_medical_advice = 3; // 外治方案
   apollo.patient.Patient patient = 4; // 患者信息
+}
+
+message  GetCheckListResponse{
+  apollo.examination_medical_advice.GetResponse examinations = 5; // 检查项目列表
 }
 
 message ExternalTreatmentInfo {

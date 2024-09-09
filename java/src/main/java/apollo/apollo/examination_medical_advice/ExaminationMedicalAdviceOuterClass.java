@@ -11885,13 +11885,220 @@ public final class ExaminationMedicalAdviceOuterClass {
 
     /**
      * <pre>
-     * 病历id
+     *患者id
      * </pre>
      *
-     * <code>int64 medical_record_id = 1;</code>
-     * @return The medicalRecordId.
+     * <code>string patientIds = 1;</code>
+     * @return The patientIds.
      */
-    long getMedicalRecordId();
+    java.lang.String getPatientIds();
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patientIds = 1;</code>
+     * @return The bytes for patientIds.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdsBytes();
+
+    /**
+     * <pre>
+     *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>repeated string inspectTypeCodes = 2;</code>
+     * @return A list containing the inspectTypeCodes.
+     */
+    java.util.List<java.lang.String>
+        getInspectTypeCodesList();
+    /**
+     * <pre>
+     *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>repeated string inspectTypeCodes = 2;</code>
+     * @return The count of inspectTypeCodes.
+     */
+    int getInspectTypeCodesCount();
+    /**
+     * <pre>
+     *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>repeated string inspectTypeCodes = 2;</code>
+     * @param index The index of the element to return.
+     * @return The inspectTypeCodes at the given index.
+     */
+    java.lang.String getInspectTypeCodes(int index);
+    /**
+     * <pre>
+     *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>repeated string inspectTypeCodes = 2;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the inspectTypeCodes at the given index.
+     */
+    com.google.protobuf.ByteString
+        getInspectTypeCodesBytes(int index);
+
+    /**
+     * <pre>
+     * 检查类型编码  调用机构管理相关配置获取对应编码
+     * </pre>
+     *
+     * <code>optional string inspectProjectCode = 8;</code>
+     * @return Whether the inspectProjectCode field is set.
+     */
+    boolean hasInspectProjectCode();
+    /**
+     * <pre>
+     * 检查类型编码  调用机构管理相关配置获取对应编码
+     * </pre>
+     *
+     * <code>optional string inspectProjectCode = 8;</code>
+     * @return The inspectProjectCode.
+     */
+    java.lang.String getInspectProjectCode();
+    /**
+     * <pre>
+     * 检查类型编码  调用机构管理相关配置获取对应编码
+     * </pre>
+     *
+     * <code>optional string inspectProjectCode = 8;</code>
+     * @return The bytes for inspectProjectCode.
+     */
+    com.google.protobuf.ByteString
+        getInspectProjectCodeBytes();
+
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 3;</code>
+     * @return Whether the clinicCode field is set.
+     */
+    boolean hasClinicCode();
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 3;</code>
+     * @return The clinicCode.
+     */
+    java.lang.String getClinicCode();
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 3;</code>
+     * @return The bytes for clinicCode.
+     */
+    com.google.protobuf.ByteString
+        getClinicCodeBytes();
+
+    /**
+     * <pre>
+     *开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string startTime = 4;</code>
+     * @return Whether the startTime field is set.
+     */
+    boolean hasStartTime();
+    /**
+     * <pre>
+     *开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string startTime = 4;</code>
+     * @return The startTime.
+     */
+    java.lang.String getStartTime();
+    /**
+     * <pre>
+     *开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string startTime = 4;</code>
+     * @return The bytes for startTime.
+     */
+    com.google.protobuf.ByteString
+        getStartTimeBytes();
+
+    /**
+     * <pre>
+     * 结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string endTime = 5;</code>
+     * @return Whether the endTime field is set.
+     */
+    boolean hasEndTime();
+    /**
+     * <pre>
+     * 结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string endTime = 5;</code>
+     * @return The endTime.
+     */
+    java.lang.String getEndTime();
+    /**
+     * <pre>
+     * 结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string endTime = 5;</code>
+     * @return The bytes for endTime.
+     */
+    com.google.protobuf.ByteString
+        getEndTimeBytes();
+
+    /**
+     * <pre>
+     * 当前页  必填
+     * </pre>
+     *
+     * <code>int32 current = 6;</code>
+     * @return The current.
+     */
+    int getCurrent();
+
+    /**
+     * <pre>
+     * &#64;gotags: binding:"required"
+     * 每页显示条数  必填
+     * </pre>
+     *
+     * <code>int32 size = 7;</code>
+     * @return The size.
+     */
+    int getSize();
+
+    /**
+     * <pre>
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     * </pre>
+     *
+     * <code>optional int64 checkStatus = 9;</code>
+     * @return Whether the checkStatus field is set.
+     */
+    boolean hasCheckStatus();
+    /**
+     * <pre>
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     * </pre>
+     *
+     * <code>optional int64 checkStatus = 9;</code>
+     * @return The checkStatus.
+     */
+    long getCheckStatus();
   }
   /**
    * Protobuf type {@code apollo.examination_medical_advice.GetRequest}
@@ -11906,6 +12113,13 @@ public final class ExaminationMedicalAdviceOuterClass {
       super(builder);
     }
     private GetRequest() {
+      patientIds_ = "";
+      inspectTypeCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      inspectProjectCode_ = "";
+      clinicCode_ = "";
+      startTime_ = "";
+      endTime_ = "";
     }
 
     @java.lang.Override
@@ -11928,19 +12142,399 @@ public final class ExaminationMedicalAdviceOuterClass {
               apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetRequest.class, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetRequest.Builder.class);
     }
 
-    public static final int MEDICAL_RECORD_ID_FIELD_NUMBER = 1;
-    private long medicalRecordId_ = 0L;
+    private int bitField0_;
+    public static final int PATIENTIDS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientIds_ = "";
     /**
      * <pre>
-     * 病历id
+     *患者id
      * </pre>
      *
-     * <code>int64 medical_record_id = 1;</code>
-     * @return The medicalRecordId.
+     * <code>string patientIds = 1;</code>
+     * @return The patientIds.
      */
     @java.lang.Override
-    public long getMedicalRecordId() {
-      return medicalRecordId_;
+    public java.lang.String getPatientIds() {
+      java.lang.Object ref = patientIds_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientIds_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patientIds = 1;</code>
+     * @return The bytes for patientIds.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdsBytes() {
+      java.lang.Object ref = patientIds_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientIds_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int INSPECTTYPECODES_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList inspectTypeCodes_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>repeated string inspectTypeCodes = 2;</code>
+     * @return A list containing the inspectTypeCodes.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getInspectTypeCodesList() {
+      return inspectTypeCodes_;
+    }
+    /**
+     * <pre>
+     *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>repeated string inspectTypeCodes = 2;</code>
+     * @return The count of inspectTypeCodes.
+     */
+    public int getInspectTypeCodesCount() {
+      return inspectTypeCodes_.size();
+    }
+    /**
+     * <pre>
+     *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>repeated string inspectTypeCodes = 2;</code>
+     * @param index The index of the element to return.
+     * @return The inspectTypeCodes at the given index.
+     */
+    public java.lang.String getInspectTypeCodes(int index) {
+      return inspectTypeCodes_.get(index);
+    }
+    /**
+     * <pre>
+     *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>repeated string inspectTypeCodes = 2;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the inspectTypeCodes at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getInspectTypeCodesBytes(int index) {
+      return inspectTypeCodes_.getByteString(index);
+    }
+
+    public static final int INSPECTPROJECTCODE_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object inspectProjectCode_ = "";
+    /**
+     * <pre>
+     * 检查类型编码  调用机构管理相关配置获取对应编码
+     * </pre>
+     *
+     * <code>optional string inspectProjectCode = 8;</code>
+     * @return Whether the inspectProjectCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasInspectProjectCode() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 检查类型编码  调用机构管理相关配置获取对应编码
+     * </pre>
+     *
+     * <code>optional string inspectProjectCode = 8;</code>
+     * @return The inspectProjectCode.
+     */
+    @java.lang.Override
+    public java.lang.String getInspectProjectCode() {
+      java.lang.Object ref = inspectProjectCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        inspectProjectCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 检查类型编码  调用机构管理相关配置获取对应编码
+     * </pre>
+     *
+     * <code>optional string inspectProjectCode = 8;</code>
+     * @return The bytes for inspectProjectCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getInspectProjectCodeBytes() {
+      java.lang.Object ref = inspectProjectCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        inspectProjectCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CLINICCODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object clinicCode_ = "";
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 3;</code>
+     * @return Whether the clinicCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasClinicCode() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 3;</code>
+     * @return The clinicCode.
+     */
+    @java.lang.Override
+    public java.lang.String getClinicCode() {
+      java.lang.Object ref = clinicCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        clinicCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>optional string clinicCode = 3;</code>
+     * @return The bytes for clinicCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getClinicCodeBytes() {
+      java.lang.Object ref = clinicCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        clinicCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int STARTTIME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object startTime_ = "";
+    /**
+     * <pre>
+     *开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string startTime = 4;</code>
+     * @return Whether the startTime field is set.
+     */
+    @java.lang.Override
+    public boolean hasStartTime() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     *开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string startTime = 4;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public java.lang.String getStartTime() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        startTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string startTime = 4;</code>
+     * @return The bytes for startTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStartTimeBytes() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        startTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ENDTIME_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object endTime_ = "";
+    /**
+     * <pre>
+     * 结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string endTime = 5;</code>
+     * @return Whether the endTime field is set.
+     */
+    @java.lang.Override
+    public boolean hasEndTime() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     * 结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string endTime = 5;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public java.lang.String getEndTime() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        endTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string endTime = 5;</code>
+     * @return The bytes for endTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEndTimeBytes() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        endTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CURRENT_FIELD_NUMBER = 6;
+    private int current_ = 0;
+    /**
+     * <pre>
+     * 当前页  必填
+     * </pre>
+     *
+     * <code>int32 current = 6;</code>
+     * @return The current.
+     */
+    @java.lang.Override
+    public int getCurrent() {
+      return current_;
+    }
+
+    public static final int SIZE_FIELD_NUMBER = 7;
+    private int size_ = 0;
+    /**
+     * <pre>
+     * &#64;gotags: binding:"required"
+     * 每页显示条数  必填
+     * </pre>
+     *
+     * <code>int32 size = 7;</code>
+     * @return The size.
+     */
+    @java.lang.Override
+    public int getSize() {
+      return size_;
+    }
+
+    public static final int CHECKSTATUS_FIELD_NUMBER = 9;
+    private long checkStatus_ = 0L;
+    /**
+     * <pre>
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     * </pre>
+     *
+     * <code>optional int64 checkStatus = 9;</code>
+     * @return Whether the checkStatus field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckStatus() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <pre>
+     *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+     * </pre>
+     *
+     * <code>optional int64 checkStatus = 9;</code>
+     * @return The checkStatus.
+     */
+    @java.lang.Override
+    public long getCheckStatus() {
+      return checkStatus_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -11957,8 +12551,32 @@ public final class ExaminationMedicalAdviceOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (medicalRecordId_ != 0L) {
-        output.writeInt64(1, medicalRecordId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientIds_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, patientIds_);
+      }
+      for (int i = 0; i < inspectTypeCodes_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, inspectTypeCodes_.getRaw(i));
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, clinicCode_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, startTime_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, endTime_);
+      }
+      if (current_ != 0) {
+        output.writeInt32(6, current_);
+      }
+      if (size_ != 0) {
+        output.writeInt32(7, size_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, inspectProjectCode_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        output.writeInt64(9, checkStatus_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -11969,9 +12587,40 @@ public final class ExaminationMedicalAdviceOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (medicalRecordId_ != 0L) {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientIds_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, patientIds_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < inspectTypeCodes_.size(); i++) {
+          dataSize += computeStringSizeNoTag(inspectTypeCodes_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getInspectTypeCodesList().size();
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, clinicCode_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, startTime_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, endTime_);
+      }
+      if (current_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, medicalRecordId_);
+          .computeInt32Size(6, current_);
+      }
+      if (size_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(7, size_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, inspectProjectCode_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(9, checkStatus_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -11988,8 +12637,39 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetRequest other = (apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetRequest) obj;
 
-      if (getMedicalRecordId()
-          != other.getMedicalRecordId()) return false;
+      if (!getPatientIds()
+          .equals(other.getPatientIds())) return false;
+      if (!getInspectTypeCodesList()
+          .equals(other.getInspectTypeCodesList())) return false;
+      if (hasInspectProjectCode() != other.hasInspectProjectCode()) return false;
+      if (hasInspectProjectCode()) {
+        if (!getInspectProjectCode()
+            .equals(other.getInspectProjectCode())) return false;
+      }
+      if (hasClinicCode() != other.hasClinicCode()) return false;
+      if (hasClinicCode()) {
+        if (!getClinicCode()
+            .equals(other.getClinicCode())) return false;
+      }
+      if (hasStartTime() != other.hasStartTime()) return false;
+      if (hasStartTime()) {
+        if (!getStartTime()
+            .equals(other.getStartTime())) return false;
+      }
+      if (hasEndTime() != other.hasEndTime()) return false;
+      if (hasEndTime()) {
+        if (!getEndTime()
+            .equals(other.getEndTime())) return false;
+      }
+      if (getCurrent()
+          != other.getCurrent()) return false;
+      if (getSize()
+          != other.getSize()) return false;
+      if (hasCheckStatus() != other.hasCheckStatus()) return false;
+      if (hasCheckStatus()) {
+        if (getCheckStatus()
+            != other.getCheckStatus()) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12001,9 +12681,37 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MEDICAL_RECORD_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getMedicalRecordId());
+      hash = (37 * hash) + PATIENTIDS_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientIds().hashCode();
+      if (getInspectTypeCodesCount() > 0) {
+        hash = (37 * hash) + INSPECTTYPECODES_FIELD_NUMBER;
+        hash = (53 * hash) + getInspectTypeCodesList().hashCode();
+      }
+      if (hasInspectProjectCode()) {
+        hash = (37 * hash) + INSPECTPROJECTCODE_FIELD_NUMBER;
+        hash = (53 * hash) + getInspectProjectCode().hashCode();
+      }
+      if (hasClinicCode()) {
+        hash = (37 * hash) + CLINICCODE_FIELD_NUMBER;
+        hash = (53 * hash) + getClinicCode().hashCode();
+      }
+      if (hasStartTime()) {
+        hash = (37 * hash) + STARTTIME_FIELD_NUMBER;
+        hash = (53 * hash) + getStartTime().hashCode();
+      }
+      if (hasEndTime()) {
+        hash = (37 * hash) + ENDTIME_FIELD_NUMBER;
+        hash = (53 * hash) + getEndTime().hashCode();
+      }
+      hash = (37 * hash) + CURRENT_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrent();
+      hash = (37 * hash) + SIZE_FIELD_NUMBER;
+      hash = (53 * hash) + getSize();
+      if (hasCheckStatus()) {
+        hash = (37 * hash) + CHECKSTATUS_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getCheckStatus());
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12135,7 +12843,16 @@ public final class ExaminationMedicalAdviceOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        medicalRecordId_ = 0L;
+        patientIds_ = "";
+        inspectTypeCodes_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        inspectProjectCode_ = "";
+        clinicCode_ = "";
+        startTime_ = "";
+        endTime_ = "";
+        current_ = 0;
+        size_ = 0;
+        checkStatus_ = 0L;
         return this;
       }
 
@@ -12170,8 +12887,40 @@ public final class ExaminationMedicalAdviceOuterClass {
       private void buildPartial0(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.medicalRecordId_ = medicalRecordId_;
+          result.patientIds_ = patientIds_;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          inspectTypeCodes_.makeImmutable();
+          result.inspectTypeCodes_ = inspectTypeCodes_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.inspectProjectCode_ = inspectProjectCode_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.clinicCode_ = clinicCode_;
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.startTime_ = startTime_;
+          to_bitField0_ |= 0x00000004;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.endTime_ = endTime_;
+          to_bitField0_ |= 0x00000008;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.current_ = current_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.size_ = size_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.checkStatus_ = checkStatus_;
+          to_bitField0_ |= 0x00000010;
+        }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -12218,8 +12967,49 @@ public final class ExaminationMedicalAdviceOuterClass {
 
       public Builder mergeFrom(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetRequest other) {
         if (other == apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetRequest.getDefaultInstance()) return this;
-        if (other.getMedicalRecordId() != 0L) {
-          setMedicalRecordId(other.getMedicalRecordId());
+        if (!other.getPatientIds().isEmpty()) {
+          patientIds_ = other.patientIds_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.inspectTypeCodes_.isEmpty()) {
+          if (inspectTypeCodes_.isEmpty()) {
+            inspectTypeCodes_ = other.inspectTypeCodes_;
+            bitField0_ |= 0x00000002;
+          } else {
+            ensureInspectTypeCodesIsMutable();
+            inspectTypeCodes_.addAll(other.inspectTypeCodes_);
+          }
+          onChanged();
+        }
+        if (other.hasInspectProjectCode()) {
+          inspectProjectCode_ = other.inspectProjectCode_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (other.hasClinicCode()) {
+          clinicCode_ = other.clinicCode_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (other.hasStartTime()) {
+          startTime_ = other.startTime_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (other.hasEndTime()) {
+          endTime_ = other.endTime_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (other.getCurrent() != 0) {
+          setCurrent(other.getCurrent());
+        }
+        if (other.getSize() != 0) {
+          setSize(other.getSize());
+        }
+        if (other.hasCheckStatus()) {
+          setCheckStatus(other.getCheckStatus());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -12247,11 +13037,52 @@ public final class ExaminationMedicalAdviceOuterClass {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                medicalRecordId_ = input.readInt64();
+              case 10: {
+                patientIds_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
+              case 18: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureInspectTypeCodesIsMutable();
+                inspectTypeCodes_.add(s);
+                break;
+              } // case 18
+              case 26: {
+                clinicCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 26
+              case 34: {
+                startTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 34
+              case 42: {
+                endTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 42
+              case 48: {
+                current_ = input.readInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 48
+              case 56: {
+                size_ = input.readInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 56
+              case 66: {
+                inspectProjectCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 66
+              case 72: {
+                checkStatus_ = input.readInt64();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -12269,46 +13100,800 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
       private int bitField0_;
 
-      private long medicalRecordId_ ;
+      private java.lang.Object patientIds_ = "";
       /**
        * <pre>
-       * 病历id
+       *患者id
        * </pre>
        *
-       * <code>int64 medical_record_id = 1;</code>
-       * @return The medicalRecordId.
+       * <code>string patientIds = 1;</code>
+       * @return The patientIds.
        */
-      @java.lang.Override
-      public long getMedicalRecordId() {
-        return medicalRecordId_;
+      public java.lang.String getPatientIds() {
+        java.lang.Object ref = patientIds_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientIds_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       * 病历id
+       *患者id
        * </pre>
        *
-       * <code>int64 medical_record_id = 1;</code>
-       * @param value The medicalRecordId to set.
+       * <code>string patientIds = 1;</code>
+       * @return The bytes for patientIds.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdsBytes() {
+        java.lang.Object ref = patientIds_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientIds_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patientIds = 1;</code>
+       * @param value The patientIds to set.
        * @return This builder for chaining.
        */
-      public Builder setMedicalRecordId(long value) {
-
-        medicalRecordId_ = value;
+      public Builder setPatientIds(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientIds_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 病历id
+       *患者id
        * </pre>
        *
-       * <code>int64 medical_record_id = 1;</code>
+       * <code>string patientIds = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMedicalRecordId() {
+      public Builder clearPatientIds() {
+        patientIds_ = getDefaultInstance().getPatientIds();
         bitField0_ = (bitField0_ & ~0x00000001);
-        medicalRecordId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patientIds = 1;</code>
+       * @param value The bytes for patientIds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdsBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientIds_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList inspectTypeCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureInspectTypeCodesIsMutable() {
+        if (!inspectTypeCodes_.isModifiable()) {
+          inspectTypeCodes_ = new com.google.protobuf.LazyStringArrayList(inspectTypeCodes_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <pre>
+       *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>repeated string inspectTypeCodes = 2;</code>
+       * @return A list containing the inspectTypeCodes.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getInspectTypeCodesList() {
+        inspectTypeCodes_.makeImmutable();
+        return inspectTypeCodes_;
+      }
+      /**
+       * <pre>
+       *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>repeated string inspectTypeCodes = 2;</code>
+       * @return The count of inspectTypeCodes.
+       */
+      public int getInspectTypeCodesCount() {
+        return inspectTypeCodes_.size();
+      }
+      /**
+       * <pre>
+       *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>repeated string inspectTypeCodes = 2;</code>
+       * @param index The index of the element to return.
+       * @return The inspectTypeCodes at the given index.
+       */
+      public java.lang.String getInspectTypeCodes(int index) {
+        return inspectTypeCodes_.get(index);
+      }
+      /**
+       * <pre>
+       *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>repeated string inspectTypeCodes = 2;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the inspectTypeCodes at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getInspectTypeCodesBytes(int index) {
+        return inspectTypeCodes_.getByteString(index);
+      }
+      /**
+       * <pre>
+       *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>repeated string inspectTypeCodes = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The inspectTypeCodes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectTypeCodes(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureInspectTypeCodesIsMutable();
+        inspectTypeCodes_.set(index, value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>repeated string inspectTypeCodes = 2;</code>
+       * @param value The inspectTypeCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addInspectTypeCodes(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureInspectTypeCodesIsMutable();
+        inspectTypeCodes_.add(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>repeated string inspectTypeCodes = 2;</code>
+       * @param values The inspectTypeCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllInspectTypeCodes(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureInspectTypeCodesIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, inspectTypeCodes_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>repeated string inspectTypeCodes = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInspectTypeCodes() {
+        inspectTypeCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000002);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>repeated string inspectTypeCodes = 2;</code>
+       * @param value The bytes of the inspectTypeCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addInspectTypeCodesBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureInspectTypeCodesIsMutable();
+        inspectTypeCodes_.add(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object inspectProjectCode_ = "";
+      /**
+       * <pre>
+       * 检查类型编码  调用机构管理相关配置获取对应编码
+       * </pre>
+       *
+       * <code>optional string inspectProjectCode = 8;</code>
+       * @return Whether the inspectProjectCode field is set.
+       */
+      public boolean hasInspectProjectCode() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       * 检查类型编码  调用机构管理相关配置获取对应编码
+       * </pre>
+       *
+       * <code>optional string inspectProjectCode = 8;</code>
+       * @return The inspectProjectCode.
+       */
+      public java.lang.String getInspectProjectCode() {
+        java.lang.Object ref = inspectProjectCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          inspectProjectCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查类型编码  调用机构管理相关配置获取对应编码
+       * </pre>
+       *
+       * <code>optional string inspectProjectCode = 8;</code>
+       * @return The bytes for inspectProjectCode.
+       */
+      public com.google.protobuf.ByteString
+          getInspectProjectCodeBytes() {
+        java.lang.Object ref = inspectProjectCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          inspectProjectCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查类型编码  调用机构管理相关配置获取对应编码
+       * </pre>
+       *
+       * <code>optional string inspectProjectCode = 8;</code>
+       * @param value The inspectProjectCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectProjectCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        inspectProjectCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查类型编码  调用机构管理相关配置获取对应编码
+       * </pre>
+       *
+       * <code>optional string inspectProjectCode = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInspectProjectCode() {
+        inspectProjectCode_ = getDefaultInstance().getInspectProjectCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查类型编码  调用机构管理相关配置获取对应编码
+       * </pre>
+       *
+       * <code>optional string inspectProjectCode = 8;</code>
+       * @param value The bytes for inspectProjectCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectProjectCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        inspectProjectCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object clinicCode_ = "";
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>optional string clinicCode = 3;</code>
+       * @return Whether the clinicCode field is set.
+       */
+      public boolean hasClinicCode() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>optional string clinicCode = 3;</code>
+       * @return The clinicCode.
+       */
+      public java.lang.String getClinicCode() {
+        java.lang.Object ref = clinicCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          clinicCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>optional string clinicCode = 3;</code>
+       * @return The bytes for clinicCode.
+       */
+      public com.google.protobuf.ByteString
+          getClinicCodeBytes() {
+        java.lang.Object ref = clinicCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          clinicCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>optional string clinicCode = 3;</code>
+       * @param value The clinicCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        clinicCode_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>optional string clinicCode = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClinicCode() {
+        clinicCode_ = getDefaultInstance().getClinicCode();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>optional string clinicCode = 3;</code>
+       * @param value The bytes for clinicCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        clinicCode_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object startTime_ = "";
+      /**
+       * <pre>
+       *开始时间  2023-09-11 15:33
+       * </pre>
+       *
+       * <code>optional string startTime = 4;</code>
+       * @return Whether the startTime field is set.
+       */
+      public boolean hasStartTime() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       *开始时间  2023-09-11 15:33
+       * </pre>
+       *
+       * <code>optional string startTime = 4;</code>
+       * @return The startTime.
+       */
+      public java.lang.String getStartTime() {
+        java.lang.Object ref = startTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          startTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *开始时间  2023-09-11 15:33
+       * </pre>
+       *
+       * <code>optional string startTime = 4;</code>
+       * @return The bytes for startTime.
+       */
+      public com.google.protobuf.ByteString
+          getStartTimeBytes() {
+        java.lang.Object ref = startTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          startTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *开始时间  2023-09-11 15:33
+       * </pre>
+       *
+       * <code>optional string startTime = 4;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        startTime_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *开始时间  2023-09-11 15:33
+       * </pre>
+       *
+       * <code>optional string startTime = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        startTime_ = getDefaultInstance().getStartTime();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *开始时间  2023-09-11 15:33
+       * </pre>
+       *
+       * <code>optional string startTime = 4;</code>
+       * @param value The bytes for startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        startTime_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object endTime_ = "";
+      /**
+       * <pre>
+       * 结束时间  2023-09-11 19:33
+       * </pre>
+       *
+       * <code>optional string endTime = 5;</code>
+       * @return Whether the endTime field is set.
+       */
+      public boolean hasEndTime() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       * 结束时间  2023-09-11 19:33
+       * </pre>
+       *
+       * <code>optional string endTime = 5;</code>
+       * @return The endTime.
+       */
+      public java.lang.String getEndTime() {
+        java.lang.Object ref = endTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          endTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 结束时间  2023-09-11 19:33
+       * </pre>
+       *
+       * <code>optional string endTime = 5;</code>
+       * @return The bytes for endTime.
+       */
+      public com.google.protobuf.ByteString
+          getEndTimeBytes() {
+        java.lang.Object ref = endTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          endTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 结束时间  2023-09-11 19:33
+       * </pre>
+       *
+       * <code>optional string endTime = 5;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        endTime_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 结束时间  2023-09-11 19:33
+       * </pre>
+       *
+       * <code>optional string endTime = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        endTime_ = getDefaultInstance().getEndTime();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 结束时间  2023-09-11 19:33
+       * </pre>
+       *
+       * <code>optional string endTime = 5;</code>
+       * @param value The bytes for endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        endTime_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private int current_ ;
+      /**
+       * <pre>
+       * 当前页  必填
+       * </pre>
+       *
+       * <code>int32 current = 6;</code>
+       * @return The current.
+       */
+      @java.lang.Override
+      public int getCurrent() {
+        return current_;
+      }
+      /**
+       * <pre>
+       * 当前页  必填
+       * </pre>
+       *
+       * <code>int32 current = 6;</code>
+       * @param value The current to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrent(int value) {
+
+        current_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前页  必填
+       * </pre>
+       *
+       * <code>int32 current = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurrent() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        current_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int size_ ;
+      /**
+       * <pre>
+       * &#64;gotags: binding:"required"
+       * 每页显示条数  必填
+       * </pre>
+       *
+       * <code>int32 size = 7;</code>
+       * @return The size.
+       */
+      @java.lang.Override
+      public int getSize() {
+        return size_;
+      }
+      /**
+       * <pre>
+       * &#64;gotags: binding:"required"
+       * 每页显示条数  必填
+       * </pre>
+       *
+       * <code>int32 size = 7;</code>
+       * @param value The size to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSize(int value) {
+
+        size_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * &#64;gotags: binding:"required"
+       * 每页显示条数  必填
+       * </pre>
+       *
+       * <code>int32 size = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSize() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        size_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long checkStatus_ ;
+      /**
+       * <pre>
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       * </pre>
+       *
+       * <code>optional int64 checkStatus = 9;</code>
+       * @return Whether the checkStatus field is set.
+       */
+      @java.lang.Override
+      public boolean hasCheckStatus() {
+        return ((bitField0_ & 0x00000100) != 0);
+      }
+      /**
+       * <pre>
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       * </pre>
+       *
+       * <code>optional int64 checkStatus = 9;</code>
+       * @return The checkStatus.
+       */
+      @java.lang.Override
+      public long getCheckStatus() {
+        return checkStatus_;
+      }
+      /**
+       * <pre>
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       * </pre>
+       *
+       * <code>optional int64 checkStatus = 9;</code>
+       * @param value The checkStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckStatus(long value) {
+
+        checkStatus_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+       * </pre>
+       *
+       * <code>optional int64 checkStatus = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckStatus() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        checkStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -15617,34 +17202,40 @@ public final class ExaminationMedicalAdviceOuterClass {
       "atus\030\034 \001(\003\"t\n\013GetResponse\022P\n\005items\030\001 \003(\013" +
       "2A.apollo.examination_medical_advice.Exa" +
       "minationMedicalAdviceResult\022\023\n\013update_ti" +
-      "me\030\002 \001(\t\"\'\n\nGetRequest\022\031\n\021medical_record" +
-      "_id\030\001 \001(\003\"\033\n\007CheckID\022\020\n\010check_id\030\001 \001(\t\"e" +
-      "\n\016InspectionSite\022\n\n\002id\030\001 \001(\003\022\014\n\004site\030\002 \001" +
-      "(\t\022\017\n\007creator\030\003 \001(\t\022\023\n\013create_time\030\004 \001(\t" +
-      "\022\023\n\013update_time\030\005 \001(\t\"W\n\023GetSiteListResp" +
-      "onse\022@\n\005items\030\001 \003(\01321.apollo.examination" +
-      "_medical_advice.InspectionSite\"\"\n\022GetSit" +
-      "eListRequest\022\014\n\004site\030\001 \001(\t2\365\004\n\037Examinati" +
-      "onMedicalAdviceService\022\230\001\n\006Create\0220.apol" +
-      "lo.examination_medical_advice.CreateRequ" +
-      "est\0321.apollo.examination_medical_advice." +
-      "CreateResponse\")\202\323\344\223\002#\"\036/v1/examination_" +
-      "medical_advice:\001*\022f\n\003Get\022-.apollo.examin" +
-      "ation_medical_advice.GetRequest\032..apollo" +
-      ".examination_medical_advice.GetResponse\"" +
-      "\000\022\231\001\n\013GetSiteList\0225.apollo.examination_m" +
-      "edical_advice.GetSiteListRequest\0326.apoll" +
-      "o.examination_medical_advice.GetSiteList" +
-      "Response\"\033\202\323\344\223\002\025\022\023/v1/inspection_site\022\262\001" +
-      "\n\014CreateUpdate\0226.apollo.examination_medi" +
-      "cal_advice.CreateUpdateRequest\0321.apollo." +
-      "examination_medical_advice.CreateRespons" +
-      "e\"7\202\323\344\223\0021\",/v1/examination_medical_advic" +
-      "e/create_update:\001*B\214\001\n!apollo.examinatio" +
-      "n_medical_adviceB\"ExaminationMedicalAdvi" +
-      "ceOuterClassZCgitlab.yzygs.com/physician" +
-      "/idl/go/apollo/examination_medical_advic" +
-      "eb\006proto3"
+      "me\030\002 \001(\t\"\253\002\n\nGetRequest\022\022\n\npatientIds\030\001 " +
+      "\001(\t\022\030\n\020inspectTypeCodes\030\002 \003(\t\022\037\n\022inspect" +
+      "ProjectCode\030\010 \001(\tH\000\210\001\001\022\027\n\nclinicCode\030\003 \001" +
+      "(\tH\001\210\001\001\022\026\n\tstartTime\030\004 \001(\tH\002\210\001\001\022\024\n\007endTi" +
+      "me\030\005 \001(\tH\003\210\001\001\022\017\n\007current\030\006 \001(\005\022\014\n\004size\030\007" +
+      " \001(\005\022\030\n\013checkStatus\030\t \001(\003H\004\210\001\001B\025\n\023_inspe" +
+      "ctProjectCodeB\r\n\013_clinicCodeB\014\n\n_startTi" +
+      "meB\n\n\010_endTimeB\016\n\014_checkStatus\"\033\n\007CheckI" +
+      "D\022\020\n\010check_id\030\001 \001(\t\"e\n\016InspectionSite\022\n\n" +
+      "\002id\030\001 \001(\003\022\014\n\004site\030\002 \001(\t\022\017\n\007creator\030\003 \001(\t" +
+      "\022\023\n\013create_time\030\004 \001(\t\022\023\n\013update_time\030\005 \001" +
+      "(\t\"W\n\023GetSiteListResponse\022@\n\005items\030\001 \003(\013" +
+      "21.apollo.examination_medical_advice.Ins" +
+      "pectionSite\"\"\n\022GetSiteListRequest\022\014\n\004sit" +
+      "e\030\001 \001(\t2\365\004\n\037ExaminationMedicalAdviceServ" +
+      "ice\022\230\001\n\006Create\0220.apollo.examination_medi" +
+      "cal_advice.CreateRequest\0321.apollo.examin" +
+      "ation_medical_advice.CreateResponse\")\202\323\344" +
+      "\223\002#\"\036/v1/examination_medical_advice:\001*\022f" +
+      "\n\003Get\022-.apollo.examination_medical_advic" +
+      "e.GetRequest\032..apollo.examination_medica" +
+      "l_advice.GetResponse\"\000\022\231\001\n\013GetSiteList\0225" +
+      ".apollo.examination_medical_advice.GetSi" +
+      "teListRequest\0326.apollo.examination_medic" +
+      "al_advice.GetSiteListResponse\"\033\202\323\344\223\002\025\022\023/" +
+      "v1/inspection_site\022\262\001\n\014CreateUpdate\0226.ap" +
+      "ollo.examination_medical_advice.CreateUp" +
+      "dateRequest\0321.apollo.examination_medical" +
+      "_advice.CreateResponse\"7\202\323\344\223\0021\",/v1/exam" +
+      "ination_medical_advice/create_update:\001*B" +
+      "\214\001\n!apollo.examination_medical_adviceB\"E" +
+      "xaminationMedicalAdviceOuterClassZCgitla" +
+      "b.yzygs.com/physician/idl/go/apollo/exam" +
+      "ination_medical_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -15693,7 +17284,7 @@ public final class ExaminationMedicalAdviceOuterClass {
     internal_static_apollo_examination_medical_advice_GetRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_GetRequest_descriptor,
-        new java.lang.String[] { "MedicalRecordId", });
+        new java.lang.String[] { "PatientIds", "InspectTypeCodes", "InspectProjectCode", "ClinicCode", "StartTime", "EndTime", "Current", "Size", "CheckStatus", "InspectProjectCode", "ClinicCode", "StartTime", "EndTime", "CheckStatus", });
     internal_static_apollo_examination_medical_advice_CheckID_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_examination_medical_advice_CheckID_fieldAccessorTable = new
