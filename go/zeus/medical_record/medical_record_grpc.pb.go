@@ -9,6 +9,7 @@ package medical_record
 import (
 	context "context"
 	medical_record "gitlab.yzygs.com/physician/idl/go/apollo/medical_record"
+	device "gitlab.yzygs.com/physician/idl/go/device"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -35,6 +36,7 @@ type MedicalRecordServiceClient interface {
 	GetMedicalRecordList(ctx context.Context, in *medical_record.GetMedicalRecordListRequest, opts ...grpc.CallOption) (*medical_record.GetMedicalRecordListResponse, error)
 	// 根据患者id获取详情
 	GetByPatientId(ctx context.Context, in *medical_record.GetByPatientIdRequest, opts ...grpc.CallOption) (*medical_record.MedicalRecord, error)
+	GetCheckList(ctx context.Context, in *device.DtoParamRequest, opts ...grpc.CallOption) (*device.CheckInfoListVoPageResponse, error)
 }
 
 type medicalRecordServiceClient struct {
@@ -99,6 +101,15 @@ func (c *medicalRecordServiceClient) GetByPatientId(ctx context.Context, in *med
 	return out, nil
 }
 
+func (c *medicalRecordServiceClient) GetCheckList(ctx context.Context, in *device.DtoParamRequest, opts ...grpc.CallOption) (*device.CheckInfoListVoPageResponse, error) {
+	out := new(device.CheckInfoListVoPageResponse)
+	err := c.cc.Invoke(ctx, "/zeus.medical_record.MedicalRecordService/GetCheckList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MedicalRecordServiceServer is the server API for MedicalRecordService service.
 // All implementations must embed UnimplementedMedicalRecordServiceServer
 // for forward compatibility
@@ -115,6 +126,7 @@ type MedicalRecordServiceServer interface {
 	GetMedicalRecordList(context.Context, *medical_record.GetMedicalRecordListRequest) (*medical_record.GetMedicalRecordListResponse, error)
 	// 根据患者id获取详情
 	GetByPatientId(context.Context, *medical_record.GetByPatientIdRequest) (*medical_record.MedicalRecord, error)
+	GetCheckList(context.Context, *device.DtoParamRequest) (*device.CheckInfoListVoPageResponse, error)
 	mustEmbedUnimplementedMedicalRecordServiceServer()
 }
 
@@ -139,6 +151,9 @@ func (UnimplementedMedicalRecordServiceServer) GetMedicalRecordList(context.Cont
 }
 func (UnimplementedMedicalRecordServiceServer) GetByPatientId(context.Context, *medical_record.GetByPatientIdRequest) (*medical_record.MedicalRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetByPatientId not implemented")
+}
+func (UnimplementedMedicalRecordServiceServer) GetCheckList(context.Context, *device.DtoParamRequest) (*device.CheckInfoListVoPageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetCheckList not implemented")
 }
 func (UnimplementedMedicalRecordServiceServer) mustEmbedUnimplementedMedicalRecordServiceServer() {}
 
@@ -261,6 +276,24 @@ func _MedicalRecordService_GetByPatientId_Handler(srv interface{}, ctx context.C
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MedicalRecordService_GetCheckList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(device.DtoParamRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalRecordServiceServer).GetCheckList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.medical_record.MedicalRecordService/GetCheckList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalRecordServiceServer).GetCheckList(ctx, req.(*device.DtoParamRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MedicalRecordService_ServiceDesc is the grpc.ServiceDesc for MedicalRecordService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -291,6 +324,10 @@ var MedicalRecordService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetByPatientId",
 			Handler:    _MedicalRecordService_GetByPatientId_Handler,
+		},
+		{
+			MethodName: "GetCheckList",
+			Handler:    _MedicalRecordService_GetCheckList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
