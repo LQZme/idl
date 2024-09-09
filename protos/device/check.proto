@@ -49,6 +49,15 @@ service CheckService {
         };
     };
 
+    // 根据参数查询检查列表
+    rpc QueryListByParam(DtoParamRequest) returns (CheckInfoListVoPageResponse) {
+        option (google.api.http) = {
+            post: "/infrared-check/clinicCheck/queryListByParam"
+            body: "*"
+        };
+    };
+
+
     // 设备检查创建接口
     rpc CreateDeviceCheckRecord(CreateCheckRecordInsertDtoRequest) returns (CheckRecordVo) {
         option (google.api.http) = {
@@ -227,6 +236,32 @@ message DeviceCheckQueryDtoRequest {
     //检查类别 1.红外检查 2.舌面检查 3.脉诊检查
     optional int64 checkType = 10;
 }
+
+
+message DtoParamRequest{
+    //患者id集合
+    repeated string patientIds = 1;
+    //检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+    repeated string inspectTypeCodes = 2;
+    // 检查类型编码  调用机构管理相关配置获取对应编码
+    optional string inspectProjectCode = 8;
+    //机构code
+    optional string clinicCode = 3;
+    //开始时间  2023-09-11 15:33
+    optional string startTime = 4;
+    // 结束时间  2023-09-11 19:33
+    optional string endTime = 5;
+    // 当前页  必填
+    int32 current = 6;
+    // @gotags: binding:"required"
+    // 每页显示条数  必填
+    int32 size = 7;
+    //检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
+    optional int64 checkStatus = 9;
+    //就诊单号
+    optional string visitNo = 10;
+}
+
 
 
 // 红外舌面检查列表返回vo
