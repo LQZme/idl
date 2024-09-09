@@ -5102,6 +5102,39 @@
 				]
 			}
 		},
+		"/openapi/v1/report/summary_list": {
+			"post": {
+				"operationId": "Openapi_GetSuWenAndHisReport",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1GetSuWenAndHisReportRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1GetSuWenAndHisReportResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取素问报告及his报告",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/report/{report_id}": {
 			"get": {
 				"operationId": "Openapi_InfraredMedicalReport",
@@ -56663,6 +56696,47 @@
 			},
 			"type": "object"
 		},
+		"v1GetSuWenAndHisReportRequest": {
+			"properties": {
+				"page": {
+					"format": "int64",
+					"title": "页码",
+					"type": "string"
+				},
+				"page_size": {
+					"format": "int64",
+					"title": "页大小",
+					"type": "string"
+				},
+				"phone": {
+					"title": "his 患者手机号",
+					"type": "string"
+				},
+				"uuid": {
+					"title": "素问患者id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1GetSuWenAndHisReportResponse": {
+			"properties": {
+				"reports": {
+					"items": {
+						"$ref": "#/definitions/v1ReportInfo",
+						"type": "object"
+					},
+					"title": "报告主体",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"v1GetTAlgoRecordDataResp": {
 			"properties": {
 				"algoData": {
@@ -56719,6 +56793,49 @@
 			"properties": {
 				"report_detail_data": {
 					"title": "报告数据",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1ReportInfo": {
+			"properties": {
+				"check_id": {
+					"title": "检查id（包含his、素问）",
+					"type": "string"
+				},
+				"check_type": {
+					"format": "int64",
+					"title": "检查类型 3:头面 5：全身 10舌面 11脉诊 12经络 13脑卒中 14乳腺",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id（包含his、素问）",
+					"type": "string"
+				},
+				"pdf_url": {
+					"title": "报告url",
+					"type": "string"
+				},
+				"report_id": {
+					"title": "报告id",
+					"type": "string"
+				},
+				"report_name": {
+					"title": "报告名称、his无",
+					"type": "string"
+				},
+				"report_time": {
+					"title": "报告发布时间",
+					"type": "string"
+				},
+				"report_version": {
+					"title": "报告版本",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "发布状态",
 					"type": "string"
 				}
 			},
