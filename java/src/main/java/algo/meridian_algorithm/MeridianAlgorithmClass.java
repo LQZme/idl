@@ -222,23 +222,47 @@ public final class MeridianAlgorithmClass {
 
     /**
      * <pre>
-     *原始数据
+     *原始电阻值数据
      * </pre>
      *
-     * <code>string original_data = 8;</code>
-     * @return The originalData.
+     * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
      */
-    java.lang.String getOriginalData();
+    java.util.List<meridian_algorithm.MeridianAlgorithmClass.Resistance> 
+        getOriginalDataList();
     /**
      * <pre>
-     *原始数据
+     *原始电阻值数据
      * </pre>
      *
-     * <code>string original_data = 8;</code>
-     * @return The bytes for originalData.
+     * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
      */
-    com.google.protobuf.ByteString
-        getOriginalDataBytes();
+    meridian_algorithm.MeridianAlgorithmClass.Resistance getOriginalData(int index);
+    /**
+     * <pre>
+     *原始电阻值数据
+     * </pre>
+     *
+     * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+     */
+    int getOriginalDataCount();
+    /**
+     * <pre>
+     *原始电阻值数据
+     * </pre>
+     *
+     * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+     */
+    java.util.List<? extends meridian_algorithm.MeridianAlgorithmClass.ResistanceOrBuilder> 
+        getOriginalDataOrBuilderList();
+    /**
+     * <pre>
+     *原始电阻值数据
+     * </pre>
+     *
+     * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+     */
+    meridian_algorithm.MeridianAlgorithmClass.ResistanceOrBuilder getOriginalDataOrBuilder(
+        int index);
   }
   /**
    * <pre>
@@ -262,7 +286,7 @@ public final class MeridianAlgorithmClass {
       algoVersion_ = "";
       balanced_ = java.util.Collections.emptyList();
       mainIssues_ = java.util.Collections.emptyList();
-      originalData_ = "";
+      originalData_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -626,49 +650,63 @@ public final class MeridianAlgorithmClass {
 
     public static final int ORIGINAL_DATA_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object originalData_ = "";
+    private java.util.List<meridian_algorithm.MeridianAlgorithmClass.Resistance> originalData_;
     /**
      * <pre>
-     *原始数据
+     *原始电阻值数据
      * </pre>
      *
-     * <code>string original_data = 8;</code>
-     * @return The originalData.
+     * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
      */
     @java.lang.Override
-    public java.lang.String getOriginalData() {
-      java.lang.Object ref = originalData_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        originalData_ = s;
-        return s;
-      }
+    public java.util.List<meridian_algorithm.MeridianAlgorithmClass.Resistance> getOriginalDataList() {
+      return originalData_;
     }
     /**
      * <pre>
-     *原始数据
+     *原始电阻值数据
      * </pre>
      *
-     * <code>string original_data = 8;</code>
-     * @return The bytes for originalData.
+     * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getOriginalDataBytes() {
-      java.lang.Object ref = originalData_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        originalData_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends meridian_algorithm.MeridianAlgorithmClass.ResistanceOrBuilder> 
+        getOriginalDataOrBuilderList() {
+      return originalData_;
+    }
+    /**
+     * <pre>
+     *原始电阻值数据
+     * </pre>
+     *
+     * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+     */
+    @java.lang.Override
+    public int getOriginalDataCount() {
+      return originalData_.size();
+    }
+    /**
+     * <pre>
+     *原始电阻值数据
+     * </pre>
+     *
+     * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+     */
+    @java.lang.Override
+    public meridian_algorithm.MeridianAlgorithmClass.Resistance getOriginalData(int index) {
+      return originalData_.get(index);
+    }
+    /**
+     * <pre>
+     *原始电阻值数据
+     * </pre>
+     *
+     * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+     */
+    @java.lang.Override
+    public meridian_algorithm.MeridianAlgorithmClass.ResistanceOrBuilder getOriginalDataOrBuilder(
+        int index) {
+      return originalData_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -706,8 +744,8 @@ public final class MeridianAlgorithmClass {
       for (int i = 0; i < mainIssues_.size(); i++) {
         output.writeMessage(7, mainIssues_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(originalData_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, originalData_);
+      for (int i = 0; i < originalData_.size(); i++) {
+        output.writeMessage(8, originalData_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -743,8 +781,9 @@ public final class MeridianAlgorithmClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(7, mainIssues_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(originalData_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, originalData_);
+      for (int i = 0; i < originalData_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(8, originalData_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -781,8 +820,8 @@ public final class MeridianAlgorithmClass {
       }
       if (!getMainIssuesList()
           .equals(other.getMainIssuesList())) return false;
-      if (!getOriginalData()
-          .equals(other.getOriginalData())) return false;
+      if (!getOriginalDataList()
+          .equals(other.getOriginalDataList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -816,8 +855,10 @@ public final class MeridianAlgorithmClass {
         hash = (37 * hash) + MAIN_ISSUES_FIELD_NUMBER;
         hash = (53 * hash) + getMainIssuesList().hashCode();
       }
-      hash = (37 * hash) + ORIGINAL_DATA_FIELD_NUMBER;
-      hash = (53 * hash) + getOriginalData().hashCode();
+      if (getOriginalDataCount() > 0) {
+        hash = (37 * hash) + ORIGINAL_DATA_FIELD_NUMBER;
+        hash = (53 * hash) + getOriginalDataList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -980,7 +1021,13 @@ public final class MeridianAlgorithmClass {
           mainIssuesBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000040);
-        originalData_ = "";
+        if (originalDataBuilder_ == null) {
+          originalData_ = java.util.Collections.emptyList();
+        } else {
+          originalData_ = null;
+          originalDataBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000080);
         return this;
       }
 
@@ -1032,6 +1079,15 @@ public final class MeridianAlgorithmClass {
         } else {
           result.mainIssues_ = mainIssuesBuilder_.build();
         }
+        if (originalDataBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0)) {
+            originalData_ = java.util.Collections.unmodifiableList(originalData_);
+            bitField0_ = (bitField0_ & ~0x00000080);
+          }
+          result.originalData_ = originalData_;
+        } else {
+          result.originalData_ = originalDataBuilder_.build();
+        }
       }
 
       private void buildPartial0(meridian_algorithm.MeridianAlgorithmClass.Data result) {
@@ -1054,9 +1110,6 @@ public final class MeridianAlgorithmClass {
           result.analysis_ = analysisBuilder_ == null
               ? analysis_
               : analysisBuilder_.build();
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.originalData_ = originalData_;
         }
       }
 
@@ -1177,10 +1230,31 @@ public final class MeridianAlgorithmClass {
             }
           }
         }
-        if (!other.getOriginalData().isEmpty()) {
-          originalData_ = other.originalData_;
-          bitField0_ |= 0x00000080;
-          onChanged();
+        if (originalDataBuilder_ == null) {
+          if (!other.originalData_.isEmpty()) {
+            if (originalData_.isEmpty()) {
+              originalData_ = other.originalData_;
+              bitField0_ = (bitField0_ & ~0x00000080);
+            } else {
+              ensureOriginalDataIsMutable();
+              originalData_.addAll(other.originalData_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.originalData_.isEmpty()) {
+            if (originalDataBuilder_.isEmpty()) {
+              originalDataBuilder_.dispose();
+              originalDataBuilder_ = null;
+              originalData_ = other.originalData_;
+              bitField0_ = (bitField0_ & ~0x00000080);
+              originalDataBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getOriginalDataFieldBuilder() : null;
+            } else {
+              originalDataBuilder_.addAllMessages(other.originalData_);
+            }
+          }
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1264,8 +1338,16 @@ public final class MeridianAlgorithmClass {
                 break;
               } // case 58
               case 66: {
-                originalData_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                meridian_algorithm.MeridianAlgorithmClass.Resistance m =
+                    input.readMessage(
+                        meridian_algorithm.MeridianAlgorithmClass.Resistance.parser(),
+                        extensionRegistry);
+                if (originalDataBuilder_ == null) {
+                  ensureOriginalDataIsMutable();
+                  originalData_.add(m);
+                } else {
+                  originalDataBuilder_.addMessage(m);
+                }
                 break;
               } // case 66
               default: {
@@ -2495,96 +2577,316 @@ public final class MeridianAlgorithmClass {
         return mainIssuesBuilder_;
       }
 
-      private java.lang.Object originalData_ = "";
+      private java.util.List<meridian_algorithm.MeridianAlgorithmClass.Resistance> originalData_ =
+        java.util.Collections.emptyList();
+      private void ensureOriginalDataIsMutable() {
+        if (!((bitField0_ & 0x00000080) != 0)) {
+          originalData_ = new java.util.ArrayList<meridian_algorithm.MeridianAlgorithmClass.Resistance>(originalData_);
+          bitField0_ |= 0x00000080;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          meridian_algorithm.MeridianAlgorithmClass.Resistance, meridian_algorithm.MeridianAlgorithmClass.Resistance.Builder, meridian_algorithm.MeridianAlgorithmClass.ResistanceOrBuilder> originalDataBuilder_;
+
       /**
        * <pre>
-       *原始数据
+       *原始电阻值数据
        * </pre>
        *
-       * <code>string original_data = 8;</code>
-       * @return The originalData.
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
        */
-      public java.lang.String getOriginalData() {
-        java.lang.Object ref = originalData_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          originalData_ = s;
-          return s;
+      public java.util.List<meridian_algorithm.MeridianAlgorithmClass.Resistance> getOriginalDataList() {
+        if (originalDataBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(originalData_);
         } else {
-          return (java.lang.String) ref;
+          return originalDataBuilder_.getMessageList();
         }
       }
       /**
        * <pre>
-       *原始数据
+       *原始电阻值数据
        * </pre>
        *
-       * <code>string original_data = 8;</code>
-       * @return The bytes for originalData.
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
        */
-      public com.google.protobuf.ByteString
-          getOriginalDataBytes() {
-        java.lang.Object ref = originalData_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          originalData_ = b;
-          return b;
+      public int getOriginalDataCount() {
+        if (originalDataBuilder_ == null) {
+          return originalData_.size();
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          return originalDataBuilder_.getCount();
         }
       }
       /**
        * <pre>
-       *原始数据
+       *原始电阻值数据
        * </pre>
        *
-       * <code>string original_data = 8;</code>
-       * @param value The originalData to set.
-       * @return This builder for chaining.
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+       */
+      public meridian_algorithm.MeridianAlgorithmClass.Resistance getOriginalData(int index) {
+        if (originalDataBuilder_ == null) {
+          return originalData_.get(index);
+        } else {
+          return originalDataBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *原始电阻值数据
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
        */
       public Builder setOriginalData(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        originalData_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
+          int index, meridian_algorithm.MeridianAlgorithmClass.Resistance value) {
+        if (originalDataBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureOriginalDataIsMutable();
+          originalData_.set(index, value);
+          onChanged();
+        } else {
+          originalDataBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
        * <pre>
-       *原始数据
+       *原始电阻值数据
        * </pre>
        *
-       * <code>string original_data = 8;</code>
-       * @return This builder for chaining.
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+       */
+      public Builder setOriginalData(
+          int index, meridian_algorithm.MeridianAlgorithmClass.Resistance.Builder builderForValue) {
+        if (originalDataBuilder_ == null) {
+          ensureOriginalDataIsMutable();
+          originalData_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          originalDataBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *原始电阻值数据
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+       */
+      public Builder addOriginalData(meridian_algorithm.MeridianAlgorithmClass.Resistance value) {
+        if (originalDataBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureOriginalDataIsMutable();
+          originalData_.add(value);
+          onChanged();
+        } else {
+          originalDataBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *原始电阻值数据
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+       */
+      public Builder addOriginalData(
+          int index, meridian_algorithm.MeridianAlgorithmClass.Resistance value) {
+        if (originalDataBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureOriginalDataIsMutable();
+          originalData_.add(index, value);
+          onChanged();
+        } else {
+          originalDataBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *原始电阻值数据
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+       */
+      public Builder addOriginalData(
+          meridian_algorithm.MeridianAlgorithmClass.Resistance.Builder builderForValue) {
+        if (originalDataBuilder_ == null) {
+          ensureOriginalDataIsMutable();
+          originalData_.add(builderForValue.build());
+          onChanged();
+        } else {
+          originalDataBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *原始电阻值数据
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+       */
+      public Builder addOriginalData(
+          int index, meridian_algorithm.MeridianAlgorithmClass.Resistance.Builder builderForValue) {
+        if (originalDataBuilder_ == null) {
+          ensureOriginalDataIsMutable();
+          originalData_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          originalDataBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *原始电阻值数据
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+       */
+      public Builder addAllOriginalData(
+          java.lang.Iterable<? extends meridian_algorithm.MeridianAlgorithmClass.Resistance> values) {
+        if (originalDataBuilder_ == null) {
+          ensureOriginalDataIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, originalData_);
+          onChanged();
+        } else {
+          originalDataBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *原始电阻值数据
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
        */
       public Builder clearOriginalData() {
-        originalData_ = getDefaultInstance().getOriginalData();
-        bitField0_ = (bitField0_ & ~0x00000080);
-        onChanged();
+        if (originalDataBuilder_ == null) {
+          originalData_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000080);
+          onChanged();
+        } else {
+          originalDataBuilder_.clear();
+        }
         return this;
       }
       /**
        * <pre>
-       *原始数据
+       *原始电阻值数据
        * </pre>
        *
-       * <code>string original_data = 8;</code>
-       * @param value The bytes for originalData to set.
-       * @return This builder for chaining.
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
        */
-      public Builder setOriginalDataBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        originalData_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
+      public Builder removeOriginalData(int index) {
+        if (originalDataBuilder_ == null) {
+          ensureOriginalDataIsMutable();
+          originalData_.remove(index);
+          onChanged();
+        } else {
+          originalDataBuilder_.remove(index);
+        }
         return this;
+      }
+      /**
+       * <pre>
+       *原始电阻值数据
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+       */
+      public meridian_algorithm.MeridianAlgorithmClass.Resistance.Builder getOriginalDataBuilder(
+          int index) {
+        return getOriginalDataFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *原始电阻值数据
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+       */
+      public meridian_algorithm.MeridianAlgorithmClass.ResistanceOrBuilder getOriginalDataOrBuilder(
+          int index) {
+        if (originalDataBuilder_ == null) {
+          return originalData_.get(index);  } else {
+          return originalDataBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *原始电阻值数据
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+       */
+      public java.util.List<? extends meridian_algorithm.MeridianAlgorithmClass.ResistanceOrBuilder> 
+           getOriginalDataOrBuilderList() {
+        if (originalDataBuilder_ != null) {
+          return originalDataBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(originalData_);
+        }
+      }
+      /**
+       * <pre>
+       *原始电阻值数据
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+       */
+      public meridian_algorithm.MeridianAlgorithmClass.Resistance.Builder addOriginalDataBuilder() {
+        return getOriginalDataFieldBuilder().addBuilder(
+            meridian_algorithm.MeridianAlgorithmClass.Resistance.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *原始电阻值数据
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+       */
+      public meridian_algorithm.MeridianAlgorithmClass.Resistance.Builder addOriginalDataBuilder(
+          int index) {
+        return getOriginalDataFieldBuilder().addBuilder(
+            index, meridian_algorithm.MeridianAlgorithmClass.Resistance.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *原始电阻值数据
+       * </pre>
+       *
+       * <code>repeated .meridian_algorithm.Resistance original_data = 8;</code>
+       */
+      public java.util.List<meridian_algorithm.MeridianAlgorithmClass.Resistance.Builder> 
+           getOriginalDataBuilderList() {
+        return getOriginalDataFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          meridian_algorithm.MeridianAlgorithmClass.Resistance, meridian_algorithm.MeridianAlgorithmClass.Resistance.Builder, meridian_algorithm.MeridianAlgorithmClass.ResistanceOrBuilder> 
+          getOriginalDataFieldBuilder() {
+        if (originalDataBuilder_ == null) {
+          originalDataBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              meridian_algorithm.MeridianAlgorithmClass.Resistance, meridian_algorithm.MeridianAlgorithmClass.Resistance.Builder, meridian_algorithm.MeridianAlgorithmClass.ResistanceOrBuilder>(
+                  originalData_,
+                  ((bitField0_ & 0x00000080) != 0),
+                  getParentForChildren(),
+                  isClean());
+          originalData_ = null;
+        }
+        return originalDataBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -8112,6 +8414,778 @@ public final class MeridianAlgorithmClass {
 
   }
 
+  public interface ResistanceOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:meridian_algorithm.Resistance)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 电阻数据-来源
+     * </pre>
+     *
+     * <code>string source = 1;</code>
+     * @return The source.
+     */
+    java.lang.String getSource();
+    /**
+     * <pre>
+     * 电阻数据-来源
+     * </pre>
+     *
+     * <code>string source = 1;</code>
+     * @return The bytes for source.
+     */
+    com.google.protobuf.ByteString
+        getSourceBytes();
+
+    /**
+     * <pre>
+     * 电阻值
+     * </pre>
+     *
+     * <code>string value = 2;</code>
+     * @return The value.
+     */
+    java.lang.String getValue();
+    /**
+     * <pre>
+     * 电阻值
+     * </pre>
+     *
+     * <code>string value = 2;</code>
+     * @return The bytes for value.
+     */
+    com.google.protobuf.ByteString
+        getValueBytes();
+  }
+  /**
+   * Protobuf type {@code meridian_algorithm.Resistance}
+   */
+  public static final class Resistance extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:meridian_algorithm.Resistance)
+      ResistanceOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use Resistance.newBuilder() to construct.
+    private Resistance(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private Resistance() {
+      source_ = "";
+      value_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new Resistance();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return meridian_algorithm.MeridianAlgorithmClass.internal_static_meridian_algorithm_Resistance_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return meridian_algorithm.MeridianAlgorithmClass.internal_static_meridian_algorithm_Resistance_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              meridian_algorithm.MeridianAlgorithmClass.Resistance.class, meridian_algorithm.MeridianAlgorithmClass.Resistance.Builder.class);
+    }
+
+    public static final int SOURCE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object source_ = "";
+    /**
+     * <pre>
+     * 电阻数据-来源
+     * </pre>
+     *
+     * <code>string source = 1;</code>
+     * @return The source.
+     */
+    @java.lang.Override
+    public java.lang.String getSource() {
+      java.lang.Object ref = source_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        source_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 电阻数据-来源
+     * </pre>
+     *
+     * <code>string source = 1;</code>
+     * @return The bytes for source.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSourceBytes() {
+      java.lang.Object ref = source_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        source_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int VALUE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object value_ = "";
+    /**
+     * <pre>
+     * 电阻值
+     * </pre>
+     *
+     * <code>string value = 2;</code>
+     * @return The value.
+     */
+    @java.lang.Override
+    public java.lang.String getValue() {
+      java.lang.Object ref = value_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        value_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 电阻值
+     * </pre>
+     *
+     * <code>string value = 2;</code>
+     * @return The bytes for value.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getValueBytes() {
+      java.lang.Object ref = value_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        value_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(source_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, source_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, value_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(source_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, source_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, value_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof meridian_algorithm.MeridianAlgorithmClass.Resistance)) {
+        return super.equals(obj);
+      }
+      meridian_algorithm.MeridianAlgorithmClass.Resistance other = (meridian_algorithm.MeridianAlgorithmClass.Resistance) obj;
+
+      if (!getSource()
+          .equals(other.getSource())) return false;
+      if (!getValue()
+          .equals(other.getValue())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SOURCE_FIELD_NUMBER;
+      hash = (53 * hash) + getSource().hashCode();
+      hash = (37 * hash) + VALUE_FIELD_NUMBER;
+      hash = (53 * hash) + getValue().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static meridian_algorithm.MeridianAlgorithmClass.Resistance parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static meridian_algorithm.MeridianAlgorithmClass.Resistance parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static meridian_algorithm.MeridianAlgorithmClass.Resistance parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static meridian_algorithm.MeridianAlgorithmClass.Resistance parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static meridian_algorithm.MeridianAlgorithmClass.Resistance parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static meridian_algorithm.MeridianAlgorithmClass.Resistance parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static meridian_algorithm.MeridianAlgorithmClass.Resistance parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static meridian_algorithm.MeridianAlgorithmClass.Resistance parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static meridian_algorithm.MeridianAlgorithmClass.Resistance parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static meridian_algorithm.MeridianAlgorithmClass.Resistance parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static meridian_algorithm.MeridianAlgorithmClass.Resistance parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static meridian_algorithm.MeridianAlgorithmClass.Resistance parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(meridian_algorithm.MeridianAlgorithmClass.Resistance prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code meridian_algorithm.Resistance}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:meridian_algorithm.Resistance)
+        meridian_algorithm.MeridianAlgorithmClass.ResistanceOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return meridian_algorithm.MeridianAlgorithmClass.internal_static_meridian_algorithm_Resistance_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return meridian_algorithm.MeridianAlgorithmClass.internal_static_meridian_algorithm_Resistance_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                meridian_algorithm.MeridianAlgorithmClass.Resistance.class, meridian_algorithm.MeridianAlgorithmClass.Resistance.Builder.class);
+      }
+
+      // Construct using meridian_algorithm.MeridianAlgorithmClass.Resistance.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        source_ = "";
+        value_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return meridian_algorithm.MeridianAlgorithmClass.internal_static_meridian_algorithm_Resistance_descriptor;
+      }
+
+      @java.lang.Override
+      public meridian_algorithm.MeridianAlgorithmClass.Resistance getDefaultInstanceForType() {
+        return meridian_algorithm.MeridianAlgorithmClass.Resistance.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public meridian_algorithm.MeridianAlgorithmClass.Resistance build() {
+        meridian_algorithm.MeridianAlgorithmClass.Resistance result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public meridian_algorithm.MeridianAlgorithmClass.Resistance buildPartial() {
+        meridian_algorithm.MeridianAlgorithmClass.Resistance result = new meridian_algorithm.MeridianAlgorithmClass.Resistance(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(meridian_algorithm.MeridianAlgorithmClass.Resistance result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.source_ = source_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.value_ = value_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof meridian_algorithm.MeridianAlgorithmClass.Resistance) {
+          return mergeFrom((meridian_algorithm.MeridianAlgorithmClass.Resistance)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(meridian_algorithm.MeridianAlgorithmClass.Resistance other) {
+        if (other == meridian_algorithm.MeridianAlgorithmClass.Resistance.getDefaultInstance()) return this;
+        if (!other.getSource().isEmpty()) {
+          source_ = other.source_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getValue().isEmpty()) {
+          value_ = other.value_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                source_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                value_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object source_ = "";
+      /**
+       * <pre>
+       * 电阻数据-来源
+       * </pre>
+       *
+       * <code>string source = 1;</code>
+       * @return The source.
+       */
+      public java.lang.String getSource() {
+        java.lang.Object ref = source_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          source_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 电阻数据-来源
+       * </pre>
+       *
+       * <code>string source = 1;</code>
+       * @return The bytes for source.
+       */
+      public com.google.protobuf.ByteString
+          getSourceBytes() {
+        java.lang.Object ref = source_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          source_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 电阻数据-来源
+       * </pre>
+       *
+       * <code>string source = 1;</code>
+       * @param value The source to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSource(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        source_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 电阻数据-来源
+       * </pre>
+       *
+       * <code>string source = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSource() {
+        source_ = getDefaultInstance().getSource();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 电阻数据-来源
+       * </pre>
+       *
+       * <code>string source = 1;</code>
+       * @param value The bytes for source to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSourceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        source_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object value_ = "";
+      /**
+       * <pre>
+       * 电阻值
+       * </pre>
+       *
+       * <code>string value = 2;</code>
+       * @return The value.
+       */
+      public java.lang.String getValue() {
+        java.lang.Object ref = value_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          value_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 电阻值
+       * </pre>
+       *
+       * <code>string value = 2;</code>
+       * @return The bytes for value.
+       */
+      public com.google.protobuf.ByteString
+          getValueBytes() {
+        java.lang.Object ref = value_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          value_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 电阻值
+       * </pre>
+       *
+       * <code>string value = 2;</code>
+       * @param value The value to set.
+       * @return This builder for chaining.
+       */
+      public Builder setValue(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        value_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 电阻值
+       * </pre>
+       *
+       * <code>string value = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearValue() {
+        value_ = getDefaultInstance().getValue();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 电阻值
+       * </pre>
+       *
+       * <code>string value = 2;</code>
+       * @param value The bytes for value to set.
+       * @return This builder for chaining.
+       */
+      public Builder setValueBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        value_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:meridian_algorithm.Resistance)
+    }
+
+    // @@protoc_insertion_point(class_scope:meridian_algorithm.Resistance)
+    private static final meridian_algorithm.MeridianAlgorithmClass.Resistance DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new meridian_algorithm.MeridianAlgorithmClass.Resistance();
+    }
+
+    public static meridian_algorithm.MeridianAlgorithmClass.Resistance getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<Resistance>
+        PARSER = new com.google.protobuf.AbstractParser<Resistance>() {
+      @java.lang.Override
+      public Resistance parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<Resistance> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<Resistance> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public meridian_algorithm.MeridianAlgorithmClass.Resistance getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_meridian_algorithm_Data_descriptor;
   private static final 
@@ -8142,6 +9216,11 @@ public final class MeridianAlgorithmClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_meridian_algorithm_MainIssues_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_meridian_algorithm_Resistance_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_meridian_algorithm_Resistance_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -8152,30 +9231,32 @@ public final class MeridianAlgorithmClass {
   static {
     java.lang.String[] descriptorData = {
       "\n0algo/meridian_algorithm/meridian_algor" +
-      "ithm.proto\022\022meridian_algorithm\"\242\002\n\004Data\022" +
+      "ithm.proto\022\022meridian_algorithm\"\302\002\n\004Data\022" +
       "\022\n\nrequest_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\024\n" +
       "\014algo_version\030\003 \001(\t\0222\n\nsensorgram\030\004 \001(\0132" +
       "\036.meridian_algorithm.Sensorgram\022.\n\010balan" +
       "ced\030\005 \003(\0132\034.meridian_algorithm.Balanced\022" +
       ".\n\010analysis\030\006 \001(\0132\034.meridian_algorithm.A" +
       "nalysis\0223\n\013main_issues\030\007 \003(\0132\036.meridian_" +
-      "algorithm.MainIssues\022\025\n\roriginal_data\030\010 " +
-      "\001(\t\"\206\001\n\nSensorgram\022\021\n\tmid_value\030\001 \001(\t\0221\n" +
-      "\tleft_hand\030\002 \003(\0132\036.meridian_algorithm.Se" +
-      "nsorData\0222\n\nright_hand\030\003 \003(\0132\036.meridian_" +
-      "algorithm.SensorData\"9\n\nSensorData\022\016\n\006so" +
-      "urce\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\022\014\n\004code\030\003 \001(\t\"" +
-      "{\n\010Balanced\022\024\n\014project_name\030\001 \001(\t\022\024\n\014res" +
-      "ult_value\030\002 \001(\t\022\026\n\016referencerange\030\003 \001(\t\022" +
-      "\022\n\nresult_way\030\004 \001(\t\022\027\n\017result_analysis\030\005" +
-      " \001(\t\"H\n\010Analysis\022\020\n\010describe\030\001 \001(\t\022\030\n\020di" +
-      "sease_location\030\002 \001(\t\022\020\n\010meridian\030\003 \003(\t\"u" +
-      "\n\nMainIssues\022\025\n\rmeridian_name\030\001 \001(\t\022\016\n\006n" +
-      "ature\030\002 \001(\t\022\035\n\025unbalanced_particular\030\003 \001" +
-      "(\t\022\020\n\010etiology\030\004 \001(\t\022\017\n\007symptom\030\005 \001(\tBg\n" +
-      "\022meridian_algorithmB\026MeridianAlgorithmCl" +
-      "assZ9gitlab.yzygs.com/physician/idl/go/a" +
-      "lgo/meridian_algorithmb\006proto3"
+      "algorithm.MainIssues\0225\n\roriginal_data\030\010 " +
+      "\003(\0132\036.meridian_algorithm.Resistance\"\206\001\n\n" +
+      "Sensorgram\022\021\n\tmid_value\030\001 \001(\t\0221\n\tleft_ha" +
+      "nd\030\002 \003(\0132\036.meridian_algorithm.SensorData" +
+      "\0222\n\nright_hand\030\003 \003(\0132\036.meridian_algorith" +
+      "m.SensorData\"9\n\nSensorData\022\016\n\006source\030\001 \001" +
+      "(\t\022\r\n\005value\030\002 \001(\t\022\014\n\004code\030\003 \001(\t\"{\n\010Balan" +
+      "ced\022\024\n\014project_name\030\001 \001(\t\022\024\n\014result_valu" +
+      "e\030\002 \001(\t\022\026\n\016referencerange\030\003 \001(\t\022\022\n\nresul" +
+      "t_way\030\004 \001(\t\022\027\n\017result_analysis\030\005 \001(\t\"H\n\010" +
+      "Analysis\022\020\n\010describe\030\001 \001(\t\022\030\n\020disease_lo" +
+      "cation\030\002 \001(\t\022\020\n\010meridian\030\003 \003(\t\"u\n\nMainIs" +
+      "sues\022\025\n\rmeridian_name\030\001 \001(\t\022\016\n\006nature\030\002 " +
+      "\001(\t\022\035\n\025unbalanced_particular\030\003 \001(\t\022\020\n\010et" +
+      "iology\030\004 \001(\t\022\017\n\007symptom\030\005 \001(\t\"+\n\nResista" +
+      "nce\022\016\n\006source\030\001 \001(\t\022\r\n\005value\030\002 \001(\tBg\n\022me" +
+      "ridian_algorithmB\026MeridianAlgorithmClass" +
+      "Z9gitlab.yzygs.com/physician/idl/go/algo" +
+      "/meridian_algorithmb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8217,6 +9298,12 @@ public final class MeridianAlgorithmClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_meridian_algorithm_MainIssues_descriptor,
         new java.lang.String[] { "MeridianName", "Nature", "UnbalancedParticular", "Etiology", "Symptom", });
+    internal_static_meridian_algorithm_Resistance_descriptor =
+      getDescriptor().getMessageTypes().get(6);
+    internal_static_meridian_algorithm_Resistance_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_meridian_algorithm_Resistance_descriptor,
+        new java.lang.String[] { "Source", "Value", });
   }
 
   // @@protoc_insertion_point(outer_class_scope)
