@@ -2648,6 +2648,14 @@
 						"name": "checkStatus",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "舌面检查 传检查完成来源  1汇医必达  2自研设备",
+						"format": "int32",
+						"in": "query",
+						"name": "checkSource",
+						"required": false,
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -28401,6 +28409,11 @@
 					"title": "检查id",
 					"type": "string"
 				},
+				"checkSource": {
+					"format": "int32",
+					"title": "舌面检查 传检查完成来源  1汇医必达  2自研设备",
+					"type": "integer"
+				},
 				"checkStatus": {
 					"format": "int64",
 					"title": "检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
@@ -28698,6 +28711,10 @@
 				},
 				"medicalDoctorName": {
 					"title": "执行医生",
+					"type": "string"
+				},
+				"money": {
+					"title": "缴费金额",
 					"type": "string"
 				},
 				"objective": {

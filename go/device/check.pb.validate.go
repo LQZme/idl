@@ -2220,6 +2220,10 @@ func (m *CheckRecordVo) validate(all bool) error {
 		// no validation rules for Score
 	}
 
+	if m.Money != nil {
+		// no validation rules for Money
+	}
+
 	if len(errors) > 0 {
 		return CheckRecordVoMultiError(errors)
 	}
@@ -3079,6 +3083,10 @@ func (m *CheckIdStatusRequest) validate(all bool) error {
 	// no validation rules for CheckId
 
 	// no validation rules for CheckStatus
+
+	if m.CheckSource != nil {
+		// no validation rules for CheckSource
+	}
 
 	if len(errors) > 0 {
 		return CheckIdStatusRequestMultiError(errors)
