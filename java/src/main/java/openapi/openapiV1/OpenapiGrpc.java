@@ -1782,6 +1782,37 @@ public final class OpenapiGrpc {
     return getOpenConsultationMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetSuWenAndHisReportRequest,
+      openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse> getGetSuWenAndHisReportMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetSuWenAndHisReport",
+      requestType = openapiV1.OpenapiV1Class.GetSuWenAndHisReportRequest.class,
+      responseType = openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetSuWenAndHisReportRequest,
+      openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse> getGetSuWenAndHisReportMethod() {
+    io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetSuWenAndHisReportRequest, openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse> getGetSuWenAndHisReportMethod;
+    if ((getGetSuWenAndHisReportMethod = OpenapiGrpc.getGetSuWenAndHisReportMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getGetSuWenAndHisReportMethod = OpenapiGrpc.getGetSuWenAndHisReportMethod) == null) {
+          OpenapiGrpc.getGetSuWenAndHisReportMethod = getGetSuWenAndHisReportMethod =
+              io.grpc.MethodDescriptor.<openapiV1.OpenapiV1Class.GetSuWenAndHisReportRequest, openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetSuWenAndHisReport"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.GetSuWenAndHisReportRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("GetSuWenAndHisReport"))
+              .build();
+        }
+      }
+    }
+    return getGetSuWenAndHisReportMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -2402,6 +2433,16 @@ public final class OpenapiGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOpenConsultationMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 获取素问报告及his报告
+     * </pre>
+     */
+    public void getSuWenAndHisReport(openapiV1.OpenapiV1Class.GetSuWenAndHisReportRequest request,
+        io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetSuWenAndHisReportMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -2803,6 +2844,13 @@ public final class OpenapiGrpc {
                 openapiV1.OpenapiV1Class.OpenConsultationRequest,
                 apollo.open_consultation.OpenConsultationOuterClass.Conversation>(
                   this, METHODID_OPEN_CONSULTATION)))
+          .addMethod(
+            getGetSuWenAndHisReportMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                openapiV1.OpenapiV1Class.GetSuWenAndHisReportRequest,
+                openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse>(
+                  this, METHODID_GET_SU_WEN_AND_HIS_REPORT)))
           .build();
     }
   }
@@ -3449,6 +3497,17 @@ public final class OpenapiGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getOpenConsultationMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 获取素问报告及his报告
+     * </pre>
+     */
+    public void getSuWenAndHisReport(openapiV1.OpenapiV1Class.GetSuWenAndHisReportRequest request,
+        io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetSuWenAndHisReportMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -4035,6 +4094,16 @@ public final class OpenapiGrpc {
     public apollo.open_consultation.OpenConsultationOuterClass.Conversation openConsultation(openapiV1.OpenapiV1Class.OpenConsultationRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getOpenConsultationMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取素问报告及his报告
+     * </pre>
+     */
+    public openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse getSuWenAndHisReport(openapiV1.OpenapiV1Class.GetSuWenAndHisReportRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetSuWenAndHisReportMethod(), getCallOptions(), request);
     }
   }
 
@@ -4680,6 +4749,17 @@ public final class OpenapiGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getOpenConsultationMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取素问报告及his报告
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse> getSuWenAndHisReport(
+        openapiV1.OpenapiV1Class.GetSuWenAndHisReportRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetSuWenAndHisReportMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_AUTH = 0;
@@ -4739,6 +4819,7 @@ public final class OpenapiGrpc {
   private static final int METHODID_SAVE_WEBHOOK_CONFIG = 54;
   private static final int METHODID_SAVE_MECHANISM_INFO = 55;
   private static final int METHODID_OPEN_CONSULTATION = 56;
+  private static final int METHODID_GET_SU_WEN_AND_HIS_REPORT = 57;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -4985,6 +5066,10 @@ public final class OpenapiGrpc {
           serviceImpl.openConsultation((openapiV1.OpenapiV1Class.OpenConsultationRequest) request,
               (io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.Conversation>) responseObserver);
           break;
+        case METHODID_GET_SU_WEN_AND_HIS_REPORT:
+          serviceImpl.getSuWenAndHisReport((openapiV1.OpenapiV1Class.GetSuWenAndHisReportRequest) request,
+              (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -5103,6 +5188,7 @@ public final class OpenapiGrpc {
               .addMethod(getSaveWebhookConfigMethod())
               .addMethod(getSaveMechanismInfoMethod())
               .addMethod(getOpenConsultationMethod())
+              .addMethod(getGetSuWenAndHisReportMethod())
               .build();
         }
       }

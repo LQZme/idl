@@ -158,6 +158,8 @@ type OpenapiClient interface {
 	SaveMechanismInfo(ctx context.Context, in *mechanism_info.SaveMechanismInfoParams, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 开放式问诊
 	OpenConsultation(ctx context.Context, in *OpenConsultationRequest, opts ...grpc.CallOption) (*open_consultation.Conversation, error)
+	// 获取素问报告及his报告
+	GetSuWenAndHisReport(ctx context.Context, in *GetSuWenAndHisReportRequest, opts ...grpc.CallOption) (*GetSuWenAndHisReportResponse, error)
 }
 
 type openapiClient struct {
@@ -681,6 +683,15 @@ func (c *openapiClient) OpenConsultation(ctx context.Context, in *OpenConsultati
 	return out, nil
 }
 
+func (c *openapiClient) GetSuWenAndHisReport(ctx context.Context, in *GetSuWenAndHisReportRequest, opts ...grpc.CallOption) (*GetSuWenAndHisReportResponse, error) {
+	out := new(GetSuWenAndHisReportResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetSuWenAndHisReport", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OpenapiServer is the server API for Openapi service.
 // All implementations must embed UnimplementedOpenapiServer
 // for forward compatibility
@@ -801,6 +812,8 @@ type OpenapiServer interface {
 	SaveMechanismInfo(context.Context, *mechanism_info.SaveMechanismInfoParams) (*emptypb.Empty, error)
 	// 开放式问诊
 	OpenConsultation(context.Context, *OpenConsultationRequest) (*open_consultation.Conversation, error)
+	// 获取素问报告及his报告
+	GetSuWenAndHisReport(context.Context, *GetSuWenAndHisReportRequest) (*GetSuWenAndHisReportResponse, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -978,6 +991,9 @@ func (UnimplementedOpenapiServer) SaveMechanismInfo(context.Context, *mechanism_
 }
 func (UnimplementedOpenapiServer) OpenConsultation(context.Context, *OpenConsultationRequest) (*open_consultation.Conversation, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method OpenConsultation not implemented")
+}
+func (UnimplementedOpenapiServer) GetSuWenAndHisReport(context.Context, *GetSuWenAndHisReportRequest) (*GetSuWenAndHisReportResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetSuWenAndHisReport not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -2018,6 +2034,24 @@ func _Openapi_OpenConsultation_Handler(srv interface{}, ctx context.Context, dec
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_GetSuWenAndHisReport_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetSuWenAndHisReportRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).GetSuWenAndHisReport(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/GetSuWenAndHisReport",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).GetSuWenAndHisReport(ctx, req.(*GetSuWenAndHisReportRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Openapi_ServiceDesc is the grpc.ServiceDesc for Openapi service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -2252,6 +2286,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "OpenConsultation",
 			Handler:    _Openapi_OpenConsultation_Handler,
+		},
+		{
+			MethodName: "GetSuWenAndHisReport",
+			Handler:    _Openapi_GetSuWenAndHisReport_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

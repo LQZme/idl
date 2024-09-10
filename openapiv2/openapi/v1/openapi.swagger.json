@@ -2761,6 +2761,39 @@
         ]
       }
     },
+    "/openapi/v1/report/summary_list": {
+      "post": {
+        "summary": "获取素问报告及his报告",
+        "operationId": "Openapi_GetSuWenAndHisReport",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/v1GetSuWenAndHisReportResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/v1GetSuWenAndHisReportRequest"
+            }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/report/{report_id}": {
       "get": {
         "summary": "根据报告id获取报告结构化数据",
@@ -9974,6 +10007,47 @@
         }
       }
     },
+    "v1GetSuWenAndHisReportRequest": {
+      "type": "object",
+      "properties": {
+        "uuid": {
+          "type": "string",
+          "title": "素问患者id"
+        },
+        "phone": {
+          "type": "string",
+          "title": "his 患者手机号"
+        },
+        "page": {
+          "type": "string",
+          "format": "int64",
+          "title": "页码"
+        },
+        "page_size": {
+          "type": "string",
+          "format": "int64",
+          "title": "页大小"
+        }
+      }
+    },
+    "v1GetSuWenAndHisReportResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "reports": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1ReportInfo"
+          },
+          "title": "报告主体"
+        }
+      }
+    },
     "v1GetTAlgoRecordDataResp": {
       "type": "object",
       "properties": {
@@ -10073,6 +10147,49 @@
         "dept_name": {
           "type": "string",
           "title": "科室名称"
+        }
+      }
+    },
+    "v1ReportInfo": {
+      "type": "object",
+      "properties": {
+        "report_id": {
+          "type": "string",
+          "title": "报告id"
+        },
+        "check_id": {
+          "type": "string",
+          "title": "检查id（包含his、素问）"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id（包含his、素问）"
+        },
+        "pdf_url": {
+          "type": "string",
+          "title": "报告url"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "发布状态"
+        },
+        "check_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查类型 3:头面 5：全身 10舌面 11脉诊 12经络 13脑卒中 14乳腺"
+        },
+        "report_time": {
+          "type": "string",
+          "title": "报告发布时间"
+        },
+        "report_version": {
+          "type": "string",
+          "title": "报告版本"
+        },
+        "report_name": {
+          "type": "string",
+          "title": "报告名称、his无"
         }
       }
     },
