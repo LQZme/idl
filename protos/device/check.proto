@@ -57,14 +57,6 @@ service CheckService {
         };
     };
 
-    // 根据参数查询检查列表
-    rpc QueryListByParam(DtoParamRequest) returns (CheckInfoListVoPageResponse) {
-        option (google.api.http) = {
-            post: "/infrared-check/clinicCheck/queryListByParam"
-            body: "*"
-        };
-    };
-
 
     // 设备检查创建接口
     rpc CreateDeviceCheckRecord(CreateCheckRecordInsertDtoRequest) returns (CheckRecordVo) {
