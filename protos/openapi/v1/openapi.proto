@@ -456,6 +456,15 @@ service Openapi{
       body: "*"
     };
   };
+
+  // 获取素问报告及his报告
+  rpc GetSuWenAndHisReport(GetSuWenAndHisReportRequest) returns (GetSuWenAndHisReportResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/report/summary_list"
+      body: "*"
+    };
+  };
+
 }
 
 
@@ -589,4 +598,30 @@ message OpenConsultationRequest {
   string mechanism_name = 7; // 机构名称
   string dept_id = 8; // 科室id
   string dept_name = 9; // 科室名称
+}
+
+
+message GetSuWenAndHisReportRequest{
+  string uuid = 1; //素问患者id
+  string phone = 2; //his 患者手机号
+  int64 page = 3;//页码
+  int64 page_size = 4;//页大小
+}
+
+
+message GetSuWenAndHisReportResponse{
+  int64 total = 1; // 总数
+  repeated  ReportInfo reports = 2;//报告主体
+}
+
+message ReportInfo {
+  string report_id = 1;//报告id
+  string check_id = 2;//检查id（包含his、素问）
+  string patient_id = 12;//患者id（包含his、素问）
+  string pdf_url = 3;//报告url
+  int64 status = 4;//发布状态
+  int64 check_type = 5; //检查类型 3:头面 5：全身 10舌面 11脉诊 12经络 13脑卒中 14乳腺
+  string report_time = 7;//报告发布时间
+  string report_version = 10;//报告版本
+  string report_name = 11;//报告名称、his无
 }
