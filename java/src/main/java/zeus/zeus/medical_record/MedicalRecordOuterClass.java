@@ -7834,666 +7834,6 @@ public final class MedicalRecordOuterClass {
 
   }
 
-  public interface GetCheckListResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:zeus.medical_record.GetCheckListResponse)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <pre>
-     * 检查项目列表
-     * </pre>
-     *
-     * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-     * @return Whether the examinations field is set.
-     */
-    boolean hasExaminations();
-    /**
-     * <pre>
-     * 检查项目列表
-     * </pre>
-     *
-     * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-     * @return The examinations.
-     */
-    apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse getExaminations();
-    /**
-     * <pre>
-     * 检查项目列表
-     * </pre>
-     *
-     * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-     */
-    apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponseOrBuilder getExaminationsOrBuilder();
-  }
-  /**
-   * Protobuf type {@code zeus.medical_record.GetCheckListResponse}
-   */
-  public static final class GetCheckListResponse extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:zeus.medical_record.GetCheckListResponse)
-      GetCheckListResponseOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use GetCheckListResponse.newBuilder() to construct.
-    private GetCheckListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private GetCheckListResponse() {
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new GetCheckListResponse();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetCheckListResponse_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetCheckListResponse_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse.class, zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse.Builder.class);
-    }
-
-    public static final int EXAMINATIONS_FIELD_NUMBER = 5;
-    private apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse examinations_;
-    /**
-     * <pre>
-     * 检查项目列表
-     * </pre>
-     *
-     * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-     * @return Whether the examinations field is set.
-     */
-    @java.lang.Override
-    public boolean hasExaminations() {
-      return examinations_ != null;
-    }
-    /**
-     * <pre>
-     * 检查项目列表
-     * </pre>
-     *
-     * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-     * @return The examinations.
-     */
-    @java.lang.Override
-    public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse getExaminations() {
-      return examinations_ == null ? apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.getDefaultInstance() : examinations_;
-    }
-    /**
-     * <pre>
-     * 检查项目列表
-     * </pre>
-     *
-     * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-     */
-    @java.lang.Override
-    public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponseOrBuilder getExaminationsOrBuilder() {
-      return examinations_ == null ? apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.getDefaultInstance() : examinations_;
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (examinations_ != null) {
-        output.writeMessage(5, getExaminations());
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (examinations_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getExaminations());
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse)) {
-        return super.equals(obj);
-      }
-      zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse other = (zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse) obj;
-
-      if (hasExaminations() != other.hasExaminations()) return false;
-      if (hasExaminations()) {
-        if (!getExaminations()
-            .equals(other.getExaminations())) return false;
-      }
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasExaminations()) {
-        hash = (37 * hash) + EXAMINATIONS_FIELD_NUMBER;
-        hash = (53 * hash) + getExaminations().hashCode();
-      }
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code zeus.medical_record.GetCheckListResponse}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:zeus.medical_record.GetCheckListResponse)
-        zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponseOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetCheckListResponse_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetCheckListResponse_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse.class, zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse.Builder.class);
-      }
-
-      // Construct using zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        examinations_ = null;
-        if (examinationsBuilder_ != null) {
-          examinationsBuilder_.dispose();
-          examinationsBuilder_ = null;
-        }
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return zeus.medical_record.MedicalRecordOuterClass.internal_static_zeus_medical_record_GetCheckListResponse_descriptor;
-      }
-
-      @java.lang.Override
-      public zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse getDefaultInstanceForType() {
-        return zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse build() {
-        zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse buildPartial() {
-        zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse result = new zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.examinations_ = examinationsBuilder_ == null
-              ? examinations_
-              : examinationsBuilder_.build();
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse) {
-          return mergeFrom((zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse other) {
-        if (other == zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse.getDefaultInstance()) return this;
-        if (other.hasExaminations()) {
-          mergeExaminations(other.getExaminations());
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 42: {
-                input.readMessage(
-                    getExaminationsFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 42
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse examinations_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.Builder, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponseOrBuilder> examinationsBuilder_;
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-       * @return Whether the examinations field is set.
-       */
-      public boolean hasExaminations() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-       * @return The examinations.
-       */
-      public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse getExaminations() {
-        if (examinationsBuilder_ == null) {
-          return examinations_ == null ? apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.getDefaultInstance() : examinations_;
-        } else {
-          return examinationsBuilder_.getMessage();
-        }
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-       */
-      public Builder setExaminations(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse value) {
-        if (examinationsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          examinations_ = value;
-        } else {
-          examinationsBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-       */
-      public Builder setExaminations(
-          apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.Builder builderForValue) {
-        if (examinationsBuilder_ == null) {
-          examinations_ = builderForValue.build();
-        } else {
-          examinationsBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-       */
-      public Builder mergeExaminations(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse value) {
-        if (examinationsBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            examinations_ != null &&
-            examinations_ != apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.getDefaultInstance()) {
-            getExaminationsBuilder().mergeFrom(value);
-          } else {
-            examinations_ = value;
-          }
-        } else {
-          examinationsBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-       */
-      public Builder clearExaminations() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        examinations_ = null;
-        if (examinationsBuilder_ != null) {
-          examinationsBuilder_.dispose();
-          examinationsBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-       */
-      public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.Builder getExaminationsBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return getExaminationsFieldBuilder().getBuilder();
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-       */
-      public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponseOrBuilder getExaminationsOrBuilder() {
-        if (examinationsBuilder_ != null) {
-          return examinationsBuilder_.getMessageOrBuilder();
-        } else {
-          return examinations_ == null ?
-              apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.getDefaultInstance() : examinations_;
-        }
-      }
-      /**
-       * <pre>
-       * 检查项目列表
-       * </pre>
-       *
-       * <code>.apollo.examination_medical_advice.GetResponse examinations = 5;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.Builder, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponseOrBuilder> 
-          getExaminationsFieldBuilder() {
-        if (examinationsBuilder_ == null) {
-          examinationsBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponse.Builder, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.GetResponseOrBuilder>(
-                  getExaminations(),
-                  getParentForChildren(),
-                  isClean());
-          examinations_ = null;
-        }
-        return examinationsBuilder_;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:zeus.medical_record.GetCheckListResponse)
-    }
-
-    // @@protoc_insertion_point(class_scope:zeus.medical_record.GetCheckListResponse)
-    private static final zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse();
-    }
-
-    public static zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<GetCheckListResponse>
-        PARSER = new com.google.protobuf.AbstractParser<GetCheckListResponse>() {
-      @java.lang.Override
-      public GetCheckListResponse parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<GetCheckListResponse> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<GetCheckListResponse> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public zeus.medical_record.MedicalRecordOuterClass.GetCheckListResponse getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
   public interface ExternalTreatmentInfoOrBuilder extends
       // @@protoc_insertion_point(interface_extends:zeus.medical_record.ExternalTreatmentInfo)
       com.google.protobuf.MessageOrBuilder {
@@ -15149,11 +14489,6 @@ public final class MedicalRecordOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_zeus_medical_record_UpdateMedicalRecordResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_zeus_medical_record_GetCheckListResponse_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_zeus_medical_record_GetCheckListResponse_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_medical_record_ExternalTreatmentInfo_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -15183,88 +14518,84 @@ public final class MedicalRecordOuterClass {
       "ice/examination_medical_advice.proto\032\034ap" +
       "ollo/patient/patient.proto\032/thallo/medic" +
       "aladvice/MedicalAdviceService.proto\032\027gae" +
-      "a/prescription.proto\032\022device/check.proto" +
-      "\"\365\001\n\032CreateMedicalRecordRequest\022\014\n\004name\030" +
-      "\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022" +
-      "\r\n\005phone\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\022\022\n\npatien" +
-      "t_id\030\006 \001(\t\022\025\n\routpatient_id\030\007 \001(\t\022\024\n\014inp" +
-      "atient_id\030\010 \001(\t\022\017\n\007id_card\030\t \001(\t\022\014\n\004ward" +
-      "\030\013 \001(\t\022\024\n\014hospital_bed\030\014 \001(\t\022\022\n\ndepartme" +
-      "nt\030\r \001(\t\"\320\002\n\030GetMedicalRecordResponse\022<\n" +
-      "\016medical_record\030\001 \001(\0132$.apollo.medical_r" +
-      "ecord.MedicalRecord\022-\n\rprescriptions\030\002 \003" +
-      "(\0132\026.gaea.PrescriptionInfo\022W\n!external_t" +
-      "reatment_medical_advice\030\003 \001(\0132,.thallo.E" +
-      "xternalTreatmentMedicalAdviceDetail\022(\n\007p" +
-      "atient\030\004 \001(\0132\027.apollo.patient.Patient\022D\n" +
-      "\014examinations\030\005 \001(\0132..apollo.examination" +
-      "_medical_advice.GetResponse\"\247\002\n\032UpdateMe" +
-      "dicalRecordRequest\022\n\n\002id\030\003 \001(\003\022<\n\016medica" +
-      "l_record\030\001 \001(\0132$.apollo.medical_record.M" +
-      "edicalRecord\022<\n\rprescriptions\030\002 \003(\0132%.ga" +
-      "ea.PrescriptionCreateUpdateRequest\022W\n!ex" +
-      "ternal_treatment_medical_advice\030\004 \001(\0132,." +
-      "thallo.ExternalTreatmentMedicalAdviceDet" +
-      "ail\022(\n\007patient\030\005 \001(\0132\027.apollo.patient.Pa" +
-      "tient\"\215\002\n\033UpdateMedicalRecordResponse\022<\n" +
-      "\016medical_record\030\001 \001(\0132$.apollo.medical_r" +
-      "ecord.MedicalRecord\022=\n\rprescriptions\030\002 \003" +
-      "(\0132&.gaea.PrescriptionCreateUpdateRespon" +
-      "se\022G\n!external_treatment_medical_advice\030" +
-      "\003 \001(\0132\034.thallo.CreateUpdateResponse\022(\n\007p" +
-      "atient\030\004 \001(\0132\027.apollo.patient.Patient\"\\\n" +
-      "\024GetCheckListResponse\022D\n\014examinations\030\005 " +
-      "\001(\0132..apollo.examination_medical_advice." +
-      "GetResponse\"\377\003\n\025ExternalTreatmentInfo\022\024\n" +
-      "\014outpatientNo\030\001 \001(\t\022\037\n\027medicalOrganizati" +
-      "onCode\030\002 \001(\t\022\037\n\027medicalOrganizationName\030" +
-      "\003 \001(\t\022\030\n\020outpatientNumber\030\004 \001(\t\022\021\n\tpatie" +
-      "ntId\030\005 \001(\t\022\034\n\024westernDiseaseCoding\030\020 \001(\t" +
-      "\022\026\n\016tmcDiseaseCode\030\006 \001(\t\022\027\n\017tmcSymptomsC" +
-      "ode\030\007 \001(\t\022+\n#traditionalChineseMedicineD" +
-      "iagnosis\030\010 \001(\t\022\016\n\006method\030\t \001(\t\022\031\n\021clinic" +
-      "alDiagnosis\030\n \001(\t\022\025\n\rdiseaseCoding\030\013 \001(\t" +
-      "\022\025\n\rdiagnosisDate\030\014 \001(\t\022\'\n\037medicalAdvice" +
-      "IssuingPhysicianId\030\r \001(\t\022)\n!medicalAdvic" +
-      "eIssuingPhysicianName\030\016 \001(\t\0228\n\004list\030\017 \003(" +
-      "\0132*.zeus.medical_record.ExternalTreatmen" +
-      "tItem\"\374\002\n\025ExternalTreatmentItem\022\030\n\020elect" +
-      "ronicNumber\030\001 \001(\t\022\035\n\025medicalDepartmentNa" +
-      "me\030\002 \001(\t\022\033\n\023medicalDepartmentId\030\003 \001(\t\022\033\n" +
-      "\023dosageFrequencyCode\030\004 \001(\t\022\023\n\013dosageCoun" +
-      "t\030\005 \001(\t\022\022\n\ndosageUnit\030\006 \001(\t\022\023\n\013dosageTot" +
-      "al\030\007 \001(\t\022\016\n\006remark\030\010 \001(\t\022\032\n\022serviceSubje" +
-      "ctCode\030\t \001(\t\022\032\n\022serviceSubjectName\030\n \001(\t" +
-      "\022\030\n\020serviceGroupCode\030\013 \001(\t\022\030\n\020serviceGro" +
-      "upName\030\014 \001(\t\022\032\n\022serviceProjectCode\030\r \001(\t" +
-      "\022\032\n\022serviceProjectName\030\016 \001(\t2\322\007\n\024Medical" +
-      "RecordService\022\215\001\n\023CreateMedicalRecord\0221." +
-      "apollo.medical_record.CreateMedicalRecor" +
-      "dRequest\032$.apollo.medical_record.Medical" +
-      "Record\"\035\202\323\344\223\002\027\"\022/v1/medical_record:\001*\022\234\001" +
-      "\n\023UpdateMedicalRecord\022/.zeus.medical_rec" +
-      "ord.UpdateMedicalRecordRequest\0320.zeus.me" +
-      "dical_record.UpdateMedicalRecordResponse" +
-      "\"\"\202\323\344\223\002\034\032\027/v1/medical_record/{id}:\001*\022\222\001\n" +
-      "\020GetMedicalRecord\022..apollo.medical_recor" +
-      "d.GetMedicalRecordRequest\032-.zeus.medical" +
-      "_record.GetMedicalRecordResponse\"\037\202\323\344\223\002\031" +
-      "\022\027/v1/medical_record/{id}\022\237\001\n\021GetByOutpa" +
-      "tientNo\022/.apollo.medical_record.GetByOut" +
-      "patientNoRequest\032-.zeus.medical_record.G" +
-      "etMedicalRecordResponse\"*\202\323\344\223\002$\022\"/v1/med" +
-      "ical_record/{outpatient_no}\022\233\001\n\024GetMedic" +
-      "alRecordList\0222.apollo.medical_record.Get" +
-      "MedicalRecordListRequest\0323.apollo.medica" +
-      "l_record.GetMedicalRecordListResponse\"\032\202" +
-      "\323\344\223\002\024\022\022/v1/medical_record\022f\n\016GetByPatien" +
-      "tId\022,.apollo.medical_record.GetByPatient" +
-      "IdRequest\032$.apollo.medical_record.Medica" +
-      "lRecord\"\000\022N\n\014GetCheckList\022\027.device.DtoPa" +
-      "ramRequest\032#.device.CheckInfoListVoPageR" +
-      "esponse\"\000Be\n\023zeus.medical_recordB\027Medica" +
-      "lRecordOuterClassZ5gitlab.yzygs.com/phys" +
-      "ician/idl/go/zeus/medical_recordb\006proto3"
+      "a/prescription.proto\"\365\001\n\032CreateMedicalRe" +
+      "cordRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 \001(" +
+      "\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006do" +
+      "ctor\030\005 \001(\t\022\022\n\npatient_id\030\006 \001(\t\022\025\n\routpat" +
+      "ient_id\030\007 \001(\t\022\024\n\014inpatient_id\030\010 \001(\t\022\017\n\007i" +
+      "d_card\030\t \001(\t\022\014\n\004ward\030\013 \001(\t\022\024\n\014hospital_b" +
+      "ed\030\014 \001(\t\022\022\n\ndepartment\030\r \001(\t\"\320\002\n\030GetMedi" +
+      "calRecordResponse\022<\n\016medical_record\030\001 \001(" +
+      "\0132$.apollo.medical_record.MedicalRecord\022" +
+      "-\n\rprescriptions\030\002 \003(\0132\026.gaea.Prescripti" +
+      "onInfo\022W\n!external_treatment_medical_adv" +
+      "ice\030\003 \001(\0132,.thallo.ExternalTreatmentMedi" +
+      "calAdviceDetail\022(\n\007patient\030\004 \001(\0132\027.apoll" +
+      "o.patient.Patient\022D\n\014examinations\030\005 \001(\0132" +
+      "..apollo.examination_medical_advice.GetR" +
+      "esponse\"\247\002\n\032UpdateMedicalRecordRequest\022\n" +
+      "\n\002id\030\003 \001(\003\022<\n\016medical_record\030\001 \001(\0132$.apo" +
+      "llo.medical_record.MedicalRecord\022<\n\rpres" +
+      "criptions\030\002 \003(\0132%.gaea.PrescriptionCreat" +
+      "eUpdateRequest\022W\n!external_treatment_med" +
+      "ical_advice\030\004 \001(\0132,.thallo.ExternalTreat" +
+      "mentMedicalAdviceDetail\022(\n\007patient\030\005 \001(\013" +
+      "2\027.apollo.patient.Patient\"\215\002\n\033UpdateMedi" +
+      "calRecordResponse\022<\n\016medical_record\030\001 \001(" +
+      "\0132$.apollo.medical_record.MedicalRecord\022" +
+      "=\n\rprescriptions\030\002 \003(\0132&.gaea.Prescripti" +
+      "onCreateUpdateResponse\022G\n!external_treat" +
+      "ment_medical_advice\030\003 \001(\0132\034.thallo.Creat" +
+      "eUpdateResponse\022(\n\007patient\030\004 \001(\0132\027.apoll" +
+      "o.patient.Patient\"\377\003\n\025ExternalTreatmentI" +
+      "nfo\022\024\n\014outpatientNo\030\001 \001(\t\022\037\n\027medicalOrga" +
+      "nizationCode\030\002 \001(\t\022\037\n\027medicalOrganizatio" +
+      "nName\030\003 \001(\t\022\030\n\020outpatientNumber\030\004 \001(\t\022\021\n" +
+      "\tpatientId\030\005 \001(\t\022\034\n\024westernDiseaseCoding" +
+      "\030\020 \001(\t\022\026\n\016tmcDiseaseCode\030\006 \001(\t\022\027\n\017tmcSym" +
+      "ptomsCode\030\007 \001(\t\022+\n#traditionalChineseMed" +
+      "icineDiagnosis\030\010 \001(\t\022\016\n\006method\030\t \001(\t\022\031\n\021" +
+      "clinicalDiagnosis\030\n \001(\t\022\025\n\rdiseaseCoding" +
+      "\030\013 \001(\t\022\025\n\rdiagnosisDate\030\014 \001(\t\022\'\n\037medical" +
+      "AdviceIssuingPhysicianId\030\r \001(\t\022)\n!medica" +
+      "lAdviceIssuingPhysicianName\030\016 \001(\t\0228\n\004lis" +
+      "t\030\017 \003(\0132*.zeus.medical_record.ExternalTr" +
+      "eatmentItem\"\374\002\n\025ExternalTreatmentItem\022\030\n" +
+      "\020electronicNumber\030\001 \001(\t\022\035\n\025medicalDepart" +
+      "mentName\030\002 \001(\t\022\033\n\023medicalDepartmentId\030\003 " +
+      "\001(\t\022\033\n\023dosageFrequencyCode\030\004 \001(\t\022\023\n\013dosa" +
+      "geCount\030\005 \001(\t\022\022\n\ndosageUnit\030\006 \001(\t\022\023\n\013dos" +
+      "ageTotal\030\007 \001(\t\022\016\n\006remark\030\010 \001(\t\022\032\n\022servic" +
+      "eSubjectCode\030\t \001(\t\022\032\n\022serviceSubjectName" +
+      "\030\n \001(\t\022\030\n\020serviceGroupCode\030\013 \001(\t\022\030\n\020serv" +
+      "iceGroupName\030\014 \001(\t\022\032\n\022serviceProjectCode" +
+      "\030\r \001(\t\022\032\n\022serviceProjectName\030\016 \001(\t2\202\007\n\024M" +
+      "edicalRecordService\022\215\001\n\023CreateMedicalRec" +
+      "ord\0221.apollo.medical_record.CreateMedica" +
+      "lRecordRequest\032$.apollo.medical_record.M" +
+      "edicalRecord\"\035\202\323\344\223\002\027\"\022/v1/medical_record" +
+      ":\001*\022\234\001\n\023UpdateMedicalRecord\022/.zeus.medic" +
+      "al_record.UpdateMedicalRecordRequest\0320.z" +
+      "eus.medical_record.UpdateMedicalRecordRe" +
+      "sponse\"\"\202\323\344\223\002\034\032\027/v1/medical_record/{id}:" +
+      "\001*\022\222\001\n\020GetMedicalRecord\022..apollo.medical" +
+      "_record.GetMedicalRecordRequest\032-.zeus.m" +
+      "edical_record.GetMedicalRecordResponse\"\037" +
+      "\202\323\344\223\002\031\022\027/v1/medical_record/{id}\022\237\001\n\021GetB" +
+      "yOutpatientNo\022/.apollo.medical_record.Ge" +
+      "tByOutpatientNoRequest\032-.zeus.medical_re" +
+      "cord.GetMedicalRecordResponse\"*\202\323\344\223\002$\022\"/" +
+      "v1/medical_record/{outpatient_no}\022\233\001\n\024Ge" +
+      "tMedicalRecordList\0222.apollo.medical_reco" +
+      "rd.GetMedicalRecordListRequest\0323.apollo." +
+      "medical_record.GetMedicalRecordListRespo" +
+      "nse\"\032\202\323\344\223\002\024\022\022/v1/medical_record\022f\n\016GetBy" +
+      "PatientId\022,.apollo.medical_record.GetByP" +
+      "atientIdRequest\032$.apollo.medical_record." +
+      "MedicalRecord\"\000Be\n\023zeus.medical_recordB\027" +
+      "MedicalRecordOuterClassZ5gitlab.yzygs.co" +
+      "m/physician/idl/go/zeus/medical_recordb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -15278,7 +14609,6 @@ public final class MedicalRecordOuterClass {
           apollo.patient.PatientOuterClass.getDescriptor(),
           thallo.ThalloMedicalAdvice.getDescriptor(),
           gaea.GaeaPrescription.getDescriptor(),
-          device.Check.getDescriptor(),
         });
     internal_static_zeus_medical_record_CreateMedicalRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -15304,20 +14634,14 @@ public final class MedicalRecordOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_UpdateMedicalRecordResponse_descriptor,
         new java.lang.String[] { "MedicalRecord", "Prescriptions", "ExternalTreatmentMedicalAdvice", "Patient", });
-    internal_static_zeus_medical_record_GetCheckListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(4);
-    internal_static_zeus_medical_record_GetCheckListResponse_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_zeus_medical_record_GetCheckListResponse_descriptor,
-        new java.lang.String[] { "Examinations", });
     internal_static_zeus_medical_record_ExternalTreatmentInfo_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_zeus_medical_record_ExternalTreatmentInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_ExternalTreatmentInfo_descriptor,
         new java.lang.String[] { "OutpatientNo", "MedicalOrganizationCode", "MedicalOrganizationName", "OutpatientNumber", "PatientId", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "TraditionalChineseMedicineDiagnosis", "Method", "ClinicalDiagnosis", "DiseaseCoding", "DiagnosisDate", "MedicalAdviceIssuingPhysicianId", "MedicalAdviceIssuingPhysicianName", "List", });
     internal_static_zeus_medical_record_ExternalTreatmentItem_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_zeus_medical_record_ExternalTreatmentItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_ExternalTreatmentItem_descriptor,
@@ -15336,7 +14660,6 @@ public final class MedicalRecordOuterClass {
     apollo.patient.PatientOuterClass.getDescriptor();
     thallo.ThalloMedicalAdvice.getDescriptor();
     gaea.GaeaPrescription.getDescriptor();
-    device.Check.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

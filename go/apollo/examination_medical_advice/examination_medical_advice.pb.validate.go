@@ -899,31 +899,7 @@ func (m *GetRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for PatientIds
-
-	// no validation rules for Current
-
-	// no validation rules for Size
-
-	if m.InspectProjectCode != nil {
-		// no validation rules for InspectProjectCode
-	}
-
-	if m.ClinicCode != nil {
-		// no validation rules for ClinicCode
-	}
-
-	if m.StartTime != nil {
-		// no validation rules for StartTime
-	}
-
-	if m.EndTime != nil {
-		// no validation rules for EndTime
-	}
-
-	if m.CheckStatus != nil {
-		// no validation rules for CheckStatus
-	}
+	// no validation rules for MedicalRecordId
 
 	if len(errors) > 0 {
 		return GetRequestMultiError(errors)
