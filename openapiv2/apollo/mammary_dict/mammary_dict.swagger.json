@@ -16,6 +16,45 @@
     "application/json"
   ],
   "paths": {
+    "/v1/abnormal_heat_source": {
+      "get": {
+        "summary": "异常热源",
+        "operationId": "MammaryDictService_AbnormalHeatSource",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mammary_dictAbnormalHeatSourceResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "area_code",
+            "description": "部位编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "grade_code",
+            "description": "风险编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MammaryDictService"
+        ]
+      }
+    },
     "/v1/artery_source": {
       "get": {
         "summary": "血管列表",
@@ -87,6 +126,35 @@
     }
   },
   "definitions": {
+    "mammary_dictAbnormalHeatSourceData": {
+      "type": "object",
+      "properties": {
+        "source_key": {
+          "type": "string",
+          "title": "热源key"
+        },
+        "source_item": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mammary_dictSourceItem"
+          },
+          "title": "热源列表"
+        }
+      }
+    },
+    "mammary_dictAbnormalHeatSourceResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mammary_dictAbnormalHeatSourceData"
+          }
+        }
+      }
+    },
     "mammary_dictArterySource": {
       "type": "object",
       "properties": {
@@ -212,6 +280,19 @@
             "type": "object",
             "$ref": "#/definitions/mammary_dictMammaryDict"
           }
+        }
+      }
+    },
+    "mammary_dictSourceItem": {
+      "type": "object",
+      "properties": {
+        "desc": {
+          "type": "string",
+          "title": "部位名称对应描述 会为空"
+        },
+        "flag": {
+          "type": "string",
+          "title": "部位名称对应高低标识 高：G 低 D 会为空"
         }
       }
     },

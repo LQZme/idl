@@ -5570,6 +5570,45 @@
 				]
 			}
 		},
+		"/v1/abnormal_heat_source": {
+			"get": {
+				"operationId": "MammaryDictService_AbnormalHeatSource",
+				"parameters": [
+					{
+						"description": "部位编码",
+						"in": "query",
+						"name": "area_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "风险编码",
+						"in": "query",
+						"name": "grade_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mammary_dictAbnormalHeatSourceResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "异常热源",
+				"tags": [
+					"MammaryDictService"
+				]
+			}
+		},
 		"/v1/acupuncture_point/list": {
 			"get": {
 				"operationId": "AcupuncturePointService_GetList",
@@ -36156,6 +36195,35 @@
 			},
 			"type": "object"
 		},
+		"mammary_dictAbnormalHeatSourceData": {
+			"properties": {
+				"source_item": {
+					"items": {
+						"$ref": "#/definitions/mammary_dictSourceItem",
+						"type": "object"
+					},
+					"title": "热源列表",
+					"type": "array"
+				},
+				"source_key": {
+					"title": "热源key",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mammary_dictAbnormalHeatSourceResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mammary_dictAbnormalHeatSourceData",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"mammary_dictArterySource": {
 			"properties": {
 				"artery_description": {
@@ -36280,6 +36348,19 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mammary_dictSourceItem": {
+			"properties": {
+				"desc": {
+					"title": "部位名称对应描述 会为空",
+					"type": "string"
+				},
+				"flag": {
+					"title": "部位名称对应高低标识 高：G 低 D 会为空",
+					"type": "string"
 				}
 			},
 			"type": "object"
