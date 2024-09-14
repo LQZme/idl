@@ -18689,7 +18689,7 @@ public final class OpenapiV1Class {
 
     /**
      * <pre>
-     * 业务标识：next对话 submit生成电子病历 diagnosis诊断
+     * 业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话
      * </pre>
      *
      * <code>string action = 1;</code>
@@ -18698,7 +18698,7 @@ public final class OpenapiV1Class {
     java.lang.String getAction();
     /**
      * <pre>
-     * 业务标识：next对话 submit生成电子病历 diagnosis诊断
+     * 业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话
      * </pre>
      *
      * <code>string action = 1;</code>
@@ -18922,7 +18922,7 @@ public final class OpenapiV1Class {
     private volatile java.lang.Object action_ = "";
     /**
      * <pre>
-     * 业务标识：next对话 submit生成电子病历 diagnosis诊断
+     * 业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话
      * </pre>
      *
      * <code>string action = 1;</code>
@@ -18943,7 +18943,7 @@ public final class OpenapiV1Class {
     }
     /**
      * <pre>
-     * 业务标识：next对话 submit生成电子病历 diagnosis诊断
+     * 业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话
      * </pre>
      *
      * <code>string action = 1;</code>
@@ -19864,7 +19864,7 @@ public final class OpenapiV1Class {
       private java.lang.Object action_ = "";
       /**
        * <pre>
-       * 业务标识：next对话 submit生成电子病历 diagnosis诊断
+       * 业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话
        * </pre>
        *
        * <code>string action = 1;</code>
@@ -19884,7 +19884,7 @@ public final class OpenapiV1Class {
       }
       /**
        * <pre>
-       * 业务标识：next对话 submit生成电子病历 diagnosis诊断
+       * 业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话
        * </pre>
        *
        * <code>string action = 1;</code>
@@ -19905,7 +19905,7 @@ public final class OpenapiV1Class {
       }
       /**
        * <pre>
-       * 业务标识：next对话 submit生成电子病历 diagnosis诊断
+       * 业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话
        * </pre>
        *
        * <code>string action = 1;</code>
@@ -19922,7 +19922,7 @@ public final class OpenapiV1Class {
       }
       /**
        * <pre>
-       * 业务标识：next对话 submit生成电子病历 diagnosis诊断
+       * 业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话
        * </pre>
        *
        * <code>string action = 1;</code>
@@ -19936,7 +19936,7 @@ public final class OpenapiV1Class {
       }
       /**
        * <pre>
-       * 业务标识：next对话 submit生成电子病历 diagnosis诊断
+       * 业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话
        * </pre>
        *
        * <code>string action = 1;</code>

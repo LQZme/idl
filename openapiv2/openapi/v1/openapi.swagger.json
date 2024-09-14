@@ -10114,7 +10114,7 @@
       "properties": {
         "action": {
           "type": "string",
-          "title": "业务标识：next对话 submit生成电子病历 diagnosis诊断"
+          "title": "业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话"
         },
         "outpatient_no": {
           "type": "string",

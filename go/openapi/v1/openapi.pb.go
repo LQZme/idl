@@ -1210,7 +1210,7 @@ type OpenConsultationRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Action         string                     `protobuf:"bytes,1,opt,name=action,proto3" json:"action,omitempty"`                                       // 业务标识：next对话 submit生成电子病历 diagnosis诊断
+	Action         string                     `protobuf:"bytes,1,opt,name=action,proto3" json:"action,omitempty"`                                       // 业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话
 	OutpatientNo   string                     `protobuf:"bytes,2,opt,name=outpatient_no,json=outpatientNo,proto3" json:"outpatient_no,omitempty"`       // 问诊流水号
 	PatientId      string                     `protobuf:"bytes,3,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`                // 患者id
 	ConversationId string                     `protobuf:"bytes,4,opt,name=conversation_id,json=conversationId,proto3" json:"conversation_id,omitempty"` // 会话id
