@@ -28,7 +28,7 @@ type Conversation struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Action             string            `protobuf:"bytes,1,opt,name=action,proto3" json:"action,omitempty"`                                                   // 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）
+	Action             string            `protobuf:"bytes,1,opt,name=action,proto3" json:"action,omitempty"`                                                   // 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）、end（结束问诊）
 	Messages           []*Message        `protobuf:"bytes,2,rep,name=messages,proto3" json:"messages,omitempty"`                                               // 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
 	Model              string            `protobuf:"bytes,3,opt,name=model,proto3" json:"model,omitempty"`                                                     // 使用的模型名称或标识 默认 auto（暂时未用到）
 	Context            *Context          `protobuf:"bytes,4,opt,name=context,proto3" json:"context,omitempty"`                                                 // 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
