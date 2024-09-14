@@ -589,7 +589,7 @@ message ExternalTreatmentChargeList {
 }
 
 message OpenConsultationRequest {
-  string action = 1; // 业务标识：next对话 submit生成电子病历 diagnosis诊断
+  string action = 1; // 业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话
   string outpatient_no = 2; // 问诊流水号
   string patient_id = 3; // 患者id
   string conversation_id = 4; // 会话id
