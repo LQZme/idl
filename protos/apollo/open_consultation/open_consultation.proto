@@ -21,7 +21,7 @@ service OpenConsultationService {
 
 // 问答消息体
 message Conversation {
-  string action = 1; // 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）
+  string action = 1; // 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）、end（结束问诊）
   repeated Message messages = 2; // 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
   string model = 3; // 使用的模型名称或标识 默认 auto（暂时未用到）
   Context context = 4; // 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
