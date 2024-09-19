@@ -16,6 +16,12 @@ service QuestionnaireService{
       get: "/v1/questionnaire/list"
     };
   };
+  //提交问题
+  rpc SubmitQuestionnaire(SubmitQuestionnaireReq) returns(SubmitQuestionnaireResponse) {
+    option (google.api.http) = {
+      post: "/v1/questionnaire/submit"
+    };
+  };
 }
 
 message QuestionnaireListReq{
@@ -28,6 +34,58 @@ message QuestionnaireListResponse{
   string sub_group = 1;
   //问题列表
   repeated questionList question_list = 2;
+}
+
+message SubmitQuestionnaireReq{
+  //检查id
+  string check_id = 1;
+  //问卷类型
+  string question_code = 2;
+  //子项分组
+  string sub_group = 3;
+  //答案列表
+  repeated answerList answer_list = 4;
+}
+
+message SubmitQuestionnaireResponse{
+  //错误提示
+  string err_msg = 1;
+  //是否继续
+  bool continueFlag = 2;
+  //下一阶段序号
+  int32 nextStageNumber = 3;
+  //一阶段描述
+  string first_description = 4;
+  //结论
+  repeated infoList info_list = 5;
+
+  message infoList{
+    //阶段序号
+    string stage_number = 1;
+    //子项分组
+    string sub_group = 2;
+    //分值
+    int32 score = 3;
+    //风险编码
+    string levelCode = 4;
+    //风险级别
+    string level = 5;
+    //描述
+    string description = 6;
+  }
+  //下一阶段问题列表
+  repeated questionList next_questionList = 6;
+}
+
+message answerList{
+  //问题序号
+  int32 question_order = 1;
+  //问题编码
+  string question_code = 2;
+  //选项编码
+  string option_code = 3;
+  //选项答案
+  string option_value = 4;
 }
 
 message questionList{
