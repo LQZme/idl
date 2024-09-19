@@ -22,8 +22,23 @@ service QuestionnaireService{
       post: "/v1/questionnaire/submit"
     };
   };
+  //获取检查下问卷填写详情
+  rpc GetQuestionnaireDetail(GetQuestionnaireDetailReq) returns(GetQuestionnaireDetailResponse) {
+    option (google.api.http) = {
+      get: "/v1/questionnaire/detail"
+    };
+  };
   //获取检查下问卷结果
   rpc GetQuestionnaireResultList(GetQuestionnaireResultListReq) returns(GetQuestionnaireResultListResponse) {};
+}
+
+message GetQuestionnaireDetailReq{
+  //检查id
+  string check_id = 1;
+}
+
+message GetQuestionnaireDetailResponse{
+  repeated questionList question_list = 1;
 }
 
 message GetQuestionnaireResultListReq{
