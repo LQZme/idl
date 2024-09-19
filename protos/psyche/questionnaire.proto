@@ -22,6 +22,27 @@ service QuestionnaireService{
       post: "/v1/questionnaire/submit"
     };
   };
+  //获取检查下问卷结果
+  rpc GetQuestionnaireResultList(GetQuestionnaireResultListReq) returns(GetQuestionnaireResultListResponse) {};
+}
+
+message GetQuestionnaireResultListReq{
+  //检查id
+  string check_id = 1;
+}
+
+message GetQuestionnaireResultListResponse{
+  repeated questionnaireResultList list = 1;
+  message questionnaireResultList{
+    //分值
+    int32 score = 1;
+    //风险编码
+    string levelCode = 2;
+    //风险级别
+    string level = 3;
+    //描述
+    string description = 4;
+  }
 }
 
 message QuestionnaireListReq{
