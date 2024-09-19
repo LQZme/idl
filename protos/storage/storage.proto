@@ -6,6 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/storage";
 option java_package = "storage";
 option java_outer_classname = "StorageClass";
 
+import "google/protobuf/empty.proto";
 //import "google/api/annotations.proto";
 //import "validate/validate.proto";
 
@@ -14,6 +15,7 @@ service StorageService {
   rpc GetObject(GetObjectRequest) returns (GetObjectResponse);
   rpc SignObject(SignObjectRequest)returns (SignObjectResponse);
   rpc ListObjects(ListObjectsRequest) returns (ListObjectsResponse);
+  rpc SendSms(SendSmsRequest) returns (google.protobuf.Empty);
 }
 message SignObjectRequest{
   string bucket_name = 1;
@@ -62,4 +64,18 @@ message Object {
   int64 size = 2;
   string etag = 3;
   string storage_class = 4;
+}
+
+message SendSmsRequest {
+  string phone = 1; // 手机号
+  string template_code = 11; // 模板编码
+  string user_name = 2; // 用户名称
+  string mechanism_code = 3; // 机构编码
+  string mechanism_name = 4; // 机构名称
+  string appointment_user = 5; // 预约人
+  string expected_arrival_time = 6 ; // 预计到达时间
+  string department_code = 7; // 科室编码
+  string department_name = 8; // 科室名称
+  string doctor_code = 9; // 医生编码
+  string doctor_name = 10; // 医生名称
 }
