@@ -139,6 +139,37 @@ public final class StorageServiceGrpc {
     return getListObjectsMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<storage.StorageClass.SendSmsRequest,
+      com.google.protobuf.Empty> getSendSmsMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "SendSms",
+      requestType = storage.StorageClass.SendSmsRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<storage.StorageClass.SendSmsRequest,
+      com.google.protobuf.Empty> getSendSmsMethod() {
+    io.grpc.MethodDescriptor<storage.StorageClass.SendSmsRequest, com.google.protobuf.Empty> getSendSmsMethod;
+    if ((getSendSmsMethod = StorageServiceGrpc.getSendSmsMethod) == null) {
+      synchronized (StorageServiceGrpc.class) {
+        if ((getSendSmsMethod = StorageServiceGrpc.getSendSmsMethod) == null) {
+          StorageServiceGrpc.getSendSmsMethod = getSendSmsMethod =
+              io.grpc.MethodDescriptor.<storage.StorageClass.SendSmsRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SendSms"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  storage.StorageClass.SendSmsRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new StorageServiceMethodDescriptorSupplier("SendSms"))
+              .build();
+        }
+      }
+    }
+    return getSendSmsMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -215,6 +246,13 @@ public final class StorageServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListObjectsMethod(), responseObserver);
     }
 
+    /**
+     */
+    public void sendSms(storage.StorageClass.SendSmsRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSendSmsMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -245,6 +283,13 @@ public final class StorageServiceGrpc {
                 storage.StorageClass.ListObjectsRequest,
                 storage.StorageClass.ListObjectsResponse>(
                   this, METHODID_LIST_OBJECTS)))
+          .addMethod(
+            getSendSmsMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                storage.StorageClass.SendSmsRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_SEND_SMS)))
           .build();
     }
   }
@@ -294,6 +339,14 @@ public final class StorageServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListObjectsMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     */
+    public void sendSms(storage.StorageClass.SendSmsRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSendSmsMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -336,6 +389,13 @@ public final class StorageServiceGrpc {
     public storage.StorageClass.ListObjectsResponse listObjects(storage.StorageClass.ListObjectsRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListObjectsMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public com.google.protobuf.Empty sendSms(storage.StorageClass.SendSmsRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSendSmsMethod(), getCallOptions(), request);
     }
   }
 
@@ -384,12 +444,21 @@ public final class StorageServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListObjectsMethod(), getCallOptions()), request);
     }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> sendSms(
+        storage.StorageClass.SendSmsRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSendSmsMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_PUT_OBJECT = 0;
   private static final int METHODID_GET_OBJECT = 1;
   private static final int METHODID_SIGN_OBJECT = 2;
   private static final int METHODID_LIST_OBJECTS = 3;
+  private static final int METHODID_SEND_SMS = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -423,6 +492,10 @@ public final class StorageServiceGrpc {
         case METHODID_LIST_OBJECTS:
           serviceImpl.listObjects((storage.StorageClass.ListObjectsRequest) request,
               (io.grpc.stub.StreamObserver<storage.StorageClass.ListObjectsResponse>) responseObserver);
+          break;
+        case METHODID_SEND_SMS:
+          serviceImpl.sendSms((storage.StorageClass.SendSmsRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -489,6 +562,7 @@ public final class StorageServiceGrpc {
               .addMethod(getGetObjectMethod())
               .addMethod(getSignObjectMethod())
               .addMethod(getListObjectsMethod())
+              .addMethod(getSendSmsMethod())
               .build();
         }
       }
