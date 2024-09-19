@@ -39,7 +39,7 @@ message GetQuestionnaireDetailReq{
 
 message GetQuestionnaireDetailResponse{
 
-  repeated QuestionnaireListResponse question_list = 1;
+  repeated QuestionnaireListResponse detail_list = 1;
 }
 
 message GetQuestionnaireResultListReq{
