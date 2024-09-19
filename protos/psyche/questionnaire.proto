@@ -95,8 +95,8 @@ message answerList{
   string question_code = 2;
   //选项编码
   string option_code = 3;
-  //选项答案
-  string option_value = 4;
+  //问题阶段
+  int32 stage_number = 4;
 }
 
 message questionList{
