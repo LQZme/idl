@@ -178,6 +178,13 @@
             "$ref": "#/definitions/perseusquestionList"
           },
           "title": "下一阶段问题列表"
+        },
+        "remain_check_list": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "剩余待填写的问卷"
         }
       }
     },

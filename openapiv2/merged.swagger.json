@@ -51365,6 +51365,13 @@
 					},
 					"title": "下一阶段问题列表",
 					"type": "array"
+				},
+				"remain_check_list": {
+					"items": {
+						"type": "string"
+					},
+					"title": "剩余待填写的问卷",
+					"type": "array"
 				}
 			},
 			"type": "object"

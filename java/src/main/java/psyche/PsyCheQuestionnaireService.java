@@ -3277,6 +3277,47 @@ public final class PsyCheQuestionnaireService {
      */
     psyche.PsyCheQuestionnaireService.questionListOrBuilder getNextQuestionListOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     *剩余待填写的问卷
+     * </pre>
+     *
+     * <code>repeated string remain_check_list = 7;</code>
+     * @return A list containing the remainCheckList.
+     */
+    java.util.List<java.lang.String>
+        getRemainCheckListList();
+    /**
+     * <pre>
+     *剩余待填写的问卷
+     * </pre>
+     *
+     * <code>repeated string remain_check_list = 7;</code>
+     * @return The count of remainCheckList.
+     */
+    int getRemainCheckListCount();
+    /**
+     * <pre>
+     *剩余待填写的问卷
+     * </pre>
+     *
+     * <code>repeated string remain_check_list = 7;</code>
+     * @param index The index of the element to return.
+     * @return The remainCheckList at the given index.
+     */
+    java.lang.String getRemainCheckList(int index);
+    /**
+     * <pre>
+     *剩余待填写的问卷
+     * </pre>
+     *
+     * <code>repeated string remain_check_list = 7;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the remainCheckList at the given index.
+     */
+    com.google.protobuf.ByteString
+        getRemainCheckListBytes(int index);
   }
   /**
    * Protobuf type {@code perseus.SubmitQuestionnaireResponse}
@@ -3295,6 +3336,8 @@ public final class PsyCheQuestionnaireService {
       firstDescription_ = "";
       infoList_ = java.util.Collections.emptyList();
       nextQuestionList_ = java.util.Collections.emptyList();
+      remainCheckList_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     @java.lang.Override
@@ -4733,6 +4776,962 @@ public final class PsyCheQuestionnaireService {
 
     }
 
+    public interface remainCheckListOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:perseus.SubmitQuestionnaireResponse.remainCheckList)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return The checkId.
+       */
+      java.lang.String getCheckId();
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return The bytes for checkId.
+       */
+      com.google.protobuf.ByteString
+          getCheckIdBytes();
+
+      /**
+       * <pre>
+       *问卷类型编码
+       * </pre>
+       *
+       * <code>string questionnaire_code = 2;</code>
+       * @return The questionnaireCode.
+       */
+      java.lang.String getQuestionnaireCode();
+      /**
+       * <pre>
+       *问卷类型编码
+       * </pre>
+       *
+       * <code>string questionnaire_code = 2;</code>
+       * @return The bytes for questionnaireCode.
+       */
+      com.google.protobuf.ByteString
+          getQuestionnaireCodeBytes();
+
+      /**
+       * <pre>
+       *问卷类型名称
+       * </pre>
+       *
+       * <code>string questionnaire_name = 3;</code>
+       * @return The questionnaireName.
+       */
+      java.lang.String getQuestionnaireName();
+      /**
+       * <pre>
+       *问卷类型名称
+       * </pre>
+       *
+       * <code>string questionnaire_name = 3;</code>
+       * @return The bytes for questionnaireName.
+       */
+      com.google.protobuf.ByteString
+          getQuestionnaireNameBytes();
+    }
+    /**
+     * Protobuf type {@code perseus.SubmitQuestionnaireResponse.remainCheckList}
+     */
+    public static final class remainCheckList extends
+        com.google.protobuf.GeneratedMessageV3 implements
+        // @@protoc_insertion_point(message_implements:perseus.SubmitQuestionnaireResponse.remainCheckList)
+        remainCheckListOrBuilder {
+    private static final long serialVersionUID = 0L;
+      // Use remainCheckList.newBuilder() to construct.
+      private remainCheckList(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+        super(builder);
+      }
+      private remainCheckList() {
+        checkId_ = "";
+        questionnaireCode_ = "";
+        questionnaireName_ = "";
+      }
+
+      @java.lang.Override
+      @SuppressWarnings({"unused"})
+      protected java.lang.Object newInstance(
+          UnusedPrivateParameter unused) {
+        return new remainCheckList();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return psyche.PsyCheQuestionnaireService.internal_static_perseus_SubmitQuestionnaireResponse_remainCheckList_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return psyche.PsyCheQuestionnaireService.internal_static_perseus_SubmitQuestionnaireResponse_remainCheckList_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.class, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder.class);
+      }
+
+      public static final int CHECK_ID_FIELD_NUMBER = 1;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object checkId_ = "";
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return The checkId.
+       */
+      @java.lang.Override
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return The bytes for checkId.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int QUESTIONNAIRE_CODE_FIELD_NUMBER = 2;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object questionnaireCode_ = "";
+      /**
+       * <pre>
+       *问卷类型编码
+       * </pre>
+       *
+       * <code>string questionnaire_code = 2;</code>
+       * @return The questionnaireCode.
+       */
+      @java.lang.Override
+      public java.lang.String getQuestionnaireCode() {
+        java.lang.Object ref = questionnaireCode_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          questionnaireCode_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       *问卷类型编码
+       * </pre>
+       *
+       * <code>string questionnaire_code = 2;</code>
+       * @return The bytes for questionnaireCode.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getQuestionnaireCodeBytes() {
+        java.lang.Object ref = questionnaireCode_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          questionnaireCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int QUESTIONNAIRE_NAME_FIELD_NUMBER = 3;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object questionnaireName_ = "";
+      /**
+       * <pre>
+       *问卷类型名称
+       * </pre>
+       *
+       * <code>string questionnaire_name = 3;</code>
+       * @return The questionnaireName.
+       */
+      @java.lang.Override
+      public java.lang.String getQuestionnaireName() {
+        java.lang.Object ref = questionnaireName_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          questionnaireName_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       *问卷类型名称
+       * </pre>
+       *
+       * <code>string questionnaire_name = 3;</code>
+       * @return The bytes for questionnaireName.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getQuestionnaireNameBytes() {
+        java.lang.Object ref = questionnaireName_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          questionnaireName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionnaireCode_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 2, questionnaireCode_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionnaireName_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 3, questionnaireName_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionnaireCode_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, questionnaireCode_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionnaireName_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, questionnaireName_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList)) {
+          return super.equals(obj);
+        }
+        psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList other = (psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList) obj;
+
+        if (!getCheckId()
+            .equals(other.getCheckId())) return false;
+        if (!getQuestionnaireCode()
+            .equals(other.getQuestionnaireCode())) return false;
+        if (!getQuestionnaireName()
+            .equals(other.getQuestionnaireName())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckId().hashCode();
+        hash = (37 * hash) + QUESTIONNAIRE_CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getQuestionnaireCode().hashCode();
+        hash = (37 * hash) + QUESTIONNAIRE_NAME_FIELD_NUMBER;
+        hash = (53 * hash) + getQuestionnaireName().hashCode();
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code perseus.SubmitQuestionnaireResponse.remainCheckList}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:perseus.SubmitQuestionnaireResponse.remainCheckList)
+          psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return psyche.PsyCheQuestionnaireService.internal_static_perseus_SubmitQuestionnaireResponse_remainCheckList_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return psyche.PsyCheQuestionnaireService.internal_static_perseus_SubmitQuestionnaireResponse_remainCheckList_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.class, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder.class);
+        }
+
+        // Construct using psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          checkId_ = "";
+          questionnaireCode_ = "";
+          questionnaireName_ = "";
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return psyche.PsyCheQuestionnaireService.internal_static_perseus_SubmitQuestionnaireResponse_remainCheckList_descriptor;
+        }
+
+        @java.lang.Override
+        public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList getDefaultInstanceForType() {
+          return psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList build() {
+          psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList buildPartial() {
+          psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList result = new psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.checkId_ = checkId_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.questionnaireCode_ = questionnaireCode_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.questionnaireName_ = questionnaireName_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder clone() {
+          return super.clone();
+        }
+        @java.lang.Override
+        public Builder setField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.setField(field, value);
+        }
+        @java.lang.Override
+        public Builder clearField(
+            com.google.protobuf.Descriptors.FieldDescriptor field) {
+          return super.clearField(field);
+        }
+        @java.lang.Override
+        public Builder clearOneof(
+            com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+          return super.clearOneof(oneof);
+        }
+        @java.lang.Override
+        public Builder setRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            int index, java.lang.Object value) {
+          return super.setRepeatedField(field, index, value);
+        }
+        @java.lang.Override
+        public Builder addRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.addRepeatedField(field, value);
+        }
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList) {
+            return mergeFrom((psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList other) {
+          if (other == psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.getDefaultInstance()) return this;
+          if (!other.getCheckId().isEmpty()) {
+            checkId_ = other.checkId_;
+            bitField0_ |= 0x00000001;
+            onChanged();
+          }
+          if (!other.getQuestionnaireCode().isEmpty()) {
+            questionnaireCode_ = other.questionnaireCode_;
+            bitField0_ |= 0x00000002;
+            onChanged();
+          }
+          if (!other.getQuestionnaireName().isEmpty()) {
+            questionnaireName_ = other.questionnaireName_;
+            bitField0_ |= 0x00000004;
+            onChanged();
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (extensionRegistry == null) {
+            throw new java.lang.NullPointerException();
+          }
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  checkId_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 10
+                case 18: {
+                  questionnaireCode_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 18
+                case 26: {
+                  questionnaireName_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 26
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private java.lang.Object checkId_ = "";
+        /**
+         * <pre>
+         *检查id
+         * </pre>
+         *
+         * <code>string check_id = 1;</code>
+         * @return The checkId.
+         */
+        public java.lang.String getCheckId() {
+          java.lang.Object ref = checkId_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            checkId_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         *检查id
+         * </pre>
+         *
+         * <code>string check_id = 1;</code>
+         * @return The bytes for checkId.
+         */
+        public com.google.protobuf.ByteString
+            getCheckIdBytes() {
+          java.lang.Object ref = checkId_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            checkId_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         *检查id
+         * </pre>
+         *
+         * <code>string check_id = 1;</code>
+         * @param value The checkId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCheckId(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkId_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *检查id
+         * </pre>
+         *
+         * <code>string check_id = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearCheckId() {
+          checkId_ = getDefaultInstance().getCheckId();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *检查id
+         * </pre>
+         *
+         * <code>string check_id = 1;</code>
+         * @param value The bytes for checkId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCheckIdBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          checkId_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object questionnaireCode_ = "";
+        /**
+         * <pre>
+         *问卷类型编码
+         * </pre>
+         *
+         * <code>string questionnaire_code = 2;</code>
+         * @return The questionnaireCode.
+         */
+        public java.lang.String getQuestionnaireCode() {
+          java.lang.Object ref = questionnaireCode_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            questionnaireCode_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         *问卷类型编码
+         * </pre>
+         *
+         * <code>string questionnaire_code = 2;</code>
+         * @return The bytes for questionnaireCode.
+         */
+        public com.google.protobuf.ByteString
+            getQuestionnaireCodeBytes() {
+          java.lang.Object ref = questionnaireCode_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            questionnaireCode_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         *问卷类型编码
+         * </pre>
+         *
+         * <code>string questionnaire_code = 2;</code>
+         * @param value The questionnaireCode to set.
+         * @return This builder for chaining.
+         */
+        public Builder setQuestionnaireCode(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          questionnaireCode_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *问卷类型编码
+         * </pre>
+         *
+         * <code>string questionnaire_code = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearQuestionnaireCode() {
+          questionnaireCode_ = getDefaultInstance().getQuestionnaireCode();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *问卷类型编码
+         * </pre>
+         *
+         * <code>string questionnaire_code = 2;</code>
+         * @param value The bytes for questionnaireCode to set.
+         * @return This builder for chaining.
+         */
+        public Builder setQuestionnaireCodeBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          questionnaireCode_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object questionnaireName_ = "";
+        /**
+         * <pre>
+         *问卷类型名称
+         * </pre>
+         *
+         * <code>string questionnaire_name = 3;</code>
+         * @return The questionnaireName.
+         */
+        public java.lang.String getQuestionnaireName() {
+          java.lang.Object ref = questionnaireName_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            questionnaireName_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         *问卷类型名称
+         * </pre>
+         *
+         * <code>string questionnaire_name = 3;</code>
+         * @return The bytes for questionnaireName.
+         */
+        public com.google.protobuf.ByteString
+            getQuestionnaireNameBytes() {
+          java.lang.Object ref = questionnaireName_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            questionnaireName_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         *问卷类型名称
+         * </pre>
+         *
+         * <code>string questionnaire_name = 3;</code>
+         * @param value The questionnaireName to set.
+         * @return This builder for chaining.
+         */
+        public Builder setQuestionnaireName(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          questionnaireName_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *问卷类型名称
+         * </pre>
+         *
+         * <code>string questionnaire_name = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearQuestionnaireName() {
+          questionnaireName_ = getDefaultInstance().getQuestionnaireName();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *问卷类型名称
+         * </pre>
+         *
+         * <code>string questionnaire_name = 3;</code>
+         * @param value The bytes for questionnaireName to set.
+         * @return This builder for chaining.
+         */
+        public Builder setQuestionnaireNameBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          questionnaireName_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        @java.lang.Override
+        public final Builder setUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.setUnknownFields(unknownFields);
+        }
+
+        @java.lang.Override
+        public final Builder mergeUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.mergeUnknownFields(unknownFields);
+        }
+
+
+        // @@protoc_insertion_point(builder_scope:perseus.SubmitQuestionnaireResponse.remainCheckList)
+      }
+
+      // @@protoc_insertion_point(class_scope:perseus.SubmitQuestionnaireResponse.remainCheckList)
+      private static final psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList();
+      }
+
+      public static psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<remainCheckList>
+          PARSER = new com.google.protobuf.AbstractParser<remainCheckList>() {
+        @java.lang.Override
+        public remainCheckList parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<remainCheckList> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<remainCheckList> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
     public static final int ERR_MSG_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object errMsg_ = "";
@@ -4979,6 +5978,59 @@ public final class PsyCheQuestionnaireService {
       return nextQuestionList_.get(index);
     }
 
+    public static final int REMAIN_CHECK_LIST_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList remainCheckList_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     *剩余待填写的问卷
+     * </pre>
+     *
+     * <code>repeated string remain_check_list = 7;</code>
+     * @return A list containing the remainCheckList.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getRemainCheckListList() {
+      return remainCheckList_;
+    }
+    /**
+     * <pre>
+     *剩余待填写的问卷
+     * </pre>
+     *
+     * <code>repeated string remain_check_list = 7;</code>
+     * @return The count of remainCheckList.
+     */
+    public int getRemainCheckListCount() {
+      return remainCheckList_.size();
+    }
+    /**
+     * <pre>
+     *剩余待填写的问卷
+     * </pre>
+     *
+     * <code>repeated string remain_check_list = 7;</code>
+     * @param index The index of the element to return.
+     * @return The remainCheckList at the given index.
+     */
+    public java.lang.String getRemainCheckList(int index) {
+      return remainCheckList_.get(index);
+    }
+    /**
+     * <pre>
+     *剩余待填写的问卷
+     * </pre>
+     *
+     * <code>repeated string remain_check_list = 7;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the remainCheckList at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getRemainCheckListBytes(int index) {
+      return remainCheckList_.getByteString(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5011,6 +6063,9 @@ public final class PsyCheQuestionnaireService {
       for (int i = 0; i < nextQuestionList_.size(); i++) {
         output.writeMessage(6, nextQuestionList_.get(i));
       }
+      for (int i = 0; i < remainCheckList_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, remainCheckList_.getRaw(i));
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5042,6 +6097,14 @@ public final class PsyCheQuestionnaireService {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(6, nextQuestionList_.get(i));
       }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < remainCheckList_.size(); i++) {
+          dataSize += computeStringSizeNoTag(remainCheckList_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getRemainCheckListList().size();
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5069,6 +6132,8 @@ public final class PsyCheQuestionnaireService {
           .equals(other.getInfoListList())) return false;
       if (!getNextQuestionListList()
           .equals(other.getNextQuestionListList())) return false;
+      if (!getRemainCheckListList()
+          .equals(other.getRemainCheckListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5096,6 +6161,10 @@ public final class PsyCheQuestionnaireService {
       if (getNextQuestionListCount() > 0) {
         hash = (37 * hash) + NEXT_QUESTIONLIST_FIELD_NUMBER;
         hash = (53 * hash) + getNextQuestionListList().hashCode();
+      }
+      if (getRemainCheckListCount() > 0) {
+        hash = (37 * hash) + REMAIN_CHECK_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getRemainCheckListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -5246,6 +6315,8 @@ public final class PsyCheQuestionnaireService {
           nextQuestionListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000020);
+        remainCheckList_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
 
@@ -5312,6 +6383,10 @@ public final class PsyCheQuestionnaireService {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.firstDescription_ = firstDescription_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          remainCheckList_.makeImmutable();
+          result.remainCheckList_ = remainCheckList_;
         }
       }
 
@@ -5427,6 +6502,16 @@ public final class PsyCheQuestionnaireService {
             }
           }
         }
+        if (!other.remainCheckList_.isEmpty()) {
+          if (remainCheckList_.isEmpty()) {
+            remainCheckList_ = other.remainCheckList_;
+            bitField0_ |= 0x00000040;
+          } else {
+            ensureRemainCheckListIsMutable();
+            remainCheckList_.addAll(other.remainCheckList_);
+          }
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5499,6 +6584,12 @@ public final class PsyCheQuestionnaireService {
                 }
                 break;
               } // case 50
+              case 58: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureRemainCheckListIsMutable();
+                remainCheckList_.add(s);
+                break;
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6410,6 +7501,153 @@ public final class PsyCheQuestionnaireService {
           nextQuestionList_ = null;
         }
         return nextQuestionListBuilder_;
+      }
+
+      private com.google.protobuf.LazyStringArrayList remainCheckList_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureRemainCheckListIsMutable() {
+        if (!remainCheckList_.isModifiable()) {
+          remainCheckList_ = new com.google.protobuf.LazyStringArrayList(remainCheckList_);
+        }
+        bitField0_ |= 0x00000040;
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated string remain_check_list = 7;</code>
+       * @return A list containing the remainCheckList.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getRemainCheckListList() {
+        remainCheckList_.makeImmutable();
+        return remainCheckList_;
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated string remain_check_list = 7;</code>
+       * @return The count of remainCheckList.
+       */
+      public int getRemainCheckListCount() {
+        return remainCheckList_.size();
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated string remain_check_list = 7;</code>
+       * @param index The index of the element to return.
+       * @return The remainCheckList at the given index.
+       */
+      public java.lang.String getRemainCheckList(int index) {
+        return remainCheckList_.get(index);
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated string remain_check_list = 7;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the remainCheckList at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getRemainCheckListBytes(int index) {
+        return remainCheckList_.getByteString(index);
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated string remain_check_list = 7;</code>
+       * @param index The index to set the value at.
+       * @param value The remainCheckList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemainCheckList(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureRemainCheckListIsMutable();
+        remainCheckList_.set(index, value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated string remain_check_list = 7;</code>
+       * @param value The remainCheckList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addRemainCheckList(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureRemainCheckListIsMutable();
+        remainCheckList_.add(value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated string remain_check_list = 7;</code>
+       * @param values The remainCheckList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllRemainCheckList(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureRemainCheckListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, remainCheckList_);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated string remain_check_list = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRemainCheckList() {
+        remainCheckList_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000040);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated string remain_check_list = 7;</code>
+       * @param value The bytes of the remainCheckList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addRemainCheckListBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureRemainCheckListIsMutable();
+        remainCheckList_.add(value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -9860,6 +11098,11 @@ public final class PsyCheQuestionnaireService {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_perseus_SubmitQuestionnaireResponse_infoList_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_SubmitQuestionnaireResponse_remainCheckList_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_SubmitQuestionnaireResponse_remainCheckList_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_perseus_answerList_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -9892,16 +11135,19 @@ public final class PsyCheQuestionnaireService {
       "\"~\n\026SubmitQuestionnaireReq\022\020\n\010check_id\030\001" +
       " \001(\t\022\025\n\rquestion_code\030\002 \001(\t\022\021\n\tsub_group" +
       "\030\003 \001(\t\022(\n\013answer_list\030\004 \003(\0132\023.perseus.an" +
-      "swerList\"\347\002\n\033SubmitQuestionnaireResponse" +
+      "swerList\"\337\003\n\033SubmitQuestionnaireResponse" +
       "\022\017\n\007err_msg\030\001 \001(\t\022\024\n\014continueFlag\030\002 \001(\010\022" +
       "\027\n\017nextStageNumber\030\003 \001(\005\022\031\n\021first_descri" +
       "ption\030\004 \001(\t\022@\n\tinfo_list\030\005 \003(\0132-.perseus" +
       ".SubmitQuestionnaireResponse.infoList\0220\n" +
       "\021next_questionList\030\006 \003(\0132\025.perseus.quest" +
-      "ionList\032y\n\010infoList\022\024\n\014stage_number\030\001 \001(" +
-      "\t\022\021\n\tsub_group\030\002 \001(\t\022\r\n\005score\030\003 \001(\005\022\021\n\tl" +
-      "evelCode\030\004 \001(\t\022\r\n\005level\030\005 \001(\t\022\023\n\013descrip" +
-      "tion\030\006 \001(\t\"f\n\nanswerList\022\026\n\016question_ord" +
+      "ionList\022\031\n\021remain_check_list\030\007 \003(\t\032y\n\010in" +
+      "foList\022\024\n\014stage_number\030\001 \001(\t\022\021\n\tsub_grou" +
+      "p\030\002 \001(\t\022\r\n\005score\030\003 \001(\005\022\021\n\tlevelCode\030\004 \001(" +
+      "\t\022\r\n\005level\030\005 \001(\t\022\023\n\013description\030\006 \001(\t\032[\n" +
+      "\017remainCheckList\022\020\n\010check_id\030\001 \001(\t\022\032\n\022qu" +
+      "estionnaire_code\030\002 \001(\t\022\032\n\022questionnaire_" +
+      "name\030\003 \001(\t\"f\n\nanswerList\022\026\n\016question_ord" +
       "er\030\001 \001(\005\022\025\n\rquestion_code\030\002 \001(\t\022\023\n\013optio" +
       "n_code\030\003 \001(\t\022\024\n\014option_value\030\004 \001(\t\"\217\001\n\014q" +
       "uestionList\022\024\n\014stage_number\030\001 \001(\005\022\026\n\016que" +
@@ -9949,13 +11195,19 @@ public final class PsyCheQuestionnaireService {
     internal_static_perseus_SubmitQuestionnaireResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_SubmitQuestionnaireResponse_descriptor,
-        new java.lang.String[] { "ErrMsg", "ContinueFlag", "NextStageNumber", "FirstDescription", "InfoList", "NextQuestionList", });
+        new java.lang.String[] { "ErrMsg", "ContinueFlag", "NextStageNumber", "FirstDescription", "InfoList", "NextQuestionList", "RemainCheckList", });
     internal_static_perseus_SubmitQuestionnaireResponse_infoList_descriptor =
       internal_static_perseus_SubmitQuestionnaireResponse_descriptor.getNestedTypes().get(0);
     internal_static_perseus_SubmitQuestionnaireResponse_infoList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_SubmitQuestionnaireResponse_infoList_descriptor,
         new java.lang.String[] { "StageNumber", "SubGroup", "Score", "LevelCode", "Level", "Description", });
+    internal_static_perseus_SubmitQuestionnaireResponse_remainCheckList_descriptor =
+      internal_static_perseus_SubmitQuestionnaireResponse_descriptor.getNestedTypes().get(1);
+    internal_static_perseus_SubmitQuestionnaireResponse_remainCheckList_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_SubmitQuestionnaireResponse_remainCheckList_descriptor,
+        new java.lang.String[] { "CheckId", "QuestionnaireCode", "QuestionnaireName", });
     internal_static_perseus_answerList_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_perseus_answerList_fieldAccessorTable = new
