@@ -444,6 +444,8 @@ func (m *OptionList) validate(all bool) error {
 
 	// no validation rules for OptionName
 
+	// no validation rules for Checked
+
 	if len(errors) > 0 {
 		return OptionListMultiError(errors)
 	}

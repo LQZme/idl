@@ -77,6 +77,10 @@
         "option_name": {
           "type": "string",
           "title": "选项名称"
+        },
+        "checked": {
+          "type": "boolean",
+          "title": "是否选中"
         }
       }
     },

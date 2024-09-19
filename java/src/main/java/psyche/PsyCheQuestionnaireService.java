@@ -3169,6 +3169,16 @@ public final class PsyCheQuestionnaireService {
      */
     com.google.protobuf.ByteString
         getOptionNameBytes();
+
+    /**
+     * <pre>
+     *是否选中
+     * </pre>
+     *
+     * <code>bool checked = 3;</code>
+     * @return The checked.
+     */
+    boolean getChecked();
   }
   /**
    * Protobuf type {@code perseus.optionList}
@@ -3301,6 +3311,21 @@ public final class PsyCheQuestionnaireService {
       }
     }
 
+    public static final int CHECKED_FIELD_NUMBER = 3;
+    private boolean checked_ = false;
+    /**
+     * <pre>
+     *是否选中
+     * </pre>
+     *
+     * <code>bool checked = 3;</code>
+     * @return The checked.
+     */
+    @java.lang.Override
+    public boolean getChecked() {
+      return checked_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3321,6 +3346,9 @@ public final class PsyCheQuestionnaireService {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(optionName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, optionName_);
       }
+      if (checked_ != false) {
+        output.writeBool(3, checked_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3335,6 +3363,10 @@ public final class PsyCheQuestionnaireService {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(optionName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, optionName_);
+      }
+      if (checked_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(3, checked_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3355,6 +3387,8 @@ public final class PsyCheQuestionnaireService {
           .equals(other.getOptionCode())) return false;
       if (!getOptionName()
           .equals(other.getOptionName())) return false;
+      if (getChecked()
+          != other.getChecked()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3370,6 +3404,9 @@ public final class PsyCheQuestionnaireService {
       hash = (53 * hash) + getOptionCode().hashCode();
       hash = (37 * hash) + OPTION_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getOptionName().hashCode();
+      hash = (37 * hash) + CHECKED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getChecked());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3503,6 +3540,7 @@ public final class PsyCheQuestionnaireService {
         bitField0_ = 0;
         optionCode_ = "";
         optionName_ = "";
+        checked_ = false;
         return this;
       }
 
@@ -3541,6 +3579,9 @@ public final class PsyCheQuestionnaireService {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.optionName_ = optionName_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.checked_ = checked_;
         }
       }
 
@@ -3598,6 +3639,9 @@ public final class PsyCheQuestionnaireService {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (other.getChecked() != false) {
+          setChecked(other.getChecked());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3634,6 +3678,11 @@ public final class PsyCheQuestionnaireService {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 24: {
+                checked_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3834,6 +3883,50 @@ public final class PsyCheQuestionnaireService {
         onChanged();
         return this;
       }
+
+      private boolean checked_ ;
+      /**
+       * <pre>
+       *是否选中
+       * </pre>
+       *
+       * <code>bool checked = 3;</code>
+       * @return The checked.
+       */
+      @java.lang.Override
+      public boolean getChecked() {
+        return checked_;
+      }
+      /**
+       * <pre>
+       *是否选中
+       * </pre>
+       *
+       * <code>bool checked = 3;</code>
+       * @param value The checked to set.
+       * @return This builder for chaining.
+       */
+      public Builder setChecked(boolean value) {
+
+        checked_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *是否选中
+       * </pre>
+       *
+       * <code>bool checked = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearChecked() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        checked_ = false;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -3936,14 +4029,15 @@ public final class PsyCheQuestionnaireService {
       "\"\217\001\n\014questionList\022\024\n\014stage_number\030\001 \001(\005\022" +
       "\026\n\016question_order\030\002 \001(\005\022\020\n\010question\030\003 \001(" +
       "\t\022\025\n\rquestion_code\030\004 \001(\t\022(\n\013option_list\030" +
-      "\005 \003(\0132\023.perseus.optionList\"6\n\noptionList" +
+      "\005 \003(\0132\023.perseus.optionList\"G\n\noptionList" +
       "\022\023\n\013option_code\030\001 \001(\t\022\023\n\013option_name\030\002 \001" +
-      "(\t2\216\001\n\024QuestionnaireService\022v\n\021Questionn" +
-      "aireList\022\035.perseus.QuestionnaireListReq\032" +
-      "\".perseus.QuestionnaireListResponse\"\036\202\323\344" +
-      "\223\002\030\022\026/v1/questionnaire/listBN\n\006psycheB\032P" +
-      "syCheQuestionnaireServiceZ(gitlab.yzygs." +
-      "com/physician/idl/go/psycheb\006proto3"
+      "(\t\022\017\n\007checked\030\003 \001(\0102\216\001\n\024QuestionnaireSer" +
+      "vice\022v\n\021QuestionnaireList\022\035.perseus.Ques" +
+      "tionnaireListReq\032\".perseus.Questionnaire" +
+      "ListResponse\"\036\202\323\344\223\002\030\022\026/v1/questionnaire/" +
+      "listBN\n\006psycheB\032PsyCheQuestionnaireServi" +
+      "ceZ(gitlab.yzygs.com/physician/idl/go/ps" +
+      "ycheb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3974,7 +4068,7 @@ public final class PsyCheQuestionnaireService {
     internal_static_perseus_optionList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_optionList_descriptor,
-        new java.lang.String[] { "OptionCode", "OptionName", });
+        new java.lang.String[] { "OptionCode", "OptionName", "Checked", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
