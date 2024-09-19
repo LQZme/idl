@@ -20355,7 +20355,7 @@
 					{
 						"description": "问卷编码",
 						"in": "query",
-						"name": "question_code",
+						"name": "question_type",
 						"required": false,
 						"type": "string"
 					}
@@ -20394,7 +20394,7 @@
 					{
 						"description": "问卷类型",
 						"in": "query",
-						"name": "question_code",
+						"name": "question_type",
 						"required": false,
 						"type": "string"
 					},
@@ -50667,7 +50667,7 @@
 			"properties": {
 				"question_list": {
 					"items": {
-						"$ref": "#/definitions/perseusquestionList",
+						"$ref": "#/definitions/perseusQuestionnaireListResponse",
 						"type": "object"
 					},
 					"type": "array"

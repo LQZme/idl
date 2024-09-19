@@ -544,7 +544,7 @@ func (m *QuestionnaireListReq) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for QuestionCode
+	// no validation rules for QuestionType
 
 	if len(errors) > 0 {
 		return QuestionnaireListReqMultiError(errors)
@@ -788,7 +788,7 @@ func (m *SubmitQuestionnaireReq) validate(all bool) error {
 
 	// no validation rules for CheckId
 
-	// no validation rules for QuestionCode
+	// no validation rules for QuestionType
 
 	// no validation rules for SubGroup
 

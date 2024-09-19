@@ -68,7 +68,7 @@
         },
         "parameters": [
           {
-            "name": "question_code",
+            "name": "question_type",
             "description": "问卷编码",
             "in": "query",
             "required": false,
@@ -107,7 +107,7 @@
             "type": "string"
           },
           {
-            "name": "question_code",
+            "name": "question_type",
             "description": "问卷类型",
             "in": "query",
             "required": false,
@@ -213,7 +213,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/perseusquestionList"
+            "$ref": "#/definitions/perseusQuestionnaireListResponse"
           }
         }
       }
