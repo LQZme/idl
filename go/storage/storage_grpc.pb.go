@@ -11,7 +11,6 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -27,7 +26,6 @@ type StorageServiceClient interface {
 	GetObject(ctx context.Context, in *GetObjectRequest, opts ...grpc.CallOption) (*GetObjectResponse, error)
 	SignObject(ctx context.Context, in *SignObjectRequest, opts ...grpc.CallOption) (*SignObjectResponse, error)
 	ListObjects(ctx context.Context, in *ListObjectsRequest, opts ...grpc.CallOption) (*ListObjectsResponse, error)
-	SendSms(ctx context.Context, in *SendSmsRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type storageServiceClient struct {
@@ -74,15 +72,6 @@ func (c *storageServiceClient) ListObjects(ctx context.Context, in *ListObjectsR
 	return out, nil
 }
 
-func (c *storageServiceClient) SendSms(ctx context.Context, in *SendSmsRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/storage.assisted_consultation.StorageService/SendSms", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
 // StorageServiceServer is the server API for StorageService service.
 // All implementations must embed UnimplementedStorageServiceServer
 // for forward compatibility
@@ -91,7 +80,6 @@ type StorageServiceServer interface {
 	GetObject(context.Context, *GetObjectRequest) (*GetObjectResponse, error)
 	SignObject(context.Context, *SignObjectRequest) (*SignObjectResponse, error)
 	ListObjects(context.Context, *ListObjectsRequest) (*ListObjectsResponse, error)
-	SendSms(context.Context, *SendSmsRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedStorageServiceServer()
 }
 
@@ -110,9 +98,6 @@ func (UnimplementedStorageServiceServer) SignObject(context.Context, *SignObject
 }
 func (UnimplementedStorageServiceServer) ListObjects(context.Context, *ListObjectsRequest) (*ListObjectsResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListObjects not implemented")
-}
-func (UnimplementedStorageServiceServer) SendSms(context.Context, *SendSmsRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method SendSms not implemented")
 }
 func (UnimplementedStorageServiceServer) mustEmbedUnimplementedStorageServiceServer() {}
 
@@ -199,24 +184,6 @@ func _StorageService_ListObjects_Handler(srv interface{}, ctx context.Context, d
 	return interceptor(ctx, in, info, handler)
 }
 
-func _StorageService_SendSms_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(SendSmsRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(StorageServiceServer).SendSms(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/storage.assisted_consultation.StorageService/SendSms",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(StorageServiceServer).SendSms(ctx, req.(*SendSmsRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
 // StorageService_ServiceDesc is the grpc.ServiceDesc for StorageService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -239,10 +206,6 @@ var StorageService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ListObjects",
 			Handler:    _StorageService_ListObjects_Handler,
-		},
-		{
-			MethodName: "SendSms",
-			Handler:    _StorageService_SendSms_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
