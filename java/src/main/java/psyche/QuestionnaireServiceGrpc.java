@@ -77,6 +77,37 @@ public final class QuestionnaireServiceGrpc {
     return getSubmitQuestionnaireMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailReq,
+      psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse> getGetQuestionnaireDetailMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetQuestionnaireDetail",
+      requestType = psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailReq.class,
+      responseType = psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailReq,
+      psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse> getGetQuestionnaireDetailMethod() {
+    io.grpc.MethodDescriptor<psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailReq, psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse> getGetQuestionnaireDetailMethod;
+    if ((getGetQuestionnaireDetailMethod = QuestionnaireServiceGrpc.getGetQuestionnaireDetailMethod) == null) {
+      synchronized (QuestionnaireServiceGrpc.class) {
+        if ((getGetQuestionnaireDetailMethod = QuestionnaireServiceGrpc.getGetQuestionnaireDetailMethod) == null) {
+          QuestionnaireServiceGrpc.getGetQuestionnaireDetailMethod = getGetQuestionnaireDetailMethod =
+              io.grpc.MethodDescriptor.<psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailReq, psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetQuestionnaireDetail"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailReq.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new QuestionnaireServiceMethodDescriptorSupplier("GetQuestionnaireDetail"))
+              .build();
+        }
+      }
+    }
+    return getGetQuestionnaireDetailMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq,
       psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse> getGetQuestionnaireResultListMethod;
 
@@ -178,6 +209,16 @@ public final class QuestionnaireServiceGrpc {
 
     /**
      * <pre>
+     *获取检查下问卷填写详情
+     * </pre>
+     */
+    public void getQuestionnaireDetail(psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailReq request,
+        io.grpc.stub.StreamObserver<psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetQuestionnaireDetailMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *获取检查下问卷结果
      * </pre>
      */
@@ -202,6 +243,13 @@ public final class QuestionnaireServiceGrpc {
                 psyche.PsyCheQuestionnaireService.SubmitQuestionnaireReq,
                 psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse>(
                   this, METHODID_SUBMIT_QUESTIONNAIRE)))
+          .addMethod(
+            getGetQuestionnaireDetailMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailReq,
+                psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse>(
+                  this, METHODID_GET_QUESTIONNAIRE_DETAIL)))
           .addMethod(
             getGetQuestionnaireResultListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -251,6 +299,17 @@ public final class QuestionnaireServiceGrpc {
 
     /**
      * <pre>
+     *获取检查下问卷填写详情
+     * </pre>
+     */
+    public void getQuestionnaireDetail(psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailReq request,
+        io.grpc.stub.StreamObserver<psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetQuestionnaireDetailMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      *获取检查下问卷结果
      * </pre>
      */
@@ -293,6 +352,16 @@ public final class QuestionnaireServiceGrpc {
     public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse submitQuestionnaire(psyche.PsyCheQuestionnaireService.SubmitQuestionnaireReq request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getSubmitQuestionnaireMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取检查下问卷填写详情
+     * </pre>
+     */
+    public psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse getQuestionnaireDetail(psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailReq request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetQuestionnaireDetailMethod(), getCallOptions(), request);
     }
 
     /**
@@ -344,6 +413,17 @@ public final class QuestionnaireServiceGrpc {
 
     /**
      * <pre>
+     *获取检查下问卷填写详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse> getQuestionnaireDetail(
+        psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailReq request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetQuestionnaireDetailMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *获取检查下问卷结果
      * </pre>
      */
@@ -356,7 +436,8 @@ public final class QuestionnaireServiceGrpc {
 
   private static final int METHODID_QUESTIONNAIRE_LIST = 0;
   private static final int METHODID_SUBMIT_QUESTIONNAIRE = 1;
-  private static final int METHODID_GET_QUESTIONNAIRE_RESULT_LIST = 2;
+  private static final int METHODID_GET_QUESTIONNAIRE_DETAIL = 2;
+  private static final int METHODID_GET_QUESTIONNAIRE_RESULT_LIST = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -382,6 +463,10 @@ public final class QuestionnaireServiceGrpc {
         case METHODID_SUBMIT_QUESTIONNAIRE:
           serviceImpl.submitQuestionnaire((psyche.PsyCheQuestionnaireService.SubmitQuestionnaireReq) request,
               (io.grpc.stub.StreamObserver<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse>) responseObserver);
+          break;
+        case METHODID_GET_QUESTIONNAIRE_DETAIL:
+          serviceImpl.getQuestionnaireDetail((psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailReq) request,
+              (io.grpc.stub.StreamObserver<psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse>) responseObserver);
           break;
         case METHODID_GET_QUESTIONNAIRE_RESULT_LIST:
           serviceImpl.getQuestionnaireResultList((psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq) request,
@@ -450,6 +535,7 @@ public final class QuestionnaireServiceGrpc {
               .setSchemaDescriptor(new QuestionnaireServiceFileDescriptorSupplier())
               .addMethod(getQuestionnaireListMethod())
               .addMethod(getSubmitQuestionnaireMethod())
+              .addMethod(getGetQuestionnaireDetailMethod())
               .addMethod(getGetQuestionnaireResultListMethod())
               .build();
         }

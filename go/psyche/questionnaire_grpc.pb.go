@@ -26,6 +26,8 @@ type QuestionnaireServiceClient interface {
 	QuestionnaireList(ctx context.Context, in *QuestionnaireListReq, opts ...grpc.CallOption) (*QuestionnaireListResponse, error)
 	// 提交问题
 	SubmitQuestionnaire(ctx context.Context, in *SubmitQuestionnaireReq, opts ...grpc.CallOption) (*SubmitQuestionnaireResponse, error)
+	// 获取检查下问卷填写详情
+	GetQuestionnaireDetail(ctx context.Context, in *GetQuestionnaireDetailReq, opts ...grpc.CallOption) (*GetQuestionnaireDetailResponse, error)
 	// 获取检查下问卷结果
 	GetQuestionnaireResultList(ctx context.Context, in *GetQuestionnaireResultListReq, opts ...grpc.CallOption) (*GetQuestionnaireResultListResponse, error)
 }
@@ -56,6 +58,15 @@ func (c *questionnaireServiceClient) SubmitQuestionnaire(ctx context.Context, in
 	return out, nil
 }
 
+func (c *questionnaireServiceClient) GetQuestionnaireDetail(ctx context.Context, in *GetQuestionnaireDetailReq, opts ...grpc.CallOption) (*GetQuestionnaireDetailResponse, error) {
+	out := new(GetQuestionnaireDetailResponse)
+	err := c.cc.Invoke(ctx, "/perseus.QuestionnaireService/GetQuestionnaireDetail", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *questionnaireServiceClient) GetQuestionnaireResultList(ctx context.Context, in *GetQuestionnaireResultListReq, opts ...grpc.CallOption) (*GetQuestionnaireResultListResponse, error) {
 	out := new(GetQuestionnaireResultListResponse)
 	err := c.cc.Invoke(ctx, "/perseus.QuestionnaireService/GetQuestionnaireResultList", in, out, opts...)
@@ -73,6 +84,8 @@ type QuestionnaireServiceServer interface {
 	QuestionnaireList(context.Context, *QuestionnaireListReq) (*QuestionnaireListResponse, error)
 	// 提交问题
 	SubmitQuestionnaire(context.Context, *SubmitQuestionnaireReq) (*SubmitQuestionnaireResponse, error)
+	// 获取检查下问卷填写详情
+	GetQuestionnaireDetail(context.Context, *GetQuestionnaireDetailReq) (*GetQuestionnaireDetailResponse, error)
 	// 获取检查下问卷结果
 	GetQuestionnaireResultList(context.Context, *GetQuestionnaireResultListReq) (*GetQuestionnaireResultListResponse, error)
 	mustEmbedUnimplementedQuestionnaireServiceServer()
@@ -87,6 +100,9 @@ func (UnimplementedQuestionnaireServiceServer) QuestionnaireList(context.Context
 }
 func (UnimplementedQuestionnaireServiceServer) SubmitQuestionnaire(context.Context, *SubmitQuestionnaireReq) (*SubmitQuestionnaireResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SubmitQuestionnaire not implemented")
+}
+func (UnimplementedQuestionnaireServiceServer) GetQuestionnaireDetail(context.Context, *GetQuestionnaireDetailReq) (*GetQuestionnaireDetailResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetQuestionnaireDetail not implemented")
 }
 func (UnimplementedQuestionnaireServiceServer) GetQuestionnaireResultList(context.Context, *GetQuestionnaireResultListReq) (*GetQuestionnaireResultListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetQuestionnaireResultList not implemented")
@@ -140,6 +156,24 @@ func _QuestionnaireService_SubmitQuestionnaire_Handler(srv interface{}, ctx cont
 	return interceptor(ctx, in, info, handler)
 }
 
+func _QuestionnaireService_GetQuestionnaireDetail_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetQuestionnaireDetailReq)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(QuestionnaireServiceServer).GetQuestionnaireDetail(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.QuestionnaireService/GetQuestionnaireDetail",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(QuestionnaireServiceServer).GetQuestionnaireDetail(ctx, req.(*GetQuestionnaireDetailReq))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _QuestionnaireService_GetQuestionnaireResultList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(GetQuestionnaireResultListReq)
 	if err := dec(in); err != nil {
@@ -172,6 +206,10 @@ var QuestionnaireService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "SubmitQuestionnaire",
 			Handler:    _QuestionnaireService_SubmitQuestionnaire_Handler,
+		},
+		{
+			MethodName: "GetQuestionnaireDetail",
+			Handler:    _QuestionnaireService_GetQuestionnaireDetail_Handler,
 		},
 		{
 			MethodName: "GetQuestionnaireResultList",

@@ -16,6 +16,38 @@
     "application/json"
   ],
   "paths": {
+    "/v1/questionnaire/detail": {
+      "get": {
+        "summary": "获取检查下问卷填写详情",
+        "operationId": "QuestionnaireService_GetQuestionnaireDetail",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusGetQuestionnaireDetailResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "description": "检查id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "QuestionnaireService"
+        ]
+      }
+    },
     "/v1/questionnaire/list": {
       "get": {
         "summary": "获取问题模板",
@@ -171,6 +203,18 @@
         "questionnaire_name": {
           "type": "string",
           "title": "问卷类型名称"
+        }
+      }
+    },
+    "perseusGetQuestionnaireDetailResponse": {
+      "type": "object",
+      "properties": {
+        "question_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusquestionList"
+          }
         }
       }
     },
