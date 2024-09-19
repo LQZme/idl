@@ -277,6 +277,434 @@ var _ interface {
 	ErrorName() string
 } = QuestionnaireListResponseValidationError{}
 
+// Validate checks the field values on SubmitQuestionnaireReq with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SubmitQuestionnaireReq) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SubmitQuestionnaireReq with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SubmitQuestionnaireReqMultiError, or nil if none found.
+func (m *SubmitQuestionnaireReq) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SubmitQuestionnaireReq) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CheckId
+
+	// no validation rules for QuestionCode
+
+	// no validation rules for SubGroup
+
+	for idx, item := range m.GetAnswerList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, SubmitQuestionnaireReqValidationError{
+						field:  fmt.Sprintf("AnswerList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, SubmitQuestionnaireReqValidationError{
+						field:  fmt.Sprintf("AnswerList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return SubmitQuestionnaireReqValidationError{
+					field:  fmt.Sprintf("AnswerList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return SubmitQuestionnaireReqMultiError(errors)
+	}
+
+	return nil
+}
+
+// SubmitQuestionnaireReqMultiError is an error wrapping multiple validation
+// errors returned by SubmitQuestionnaireReq.ValidateAll() if the designated
+// constraints aren't met.
+type SubmitQuestionnaireReqMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SubmitQuestionnaireReqMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SubmitQuestionnaireReqMultiError) AllErrors() []error { return m }
+
+// SubmitQuestionnaireReqValidationError is the validation error returned by
+// SubmitQuestionnaireReq.Validate if the designated constraints aren't met.
+type SubmitQuestionnaireReqValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SubmitQuestionnaireReqValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SubmitQuestionnaireReqValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SubmitQuestionnaireReqValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SubmitQuestionnaireReqValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SubmitQuestionnaireReqValidationError) ErrorName() string {
+	return "SubmitQuestionnaireReqValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SubmitQuestionnaireReqValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSubmitQuestionnaireReq.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SubmitQuestionnaireReqValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SubmitQuestionnaireReqValidationError{}
+
+// Validate checks the field values on SubmitQuestionnaireResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SubmitQuestionnaireResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SubmitQuestionnaireResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SubmitQuestionnaireResponseMultiError, or nil if none found.
+func (m *SubmitQuestionnaireResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SubmitQuestionnaireResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ErrMsg
+
+	// no validation rules for ContinueFlag
+
+	// no validation rules for NextStageNumber
+
+	// no validation rules for FirstDescription
+
+	for idx, item := range m.GetInfoList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, SubmitQuestionnaireResponseValidationError{
+						field:  fmt.Sprintf("InfoList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, SubmitQuestionnaireResponseValidationError{
+						field:  fmt.Sprintf("InfoList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return SubmitQuestionnaireResponseValidationError{
+					field:  fmt.Sprintf("InfoList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetNextQuestionList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, SubmitQuestionnaireResponseValidationError{
+						field:  fmt.Sprintf("NextQuestionList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, SubmitQuestionnaireResponseValidationError{
+						field:  fmt.Sprintf("NextQuestionList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return SubmitQuestionnaireResponseValidationError{
+					field:  fmt.Sprintf("NextQuestionList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return SubmitQuestionnaireResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// SubmitQuestionnaireResponseMultiError is an error wrapping multiple
+// validation errors returned by SubmitQuestionnaireResponse.ValidateAll() if
+// the designated constraints aren't met.
+type SubmitQuestionnaireResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SubmitQuestionnaireResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SubmitQuestionnaireResponseMultiError) AllErrors() []error { return m }
+
+// SubmitQuestionnaireResponseValidationError is the validation error returned
+// by SubmitQuestionnaireResponse.Validate if the designated constraints
+// aren't met.
+type SubmitQuestionnaireResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SubmitQuestionnaireResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SubmitQuestionnaireResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SubmitQuestionnaireResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SubmitQuestionnaireResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SubmitQuestionnaireResponseValidationError) ErrorName() string {
+	return "SubmitQuestionnaireResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SubmitQuestionnaireResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSubmitQuestionnaireResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SubmitQuestionnaireResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SubmitQuestionnaireResponseValidationError{}
+
+// Validate checks the field values on AnswerList with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *AnswerList) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AnswerList with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in AnswerListMultiError, or
+// nil if none found.
+func (m *AnswerList) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AnswerList) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for QuestionOrder
+
+	// no validation rules for QuestionCode
+
+	// no validation rules for OptionCode
+
+	// no validation rules for OptionValue
+
+	if len(errors) > 0 {
+		return AnswerListMultiError(errors)
+	}
+
+	return nil
+}
+
+// AnswerListMultiError is an error wrapping multiple validation errors
+// returned by AnswerList.ValidateAll() if the designated constraints aren't met.
+type AnswerListMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AnswerListMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AnswerListMultiError) AllErrors() []error { return m }
+
+// AnswerListValidationError is the validation error returned by
+// AnswerList.Validate if the designated constraints aren't met.
+type AnswerListValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AnswerListValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AnswerListValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AnswerListValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AnswerListValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AnswerListValidationError) ErrorName() string { return "AnswerListValidationError" }
+
+// Error satisfies the builtin error interface
+func (e AnswerListValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAnswerList.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AnswerListValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AnswerListValidationError{}
+
 // Validate checks the field values on QuestionList with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
@@ -522,3 +950,120 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = OptionListValidationError{}
+
+// Validate checks the field values on SubmitQuestionnaireResponseInfoList with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *SubmitQuestionnaireResponseInfoList) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SubmitQuestionnaireResponseInfoList
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// SubmitQuestionnaireResponseInfoListMultiError, or nil if none found.
+func (m *SubmitQuestionnaireResponseInfoList) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SubmitQuestionnaireResponseInfoList) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for StageNumber
+
+	// no validation rules for SubGroup
+
+	// no validation rules for Score
+
+	// no validation rules for LevelCode
+
+	// no validation rules for Level
+
+	// no validation rules for Description
+
+	if len(errors) > 0 {
+		return SubmitQuestionnaireResponseInfoListMultiError(errors)
+	}
+
+	return nil
+}
+
+// SubmitQuestionnaireResponseInfoListMultiError is an error wrapping multiple
+// validation errors returned by
+// SubmitQuestionnaireResponseInfoList.ValidateAll() if the designated
+// constraints aren't met.
+type SubmitQuestionnaireResponseInfoListMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SubmitQuestionnaireResponseInfoListMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SubmitQuestionnaireResponseInfoListMultiError) AllErrors() []error { return m }
+
+// SubmitQuestionnaireResponseInfoListValidationError is the validation error
+// returned by SubmitQuestionnaireResponseInfoList.Validate if the designated
+// constraints aren't met.
+type SubmitQuestionnaireResponseInfoListValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SubmitQuestionnaireResponseInfoListValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SubmitQuestionnaireResponseInfoListValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SubmitQuestionnaireResponseInfoListValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SubmitQuestionnaireResponseInfoListValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SubmitQuestionnaireResponseInfoListValidationError) ErrorName() string {
+	return "SubmitQuestionnaireResponseInfoListValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SubmitQuestionnaireResponseInfoListValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSubmitQuestionnaireResponseInfoList.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SubmitQuestionnaireResponseInfoListValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SubmitQuestionnaireResponseInfoListValidationError{}

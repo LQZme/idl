@@ -47,9 +47,85 @@
           "QuestionnaireService"
         ]
       }
+    },
+    "/v1/questionnaire/submit": {
+      "post": {
+        "summary": "提交问题",
+        "operationId": "QuestionnaireService_SubmitQuestionnaire",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusSubmitQuestionnaireResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "description": "检查id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "question_code",
+            "description": "问卷类型",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "sub_group",
+            "description": "子项分组",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "QuestionnaireService"
+        ]
+      }
     }
   },
   "definitions": {
+    "SubmitQuestionnaireResponseinfoList": {
+      "type": "object",
+      "properties": {
+        "stage_number": {
+          "type": "string",
+          "title": "阶段序号"
+        },
+        "sub_group": {
+          "type": "string",
+          "title": "子项分组"
+        },
+        "score": {
+          "type": "integer",
+          "format": "int32",
+          "title": "分值"
+        },
+        "levelCode": {
+          "type": "string",
+          "title": "风险编码"
+        },
+        "level": {
+          "type": "string",
+          "title": "风险级别"
+        },
+        "description": {
+          "type": "string",
+          "title": "描述"
+        }
+      }
+    },
     "perseusQuestionnaireListResponse": {
       "type": "object",
       "properties": {
@@ -64,6 +140,66 @@
             "$ref": "#/definitions/perseusquestionList"
           },
           "title": "问题列表"
+        }
+      }
+    },
+    "perseusSubmitQuestionnaireResponse": {
+      "type": "object",
+      "properties": {
+        "err_msg": {
+          "type": "string",
+          "title": "错误提示"
+        },
+        "continueFlag": {
+          "type": "boolean",
+          "title": "是否继续"
+        },
+        "nextStageNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "下一阶段序号"
+        },
+        "first_description": {
+          "type": "string",
+          "title": "一阶段描述"
+        },
+        "info_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/SubmitQuestionnaireResponseinfoList"
+          },
+          "title": "结论"
+        },
+        "next_questionList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusquestionList"
+          },
+          "title": "下一阶段问题列表"
+        }
+      }
+    },
+    "perseusanswerList": {
+      "type": "object",
+      "properties": {
+        "question_order": {
+          "type": "integer",
+          "format": "int32",
+          "title": "问题序号"
+        },
+        "question_code": {
+          "type": "string",
+          "title": "问题编码"
+        },
+        "option_code": {
+          "type": "string",
+          "title": "选项编码"
+        },
+        "option_value": {
+          "type": "string",
+          "title": "选项答案"
         }
       }
     },
