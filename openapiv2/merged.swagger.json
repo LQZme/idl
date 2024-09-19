@@ -24006,6 +24006,28 @@
 			},
 			"type": "object"
 		},
+		"GetQuestionnaireResultListResponsequestionnaireResultList": {
+			"properties": {
+				"description": {
+					"title": "描述",
+					"type": "string"
+				},
+				"level": {
+					"title": "风险级别",
+					"type": "string"
+				},
+				"levelCode": {
+					"title": "风险编码",
+					"type": "string"
+				},
+				"score": {
+					"format": "int32",
+					"title": "分值",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"ListExecRecordResponseExternalTreatmentOrderExecRecord": {
 			"properties": {
 				"appointment_status": {
@@ -50596,6 +50618,18 @@
 					"format": "int32",
 					"title": "外治类型",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"perseusGetQuestionnaireResultListResponse": {
+			"properties": {
+				"list": {
+					"items": {
+						"$ref": "#/definitions/GetQuestionnaireResultListResponsequestionnaireResultList",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"

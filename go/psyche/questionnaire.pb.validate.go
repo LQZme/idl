@@ -35,6 +35,250 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on GetQuestionnaireResultListReq with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetQuestionnaireResultListReq) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetQuestionnaireResultListReq with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// GetQuestionnaireResultListReqMultiError, or nil if none found.
+func (m *GetQuestionnaireResultListReq) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetQuestionnaireResultListReq) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CheckId
+
+	if len(errors) > 0 {
+		return GetQuestionnaireResultListReqMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetQuestionnaireResultListReqMultiError is an error wrapping multiple
+// validation errors returned by GetQuestionnaireResultListReq.ValidateAll()
+// if the designated constraints aren't met.
+type GetQuestionnaireResultListReqMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetQuestionnaireResultListReqMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetQuestionnaireResultListReqMultiError) AllErrors() []error { return m }
+
+// GetQuestionnaireResultListReqValidationError is the validation error
+// returned by GetQuestionnaireResultListReq.Validate if the designated
+// constraints aren't met.
+type GetQuestionnaireResultListReqValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetQuestionnaireResultListReqValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetQuestionnaireResultListReqValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetQuestionnaireResultListReqValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetQuestionnaireResultListReqValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetQuestionnaireResultListReqValidationError) ErrorName() string {
+	return "GetQuestionnaireResultListReqValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetQuestionnaireResultListReqValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetQuestionnaireResultListReq.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetQuestionnaireResultListReqValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetQuestionnaireResultListReqValidationError{}
+
+// Validate checks the field values on GetQuestionnaireResultListResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *GetQuestionnaireResultListResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetQuestionnaireResultListResponse
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// GetQuestionnaireResultListResponseMultiError, or nil if none found.
+func (m *GetQuestionnaireResultListResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetQuestionnaireResultListResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetQuestionnaireResultListResponseValidationError{
+						field:  fmt.Sprintf("List[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetQuestionnaireResultListResponseValidationError{
+						field:  fmt.Sprintf("List[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetQuestionnaireResultListResponseValidationError{
+					field:  fmt.Sprintf("List[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetQuestionnaireResultListResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetQuestionnaireResultListResponseMultiError is an error wrapping multiple
+// validation errors returned by
+// GetQuestionnaireResultListResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetQuestionnaireResultListResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetQuestionnaireResultListResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetQuestionnaireResultListResponseMultiError) AllErrors() []error { return m }
+
+// GetQuestionnaireResultListResponseValidationError is the validation error
+// returned by GetQuestionnaireResultListResponse.Validate if the designated
+// constraints aren't met.
+type GetQuestionnaireResultListResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetQuestionnaireResultListResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetQuestionnaireResultListResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetQuestionnaireResultListResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetQuestionnaireResultListResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetQuestionnaireResultListResponseValidationError) ErrorName() string {
+	return "GetQuestionnaireResultListResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetQuestionnaireResultListResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetQuestionnaireResultListResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetQuestionnaireResultListResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetQuestionnaireResultListResponseValidationError{}
+
 // Validate checks the field values on QuestionnaireListReq with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -984,6 +1228,132 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = OptionListValidationError{}
+
+// Validate checks the field values on
+// GetQuestionnaireResultListResponseQuestionnaireResultList with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetQuestionnaireResultListResponseQuestionnaireResultList) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// GetQuestionnaireResultListResponseQuestionnaireResultList with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetQuestionnaireResultListResponseQuestionnaireResultListMultiError, or nil
+// if none found.
+func (m *GetQuestionnaireResultListResponseQuestionnaireResultList) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetQuestionnaireResultListResponseQuestionnaireResultList) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Score
+
+	// no validation rules for LevelCode
+
+	// no validation rules for Level
+
+	// no validation rules for Description
+
+	if len(errors) > 0 {
+		return GetQuestionnaireResultListResponseQuestionnaireResultListMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetQuestionnaireResultListResponseQuestionnaireResultListMultiError is an
+// error wrapping multiple validation errors returned by
+// GetQuestionnaireResultListResponseQuestionnaireResultList.ValidateAll() if
+// the designated constraints aren't met.
+type GetQuestionnaireResultListResponseQuestionnaireResultListMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetQuestionnaireResultListResponseQuestionnaireResultListMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetQuestionnaireResultListResponseQuestionnaireResultListMultiError) AllErrors() []error {
+	return m
+}
+
+// GetQuestionnaireResultListResponseQuestionnaireResultListValidationError is
+// the validation error returned by
+// GetQuestionnaireResultListResponseQuestionnaireResultList.Validate if the
+// designated constraints aren't met.
+type GetQuestionnaireResultListResponseQuestionnaireResultListValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetQuestionnaireResultListResponseQuestionnaireResultListValidationError) Field() string {
+	return e.field
+}
+
+// Reason function returns reason value.
+func (e GetQuestionnaireResultListResponseQuestionnaireResultListValidationError) Reason() string {
+	return e.reason
+}
+
+// Cause function returns cause value.
+func (e GetQuestionnaireResultListResponseQuestionnaireResultListValidationError) Cause() error {
+	return e.cause
+}
+
+// Key function returns key value.
+func (e GetQuestionnaireResultListResponseQuestionnaireResultListValidationError) Key() bool {
+	return e.key
+}
+
+// ErrorName returns error name.
+func (e GetQuestionnaireResultListResponseQuestionnaireResultListValidationError) ErrorName() string {
+	return "GetQuestionnaireResultListResponseQuestionnaireResultListValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetQuestionnaireResultListResponseQuestionnaireResultListValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetQuestionnaireResultListResponseQuestionnaireResultList.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetQuestionnaireResultListResponseQuestionnaireResultListValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetQuestionnaireResultListResponseQuestionnaireResultListValidationError{}
 
 // Validate checks the field values on SubmitQuestionnaireResponseInfoList with
 // the rules defined in the proto definition for this message. If any rules

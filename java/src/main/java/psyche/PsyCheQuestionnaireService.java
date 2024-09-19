@@ -14,6 +14,2424 @@ public final class PsyCheQuestionnaireService {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface GetQuestionnaireResultListReqOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.GetQuestionnaireResultListReq)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    java.lang.String getCheckId();
+    /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    com.google.protobuf.ByteString
+        getCheckIdBytes();
+  }
+  /**
+   * Protobuf type {@code perseus.GetQuestionnaireResultListReq}
+   */
+  public static final class GetQuestionnaireResultListReq extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.GetQuestionnaireResultListReq)
+      GetQuestionnaireResultListReqOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetQuestionnaireResultListReq.newBuilder() to construct.
+    private GetQuestionnaireResultListReq(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetQuestionnaireResultListReq() {
+      checkId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetQuestionnaireResultListReq();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListReq_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListReq_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq.class, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq.Builder.class);
+    }
+
+    public static final int CHECK_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkId_ = "";
+    /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckId() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckIdBytes() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq)) {
+        return super.equals(obj);
+      }
+      psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq other = (psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq) obj;
+
+      if (!getCheckId()
+          .equals(other.getCheckId())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckId().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.GetQuestionnaireResultListReq}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.GetQuestionnaireResultListReq)
+        psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReqOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListReq_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListReq_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq.class, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq.Builder.class);
+      }
+
+      // Construct using psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        checkId_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListReq_descriptor;
+      }
+
+      @java.lang.Override
+      public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq getDefaultInstanceForType() {
+        return psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq build() {
+        psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq buildPartial() {
+        psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq result = new psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.checkId_ = checkId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq) {
+          return mergeFrom((psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq other) {
+        if (other == psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq.getDefaultInstance()) return this;
+        if (!other.getCheckId().isEmpty()) {
+          checkId_ = other.checkId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                checkId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object checkId_ = "";
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return The checkId.
+       */
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return The bytes for checkId.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @param value The checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckId() {
+        checkId_ = getDefaultInstance().getCheckId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @param value The bytes for checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.GetQuestionnaireResultListReq)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.GetQuestionnaireResultListReq)
+    private static final psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq();
+    }
+
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetQuestionnaireResultListReq>
+        PARSER = new com.google.protobuf.AbstractParser<GetQuestionnaireResultListReq>() {
+      @java.lang.Override
+      public GetQuestionnaireResultListReq parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetQuestionnaireResultListReq> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetQuestionnaireResultListReq> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListReq getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetQuestionnaireResultListResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.GetQuestionnaireResultListResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+     */
+    java.util.List<psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList> 
+        getListList();
+    /**
+     * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+     */
+    psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList getList(int index);
+    /**
+     * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+     */
+    int getListCount();
+    /**
+     * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+     */
+    java.util.List<? extends psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultListOrBuilder> 
+        getListOrBuilderList();
+    /**
+     * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+     */
+    psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultListOrBuilder getListOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code perseus.GetQuestionnaireResultListResponse}
+   */
+  public static final class GetQuestionnaireResultListResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.GetQuestionnaireResultListResponse)
+      GetQuestionnaireResultListResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetQuestionnaireResultListResponse.newBuilder() to construct.
+    private GetQuestionnaireResultListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetQuestionnaireResultListResponse() {
+      list_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetQuestionnaireResultListResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.class, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.Builder.class);
+    }
+
+    public interface questionnaireResultListOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:perseus.GetQuestionnaireResultListResponse.questionnaireResultList)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <pre>
+       *分值
+       * </pre>
+       *
+       * <code>int32 score = 1;</code>
+       * @return The score.
+       */
+      int getScore();
+
+      /**
+       * <pre>
+       *风险编码
+       * </pre>
+       *
+       * <code>string levelCode = 2;</code>
+       * @return The levelCode.
+       */
+      java.lang.String getLevelCode();
+      /**
+       * <pre>
+       *风险编码
+       * </pre>
+       *
+       * <code>string levelCode = 2;</code>
+       * @return The bytes for levelCode.
+       */
+      com.google.protobuf.ByteString
+          getLevelCodeBytes();
+
+      /**
+       * <pre>
+       *风险级别
+       * </pre>
+       *
+       * <code>string level = 3;</code>
+       * @return The level.
+       */
+      java.lang.String getLevel();
+      /**
+       * <pre>
+       *风险级别
+       * </pre>
+       *
+       * <code>string level = 3;</code>
+       * @return The bytes for level.
+       */
+      com.google.protobuf.ByteString
+          getLevelBytes();
+
+      /**
+       * <pre>
+       *描述
+       * </pre>
+       *
+       * <code>string description = 4;</code>
+       * @return The description.
+       */
+      java.lang.String getDescription();
+      /**
+       * <pre>
+       *描述
+       * </pre>
+       *
+       * <code>string description = 4;</code>
+       * @return The bytes for description.
+       */
+      com.google.protobuf.ByteString
+          getDescriptionBytes();
+    }
+    /**
+     * Protobuf type {@code perseus.GetQuestionnaireResultListResponse.questionnaireResultList}
+     */
+    public static final class questionnaireResultList extends
+        com.google.protobuf.GeneratedMessageV3 implements
+        // @@protoc_insertion_point(message_implements:perseus.GetQuestionnaireResultListResponse.questionnaireResultList)
+        questionnaireResultListOrBuilder {
+    private static final long serialVersionUID = 0L;
+      // Use questionnaireResultList.newBuilder() to construct.
+      private questionnaireResultList(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+        super(builder);
+      }
+      private questionnaireResultList() {
+        levelCode_ = "";
+        level_ = "";
+        description_ = "";
+      }
+
+      @java.lang.Override
+      @SuppressWarnings({"unused"})
+      protected java.lang.Object newInstance(
+          UnusedPrivateParameter unused) {
+        return new questionnaireResultList();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListResponse_questionnaireResultList_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListResponse_questionnaireResultList_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.class, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.Builder.class);
+      }
+
+      public static final int SCORE_FIELD_NUMBER = 1;
+      private int score_ = 0;
+      /**
+       * <pre>
+       *分值
+       * </pre>
+       *
+       * <code>int32 score = 1;</code>
+       * @return The score.
+       */
+      @java.lang.Override
+      public int getScore() {
+        return score_;
+      }
+
+      public static final int LEVELCODE_FIELD_NUMBER = 2;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object levelCode_ = "";
+      /**
+       * <pre>
+       *风险编码
+       * </pre>
+       *
+       * <code>string levelCode = 2;</code>
+       * @return The levelCode.
+       */
+      @java.lang.Override
+      public java.lang.String getLevelCode() {
+        java.lang.Object ref = levelCode_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          levelCode_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       *风险编码
+       * </pre>
+       *
+       * <code>string levelCode = 2;</code>
+       * @return The bytes for levelCode.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getLevelCodeBytes() {
+        java.lang.Object ref = levelCode_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          levelCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int LEVEL_FIELD_NUMBER = 3;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object level_ = "";
+      /**
+       * <pre>
+       *风险级别
+       * </pre>
+       *
+       * <code>string level = 3;</code>
+       * @return The level.
+       */
+      @java.lang.Override
+      public java.lang.String getLevel() {
+        java.lang.Object ref = level_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          level_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       *风险级别
+       * </pre>
+       *
+       * <code>string level = 3;</code>
+       * @return The bytes for level.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getLevelBytes() {
+        java.lang.Object ref = level_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          level_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int DESCRIPTION_FIELD_NUMBER = 4;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object description_ = "";
+      /**
+       * <pre>
+       *描述
+       * </pre>
+       *
+       * <code>string description = 4;</code>
+       * @return The description.
+       */
+      @java.lang.Override
+      public java.lang.String getDescription() {
+        java.lang.Object ref = description_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          description_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       *描述
+       * </pre>
+       *
+       * <code>string description = 4;</code>
+       * @return The bytes for description.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getDescriptionBytes() {
+        java.lang.Object ref = description_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          description_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (score_ != 0) {
+          output.writeInt32(1, score_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(levelCode_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 2, levelCode_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(level_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 3, level_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(description_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 4, description_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (score_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeInt32Size(1, score_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(levelCode_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, levelCode_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(level_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, level_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(description_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, description_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList)) {
+          return super.equals(obj);
+        }
+        psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList other = (psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList) obj;
+
+        if (getScore()
+            != other.getScore()) return false;
+        if (!getLevelCode()
+            .equals(other.getLevelCode())) return false;
+        if (!getLevel()
+            .equals(other.getLevel())) return false;
+        if (!getDescription()
+            .equals(other.getDescription())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + SCORE_FIELD_NUMBER;
+        hash = (53 * hash) + getScore();
+        hash = (37 * hash) + LEVELCODE_FIELD_NUMBER;
+        hash = (53 * hash) + getLevelCode().hashCode();
+        hash = (37 * hash) + LEVEL_FIELD_NUMBER;
+        hash = (53 * hash) + getLevel().hashCode();
+        hash = (37 * hash) + DESCRIPTION_FIELD_NUMBER;
+        hash = (53 * hash) + getDescription().hashCode();
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code perseus.GetQuestionnaireResultListResponse.questionnaireResultList}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:perseus.GetQuestionnaireResultListResponse.questionnaireResultList)
+          psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultListOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListResponse_questionnaireResultList_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListResponse_questionnaireResultList_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.class, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.Builder.class);
+        }
+
+        // Construct using psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          score_ = 0;
+          levelCode_ = "";
+          level_ = "";
+          description_ = "";
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListResponse_questionnaireResultList_descriptor;
+        }
+
+        @java.lang.Override
+        public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList getDefaultInstanceForType() {
+          return psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList build() {
+          psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList buildPartial() {
+          psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList result = new psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.score_ = score_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.levelCode_ = levelCode_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.level_ = level_;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.description_ = description_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder clone() {
+          return super.clone();
+        }
+        @java.lang.Override
+        public Builder setField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.setField(field, value);
+        }
+        @java.lang.Override
+        public Builder clearField(
+            com.google.protobuf.Descriptors.FieldDescriptor field) {
+          return super.clearField(field);
+        }
+        @java.lang.Override
+        public Builder clearOneof(
+            com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+          return super.clearOneof(oneof);
+        }
+        @java.lang.Override
+        public Builder setRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            int index, java.lang.Object value) {
+          return super.setRepeatedField(field, index, value);
+        }
+        @java.lang.Override
+        public Builder addRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.addRepeatedField(field, value);
+        }
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList) {
+            return mergeFrom((psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList other) {
+          if (other == psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.getDefaultInstance()) return this;
+          if (other.getScore() != 0) {
+            setScore(other.getScore());
+          }
+          if (!other.getLevelCode().isEmpty()) {
+            levelCode_ = other.levelCode_;
+            bitField0_ |= 0x00000002;
+            onChanged();
+          }
+          if (!other.getLevel().isEmpty()) {
+            level_ = other.level_;
+            bitField0_ |= 0x00000004;
+            onChanged();
+          }
+          if (!other.getDescription().isEmpty()) {
+            description_ = other.description_;
+            bitField0_ |= 0x00000008;
+            onChanged();
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (extensionRegistry == null) {
+            throw new java.lang.NullPointerException();
+          }
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  score_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 18: {
+                  levelCode_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 18
+                case 26: {
+                  level_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 26
+                case 34: {
+                  description_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 34
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int score_ ;
+        /**
+         * <pre>
+         *分值
+         * </pre>
+         *
+         * <code>int32 score = 1;</code>
+         * @return The score.
+         */
+        @java.lang.Override
+        public int getScore() {
+          return score_;
+        }
+        /**
+         * <pre>
+         *分值
+         * </pre>
+         *
+         * <code>int32 score = 1;</code>
+         * @param value The score to set.
+         * @return This builder for chaining.
+         */
+        public Builder setScore(int value) {
+
+          score_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *分值
+         * </pre>
+         *
+         * <code>int32 score = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearScore() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          score_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object levelCode_ = "";
+        /**
+         * <pre>
+         *风险编码
+         * </pre>
+         *
+         * <code>string levelCode = 2;</code>
+         * @return The levelCode.
+         */
+        public java.lang.String getLevelCode() {
+          java.lang.Object ref = levelCode_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            levelCode_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         *风险编码
+         * </pre>
+         *
+         * <code>string levelCode = 2;</code>
+         * @return The bytes for levelCode.
+         */
+        public com.google.protobuf.ByteString
+            getLevelCodeBytes() {
+          java.lang.Object ref = levelCode_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            levelCode_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         *风险编码
+         * </pre>
+         *
+         * <code>string levelCode = 2;</code>
+         * @param value The levelCode to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevelCode(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          levelCode_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *风险编码
+         * </pre>
+         *
+         * <code>string levelCode = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLevelCode() {
+          levelCode_ = getDefaultInstance().getLevelCode();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *风险编码
+         * </pre>
+         *
+         * <code>string levelCode = 2;</code>
+         * @param value The bytes for levelCode to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevelCodeBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          levelCode_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object level_ = "";
+        /**
+         * <pre>
+         *风险级别
+         * </pre>
+         *
+         * <code>string level = 3;</code>
+         * @return The level.
+         */
+        public java.lang.String getLevel() {
+          java.lang.Object ref = level_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            level_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         *风险级别
+         * </pre>
+         *
+         * <code>string level = 3;</code>
+         * @return The bytes for level.
+         */
+        public com.google.protobuf.ByteString
+            getLevelBytes() {
+          java.lang.Object ref = level_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            level_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         *风险级别
+         * </pre>
+         *
+         * <code>string level = 3;</code>
+         * @param value The level to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevel(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          level_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *风险级别
+         * </pre>
+         *
+         * <code>string level = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLevel() {
+          level_ = getDefaultInstance().getLevel();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *风险级别
+         * </pre>
+         *
+         * <code>string level = 3;</code>
+         * @param value The bytes for level to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevelBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          level_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object description_ = "";
+        /**
+         * <pre>
+         *描述
+         * </pre>
+         *
+         * <code>string description = 4;</code>
+         * @return The description.
+         */
+        public java.lang.String getDescription() {
+          java.lang.Object ref = description_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            description_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         *描述
+         * </pre>
+         *
+         * <code>string description = 4;</code>
+         * @return The bytes for description.
+         */
+        public com.google.protobuf.ByteString
+            getDescriptionBytes() {
+          java.lang.Object ref = description_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            description_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         *描述
+         * </pre>
+         *
+         * <code>string description = 4;</code>
+         * @param value The description to set.
+         * @return This builder for chaining.
+         */
+        public Builder setDescription(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          description_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *描述
+         * </pre>
+         *
+         * <code>string description = 4;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearDescription() {
+          description_ = getDefaultInstance().getDescription();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *描述
+         * </pre>
+         *
+         * <code>string description = 4;</code>
+         * @param value The bytes for description to set.
+         * @return This builder for chaining.
+         */
+        public Builder setDescriptionBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          description_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        @java.lang.Override
+        public final Builder setUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.setUnknownFields(unknownFields);
+        }
+
+        @java.lang.Override
+        public final Builder mergeUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.mergeUnknownFields(unknownFields);
+        }
+
+
+        // @@protoc_insertion_point(builder_scope:perseus.GetQuestionnaireResultListResponse.questionnaireResultList)
+      }
+
+      // @@protoc_insertion_point(class_scope:perseus.GetQuestionnaireResultListResponse.questionnaireResultList)
+      private static final psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList();
+      }
+
+      public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<questionnaireResultList>
+          PARSER = new com.google.protobuf.AbstractParser<questionnaireResultList>() {
+        @java.lang.Override
+        public questionnaireResultList parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<questionnaireResultList> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<questionnaireResultList> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public static final int LIST_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList> list_;
+    /**
+     * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList> getListList() {
+      return list_;
+    }
+    /**
+     * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultListOrBuilder> 
+        getListOrBuilderList() {
+      return list_;
+    }
+    /**
+     * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+     */
+    @java.lang.Override
+    public int getListCount() {
+      return list_.size();
+    }
+    /**
+     * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+     */
+    @java.lang.Override
+    public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList getList(int index) {
+      return list_.get(index);
+    }
+    /**
+     * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+     */
+    @java.lang.Override
+    public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultListOrBuilder getListOrBuilder(
+        int index) {
+      return list_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < list_.size(); i++) {
+        output.writeMessage(1, list_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < list_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, list_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse)) {
+        return super.equals(obj);
+      }
+      psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse other = (psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse) obj;
+
+      if (!getListList()
+          .equals(other.getListList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getListCount() > 0) {
+        hash = (37 * hash) + LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getListList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.GetQuestionnaireResultListResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.GetQuestionnaireResultListResponse)
+        psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.class, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.Builder.class);
+      }
+
+      // Construct using psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (listBuilder_ == null) {
+          list_ = java.util.Collections.emptyList();
+        } else {
+          list_ = null;
+          listBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return psyche.PsyCheQuestionnaireService.internal_static_perseus_GetQuestionnaireResultListResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse getDefaultInstanceForType() {
+        return psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse build() {
+        psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse buildPartial() {
+        psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse result = new psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse result) {
+        if (listBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            list_ = java.util.Collections.unmodifiableList(list_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.list_ = list_;
+        } else {
+          result.list_ = listBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse) {
+          return mergeFrom((psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse other) {
+        if (other == psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.getDefaultInstance()) return this;
+        if (listBuilder_ == null) {
+          if (!other.list_.isEmpty()) {
+            if (list_.isEmpty()) {
+              list_ = other.list_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureListIsMutable();
+              list_.addAll(other.list_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.list_.isEmpty()) {
+            if (listBuilder_.isEmpty()) {
+              listBuilder_.dispose();
+              listBuilder_ = null;
+              list_ = other.list_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              listBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getListFieldBuilder() : null;
+            } else {
+              listBuilder_.addAllMessages(other.list_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList m =
+                    input.readMessage(
+                        psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.parser(),
+                        extensionRegistry);
+                if (listBuilder_ == null) {
+                  ensureListIsMutable();
+                  list_.add(m);
+                } else {
+                  listBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList> list_ =
+        java.util.Collections.emptyList();
+      private void ensureListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          list_ = new java.util.ArrayList<psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList>(list_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.Builder, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultListOrBuilder> listBuilder_;
+
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public java.util.List<psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList> getListList() {
+        if (listBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(list_);
+        } else {
+          return listBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public int getListCount() {
+        if (listBuilder_ == null) {
+          return list_.size();
+        } else {
+          return listBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList getList(int index) {
+        if (listBuilder_ == null) {
+          return list_.get(index);
+        } else {
+          return listBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public Builder setList(
+          int index, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList value) {
+        if (listBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureListIsMutable();
+          list_.set(index, value);
+          onChanged();
+        } else {
+          listBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public Builder setList(
+          int index, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.Builder builderForValue) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          list_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          listBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public Builder addList(psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList value) {
+        if (listBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureListIsMutable();
+          list_.add(value);
+          onChanged();
+        } else {
+          listBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public Builder addList(
+          int index, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList value) {
+        if (listBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureListIsMutable();
+          list_.add(index, value);
+          onChanged();
+        } else {
+          listBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public Builder addList(
+          psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.Builder builderForValue) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          list_.add(builderForValue.build());
+          onChanged();
+        } else {
+          listBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public Builder addList(
+          int index, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.Builder builderForValue) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          list_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          listBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public Builder addAllList(
+          java.lang.Iterable<? extends psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList> values) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, list_);
+          onChanged();
+        } else {
+          listBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public Builder clearList() {
+        if (listBuilder_ == null) {
+          list_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          listBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public Builder removeList(int index) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          list_.remove(index);
+          onChanged();
+        } else {
+          listBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.Builder getListBuilder(
+          int index) {
+        return getListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultListOrBuilder getListOrBuilder(
+          int index) {
+        if (listBuilder_ == null) {
+          return list_.get(index);  } else {
+          return listBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public java.util.List<? extends psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultListOrBuilder> 
+           getListOrBuilderList() {
+        if (listBuilder_ != null) {
+          return listBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(list_);
+        }
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.Builder addListBuilder() {
+        return getListFieldBuilder().addBuilder(
+            psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.Builder addListBuilder(
+          int index) {
+        return getListFieldBuilder().addBuilder(
+            index, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.GetQuestionnaireResultListResponse.questionnaireResultList list = 1;</code>
+       */
+      public java.util.List<psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.Builder> 
+           getListBuilderList() {
+        return getListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.Builder, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultListOrBuilder> 
+          getListFieldBuilder() {
+        if (listBuilder_ == null) {
+          listBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultList.Builder, psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse.questionnaireResultListOrBuilder>(
+                  list_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          list_ = null;
+        }
+        return listBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.GetQuestionnaireResultListResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.GetQuestionnaireResultListResponse)
+    private static final psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse();
+    }
+
+    public static psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetQuestionnaireResultListResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetQuestionnaireResultListResponse>() {
+      @java.lang.Override
+      public GetQuestionnaireResultListResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetQuestionnaireResultListResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetQuestionnaireResultListResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public psyche.PsyCheQuestionnaireService.GetQuestionnaireResultListResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface QuestionnaireListReqOrBuilder extends
       // @@protoc_insertion_point(interface_extends:perseus.QuestionnaireListReq)
       com.google.protobuf.MessageOrBuilder {
@@ -11185,6 +13603,21 @@ public final class PsyCheQuestionnaireService {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_GetQuestionnaireResultListReq_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_GetQuestionnaireResultListReq_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_GetQuestionnaireResultListResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_GetQuestionnaireResultListResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_GetQuestionnaireResultListResponse_questionnaireResultList_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_GetQuestionnaireResultListResponse_questionnaireResultList_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_perseus_QuestionnaireListReq_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -11240,44 +13673,54 @@ public final class PsyCheQuestionnaireService {
     java.lang.String[] descriptorData = {
       "\n\032psyche/questionnaire.proto\022\007perseus\032\034g" +
       "oogle/api/annotations.proto\032\036google/prot" +
-      "obuf/wrappers.proto\"-\n\024QuestionnaireList" +
-      "Req\022\025\n\rquestion_code\030\001 \001(\t\"\\\n\031Questionna" +
-      "ireListResponse\022\021\n\tsub_group\030\001 \001(\t\022,\n\rqu" +
-      "estion_list\030\002 \003(\0132\025.perseus.questionList" +
-      "\"~\n\026SubmitQuestionnaireReq\022\020\n\010check_id\030\001" +
-      " \001(\t\022\025\n\rquestion_code\030\002 \001(\t\022\021\n\tsub_group" +
-      "\030\003 \001(\t\022(\n\013answer_list\030\004 \003(\0132\023.perseus.an" +
-      "swerList\"\225\004\n\033SubmitQuestionnaireResponse" +
-      "\022\017\n\007err_msg\030\001 \001(\t\022\024\n\014continueFlag\030\002 \001(\010\022" +
-      "\027\n\017nextStageNumber\030\003 \001(\005\022\031\n\021first_descri" +
-      "ption\030\004 \001(\t\022@\n\tinfo_list\030\005 \003(\0132-.perseus" +
-      ".SubmitQuestionnaireResponse.infoList\0220\n" +
-      "\021next_questionList\030\006 \003(\0132\025.perseus.quest" +
-      "ionList\022O\n\021remain_check_list\030\007 \003(\01324.per" +
-      "seus.SubmitQuestionnaireResponse.remainC" +
-      "heckList\032y\n\010infoList\022\024\n\014stage_number\030\001 \001" +
-      "(\t\022\021\n\tsub_group\030\002 \001(\t\022\r\n\005score\030\003 \001(\005\022\021\n\t" +
-      "levelCode\030\004 \001(\t\022\r\n\005level\030\005 \001(\t\022\023\n\013descri" +
-      "ption\030\006 \001(\t\032[\n\017remainCheckList\022\020\n\010check_" +
-      "id\030\001 \001(\t\022\032\n\022questionnaire_code\030\002 \001(\t\022\032\n\022" +
-      "questionnaire_name\030\003 \001(\t\"f\n\nanswerList\022\026" +
-      "\n\016question_order\030\001 \001(\005\022\025\n\rquestion_code\030" +
-      "\002 \001(\t\022\023\n\013option_code\030\003 \001(\t\022\024\n\014stage_numb" +
-      "er\030\004 \001(\005\"\217\001\n\014questionList\022\024\n\014stage_numbe" +
-      "r\030\001 \001(\005\022\026\n\016question_order\030\002 \001(\005\022\020\n\010quest" +
-      "ion\030\003 \001(\t\022\025\n\rquestion_code\030\004 \001(\t\022(\n\013opti" +
-      "on_list\030\005 \003(\0132\023.perseus.optionList\"G\n\nop" +
-      "tionList\022\023\n\013option_code\030\001 \001(\t\022\023\n\013option_" +
-      "name\030\002 \001(\t\022\017\n\007checked\030\003 \001(\0102\216\002\n\024Question" +
-      "naireService\022v\n\021QuestionnaireList\022\035.pers" +
-      "eus.QuestionnaireListReq\032\".perseus.Quest" +
-      "ionnaireListResponse\"\036\202\323\344\223\002\030\022\026/v1/questi" +
-      "onnaire/list\022~\n\023SubmitQuestionnaire\022\037.pe" +
-      "rseus.SubmitQuestionnaireReq\032$.perseus.S" +
-      "ubmitQuestionnaireResponse\" \202\323\344\223\002\032\"\030/v1/" +
-      "questionnaire/submitBN\n\006psycheB\032PsyCheQu" +
-      "estionnaireServiceZ(gitlab.yzygs.com/phy" +
-      "sician/idl/go/psycheb\006proto3"
+      "obuf/wrappers.proto\"1\n\035GetQuestionnaireR" +
+      "esultListReq\022\020\n\010check_id\030\001 \001(\t\"\330\001\n\"GetQu" +
+      "estionnaireResultListResponse\022Q\n\004list\030\001 " +
+      "\003(\0132C.perseus.GetQuestionnaireResultList" +
+      "Response.questionnaireResultList\032_\n\027ques" +
+      "tionnaireResultList\022\r\n\005score\030\001 \001(\005\022\021\n\tle" +
+      "velCode\030\002 \001(\t\022\r\n\005level\030\003 \001(\t\022\023\n\013descript" +
+      "ion\030\004 \001(\t\"-\n\024QuestionnaireListReq\022\025\n\rque" +
+      "stion_code\030\001 \001(\t\"\\\n\031QuestionnaireListRes" +
+      "ponse\022\021\n\tsub_group\030\001 \001(\t\022,\n\rquestion_lis" +
+      "t\030\002 \003(\0132\025.perseus.questionList\"~\n\026Submit" +
+      "QuestionnaireReq\022\020\n\010check_id\030\001 \001(\t\022\025\n\rqu" +
+      "estion_code\030\002 \001(\t\022\021\n\tsub_group\030\003 \001(\t\022(\n\013" +
+      "answer_list\030\004 \003(\0132\023.perseus.answerList\"\225" +
+      "\004\n\033SubmitQuestionnaireResponse\022\017\n\007err_ms" +
+      "g\030\001 \001(\t\022\024\n\014continueFlag\030\002 \001(\010\022\027\n\017nextSta" +
+      "geNumber\030\003 \001(\005\022\031\n\021first_description\030\004 \001(" +
+      "\t\022@\n\tinfo_list\030\005 \003(\0132-.perseus.SubmitQue" +
+      "stionnaireResponse.infoList\0220\n\021next_ques" +
+      "tionList\030\006 \003(\0132\025.perseus.questionList\022O\n" +
+      "\021remain_check_list\030\007 \003(\01324.perseus.Submi" +
+      "tQuestionnaireResponse.remainCheckList\032y" +
+      "\n\010infoList\022\024\n\014stage_number\030\001 \001(\t\022\021\n\tsub_" +
+      "group\030\002 \001(\t\022\r\n\005score\030\003 \001(\005\022\021\n\tlevelCode\030" +
+      "\004 \001(\t\022\r\n\005level\030\005 \001(\t\022\023\n\013description\030\006 \001(" +
+      "\t\032[\n\017remainCheckList\022\020\n\010check_id\030\001 \001(\t\022\032" +
+      "\n\022questionnaire_code\030\002 \001(\t\022\032\n\022questionna" +
+      "ire_name\030\003 \001(\t\"f\n\nanswerList\022\026\n\016question" +
+      "_order\030\001 \001(\005\022\025\n\rquestion_code\030\002 \001(\t\022\023\n\013o" +
+      "ption_code\030\003 \001(\t\022\024\n\014stage_number\030\004 \001(\005\"\217" +
+      "\001\n\014questionList\022\024\n\014stage_number\030\001 \001(\005\022\026\n" +
+      "\016question_order\030\002 \001(\005\022\020\n\010question\030\003 \001(\t\022" +
+      "\025\n\rquestion_code\030\004 \001(\t\022(\n\013option_list\030\005 " +
+      "\003(\0132\023.perseus.optionList\"G\n\noptionList\022\023" +
+      "\n\013option_code\030\001 \001(\t\022\023\n\013option_name\030\002 \001(\t" +
+      "\022\017\n\007checked\030\003 \001(\0102\203\003\n\024QuestionnaireServi" +
+      "ce\022v\n\021QuestionnaireList\022\035.perseus.Questi" +
+      "onnaireListReq\032\".perseus.QuestionnaireLi" +
+      "stResponse\"\036\202\323\344\223\002\030\022\026/v1/questionnaire/li" +
+      "st\022~\n\023SubmitQuestionnaire\022\037.perseus.Subm" +
+      "itQuestionnaireReq\032$.perseus.SubmitQuest" +
+      "ionnaireResponse\" \202\323\344\223\002\032\"\030/v1/questionna" +
+      "ire/submit\022s\n\032GetQuestionnaireResultList" +
+      "\022&.perseus.GetQuestionnaireResultListReq" +
+      "\032+.perseus.GetQuestionnaireResultListRes" +
+      "ponse\"\000BN\n\006psycheB\032PsyCheQuestionnaireSe" +
+      "rviceZ(gitlab.yzygs.com/physician/idl/go" +
+      "/psycheb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11285,26 +13728,44 @@ public final class PsyCheQuestionnaireService {
           com.google.api.AnnotationsProto.getDescriptor(),
           com.google.protobuf.WrappersProto.getDescriptor(),
         });
-    internal_static_perseus_QuestionnaireListReq_descriptor =
+    internal_static_perseus_GetQuestionnaireResultListReq_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_perseus_GetQuestionnaireResultListReq_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_GetQuestionnaireResultListReq_descriptor,
+        new java.lang.String[] { "CheckId", });
+    internal_static_perseus_GetQuestionnaireResultListResponse_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_perseus_GetQuestionnaireResultListResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_GetQuestionnaireResultListResponse_descriptor,
+        new java.lang.String[] { "List", });
+    internal_static_perseus_GetQuestionnaireResultListResponse_questionnaireResultList_descriptor =
+      internal_static_perseus_GetQuestionnaireResultListResponse_descriptor.getNestedTypes().get(0);
+    internal_static_perseus_GetQuestionnaireResultListResponse_questionnaireResultList_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_GetQuestionnaireResultListResponse_questionnaireResultList_descriptor,
+        new java.lang.String[] { "Score", "LevelCode", "Level", "Description", });
+    internal_static_perseus_QuestionnaireListReq_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_perseus_QuestionnaireListReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_QuestionnaireListReq_descriptor,
         new java.lang.String[] { "QuestionCode", });
     internal_static_perseus_QuestionnaireListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_perseus_QuestionnaireListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_QuestionnaireListResponse_descriptor,
         new java.lang.String[] { "SubGroup", "QuestionList", });
     internal_static_perseus_SubmitQuestionnaireReq_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_perseus_SubmitQuestionnaireReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_SubmitQuestionnaireReq_descriptor,
         new java.lang.String[] { "CheckId", "QuestionCode", "SubGroup", "AnswerList", });
     internal_static_perseus_SubmitQuestionnaireResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_perseus_SubmitQuestionnaireResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_SubmitQuestionnaireResponse_descriptor,
@@ -11322,19 +13783,19 @@ public final class PsyCheQuestionnaireService {
         internal_static_perseus_SubmitQuestionnaireResponse_remainCheckList_descriptor,
         new java.lang.String[] { "CheckId", "QuestionnaireCode", "QuestionnaireName", });
     internal_static_perseus_answerList_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_perseus_answerList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_answerList_descriptor,
         new java.lang.String[] { "QuestionOrder", "QuestionCode", "OptionCode", "StageNumber", });
     internal_static_perseus_questionList_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_perseus_questionList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_questionList_descriptor,
         new java.lang.String[] { "StageNumber", "QuestionOrder", "Question", "QuestionCode", "OptionList", });
     internal_static_perseus_optionList_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_perseus_optionList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_optionList_descriptor,

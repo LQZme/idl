@@ -96,6 +96,28 @@
     }
   },
   "definitions": {
+    "GetQuestionnaireResultListResponsequestionnaireResultList": {
+      "type": "object",
+      "properties": {
+        "score": {
+          "type": "integer",
+          "format": "int32",
+          "title": "分值"
+        },
+        "levelCode": {
+          "type": "string",
+          "title": "风险编码"
+        },
+        "level": {
+          "type": "string",
+          "title": "风险级别"
+        },
+        "description": {
+          "type": "string",
+          "title": "描述"
+        }
+      }
+    },
     "SubmitQuestionnaireResponseinfoList": {
       "type": "object",
       "properties": {
@@ -140,6 +162,18 @@
         "questionnaire_name": {
           "type": "string",
           "title": "问卷类型名称"
+        }
+      }
+    },
+    "perseusGetQuestionnaireResultListResponse": {
+      "type": "object",
+      "properties": {
+        "list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/GetQuestionnaireResultListResponsequestionnaireResultList"
+          }
         }
       }
     },
