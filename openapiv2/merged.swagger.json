@@ -24496,6 +24496,23 @@
 			},
 			"type": "object"
 		},
+		"SubmitQuestionnaireResponseremainCheckList": {
+			"properties": {
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"questionnaire_code": {
+					"title": "问卷类型编码",
+					"type": "string"
+				},
+				"questionnaire_name": {
+					"title": "问卷类型名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"SurveyQuestionCreateRequestAnswerData": {
 			"properties": {
 				"answer_content": {
@@ -51368,7 +51385,8 @@
 				},
 				"remain_check_list": {
 					"items": {
-						"type": "string"
+						"$ref": "#/definitions/SubmitQuestionnaireResponseremainCheckList",
+						"type": "object"
 					},
 					"title": "剩余待填写的问卷",
 					"type": "array"

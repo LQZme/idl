@@ -3283,18 +3283,24 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated string remain_check_list = 7;</code>
-     * @return A list containing the remainCheckList.
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
      */
-    java.util.List<java.lang.String>
+    java.util.List<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList> 
         getRemainCheckListList();
     /**
      * <pre>
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated string remain_check_list = 7;</code>
-     * @return The count of remainCheckList.
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+     */
+    psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList getRemainCheckList(int index);
+    /**
+     * <pre>
+     *剩余待填写的问卷
+     * </pre>
+     *
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
      */
     int getRemainCheckListCount();
     /**
@@ -3302,22 +3308,19 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated string remain_check_list = 7;</code>
-     * @param index The index of the element to return.
-     * @return The remainCheckList at the given index.
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
      */
-    java.lang.String getRemainCheckList(int index);
+    java.util.List<? extends psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder> 
+        getRemainCheckListOrBuilderList();
     /**
      * <pre>
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated string remain_check_list = 7;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the remainCheckList at the given index.
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
      */
-    com.google.protobuf.ByteString
-        getRemainCheckListBytes(int index);
+    psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder getRemainCheckListOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code perseus.SubmitQuestionnaireResponse}
@@ -3336,8 +3339,7 @@ public final class PsyCheQuestionnaireService {
       firstDescription_ = "";
       infoList_ = java.util.Collections.emptyList();
       nextQuestionList_ = java.util.Collections.emptyList();
-      remainCheckList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      remainCheckList_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -5980,18 +5982,16 @@ public final class PsyCheQuestionnaireService {
 
     public static final int REMAIN_CHECK_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList remainCheckList_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+    private java.util.List<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList> remainCheckList_;
     /**
      * <pre>
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated string remain_check_list = 7;</code>
-     * @return A list containing the remainCheckList.
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
      */
-    public com.google.protobuf.ProtocolStringList
-        getRemainCheckListList() {
+    @java.lang.Override
+    public java.util.List<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList> getRemainCheckListList() {
       return remainCheckList_;
     }
     /**
@@ -5999,9 +5999,21 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated string remain_check_list = 7;</code>
-     * @return The count of remainCheckList.
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
      */
+    @java.lang.Override
+    public java.util.List<? extends psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder> 
+        getRemainCheckListOrBuilderList() {
+      return remainCheckList_;
+    }
+    /**
+     * <pre>
+     *剩余待填写的问卷
+     * </pre>
+     *
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+     */
+    @java.lang.Override
     public int getRemainCheckListCount() {
       return remainCheckList_.size();
     }
@@ -6010,11 +6022,10 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated string remain_check_list = 7;</code>
-     * @param index The index of the element to return.
-     * @return The remainCheckList at the given index.
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
      */
-    public java.lang.String getRemainCheckList(int index) {
+    @java.lang.Override
+    public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList getRemainCheckList(int index) {
       return remainCheckList_.get(index);
     }
     /**
@@ -6022,13 +6033,12 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated string remain_check_list = 7;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the remainCheckList at the given index.
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
      */
-    public com.google.protobuf.ByteString
-        getRemainCheckListBytes(int index) {
-      return remainCheckList_.getByteString(index);
+    @java.lang.Override
+    public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder getRemainCheckListOrBuilder(
+        int index) {
+      return remainCheckList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -6064,7 +6074,7 @@ public final class PsyCheQuestionnaireService {
         output.writeMessage(6, nextQuestionList_.get(i));
       }
       for (int i = 0; i < remainCheckList_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, remainCheckList_.getRaw(i));
+        output.writeMessage(7, remainCheckList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -6097,13 +6107,9 @@ public final class PsyCheQuestionnaireService {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(6, nextQuestionList_.get(i));
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < remainCheckList_.size(); i++) {
-          dataSize += computeStringSizeNoTag(remainCheckList_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getRemainCheckListList().size();
+      for (int i = 0; i < remainCheckList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(7, remainCheckList_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -6315,8 +6321,13 @@ public final class PsyCheQuestionnaireService {
           nextQuestionListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000020);
-        remainCheckList_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+        if (remainCheckListBuilder_ == null) {
+          remainCheckList_ = java.util.Collections.emptyList();
+        } else {
+          remainCheckList_ = null;
+          remainCheckListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000040);
         return this;
       }
 
@@ -6368,6 +6379,15 @@ public final class PsyCheQuestionnaireService {
         } else {
           result.nextQuestionList_ = nextQuestionListBuilder_.build();
         }
+        if (remainCheckListBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0)) {
+            remainCheckList_ = java.util.Collections.unmodifiableList(remainCheckList_);
+            bitField0_ = (bitField0_ & ~0x00000040);
+          }
+          result.remainCheckList_ = remainCheckList_;
+        } else {
+          result.remainCheckList_ = remainCheckListBuilder_.build();
+        }
       }
 
       private void buildPartial0(psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse result) {
@@ -6383,10 +6403,6 @@ public final class PsyCheQuestionnaireService {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.firstDescription_ = firstDescription_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          remainCheckList_.makeImmutable();
-          result.remainCheckList_ = remainCheckList_;
         }
       }
 
@@ -6502,15 +6518,31 @@ public final class PsyCheQuestionnaireService {
             }
           }
         }
-        if (!other.remainCheckList_.isEmpty()) {
-          if (remainCheckList_.isEmpty()) {
-            remainCheckList_ = other.remainCheckList_;
-            bitField0_ |= 0x00000040;
-          } else {
-            ensureRemainCheckListIsMutable();
-            remainCheckList_.addAll(other.remainCheckList_);
+        if (remainCheckListBuilder_ == null) {
+          if (!other.remainCheckList_.isEmpty()) {
+            if (remainCheckList_.isEmpty()) {
+              remainCheckList_ = other.remainCheckList_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+            } else {
+              ensureRemainCheckListIsMutable();
+              remainCheckList_.addAll(other.remainCheckList_);
+            }
+            onChanged();
           }
-          onChanged();
+        } else {
+          if (!other.remainCheckList_.isEmpty()) {
+            if (remainCheckListBuilder_.isEmpty()) {
+              remainCheckListBuilder_.dispose();
+              remainCheckListBuilder_ = null;
+              remainCheckList_ = other.remainCheckList_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+              remainCheckListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getRemainCheckListFieldBuilder() : null;
+            } else {
+              remainCheckListBuilder_.addAllMessages(other.remainCheckList_);
+            }
+          }
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -6585,9 +6617,16 @@ public final class PsyCheQuestionnaireService {
                 break;
               } // case 50
               case 58: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensureRemainCheckListIsMutable();
-                remainCheckList_.add(s);
+                psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList m =
+                    input.readMessage(
+                        psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.parser(),
+                        extensionRegistry);
+                if (remainCheckListBuilder_ == null) {
+                  ensureRemainCheckListIsMutable();
+                  remainCheckList_.add(m);
+                } else {
+                  remainCheckListBuilder_.addMessage(m);
+                }
                 break;
               } // case 58
               default: {
@@ -7503,80 +7542,79 @@ public final class PsyCheQuestionnaireService {
         return nextQuestionListBuilder_;
       }
 
-      private com.google.protobuf.LazyStringArrayList remainCheckList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      private java.util.List<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList> remainCheckList_ =
+        java.util.Collections.emptyList();
       private void ensureRemainCheckListIsMutable() {
-        if (!remainCheckList_.isModifiable()) {
-          remainCheckList_ = new com.google.protobuf.LazyStringArrayList(remainCheckList_);
-        }
-        bitField0_ |= 0x00000040;
+        if (!((bitField0_ & 0x00000040) != 0)) {
+          remainCheckList_ = new java.util.ArrayList<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList>(remainCheckList_);
+          bitField0_ |= 0x00000040;
+         }
       }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder> remainCheckListBuilder_;
+
       /**
        * <pre>
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated string remain_check_list = 7;</code>
-       * @return A list containing the remainCheckList.
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
        */
-      public com.google.protobuf.ProtocolStringList
-          getRemainCheckListList() {
-        remainCheckList_.makeImmutable();
-        return remainCheckList_;
+      public java.util.List<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList> getRemainCheckListList() {
+        if (remainCheckListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(remainCheckList_);
+        } else {
+          return remainCheckListBuilder_.getMessageList();
+        }
       }
       /**
        * <pre>
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated string remain_check_list = 7;</code>
-       * @return The count of remainCheckList.
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
        */
       public int getRemainCheckListCount() {
-        return remainCheckList_.size();
+        if (remainCheckListBuilder_ == null) {
+          return remainCheckList_.size();
+        } else {
+          return remainCheckListBuilder_.getCount();
+        }
       }
       /**
        * <pre>
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated string remain_check_list = 7;</code>
-       * @param index The index of the element to return.
-       * @return The remainCheckList at the given index.
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
        */
-      public java.lang.String getRemainCheckList(int index) {
-        return remainCheckList_.get(index);
+      public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList getRemainCheckList(int index) {
+        if (remainCheckListBuilder_ == null) {
+          return remainCheckList_.get(index);
+        } else {
+          return remainCheckListBuilder_.getMessage(index);
+        }
       }
       /**
        * <pre>
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated string remain_check_list = 7;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the remainCheckList at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getRemainCheckListBytes(int index) {
-        return remainCheckList_.getByteString(index);
-      }
-      /**
-       * <pre>
-       *剩余待填写的问卷
-       * </pre>
-       *
-       * <code>repeated string remain_check_list = 7;</code>
-       * @param index The index to set the value at.
-       * @param value The remainCheckList to set.
-       * @return This builder for chaining.
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
        */
       public Builder setRemainCheckList(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureRemainCheckListIsMutable();
-        remainCheckList_.set(index, value);
-        bitField0_ |= 0x00000040;
-        onChanged();
+          int index, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList value) {
+        if (remainCheckListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRemainCheckListIsMutable();
+          remainCheckList_.set(index, value);
+          onChanged();
+        } else {
+          remainCheckListBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
@@ -7584,17 +7622,58 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated string remain_check_list = 7;</code>
-       * @param value The remainCheckList to add.
-       * @return This builder for chaining.
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       */
+      public Builder setRemainCheckList(
+          int index, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder builderForValue) {
+        if (remainCheckListBuilder_ == null) {
+          ensureRemainCheckListIsMutable();
+          remainCheckList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          remainCheckListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       */
+      public Builder addRemainCheckList(psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList value) {
+        if (remainCheckListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRemainCheckListIsMutable();
+          remainCheckList_.add(value);
+          onChanged();
+        } else {
+          remainCheckListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
        */
       public Builder addRemainCheckList(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureRemainCheckListIsMutable();
-        remainCheckList_.add(value);
-        bitField0_ |= 0x00000040;
-        onChanged();
+          int index, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList value) {
+        if (remainCheckListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRemainCheckListIsMutable();
+          remainCheckList_.add(index, value);
+          onChanged();
+        } else {
+          remainCheckListBuilder_.addMessage(index, value);
+        }
         return this;
       }
       /**
@@ -7602,17 +7681,54 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated string remain_check_list = 7;</code>
-       * @param values The remainCheckList to add.
-       * @return This builder for chaining.
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       */
+      public Builder addRemainCheckList(
+          psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder builderForValue) {
+        if (remainCheckListBuilder_ == null) {
+          ensureRemainCheckListIsMutable();
+          remainCheckList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          remainCheckListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       */
+      public Builder addRemainCheckList(
+          int index, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder builderForValue) {
+        if (remainCheckListBuilder_ == null) {
+          ensureRemainCheckListIsMutable();
+          remainCheckList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          remainCheckListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
        */
       public Builder addAllRemainCheckList(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureRemainCheckListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, remainCheckList_);
-        bitField0_ |= 0x00000040;
-        onChanged();
+          java.lang.Iterable<? extends psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList> values) {
+        if (remainCheckListBuilder_ == null) {
+          ensureRemainCheckListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, remainCheckList_);
+          onChanged();
+        } else {
+          remainCheckListBuilder_.addAllMessages(values);
+        }
         return this;
       }
       /**
@@ -7620,14 +7736,16 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated string remain_check_list = 7;</code>
-       * @return This builder for chaining.
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
        */
       public Builder clearRemainCheckList() {
-        remainCheckList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000040);;
-        onChanged();
+        if (remainCheckListBuilder_ == null) {
+          remainCheckList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000040);
+          onChanged();
+        } else {
+          remainCheckListBuilder_.clear();
+        }
         return this;
       }
       /**
@@ -7635,19 +7753,105 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated string remain_check_list = 7;</code>
-       * @param value The bytes of the remainCheckList to add.
-       * @return This builder for chaining.
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
        */
-      public Builder addRemainCheckListBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureRemainCheckListIsMutable();
-        remainCheckList_.add(value);
-        bitField0_ |= 0x00000040;
-        onChanged();
+      public Builder removeRemainCheckList(int index) {
+        if (remainCheckListBuilder_ == null) {
+          ensureRemainCheckListIsMutable();
+          remainCheckList_.remove(index);
+          onChanged();
+        } else {
+          remainCheckListBuilder_.remove(index);
+        }
         return this;
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       */
+      public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder getRemainCheckListBuilder(
+          int index) {
+        return getRemainCheckListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       */
+      public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder getRemainCheckListOrBuilder(
+          int index) {
+        if (remainCheckListBuilder_ == null) {
+          return remainCheckList_.get(index);  } else {
+          return remainCheckListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       */
+      public java.util.List<? extends psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder> 
+           getRemainCheckListOrBuilderList() {
+        if (remainCheckListBuilder_ != null) {
+          return remainCheckListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(remainCheckList_);
+        }
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       */
+      public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder addRemainCheckListBuilder() {
+        return getRemainCheckListFieldBuilder().addBuilder(
+            psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       */
+      public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder addRemainCheckListBuilder(
+          int index) {
+        return getRemainCheckListFieldBuilder().addBuilder(
+            index, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *剩余待填写的问卷
+       * </pre>
+       *
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       */
+      public java.util.List<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder> 
+           getRemainCheckListBuilderList() {
+        return getRemainCheckListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder> 
+          getRemainCheckListFieldBuilder() {
+        if (remainCheckListBuilder_ == null) {
+          remainCheckListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder>(
+                  remainCheckList_,
+                  ((bitField0_ & 0x00000040) != 0),
+                  getParentForChildren(),
+                  isClean());
+          remainCheckList_ = null;
+        }
+        return remainCheckListBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -11135,36 +11339,37 @@ public final class PsyCheQuestionnaireService {
       "\"~\n\026SubmitQuestionnaireReq\022\020\n\010check_id\030\001" +
       " \001(\t\022\025\n\rquestion_code\030\002 \001(\t\022\021\n\tsub_group" +
       "\030\003 \001(\t\022(\n\013answer_list\030\004 \003(\0132\023.perseus.an" +
-      "swerList\"\337\003\n\033SubmitQuestionnaireResponse" +
+      "swerList\"\225\004\n\033SubmitQuestionnaireResponse" +
       "\022\017\n\007err_msg\030\001 \001(\t\022\024\n\014continueFlag\030\002 \001(\010\022" +
       "\027\n\017nextStageNumber\030\003 \001(\005\022\031\n\021first_descri" +
       "ption\030\004 \001(\t\022@\n\tinfo_list\030\005 \003(\0132-.perseus" +
       ".SubmitQuestionnaireResponse.infoList\0220\n" +
       "\021next_questionList\030\006 \003(\0132\025.perseus.quest" +
-      "ionList\022\031\n\021remain_check_list\030\007 \003(\t\032y\n\010in" +
-      "foList\022\024\n\014stage_number\030\001 \001(\t\022\021\n\tsub_grou" +
-      "p\030\002 \001(\t\022\r\n\005score\030\003 \001(\005\022\021\n\tlevelCode\030\004 \001(" +
-      "\t\022\r\n\005level\030\005 \001(\t\022\023\n\013description\030\006 \001(\t\032[\n" +
-      "\017remainCheckList\022\020\n\010check_id\030\001 \001(\t\022\032\n\022qu" +
-      "estionnaire_code\030\002 \001(\t\022\032\n\022questionnaire_" +
-      "name\030\003 \001(\t\"f\n\nanswerList\022\026\n\016question_ord" +
-      "er\030\001 \001(\005\022\025\n\rquestion_code\030\002 \001(\t\022\023\n\013optio" +
-      "n_code\030\003 \001(\t\022\024\n\014option_value\030\004 \001(\t\"\217\001\n\014q" +
-      "uestionList\022\024\n\014stage_number\030\001 \001(\005\022\026\n\016que" +
-      "stion_order\030\002 \001(\005\022\020\n\010question\030\003 \001(\t\022\025\n\rq" +
-      "uestion_code\030\004 \001(\t\022(\n\013option_list\030\005 \003(\0132" +
-      "\023.perseus.optionList\"G\n\noptionList\022\023\n\013op" +
-      "tion_code\030\001 \001(\t\022\023\n\013option_name\030\002 \001(\t\022\017\n\007" +
-      "checked\030\003 \001(\0102\216\002\n\024QuestionnaireService\022v" +
-      "\n\021QuestionnaireList\022\035.perseus.Questionna" +
-      "ireListReq\032\".perseus.QuestionnaireListRe" +
-      "sponse\"\036\202\323\344\223\002\030\022\026/v1/questionnaire/list\022~" +
-      "\n\023SubmitQuestionnaire\022\037.perseus.SubmitQu" +
-      "estionnaireReq\032$.perseus.SubmitQuestionn" +
-      "aireResponse\" \202\323\344\223\002\032\"\030/v1/questionnaire/" +
-      "submitBN\n\006psycheB\032PsyCheQuestionnaireSer" +
-      "viceZ(gitlab.yzygs.com/physician/idl/go/" +
-      "psycheb\006proto3"
+      "ionList\022O\n\021remain_check_list\030\007 \003(\01324.per" +
+      "seus.SubmitQuestionnaireResponse.remainC" +
+      "heckList\032y\n\010infoList\022\024\n\014stage_number\030\001 \001" +
+      "(\t\022\021\n\tsub_group\030\002 \001(\t\022\r\n\005score\030\003 \001(\005\022\021\n\t" +
+      "levelCode\030\004 \001(\t\022\r\n\005level\030\005 \001(\t\022\023\n\013descri" +
+      "ption\030\006 \001(\t\032[\n\017remainCheckList\022\020\n\010check_" +
+      "id\030\001 \001(\t\022\032\n\022questionnaire_code\030\002 \001(\t\022\032\n\022" +
+      "questionnaire_name\030\003 \001(\t\"f\n\nanswerList\022\026" +
+      "\n\016question_order\030\001 \001(\005\022\025\n\rquestion_code\030" +
+      "\002 \001(\t\022\023\n\013option_code\030\003 \001(\t\022\024\n\014option_val" +
+      "ue\030\004 \001(\t\"\217\001\n\014questionList\022\024\n\014stage_numbe" +
+      "r\030\001 \001(\005\022\026\n\016question_order\030\002 \001(\005\022\020\n\010quest" +
+      "ion\030\003 \001(\t\022\025\n\rquestion_code\030\004 \001(\t\022(\n\013opti" +
+      "on_list\030\005 \003(\0132\023.perseus.optionList\"G\n\nop" +
+      "tionList\022\023\n\013option_code\030\001 \001(\t\022\023\n\013option_" +
+      "name\030\002 \001(\t\022\017\n\007checked\030\003 \001(\0102\216\002\n\024Question" +
+      "naireService\022v\n\021QuestionnaireList\022\035.pers" +
+      "eus.QuestionnaireListReq\032\".perseus.Quest" +
+      "ionnaireListResponse\"\036\202\323\344\223\002\030\022\026/v1/questi" +
+      "onnaire/list\022~\n\023SubmitQuestionnaire\022\037.pe" +
+      "rseus.SubmitQuestionnaireReq\032$.perseus.S" +
+      "ubmitQuestionnaireResponse\" \202\323\344\223\002\032\"\030/v1/" +
+      "questionnaire/submitBN\n\006psycheB\032PsyCheQu" +
+      "estionnaireServiceZ(gitlab.yzygs.com/phy" +
+      "sician/idl/go/psycheb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
