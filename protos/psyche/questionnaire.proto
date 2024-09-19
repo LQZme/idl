@@ -1,0 +1,51 @@
+syntax = "proto3";
+
+package perseus;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/psyche";
+option java_package = "psyche";
+option java_outer_classname = "PsyCheQuestionnaireService";
+
+import "google/api/annotations.proto";
+import "google/protobuf/wrappers.proto";
+
+service QuestionnaireService{
+  //获取问题模板
+  rpc QuestionnaireList(QuestionnaireListReq) returns(QuestionnaireListResponse) {
+    option (google.api.http) = {
+      get: "/v1/questionnaire/list"
+    };
+  };
+}
+
+message QuestionnaireListReq{
+  //问卷编码
+  string question_code = 1;
+}
+
+message QuestionnaireListResponse{
+  //子项分组
+  string sub_group = 1;
+  //问题列表
+  repeated questionList question_list = 2;
+}
+
+message questionList{
+  //问题阶段
+  int32 stage_number = 1;
+  //问题序号
+  int32 question_order = 2;
+  //问题名称
+  string question = 3;
+  //问题编码
+  string question_code = 4;
+  //可选项
+  repeated optionList option_list = 5;
+}
+
+message optionList{
+  //选项编码
+  string option_code = 1;
+  //选项名称
+  string option_name = 2;
+}
