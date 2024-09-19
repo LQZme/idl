@@ -48,4 +48,6 @@ message optionList{
   string option_code = 1;
   //选项名称
   string option_name = 2;
+  //是否选中
+  bool checked = 3;
 }
