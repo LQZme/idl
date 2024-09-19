@@ -32,7 +32,10 @@ message GetQuestionnaireResultListReq{
 }
 
 message GetQuestionnaireResultListResponse{
-  repeated questionnaireResultList list = 1;
+  string psychology_type_code = 1;
+
+  repeated questionnaireResultList psychology_report_list = 2;
+
   message questionnaireResultList{
     //分值
     int32 score = 1;
@@ -42,6 +45,10 @@ message GetQuestionnaireResultListResponse{
     string level = 3;
     //描述
     string description = 4;
+    //阶段
+    int32  stageNumber = 5;
+    //模块编码
+    string moduleCode = 6;
   }
 }
 
