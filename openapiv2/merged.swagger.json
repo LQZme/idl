@@ -20316,6 +20316,38 @@
 				]
 			}
 		},
+		"/v1/questionnaire/list": {
+			"get": {
+				"operationId": "QuestionnaireService_QuestionnaireList",
+				"parameters": [
+					{
+						"description": "问卷编码",
+						"in": "query",
+						"name": "question_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQuestionnaireListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取问题模板",
+				"tags": [
+					"QuestionnaireService"
+				]
+			}
+		},
 		"/v1/range/ticket": {
 			"get": {
 				"operationId": "MiniProgramService_GetDateRangeTicket",
@@ -50901,6 +50933,23 @@
 			},
 			"type": "object"
 		},
+		"perseusQuestionnaireListResponse": {
+			"properties": {
+				"question_list": {
+					"items": {
+						"$ref": "#/definitions/perseusquestionList",
+						"type": "object"
+					},
+					"title": "问题列表",
+					"type": "array"
+				},
+				"sub_group": {
+					"title": "子项分组",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"perseusSaveInquiryAnswerRequest": {
 			"properties": {
 				"limited": {
@@ -51337,6 +51386,19 @@
 			},
 			"type": "object"
 		},
+		"perseusoptionList": {
+			"properties": {
+				"option_code": {
+					"title": "选项编码",
+					"type": "string"
+				},
+				"option_name": {
+					"title": "选项名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"perseuspainLabelListQueryResponse": {
 			"properties": {
 				"ask": {
@@ -51354,6 +51416,37 @@
 				},
 				"touch": {
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseusquestionList": {
+			"properties": {
+				"option_list": {
+					"items": {
+						"$ref": "#/definitions/perseusoptionList",
+						"type": "object"
+					},
+					"title": "可选项",
+					"type": "array"
+				},
+				"question": {
+					"title": "问题名称",
+					"type": "string"
+				},
+				"question_code": {
+					"title": "问题编码",
+					"type": "string"
+				},
+				"question_order": {
+					"format": "int32",
+					"title": "问题序号",
+					"type": "integer"
+				},
+				"stage_number": {
+					"format": "int32",
+					"title": "问题阶段",
+					"type": "integer"
 				}
 			},
 			"type": "object"
