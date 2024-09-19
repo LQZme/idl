@@ -75,6 +75,16 @@ message SubmitQuestionnaireResponse{
   }
   //下一阶段问题列表
   repeated questionList next_questionList = 6;
+  //剩余待填写的问卷
+  repeated string remain_check_list = 7;
+  message remainCheckList{
+    //检查id
+    string check_id = 1;
+    //问卷类型编码
+    string questionnaire_code = 2;
+    //问卷类型名称
+    string questionnaire_name = 3;
+  }
 }
 
 message answerList{
