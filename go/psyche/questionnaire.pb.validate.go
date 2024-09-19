@@ -660,7 +660,7 @@ func (m *AnswerList) validate(all bool) error {
 
 	// no validation rules for OptionCode
 
-	// no validation rules for OptionValue
+	// no validation rules for StageNumber
 
 	if len(errors) > 0 {
 		return AnswerListMultiError(errors)

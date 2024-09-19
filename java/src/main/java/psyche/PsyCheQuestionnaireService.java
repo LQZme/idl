@@ -7973,23 +7973,13 @@ public final class PsyCheQuestionnaireService {
 
     /**
      * <pre>
-     *选项答案
+     *问题阶段
      * </pre>
      *
-     * <code>string option_value = 4;</code>
-     * @return The optionValue.
+     * <code>int32 stage_number = 4;</code>
+     * @return The stageNumber.
      */
-    java.lang.String getOptionValue();
-    /**
-     * <pre>
-     *选项答案
-     * </pre>
-     *
-     * <code>string option_value = 4;</code>
-     * @return The bytes for optionValue.
-     */
-    com.google.protobuf.ByteString
-        getOptionValueBytes();
+    int getStageNumber();
   }
   /**
    * Protobuf type {@code perseus.answerList}
@@ -8006,7 +7996,6 @@ public final class PsyCheQuestionnaireService {
     private answerList() {
       questionCode_ = "";
       optionCode_ = "";
-      optionValue_ = "";
     }
 
     @java.lang.Override
@@ -8138,51 +8127,19 @@ public final class PsyCheQuestionnaireService {
       }
     }
 
-    public static final int OPTION_VALUE_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object optionValue_ = "";
+    public static final int STAGE_NUMBER_FIELD_NUMBER = 4;
+    private int stageNumber_ = 0;
     /**
      * <pre>
-     *选项答案
+     *问题阶段
      * </pre>
      *
-     * <code>string option_value = 4;</code>
-     * @return The optionValue.
+     * <code>int32 stage_number = 4;</code>
+     * @return The stageNumber.
      */
     @java.lang.Override
-    public java.lang.String getOptionValue() {
-      java.lang.Object ref = optionValue_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        optionValue_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *选项答案
-     * </pre>
-     *
-     * <code>string option_value = 4;</code>
-     * @return The bytes for optionValue.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getOptionValueBytes() {
-      java.lang.Object ref = optionValue_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        optionValue_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getStageNumber() {
+      return stageNumber_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -8208,8 +8165,8 @@ public final class PsyCheQuestionnaireService {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(optionCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, optionCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(optionValue_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, optionValue_);
+      if (stageNumber_ != 0) {
+        output.writeInt32(4, stageNumber_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -8230,8 +8187,9 @@ public final class PsyCheQuestionnaireService {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(optionCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, optionCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(optionValue_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, optionValue_);
+      if (stageNumber_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(4, stageNumber_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -8254,8 +8212,8 @@ public final class PsyCheQuestionnaireService {
           .equals(other.getQuestionCode())) return false;
       if (!getOptionCode()
           .equals(other.getOptionCode())) return false;
-      if (!getOptionValue()
-          .equals(other.getOptionValue())) return false;
+      if (getStageNumber()
+          != other.getStageNumber()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -8273,8 +8231,8 @@ public final class PsyCheQuestionnaireService {
       hash = (53 * hash) + getQuestionCode().hashCode();
       hash = (37 * hash) + OPTION_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getOptionCode().hashCode();
-      hash = (37 * hash) + OPTION_VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + getOptionValue().hashCode();
+      hash = (37 * hash) + STAGE_NUMBER_FIELD_NUMBER;
+      hash = (53 * hash) + getStageNumber();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -8409,7 +8367,7 @@ public final class PsyCheQuestionnaireService {
         questionOrder_ = 0;
         questionCode_ = "";
         optionCode_ = "";
-        optionValue_ = "";
+        stageNumber_ = 0;
         return this;
       }
 
@@ -8453,7 +8411,7 @@ public final class PsyCheQuestionnaireService {
           result.optionCode_ = optionCode_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.optionValue_ = optionValue_;
+          result.stageNumber_ = stageNumber_;
         }
       }
 
@@ -8514,10 +8472,8 @@ public final class PsyCheQuestionnaireService {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (!other.getOptionValue().isEmpty()) {
-          optionValue_ = other.optionValue_;
-          bitField0_ |= 0x00000008;
-          onChanged();
+        if (other.getStageNumber() != 0) {
+          setStageNumber(other.getStageNumber());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -8560,11 +8516,11 @@ public final class PsyCheQuestionnaireService {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
-              case 34: {
-                optionValue_ = input.readStringRequireUtf8();
+              case 32: {
+                stageNumber_ = input.readInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 34
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8810,94 +8766,46 @@ public final class PsyCheQuestionnaireService {
         return this;
       }
 
-      private java.lang.Object optionValue_ = "";
+      private int stageNumber_ ;
       /**
        * <pre>
-       *选项答案
+       *问题阶段
        * </pre>
        *
-       * <code>string option_value = 4;</code>
-       * @return The optionValue.
+       * <code>int32 stage_number = 4;</code>
+       * @return The stageNumber.
        */
-      public java.lang.String getOptionValue() {
-        java.lang.Object ref = optionValue_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          optionValue_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getStageNumber() {
+        return stageNumber_;
       }
       /**
        * <pre>
-       *选项答案
+       *问题阶段
        * </pre>
        *
-       * <code>string option_value = 4;</code>
-       * @return The bytes for optionValue.
-       */
-      public com.google.protobuf.ByteString
-          getOptionValueBytes() {
-        java.lang.Object ref = optionValue_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          optionValue_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *选项答案
-       * </pre>
-       *
-       * <code>string option_value = 4;</code>
-       * @param value The optionValue to set.
+       * <code>int32 stage_number = 4;</code>
+       * @param value The stageNumber to set.
        * @return This builder for chaining.
        */
-      public Builder setOptionValue(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        optionValue_ = value;
+      public Builder setStageNumber(int value) {
+
+        stageNumber_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *选项答案
+       *问题阶段
        * </pre>
        *
-       * <code>string option_value = 4;</code>
+       * <code>int32 stage_number = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOptionValue() {
-        optionValue_ = getDefaultInstance().getOptionValue();
+      public Builder clearStageNumber() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *选项答案
-       * </pre>
-       *
-       * <code>string option_value = 4;</code>
-       * @param value The bytes for optionValue to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOptionValueBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        optionValue_ = value;
-        bitField0_ |= 0x00000008;
+        stageNumber_ = 0;
         onChanged();
         return this;
       }
@@ -11354,8 +11262,8 @@ public final class PsyCheQuestionnaireService {
       "id\030\001 \001(\t\022\032\n\022questionnaire_code\030\002 \001(\t\022\032\n\022" +
       "questionnaire_name\030\003 \001(\t\"f\n\nanswerList\022\026" +
       "\n\016question_order\030\001 \001(\005\022\025\n\rquestion_code\030" +
-      "\002 \001(\t\022\023\n\013option_code\030\003 \001(\t\022\024\n\014option_val" +
-      "ue\030\004 \001(\t\"\217\001\n\014questionList\022\024\n\014stage_numbe" +
+      "\002 \001(\t\022\023\n\013option_code\030\003 \001(\t\022\024\n\014stage_numb" +
+      "er\030\004 \001(\005\"\217\001\n\014questionList\022\024\n\014stage_numbe" +
       "r\030\001 \001(\005\022\026\n\016question_order\030\002 \001(\005\022\020\n\010quest" +
       "ion\030\003 \001(\t\022\025\n\rquestion_code\030\004 \001(\t\022(\n\013opti" +
       "on_list\030\005 \003(\0132\023.perseus.optionList\"G\n\nop" +
@@ -11418,7 +11326,7 @@ public final class PsyCheQuestionnaireService {
     internal_static_perseus_answerList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_answerList_descriptor,
-        new java.lang.String[] { "QuestionOrder", "QuestionCode", "OptionCode", "OptionValue", });
+        new java.lang.String[] { "QuestionOrder", "QuestionCode", "OptionCode", "StageNumber", });
     internal_static_perseus_questionList_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_perseus_questionList_fieldAccessorTable = new

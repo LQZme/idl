@@ -222,9 +222,10 @@
           "type": "string",
           "title": "选项编码"
         },
-        "option_value": {
-          "type": "string",
-          "title": "选项答案"
+        "stage_number": {
+          "type": "integer",
+          "format": "int32",
+          "title": "问题阶段"
         }
       }
     },

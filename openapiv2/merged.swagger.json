@@ -51434,10 +51434,6 @@
 					"title": "选项编码",
 					"type": "string"
 				},
-				"option_value": {
-					"title": "选项答案",
-					"type": "string"
-				},
 				"question_code": {
 					"title": "问题编码",
 					"type": "string"
@@ -51445,6 +51441,11 @@
 				"question_order": {
 					"format": "int32",
 					"title": "问题序号",
+					"type": "integer"
+				},
+				"stage_number": {
+					"format": "int32",
+					"title": "问题阶段",
 					"type": "integer"
 				}
 			},
