@@ -38,7 +38,8 @@ message GetQuestionnaireDetailReq{
 }
 
 message GetQuestionnaireDetailResponse{
-  repeated questionList question_list = 1;
+
+  repeated QuestionnaireListResponse question_list = 1;
 }
 
 message GetQuestionnaireResultListReq{
@@ -69,7 +70,7 @@ message GetQuestionnaireResultListResponse{
 
 message QuestionnaireListReq{
   //问卷编码
-  string question_code = 1;
+  string question_type = 1;
 }
 
 message QuestionnaireListResponse{
@@ -83,7 +84,7 @@ message SubmitQuestionnaireReq{
   //检查id
   string check_id = 1;
   //问卷类型
-  string question_code = 2;
+  string question_type = 2;
   //子项分组
   string sub_group = 3;
   //答案列表
