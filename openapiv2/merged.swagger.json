@@ -24020,9 +24020,18 @@
 					"title": "风险编码",
 					"type": "string"
 				},
+				"moduleCode": {
+					"title": "模块编码",
+					"type": "string"
+				},
 				"score": {
 					"format": "int32",
 					"title": "分值",
+					"type": "integer"
+				},
+				"stageNumber": {
+					"format": "int32",
+					"title": "阶段",
 					"type": "integer"
 				}
 			},
@@ -50624,12 +50633,15 @@
 		},
 		"perseusGetQuestionnaireResultListResponse": {
 			"properties": {
-				"list": {
+				"psychology_report_list": {
 					"items": {
 						"$ref": "#/definitions/GetQuestionnaireResultListResponsequestionnaireResultList",
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"psychology_type_code": {
+					"type": "string"
 				}
 			},
 			"type": "object"

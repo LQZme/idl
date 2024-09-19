@@ -115,6 +115,15 @@
         "description": {
           "type": "string",
           "title": "描述"
+        },
+        "stageNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "阶段"
+        },
+        "moduleCode": {
+          "type": "string",
+          "title": "模块编码"
         }
       }
     },
@@ -168,7 +177,10 @@
     "perseusGetQuestionnaireResultListResponse": {
       "type": "object",
       "properties": {
-        "list": {
+        "psychology_type_code": {
+          "type": "string"
+        },
+        "psychology_report_list": {
           "type": "array",
           "items": {
             "type": "object",
