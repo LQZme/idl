@@ -607,27 +607,27 @@ public final class PsyCheQuestionnaireService {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+     * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
      */
     java.util.List<psyche.PsyCheQuestionnaireService.QuestionnaireListResponse> 
-        getQuestionListList();
+        getDetailListList();
     /**
-     * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+     * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
      */
-    psyche.PsyCheQuestionnaireService.QuestionnaireListResponse getQuestionList(int index);
+    psyche.PsyCheQuestionnaireService.QuestionnaireListResponse getDetailList(int index);
     /**
-     * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+     * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
      */
-    int getQuestionListCount();
+    int getDetailListCount();
     /**
-     * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+     * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
      */
     java.util.List<? extends psyche.PsyCheQuestionnaireService.QuestionnaireListResponseOrBuilder> 
-        getQuestionListOrBuilderList();
+        getDetailListOrBuilderList();
     /**
-     * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+     * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
      */
-    psyche.PsyCheQuestionnaireService.QuestionnaireListResponseOrBuilder getQuestionListOrBuilder(
+    psyche.PsyCheQuestionnaireService.QuestionnaireListResponseOrBuilder getDetailListOrBuilder(
         int index);
   }
   /**
@@ -643,7 +643,7 @@ public final class PsyCheQuestionnaireService {
       super(builder);
     }
     private GetQuestionnaireDetailResponse() {
-      questionList_ = java.util.Collections.emptyList();
+      detailList_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -666,45 +666,45 @@ public final class PsyCheQuestionnaireService {
               psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse.class, psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse.Builder.class);
     }
 
-    public static final int QUESTION_LIST_FIELD_NUMBER = 1;
+    public static final int DETAIL_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<psyche.PsyCheQuestionnaireService.QuestionnaireListResponse> questionList_;
+    private java.util.List<psyche.PsyCheQuestionnaireService.QuestionnaireListResponse> detailList_;
     /**
-     * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+     * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<psyche.PsyCheQuestionnaireService.QuestionnaireListResponse> getQuestionListList() {
-      return questionList_;
+    public java.util.List<psyche.PsyCheQuestionnaireService.QuestionnaireListResponse> getDetailListList() {
+      return detailList_;
     }
     /**
-     * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+     * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends psyche.PsyCheQuestionnaireService.QuestionnaireListResponseOrBuilder> 
-        getQuestionListOrBuilderList() {
-      return questionList_;
+        getDetailListOrBuilderList() {
+      return detailList_;
     }
     /**
-     * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+     * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
      */
     @java.lang.Override
-    public int getQuestionListCount() {
-      return questionList_.size();
+    public int getDetailListCount() {
+      return detailList_.size();
     }
     /**
-     * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+     * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
      */
     @java.lang.Override
-    public psyche.PsyCheQuestionnaireService.QuestionnaireListResponse getQuestionList(int index) {
-      return questionList_.get(index);
+    public psyche.PsyCheQuestionnaireService.QuestionnaireListResponse getDetailList(int index) {
+      return detailList_.get(index);
     }
     /**
-     * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+     * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
      */
     @java.lang.Override
-    public psyche.PsyCheQuestionnaireService.QuestionnaireListResponseOrBuilder getQuestionListOrBuilder(
+    public psyche.PsyCheQuestionnaireService.QuestionnaireListResponseOrBuilder getDetailListOrBuilder(
         int index) {
-      return questionList_.get(index);
+      return detailList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -721,8 +721,8 @@ public final class PsyCheQuestionnaireService {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < questionList_.size(); i++) {
-        output.writeMessage(1, questionList_.get(i));
+      for (int i = 0; i < detailList_.size(); i++) {
+        output.writeMessage(1, detailList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -733,9 +733,9 @@ public final class PsyCheQuestionnaireService {
       if (size != -1) return size;
 
       size = 0;
-      for (int i = 0; i < questionList_.size(); i++) {
+      for (int i = 0; i < detailList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, questionList_.get(i));
+          .computeMessageSize(1, detailList_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -752,8 +752,8 @@ public final class PsyCheQuestionnaireService {
       }
       psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse other = (psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse) obj;
 
-      if (!getQuestionListList()
-          .equals(other.getQuestionListList())) return false;
+      if (!getDetailListList()
+          .equals(other.getDetailListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -765,9 +765,9 @@ public final class PsyCheQuestionnaireService {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getQuestionListCount() > 0) {
-        hash = (37 * hash) + QUESTION_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getQuestionListList().hashCode();
+      if (getDetailListCount() > 0) {
+        hash = (37 * hash) + DETAIL_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getDetailListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -900,11 +900,11 @@ public final class PsyCheQuestionnaireService {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (questionListBuilder_ == null) {
-          questionList_ = java.util.Collections.emptyList();
+        if (detailListBuilder_ == null) {
+          detailList_ = java.util.Collections.emptyList();
         } else {
-          questionList_ = null;
-          questionListBuilder_.clear();
+          detailList_ = null;
+          detailListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
         return this;
@@ -940,14 +940,14 @@ public final class PsyCheQuestionnaireService {
       }
 
       private void buildPartialRepeatedFields(psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse result) {
-        if (questionListBuilder_ == null) {
+        if (detailListBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
-            questionList_ = java.util.Collections.unmodifiableList(questionList_);
+            detailList_ = java.util.Collections.unmodifiableList(detailList_);
             bitField0_ = (bitField0_ & ~0x00000001);
           }
-          result.questionList_ = questionList_;
+          result.detailList_ = detailList_;
         } else {
-          result.questionList_ = questionListBuilder_.build();
+          result.detailList_ = detailListBuilder_.build();
         }
       }
 
@@ -999,29 +999,29 @@ public final class PsyCheQuestionnaireService {
 
       public Builder mergeFrom(psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse other) {
         if (other == psyche.PsyCheQuestionnaireService.GetQuestionnaireDetailResponse.getDefaultInstance()) return this;
-        if (questionListBuilder_ == null) {
-          if (!other.questionList_.isEmpty()) {
-            if (questionList_.isEmpty()) {
-              questionList_ = other.questionList_;
+        if (detailListBuilder_ == null) {
+          if (!other.detailList_.isEmpty()) {
+            if (detailList_.isEmpty()) {
+              detailList_ = other.detailList_;
               bitField0_ = (bitField0_ & ~0x00000001);
             } else {
-              ensureQuestionListIsMutable();
-              questionList_.addAll(other.questionList_);
+              ensureDetailListIsMutable();
+              detailList_.addAll(other.detailList_);
             }
             onChanged();
           }
         } else {
-          if (!other.questionList_.isEmpty()) {
-            if (questionListBuilder_.isEmpty()) {
-              questionListBuilder_.dispose();
-              questionListBuilder_ = null;
-              questionList_ = other.questionList_;
+          if (!other.detailList_.isEmpty()) {
+            if (detailListBuilder_.isEmpty()) {
+              detailListBuilder_.dispose();
+              detailListBuilder_ = null;
+              detailList_ = other.detailList_;
               bitField0_ = (bitField0_ & ~0x00000001);
-              questionListBuilder_ = 
+              detailListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getQuestionListFieldBuilder() : null;
+                   getDetailListFieldBuilder() : null;
             } else {
-              questionListBuilder_.addAllMessages(other.questionList_);
+              detailListBuilder_.addAllMessages(other.detailList_);
             }
           }
         }
@@ -1056,11 +1056,11 @@ public final class PsyCheQuestionnaireService {
                     input.readMessage(
                         psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.parser(),
                         extensionRegistry);
-                if (questionListBuilder_ == null) {
-                  ensureQuestionListIsMutable();
-                  questionList_.add(m);
+                if (detailListBuilder_ == null) {
+                  ensureDetailListIsMutable();
+                  detailList_.add(m);
                 } else {
-                  questionListBuilder_.addMessage(m);
+                  detailListBuilder_.addMessage(m);
                 }
                 break;
               } // case 10
@@ -1081,244 +1081,244 @@ public final class PsyCheQuestionnaireService {
       }
       private int bitField0_;
 
-      private java.util.List<psyche.PsyCheQuestionnaireService.QuestionnaireListResponse> questionList_ =
+      private java.util.List<psyche.PsyCheQuestionnaireService.QuestionnaireListResponse> detailList_ =
         java.util.Collections.emptyList();
-      private void ensureQuestionListIsMutable() {
+      private void ensureDetailListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          questionList_ = new java.util.ArrayList<psyche.PsyCheQuestionnaireService.QuestionnaireListResponse>(questionList_);
+          detailList_ = new java.util.ArrayList<psyche.PsyCheQuestionnaireService.QuestionnaireListResponse>(detailList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          psyche.PsyCheQuestionnaireService.QuestionnaireListResponse, psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.Builder, psyche.PsyCheQuestionnaireService.QuestionnaireListResponseOrBuilder> questionListBuilder_;
+          psyche.PsyCheQuestionnaireService.QuestionnaireListResponse, psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.Builder, psyche.PsyCheQuestionnaireService.QuestionnaireListResponseOrBuilder> detailListBuilder_;
 
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public java.util.List<psyche.PsyCheQuestionnaireService.QuestionnaireListResponse> getQuestionListList() {
-        if (questionListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(questionList_);
+      public java.util.List<psyche.PsyCheQuestionnaireService.QuestionnaireListResponse> getDetailListList() {
+        if (detailListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(detailList_);
         } else {
-          return questionListBuilder_.getMessageList();
+          return detailListBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public int getQuestionListCount() {
-        if (questionListBuilder_ == null) {
-          return questionList_.size();
+      public int getDetailListCount() {
+        if (detailListBuilder_ == null) {
+          return detailList_.size();
         } else {
-          return questionListBuilder_.getCount();
+          return detailListBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public psyche.PsyCheQuestionnaireService.QuestionnaireListResponse getQuestionList(int index) {
-        if (questionListBuilder_ == null) {
-          return questionList_.get(index);
+      public psyche.PsyCheQuestionnaireService.QuestionnaireListResponse getDetailList(int index) {
+        if (detailListBuilder_ == null) {
+          return detailList_.get(index);
         } else {
-          return questionListBuilder_.getMessage(index);
+          return detailListBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public Builder setQuestionList(
+      public Builder setDetailList(
           int index, psyche.PsyCheQuestionnaireService.QuestionnaireListResponse value) {
-        if (questionListBuilder_ == null) {
+        if (detailListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureQuestionListIsMutable();
-          questionList_.set(index, value);
+          ensureDetailListIsMutable();
+          detailList_.set(index, value);
           onChanged();
         } else {
-          questionListBuilder_.setMessage(index, value);
+          detailListBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public Builder setQuestionList(
+      public Builder setDetailList(
           int index, psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.Builder builderForValue) {
-        if (questionListBuilder_ == null) {
-          ensureQuestionListIsMutable();
-          questionList_.set(index, builderForValue.build());
+        if (detailListBuilder_ == null) {
+          ensureDetailListIsMutable();
+          detailList_.set(index, builderForValue.build());
           onChanged();
         } else {
-          questionListBuilder_.setMessage(index, builderForValue.build());
+          detailListBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public Builder addQuestionList(psyche.PsyCheQuestionnaireService.QuestionnaireListResponse value) {
-        if (questionListBuilder_ == null) {
+      public Builder addDetailList(psyche.PsyCheQuestionnaireService.QuestionnaireListResponse value) {
+        if (detailListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureQuestionListIsMutable();
-          questionList_.add(value);
+          ensureDetailListIsMutable();
+          detailList_.add(value);
           onChanged();
         } else {
-          questionListBuilder_.addMessage(value);
+          detailListBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public Builder addQuestionList(
+      public Builder addDetailList(
           int index, psyche.PsyCheQuestionnaireService.QuestionnaireListResponse value) {
-        if (questionListBuilder_ == null) {
+        if (detailListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureQuestionListIsMutable();
-          questionList_.add(index, value);
+          ensureDetailListIsMutable();
+          detailList_.add(index, value);
           onChanged();
         } else {
-          questionListBuilder_.addMessage(index, value);
+          detailListBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public Builder addQuestionList(
+      public Builder addDetailList(
           psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.Builder builderForValue) {
-        if (questionListBuilder_ == null) {
-          ensureQuestionListIsMutable();
-          questionList_.add(builderForValue.build());
+        if (detailListBuilder_ == null) {
+          ensureDetailListIsMutable();
+          detailList_.add(builderForValue.build());
           onChanged();
         } else {
-          questionListBuilder_.addMessage(builderForValue.build());
+          detailListBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public Builder addQuestionList(
+      public Builder addDetailList(
           int index, psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.Builder builderForValue) {
-        if (questionListBuilder_ == null) {
-          ensureQuestionListIsMutable();
-          questionList_.add(index, builderForValue.build());
+        if (detailListBuilder_ == null) {
+          ensureDetailListIsMutable();
+          detailList_.add(index, builderForValue.build());
           onChanged();
         } else {
-          questionListBuilder_.addMessage(index, builderForValue.build());
+          detailListBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public Builder addAllQuestionList(
+      public Builder addAllDetailList(
           java.lang.Iterable<? extends psyche.PsyCheQuestionnaireService.QuestionnaireListResponse> values) {
-        if (questionListBuilder_ == null) {
-          ensureQuestionListIsMutable();
+        if (detailListBuilder_ == null) {
+          ensureDetailListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, questionList_);
+              values, detailList_);
           onChanged();
         } else {
-          questionListBuilder_.addAllMessages(values);
+          detailListBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public Builder clearQuestionList() {
-        if (questionListBuilder_ == null) {
-          questionList_ = java.util.Collections.emptyList();
+      public Builder clearDetailList() {
+        if (detailListBuilder_ == null) {
+          detailList_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
-          questionListBuilder_.clear();
+          detailListBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public Builder removeQuestionList(int index) {
-        if (questionListBuilder_ == null) {
-          ensureQuestionListIsMutable();
-          questionList_.remove(index);
+      public Builder removeDetailList(int index) {
+        if (detailListBuilder_ == null) {
+          ensureDetailListIsMutable();
+          detailList_.remove(index);
           onChanged();
         } else {
-          questionListBuilder_.remove(index);
+          detailListBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.Builder getQuestionListBuilder(
+      public psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.Builder getDetailListBuilder(
           int index) {
-        return getQuestionListFieldBuilder().getBuilder(index);
+        return getDetailListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public psyche.PsyCheQuestionnaireService.QuestionnaireListResponseOrBuilder getQuestionListOrBuilder(
+      public psyche.PsyCheQuestionnaireService.QuestionnaireListResponseOrBuilder getDetailListOrBuilder(
           int index) {
-        if (questionListBuilder_ == null) {
-          return questionList_.get(index);  } else {
-          return questionListBuilder_.getMessageOrBuilder(index);
+        if (detailListBuilder_ == null) {
+          return detailList_.get(index);  } else {
+          return detailListBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
       public java.util.List<? extends psyche.PsyCheQuestionnaireService.QuestionnaireListResponseOrBuilder> 
-           getQuestionListOrBuilderList() {
-        if (questionListBuilder_ != null) {
-          return questionListBuilder_.getMessageOrBuilderList();
+           getDetailListOrBuilderList() {
+        if (detailListBuilder_ != null) {
+          return detailListBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(questionList_);
+          return java.util.Collections.unmodifiableList(detailList_);
         }
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.Builder addQuestionListBuilder() {
-        return getQuestionListFieldBuilder().addBuilder(
+      public psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.Builder addDetailListBuilder() {
+        return getDetailListFieldBuilder().addBuilder(
             psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.getDefaultInstance());
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
-      public psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.Builder addQuestionListBuilder(
+      public psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.Builder addDetailListBuilder(
           int index) {
-        return getQuestionListFieldBuilder().addBuilder(
+        return getDetailListFieldBuilder().addBuilder(
             index, psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.getDefaultInstance());
       }
       /**
-       * <code>repeated .perseus.QuestionnaireListResponse question_list = 1;</code>
+       * <code>repeated .perseus.QuestionnaireListResponse detail_list = 1;</code>
        */
       public java.util.List<psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.Builder> 
-           getQuestionListBuilderList() {
-        return getQuestionListFieldBuilder().getBuilderList();
+           getDetailListBuilderList() {
+        return getDetailListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
           psyche.PsyCheQuestionnaireService.QuestionnaireListResponse, psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.Builder, psyche.PsyCheQuestionnaireService.QuestionnaireListResponseOrBuilder> 
-          getQuestionListFieldBuilder() {
-        if (questionListBuilder_ == null) {
-          questionListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+          getDetailListFieldBuilder() {
+        if (detailListBuilder_ == null) {
+          detailListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               psyche.PsyCheQuestionnaireService.QuestionnaireListResponse, psyche.PsyCheQuestionnaireService.QuestionnaireListResponse.Builder, psyche.PsyCheQuestionnaireService.QuestionnaireListResponseOrBuilder>(
-                  questionList_,
+                  detailList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
-          questionList_ = null;
+          detailList_ = null;
         }
-        return questionListBuilder_;
+        return detailListBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -15478,62 +15478,62 @@ public final class PsyCheQuestionnaireService {
       "\n\032psyche/questionnaire.proto\022\007perseus\032\034g" +
       "oogle/api/annotations.proto\032\036google/prot" +
       "obuf/wrappers.proto\"-\n\031GetQuestionnaireD" +
-      "etailReq\022\020\n\010check_id\030\001 \001(\t\"[\n\036GetQuestio" +
-      "nnaireDetailResponse\0229\n\rquestion_list\030\001 " +
-      "\003(\0132\".perseus.QuestionnaireListResponse\"" +
-      "1\n\035GetQuestionnaireResultListReq\022\020\n\010chec" +
-      "k_id\030\001 \001(\t\"\262\002\n\"GetQuestionnaireResultLis" +
-      "tResponse\022\034\n\024psychology_type_code\030\001 \001(\t\022" +
-      "c\n\026psychology_report_list\030\002 \003(\0132C.perseu" +
-      "s.GetQuestionnaireResultListResponse.que" +
-      "stionnaireResultList\032\210\001\n\027questionnaireRe" +
-      "sultList\022\r\n\005score\030\001 \001(\005\022\021\n\tlevelCode\030\002 \001" +
-      "(\t\022\r\n\005level\030\003 \001(\t\022\023\n\013description\030\004 \001(\t\022\023" +
-      "\n\013stageNumber\030\005 \001(\005\022\022\n\nmoduleCode\030\006 \001(\t\"" +
-      "-\n\024QuestionnaireListReq\022\025\n\rquestion_type" +
-      "\030\001 \001(\t\"\\\n\031QuestionnaireListResponse\022\021\n\ts" +
-      "ub_group\030\001 \001(\t\022,\n\rquestion_list\030\002 \003(\0132\025." +
-      "perseus.questionList\"~\n\026SubmitQuestionna" +
-      "ireReq\022\020\n\010check_id\030\001 \001(\t\022\025\n\rquestion_typ" +
-      "e\030\002 \001(\t\022\021\n\tsub_group\030\003 \001(\t\022(\n\013answer_lis" +
-      "t\030\004 \003(\0132\023.perseus.answerList\"\225\004\n\033SubmitQ" +
-      "uestionnaireResponse\022\017\n\007err_msg\030\001 \001(\t\022\024\n" +
-      "\014continueFlag\030\002 \001(\010\022\027\n\017nextStageNumber\030\003" +
-      " \001(\005\022\031\n\021first_description\030\004 \001(\t\022@\n\tinfo_" +
-      "list\030\005 \003(\0132-.perseus.SubmitQuestionnaire" +
-      "Response.infoList\0220\n\021next_questionList\030\006" +
-      " \003(\0132\025.perseus.questionList\022O\n\021remain_ch" +
-      "eck_list\030\007 \003(\01324.perseus.SubmitQuestionn" +
-      "aireResponse.remainCheckList\032y\n\010infoList" +
-      "\022\024\n\014stage_number\030\001 \001(\t\022\021\n\tsub_group\030\002 \001(" +
-      "\t\022\r\n\005score\030\003 \001(\005\022\021\n\tlevelCode\030\004 \001(\t\022\r\n\005l" +
-      "evel\030\005 \001(\t\022\023\n\013description\030\006 \001(\t\032[\n\017remai" +
-      "nCheckList\022\020\n\010check_id\030\001 \001(\t\022\032\n\022question" +
-      "naire_code\030\002 \001(\t\022\032\n\022questionnaire_name\030\003" +
-      " \001(\t\"f\n\nanswerList\022\026\n\016question_order\030\001 \001" +
-      "(\005\022\025\n\rquestion_code\030\002 \001(\t\022\023\n\013option_code" +
-      "\030\003 \001(\t\022\024\n\014stage_number\030\004 \001(\005\"\217\001\n\014questio" +
-      "nList\022\024\n\014stage_number\030\001 \001(\005\022\026\n\016question_" +
-      "order\030\002 \001(\005\022\020\n\010question\030\003 \001(\t\022\025\n\rquestio" +
-      "n_code\030\004 \001(\t\022(\n\013option_list\030\005 \003(\0132\023.pers" +
-      "eus.optionList\"G\n\noptionList\022\023\n\013option_c" +
-      "ode\030\001 \001(\t\022\023\n\013option_name\030\002 \001(\t\022\017\n\007checke" +
-      "d\030\003 \001(\0102\215\004\n\024QuestionnaireService\022v\n\021Ques" +
-      "tionnaireList\022\035.perseus.QuestionnaireLis" +
-      "tReq\032\".perseus.QuestionnaireListResponse" +
-      "\"\036\202\323\344\223\002\030\022\026/v1/questionnaire/list\022~\n\023Subm" +
-      "itQuestionnaire\022\037.perseus.SubmitQuestion" +
-      "naireReq\032$.perseus.SubmitQuestionnaireRe" +
-      "sponse\" \202\323\344\223\002\032\"\030/v1/questionnaire/submit" +
-      "\022\207\001\n\026GetQuestionnaireDetail\022\".perseus.Ge" +
-      "tQuestionnaireDetailReq\032\'.perseus.GetQue" +
-      "stionnaireDetailResponse\" \202\323\344\223\002\032\022\030/v1/qu" +
-      "estionnaire/detail\022s\n\032GetQuestionnaireRe" +
-      "sultList\022&.perseus.GetQuestionnaireResul" +
-      "tListReq\032+.perseus.GetQuestionnaireResul" +
-      "tListResponse\"\000BN\n\006psycheB\032PsyCheQuestio" +
-      "nnaireServiceZ(gitlab.yzygs.com/physicia" +
-      "n/idl/go/psycheb\006proto3"
+      "etailReq\022\020\n\010check_id\030\001 \001(\t\"Y\n\036GetQuestio" +
+      "nnaireDetailResponse\0227\n\013detail_list\030\001 \003(" +
+      "\0132\".perseus.QuestionnaireListResponse\"1\n" +
+      "\035GetQuestionnaireResultListReq\022\020\n\010check_" +
+      "id\030\001 \001(\t\"\262\002\n\"GetQuestionnaireResultListR" +
+      "esponse\022\034\n\024psychology_type_code\030\001 \001(\t\022c\n" +
+      "\026psychology_report_list\030\002 \003(\0132C.perseus." +
+      "GetQuestionnaireResultListResponse.quest" +
+      "ionnaireResultList\032\210\001\n\027questionnaireResu" +
+      "ltList\022\r\n\005score\030\001 \001(\005\022\021\n\tlevelCode\030\002 \001(\t" +
+      "\022\r\n\005level\030\003 \001(\t\022\023\n\013description\030\004 \001(\t\022\023\n\013" +
+      "stageNumber\030\005 \001(\005\022\022\n\nmoduleCode\030\006 \001(\t\"-\n" +
+      "\024QuestionnaireListReq\022\025\n\rquestion_type\030\001" +
+      " \001(\t\"\\\n\031QuestionnaireListResponse\022\021\n\tsub" +
+      "_group\030\001 \001(\t\022,\n\rquestion_list\030\002 \003(\0132\025.pe" +
+      "rseus.questionList\"~\n\026SubmitQuestionnair" +
+      "eReq\022\020\n\010check_id\030\001 \001(\t\022\025\n\rquestion_type\030" +
+      "\002 \001(\t\022\021\n\tsub_group\030\003 \001(\t\022(\n\013answer_list\030" +
+      "\004 \003(\0132\023.perseus.answerList\"\225\004\n\033SubmitQue" +
+      "stionnaireResponse\022\017\n\007err_msg\030\001 \001(\t\022\024\n\014c" +
+      "ontinueFlag\030\002 \001(\010\022\027\n\017nextStageNumber\030\003 \001" +
+      "(\005\022\031\n\021first_description\030\004 \001(\t\022@\n\tinfo_li" +
+      "st\030\005 \003(\0132-.perseus.SubmitQuestionnaireRe" +
+      "sponse.infoList\0220\n\021next_questionList\030\006 \003" +
+      "(\0132\025.perseus.questionList\022O\n\021remain_chec" +
+      "k_list\030\007 \003(\01324.perseus.SubmitQuestionnai" +
+      "reResponse.remainCheckList\032y\n\010infoList\022\024" +
+      "\n\014stage_number\030\001 \001(\t\022\021\n\tsub_group\030\002 \001(\t\022" +
+      "\r\n\005score\030\003 \001(\005\022\021\n\tlevelCode\030\004 \001(\t\022\r\n\005lev" +
+      "el\030\005 \001(\t\022\023\n\013description\030\006 \001(\t\032[\n\017remainC" +
+      "heckList\022\020\n\010check_id\030\001 \001(\t\022\032\n\022questionna" +
+      "ire_code\030\002 \001(\t\022\032\n\022questionnaire_name\030\003 \001" +
+      "(\t\"f\n\nanswerList\022\026\n\016question_order\030\001 \001(\005" +
+      "\022\025\n\rquestion_code\030\002 \001(\t\022\023\n\013option_code\030\003" +
+      " \001(\t\022\024\n\014stage_number\030\004 \001(\005\"\217\001\n\014questionL" +
+      "ist\022\024\n\014stage_number\030\001 \001(\005\022\026\n\016question_or" +
+      "der\030\002 \001(\005\022\020\n\010question\030\003 \001(\t\022\025\n\rquestion_" +
+      "code\030\004 \001(\t\022(\n\013option_list\030\005 \003(\0132\023.perseu" +
+      "s.optionList\"G\n\noptionList\022\023\n\013option_cod" +
+      "e\030\001 \001(\t\022\023\n\013option_name\030\002 \001(\t\022\017\n\007checked\030" +
+      "\003 \001(\0102\215\004\n\024QuestionnaireService\022v\n\021Questi" +
+      "onnaireList\022\035.perseus.QuestionnaireListR" +
+      "eq\032\".perseus.QuestionnaireListResponse\"\036" +
+      "\202\323\344\223\002\030\022\026/v1/questionnaire/list\022~\n\023Submit" +
+      "Questionnaire\022\037.perseus.SubmitQuestionna" +
+      "ireReq\032$.perseus.SubmitQuestionnaireResp" +
+      "onse\" \202\323\344\223\002\032\"\030/v1/questionnaire/submit\022\207" +
+      "\001\n\026GetQuestionnaireDetail\022\".perseus.GetQ" +
+      "uestionnaireDetailReq\032\'.perseus.GetQuest" +
+      "ionnaireDetailResponse\" \202\323\344\223\002\032\022\030/v1/ques" +
+      "tionnaire/detail\022s\n\032GetQuestionnaireResu" +
+      "ltList\022&.perseus.GetQuestionnaireResultL" +
+      "istReq\032+.perseus.GetQuestionnaireResultL" +
+      "istResponse\"\000BN\n\006psycheB\032PsyCheQuestionn" +
+      "aireServiceZ(gitlab.yzygs.com/physician/" +
+      "idl/go/psycheb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -15552,7 +15552,7 @@ public final class PsyCheQuestionnaireService {
     internal_static_perseus_GetQuestionnaireDetailResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_GetQuestionnaireDetailResponse_descriptor,
-        new java.lang.String[] { "QuestionList", });
+        new java.lang.String[] { "DetailList", });
     internal_static_perseus_GetQuestionnaireResultListReq_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_perseus_GetQuestionnaireResultListReq_fieldAccessorTable = new

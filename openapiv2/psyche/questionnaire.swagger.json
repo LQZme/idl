@@ -209,7 +209,7 @@
     "perseusGetQuestionnaireDetailResponse": {
       "type": "object",
       "properties": {
-        "question_list": {
+        "detail_list": {
           "type": "array",
           "items": {
             "type": "object",
