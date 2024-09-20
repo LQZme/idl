@@ -20392,7 +20392,7 @@
 						"type": "string"
 					},
 					{
-						"description": "患者id(h5无需赋值)",
+						"description": "患者id",
 						"in": "query",
 						"name": "patient_id",
 						"required": false,
@@ -24570,6 +24570,10 @@
 			"properties": {
 				"check_id": {
 					"title": "检查id",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
 					"type": "string"
 				},
 				"questionnaire_code": {

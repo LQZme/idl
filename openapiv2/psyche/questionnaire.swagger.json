@@ -108,7 +108,7 @@
           },
           {
             "name": "patient_id",
-            "description": "患者id(h5无需赋值)",
+            "description": "患者id",
             "in": "query",
             "required": false,
             "type": "string"
@@ -202,6 +202,10 @@
         "check_id": {
           "type": "string",
           "title": "检查id"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
         },
         "questionnaire_code": {
           "type": "string",

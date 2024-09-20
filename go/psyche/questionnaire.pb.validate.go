@@ -788,6 +788,8 @@ func (m *SubmitQuestionnaireReq) validate(all bool) error {
 
 	// no validation rules for CheckId
 
+	// no validation rules for PatientId
+
 	// no validation rules for QuestionType
 
 	// no validation rules for SubGroup
@@ -824,10 +826,6 @@ func (m *SubmitQuestionnaireReq) validate(all bool) error {
 			}
 		}
 
-	}
-
-	if m.PatientId != nil {
-		// no validation rules for PatientId
 	}
 
 	if len(errors) > 0 {
@@ -1748,6 +1746,8 @@ func (m *SubmitQuestionnaireResponseRemainCheckList) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for CheckId
+
+	// no validation rules for PatientId
 
 	// no validation rules for QuestionnaireCode
 
