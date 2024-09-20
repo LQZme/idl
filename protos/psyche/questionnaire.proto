@@ -71,6 +71,8 @@ message GetQuestionnaireResultListResponse{
 message QuestionnaireListReq{
   //问卷编码
   string question_type = 1;
+  //检查id
+  string check_id = 2;
 }
 
 message QuestionnaireListResponse{
