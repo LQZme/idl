@@ -73,6 +73,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "check_id",
+            "description": "检查id",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [

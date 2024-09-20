@@ -20358,6 +20358,13 @@
 						"name": "question_type",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "检查id",
+						"in": "query",
+						"name": "check_id",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
