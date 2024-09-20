@@ -83,8 +83,8 @@ message QuestionnaireListResponse{
 message SubmitQuestionnaireReq{
   //检查id
   string check_id = 1;
-  //患者id(h5无需赋值)
-  optional string patient_id = 2;
+  //患者id
+  string patient_id = 2;
   //问卷类型
   string question_type = 3;
   //子项分组
@@ -127,10 +127,12 @@ message SubmitQuestionnaireResponse{
   message remainCheckList{
     //检查id
     string check_id = 1;
+    //患者id
+    string patient_id = 2;
     //问卷类型编码
-    string questionnaire_code = 2;
+    string questionnaire_code = 3;
     //问卷类型名称
-    string questionnaire_name = 3;
+    string questionnaire_name = 4;
   }
 }
 
