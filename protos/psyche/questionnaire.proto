@@ -83,12 +83,14 @@ message QuestionnaireListResponse{
 message SubmitQuestionnaireReq{
   //检查id
   string check_id = 1;
+  //患者id(h5无需赋值)
+  optional string patient_id = 2;
   //问卷类型
-  string question_type = 2;
+  string question_type = 3;
   //子项分组
-  string sub_group = 3;
+  string sub_group = 4;
   //答案列表
-  repeated answerList answer_list = 4;
+  repeated answerList answer_list = 5;
 }
 
 message SubmitQuestionnaireResponse{
