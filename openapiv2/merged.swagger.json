@@ -20392,6 +20392,13 @@
 						"type": "string"
 					},
 					{
+						"description": "患者id(h5无需赋值)",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "问卷类型",
 						"in": "query",
 						"name": "question_type",

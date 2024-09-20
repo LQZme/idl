@@ -107,6 +107,13 @@
             "type": "string"
           },
           {
+            "name": "patient_id",
+            "description": "患者id(h5无需赋值)",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
             "name": "question_type",
             "description": "问卷类型",
             "in": "query",

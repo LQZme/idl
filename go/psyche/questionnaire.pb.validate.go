@@ -826,6 +826,10 @@ func (m *SubmitQuestionnaireReq) validate(all bool) error {
 
 	}
 
+	if m.PatientId != nil {
+		// no validation rules for PatientId
+	}
+
 	if len(errors) > 0 {
 		return SubmitQuestionnaireReqMultiError(errors)
 	}
