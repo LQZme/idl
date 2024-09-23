@@ -169,6 +169,10 @@
         "artery_description": {
           "type": "string",
           "title": "血管描述"
+        },
+        "rads_level": {
+          "type": "string",
+          "title": "映象等级"
         }
       }
     },

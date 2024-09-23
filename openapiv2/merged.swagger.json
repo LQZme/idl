@@ -35753,6 +35753,10 @@
 					"format": "int64",
 					"type": "string"
 				},
+				"rads_level": {
+					"title": "映象等级",
+					"type": "string"
+				},
 				"risk_level": {
 					"title": "分险等级",
 					"type": "string"
