@@ -220,6 +220,8 @@ func (m *Patient) validate(all bool) error {
 
 	// no validation rules for CreateTime
 
+	// no validation rules for Creator
+
 	// no validation rules for OutpatientId
 
 	// no validation rules for InpatientId
@@ -227,6 +229,10 @@ func (m *Patient) validate(all bool) error {
 	// no validation rules for PatientId
 
 	// no validation rules for IdCardType
+
+	// no validation rules for Updater
+
+	// no validation rules for UpdateTime
 
 	if len(errors) > 0 {
 		return PatientMultiError(errors)
