@@ -701,6 +701,8 @@ func (m *ArterySource) validate(all bool) error {
 
 	// no validation rules for ArteryDescription
 
+	// no validation rules for RadsLevel
+
 	if len(errors) > 0 {
 		return ArterySourceMultiError(errors)
 	}

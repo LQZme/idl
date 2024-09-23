@@ -5848,6 +5848,26 @@ public final class MammaryDictClass {
      */
     com.google.protobuf.ByteString
         getArteryDescriptionBytes();
+
+    /**
+     * <pre>
+     *映象等级
+     * </pre>
+     *
+     * <code>string rads_level = 4;</code>
+     * @return The radsLevel.
+     */
+    java.lang.String getRadsLevel();
+    /**
+     * <pre>
+     *映象等级
+     * </pre>
+     *
+     * <code>string rads_level = 4;</code>
+     * @return The bytes for radsLevel.
+     */
+    com.google.protobuf.ByteString
+        getRadsLevelBytes();
   }
   /**
    * Protobuf type {@code apollo.mammary_dict.ArterySource}
@@ -5864,6 +5884,7 @@ public final class MammaryDictClass {
     private ArterySource() {
       riskLevel_ = "";
       arteryDescription_ = "";
+      radsLevel_ = "";
     }
 
     @java.lang.Override
@@ -5991,6 +6012,53 @@ public final class MammaryDictClass {
       }
     }
 
+    public static final int RADS_LEVEL_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object radsLevel_ = "";
+    /**
+     * <pre>
+     *映象等级
+     * </pre>
+     *
+     * <code>string rads_level = 4;</code>
+     * @return The radsLevel.
+     */
+    @java.lang.Override
+    public java.lang.String getRadsLevel() {
+      java.lang.Object ref = radsLevel_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        radsLevel_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *映象等级
+     * </pre>
+     *
+     * <code>string rads_level = 4;</code>
+     * @return The bytes for radsLevel.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRadsLevelBytes() {
+      java.lang.Object ref = radsLevel_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        radsLevel_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -6014,6 +6082,9 @@ public final class MammaryDictClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(arteryDescription_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, arteryDescription_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(radsLevel_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, radsLevel_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -6032,6 +6103,9 @@ public final class MammaryDictClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(arteryDescription_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, arteryDescription_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(radsLevel_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, radsLevel_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -6054,6 +6128,8 @@ public final class MammaryDictClass {
           .equals(other.getRiskLevel())) return false;
       if (!getArteryDescription()
           .equals(other.getArteryDescription())) return false;
+      if (!getRadsLevel()
+          .equals(other.getRadsLevel())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6072,6 +6148,8 @@ public final class MammaryDictClass {
       hash = (53 * hash) + getRiskLevel().hashCode();
       hash = (37 * hash) + ARTERY_DESCRIPTION_FIELD_NUMBER;
       hash = (53 * hash) + getArteryDescription().hashCode();
+      hash = (37 * hash) + RADS_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getRadsLevel().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6206,6 +6284,7 @@ public final class MammaryDictClass {
         id_ = 0L;
         riskLevel_ = "";
         arteryDescription_ = "";
+        radsLevel_ = "";
         return this;
       }
 
@@ -6247,6 +6326,9 @@ public final class MammaryDictClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.arteryDescription_ = arteryDescription_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.radsLevel_ = radsLevel_;
         }
       }
 
@@ -6307,6 +6389,11 @@ public final class MammaryDictClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (!other.getRadsLevel().isEmpty()) {
+          radsLevel_ = other.radsLevel_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -6348,6 +6435,11 @@ public final class MammaryDictClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                radsLevel_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6577,6 +6669,98 @@ public final class MammaryDictClass {
         checkByteStringIsUtf8(value);
         arteryDescription_ = value;
         bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object radsLevel_ = "";
+      /**
+       * <pre>
+       *映象等级
+       * </pre>
+       *
+       * <code>string rads_level = 4;</code>
+       * @return The radsLevel.
+       */
+      public java.lang.String getRadsLevel() {
+        java.lang.Object ref = radsLevel_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          radsLevel_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *映象等级
+       * </pre>
+       *
+       * <code>string rads_level = 4;</code>
+       * @return The bytes for radsLevel.
+       */
+      public com.google.protobuf.ByteString
+          getRadsLevelBytes() {
+        java.lang.Object ref = radsLevel_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          radsLevel_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *映象等级
+       * </pre>
+       *
+       * <code>string rads_level = 4;</code>
+       * @param value The radsLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRadsLevel(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        radsLevel_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *映象等级
+       * </pre>
+       *
+       * <code>string rads_level = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRadsLevel() {
+        radsLevel_ = getDefaultInstance().getRadsLevel();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *映象等级
+       * </pre>
+       *
+       * <code>string rads_level = 4;</code>
+       * @param value The bytes for radsLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRadsLevelBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        radsLevel_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -10124,32 +10308,32 @@ public final class MammaryDictClass {
       "(\003\022\021\n\theat_code\030\002 \001(\t\022\014\n\004area\030\003 \001(\t\022\022\n\nr" +
       "isk_level\030\004 \001(\t\022\030\n\020heat_description\030\005 \001(" +
       "\t\"H\n\024ArterySourceResponse\0220\n\005items\030\001 \003(\013" +
-      "2!.apollo.mammary_dict.ArterySource\"J\n\014A" +
+      "2!.apollo.mammary_dict.ArterySource\"^\n\014A" +
       "rterySource\022\n\n\002id\030\001 \001(\003\022\022\n\nrisk_level\030\002 " +
-      "\001(\t\022\032\n\022artery_description\030\003 \001(\t\"B\n\031Abnor" +
-      "malHeatSourceRequest\022\021\n\tarea_code\030\001 \001(\t\022" +
-      "\022\n\ngrade_code\030\002 \001(\t\"X\n\032AbnormalHeatSourc" +
-      "eResponse\022:\n\005items\030\001 \003(\0132+.apollo.mammar" +
-      "y_dict.AbnormalHeatSourceData\"b\n\026Abnorma" +
-      "lHeatSourceData\022\022\n\nsource_key\030\001 \001(\t\0224\n\013s" +
-      "ource_item\030\002 \003(\0132\037.apollo.mammary_dict.S" +
-      "ourceItem\"(\n\nSourceItem\022\014\n\004desc\030\001 \001(\t\022\014\n" +
-      "\004flag\030\002 \001(\t2\357\003\n\022MammaryDictService\022i\n\013Ma" +
-      "mmaryRisk\022\026.google.protobuf.Empty\032(.apol" +
-      "lo.mammary_dict.MammaryRiskResponse\"\030\202\323\344" +
-      "\223\002\022\022\020/v1/mammary_risk\022f\n\nHeatSource\022\026.go" +
-      "ogle.protobuf.Empty\032\'.apollo.mammary_dic" +
-      "t.HeatSourceResponse\"\027\202\323\344\223\002\021\022\017/v1/heat_s" +
-      "ource\022l\n\014ArterySource\022\026.google.protobuf." +
-      "Empty\032).apollo.mammary_dict.ArterySource" +
-      "Response\"\031\202\323\344\223\002\023\022\021/v1/artery_source\022\227\001\n\022" +
-      "AbnormalHeatSource\022..apollo.mammary_dict" +
-      ".AbnormalHeatSourceRequest\032/.apollo.mamm" +
-      "ary_dict.AbnormalHeatSourceResponse\" \202\323\344" +
-      "\223\002\032\022\030/v1/abnormal_heat_sourceB^\n\023apollo." +
-      "mammary_dictB\020MammaryDictClassZ5gitlab.y" +
-      "zygs.com/physician/idl/go/apollo/mammary" +
-      "_dictb\006proto3"
+      "\001(\t\022\032\n\022artery_description\030\003 \001(\t\022\022\n\nrads_" +
+      "level\030\004 \001(\t\"B\n\031AbnormalHeatSourceRequest" +
+      "\022\021\n\tarea_code\030\001 \001(\t\022\022\n\ngrade_code\030\002 \001(\t\"" +
+      "X\n\032AbnormalHeatSourceResponse\022:\n\005items\030\001" +
+      " \003(\0132+.apollo.mammary_dict.AbnormalHeatS" +
+      "ourceData\"b\n\026AbnormalHeatSourceData\022\022\n\ns" +
+      "ource_key\030\001 \001(\t\0224\n\013source_item\030\002 \003(\0132\037.a" +
+      "pollo.mammary_dict.SourceItem\"(\n\nSourceI" +
+      "tem\022\014\n\004desc\030\001 \001(\t\022\014\n\004flag\030\002 \001(\t2\357\003\n\022Mamm" +
+      "aryDictService\022i\n\013MammaryRisk\022\026.google.p" +
+      "rotobuf.Empty\032(.apollo.mammary_dict.Mamm" +
+      "aryRiskResponse\"\030\202\323\344\223\002\022\022\020/v1/mammary_ris" +
+      "k\022f\n\nHeatSource\022\026.google.protobuf.Empty\032" +
+      "\'.apollo.mammary_dict.HeatSourceResponse" +
+      "\"\027\202\323\344\223\002\021\022\017/v1/heat_source\022l\n\014ArterySourc" +
+      "e\022\026.google.protobuf.Empty\032).apollo.mamma" +
+      "ry_dict.ArterySourceResponse\"\031\202\323\344\223\002\023\022\021/v" +
+      "1/artery_source\022\227\001\n\022AbnormalHeatSource\022." +
+      ".apollo.mammary_dict.AbnormalHeatSourceR" +
+      "equest\032/.apollo.mammary_dict.AbnormalHea" +
+      "tSourceResponse\" \202\323\344\223\002\032\022\030/v1/abnormal_he" +
+      "at_sourceB^\n\023apollo.mammary_dictB\020Mammar" +
+      "yDictClassZ5gitlab.yzygs.com/physician/i" +
+      "dl/go/apollo/mammary_dictb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10192,7 +10376,7 @@ public final class MammaryDictClass {
     internal_static_apollo_mammary_dict_ArterySource_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mammary_dict_ArterySource_descriptor,
-        new java.lang.String[] { "Id", "RiskLevel", "ArteryDescription", });
+        new java.lang.String[] { "Id", "RiskLevel", "ArteryDescription", "RadsLevel", });
     internal_static_apollo_mammary_dict_AbnormalHeatSourceRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_mammary_dict_AbnormalHeatSourceRequest_fieldAccessorTable = new
