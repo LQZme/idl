@@ -1164,6 +1164,39 @@
 				]
 			}
 		},
+		"/infrared-check/clinicCheck/queryListByParam": {
+			"post": {
+				"operationId": "CheckService_QueryListByParam",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceDtoParamRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckInfoListVoPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据参数查询检查列表",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/infrared-check/clinicCheck/refundCheck": {
 			"get": {
 				"operationId": "CheckService_RefundCheck",
@@ -2615,6 +2648,14 @@
 						"name": "checkStatus",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "舌面检查 传检查完成来源  1汇医必达  2自研设备",
+						"format": "int32",
+						"in": "query",
+						"name": "checkSource",
+						"required": false,
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -5097,6 +5138,39 @@
 					}
 				},
 				"summary": "根据报告id获取报告pdf string",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/report/summary_list": {
+			"post": {
+				"operationId": "Openapi_GetSuWenAndHisReport",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1GetSuWenAndHisReportRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1GetSuWenAndHisReportResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取素问报告及his报告",
 				"tags": [
 					"Openapi"
 				]
@@ -15647,6 +15721,39 @@
 				"summary": "添加病历数据",
 				"tags": [
 					"MedicalRecordOutpatientService"
+				]
+			}
+		},
+		"/v1/medical/record/inspect/any/check_id": {
+			"put": {
+				"operationId": "MedicalRecordInspectService_UpdateInspectByCheckId",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateInspectByCheckIdRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalUpdateTMedicalRecordInspectResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新检查记录部分属性数据",
+				"tags": [
+					"MedicalRecordInspectService"
 				]
 			}
 		},
@@ -28547,6 +28654,11 @@
 					"title": "检查id",
 					"type": "string"
 				},
+				"checkSource": {
+					"format": "int32",
+					"title": "舌面检查 传检查完成来源  1汇医必达  2自研设备",
+					"type": "integer"
+				},
 				"checkStatus": {
 					"format": "int64",
 					"title": "检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
@@ -28844,6 +28956,10 @@
 				},
 				"medicalDoctorName": {
 					"title": "执行医生",
+					"type": "string"
+				},
+				"money": {
+					"title": "缴费金额",
 					"type": "string"
 				},
 				"objective": {
@@ -29895,6 +30011,60 @@
 					},
 					"title": "数组",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"deviceDtoParamRequest": {
+			"properties": {
+				"checkStatus": {
+					"format": "int64",
+					"title": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+					"type": "string"
+				},
+				"clinicCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"current": {
+					"format": "int32",
+					"title": "当前页  必填",
+					"type": "integer"
+				},
+				"endTime": {
+					"title": "结束时间  2023-09-11 19:33",
+					"type": "string"
+				},
+				"inspectProjectCode": {
+					"title": "检查类型编码  调用机构管理相关配置获取对应编码",
+					"type": "string"
+				},
+				"inspectTypeCodes": {
+					"items": {
+						"type": "string"
+					},
+					"title": "检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】",
+					"type": "array"
+				},
+				"patientIds": {
+					"items": {
+						"type": "string"
+					},
+					"title": "患者id集合",
+					"type": "array"
+				},
+				"size": {
+					"format": "int32",
+					"title": "每页显示条数  必填",
+					"type": "integer"
+				},
+				"startTime": {
+					"title": "开始时间  2023-09-11 15:33",
+					"type": "string"
+				},
+				"visitNo": {
+					"title": "就诊单号",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -37670,6 +37840,11 @@
 					"title": "中医诊断",
 					"type": "string"
 				},
+				"tongueSource": {
+					"format": "int32",
+					"title": "舌面检查来源",
+					"type": "integer"
+				},
 				"wardNumber": {
 					"title": "病房号",
 					"type": "string"
@@ -42364,6 +42539,11 @@
 					"title": "中医诊断",
 					"type": "string"
 				},
+				"tongueSource": {
+					"format": "int32",
+					"title": "舌面检查来源",
+					"type": "integer"
+				},
 				"updateTime": {
 					"title": "更新时间",
 					"type": "string"
@@ -45073,6 +45253,24 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalUpdateInspectByCheckIdRequest": {
+			"properties": {
+				"checkId": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"reportVersion": {
+					"title": "报告版本",
+					"type": "string"
+				},
+				"tongueSource": {
+					"format": "int32",
+					"title": "舌面检查来源  1汇医必达  2自研设备",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -57111,6 +57309,47 @@
 			},
 			"type": "object"
 		},
+		"v1GetSuWenAndHisReportRequest": {
+			"properties": {
+				"page": {
+					"format": "int64",
+					"title": "页码",
+					"type": "string"
+				},
+				"page_size": {
+					"format": "int64",
+					"title": "页大小",
+					"type": "string"
+				},
+				"phone": {
+					"title": "his 患者手机号",
+					"type": "string"
+				},
+				"uuid": {
+					"title": "素问患者id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1GetSuWenAndHisReportResponse": {
+			"properties": {
+				"reports": {
+					"items": {
+						"$ref": "#/definitions/v1ReportInfo",
+						"type": "object"
+					},
+					"title": "报告主体",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"v1GetTAlgoRecordDataResp": {
 			"properties": {
 				"algoData": {
@@ -57167,6 +57406,49 @@
 			"properties": {
 				"report_detail_data": {
 					"title": "报告数据",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1ReportInfo": {
+			"properties": {
+				"check_id": {
+					"title": "检查id（包含his、素问）",
+					"type": "string"
+				},
+				"check_type": {
+					"format": "int64",
+					"title": "检查类型 3:头面 5：全身 10舌面 11脉诊 12经络 13脑卒中 14乳腺",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id（包含his、素问）",
+					"type": "string"
+				},
+				"pdf_url": {
+					"title": "报告url",
+					"type": "string"
+				},
+				"report_id": {
+					"title": "报告id",
+					"type": "string"
+				},
+				"report_name": {
+					"title": "报告名称、his无",
+					"type": "string"
+				},
+				"report_time": {
+					"title": "报告发布时间",
+					"type": "string"
+				},
+				"report_version": {
+					"title": "报告版本",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "发布状态",
 					"type": "string"
 				}
 			},

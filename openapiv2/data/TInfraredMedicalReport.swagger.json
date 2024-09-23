@@ -1754,6 +1754,11 @@
           "type": "integer",
           "format": "int32",
           "title": "默认定位状态 1.使用 2.不使用"
+        },
+        "tongueSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "舌面检查来源"
         }
       }
     },

@@ -62,6 +62,15 @@ service MedicalRecordInspectService {
       body: "*"
     };
   };
+
+  //更新检查记录部分属性数据
+  rpc UpdateInspectByCheckId(UpdateInspectByCheckIdRequest) returns (UpdateTMedicalRecordInspectResponse) {
+    option (google.api.http) = {
+      put: "/v1/medical/record/inspect/any/check_id"
+      body: "*"
+    };
+  };
+
 }
 message BatchUpdateTMedicalRecordInspectByCheckIdRequest {
   //检查id集合
@@ -89,6 +98,16 @@ message BatchUpdateTMedicalRecordInspectByCheckIdResponse {
   //更新结果
   int32 result = 1;
 }
+
+message UpdateInspectByCheckIdRequest{
+  //检查id
+  string checkId = 1;
+  //舌面检查来源  1汇医必达  2自研设备
+  optional int32 tongueSource = 2;
+  //报告版本
+  optional string reportVersion = 3;
+}
+
 
 
 
@@ -300,6 +319,8 @@ message TMedicalRecordInspect {
   int32 inspectSource = 81;
   //默认定位状态 1.使用 2.不使用
   int32 positionStatus = 82;
+  //舌面检查来源
+  int32 tongueSource = 83;
 }
 
 
@@ -482,6 +503,8 @@ message CreateTMedicalRecordInspectRequest {
   int32 inspectSource = 79;
   //默认定位状态 1.使用 2.不使用
   int32 positionStatus = 80;
+  //舌面检查来源
+  int32 tongueSource = 81;
 }
 
 message CreateTMedicalRecordInspectResponse {

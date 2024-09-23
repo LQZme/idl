@@ -432,6 +432,39 @@
         ]
       }
     },
+    "/infrared-check/clinicCheck/queryListByParam": {
+      "post": {
+        "summary": "根据参数查询检查列表",
+        "operationId": "CheckService_QueryListByParam",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckInfoListVoPageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceDtoParamRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
     "/infrared-check/clinicCheck/refundCheck": {
       "get": {
         "summary": "判断检查是否符合退款条件",
@@ -820,6 +853,11 @@
           "type": "string",
           "format": "int64",
           "title": "检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+        },
+        "checkSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "舌面检查 传检查完成来源  1汇医必达  2自研设备"
         }
       }
     },
@@ -1163,6 +1201,10 @@
         "score": {
           "type": "string",
           "title": "检查得分"
+        },
+        "money": {
+          "type": "string",
+          "title": "缴费金额"
         }
       },
       "title": "检查记录信息"
@@ -1496,6 +1538,60 @@
         }
       },
       "title": "设备端红外舌面检查请求参数"
+    },
+    "deviceDtoParamRequest": {
+      "type": "object",
+      "properties": {
+        "patientIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "患者id集合"
+        },
+        "inspectTypeCodes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "检查类型编码集合  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
+        },
+        "inspectProjectCode": {
+          "type": "string",
+          "title": "检查类型编码  调用机构管理相关配置获取对应编码"
+        },
+        "clinicCode": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "startTime": {
+          "type": "string",
+          "title": "开始时间  2023-09-11 15:33"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "结束时间  2023-09-11 19:33"
+        },
+        "current": {
+          "type": "integer",
+          "format": "int32",
+          "title": "当前页  必填"
+        },
+        "size": {
+          "type": "integer",
+          "format": "int32",
+          "title": "每页显示条数  必填"
+        },
+        "checkStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+        },
+        "visitNo": {
+          "type": "string",
+          "title": "就诊单号"
+        }
+      }
     },
     "deviceEnvironParamRequest": {
       "type": "object",
