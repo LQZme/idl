@@ -20801,6 +20801,130 @@
 				]
 			}
 		},
+		"/v1/questionnaire/detail": {
+			"get": {
+				"operationId": "QuestionnaireService_GetQuestionnaireDetail",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "query",
+						"name": "check_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusGetQuestionnaireDetailResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取检查下问卷填写详情",
+				"tags": [
+					"QuestionnaireService"
+				]
+			}
+		},
+		"/v1/questionnaire/list": {
+			"get": {
+				"operationId": "QuestionnaireService_QuestionnaireList",
+				"parameters": [
+					{
+						"description": "问卷编码",
+						"in": "query",
+						"name": "question_type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查id",
+						"in": "query",
+						"name": "check_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQuestionnaireListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取问题模板",
+				"tags": [
+					"QuestionnaireService"
+				]
+			}
+		},
+		"/v1/questionnaire/submit": {
+			"post": {
+				"operationId": "QuestionnaireService_SubmitQuestionnaire",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "query",
+						"name": "check_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "问卷类型",
+						"in": "query",
+						"name": "question_type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "子项分组",
+						"in": "query",
+						"name": "sub_group",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusSubmitQuestionnaireResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "提交问题",
+				"tags": [
+					"QuestionnaireService"
+				]
+			}
+		},
 		"/v1/range/ticket": {
 			"get": {
 				"operationId": "MiniProgramService_GetDateRangeTicket",
@@ -24444,6 +24568,37 @@
 			},
 			"type": "object"
 		},
+		"GetQuestionnaireResultListResponsequestionnaireResultList": {
+			"properties": {
+				"description": {
+					"title": "描述",
+					"type": "string"
+				},
+				"level": {
+					"title": "风险级别",
+					"type": "string"
+				},
+				"levelCode": {
+					"title": "风险编码",
+					"type": "string"
+				},
+				"moduleCode": {
+					"title": "模块编码",
+					"type": "string"
+				},
+				"score": {
+					"format": "int32",
+					"title": "分值",
+					"type": "integer"
+				},
+				"stageNumber": {
+					"format": "int32",
+					"title": "阶段",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"ListExecRecordResponseExternalTreatmentOrderExecRecord": {
 			"properties": {
 				"appointment_status": {
@@ -24899,6 +25054,57 @@
 				},
 				"total_price": {
 					"title": "药品价格",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"SubmitQuestionnaireResponseinfoList": {
+			"properties": {
+				"description": {
+					"title": "描述",
+					"type": "string"
+				},
+				"level": {
+					"title": "风险级别",
+					"type": "string"
+				},
+				"levelCode": {
+					"title": "风险编码",
+					"type": "string"
+				},
+				"score": {
+					"format": "int32",
+					"title": "分值",
+					"type": "integer"
+				},
+				"stage_number": {
+					"title": "阶段序号",
+					"type": "string"
+				},
+				"sub_group": {
+					"title": "子项分组",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"SubmitQuestionnaireResponseremainCheckList": {
+			"properties": {
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"questionnaire_code": {
+					"title": "问卷类型编码",
+					"type": "string"
+				},
+				"questionnaire_name": {
+					"title": "问卷类型名称",
 					"type": "string"
 				}
 			},
@@ -36232,6 +36438,10 @@
 				},
 				"id": {
 					"format": "int64",
+					"type": "string"
+				},
+				"rads_level": {
+					"title": "映象等级",
 					"type": "string"
 				},
 				"risk_level": {
@@ -52592,6 +52802,33 @@
 			},
 			"type": "object"
 		},
+		"perseusGetQuestionnaireDetailResponse": {
+			"properties": {
+				"detail_list": {
+					"items": {
+						"$ref": "#/definitions/perseusQuestionnaireListResponse",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusGetQuestionnaireResultListResponse": {
+			"properties": {
+				"psychology_report_list": {
+					"items": {
+						"$ref": "#/definitions/GetQuestionnaireResultListResponsequestionnaireResultList",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"psychology_type_code": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"perseusGranularPrescriptionInfo": {
 			"properties": {
 				"data": {
@@ -53018,6 +53255,23 @@
 			},
 			"type": "object"
 		},
+		"perseusQuestionnaireListResponse": {
+			"properties": {
+				"question_list": {
+					"items": {
+						"$ref": "#/definitions/perseusquestionList",
+						"type": "object"
+					},
+					"title": "问题列表",
+					"type": "array"
+				},
+				"sub_group": {
+					"title": "子项分组",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"perseusSaveInquiryAnswerRequest": {
 			"properties": {
 				"limited": {
@@ -53323,6 +53577,52 @@
 			},
 			"type": "object"
 		},
+		"perseusSubmitQuestionnaireResponse": {
+			"properties": {
+				"continueFlag": {
+					"title": "是否继续",
+					"type": "boolean"
+				},
+				"err_msg": {
+					"title": "错误提示",
+					"type": "string"
+				},
+				"first_description": {
+					"title": "一阶段描述",
+					"type": "string"
+				},
+				"info_list": {
+					"items": {
+						"$ref": "#/definitions/SubmitQuestionnaireResponseinfoList",
+						"type": "object"
+					},
+					"title": "结论",
+					"type": "array"
+				},
+				"nextStageNumber": {
+					"format": "int32",
+					"title": "下一阶段序号",
+					"type": "integer"
+				},
+				"next_questionList": {
+					"items": {
+						"$ref": "#/definitions/perseusquestionList",
+						"type": "object"
+					},
+					"title": "下一阶段问题列表",
+					"type": "array"
+				},
+				"remain_check_list": {
+					"items": {
+						"$ref": "#/definitions/SubmitQuestionnaireResponseremainCheckList",
+						"type": "object"
+					},
+					"title": "剩余待填写的问卷",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"perseusTreatmentPlan": {
 			"properties": {
 				"granular_prescription_info": {
@@ -53353,6 +53653,29 @@
 				},
 				"name": {
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusanswerList": {
+			"properties": {
+				"option_code": {
+					"title": "选项编码",
+					"type": "string"
+				},
+				"question_code": {
+					"title": "问题编码",
+					"type": "string"
+				},
+				"question_order": {
+					"format": "int32",
+					"title": "问题序号",
+					"type": "integer"
+				},
+				"stage_number": {
+					"format": "int32",
+					"title": "问题阶段",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -53454,6 +53777,23 @@
 			},
 			"type": "object"
 		},
+		"perseusoptionList": {
+			"properties": {
+				"checked": {
+					"title": "是否选中",
+					"type": "boolean"
+				},
+				"option_code": {
+					"title": "选项编码",
+					"type": "string"
+				},
+				"option_name": {
+					"title": "选项名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"perseuspainLabelListQueryResponse": {
 			"properties": {
 				"ask": {
@@ -53471,6 +53811,37 @@
 				},
 				"touch": {
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseusquestionList": {
+			"properties": {
+				"option_list": {
+					"items": {
+						"$ref": "#/definitions/perseusoptionList",
+						"type": "object"
+					},
+					"title": "可选项",
+					"type": "array"
+				},
+				"question": {
+					"title": "问题名称",
+					"type": "string"
+				},
+				"question_code": {
+					"title": "问题编码",
+					"type": "string"
+				},
+				"question_order": {
+					"format": "int32",
+					"title": "问题序号",
+					"type": "integer"
+				},
+				"stage_number": {
+					"format": "int32",
+					"title": "问题阶段",
+					"type": "integer"
 				}
 			},
 			"type": "object"

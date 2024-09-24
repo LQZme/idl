@@ -76,6 +76,7 @@ message ArterySource {
   int64   id = 1;
   string  risk_level = 2;       //分险等级
   string  artery_description = 3;       //血管描述
+  string  rads_level = 4;       //映象等级
 
 }
 
