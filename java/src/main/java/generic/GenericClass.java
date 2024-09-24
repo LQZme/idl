@@ -1243,6 +1243,26 @@ public final class GenericClass {
      */
     com.google.protobuf.ByteString
         getTemplateParamBytes();
+
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 6;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 6;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
   }
   /**
    * <pre>
@@ -1265,6 +1285,7 @@ public final class GenericClass {
       origin_ = "";
       templateCode_ = "";
       templateParam_ = "";
+      createTime_ = "";
     }
 
     @java.lang.Override
@@ -1486,6 +1507,53 @@ public final class GenericClass {
       }
     }
 
+    public static final int CREATE_TIME_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 6;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 6;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1515,6 +1583,9 @@ public final class GenericClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(templateParam_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, templateParam_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, createTime_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1539,6 +1610,9 @@ public final class GenericClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(templateParam_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, templateParam_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, createTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1565,6 +1639,8 @@ public final class GenericClass {
           .equals(other.getTemplateCode())) return false;
       if (!getTemplateParam()
           .equals(other.getTemplateParam())) return false;
+      if (!getCreateTime()
+          .equals(other.getCreateTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1587,6 +1663,8 @@ public final class GenericClass {
       hash = (53 * hash) + getTemplateCode().hashCode();
       hash = (37 * hash) + TEMPLATE_PARAM_FIELD_NUMBER;
       hash = (53 * hash) + getTemplateParam().hashCode();
+      hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1727,6 +1805,7 @@ public final class GenericClass {
         origin_ = "";
         templateCode_ = "";
         templateParam_ = "";
+        createTime_ = "";
         return this;
       }
 
@@ -1774,6 +1853,9 @@ public final class GenericClass {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.templateParam_ = templateParam_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.createTime_ = createTime_;
         }
       }
 
@@ -1844,6 +1926,11 @@ public final class GenericClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (!other.getCreateTime().isEmpty()) {
+          createTime_ = other.createTime_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1895,6 +1982,11 @@ public final class GenericClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
+              case 50: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2311,6 +2403,98 @@ public final class GenericClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 6;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 6;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 6;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 6;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -2397,14 +2581,15 @@ public final class GenericClass {
       "\n\021generic/sms.proto\022\013generic.sms\032\033google" +
       "/protobuf/empty.proto\"^\n\016SendSmsRequest\022" +
       "\r\n\005phone\030\001 \001(\t\022\016\n\006origin\030\002 \001(\t\022\025\n\rtempla" +
-      "te_code\030\003 \001(\t\022\026\n\016template_param\030\004 \001(\t\"j\n" +
+      "te_code\030\003 \001(\t\022\026\n\016template_param\030\004 \001(\t\"\177\n" +
       "\016MessageSmsInfo\022\n\n\002id\030\001 \001(\003\022\r\n\005phone\030\002 \001" +
       "(\t\022\016\n\006origin\030\003 \001(\t\022\025\n\rtemplate_code\030\004 \001(" +
-      "\t\022\026\n\016template_param\030\005 \001(\t2P\n\016GenericServ" +
-      "ice\022>\n\007SendSms\022\033.generic.sms.SendSmsRequ" +
-      "est\032\026.google.protobuf.EmptyBB\n\007genericB\014" +
-      "GenericClassZ)gitlab.yzygs.com/physician" +
-      "/idl/go/genericb\006proto3"
+      "\t\022\026\n\016template_param\030\005 \001(\t\022\023\n\013create_time" +
+      "\030\006 \001(\t2P\n\016GenericService\022>\n\007SendSms\022\033.ge" +
+      "neric.sms.SendSmsRequest\032\026.google.protob" +
+      "uf.EmptyBB\n\007genericB\014GenericClassZ)gitla" +
+      "b.yzygs.com/physician/idl/go/genericb\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2422,7 +2607,7 @@ public final class GenericClass {
     internal_static_generic_sms_MessageSmsInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generic_sms_MessageSmsInfo_descriptor,
-        new java.lang.String[] { "Id", "Phone", "Origin", "TemplateCode", "TemplateParam", });
+        new java.lang.String[] { "Id", "Phone", "Origin", "TemplateCode", "TemplateParam", "CreateTime", });
     com.google.protobuf.EmptyProto.getDescriptor();
   }
 

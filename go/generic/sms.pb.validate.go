@@ -175,6 +175,8 @@ func (m *MessageSmsInfo) validate(all bool) error {
 
 	// no validation rules for TemplateParam
 
+	// no validation rules for CreateTime
+
 	if len(errors) > 0 {
 		return MessageSmsInfoMultiError(errors)
 	}
