@@ -19,3 +19,12 @@ message SendSmsRequest {
   string template_code = 3; // 短信模板编码
   string template_param = 4; // 短信模板变量：内容为map[string]interface{}类型的json字符串
 }
+
+// 消息记录表
+message MessageSmsInfo {
+  int64 id = 1;
+  string phone = 2; // 手机号
+  string origin = 3; // 来源
+  string template_code = 4; // 短信模板编码
+  string template_param = 5; // 短信模板变量：内容为map[string]interface{}类型的json字符串
+}
