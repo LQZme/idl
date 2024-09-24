@@ -142,3 +142,113 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = SendSmsRequestValidationError{}
+
+// Validate checks the field values on MessageSmsInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MessageSmsInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MessageSmsInfo with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MessageSmsInfoMultiError,
+// or nil if none found.
+func (m *MessageSmsInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MessageSmsInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Phone
+
+	// no validation rules for Origin
+
+	// no validation rules for TemplateCode
+
+	// no validation rules for TemplateParam
+
+	if len(errors) > 0 {
+		return MessageSmsInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// MessageSmsInfoMultiError is an error wrapping multiple validation errors
+// returned by MessageSmsInfo.ValidateAll() if the designated constraints
+// aren't met.
+type MessageSmsInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MessageSmsInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MessageSmsInfoMultiError) AllErrors() []error { return m }
+
+// MessageSmsInfoValidationError is the validation error returned by
+// MessageSmsInfo.Validate if the designated constraints aren't met.
+type MessageSmsInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MessageSmsInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MessageSmsInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MessageSmsInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MessageSmsInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MessageSmsInfoValidationError) ErrorName() string { return "MessageSmsInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MessageSmsInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMessageSmsInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MessageSmsInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MessageSmsInfoValidationError{}

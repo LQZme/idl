@@ -31,10 +31,10 @@ type Conversation struct {
 	Action             string            `protobuf:"bytes,1,opt,name=action,proto3" json:"action,omitempty"`                                                   // 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）、end（结束问诊）
 	Messages           []*Message        `protobuf:"bytes,2,rep,name=messages,proto3" json:"messages,omitempty"`                                               // 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
 	Model              string            `protobuf:"bytes,3,opt,name=model,proto3" json:"model,omitempty"`                                                     // 使用的模型名称或标识 默认 auto（暂时未用到）
-	Context            *Context          `protobuf:"bytes,4,opt,name=context,proto3" json:"context,omitempty"`                                                 // 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+	Context            *Context          `protobuf:"bytes,4,opt,name=context,proto3" json:"context,omitempty"`                                                 // 上下文
 	Suggestions        []string          `protobuf:"bytes,5,rep,name=suggestions,proto3" json:"suggestions,omitempty"`                                         // 系统提供的建议 默认空（暂时未用到）
 	ConversationMode   *ConversationMode `protobuf:"bytes,6,opt,name=conversation_mode,json=conversationMode,proto3" json:"conversation_mode,omitempty"`       // 对话模式信息（暂时未用到）
-	ConversationOrigin string            `protobuf:"bytes,7,opt,name=conversation_origin,json=conversationOrigin,proto3" json:"conversation_origin,omitempty"` // 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
+	ConversationOrigin string            `protobuf:"bytes,7,opt,name=conversation_origin,json=conversationOrigin,proto3" json:"conversation_origin,omitempty"` // 对话的起源或来源 web、mobile、api或者空
 	Error              string            `protobuf:"bytes,8,opt,name=error,proto3" json:"error,omitempty"`                                                     // 错误信息，如果有的话（后端自己赋值）
 	MechanismCode      string            `protobuf:"bytes,9,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"`                // 机构code
 	MechanismName      string            `protobuf:"bytes,10,opt,name=mechanism_name,json=mechanismName,proto3" json:"mechanism_name,omitempty"`               // 机构名称
@@ -268,15 +268,15 @@ type Content struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	ContentType     string           `protobuf:"bytes,1,opt,name=content_type,json=contentType,proto3" json:"content_type,omitempty"`               // 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
-	MessageId       string           `protobuf:"bytes,2,opt,name=message_id,json=messageId,proto3" json:"message_id,omitempty"`                     // 消息的唯一标识符（后端自己赋值）
+	ContentType     string           `protobuf:"bytes,1,opt,name=content_type,json=contentType,proto3" json:"content_type,omitempty"`               // 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断
+	MessageId       string           `protobuf:"bytes,2,opt,name=message_id,json=messageId,proto3" json:"message_id,omitempty"`                     // 消息的唯一标识符
 	ParentMessageId string           `protobuf:"bytes,3,opt,name=parent_message_id,json=parentMessageId,proto3" json:"parent_message_id,omitempty"` // 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
 	Question        string           `protobuf:"bytes,4,opt,name=question,proto3" json:"question,omitempty"`                                        // 用户输入（只传最新的输入）
-	Flag            string           `protobuf:"bytes,5,opt,name=flag,proto3" json:"flag,omitempty"`                                                // 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
-	Role            string           `protobuf:"bytes,6,opt,name=role,proto3" json:"role,omitempty"`                                                // 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+	Flag            string           `protobuf:"bytes,5,opt,name=flag,proto3" json:"flag,omitempty"`                                                // 标记用户的输入是否是有效信息，默认传入空字符串
+	Role            string           `protobuf:"bytes,6,opt,name=role,proto3" json:"role,omitempty"`                                                // 作者的角色（如 "user" 或 "ai"）
 	AiMedicalRecord *AiMedicalRecord `protobuf:"bytes,7,opt,name=ai_medical_record,json=aiMedicalRecord,proto3" json:"ai_medical_record,omitempty"` // 电子病历信息（主动诊断时前端须传入数据）
 	DiagnosisResult *DiagnosisResult `protobuf:"bytes,8,opt,name=diagnosis_result,json=diagnosisResult,proto3" json:"diagnosis_result,omitempty"`   // 诊断结果（只有诊断时会给前端返回，前端无须赋值）
-	UpdateTime      int64            `protobuf:"varint,9,opt,name=update_time,json=updateTime,proto3" json:"update_time,omitempty"`                 // 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
+	UpdateTime      int64            `protobuf:"varint,9,opt,name=update_time,json=updateTime,proto3" json:"update_time,omitempty"`                 // 消息的更新时间，通常为 null（时间戳）
 }
 
 func (x *Content) Reset() {

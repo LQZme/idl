@@ -1154,11 +1154,1237 @@ public final class GenericClass {
 
   }
 
+  public interface MessageSmsInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:generic.sms.MessageSmsInfo)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 2;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 2;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+
+    /**
+     * <pre>
+     * 来源
+     * </pre>
+     *
+     * <code>string origin = 3;</code>
+     * @return The origin.
+     */
+    java.lang.String getOrigin();
+    /**
+     * <pre>
+     * 来源
+     * </pre>
+     *
+     * <code>string origin = 3;</code>
+     * @return The bytes for origin.
+     */
+    com.google.protobuf.ByteString
+        getOriginBytes();
+
+    /**
+     * <pre>
+     * 短信模板编码
+     * </pre>
+     *
+     * <code>string template_code = 4;</code>
+     * @return The templateCode.
+     */
+    java.lang.String getTemplateCode();
+    /**
+     * <pre>
+     * 短信模板编码
+     * </pre>
+     *
+     * <code>string template_code = 4;</code>
+     * @return The bytes for templateCode.
+     */
+    com.google.protobuf.ByteString
+        getTemplateCodeBytes();
+
+    /**
+     * <pre>
+     * 短信模板变量：内容为map[string]interface{}类型的json字符串
+     * </pre>
+     *
+     * <code>string template_param = 5;</code>
+     * @return The templateParam.
+     */
+    java.lang.String getTemplateParam();
+    /**
+     * <pre>
+     * 短信模板变量：内容为map[string]interface{}类型的json字符串
+     * </pre>
+     *
+     * <code>string template_param = 5;</code>
+     * @return The bytes for templateParam.
+     */
+    com.google.protobuf.ByteString
+        getTemplateParamBytes();
+  }
+  /**
+   * <pre>
+   * 消息记录表
+   * </pre>
+   *
+   * Protobuf type {@code generic.sms.MessageSmsInfo}
+   */
+  public static final class MessageSmsInfo extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:generic.sms.MessageSmsInfo)
+      MessageSmsInfoOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use MessageSmsInfo.newBuilder() to construct.
+    private MessageSmsInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private MessageSmsInfo() {
+      phone_ = "";
+      origin_ = "";
+      templateCode_ = "";
+      templateParam_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new MessageSmsInfo();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return generic.GenericClass.internal_static_generic_sms_MessageSmsInfo_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return generic.GenericClass.internal_static_generic_sms_MessageSmsInfo_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              generic.GenericClass.MessageSmsInfo.class, generic.GenericClass.MessageSmsInfo.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 2;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 2;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ORIGIN_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object origin_ = "";
+    /**
+     * <pre>
+     * 来源
+     * </pre>
+     *
+     * <code>string origin = 3;</code>
+     * @return The origin.
+     */
+    @java.lang.Override
+    public java.lang.String getOrigin() {
+      java.lang.Object ref = origin_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        origin_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 来源
+     * </pre>
+     *
+     * <code>string origin = 3;</code>
+     * @return The bytes for origin.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOriginBytes() {
+      java.lang.Object ref = origin_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        origin_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TEMPLATE_CODE_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object templateCode_ = "";
+    /**
+     * <pre>
+     * 短信模板编码
+     * </pre>
+     *
+     * <code>string template_code = 4;</code>
+     * @return The templateCode.
+     */
+    @java.lang.Override
+    public java.lang.String getTemplateCode() {
+      java.lang.Object ref = templateCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        templateCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 短信模板编码
+     * </pre>
+     *
+     * <code>string template_code = 4;</code>
+     * @return The bytes for templateCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTemplateCodeBytes() {
+      java.lang.Object ref = templateCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        templateCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TEMPLATE_PARAM_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object templateParam_ = "";
+    /**
+     * <pre>
+     * 短信模板变量：内容为map[string]interface{}类型的json字符串
+     * </pre>
+     *
+     * <code>string template_param = 5;</code>
+     * @return The templateParam.
+     */
+    @java.lang.Override
+    public java.lang.String getTemplateParam() {
+      java.lang.Object ref = templateParam_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        templateParam_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 短信模板变量：内容为map[string]interface{}类型的json字符串
+     * </pre>
+     *
+     * <code>string template_param = 5;</code>
+     * @return The bytes for templateParam.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTemplateParamBytes() {
+      java.lang.Object ref = templateParam_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        templateParam_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(origin_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, origin_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(templateCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, templateCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(templateParam_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, templateParam_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(origin_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, origin_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(templateCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, templateCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(templateParam_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, templateParam_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof generic.GenericClass.MessageSmsInfo)) {
+        return super.equals(obj);
+      }
+      generic.GenericClass.MessageSmsInfo other = (generic.GenericClass.MessageSmsInfo) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (!getOrigin()
+          .equals(other.getOrigin())) return false;
+      if (!getTemplateCode()
+          .equals(other.getTemplateCode())) return false;
+      if (!getTemplateParam()
+          .equals(other.getTemplateParam())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + ORIGIN_FIELD_NUMBER;
+      hash = (53 * hash) + getOrigin().hashCode();
+      hash = (37 * hash) + TEMPLATE_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getTemplateCode().hashCode();
+      hash = (37 * hash) + TEMPLATE_PARAM_FIELD_NUMBER;
+      hash = (53 * hash) + getTemplateParam().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static generic.GenericClass.MessageSmsInfo parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static generic.GenericClass.MessageSmsInfo parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static generic.GenericClass.MessageSmsInfo parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static generic.GenericClass.MessageSmsInfo parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static generic.GenericClass.MessageSmsInfo parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static generic.GenericClass.MessageSmsInfo parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static generic.GenericClass.MessageSmsInfo parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static generic.GenericClass.MessageSmsInfo parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static generic.GenericClass.MessageSmsInfo parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static generic.GenericClass.MessageSmsInfo parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static generic.GenericClass.MessageSmsInfo parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static generic.GenericClass.MessageSmsInfo parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(generic.GenericClass.MessageSmsInfo prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 消息记录表
+     * </pre>
+     *
+     * Protobuf type {@code generic.sms.MessageSmsInfo}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:generic.sms.MessageSmsInfo)
+        generic.GenericClass.MessageSmsInfoOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return generic.GenericClass.internal_static_generic_sms_MessageSmsInfo_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return generic.GenericClass.internal_static_generic_sms_MessageSmsInfo_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                generic.GenericClass.MessageSmsInfo.class, generic.GenericClass.MessageSmsInfo.Builder.class);
+      }
+
+      // Construct using generic.GenericClass.MessageSmsInfo.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        phone_ = "";
+        origin_ = "";
+        templateCode_ = "";
+        templateParam_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return generic.GenericClass.internal_static_generic_sms_MessageSmsInfo_descriptor;
+      }
+
+      @java.lang.Override
+      public generic.GenericClass.MessageSmsInfo getDefaultInstanceForType() {
+        return generic.GenericClass.MessageSmsInfo.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public generic.GenericClass.MessageSmsInfo build() {
+        generic.GenericClass.MessageSmsInfo result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public generic.GenericClass.MessageSmsInfo buildPartial() {
+        generic.GenericClass.MessageSmsInfo result = new generic.GenericClass.MessageSmsInfo(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(generic.GenericClass.MessageSmsInfo result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.origin_ = origin_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.templateCode_ = templateCode_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.templateParam_ = templateParam_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof generic.GenericClass.MessageSmsInfo) {
+          return mergeFrom((generic.GenericClass.MessageSmsInfo)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(generic.GenericClass.MessageSmsInfo other) {
+        if (other == generic.GenericClass.MessageSmsInfo.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getOrigin().isEmpty()) {
+          origin_ = other.origin_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getTemplateCode().isEmpty()) {
+          templateCode_ = other.templateCode_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getTemplateParam().isEmpty()) {
+          templateParam_ = other.templateParam_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                origin_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                templateCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                templateParam_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object origin_ = "";
+      /**
+       * <pre>
+       * 来源
+       * </pre>
+       *
+       * <code>string origin = 3;</code>
+       * @return The origin.
+       */
+      public java.lang.String getOrigin() {
+        java.lang.Object ref = origin_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          origin_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 来源
+       * </pre>
+       *
+       * <code>string origin = 3;</code>
+       * @return The bytes for origin.
+       */
+      public com.google.protobuf.ByteString
+          getOriginBytes() {
+        java.lang.Object ref = origin_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          origin_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 来源
+       * </pre>
+       *
+       * <code>string origin = 3;</code>
+       * @param value The origin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOrigin(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        origin_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 来源
+       * </pre>
+       *
+       * <code>string origin = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOrigin() {
+        origin_ = getDefaultInstance().getOrigin();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 来源
+       * </pre>
+       *
+       * <code>string origin = 3;</code>
+       * @param value The bytes for origin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOriginBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        origin_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object templateCode_ = "";
+      /**
+       * <pre>
+       * 短信模板编码
+       * </pre>
+       *
+       * <code>string template_code = 4;</code>
+       * @return The templateCode.
+       */
+      public java.lang.String getTemplateCode() {
+        java.lang.Object ref = templateCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          templateCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 短信模板编码
+       * </pre>
+       *
+       * <code>string template_code = 4;</code>
+       * @return The bytes for templateCode.
+       */
+      public com.google.protobuf.ByteString
+          getTemplateCodeBytes() {
+        java.lang.Object ref = templateCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          templateCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 短信模板编码
+       * </pre>
+       *
+       * <code>string template_code = 4;</code>
+       * @param value The templateCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTemplateCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        templateCode_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 短信模板编码
+       * </pre>
+       *
+       * <code>string template_code = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTemplateCode() {
+        templateCode_ = getDefaultInstance().getTemplateCode();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 短信模板编码
+       * </pre>
+       *
+       * <code>string template_code = 4;</code>
+       * @param value The bytes for templateCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTemplateCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        templateCode_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object templateParam_ = "";
+      /**
+       * <pre>
+       * 短信模板变量：内容为map[string]interface{}类型的json字符串
+       * </pre>
+       *
+       * <code>string template_param = 5;</code>
+       * @return The templateParam.
+       */
+      public java.lang.String getTemplateParam() {
+        java.lang.Object ref = templateParam_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          templateParam_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 短信模板变量：内容为map[string]interface{}类型的json字符串
+       * </pre>
+       *
+       * <code>string template_param = 5;</code>
+       * @return The bytes for templateParam.
+       */
+      public com.google.protobuf.ByteString
+          getTemplateParamBytes() {
+        java.lang.Object ref = templateParam_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          templateParam_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 短信模板变量：内容为map[string]interface{}类型的json字符串
+       * </pre>
+       *
+       * <code>string template_param = 5;</code>
+       * @param value The templateParam to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTemplateParam(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        templateParam_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 短信模板变量：内容为map[string]interface{}类型的json字符串
+       * </pre>
+       *
+       * <code>string template_param = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTemplateParam() {
+        templateParam_ = getDefaultInstance().getTemplateParam();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 短信模板变量：内容为map[string]interface{}类型的json字符串
+       * </pre>
+       *
+       * <code>string template_param = 5;</code>
+       * @param value The bytes for templateParam to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTemplateParamBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        templateParam_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:generic.sms.MessageSmsInfo)
+    }
+
+    // @@protoc_insertion_point(class_scope:generic.sms.MessageSmsInfo)
+    private static final generic.GenericClass.MessageSmsInfo DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new generic.GenericClass.MessageSmsInfo();
+    }
+
+    public static generic.GenericClass.MessageSmsInfo getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<MessageSmsInfo>
+        PARSER = new com.google.protobuf.AbstractParser<MessageSmsInfo>() {
+      @java.lang.Override
+      public MessageSmsInfo parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<MessageSmsInfo> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MessageSmsInfo> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public generic.GenericClass.MessageSmsInfo getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_generic_sms_SendSmsRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_generic_sms_SendSmsRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_generic_sms_MessageSmsInfo_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_generic_sms_MessageSmsInfo_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -1171,11 +2397,14 @@ public final class GenericClass {
       "\n\021generic/sms.proto\022\013generic.sms\032\033google" +
       "/protobuf/empty.proto\"^\n\016SendSmsRequest\022" +
       "\r\n\005phone\030\001 \001(\t\022\016\n\006origin\030\002 \001(\t\022\025\n\rtempla" +
-      "te_code\030\003 \001(\t\022\026\n\016template_param\030\004 \001(\t2P\n" +
-      "\016GenericService\022>\n\007SendSms\022\033.generic.sms" +
-      ".SendSmsRequest\032\026.google.protobuf.EmptyB" +
-      "B\n\007genericB\014GenericClassZ)gitlab.yzygs.c" +
-      "om/physician/idl/go/genericb\006proto3"
+      "te_code\030\003 \001(\t\022\026\n\016template_param\030\004 \001(\t\"j\n" +
+      "\016MessageSmsInfo\022\n\n\002id\030\001 \001(\003\022\r\n\005phone\030\002 \001" +
+      "(\t\022\016\n\006origin\030\003 \001(\t\022\025\n\rtemplate_code\030\004 \001(" +
+      "\t\022\026\n\016template_param\030\005 \001(\t2P\n\016GenericServ" +
+      "ice\022>\n\007SendSms\022\033.generic.sms.SendSmsRequ" +
+      "est\032\026.google.protobuf.EmptyBB\n\007genericB\014" +
+      "GenericClassZ)gitlab.yzygs.com/physician" +
+      "/idl/go/genericb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1188,6 +2417,12 @@ public final class GenericClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generic_sms_SendSmsRequest_descriptor,
         new java.lang.String[] { "Phone", "Origin", "TemplateCode", "TemplateParam", });
+    internal_static_generic_sms_MessageSmsInfo_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_generic_sms_MessageSmsInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_generic_sms_MessageSmsInfo_descriptor,
+        new java.lang.String[] { "Id", "Phone", "Origin", "TemplateCode", "TemplateParam", });
     com.google.protobuf.EmptyProto.getDescriptor();
   }
 

@@ -50411,7 +50411,7 @@
 					"title": "电子病历信息（主动诊断时前端须传入数据）"
 				},
 				"content_type": {
-					"title": "内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）",
+					"title": "内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断",
 					"type": "string"
 				},
 				"diagnosis_result": {
@@ -50419,11 +50419,11 @@
 					"title": "诊断结果（只有诊断时会给前端返回，前端无须赋值）"
 				},
 				"flag": {
-					"title": "标记用户的输入是否是有效信息，默认传入空字符串（无需传入）",
+					"title": "标记用户的输入是否是有效信息，默认传入空字符串",
 					"type": "string"
 				},
 				"message_id": {
-					"title": "消息的唯一标识符（后端自己赋值）",
+					"title": "消息的唯一标识符",
 					"type": "string"
 				},
 				"parent_message_id": {
@@ -50435,12 +50435,12 @@
 					"type": "string"
 				},
 				"role": {
-					"title": "作者的角色（如 \"user\" 或 \"ai\"）（后端自己赋值）",
+					"title": "作者的角色（如 \"user\" 或 \"ai\"）",
 					"type": "string"
 				},
 				"update_time": {
 					"format": "int64",
-					"title": "消息的更新时间，通常为 null（时间戳）（后端自己赋值）",
+					"title": "消息的更新时间，通常为 null（时间戳）",
 					"type": "string"
 				}
 			},
@@ -50489,14 +50489,14 @@
 				},
 				"context": {
 					"$ref": "#/definitions/open_consultationContext",
-					"title": "上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）"
+					"title": "上下文"
 				},
 				"conversation_mode": {
 					"$ref": "#/definitions/open_consultationConversationMode",
 					"title": "对话模式信息（暂时未用到）"
 				},
 				"conversation_origin": {
-					"title": "对话的起源或来源 web、mobile、api或者空（后端自己赋值）",
+					"title": "对话的起源或来源 web、mobile、api或者空",
 					"type": "string"
 				},
 				"dept_id": {

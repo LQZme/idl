@@ -104,7 +104,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+     * 上下文
      * </pre>
      *
      * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -113,7 +113,7 @@ public final class OpenConsultationOuterClass {
     boolean hasContext();
     /**
      * <pre>
-     * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+     * 上下文
      * </pre>
      *
      * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -122,7 +122,7 @@ public final class OpenConsultationOuterClass {
     apollo.open_consultation.OpenConsultationOuterClass.Context getContext();
     /**
      * <pre>
-     * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+     * 上下文
      * </pre>
      *
      * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -199,7 +199,7 @@ public final class OpenConsultationOuterClass {
 
     /**
      * <pre>
-     * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
+     * 对话的起源或来源 web、mobile、api或者空
      * </pre>
      *
      * <code>string conversation_origin = 7;</code>
@@ -208,7 +208,7 @@ public final class OpenConsultationOuterClass {
     java.lang.String getConversationOrigin();
     /**
      * <pre>
-     * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
+     * 对话的起源或来源 web、mobile、api或者空
      * </pre>
      *
      * <code>string conversation_origin = 7;</code>
@@ -547,7 +547,7 @@ public final class OpenConsultationOuterClass {
     private apollo.open_consultation.OpenConsultationOuterClass.Context context_;
     /**
      * <pre>
-     * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+     * 上下文
      * </pre>
      *
      * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -559,7 +559,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+     * 上下文
      * </pre>
      *
      * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -571,7 +571,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+     * 上下文
      * </pre>
      *
      * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -677,7 +677,7 @@ public final class OpenConsultationOuterClass {
     private volatile java.lang.Object conversationOrigin_ = "";
     /**
      * <pre>
-     * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
+     * 对话的起源或来源 web、mobile、api或者空
      * </pre>
      *
      * <code>string conversation_origin = 7;</code>
@@ -698,7 +698,7 @@ public final class OpenConsultationOuterClass {
     }
     /**
      * <pre>
-     * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
+     * 对话的起源或来源 web、mobile、api或者空
      * </pre>
      *
      * <code>string conversation_origin = 7;</code>
@@ -2207,7 +2207,7 @@ public final class OpenConsultationOuterClass {
           apollo.open_consultation.OpenConsultationOuterClass.Context, apollo.open_consultation.OpenConsultationOuterClass.Context.Builder, apollo.open_consultation.OpenConsultationOuterClass.ContextOrBuilder> contextBuilder_;
       /**
        * <pre>
-       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+       * 上下文
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -2218,7 +2218,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+       * 上下文
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -2233,7 +2233,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+       * 上下文
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -2253,7 +2253,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+       * 上下文
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -2271,7 +2271,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+       * 上下文
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -2294,7 +2294,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+       * 上下文
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -2311,7 +2311,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+       * 上下文
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -2323,7 +2323,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+       * 上下文
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -2338,7 +2338,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 上下文（前端传，只传最新的，病历传当前的病历信息，检查后端自己获取）
+       * 上下文
        * </pre>
        *
        * <code>.apollo.open_consultation.Context context = 4;</code>
@@ -2662,7 +2662,7 @@ public final class OpenConsultationOuterClass {
       private java.lang.Object conversationOrigin_ = "";
       /**
        * <pre>
-       * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
+       * 对话的起源或来源 web、mobile、api或者空
        * </pre>
        *
        * <code>string conversation_origin = 7;</code>
@@ -2682,7 +2682,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
+       * 对话的起源或来源 web、mobile、api或者空
        * </pre>
        *
        * <code>string conversation_origin = 7;</code>
@@ -2703,7 +2703,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
+       * 对话的起源或来源 web、mobile、api或者空
        * </pre>
        *
        * <code>string conversation_origin = 7;</code>
@@ -2720,7 +2720,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
+       * 对话的起源或来源 web、mobile、api或者空
        * </pre>
        *
        * <code>string conversation_origin = 7;</code>
@@ -2734,7 +2734,7 @@ public final class OpenConsultationOuterClass {
       }
       /**
        * <pre>
-       * 对话的起源或来源 web、mobile、api或者空（后端自己赋值）
+       * 对话的起源或来源 web、mobile、api或者空
        * </pre>
        *
        * <code>string conversation_origin = 7;</code>
@@ -5297,7 +5297,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+     * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断
      * </pre>
      *
      * <code>string content_type = 1;</code>
@@ -5306,7 +5306,7 @@ java.lang.String defaultValue) {
     java.lang.String getContentType();
     /**
      * <pre>
-     * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+     * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断
      * </pre>
      *
      * <code>string content_type = 1;</code>
@@ -5317,7 +5317,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 消息的唯一标识符（后端自己赋值）
+     * 消息的唯一标识符
      * </pre>
      *
      * <code>string message_id = 2;</code>
@@ -5326,7 +5326,7 @@ java.lang.String defaultValue) {
     java.lang.String getMessageId();
     /**
      * <pre>
-     * 消息的唯一标识符（后端自己赋值）
+     * 消息的唯一标识符
      * </pre>
      *
      * <code>string message_id = 2;</code>
@@ -5377,7 +5377,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
+     * 标记用户的输入是否是有效信息，默认传入空字符串
      * </pre>
      *
      * <code>string flag = 5;</code>
@@ -5386,7 +5386,7 @@ java.lang.String defaultValue) {
     java.lang.String getFlag();
     /**
      * <pre>
-     * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
+     * 标记用户的输入是否是有效信息，默认传入空字符串
      * </pre>
      *
      * <code>string flag = 5;</code>
@@ -5397,7 +5397,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+     * 作者的角色（如 "user" 或 "ai"）
      * </pre>
      *
      * <code>string role = 6;</code>
@@ -5406,7 +5406,7 @@ java.lang.String defaultValue) {
     java.lang.String getRole();
     /**
      * <pre>
-     * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+     * 作者的角色（如 "user" 或 "ai"）
      * </pre>
      *
      * <code>string role = 6;</code>
@@ -5471,7 +5471,7 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
+     * 消息的更新时间，通常为 null（时间戳）
      * </pre>
      *
      * <code>int64 update_time = 9;</code>
@@ -5529,7 +5529,7 @@ java.lang.String defaultValue) {
     private volatile java.lang.Object contentType_ = "";
     /**
      * <pre>
-     * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+     * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断
      * </pre>
      *
      * <code>string content_type = 1;</code>
@@ -5550,7 +5550,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+     * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断
      * </pre>
      *
      * <code>string content_type = 1;</code>
@@ -5576,7 +5576,7 @@ java.lang.String defaultValue) {
     private volatile java.lang.Object messageId_ = "";
     /**
      * <pre>
-     * 消息的唯一标识符（后端自己赋值）
+     * 消息的唯一标识符
      * </pre>
      *
      * <code>string message_id = 2;</code>
@@ -5597,7 +5597,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 消息的唯一标识符（后端自己赋值）
+     * 消息的唯一标识符
      * </pre>
      *
      * <code>string message_id = 2;</code>
@@ -5717,7 +5717,7 @@ java.lang.String defaultValue) {
     private volatile java.lang.Object flag_ = "";
     /**
      * <pre>
-     * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
+     * 标记用户的输入是否是有效信息，默认传入空字符串
      * </pre>
      *
      * <code>string flag = 5;</code>
@@ -5738,7 +5738,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
+     * 标记用户的输入是否是有效信息，默认传入空字符串
      * </pre>
      *
      * <code>string flag = 5;</code>
@@ -5764,7 +5764,7 @@ java.lang.String defaultValue) {
     private volatile java.lang.Object role_ = "";
     /**
      * <pre>
-     * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+     * 作者的角色（如 "user" 或 "ai"）
      * </pre>
      *
      * <code>string role = 6;</code>
@@ -5785,7 +5785,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+     * 作者的角色（如 "user" 或 "ai"）
      * </pre>
      *
      * <code>string role = 6;</code>
@@ -5886,7 +5886,7 @@ java.lang.String defaultValue) {
     private long updateTime_ = 0L;
     /**
      * <pre>
-     * 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
+     * 消息的更新时间，通常为 null（时间戳）
      * </pre>
      *
      * <code>int64 update_time = 9;</code>
@@ -6446,7 +6446,7 @@ java.lang.String defaultValue) {
       private java.lang.Object contentType_ = "";
       /**
        * <pre>
-       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断
        * </pre>
        *
        * <code>string content_type = 1;</code>
@@ -6466,7 +6466,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断
        * </pre>
        *
        * <code>string content_type = 1;</code>
@@ -6487,7 +6487,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断
        * </pre>
        *
        * <code>string content_type = 1;</code>
@@ -6504,7 +6504,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断
        * </pre>
        *
        * <code>string content_type = 1;</code>
@@ -6518,7 +6518,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断（后端自己赋值）
+       * 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断
        * </pre>
        *
        * <code>string content_type = 1;</code>
@@ -6538,7 +6538,7 @@ java.lang.String defaultValue) {
       private java.lang.Object messageId_ = "";
       /**
        * <pre>
-       * 消息的唯一标识符（后端自己赋值）
+       * 消息的唯一标识符
        * </pre>
        *
        * <code>string message_id = 2;</code>
@@ -6558,7 +6558,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的唯一标识符（后端自己赋值）
+       * 消息的唯一标识符
        * </pre>
        *
        * <code>string message_id = 2;</code>
@@ -6579,7 +6579,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的唯一标识符（后端自己赋值）
+       * 消息的唯一标识符
        * </pre>
        *
        * <code>string message_id = 2;</code>
@@ -6596,7 +6596,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的唯一标识符（后端自己赋值）
+       * 消息的唯一标识符
        * </pre>
        *
        * <code>string message_id = 2;</code>
@@ -6610,7 +6610,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的唯一标识符（后端自己赋值）
+       * 消息的唯一标识符
        * </pre>
        *
        * <code>string message_id = 2;</code>
@@ -6814,7 +6814,7 @@ java.lang.String defaultValue) {
       private java.lang.Object flag_ = "";
       /**
        * <pre>
-       * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
+       * 标记用户的输入是否是有效信息，默认传入空字符串
        * </pre>
        *
        * <code>string flag = 5;</code>
@@ -6834,7 +6834,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
+       * 标记用户的输入是否是有效信息，默认传入空字符串
        * </pre>
        *
        * <code>string flag = 5;</code>
@@ -6855,7 +6855,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
+       * 标记用户的输入是否是有效信息，默认传入空字符串
        * </pre>
        *
        * <code>string flag = 5;</code>
@@ -6872,7 +6872,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
+       * 标记用户的输入是否是有效信息，默认传入空字符串
        * </pre>
        *
        * <code>string flag = 5;</code>
@@ -6886,7 +6886,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 标记用户的输入是否是有效信息，默认传入空字符串（无需传入）
+       * 标记用户的输入是否是有效信息，默认传入空字符串
        * </pre>
        *
        * <code>string flag = 5;</code>
@@ -6906,7 +6906,7 @@ java.lang.String defaultValue) {
       private java.lang.Object role_ = "";
       /**
        * <pre>
-       * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+       * 作者的角色（如 "user" 或 "ai"）
        * </pre>
        *
        * <code>string role = 6;</code>
@@ -6926,7 +6926,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+       * 作者的角色（如 "user" 或 "ai"）
        * </pre>
        *
        * <code>string role = 6;</code>
@@ -6947,7 +6947,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+       * 作者的角色（如 "user" 或 "ai"）
        * </pre>
        *
        * <code>string role = 6;</code>
@@ -6964,7 +6964,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+       * 作者的角色（如 "user" 或 "ai"）
        * </pre>
        *
        * <code>string role = 6;</code>
@@ -6978,7 +6978,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 作者的角色（如 "user" 或 "ai"）（后端自己赋值）
+       * 作者的角色（如 "user" 或 "ai"）
        * </pre>
        *
        * <code>string role = 6;</code>
@@ -7308,7 +7308,7 @@ java.lang.String defaultValue) {
       private long updateTime_ ;
       /**
        * <pre>
-       * 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
+       * 消息的更新时间，通常为 null（时间戳）
        * </pre>
        *
        * <code>int64 update_time = 9;</code>
@@ -7320,7 +7320,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
+       * 消息的更新时间，通常为 null（时间戳）
        * </pre>
        *
        * <code>int64 update_time = 9;</code>
@@ -7336,7 +7336,7 @@ java.lang.String defaultValue) {
       }
       /**
        * <pre>
-       * 消息的更新时间，通常为 null（时间戳）（后端自己赋值）
+       * 消息的更新时间，通常为 null（时间戳）
        * </pre>
        *
        * <code>int64 update_time = 9;</code>
