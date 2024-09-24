@@ -60,6 +60,26 @@ public final class GenericClass {
 
     /**
      * <pre>
+     * 签名
+     * </pre>
+     *
+     * <code>string sign = 5;</code>
+     * @return The sign.
+     */
+    java.lang.String getSign();
+    /**
+     * <pre>
+     * 签名
+     * </pre>
+     *
+     * <code>string sign = 5;</code>
+     * @return The bytes for sign.
+     */
+    com.google.protobuf.ByteString
+        getSignBytes();
+
+    /**
+     * <pre>
      * 短信模板编码
      * </pre>
      *
@@ -113,6 +133,7 @@ public final class GenericClass {
     private SendSmsRequest() {
       phone_ = "";
       origin_ = "";
+      sign_ = "";
       templateCode_ = "";
       templateParam_ = "";
     }
@@ -225,6 +246,53 @@ public final class GenericClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         origin_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SIGN_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object sign_ = "";
+    /**
+     * <pre>
+     * 签名
+     * </pre>
+     *
+     * <code>string sign = 5;</code>
+     * @return The sign.
+     */
+    @java.lang.Override
+    public java.lang.String getSign() {
+      java.lang.Object ref = sign_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        sign_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 签名
+     * </pre>
+     *
+     * <code>string sign = 5;</code>
+     * @return The bytes for sign.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSignBytes() {
+      java.lang.Object ref = sign_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        sign_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -351,6 +419,9 @@ public final class GenericClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(templateParam_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, templateParam_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sign_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, sign_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -372,6 +443,9 @@ public final class GenericClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(templateParam_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, templateParam_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sign_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, sign_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -391,6 +465,8 @@ public final class GenericClass {
           .equals(other.getPhone())) return false;
       if (!getOrigin()
           .equals(other.getOrigin())) return false;
+      if (!getSign()
+          .equals(other.getSign())) return false;
       if (!getTemplateCode()
           .equals(other.getTemplateCode())) return false;
       if (!getTemplateParam()
@@ -410,6 +486,8 @@ public final class GenericClass {
       hash = (53 * hash) + getPhone().hashCode();
       hash = (37 * hash) + ORIGIN_FIELD_NUMBER;
       hash = (53 * hash) + getOrigin().hashCode();
+      hash = (37 * hash) + SIGN_FIELD_NUMBER;
+      hash = (53 * hash) + getSign().hashCode();
       hash = (37 * hash) + TEMPLATE_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getTemplateCode().hashCode();
       hash = (37 * hash) + TEMPLATE_PARAM_FIELD_NUMBER;
@@ -547,6 +625,7 @@ public final class GenericClass {
         bitField0_ = 0;
         phone_ = "";
         origin_ = "";
+        sign_ = "";
         templateCode_ = "";
         templateParam_ = "";
         return this;
@@ -589,9 +668,12 @@ public final class GenericClass {
           result.origin_ = origin_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.templateCode_ = templateCode_;
+          result.sign_ = sign_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.templateCode_ = templateCode_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.templateParam_ = templateParam_;
         }
       }
@@ -650,14 +732,19 @@ public final class GenericClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getSign().isEmpty()) {
+          sign_ = other.sign_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         if (!other.getTemplateCode().isEmpty()) {
           templateCode_ = other.templateCode_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         if (!other.getTemplateParam().isEmpty()) {
           templateParam_ = other.templateParam_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -698,14 +785,19 @@ public final class GenericClass {
               } // case 18
               case 26: {
                 templateCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 26
               case 34: {
                 templateParam_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 34
+              case 42: {
+                sign_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -907,6 +999,98 @@ public final class GenericClass {
         return this;
       }
 
+      private java.lang.Object sign_ = "";
+      /**
+       * <pre>
+       * 签名
+       * </pre>
+       *
+       * <code>string sign = 5;</code>
+       * @return The sign.
+       */
+      public java.lang.String getSign() {
+        java.lang.Object ref = sign_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          sign_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 签名
+       * </pre>
+       *
+       * <code>string sign = 5;</code>
+       * @return The bytes for sign.
+       */
+      public com.google.protobuf.ByteString
+          getSignBytes() {
+        java.lang.Object ref = sign_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          sign_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 签名
+       * </pre>
+       *
+       * <code>string sign = 5;</code>
+       * @param value The sign to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSign(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        sign_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 签名
+       * </pre>
+       *
+       * <code>string sign = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSign() {
+        sign_ = getDefaultInstance().getSign();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 签名
+       * </pre>
+       *
+       * <code>string sign = 5;</code>
+       * @param value The bytes for sign to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSignBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        sign_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object templateCode_ = "";
       /**
        * <pre>
@@ -962,7 +1146,7 @@ public final class GenericClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         templateCode_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -976,7 +1160,7 @@ public final class GenericClass {
        */
       public Builder clearTemplateCode() {
         templateCode_ = getDefaultInstance().getTemplateCode();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -994,7 +1178,7 @@ public final class GenericClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         templateCode_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1054,7 +1238,7 @@ public final class GenericClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         templateParam_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1068,7 +1252,7 @@ public final class GenericClass {
        */
       public Builder clearTemplateParam() {
         templateParam_ = getDefaultInstance().getTemplateParam();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -1086,7 +1270,7 @@ public final class GenericClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         templateParam_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1206,6 +1390,26 @@ public final class GenericClass {
 
     /**
      * <pre>
+     * 签名
+     * </pre>
+     *
+     * <code>string sign = 7;</code>
+     * @return The sign.
+     */
+    java.lang.String getSign();
+    /**
+     * <pre>
+     * 签名
+     * </pre>
+     *
+     * <code>string sign = 7;</code>
+     * @return The bytes for sign.
+     */
+    com.google.protobuf.ByteString
+        getSignBytes();
+
+    /**
+     * <pre>
      * 短信模板编码
      * </pre>
      *
@@ -1283,6 +1487,7 @@ public final class GenericClass {
     private MessageSmsInfo() {
       phone_ = "";
       origin_ = "";
+      sign_ = "";
       templateCode_ = "";
       templateParam_ = "";
       createTime_ = "";
@@ -1407,6 +1612,53 @@ public final class GenericClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         origin_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SIGN_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object sign_ = "";
+    /**
+     * <pre>
+     * 签名
+     * </pre>
+     *
+     * <code>string sign = 7;</code>
+     * @return The sign.
+     */
+    @java.lang.Override
+    public java.lang.String getSign() {
+      java.lang.Object ref = sign_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        sign_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 签名
+     * </pre>
+     *
+     * <code>string sign = 7;</code>
+     * @return The bytes for sign.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSignBytes() {
+      java.lang.Object ref = sign_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        sign_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -1586,6 +1838,9 @@ public final class GenericClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, createTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sign_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, sign_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1614,6 +1869,9 @@ public final class GenericClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, createTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sign_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, sign_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1635,6 +1893,8 @@ public final class GenericClass {
           .equals(other.getPhone())) return false;
       if (!getOrigin()
           .equals(other.getOrigin())) return false;
+      if (!getSign()
+          .equals(other.getSign())) return false;
       if (!getTemplateCode()
           .equals(other.getTemplateCode())) return false;
       if (!getTemplateParam()
@@ -1659,6 +1919,8 @@ public final class GenericClass {
       hash = (53 * hash) + getPhone().hashCode();
       hash = (37 * hash) + ORIGIN_FIELD_NUMBER;
       hash = (53 * hash) + getOrigin().hashCode();
+      hash = (37 * hash) + SIGN_FIELD_NUMBER;
+      hash = (53 * hash) + getSign().hashCode();
       hash = (37 * hash) + TEMPLATE_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getTemplateCode().hashCode();
       hash = (37 * hash) + TEMPLATE_PARAM_FIELD_NUMBER;
@@ -1803,6 +2065,7 @@ public final class GenericClass {
         id_ = 0L;
         phone_ = "";
         origin_ = "";
+        sign_ = "";
         templateCode_ = "";
         templateParam_ = "";
         createTime_ = "";
@@ -1849,12 +2112,15 @@ public final class GenericClass {
           result.origin_ = origin_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.templateCode_ = templateCode_;
+          result.sign_ = sign_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.templateParam_ = templateParam_;
+          result.templateCode_ = templateCode_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.templateParam_ = templateParam_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.createTime_ = createTime_;
         }
       }
@@ -1916,19 +2182,24 @@ public final class GenericClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (!other.getSign().isEmpty()) {
+          sign_ = other.sign_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         if (!other.getTemplateCode().isEmpty()) {
           templateCode_ = other.templateCode_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (!other.getTemplateParam().isEmpty()) {
           templateParam_ = other.templateParam_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -1974,19 +2245,24 @@ public final class GenericClass {
               } // case 26
               case 34: {
                 templateCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 34
               case 42: {
                 templateParam_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 42
               case 50: {
                 createTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 50
+              case 58: {
+                sign_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2220,6 +2496,98 @@ public final class GenericClass {
         return this;
       }
 
+      private java.lang.Object sign_ = "";
+      /**
+       * <pre>
+       * 签名
+       * </pre>
+       *
+       * <code>string sign = 7;</code>
+       * @return The sign.
+       */
+      public java.lang.String getSign() {
+        java.lang.Object ref = sign_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          sign_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 签名
+       * </pre>
+       *
+       * <code>string sign = 7;</code>
+       * @return The bytes for sign.
+       */
+      public com.google.protobuf.ByteString
+          getSignBytes() {
+        java.lang.Object ref = sign_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          sign_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 签名
+       * </pre>
+       *
+       * <code>string sign = 7;</code>
+       * @param value The sign to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSign(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        sign_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 签名
+       * </pre>
+       *
+       * <code>string sign = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSign() {
+        sign_ = getDefaultInstance().getSign();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 签名
+       * </pre>
+       *
+       * <code>string sign = 7;</code>
+       * @param value The bytes for sign to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSignBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        sign_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object templateCode_ = "";
       /**
        * <pre>
@@ -2275,7 +2643,7 @@ public final class GenericClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         templateCode_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -2289,7 +2657,7 @@ public final class GenericClass {
        */
       public Builder clearTemplateCode() {
         templateCode_ = getDefaultInstance().getTemplateCode();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -2307,7 +2675,7 @@ public final class GenericClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         templateCode_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -2367,7 +2735,7 @@ public final class GenericClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         templateParam_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -2381,7 +2749,7 @@ public final class GenericClass {
        */
       public Builder clearTemplateParam() {
         templateParam_ = getDefaultInstance().getTemplateParam();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -2399,7 +2767,7 @@ public final class GenericClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         templateParam_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -2459,7 +2827,7 @@ public final class GenericClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -2473,7 +2841,7 @@ public final class GenericClass {
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -2491,7 +2859,7 @@ public final class GenericClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -2579,17 +2947,17 @@ public final class GenericClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\021generic/sms.proto\022\013generic.sms\032\033google" +
-      "/protobuf/empty.proto\"^\n\016SendSmsRequest\022" +
-      "\r\n\005phone\030\001 \001(\t\022\016\n\006origin\030\002 \001(\t\022\025\n\rtempla" +
-      "te_code\030\003 \001(\t\022\026\n\016template_param\030\004 \001(\t\"\177\n" +
-      "\016MessageSmsInfo\022\n\n\002id\030\001 \001(\003\022\r\n\005phone\030\002 \001" +
-      "(\t\022\016\n\006origin\030\003 \001(\t\022\025\n\rtemplate_code\030\004 \001(" +
-      "\t\022\026\n\016template_param\030\005 \001(\t\022\023\n\013create_time" +
-      "\030\006 \001(\t2P\n\016GenericService\022>\n\007SendSms\022\033.ge" +
-      "neric.sms.SendSmsRequest\032\026.google.protob" +
-      "uf.EmptyBB\n\007genericB\014GenericClassZ)gitla" +
-      "b.yzygs.com/physician/idl/go/genericb\006pr" +
-      "oto3"
+      "/protobuf/empty.proto\"l\n\016SendSmsRequest\022" +
+      "\r\n\005phone\030\001 \001(\t\022\016\n\006origin\030\002 \001(\t\022\014\n\004sign\030\005" +
+      " \001(\t\022\025\n\rtemplate_code\030\003 \001(\t\022\026\n\016template_" +
+      "param\030\004 \001(\t\"\215\001\n\016MessageSmsInfo\022\n\n\002id\030\001 \001" +
+      "(\003\022\r\n\005phone\030\002 \001(\t\022\016\n\006origin\030\003 \001(\t\022\014\n\004sig" +
+      "n\030\007 \001(\t\022\025\n\rtemplate_code\030\004 \001(\t\022\026\n\016templa" +
+      "te_param\030\005 \001(\t\022\023\n\013create_time\030\006 \001(\t2P\n\016G" +
+      "enericService\022>\n\007SendSms\022\033.generic.sms.S" +
+      "endSmsRequest\032\026.google.protobuf.EmptyBB\n" +
+      "\007genericB\014GenericClassZ)gitlab.yzygs.com" +
+      "/physician/idl/go/genericb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2601,13 +2969,13 @@ public final class GenericClass {
     internal_static_generic_sms_SendSmsRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generic_sms_SendSmsRequest_descriptor,
-        new java.lang.String[] { "Phone", "Origin", "TemplateCode", "TemplateParam", });
+        new java.lang.String[] { "Phone", "Origin", "Sign", "TemplateCode", "TemplateParam", });
     internal_static_generic_sms_MessageSmsInfo_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_generic_sms_MessageSmsInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_generic_sms_MessageSmsInfo_descriptor,
-        new java.lang.String[] { "Id", "Phone", "Origin", "TemplateCode", "TemplateParam", "CreateTime", });
+        new java.lang.String[] { "Id", "Phone", "Origin", "Sign", "TemplateCode", "TemplateParam", "CreateTime", });
     com.google.protobuf.EmptyProto.getDescriptor();
   }
 
