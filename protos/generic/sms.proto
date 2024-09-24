@@ -27,4 +27,5 @@ message MessageSmsInfo {
   string origin = 3; // 来源
   string template_code = 4; // 短信模板编码
   string template_param = 5; // 短信模板变量：内容为map[string]interface{}类型的json字符串
+  string create_time = 6; // 创建时间
 }
