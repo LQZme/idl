@@ -65,6 +65,7 @@ message LabelContent {
   string code = 1;
   string name = 2; // 输入的标签或内容
   int32 origin = 3; // 标签：1患者病历中引用 2会话过程中产生
+  int32 status = 4; // 状态：1前端要高亮 2无需高亮
 }
 
 // 电子病历
