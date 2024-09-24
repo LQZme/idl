@@ -1390,7 +1390,7 @@ public final class GenericClass {
 
     /**
      * <pre>
-     * 签名
+     * 签名：一般是公司或者业务主体签名
      * </pre>
      *
      * <code>string sign = 7;</code>
@@ -1399,7 +1399,7 @@ public final class GenericClass {
     java.lang.String getSign();
     /**
      * <pre>
-     * 签名
+     * 签名：一般是公司或者业务主体签名
      * </pre>
      *
      * <code>string sign = 7;</code>
@@ -1623,7 +1623,7 @@ public final class GenericClass {
     private volatile java.lang.Object sign_ = "";
     /**
      * <pre>
-     * 签名
+     * 签名：一般是公司或者业务主体签名
      * </pre>
      *
      * <code>string sign = 7;</code>
@@ -1644,7 +1644,7 @@ public final class GenericClass {
     }
     /**
      * <pre>
-     * 签名
+     * 签名：一般是公司或者业务主体签名
      * </pre>
      *
      * <code>string sign = 7;</code>
@@ -2499,7 +2499,7 @@ public final class GenericClass {
       private java.lang.Object sign_ = "";
       /**
        * <pre>
-       * 签名
+       * 签名：一般是公司或者业务主体签名
        * </pre>
        *
        * <code>string sign = 7;</code>
@@ -2519,7 +2519,7 @@ public final class GenericClass {
       }
       /**
        * <pre>
-       * 签名
+       * 签名：一般是公司或者业务主体签名
        * </pre>
        *
        * <code>string sign = 7;</code>
@@ -2540,7 +2540,7 @@ public final class GenericClass {
       }
       /**
        * <pre>
-       * 签名
+       * 签名：一般是公司或者业务主体签名
        * </pre>
        *
        * <code>string sign = 7;</code>
@@ -2557,7 +2557,7 @@ public final class GenericClass {
       }
       /**
        * <pre>
-       * 签名
+       * 签名：一般是公司或者业务主体签名
        * </pre>
        *
        * <code>string sign = 7;</code>
@@ -2571,7 +2571,7 @@ public final class GenericClass {
       }
       /**
        * <pre>
-       * 签名
+       * 签名：一般是公司或者业务主体签名
        * </pre>
        *
        * <code>string sign = 7;</code>

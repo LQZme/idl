@@ -109,7 +109,7 @@ type MessageSmsInfo struct {
 	Id            int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
 	Phone         string `protobuf:"bytes,2,opt,name=phone,proto3" json:"phone,omitempty"`                                      // 手机号
 	Origin        string `protobuf:"bytes,3,opt,name=origin,proto3" json:"origin,omitempty"`                                    // 来源
-	Sign          string `protobuf:"bytes,7,opt,name=sign,proto3" json:"sign,omitempty"`                                        // 签名
+	Sign          string `protobuf:"bytes,7,opt,name=sign,proto3" json:"sign,omitempty"`                                        // 签名：一般是公司或者业务主体签名
 	TemplateCode  string `protobuf:"bytes,4,opt,name=template_code,json=templateCode,proto3" json:"template_code,omitempty"`    // 短信模板编码
 	TemplateParam string `protobuf:"bytes,5,opt,name=template_param,json=templateParam,proto3" json:"template_param,omitempty"` // 短信模板变量：内容为map[string]interface{}类型的json字符串
 	CreateTime    string `protobuf:"bytes,6,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"`          // 创建时间
