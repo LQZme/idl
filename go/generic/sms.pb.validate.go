@@ -61,6 +61,8 @@ func (m *SendSmsRequest) validate(all bool) error {
 
 	// no validation rules for Origin
 
+	// no validation rules for Sign
+
 	// no validation rules for TemplateCode
 
 	// no validation rules for TemplateParam
@@ -170,6 +172,8 @@ func (m *MessageSmsInfo) validate(all bool) error {
 	// no validation rules for Phone
 
 	// no validation rules for Origin
+
+	// no validation rules for Sign
 
 	// no validation rules for TemplateCode
 
