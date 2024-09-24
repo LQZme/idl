@@ -586,6 +586,8 @@ func (m *LabelContent) validate(all bool) error {
 
 	// no validation rules for Origin
 
+	// no validation rules for Status
+
 	if len(errors) > 0 {
 		return LabelContentMultiError(errors)
 	}

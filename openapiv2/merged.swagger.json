@@ -50952,6 +50952,11 @@
 					"format": "int32",
 					"title": "标签：1患者病历中引用 2会话过程中产生",
 					"type": "integer"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态：1前端要高亮 2无需高亮",
+					"type": "integer"
 				}
 			},
 			"title": "输入的结构体",
