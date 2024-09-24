@@ -51960,6 +51960,10 @@
 					"title": "创建时间",
 					"type": "string"
 				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
 				"gender": {
 					"format": "int64",
 					"title": "性别, 1男 2女",
@@ -52007,6 +52011,14 @@
 				},
 				"province_id": {
 					"title": "省id",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
 					"type": "string"
 				}
 			},

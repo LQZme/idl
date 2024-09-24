@@ -115,10 +115,13 @@ message Patient {
   string address = 8; // 详细住址
   string birthday = 9; // 生日（出生日期）
   string create_time = 10; // 创建时间
+  string creator = 28; // 创建人
   string outpatient_id  = 22; //门诊ID
   string inpatient_id = 23; //住院ID
   string patient_id = 24; //患者ID
   string id_card_type = 25; // 证件号类型
+  string updater = 26; // 修改人
+  string update_time = 27; // 更新时间
 }
 
 //患者关系表

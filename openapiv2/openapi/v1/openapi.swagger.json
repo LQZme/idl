@@ -8608,6 +8608,10 @@
           "type": "string",
           "title": "创建时间"
         },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
         "outpatient_id": {
           "type": "string",
           "title": "门诊ID"
@@ -8623,6 +8627,14 @@
         "id_card_type": {
           "type": "string",
           "title": "证件号类型"
+        },
+        "updater": {
+          "type": "string",
+          "title": "修改人"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
         }
       },
       "title": "患者表"
