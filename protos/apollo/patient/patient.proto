@@ -229,6 +229,7 @@ message CreateUpdatePatientArchivesRequest {
   string domicile_county_id = 42;  //县(区) id
   string patient_id = 43; //患者id
   string source = 44; //
+  string operator = 45;//操作人 pc
 }
 
 message CreateRelationshipRequest {
