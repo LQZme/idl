@@ -1136,6 +1136,8 @@ func (m *CreateUpdatePatientArchivesRequest) validate(all bool) error {
 
 	// no validation rules for Source
 
+	// no validation rules for Operator
+
 	if len(errors) > 0 {
 		return CreateUpdatePatientArchivesRequestMultiError(errors)
 	}
