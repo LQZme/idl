@@ -5380,6 +5380,2253 @@ public final class TonguePulseOuterClass {
 
   }
 
+  public interface TonguePulseMutexOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.tongue_pulse.TonguePulseMutex)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <pre>
+     * 互斥编码
+     * </pre>
+     *
+     * <code>string code_mutex = 3;</code>
+     * @return The codeMutex.
+     */
+    java.lang.String getCodeMutex();
+    /**
+     * <pre>
+     * 互斥编码
+     * </pre>
+     *
+     * <code>string code_mutex = 3;</code>
+     * @return The bytes for codeMutex.
+     */
+    com.google.protobuf.ByteString
+        getCodeMutexBytes();
+
+    /**
+     * <pre>
+     * 类型 1舌象 2脉象
+     * </pre>
+     *
+     * <code>int64 type = 4;</code>
+     * @return The type.
+     */
+    long getType();
+  }
+  /**
+   * Protobuf type {@code apollo.tongue_pulse.TonguePulseMutex}
+   */
+  public static final class TonguePulseMutex extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.tongue_pulse.TonguePulseMutex)
+      TonguePulseMutexOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use TonguePulseMutex.newBuilder() to construct.
+    private TonguePulseMutex(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private TonguePulseMutex() {
+      code_ = "";
+      codeMutex_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new TonguePulseMutex();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_TonguePulseMutex_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_TonguePulseMutex_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex.class, apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CODE_MUTEX_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object codeMutex_ = "";
+    /**
+     * <pre>
+     * 互斥编码
+     * </pre>
+     *
+     * <code>string code_mutex = 3;</code>
+     * @return The codeMutex.
+     */
+    @java.lang.Override
+    public java.lang.String getCodeMutex() {
+      java.lang.Object ref = codeMutex_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        codeMutex_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 互斥编码
+     * </pre>
+     *
+     * <code>string code_mutex = 3;</code>
+     * @return The bytes for codeMutex.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeMutexBytes() {
+      java.lang.Object ref = codeMutex_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        codeMutex_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 4;
+    private long type_ = 0L;
+    /**
+     * <pre>
+     * 类型 1舌象 2脉象
+     * </pre>
+     *
+     * <code>int64 type = 4;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public long getType() {
+      return type_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(codeMutex_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, codeMutex_);
+      }
+      if (type_ != 0L) {
+        output.writeInt64(4, type_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(codeMutex_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, codeMutex_);
+      }
+      if (type_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, type_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex)) {
+        return super.equals(obj);
+      }
+      apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex other = (apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getCodeMutex()
+          .equals(other.getCodeMutex())) return false;
+      if (getType()
+          != other.getType()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + CODE_MUTEX_FIELD_NUMBER;
+      hash = (53 * hash) + getCodeMutex().hashCode();
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getType());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.tongue_pulse.TonguePulseMutex}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.tongue_pulse.TonguePulseMutex)
+        apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutexOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_TonguePulseMutex_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_TonguePulseMutex_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex.class, apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex.Builder.class);
+      }
+
+      // Construct using apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        code_ = "";
+        codeMutex_ = "";
+        type_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_TonguePulseMutex_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex getDefaultInstanceForType() {
+        return apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex build() {
+        apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex buildPartial() {
+        apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex result = new apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.codeMutex_ = codeMutex_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.type_ = type_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex) {
+          return mergeFrom((apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex other) {
+        if (other == apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getCodeMutex().isEmpty()) {
+          codeMutex_ = other.codeMutex_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (other.getType() != 0L) {
+          setType(other.getType());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                codeMutex_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 32: {
+                type_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object code_ = "";
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object codeMutex_ = "";
+      /**
+       * <pre>
+       * 互斥编码
+       * </pre>
+       *
+       * <code>string code_mutex = 3;</code>
+       * @return The codeMutex.
+       */
+      public java.lang.String getCodeMutex() {
+        java.lang.Object ref = codeMutex_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          codeMutex_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 互斥编码
+       * </pre>
+       *
+       * <code>string code_mutex = 3;</code>
+       * @return The bytes for codeMutex.
+       */
+      public com.google.protobuf.ByteString
+          getCodeMutexBytes() {
+        java.lang.Object ref = codeMutex_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          codeMutex_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 互斥编码
+       * </pre>
+       *
+       * <code>string code_mutex = 3;</code>
+       * @param value The codeMutex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeMutex(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        codeMutex_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 互斥编码
+       * </pre>
+       *
+       * <code>string code_mutex = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCodeMutex() {
+        codeMutex_ = getDefaultInstance().getCodeMutex();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 互斥编码
+       * </pre>
+       *
+       * <code>string code_mutex = 3;</code>
+       * @param value The bytes for codeMutex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeMutexBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        codeMutex_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private long type_ ;
+      /**
+       * <pre>
+       * 类型 1舌象 2脉象
+       * </pre>
+       *
+       * <code>int64 type = 4;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public long getType() {
+        return type_;
+      }
+      /**
+       * <pre>
+       * 类型 1舌象 2脉象
+       * </pre>
+       *
+       * <code>int64 type = 4;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(long value) {
+
+        type_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 类型 1舌象 2脉象
+       * </pre>
+       *
+       * <code>int64 type = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        type_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.tongue_pulse.TonguePulseMutex)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.tongue_pulse.TonguePulseMutex)
+    private static final apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex();
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<TonguePulseMutex>
+        PARSER = new com.google.protobuf.AbstractParser<TonguePulseMutex>() {
+      @java.lang.Override
+      public TonguePulseMutex parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<TonguePulseMutex> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<TonguePulseMutex> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.tonguePulse.TonguePulseOuterClass.TonguePulseMutex getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetMutexRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.tongue_pulse.GetMutexRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 type = 1;</code>
+     * @return The type.
+     */
+    long getType();
+
+    /**
+     * <code>repeated string codes = 2;</code>
+     * @return A list containing the codes.
+     */
+    java.util.List<java.lang.String>
+        getCodesList();
+    /**
+     * <code>repeated string codes = 2;</code>
+     * @return The count of codes.
+     */
+    int getCodesCount();
+    /**
+     * <code>repeated string codes = 2;</code>
+     * @param index The index of the element to return.
+     * @return The codes at the given index.
+     */
+    java.lang.String getCodes(int index);
+    /**
+     * <code>repeated string codes = 2;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the codes at the given index.
+     */
+    com.google.protobuf.ByteString
+        getCodesBytes(int index);
+  }
+  /**
+   * Protobuf type {@code apollo.tongue_pulse.GetMutexRequest}
+   */
+  public static final class GetMutexRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.tongue_pulse.GetMutexRequest)
+      GetMutexRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetMutexRequest.newBuilder() to construct.
+    private GetMutexRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetMutexRequest() {
+      codes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetMutexRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetMutexRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetMutexRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest.class, apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest.Builder.class);
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 1;
+    private long type_ = 0L;
+    /**
+     * <code>int64 type = 1;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public long getType() {
+      return type_;
+    }
+
+    public static final int CODES_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList codes_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <code>repeated string codes = 2;</code>
+     * @return A list containing the codes.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getCodesList() {
+      return codes_;
+    }
+    /**
+     * <code>repeated string codes = 2;</code>
+     * @return The count of codes.
+     */
+    public int getCodesCount() {
+      return codes_.size();
+    }
+    /**
+     * <code>repeated string codes = 2;</code>
+     * @param index The index of the element to return.
+     * @return The codes at the given index.
+     */
+    public java.lang.String getCodes(int index) {
+      return codes_.get(index);
+    }
+    /**
+     * <code>repeated string codes = 2;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the codes at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getCodesBytes(int index) {
+      return codes_.getByteString(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (type_ != 0L) {
+        output.writeInt64(1, type_);
+      }
+      for (int i = 0; i < codes_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, codes_.getRaw(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (type_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, type_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < codes_.size(); i++) {
+          dataSize += computeStringSizeNoTag(codes_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getCodesList().size();
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest)) {
+        return super.equals(obj);
+      }
+      apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest other = (apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest) obj;
+
+      if (getType()
+          != other.getType()) return false;
+      if (!getCodesList()
+          .equals(other.getCodesList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getType());
+      if (getCodesCount() > 0) {
+        hash = (37 * hash) + CODES_FIELD_NUMBER;
+        hash = (53 * hash) + getCodesList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.tongue_pulse.GetMutexRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.tongue_pulse.GetMutexRequest)
+        apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetMutexRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetMutexRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest.class, apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest.Builder.class);
+      }
+
+      // Construct using apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        type_ = 0L;
+        codes_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetMutexRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest getDefaultInstanceForType() {
+        return apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest build() {
+        apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest buildPartial() {
+        apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest result = new apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.type_ = type_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          codes_.makeImmutable();
+          result.codes_ = codes_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest) {
+          return mergeFrom((apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest other) {
+        if (other == apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest.getDefaultInstance()) return this;
+        if (other.getType() != 0L) {
+          setType(other.getType());
+        }
+        if (!other.codes_.isEmpty()) {
+          if (codes_.isEmpty()) {
+            codes_ = other.codes_;
+            bitField0_ |= 0x00000002;
+          } else {
+            ensureCodesIsMutable();
+            codes_.addAll(other.codes_);
+          }
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                type_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureCodesIsMutable();
+                codes_.add(s);
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long type_ ;
+      /**
+       * <code>int64 type = 1;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public long getType() {
+        return type_;
+      }
+      /**
+       * <code>int64 type = 1;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(long value) {
+
+        type_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        type_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList codes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureCodesIsMutable() {
+        if (!codes_.isModifiable()) {
+          codes_ = new com.google.protobuf.LazyStringArrayList(codes_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated string codes = 2;</code>
+       * @return A list containing the codes.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getCodesList() {
+        codes_.makeImmutable();
+        return codes_;
+      }
+      /**
+       * <code>repeated string codes = 2;</code>
+       * @return The count of codes.
+       */
+      public int getCodesCount() {
+        return codes_.size();
+      }
+      /**
+       * <code>repeated string codes = 2;</code>
+       * @param index The index of the element to return.
+       * @return The codes at the given index.
+       */
+      public java.lang.String getCodes(int index) {
+        return codes_.get(index);
+      }
+      /**
+       * <code>repeated string codes = 2;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the codes at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getCodesBytes(int index) {
+        return codes_.getByteString(index);
+      }
+      /**
+       * <code>repeated string codes = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The codes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodes(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureCodesIsMutable();
+        codes_.set(index, value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string codes = 2;</code>
+       * @param value The codes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addCodes(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureCodesIsMutable();
+        codes_.add(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string codes = 2;</code>
+       * @param values The codes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllCodes(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureCodesIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, codes_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string codes = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCodes() {
+        codes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000002);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string codes = 2;</code>
+       * @param value The bytes of the codes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addCodesBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureCodesIsMutable();
+        codes_.add(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.tongue_pulse.GetMutexRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.tongue_pulse.GetMutexRequest)
+    private static final apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest();
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetMutexRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetMutexRequest>() {
+      @java.lang.Override
+      public GetMutexRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetMutexRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetMutexRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetMutexResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.tongue_pulse.GetMutexResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated string codes = 1;</code>
+     * @return A list containing the codes.
+     */
+    java.util.List<java.lang.String>
+        getCodesList();
+    /**
+     * <code>repeated string codes = 1;</code>
+     * @return The count of codes.
+     */
+    int getCodesCount();
+    /**
+     * <code>repeated string codes = 1;</code>
+     * @param index The index of the element to return.
+     * @return The codes at the given index.
+     */
+    java.lang.String getCodes(int index);
+    /**
+     * <code>repeated string codes = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the codes at the given index.
+     */
+    com.google.protobuf.ByteString
+        getCodesBytes(int index);
+  }
+  /**
+   * Protobuf type {@code apollo.tongue_pulse.GetMutexResponse}
+   */
+  public static final class GetMutexResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.tongue_pulse.GetMutexResponse)
+      GetMutexResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetMutexResponse.newBuilder() to construct.
+    private GetMutexResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetMutexResponse() {
+      codes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetMutexResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetMutexResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetMutexResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse.class, apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse.Builder.class);
+    }
+
+    public static final int CODES_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList codes_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <code>repeated string codes = 1;</code>
+     * @return A list containing the codes.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getCodesList() {
+      return codes_;
+    }
+    /**
+     * <code>repeated string codes = 1;</code>
+     * @return The count of codes.
+     */
+    public int getCodesCount() {
+      return codes_.size();
+    }
+    /**
+     * <code>repeated string codes = 1;</code>
+     * @param index The index of the element to return.
+     * @return The codes at the given index.
+     */
+    public java.lang.String getCodes(int index) {
+      return codes_.get(index);
+    }
+    /**
+     * <code>repeated string codes = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the codes at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getCodesBytes(int index) {
+      return codes_.getByteString(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < codes_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, codes_.getRaw(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < codes_.size(); i++) {
+          dataSize += computeStringSizeNoTag(codes_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getCodesList().size();
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse)) {
+        return super.equals(obj);
+      }
+      apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse other = (apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse) obj;
+
+      if (!getCodesList()
+          .equals(other.getCodesList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getCodesCount() > 0) {
+        hash = (37 * hash) + CODES_FIELD_NUMBER;
+        hash = (53 * hash) + getCodesList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.tongue_pulse.GetMutexResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.tongue_pulse.GetMutexResponse)
+        apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetMutexResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetMutexResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse.class, apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse.Builder.class);
+      }
+
+      // Construct using apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        codes_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetMutexResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse getDefaultInstanceForType() {
+        return apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse build() {
+        apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse buildPartial() {
+        apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse result = new apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          codes_.makeImmutable();
+          result.codes_ = codes_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse) {
+          return mergeFrom((apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse other) {
+        if (other == apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse.getDefaultInstance()) return this;
+        if (!other.codes_.isEmpty()) {
+          if (codes_.isEmpty()) {
+            codes_ = other.codes_;
+            bitField0_ |= 0x00000001;
+          } else {
+            ensureCodesIsMutable();
+            codes_.addAll(other.codes_);
+          }
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureCodesIsMutable();
+                codes_.add(s);
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private com.google.protobuf.LazyStringArrayList codes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureCodesIsMutable() {
+        if (!codes_.isModifiable()) {
+          codes_ = new com.google.protobuf.LazyStringArrayList(codes_);
+        }
+        bitField0_ |= 0x00000001;
+      }
+      /**
+       * <code>repeated string codes = 1;</code>
+       * @return A list containing the codes.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getCodesList() {
+        codes_.makeImmutable();
+        return codes_;
+      }
+      /**
+       * <code>repeated string codes = 1;</code>
+       * @return The count of codes.
+       */
+      public int getCodesCount() {
+        return codes_.size();
+      }
+      /**
+       * <code>repeated string codes = 1;</code>
+       * @param index The index of the element to return.
+       * @return The codes at the given index.
+       */
+      public java.lang.String getCodes(int index) {
+        return codes_.get(index);
+      }
+      /**
+       * <code>repeated string codes = 1;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the codes at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getCodesBytes(int index) {
+        return codes_.getByteString(index);
+      }
+      /**
+       * <code>repeated string codes = 1;</code>
+       * @param index The index to set the value at.
+       * @param value The codes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodes(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureCodesIsMutable();
+        codes_.set(index, value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string codes = 1;</code>
+       * @param value The codes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addCodes(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureCodesIsMutable();
+        codes_.add(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string codes = 1;</code>
+       * @param values The codes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllCodes(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureCodesIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, codes_);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string codes = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCodes() {
+        codes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000001);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string codes = 1;</code>
+       * @param value The bytes of the codes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addCodesBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureCodesIsMutable();
+        codes_.add(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.tongue_pulse.GetMutexResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.tongue_pulse.GetMutexResponse)
+    private static final apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse();
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetMutexResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetMutexResponse>() {
+      @java.lang.Override
+      public GetMutexResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetMutexResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetMutexResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_tongue_pulse_TonguePulse_descriptor;
   private static final 
@@ -5410,6 +7657,21 @@ public final class TonguePulseOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_tongue_pulse_GetAiTonguePulseResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_tongue_pulse_TonguePulseMutex_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_tongue_pulse_TonguePulseMutex_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_tongue_pulse_GetMutexRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_tongue_pulse_GetMutexRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_tongue_pulse_GetMutexResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_tongue_pulse_GetMutexResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -5434,28 +7696,35 @@ public final class TonguePulseOuterClass {
       "\001\n\030GetAiTonguePulseResponse\0226\n\014tongue_it" +
       "ems\030\001 \003(\0132 .apollo.tongue_pulse.TonguePu" +
       "lse\0225\n\013pulse_items\030\002 \003(\0132 .apollo.tongue" +
-      "_pulse.TonguePulse2\314\005\n\022TonguePulseServic" +
-      "e\022e\n\004List\022 .apollo.tongue_pulse.ListRequ" +
-      "est\032!.apollo.tongue_pulse.ListResponse\"\030" +
-      "\202\323\344\223\002\022\022\020/v1/tongue_pulse\022i\n\006Create\022 .apo" +
-      "llo.tongue_pulse.TonguePulse\032 .apollo.to" +
-      "ngue_pulse.TonguePulse\"\033\202\323\344\223\002\025\"\020/v1/tong" +
-      "ue_pulse:\001*\022i\n\006Update\022 .apollo.tongue_pu" +
-      "lse.TonguePulse\032 .apollo.tongue_pulse.To" +
-      "nguePulse\"\033\202\323\344\223\002\025\032\020/v1/tongue_pulse:\001*\022c" +
-      "\n\006Delete\022\".apollo.tongue_pulse.DeleteReq" +
-      "uest\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027*\025/v" +
-      "1/tongue_pulse/{id}\022}\n\013GetAiTongue\022\'.apo" +
-      "llo.tongue_pulse.GetAiTongueRequest\032!.ap" +
-      "ollo.tongue_pulse.ListResponse\"\"\202\323\344\223\002\034\022\032" +
-      "/v1/tongue_pulse/ai_tongue\022\224\001\n\020GetAiTong" +
-      "uePulse\022\'.apollo.tongue_pulse.GetAiTongu" +
-      "eRequest\032-.apollo.tongue_pulse.GetAiTong" +
-      "uePulseResponse\"(\202\323\344\223\002\"\022 /v1/tongue_puls" +
-      "e/ai_tongue_pulseBb\n\022apollo.tonguePulseB" +
-      "\025TonguePulseOuterClassZ5gitlab.yzygs.com" +
-      "/physician/idl/go/apollo/tongue_pulseb\006p" +
-      "roto3"
+      "_pulse.TonguePulse\"N\n\020TonguePulseMutex\022\n" +
+      "\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\022\n\ncode_mutex\030\003" +
+      " \001(\t\022\014\n\004type\030\004 \001(\003\".\n\017GetMutexRequest\022\014\n" +
+      "\004type\030\001 \001(\003\022\r\n\005codes\030\002 \003(\t\"!\n\020GetMutexRe" +
+      "sponse\022\r\n\005codes\030\001 \003(\t2\311\006\n\022TonguePulseSer" +
+      "vice\022e\n\004List\022 .apollo.tongue_pulse.ListR" +
+      "equest\032!.apollo.tongue_pulse.ListRespons" +
+      "e\"\030\202\323\344\223\002\022\022\020/v1/tongue_pulse\022i\n\006Create\022 ." +
+      "apollo.tongue_pulse.TonguePulse\032 .apollo" +
+      ".tongue_pulse.TonguePulse\"\033\202\323\344\223\002\025\"\020/v1/t" +
+      "ongue_pulse:\001*\022i\n\006Update\022 .apollo.tongue" +
+      "_pulse.TonguePulse\032 .apollo.tongue_pulse" +
+      ".TonguePulse\"\033\202\323\344\223\002\025\032\020/v1/tongue_pulse:\001" +
+      "*\022c\n\006Delete\022\".apollo.tongue_pulse.Delete" +
+      "Request\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027*" +
+      "\025/v1/tongue_pulse/{id}\022}\n\013GetAiTongue\022\'." +
+      "apollo.tongue_pulse.GetAiTongueRequest\032!" +
+      ".apollo.tongue_pulse.ListResponse\"\"\202\323\344\223\002" +
+      "\034\022\032/v1/tongue_pulse/ai_tongue\022\224\001\n\020GetAiT" +
+      "onguePulse\022\'.apollo.tongue_pulse.GetAiTo" +
+      "ngueRequest\032-.apollo.tongue_pulse.GetAiT" +
+      "onguePulseResponse\"(\202\323\344\223\002\"\022 /v1/tongue_p" +
+      "ulse/ai_tongue_pulse\022{\n\010GetMutex\022$.apoll" +
+      "o.tongue_pulse.GetMutexRequest\032%.apollo." +
+      "tongue_pulse.GetMutexResponse\"\"\202\323\344\223\002\034\"\032/" +
+      "v1/tongue_pulse/get_mutexBb\n\022apollo.tong" +
+      "uePulseB\025TonguePulseOuterClassZ5gitlab.y" +
+      "zygs.com/physician/idl/go/apollo/tongue_" +
+      "pulseb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -5499,6 +7768,24 @@ public final class TonguePulseOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_tongue_pulse_GetAiTonguePulseResponse_descriptor,
         new java.lang.String[] { "TongueItems", "PulseItems", });
+    internal_static_apollo_tongue_pulse_TonguePulseMutex_descriptor =
+      getDescriptor().getMessageTypes().get(6);
+    internal_static_apollo_tongue_pulse_TonguePulseMutex_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_tongue_pulse_TonguePulseMutex_descriptor,
+        new java.lang.String[] { "Id", "Code", "CodeMutex", "Type", });
+    internal_static_apollo_tongue_pulse_GetMutexRequest_descriptor =
+      getDescriptor().getMessageTypes().get(7);
+    internal_static_apollo_tongue_pulse_GetMutexRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_tongue_pulse_GetMutexRequest_descriptor,
+        new java.lang.String[] { "Type", "Codes", });
+    internal_static_apollo_tongue_pulse_GetMutexResponse_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_apollo_tongue_pulse_GetMutexResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_tongue_pulse_GetMutexResponse_descriptor,
+        new java.lang.String[] { "Codes", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

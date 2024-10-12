@@ -201,6 +201,37 @@ public final class TonguePulseServiceGrpc {
     return getGetAiTonguePulseMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest,
+      apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse> getGetMutexMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetMutex",
+      requestType = apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest.class,
+      responseType = apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest,
+      apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse> getGetMutexMethod() {
+    io.grpc.MethodDescriptor<apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest, apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse> getGetMutexMethod;
+    if ((getGetMutexMethod = TonguePulseServiceGrpc.getGetMutexMethod) == null) {
+      synchronized (TonguePulseServiceGrpc.class) {
+        if ((getGetMutexMethod = TonguePulseServiceGrpc.getGetMutexMethod) == null) {
+          TonguePulseServiceGrpc.getGetMutexMethod = getGetMutexMethod =
+              io.grpc.MethodDescriptor.<apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest, apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetMutex"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new TonguePulseServiceMethodDescriptorSupplier("GetMutex"))
+              .build();
+        }
+      }
+    }
+    return getGetMutexMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -309,6 +340,16 @@ public final class TonguePulseServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetAiTonguePulseMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 根据多个舌、脉象code获取相斥的code
+     * </pre>
+     */
+    public void getMutex(apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest request,
+        io.grpc.stub.StreamObserver<apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMutexMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -353,6 +394,13 @@ public final class TonguePulseServiceGrpc {
                 apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest,
                 apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse>(
                   this, METHODID_GET_AI_TONGUE_PULSE)))
+          .addMethod(
+            getGetMutexMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest,
+                apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse>(
+                  this, METHODID_GET_MUTEX)))
           .build();
     }
   }
@@ -436,6 +484,17 @@ public final class TonguePulseServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetAiTonguePulseMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 根据多个舌、脉象code获取相斥的code
+     * </pre>
+     */
+    public void getMutex(apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest request,
+        io.grpc.stub.StreamObserver<apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetMutexMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -510,6 +569,16 @@ public final class TonguePulseServiceGrpc {
     public apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse getAiTonguePulse(apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetAiTonguePulseMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 根据多个舌、脉象code获取相斥的code
+     * </pre>
+     */
+    public apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse getMutex(apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetMutexMethod(), getCallOptions(), request);
     }
   }
 
@@ -592,6 +661,17 @@ public final class TonguePulseServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetAiTonguePulseMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 根据多个舌、脉象code获取相斥的code
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse> getMutex(
+        apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetMutexMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_LIST = 0;
@@ -600,6 +680,7 @@ public final class TonguePulseServiceGrpc {
   private static final int METHODID_DELETE = 3;
   private static final int METHODID_GET_AI_TONGUE = 4;
   private static final int METHODID_GET_AI_TONGUE_PULSE = 5;
+  private static final int METHODID_GET_MUTEX = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -641,6 +722,10 @@ public final class TonguePulseServiceGrpc {
         case METHODID_GET_AI_TONGUE_PULSE:
           serviceImpl.getAiTonguePulse((apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest) request,
               (io.grpc.stub.StreamObserver<apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse>) responseObserver);
+          break;
+        case METHODID_GET_MUTEX:
+          serviceImpl.getMutex((apollo.tonguePulse.TonguePulseOuterClass.GetMutexRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.tonguePulse.TonguePulseOuterClass.GetMutexResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -709,6 +794,7 @@ public final class TonguePulseServiceGrpc {
               .addMethod(getDeleteMethod())
               .addMethod(getGetAiTongueMethod())
               .addMethod(getGetAiTonguePulseMethod())
+              .addMethod(getGetMutexMethod())
               .build();
         }
       }
