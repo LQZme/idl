@@ -57436,20 +57436,20 @@ public final class Check {
       "eckList\022\".device.ClinicCheckQueryDtoRequ" +
       "est\032#.device.CheckInfoListVoPageResponse" +
       "\"+\202\323\344\223\002%\" /infrared-check/clinicCheck/li" +
-      "st:\001*\022\214\001\n\024QueryDeviceCheckList\022\".device." +
-      "DeviceCheckQueryDtoRequest\032#.device.Chec" +
-      "kInfoListVoPageResponse\"+\202\323\344\223\002%\" /infrar" +
-      "ed-check/deviceCheck/list:\001*\022s\n\013RefundCh" +
-      "eck\022\026.device.CheckIdRequest\032\033.device.Ref" +
-      "undCheckResponse\"/\202\323\344\223\002)\022\'/infrared-chec" +
-      "k/clinicCheck/refundCheck\022\200\001\n\027CreateClin" +
-      "icCheckRecord\022\023.device.CheckRecord\032\033.dev" +
-      "ice.CreateCheckResponse\"3\202\323\344\223\002-\"(/infrar" +
-      "ed-check/clinicCheck/createRecord:\001*\022\211\001\n" +
-      "\020QueryListByParam\022\027.device.DtoParamReque" +
-      "st\032#.device.CheckInfoListVoPageResponse\"" +
-      "7\202\323\344\223\0021\",/infrared-check/clinicCheck/que" +
-      "ryListByParam:\001*\022\220\001\n\027CreateDeviceCheckRe" +
+      "st:\001*\022\211\001\n\020QueryListByParam\022\027.device.DtoP" +
+      "aramRequest\032#.device.CheckInfoListVoPage" +
+      "Response\"7\202\323\344\223\0021\",/infrared-check/clinic" +
+      "Check/queryListByParam:\001*\022\214\001\n\024QueryDevic" +
+      "eCheckList\022\".device.DeviceCheckQueryDtoR" +
+      "equest\032#.device.CheckInfoListVoPageRespo" +
+      "nse\"+\202\323\344\223\002%\" /infrared-check/deviceCheck" +
+      "/list:\001*\022s\n\013RefundCheck\022\026.device.CheckId" +
+      "Request\032\033.device.RefundCheckResponse\"/\202\323" +
+      "\344\223\002)\022\'/infrared-check/clinicCheck/refund" +
+      "Check\022\200\001\n\027CreateClinicCheckRecord\022\023.devi" +
+      "ce.CheckRecord\032\033.device.CreateCheckRespo" +
+      "nse\"3\202\323\344\223\002-\"(/infrared-check/clinicCheck" +
+      "/createRecord:\001*\022\220\001\n\027CreateDeviceCheckRe" +
       "cord\022).device.CreateCheckRecordInsertDto" +
       "Request\032\025.device.CheckRecordVo\"3\202\323\344\223\002-\"(" +
       "/infrared-check/deviceCheck/createRecord" +

@@ -163,7 +163,11 @@
         },
         "id_card": {
           "type": "string",
-          "title": "身份证号"
+          "title": "证件号"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
         },
         "birthday": {
           "type": "string",

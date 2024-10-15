@@ -34,6 +34,10 @@ type MedicalRecordUserInfoServiceClient interface {
 	UpdateTMedicalRecordUserInfo(ctx context.Context, in *UpdateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordUserInfoResponse, error)
 	// 分页时间维度查询患者基本信息数据列表
 	QueryTMedicalRecordUserInfo(ctx context.Context, in *QueryTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*ListMedicalRecordUserInfoResponse, error)
+	// 主从关联档案
+	ArchivesRelation(ctx context.Context, in *ArchivesRelationRequest, opts ...grpc.CallOption) (*ArchivesRelationResponse, error)
+	// 获取档案相关id
+	QueryArchivesRelation(ctx context.Context, in *QueryArchivesRelationRequest, opts ...grpc.CallOption) (*QueryArchivesRelationResponse, error)
 	// 患者订阅接口
 	SubUserInfo(ctx context.Context, in *UserInfoSubRequest, opts ...grpc.CallOption) (MedicalRecordUserInfoService_SubUserInfoClient, error)
 }
@@ -100,6 +104,24 @@ func (c *medicalRecordUserInfoServiceClient) QueryTMedicalRecordUserInfo(ctx con
 	return out, nil
 }
 
+func (c *medicalRecordUserInfoServiceClient) ArchivesRelation(ctx context.Context, in *ArchivesRelationRequest, opts ...grpc.CallOption) (*ArchivesRelationResponse, error) {
+	out := new(ArchivesRelationResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordUserInfoService/ArchivesRelation", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *medicalRecordUserInfoServiceClient) QueryArchivesRelation(ctx context.Context, in *QueryArchivesRelationRequest, opts ...grpc.CallOption) (*QueryArchivesRelationResponse, error) {
+	out := new(QueryArchivesRelationResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordUserInfoService/QueryArchivesRelation", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *medicalRecordUserInfoServiceClient) SubUserInfo(ctx context.Context, in *UserInfoSubRequest, opts ...grpc.CallOption) (MedicalRecordUserInfoService_SubUserInfoClient, error) {
 	stream, err := c.cc.NewStream(ctx, &MedicalRecordUserInfoService_ServiceDesc.Streams[0], "/data.medical.MedicalRecordUserInfoService/subUserInfo", opts...)
 	if err != nil {
@@ -148,6 +170,10 @@ type MedicalRecordUserInfoServiceServer interface {
 	UpdateTMedicalRecordUserInfo(context.Context, *UpdateTMedicalRecordUserInfoRequest) (*UpdateTMedicalRecordUserInfoResponse, error)
 	// 分页时间维度查询患者基本信息数据列表
 	QueryTMedicalRecordUserInfo(context.Context, *QueryTMedicalRecordUserInfoRequest) (*ListMedicalRecordUserInfoResponse, error)
+	// 主从关联档案
+	ArchivesRelation(context.Context, *ArchivesRelationRequest) (*ArchivesRelationResponse, error)
+	// 获取档案相关id
+	QueryArchivesRelation(context.Context, *QueryArchivesRelationRequest) (*QueryArchivesRelationResponse, error)
 	// 患者订阅接口
 	SubUserInfo(*UserInfoSubRequest, MedicalRecordUserInfoService_SubUserInfoServer) error
 	mustEmbedUnimplementedMedicalRecordUserInfoServiceServer()
@@ -174,6 +200,12 @@ func (UnimplementedMedicalRecordUserInfoServiceServer) UpdateTMedicalRecordUserI
 }
 func (UnimplementedMedicalRecordUserInfoServiceServer) QueryTMedicalRecordUserInfo(context.Context, *QueryTMedicalRecordUserInfoRequest) (*ListMedicalRecordUserInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryTMedicalRecordUserInfo not implemented")
+}
+func (UnimplementedMedicalRecordUserInfoServiceServer) ArchivesRelation(context.Context, *ArchivesRelationRequest) (*ArchivesRelationResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ArchivesRelation not implemented")
+}
+func (UnimplementedMedicalRecordUserInfoServiceServer) QueryArchivesRelation(context.Context, *QueryArchivesRelationRequest) (*QueryArchivesRelationResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryArchivesRelation not implemented")
 }
 func (UnimplementedMedicalRecordUserInfoServiceServer) SubUserInfo(*UserInfoSubRequest, MedicalRecordUserInfoService_SubUserInfoServer) error {
 	return status.Errorf(codes.Unimplemented, "method SubUserInfo not implemented")
@@ -300,6 +332,42 @@ func _MedicalRecordUserInfoService_QueryTMedicalRecordUserInfo_Handler(srv inter
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MedicalRecordUserInfoService_ArchivesRelation_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ArchivesRelationRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalRecordUserInfoServiceServer).ArchivesRelation(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.MedicalRecordUserInfoService/ArchivesRelation",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalRecordUserInfoServiceServer).ArchivesRelation(ctx, req.(*ArchivesRelationRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MedicalRecordUserInfoService_QueryArchivesRelation_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(QueryArchivesRelationRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalRecordUserInfoServiceServer).QueryArchivesRelation(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.MedicalRecordUserInfoService/QueryArchivesRelation",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalRecordUserInfoServiceServer).QueryArchivesRelation(ctx, req.(*QueryArchivesRelationRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _MedicalRecordUserInfoService_SubUserInfo_Handler(srv interface{}, stream grpc.ServerStream) error {
 	m := new(UserInfoSubRequest)
 	if err := stream.RecvMsg(m); err != nil {
@@ -351,6 +419,14 @@ var MedicalRecordUserInfoService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "QueryTMedicalRecordUserInfo",
 			Handler:    _MedicalRecordUserInfoService_QueryTMedicalRecordUserInfo_Handler,
+		},
+		{
+			MethodName: "ArchivesRelation",
+			Handler:    _MedicalRecordUserInfoService_ArchivesRelation_Handler,
+		},
+		{
+			MethodName: "QueryArchivesRelation",
+			Handler:    _MedicalRecordUserInfoService_QueryArchivesRelation_Handler,
 		},
 	},
 	Streams: []grpc.StreamDesc{

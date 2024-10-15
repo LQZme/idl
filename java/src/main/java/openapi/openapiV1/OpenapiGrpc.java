@@ -1038,27 +1038,27 @@ public final class OpenapiGrpc {
     return getExternalTreatmentPlanCancelMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
       com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ExternalTreatmentEmpower",
-      requestType = thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest.class,
+      requestType = thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest,
+  public static io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
       com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest, com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate, com.google.protobuf.Empty> getExternalTreatmentEmpowerMethod;
     if ((getExternalTreatmentEmpowerMethod = OpenapiGrpc.getExternalTreatmentEmpowerMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getExternalTreatmentEmpowerMethod = OpenapiGrpc.getExternalTreatmentEmpowerMethod) == null) {
           OpenapiGrpc.getExternalTreatmentEmpowerMethod = getExternalTreatmentEmpowerMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ExternalTreatmentEmpower"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest.getDefaultInstance()))
+                  thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("ExternalTreatmentEmpower"))
@@ -1751,6 +1751,37 @@ public final class OpenapiGrpc {
     return getSaveMechanismInfoMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.OpenConsultationRequest,
+      apollo.open_consultation.OpenConsultationOuterClass.Conversation> getOpenConsultationMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "OpenConsultation",
+      requestType = openapiV1.OpenapiV1Class.OpenConsultationRequest.class,
+      responseType = apollo.open_consultation.OpenConsultationOuterClass.Conversation.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.OpenConsultationRequest,
+      apollo.open_consultation.OpenConsultationOuterClass.Conversation> getOpenConsultationMethod() {
+    io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.OpenConsultationRequest, apollo.open_consultation.OpenConsultationOuterClass.Conversation> getOpenConsultationMethod;
+    if ((getOpenConsultationMethod = OpenapiGrpc.getOpenConsultationMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getOpenConsultationMethod = OpenapiGrpc.getOpenConsultationMethod) == null) {
+          OpenapiGrpc.getOpenConsultationMethod = getOpenConsultationMethod =
+              io.grpc.MethodDescriptor.<openapiV1.OpenapiV1Class.OpenConsultationRequest, apollo.open_consultation.OpenConsultationOuterClass.Conversation>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "OpenConsultation"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.OpenConsultationRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.open_consultation.OpenConsultationOuterClass.Conversation.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("OpenConsultation"))
+              .build();
+        }
+      }
+    }
+    return getOpenConsultationMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetSuWenAndHisReportRequest,
       openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse> getGetSuWenAndHisReportMethod;
 
@@ -2167,7 +2198,7 @@ public final class OpenapiGrpc {
      *授权外治方案类型
      * </pre>
      */
-    public void externalTreatmentEmpower(thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request,
+    public void externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getExternalTreatmentEmpowerMethod(), responseObserver);
     }
@@ -2390,6 +2421,16 @@ public final class OpenapiGrpc {
     public void saveMechanismInfo(apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSaveMechanismInfoMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 开放式问诊
+     * </pre>
+     */
+    public void openConsultation(openapiV1.OpenapiV1Class.OpenConsultationRequest request,
+        io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.Conversation> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOpenConsultationMethod(), responseObserver);
     }
 
     /**
@@ -2639,7 +2680,7 @@ public final class OpenapiGrpc {
             getExternalTreatmentEmpowerMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest,
+                thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate,
                 com.google.protobuf.Empty>(
                   this, METHODID_EXTERNAL_TREATMENT_EMPOWER)))
           .addMethod(
@@ -2796,6 +2837,13 @@ public final class OpenapiGrpc {
                 apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams,
                 com.google.protobuf.Empty>(
                   this, METHODID_SAVE_MECHANISM_INFO)))
+          .addMethod(
+            getOpenConsultationMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                openapiV1.OpenapiV1Class.OpenConsultationRequest,
+                apollo.open_consultation.OpenConsultationOuterClass.Conversation>(
+                  this, METHODID_OPEN_CONSULTATION)))
           .addMethod(
             getGetSuWenAndHisReportMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -3191,7 +3239,7 @@ public final class OpenapiGrpc {
      *授权外治方案类型
      * </pre>
      */
-    public void externalTreatmentEmpower(thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request,
+    public void externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getExternalTreatmentEmpowerMethod(), getCallOptions()), request, responseObserver);
@@ -3437,6 +3485,17 @@ public final class OpenapiGrpc {
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getSaveMechanismInfoMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 开放式问诊
+     * </pre>
+     */
+    public void openConsultation(openapiV1.OpenapiV1Class.OpenConsultationRequest request,
+        io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.Conversation> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getOpenConsultationMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -3802,7 +3861,7 @@ public final class OpenapiGrpc {
      *授权外治方案类型
      * </pre>
      */
-    public com.google.protobuf.Empty externalTreatmentEmpower(thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request) {
+    public com.google.protobuf.Empty externalTreatmentEmpower(thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getExternalTreatmentEmpowerMethod(), getCallOptions(), request);
     }
@@ -4025,6 +4084,16 @@ public final class OpenapiGrpc {
     public com.google.protobuf.Empty saveMechanismInfo(apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getSaveMechanismInfoMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 开放式问诊
+     * </pre>
+     */
+    public apollo.open_consultation.OpenConsultationOuterClass.Conversation openConsultation(openapiV1.OpenapiV1Class.OpenConsultationRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getOpenConsultationMethod(), getCallOptions(), request);
     }
 
     /**
@@ -4423,7 +4492,7 @@ public final class OpenapiGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> externalTreatmentEmpower(
-        thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest request) {
+        thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getExternalTreatmentEmpowerMethod(), getCallOptions()), request);
     }
@@ -4672,6 +4741,17 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 开放式问诊
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.open_consultation.OpenConsultationOuterClass.Conversation> openConsultation(
+        openapiV1.OpenapiV1Class.OpenConsultationRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getOpenConsultationMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 获取素问报告及his报告
      * </pre>
      */
@@ -4738,7 +4818,8 @@ public final class OpenapiGrpc {
   private static final int METHODID_DEPARTMENT_CREATE = 53;
   private static final int METHODID_SAVE_WEBHOOK_CONFIG = 54;
   private static final int METHODID_SAVE_MECHANISM_INFO = 55;
-  private static final int METHODID_GET_SU_WEN_AND_HIS_REPORT = 56;
+  private static final int METHODID_OPEN_CONSULTATION = 56;
+  private static final int METHODID_GET_SU_WEN_AND_HIS_REPORT = 57;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -4890,7 +4971,7 @@ public final class OpenapiGrpc {
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_EMPOWER:
-          serviceImpl.externalTreatmentEmpower((thallo.ThalloOpenApi.AuthExternalTreatmentPlanTypeRequest) request,
+          serviceImpl.externalTreatmentEmpower((thallo.ThalloMechanismExternalAuthorize.AuthorizeCreate) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL:
@@ -4980,6 +5061,10 @@ public final class OpenapiGrpc {
         case METHODID_SAVE_MECHANISM_INFO:
           serviceImpl.saveMechanismInfo((apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_OPEN_CONSULTATION:
+          serviceImpl.openConsultation((openapiV1.OpenapiV1Class.OpenConsultationRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.open_consultation.OpenConsultationOuterClass.Conversation>) responseObserver);
           break;
         case METHODID_GET_SU_WEN_AND_HIS_REPORT:
           serviceImpl.getSuWenAndHisReport((openapiV1.OpenapiV1Class.GetSuWenAndHisReportRequest) request,
@@ -5102,6 +5187,7 @@ public final class OpenapiGrpc {
               .addMethod(getDepartmentCreateMethod())
               .addMethod(getSaveWebhookConfigMethod())
               .addMethod(getSaveMechanismInfoMethod())
+              .addMethod(getOpenConsultationMethod())
               .addMethod(getGetSuWenAndHisReportMethod())
               .build();
         }

@@ -1001,14 +1001,14 @@
     "qibo_consultationTreatmentRecommendResponse": {
       "type": "object",
       "properties": {
-        "similar_medical_recommend": {
+        "ai_recommend": {
           "type": "array",
           "items": {
             "type": "object",
             "$ref": "#/definitions/qibo_consultationRecommend"
           }
         },
-        "ai_recommend": {
+        "similar_medical_recommend": {
           "type": "array",
           "items": {
             "type": "object",

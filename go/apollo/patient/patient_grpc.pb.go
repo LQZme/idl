@@ -225,7 +225,7 @@ var PatientService_ServiceDesc = grpc.ServiceDesc{
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type PatientRelationshipServiceClient interface {
-	Create(ctx context.Context, in *PatientRelationship, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	CreateUpdate(ctx context.Context, in *PatientRelationship, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建患者关系（小程序）
 	CreatePatientRelationship(ctx context.Context, in *CreateRelationshipRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新患者关系（小程序）
@@ -234,6 +234,10 @@ type PatientRelationshipServiceClient interface {
 	ListPatientRelationship(ctx context.Context, in *ListPatientRelationshipRequest, opts ...grpc.CallOption) (*ListPatientRelationshipResponse, error)
 	// 校验患者手机号绑定
 	VerifyPhoneBinding(ctx context.Context, in *VerifyPhoneBindingRequest, opts ...grpc.CallOption) (*VerifyPhoneBindingResponse, error)
+	// 校验就诊人是否已存在
+	VerifyPatientRelationship(ctx context.Context, in *VerifyPatientRelationshipRequest, opts ...grpc.CallOption) (*VerifyPatientRelationshipResponse, error)
+	// 校验报告患者手机号是否存在
+	VerifyReportPatientPhone(ctx context.Context, in *VerifyReportPatientPhoneRequest, opts ...grpc.CallOption) (*VerifyReportPatientPhoneResponse, error)
 }
 
 type patientRelationshipServiceClient struct {
@@ -244,9 +248,9 @@ func NewPatientRelationshipServiceClient(cc grpc.ClientConnInterface) PatientRel
 	return &patientRelationshipServiceClient{cc}
 }
 
-func (c *patientRelationshipServiceClient) Create(ctx context.Context, in *PatientRelationship, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *patientRelationshipServiceClient) CreateUpdate(ctx context.Context, in *PatientRelationship, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/Create", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/CreateUpdate", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -289,11 +293,29 @@ func (c *patientRelationshipServiceClient) VerifyPhoneBinding(ctx context.Contex
 	return out, nil
 }
 
+func (c *patientRelationshipServiceClient) VerifyPatientRelationship(ctx context.Context, in *VerifyPatientRelationshipRequest, opts ...grpc.CallOption) (*VerifyPatientRelationshipResponse, error) {
+	out := new(VerifyPatientRelationshipResponse)
+	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/VerifyPatientRelationship", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *patientRelationshipServiceClient) VerifyReportPatientPhone(ctx context.Context, in *VerifyReportPatientPhoneRequest, opts ...grpc.CallOption) (*VerifyReportPatientPhoneResponse, error) {
+	out := new(VerifyReportPatientPhoneResponse)
+	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/VerifyReportPatientPhone", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // PatientRelationshipServiceServer is the server API for PatientRelationshipService service.
 // All implementations must embed UnimplementedPatientRelationshipServiceServer
 // for forward compatibility
 type PatientRelationshipServiceServer interface {
-	Create(context.Context, *PatientRelationship) (*emptypb.Empty, error)
+	CreateUpdate(context.Context, *PatientRelationship) (*emptypb.Empty, error)
 	// 创建患者关系（小程序）
 	CreatePatientRelationship(context.Context, *CreateRelationshipRequest) (*emptypb.Empty, error)
 	// 更新患者关系（小程序）
@@ -302,6 +324,10 @@ type PatientRelationshipServiceServer interface {
 	ListPatientRelationship(context.Context, *ListPatientRelationshipRequest) (*ListPatientRelationshipResponse, error)
 	// 校验患者手机号绑定
 	VerifyPhoneBinding(context.Context, *VerifyPhoneBindingRequest) (*VerifyPhoneBindingResponse, error)
+	// 校验就诊人是否已存在
+	VerifyPatientRelationship(context.Context, *VerifyPatientRelationshipRequest) (*VerifyPatientRelationshipResponse, error)
+	// 校验报告患者手机号是否存在
+	VerifyReportPatientPhone(context.Context, *VerifyReportPatientPhoneRequest) (*VerifyReportPatientPhoneResponse, error)
 	mustEmbedUnimplementedPatientRelationshipServiceServer()
 }
 
@@ -309,8 +335,8 @@ type PatientRelationshipServiceServer interface {
 type UnimplementedPatientRelationshipServiceServer struct {
 }
 
-func (UnimplementedPatientRelationshipServiceServer) Create(context.Context, *PatientRelationship) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
+func (UnimplementedPatientRelationshipServiceServer) CreateUpdate(context.Context, *PatientRelationship) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
 }
 func (UnimplementedPatientRelationshipServiceServer) CreatePatientRelationship(context.Context, *CreateRelationshipRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreatePatientRelationship not implemented")
@@ -323,6 +349,12 @@ func (UnimplementedPatientRelationshipServiceServer) ListPatientRelationship(con
 }
 func (UnimplementedPatientRelationshipServiceServer) VerifyPhoneBinding(context.Context, *VerifyPhoneBindingRequest) (*VerifyPhoneBindingResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method VerifyPhoneBinding not implemented")
+}
+func (UnimplementedPatientRelationshipServiceServer) VerifyPatientRelationship(context.Context, *VerifyPatientRelationshipRequest) (*VerifyPatientRelationshipResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method VerifyPatientRelationship not implemented")
+}
+func (UnimplementedPatientRelationshipServiceServer) VerifyReportPatientPhone(context.Context, *VerifyReportPatientPhoneRequest) (*VerifyReportPatientPhoneResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method VerifyReportPatientPhone not implemented")
 }
 func (UnimplementedPatientRelationshipServiceServer) mustEmbedUnimplementedPatientRelationshipServiceServer() {
 }
@@ -338,20 +370,20 @@ func RegisterPatientRelationshipServiceServer(s grpc.ServiceRegistrar, srv Patie
 	s.RegisterService(&PatientRelationshipService_ServiceDesc, srv)
 }
 
-func _PatientRelationshipService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _PatientRelationshipService_CreateUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(PatientRelationship)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(PatientRelationshipServiceServer).Create(ctx, in)
+		return srv.(PatientRelationshipServiceServer).CreateUpdate(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.patient.PatientRelationshipService/Create",
+		FullMethod: "/apollo.patient.PatientRelationshipService/CreateUpdate",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PatientRelationshipServiceServer).Create(ctx, req.(*PatientRelationship))
+		return srv.(PatientRelationshipServiceServer).CreateUpdate(ctx, req.(*PatientRelationship))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -428,6 +460,42 @@ func _PatientRelationshipService_VerifyPhoneBinding_Handler(srv interface{}, ctx
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PatientRelationshipService_VerifyPatientRelationship_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(VerifyPatientRelationshipRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PatientRelationshipServiceServer).VerifyPatientRelationship(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.patient.PatientRelationshipService/VerifyPatientRelationship",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PatientRelationshipServiceServer).VerifyPatientRelationship(ctx, req.(*VerifyPatientRelationshipRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _PatientRelationshipService_VerifyReportPatientPhone_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(VerifyReportPatientPhoneRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PatientRelationshipServiceServer).VerifyReportPatientPhone(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.patient.PatientRelationshipService/VerifyReportPatientPhone",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PatientRelationshipServiceServer).VerifyReportPatientPhone(ctx, req.(*VerifyReportPatientPhoneRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // PatientRelationshipService_ServiceDesc is the grpc.ServiceDesc for PatientRelationshipService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -436,8 +504,8 @@ var PatientRelationshipService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*PatientRelationshipServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "Create",
-			Handler:    _PatientRelationshipService_Create_Handler,
+			MethodName: "CreateUpdate",
+			Handler:    _PatientRelationshipService_CreateUpdate_Handler,
 		},
 		{
 			MethodName: "CreatePatientRelationship",
@@ -454,6 +522,14 @@ var PatientRelationshipService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "VerifyPhoneBinding",
 			Handler:    _PatientRelationshipService_VerifyPhoneBinding_Handler,
+		},
+		{
+			MethodName: "VerifyPatientRelationship",
+			Handler:    _PatientRelationshipService_VerifyPatientRelationship_Handler,
+		},
+		{
+			MethodName: "VerifyReportPatientPhone",
+			Handler:    _PatientRelationshipService_VerifyReportPatientPhone_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
