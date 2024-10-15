@@ -2354,6 +2354,14 @@
                 "manualObservations": {
                   "type": "string",
                   "title": "手工输入 中医\"四诊\"观察结果"
+                },
+                "pulseCondition": {
+                  "type": "string",
+                  "title": "舌象 (多个舌象使用，分割)"
+                },
+                "tongueImage": {
+                  "type": "string",
+                  "title": "脉象 (多个脉象使用，分割)"
                 }
               }
             }
@@ -5247,6 +5255,14 @@
         "manualObservations": {
           "type": "string",
           "title": "手工输入 中医\"四诊\"观察结果"
+        },
+        "pulseCondition": {
+          "type": "string",
+          "title": "舌象 (多个舌象使用，分割)"
+        },
+        "tongueImage": {
+          "type": "string",
+          "title": "脉象 (多个脉象使用，分割)"
         }
       }
     },
@@ -6742,6 +6758,14 @@
         "manualObservations": {
           "type": "string",
           "title": "手工输入 中医\"四诊\"观察结果"
+        },
+        "pulseCondition": {
+          "type": "string",
+          "title": "舌象 (多个舌象使用，分割)"
+        },
+        "tongueImage": {
+          "type": "string",
+          "title": "脉象 (多个脉象使用，分割)"
         }
       }
     },
