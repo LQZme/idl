@@ -53,6 +53,7 @@ service TonguePulseService {
   rpc GetMutex(GetMutexRequest) returns(GetMutexResponse) {
     option (google.api.http) = {
       post: "/v1/tongue_pulse/get_mutex"
+      body: "*"
     };
   }
 }
