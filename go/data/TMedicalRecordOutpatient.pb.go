@@ -259,9 +259,9 @@ type TMedicalRecordOutpatient struct {
 	BedRoom string `protobuf:"bytes,68,opt,name=bedRoom,proto3" json:"bedRoom,omitempty"`
 	// 手工输入 中医"四诊"观察结果
 	ManualObservations string `protobuf:"bytes,69,opt,name=manualObservations,proto3" json:"manualObservations,omitempty"`
-	// 舌象 (多个舌象使用，分割)
-	PulseCondition string `protobuf:"bytes,70,opt,name=pulseCondition,proto3" json:"pulseCondition,omitempty"`
 	// 脉象 (多个脉象使用，分割)
+	PulseCondition string `protobuf:"bytes,70,opt,name=pulseCondition,proto3" json:"pulseCondition,omitempty"`
+	// 舌象 (多个舌象使用，分割)
 	TongueImage string `protobuf:"bytes,71,opt,name=tongueImage,proto3" json:"tongueImage,omitempty"`
 }
 
@@ -995,9 +995,9 @@ type CreateTMedicalRecordOutpatientRequest struct {
 	BedRoom string `protobuf:"bytes,65,opt,name=bedRoom,proto3" json:"bedRoom,omitempty"`
 	// 手工输入 中医"四诊"观察结果
 	ManualObservations string `protobuf:"bytes,66,opt,name=manualObservations,proto3" json:"manualObservations,omitempty"`
-	// 舌象 (多个舌象使用，分割)
-	PulseCondition string `protobuf:"bytes,67,opt,name=pulseCondition,proto3" json:"pulseCondition,omitempty"`
 	// 脉象 (多个脉象使用，分割)
+	PulseCondition string `protobuf:"bytes,67,opt,name=pulseCondition,proto3" json:"pulseCondition,omitempty"`
+	// 舌象 (多个舌象使用，分割)
 	TongueImage string `protobuf:"bytes,68,opt,name=tongueImage,proto3" json:"tongueImage,omitempty"`
 }
 
@@ -1697,9 +1697,9 @@ type UpdateTMedicalRecordOutpatientRequest struct {
 	BedRoom string `protobuf:"bytes,66,opt,name=bedRoom,proto3" json:"bedRoom,omitempty"`
 	// 手工输入 中医"四诊"观察结果
 	ManualObservations string `protobuf:"bytes,67,opt,name=manualObservations,proto3" json:"manualObservations,omitempty"`
-	// 舌象 (多个舌象使用，分割)
-	PulseCondition string `protobuf:"bytes,68,opt,name=pulseCondition,proto3" json:"pulseCondition,omitempty"`
 	// 脉象 (多个脉象使用，分割)
+	PulseCondition string `protobuf:"bytes,68,opt,name=pulseCondition,proto3" json:"pulseCondition,omitempty"`
+	// 舌象 (多个舌象使用，分割)
 	TongueImage string `protobuf:"bytes,69,opt,name=tongueImage,proto3" json:"tongueImage,omitempty"`
 }
 

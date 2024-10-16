@@ -4714,7 +4714,7 @@
 									"type": "string"
 								},
 								"pulseCondition": {
-									"title": "舌象 (多个舌象使用，分割)",
+									"title": "脉象 (多个脉象使用，分割)",
 									"type": "string"
 								},
 								"receptionDoctorId": {
@@ -4754,7 +4754,7 @@
 									"type": "number"
 								},
 								"tongueImage": {
-									"title": "脉象 (多个脉象使用，分割)",
+									"title": "舌象 (多个舌象使用，分割)",
 									"type": "string"
 								},
 								"weight": {
@@ -39134,7 +39134,7 @@
 					"type": "string"
 				},
 				"pulseCondition": {
-					"title": "舌象 (多个舌象使用，分割)",
+					"title": "脉象 (多个脉象使用，分割)",
 					"type": "string"
 				},
 				"receptionDoctorId": {
@@ -39174,7 +39174,7 @@
 					"type": "number"
 				},
 				"tongueImage": {
-					"title": "脉象 (多个脉象使用，分割)",
+					"title": "舌象 (多个舌象使用，分割)",
 					"type": "string"
 				},
 				"weight": {
@@ -43388,7 +43388,7 @@
 					"type": "string"
 				},
 				"pulseCondition": {
-					"title": "舌象 (多个舌象使用，分割)",
+					"title": "脉象 (多个脉象使用，分割)",
 					"type": "string"
 				},
 				"receptionDoctorId": {
@@ -43428,7 +43428,7 @@
 					"type": "number"
 				},
 				"tongueImage": {
-					"title": "脉象 (多个脉象使用，分割)",
+					"title": "舌象 (多个舌象使用，分割)",
 					"type": "string"
 				},
 				"updateTime": {
@@ -47342,7 +47342,7 @@
 					"type": "string"
 				},
 				"pulseCondition": {
-					"title": "舌象 (多个舌象使用，分割)",
+					"title": "脉象 (多个脉象使用，分割)",
 					"type": "string"
 				},
 				"receptionDoctorId": {
@@ -47382,7 +47382,7 @@
 					"type": "number"
 				},
 				"tongueImage": {
-					"title": "脉象 (多个脉象使用，分割)",
+					"title": "舌象 (多个舌象使用，分割)",
 					"type": "string"
 				},
 				"weight": {

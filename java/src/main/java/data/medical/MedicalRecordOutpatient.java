@@ -2424,7 +2424,7 @@ public final class MedicalRecordOutpatient {
 
     /**
      * <pre>
-     *舌象 (多个舌象使用，分割)
+     *脉象 (多个脉象使用，分割)
      * </pre>
      *
      * <code>string pulseCondition = 70;</code>
@@ -2433,7 +2433,7 @@ public final class MedicalRecordOutpatient {
     java.lang.String getPulseCondition();
     /**
      * <pre>
-     *舌象 (多个舌象使用，分割)
+     *脉象 (多个脉象使用，分割)
      * </pre>
      *
      * <code>string pulseCondition = 70;</code>
@@ -2444,7 +2444,7 @@ public final class MedicalRecordOutpatient {
 
     /**
      * <pre>
-     *脉象 (多个脉象使用，分割)
+     *舌象 (多个舌象使用，分割)
      * </pre>
      *
      * <code>string tongueImage = 71;</code>
@@ -2453,7 +2453,7 @@ public final class MedicalRecordOutpatient {
     java.lang.String getTongueImage();
     /**
      * <pre>
-     *脉象 (多个脉象使用，分割)
+     *舌象 (多个舌象使用，分割)
      * </pre>
      *
      * <code>string tongueImage = 71;</code>
@@ -5389,7 +5389,7 @@ public final class MedicalRecordOutpatient {
     private volatile java.lang.Object pulseCondition_ = "";
     /**
      * <pre>
-     *舌象 (多个舌象使用，分割)
+     *脉象 (多个脉象使用，分割)
      * </pre>
      *
      * <code>string pulseCondition = 70;</code>
@@ -5410,7 +5410,7 @@ public final class MedicalRecordOutpatient {
     }
     /**
      * <pre>
-     *舌象 (多个舌象使用，分割)
+     *脉象 (多个脉象使用，分割)
      * </pre>
      *
      * <code>string pulseCondition = 70;</code>
@@ -5436,7 +5436,7 @@ public final class MedicalRecordOutpatient {
     private volatile java.lang.Object tongueImage_ = "";
     /**
      * <pre>
-     *脉象 (多个脉象使用，分割)
+     *舌象 (多个舌象使用，分割)
      * </pre>
      *
      * <code>string tongueImage = 71;</code>
@@ -5457,7 +5457,7 @@ public final class MedicalRecordOutpatient {
     }
     /**
      * <pre>
-     *脉象 (多个脉象使用，分割)
+     *舌象 (多个舌象使用，分割)
      * </pre>
      *
      * <code>string tongueImage = 71;</code>
@@ -13228,7 +13228,7 @@ public final class MedicalRecordOutpatient {
       private java.lang.Object pulseCondition_ = "";
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 70;</code>
@@ -13248,7 +13248,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 70;</code>
@@ -13269,7 +13269,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 70;</code>
@@ -13286,7 +13286,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 70;</code>
@@ -13300,7 +13300,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 70;</code>
@@ -13320,7 +13320,7 @@ public final class MedicalRecordOutpatient {
       private java.lang.Object tongueImage_ = "";
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 71;</code>
@@ -13340,7 +13340,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 71;</code>
@@ -13361,7 +13361,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 71;</code>
@@ -13378,7 +13378,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 71;</code>
@@ -13392,7 +13392,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 71;</code>
@@ -15489,7 +15489,7 @@ public final class MedicalRecordOutpatient {
 
     /**
      * <pre>
-     *舌象 (多个舌象使用，分割)
+     *脉象 (多个脉象使用，分割)
      * </pre>
      *
      * <code>string pulseCondition = 67;</code>
@@ -15498,7 +15498,7 @@ public final class MedicalRecordOutpatient {
     java.lang.String getPulseCondition();
     /**
      * <pre>
-     *舌象 (多个舌象使用，分割)
+     *脉象 (多个脉象使用，分割)
      * </pre>
      *
      * <code>string pulseCondition = 67;</code>
@@ -15509,7 +15509,7 @@ public final class MedicalRecordOutpatient {
 
     /**
      * <pre>
-     *脉象 (多个脉象使用，分割)
+     *舌象 (多个舌象使用，分割)
      * </pre>
      *
      * <code>string tongueImage = 68;</code>
@@ -15518,7 +15518,7 @@ public final class MedicalRecordOutpatient {
     java.lang.String getTongueImage();
     /**
      * <pre>
-     *脉象 (多个脉象使用，分割)
+     *舌象 (多个舌象使用，分割)
      * </pre>
      *
      * <code>string tongueImage = 68;</code>
@@ -18343,7 +18343,7 @@ public final class MedicalRecordOutpatient {
     private volatile java.lang.Object pulseCondition_ = "";
     /**
      * <pre>
-     *舌象 (多个舌象使用，分割)
+     *脉象 (多个脉象使用，分割)
      * </pre>
      *
      * <code>string pulseCondition = 67;</code>
@@ -18364,7 +18364,7 @@ public final class MedicalRecordOutpatient {
     }
     /**
      * <pre>
-     *舌象 (多个舌象使用，分割)
+     *脉象 (多个脉象使用，分割)
      * </pre>
      *
      * <code>string pulseCondition = 67;</code>
@@ -18390,7 +18390,7 @@ public final class MedicalRecordOutpatient {
     private volatile java.lang.Object tongueImage_ = "";
     /**
      * <pre>
-     *脉象 (多个脉象使用，分割)
+     *舌象 (多个舌象使用，分割)
      * </pre>
      *
      * <code>string tongueImage = 68;</code>
@@ -18411,7 +18411,7 @@ public final class MedicalRecordOutpatient {
     }
     /**
      * <pre>
-     *脉象 (多个脉象使用，分割)
+     *舌象 (多个舌象使用，分割)
      * </pre>
      *
      * <code>string tongueImage = 68;</code>
@@ -25882,7 +25882,7 @@ public final class MedicalRecordOutpatient {
       private java.lang.Object pulseCondition_ = "";
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 67;</code>
@@ -25902,7 +25902,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 67;</code>
@@ -25923,7 +25923,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 67;</code>
@@ -25940,7 +25940,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 67;</code>
@@ -25954,7 +25954,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 67;</code>
@@ -25974,7 +25974,7 @@ public final class MedicalRecordOutpatient {
       private java.lang.Object tongueImage_ = "";
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 68;</code>
@@ -25994,7 +25994,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 68;</code>
@@ -26015,7 +26015,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 68;</code>
@@ -26032,7 +26032,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 68;</code>
@@ -26046,7 +26046,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 68;</code>
@@ -27840,7 +27840,7 @@ public final class MedicalRecordOutpatient {
 
     /**
      * <pre>
-     *舌象 (多个舌象使用，分割)
+     *脉象 (多个脉象使用，分割)
      * </pre>
      *
      * <code>string pulseCondition = 68;</code>
@@ -27849,7 +27849,7 @@ public final class MedicalRecordOutpatient {
     java.lang.String getPulseCondition();
     /**
      * <pre>
-     *舌象 (多个舌象使用，分割)
+     *脉象 (多个脉象使用，分割)
      * </pre>
      *
      * <code>string pulseCondition = 68;</code>
@@ -27860,7 +27860,7 @@ public final class MedicalRecordOutpatient {
 
     /**
      * <pre>
-     *脉象 (多个脉象使用，分割)
+     *舌象 (多个舌象使用，分割)
      * </pre>
      *
      * <code>string tongueImage = 69;</code>
@@ -27869,7 +27869,7 @@ public final class MedicalRecordOutpatient {
     java.lang.String getTongueImage();
     /**
      * <pre>
-     *脉象 (多个脉象使用，分割)
+     *舌象 (多个舌象使用，分割)
      * </pre>
      *
      * <code>string tongueImage = 69;</code>
@@ -30709,7 +30709,7 @@ public final class MedicalRecordOutpatient {
     private volatile java.lang.Object pulseCondition_ = "";
     /**
      * <pre>
-     *舌象 (多个舌象使用，分割)
+     *脉象 (多个脉象使用，分割)
      * </pre>
      *
      * <code>string pulseCondition = 68;</code>
@@ -30730,7 +30730,7 @@ public final class MedicalRecordOutpatient {
     }
     /**
      * <pre>
-     *舌象 (多个舌象使用，分割)
+     *脉象 (多个脉象使用，分割)
      * </pre>
      *
      * <code>string pulseCondition = 68;</code>
@@ -30756,7 +30756,7 @@ public final class MedicalRecordOutpatient {
     private volatile java.lang.Object tongueImage_ = "";
     /**
      * <pre>
-     *脉象 (多个脉象使用，分割)
+     *舌象 (多个舌象使用，分割)
      * </pre>
      *
      * <code>string tongueImage = 69;</code>
@@ -30777,7 +30777,7 @@ public final class MedicalRecordOutpatient {
     }
     /**
      * <pre>
-     *脉象 (多个脉象使用，分割)
+     *舌象 (多个舌象使用，分割)
      * </pre>
      *
      * <code>string tongueImage = 69;</code>
@@ -38316,7 +38316,7 @@ public final class MedicalRecordOutpatient {
       private java.lang.Object pulseCondition_ = "";
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 68;</code>
@@ -38336,7 +38336,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 68;</code>
@@ -38357,7 +38357,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 68;</code>
@@ -38374,7 +38374,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 68;</code>
@@ -38388,7 +38388,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *舌象 (多个舌象使用，分割)
+       *脉象 (多个脉象使用，分割)
        * </pre>
        *
        * <code>string pulseCondition = 68;</code>
@@ -38408,7 +38408,7 @@ public final class MedicalRecordOutpatient {
       private java.lang.Object tongueImage_ = "";
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 69;</code>
@@ -38428,7 +38428,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 69;</code>
@@ -38449,7 +38449,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 69;</code>
@@ -38466,7 +38466,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 69;</code>
@@ -38480,7 +38480,7 @@ public final class MedicalRecordOutpatient {
       }
       /**
        * <pre>
-       *脉象 (多个脉象使用，分割)
+       *舌象 (多个舌象使用，分割)
        * </pre>
        *
        * <code>string tongueImage = 69;</code>

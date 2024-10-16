@@ -474,11 +474,11 @@
         },
         "pulseCondition": {
           "type": "string",
-          "title": "舌象 (多个舌象使用，分割)"
+          "title": "脉象 (多个脉象使用，分割)"
         },
         "tongueImage": {
           "type": "string",
-          "title": "脉象 (多个脉象使用，分割)"
+          "title": "舌象 (多个舌象使用，分割)"
         }
       }
     },
@@ -880,11 +880,11 @@
         },
         "pulseCondition": {
           "type": "string",
-          "title": "舌象 (多个舌象使用，分割)"
+          "title": "脉象 (多个脉象使用，分割)"
         },
         "tongueImage": {
           "type": "string",
-          "title": "脉象 (多个脉象使用，分割)"
+          "title": "舌象 (多个舌象使用，分割)"
         }
       }
     },
@@ -1174,11 +1174,11 @@
         },
         "pulseCondition": {
           "type": "string",
-          "title": "舌象 (多个舌象使用，分割)"
+          "title": "脉象 (多个脉象使用，分割)"
         },
         "tongueImage": {
           "type": "string",
-          "title": "脉象 (多个脉象使用，分割)"
+          "title": "舌象 (多个舌象使用，分割)"
         }
       }
     },
