@@ -72,17 +72,17 @@ message GetQuestionnaireResultListResponse{
 message QuestionnaireListReq{
   //问卷编码
   string question_type = 1;
-  //问卷编码名称
-  string question_type_name = 2;
   //检查id
-  string check_id = 3;
+  string check_id = 2;
 }
 
 message QuestionnaireListResponse{
   //子项分组
   string sub_group = 1;
+  //问卷编码名称
+  string questionnaire_name = 2;
   //问题列表
-  repeated questionList question_list = 2;
+  repeated questionList question_list = 3;
 }
 
 message SubmitQuestionnaireReq{
