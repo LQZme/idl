@@ -7700,7 +7700,7 @@ public final class TonguePulseOuterClass {
       "\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\022\n\ncode_mutex\030\003" +
       " \001(\t\022\014\n\004type\030\004 \001(\003\".\n\017GetMutexRequest\022\014\n" +
       "\004type\030\001 \001(\003\022\r\n\005codes\030\002 \003(\t\"!\n\020GetMutexRe" +
-      "sponse\022\r\n\005codes\030\001 \003(\t2\311\006\n\022TonguePulseSer" +
+      "sponse\022\r\n\005codes\030\001 \003(\t2\314\006\n\022TonguePulseSer" +
       "vice\022e\n\004List\022 .apollo.tongue_pulse.ListR" +
       "equest\032!.apollo.tongue_pulse.ListRespons" +
       "e\"\030\202\323\344\223\002\022\022\020/v1/tongue_pulse\022i\n\006Create\022 ." +
@@ -7718,13 +7718,13 @@ public final class TonguePulseOuterClass {
       "onguePulse\022\'.apollo.tongue_pulse.GetAiTo" +
       "ngueRequest\032-.apollo.tongue_pulse.GetAiT" +
       "onguePulseResponse\"(\202\323\344\223\002\"\022 /v1/tongue_p" +
-      "ulse/ai_tongue_pulse\022{\n\010GetMutex\022$.apoll" +
+      "ulse/ai_tongue_pulse\022~\n\010GetMutex\022$.apoll" +
       "o.tongue_pulse.GetMutexRequest\032%.apollo." +
-      "tongue_pulse.GetMutexResponse\"\"\202\323\344\223\002\034\"\032/" +
-      "v1/tongue_pulse/get_mutexBb\n\022apollo.tong" +
-      "uePulseB\025TonguePulseOuterClassZ5gitlab.y" +
-      "zygs.com/physician/idl/go/apollo/tongue_" +
-      "pulseb\006proto3"
+      "tongue_pulse.GetMutexResponse\"%\202\323\344\223\002\037\"\032/" +
+      "v1/tongue_pulse/get_mutex:\001*Bb\n\022apollo.t" +
+      "onguePulseB\025TonguePulseOuterClassZ5gitla" +
+      "b.yzygs.com/physician/idl/go/apollo/tong" +
+      "ue_pulseb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

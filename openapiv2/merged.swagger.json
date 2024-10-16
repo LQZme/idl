@@ -24128,21 +24128,12 @@
 				"operationId": "TonguePulseService_GetMutex",
 				"parameters": [
 					{
-						"format": "int64",
-						"in": "query",
-						"name": "type",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"collectionFormat": "multi",
-						"in": "query",
-						"items": {
-							"type": "string"
-						},
-						"name": "codes",
-						"required": false,
-						"type": "array"
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/tongue_pulseGetMutexRequest"
+						}
 					}
 				],
 				"responses": {
@@ -58869,6 +58860,21 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"tongue_pulseGetMutexRequest": {
+			"properties": {
+				"codes": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
+				},
+				"type": {
+					"format": "int64",
+					"type": "string"
 				}
 			},
 			"type": "object"

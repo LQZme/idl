@@ -209,21 +209,12 @@
         },
         "parameters": [
           {
-            "name": "type",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
-          },
-          {
-            "name": "codes",
-            "in": "query",
-            "required": false,
-            "type": "array",
-            "items": {
-              "type": "string"
-            },
-            "collectionFormat": "multi"
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/tongue_pulseGetMutexRequest"
+            }
           }
         ],
         "tags": [
@@ -309,6 +300,21 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/tongue_pulseTonguePulse"
+          }
+        }
+      }
+    },
+    "tongue_pulseGetMutexRequest": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "format": "int64"
+        },
+        "codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
           }
         }
       }
