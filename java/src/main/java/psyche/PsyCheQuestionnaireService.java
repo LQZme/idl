@@ -16071,22 +16071,23 @@ public final class PsyCheQuestionnaireService {
       "\030\003 \001(\t\022\025\n\rquestion_code\030\004 \001(\t\022(\n\013option_" +
       "list\030\005 \003(\0132\023.perseus.optionList\"G\n\noptio" +
       "nList\022\023\n\013option_code\030\001 \001(\t\022\023\n\013option_nam" +
-      "e\030\002 \001(\t\022\017\n\007checked\030\003 \001(\0102\215\004\n\024Questionnai" +
+      "e\030\002 \001(\t\022\017\n\007checked\030\003 \001(\0102\221\004\n\024Questionnai" +
       "reService\022v\n\021QuestionnaireList\022\035.perseus" +
       ".QuestionnaireListReq\032\".perseus.Question" +
       "naireListResponse\"\036\202\323\344\223\002\030\022\026/v1/questionn" +
-      "aire/list\022~\n\023SubmitQuestionnaire\022\037.perse" +
-      "us.SubmitQuestionnaireReq\032$.perseus.Subm" +
-      "itQuestionnaireResponse\" \202\323\344\223\002\032\"\030/v1/que" +
-      "stionnaire/submit\022\207\001\n\026GetQuestionnaireDe" +
-      "tail\022\".perseus.GetQuestionnaireDetailReq" +
-      "\032\'.perseus.GetQuestionnaireDetailRespons" +
-      "e\" \202\323\344\223\002\032\022\030/v1/questionnaire/detail\022s\n\032G" +
-      "etQuestionnaireResultList\022&.perseus.GetQ" +
-      "uestionnaireResultListReq\032+.perseus.GetQ" +
-      "uestionnaireResultListResponse\"\000BN\n\006psyc" +
-      "heB\032PsyCheQuestionnaireServiceZ(gitlab.y" +
-      "zygs.com/physician/idl/go/psycheb\006proto3"
+      "aire/list\022\201\001\n\023SubmitQuestionnaire\022\037.pers" +
+      "eus.SubmitQuestionnaireReq\032$.perseus.Sub" +
+      "mitQuestionnaireResponse\"#\202\323\344\223\002\035\"\030/v1/qu" +
+      "estionnaire/submit:\001*\022\207\001\n\026GetQuestionnai" +
+      "reDetail\022\".perseus.GetQuestionnaireDetai" +
+      "lReq\032\'.perseus.GetQuestionnaireDetailRes" +
+      "ponse\" \202\323\344\223\002\032\022\030/v1/questionnaire/detail\022" +
+      "s\n\032GetQuestionnaireResultList\022&.perseus." +
+      "GetQuestionnaireResultListReq\032+.perseus." +
+      "GetQuestionnaireResultListResponse\"\000BN\n\006" +
+      "psycheB\032PsyCheQuestionnaireServiceZ(gitl" +
+      "ab.yzygs.com/physician/idl/go/psycheb\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

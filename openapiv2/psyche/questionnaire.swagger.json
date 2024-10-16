@@ -107,32 +107,12 @@
         },
         "parameters": [
           {
-            "name": "check_id",
-            "description": "检查id",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "patient_id",
-            "description": "患者id",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "question_type",
-            "description": "问卷类型",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "sub_group",
-            "description": "子项分组",
-            "in": "query",
-            "required": false,
-            "type": "string"
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/perseusSubmitQuestionnaireReq"
+            }
           }
         ],
         "tags": [
@@ -265,6 +245,35 @@
             "$ref": "#/definitions/perseusquestionList"
           },
           "title": "问题列表"
+        }
+      }
+    },
+    "perseusSubmitQuestionnaireReq": {
+      "type": "object",
+      "properties": {
+        "check_id": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "question_type": {
+          "type": "string",
+          "title": "问卷类型"
+        },
+        "sub_group": {
+          "type": "string",
+          "title": "子项分组"
+        },
+        "answer_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusanswerList"
+          },
+          "title": "答案列表"
         }
       }
     },
