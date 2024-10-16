@@ -16,34 +16,34 @@ public final class PatientRelationshipServiceGrpc {
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.PatientRelationship,
-      com.google.protobuf.Empty> getCreateMethod;
+      com.google.protobuf.Empty> getCreateUpdateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "Create",
+      fullMethodName = SERVICE_NAME + '/' + "CreateUpdate",
       requestType = apollo.patient.PatientOuterClass.PatientRelationship.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.PatientRelationship,
-      com.google.protobuf.Empty> getCreateMethod() {
-    io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.PatientRelationship, com.google.protobuf.Empty> getCreateMethod;
-    if ((getCreateMethod = PatientRelationshipServiceGrpc.getCreateMethod) == null) {
+      com.google.protobuf.Empty> getCreateUpdateMethod() {
+    io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.PatientRelationship, com.google.protobuf.Empty> getCreateUpdateMethod;
+    if ((getCreateUpdateMethod = PatientRelationshipServiceGrpc.getCreateUpdateMethod) == null) {
       synchronized (PatientRelationshipServiceGrpc.class) {
-        if ((getCreateMethod = PatientRelationshipServiceGrpc.getCreateMethod) == null) {
-          PatientRelationshipServiceGrpc.getCreateMethod = getCreateMethod =
+        if ((getCreateUpdateMethod = PatientRelationshipServiceGrpc.getCreateUpdateMethod) == null) {
+          PatientRelationshipServiceGrpc.getCreateUpdateMethod = getCreateUpdateMethod =
               io.grpc.MethodDescriptor.<apollo.patient.PatientOuterClass.PatientRelationship, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Create"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdate"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.patient.PatientOuterClass.PatientRelationship.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new PatientRelationshipServiceMethodDescriptorSupplier("Create"))
+              .setSchemaDescriptor(new PatientRelationshipServiceMethodDescriptorSupplier("CreateUpdate"))
               .build();
         }
       }
     }
-    return getCreateMethod;
+    return getCreateUpdateMethod;
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.CreateRelationshipRequest,
@@ -170,6 +170,68 @@ public final class PatientRelationshipServiceGrpc {
     return getVerifyPhoneBindingMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.VerifyPatientRelationshipRequest,
+      apollo.patient.PatientOuterClass.VerifyPatientRelationshipResponse> getVerifyPatientRelationshipMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "VerifyPatientRelationship",
+      requestType = apollo.patient.PatientOuterClass.VerifyPatientRelationshipRequest.class,
+      responseType = apollo.patient.PatientOuterClass.VerifyPatientRelationshipResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.VerifyPatientRelationshipRequest,
+      apollo.patient.PatientOuterClass.VerifyPatientRelationshipResponse> getVerifyPatientRelationshipMethod() {
+    io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.VerifyPatientRelationshipRequest, apollo.patient.PatientOuterClass.VerifyPatientRelationshipResponse> getVerifyPatientRelationshipMethod;
+    if ((getVerifyPatientRelationshipMethod = PatientRelationshipServiceGrpc.getVerifyPatientRelationshipMethod) == null) {
+      synchronized (PatientRelationshipServiceGrpc.class) {
+        if ((getVerifyPatientRelationshipMethod = PatientRelationshipServiceGrpc.getVerifyPatientRelationshipMethod) == null) {
+          PatientRelationshipServiceGrpc.getVerifyPatientRelationshipMethod = getVerifyPatientRelationshipMethod =
+              io.grpc.MethodDescriptor.<apollo.patient.PatientOuterClass.VerifyPatientRelationshipRequest, apollo.patient.PatientOuterClass.VerifyPatientRelationshipResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "VerifyPatientRelationship"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.patient.PatientOuterClass.VerifyPatientRelationshipRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.patient.PatientOuterClass.VerifyPatientRelationshipResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new PatientRelationshipServiceMethodDescriptorSupplier("VerifyPatientRelationship"))
+              .build();
+        }
+      }
+    }
+    return getVerifyPatientRelationshipMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.VerifyReportPatientPhoneRequest,
+      apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse> getVerifyReportPatientPhoneMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "VerifyReportPatientPhone",
+      requestType = apollo.patient.PatientOuterClass.VerifyReportPatientPhoneRequest.class,
+      responseType = apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.VerifyReportPatientPhoneRequest,
+      apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse> getVerifyReportPatientPhoneMethod() {
+    io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.VerifyReportPatientPhoneRequest, apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse> getVerifyReportPatientPhoneMethod;
+    if ((getVerifyReportPatientPhoneMethod = PatientRelationshipServiceGrpc.getVerifyReportPatientPhoneMethod) == null) {
+      synchronized (PatientRelationshipServiceGrpc.class) {
+        if ((getVerifyReportPatientPhoneMethod = PatientRelationshipServiceGrpc.getVerifyReportPatientPhoneMethod) == null) {
+          PatientRelationshipServiceGrpc.getVerifyReportPatientPhoneMethod = getVerifyReportPatientPhoneMethod =
+              io.grpc.MethodDescriptor.<apollo.patient.PatientOuterClass.VerifyReportPatientPhoneRequest, apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "VerifyReportPatientPhone"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.patient.PatientOuterClass.VerifyReportPatientPhoneRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new PatientRelationshipServiceMethodDescriptorSupplier("VerifyReportPatientPhone"))
+              .build();
+        }
+      }
+    }
+    return getVerifyReportPatientPhoneMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -220,9 +282,9 @@ public final class PatientRelationshipServiceGrpc {
 
     /**
      */
-    public void create(apollo.patient.PatientOuterClass.PatientRelationship request,
+    public void createUpdate(apollo.patient.PatientOuterClass.PatientRelationship request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMethod(), responseObserver);
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdateMethod(), responseObserver);
     }
 
     /**
@@ -265,15 +327,35 @@ public final class PatientRelationshipServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getVerifyPhoneBindingMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 校验就诊人是否已存在
+     * </pre>
+     */
+    public void verifyPatientRelationship(apollo.patient.PatientOuterClass.VerifyPatientRelationshipRequest request,
+        io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.VerifyPatientRelationshipResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getVerifyPatientRelationshipMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 校验报告患者手机号是否存在
+     * </pre>
+     */
+    public void verifyReportPatientPhone(apollo.patient.PatientOuterClass.VerifyReportPatientPhoneRequest request,
+        io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getVerifyReportPatientPhoneMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
-            getCreateMethod(),
+            getCreateUpdateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.patient.PatientOuterClass.PatientRelationship,
                 com.google.protobuf.Empty>(
-                  this, METHODID_CREATE)))
+                  this, METHODID_CREATE_UPDATE)))
           .addMethod(
             getCreatePatientRelationshipMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -302,6 +384,20 @@ public final class PatientRelationshipServiceGrpc {
                 apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest,
                 apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse>(
                   this, METHODID_VERIFY_PHONE_BINDING)))
+          .addMethod(
+            getVerifyPatientRelationshipMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.patient.PatientOuterClass.VerifyPatientRelationshipRequest,
+                apollo.patient.PatientOuterClass.VerifyPatientRelationshipResponse>(
+                  this, METHODID_VERIFY_PATIENT_RELATIONSHIP)))
+          .addMethod(
+            getVerifyReportPatientPhoneMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.patient.PatientOuterClass.VerifyReportPatientPhoneRequest,
+                apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse>(
+                  this, METHODID_VERIFY_REPORT_PATIENT_PHONE)))
           .build();
     }
   }
@@ -322,10 +418,10 @@ public final class PatientRelationshipServiceGrpc {
 
     /**
      */
-    public void create(apollo.patient.PatientOuterClass.PatientRelationship request,
+    public void createUpdate(apollo.patient.PatientOuterClass.PatientRelationship request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getCreateMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -371,6 +467,28 @@ public final class PatientRelationshipServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getVerifyPhoneBindingMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 校验就诊人是否已存在
+     * </pre>
+     */
+    public void verifyPatientRelationship(apollo.patient.PatientOuterClass.VerifyPatientRelationshipRequest request,
+        io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.VerifyPatientRelationshipResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getVerifyPatientRelationshipMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 校验报告患者手机号是否存在
+     * </pre>
+     */
+    public void verifyReportPatientPhone(apollo.patient.PatientOuterClass.VerifyReportPatientPhoneRequest request,
+        io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getVerifyReportPatientPhoneMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -389,9 +507,9 @@ public final class PatientRelationshipServiceGrpc {
 
     /**
      */
-    public com.google.protobuf.Empty create(apollo.patient.PatientOuterClass.PatientRelationship request) {
+    public com.google.protobuf.Empty createUpdate(apollo.patient.PatientOuterClass.PatientRelationship request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getCreateMethod(), getCallOptions(), request);
+          getChannel(), getCreateUpdateMethod(), getCallOptions(), request);
     }
 
     /**
@@ -433,6 +551,26 @@ public final class PatientRelationshipServiceGrpc {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getVerifyPhoneBindingMethod(), getCallOptions(), request);
     }
+
+    /**
+     * <pre>
+     * 校验就诊人是否已存在
+     * </pre>
+     */
+    public apollo.patient.PatientOuterClass.VerifyPatientRelationshipResponse verifyPatientRelationship(apollo.patient.PatientOuterClass.VerifyPatientRelationshipRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getVerifyPatientRelationshipMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 校验报告患者手机号是否存在
+     * </pre>
+     */
+    public apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse verifyReportPatientPhone(apollo.patient.PatientOuterClass.VerifyReportPatientPhoneRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getVerifyReportPatientPhoneMethod(), getCallOptions(), request);
+    }
   }
 
   /**
@@ -451,10 +589,10 @@ public final class PatientRelationshipServiceGrpc {
 
     /**
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> create(
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createUpdate(
         apollo.patient.PatientOuterClass.PatientRelationship request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getCreateMethod(), getCallOptions()), request);
+          getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request);
     }
 
     /**
@@ -500,13 +638,37 @@ public final class PatientRelationshipServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getVerifyPhoneBindingMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 校验就诊人是否已存在
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.patient.PatientOuterClass.VerifyPatientRelationshipResponse> verifyPatientRelationship(
+        apollo.patient.PatientOuterClass.VerifyPatientRelationshipRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getVerifyPatientRelationshipMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 校验报告患者手机号是否存在
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse> verifyReportPatientPhone(
+        apollo.patient.PatientOuterClass.VerifyReportPatientPhoneRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getVerifyReportPatientPhoneMethod(), getCallOptions()), request);
+    }
   }
 
-  private static final int METHODID_CREATE = 0;
+  private static final int METHODID_CREATE_UPDATE = 0;
   private static final int METHODID_CREATE_PATIENT_RELATIONSHIP = 1;
   private static final int METHODID_UPDATE_PATIENT_RELATIONSHIP = 2;
   private static final int METHODID_LIST_PATIENT_RELATIONSHIP = 3;
   private static final int METHODID_VERIFY_PHONE_BINDING = 4;
+  private static final int METHODID_VERIFY_PATIENT_RELATIONSHIP = 5;
+  private static final int METHODID_VERIFY_REPORT_PATIENT_PHONE = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -525,8 +687,8 @@ public final class PatientRelationshipServiceGrpc {
     @java.lang.SuppressWarnings("unchecked")
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
-        case METHODID_CREATE:
-          serviceImpl.create((apollo.patient.PatientOuterClass.PatientRelationship) request,
+        case METHODID_CREATE_UPDATE:
+          serviceImpl.createUpdate((apollo.patient.PatientOuterClass.PatientRelationship) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_CREATE_PATIENT_RELATIONSHIP:
@@ -544,6 +706,14 @@ public final class PatientRelationshipServiceGrpc {
         case METHODID_VERIFY_PHONE_BINDING:
           serviceImpl.verifyPhoneBinding((apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest) request,
               (io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse>) responseObserver);
+          break;
+        case METHODID_VERIFY_PATIENT_RELATIONSHIP:
+          serviceImpl.verifyPatientRelationship((apollo.patient.PatientOuterClass.VerifyPatientRelationshipRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.VerifyPatientRelationshipResponse>) responseObserver);
+          break;
+        case METHODID_VERIFY_REPORT_PATIENT_PHONE:
+          serviceImpl.verifyReportPatientPhone((apollo.patient.PatientOuterClass.VerifyReportPatientPhoneRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.VerifyReportPatientPhoneResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -606,11 +776,13 @@ public final class PatientRelationshipServiceGrpc {
         if (result == null) {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new PatientRelationshipServiceFileDescriptorSupplier())
-              .addMethod(getCreateMethod())
+              .addMethod(getCreateUpdateMethod())
               .addMethod(getCreatePatientRelationshipMethod())
               .addMethod(getUpdatePatientRelationshipMethod())
               .addMethod(getListPatientRelationshipMethod())
               .addMethod(getVerifyPhoneBindingMethod())
+              .addMethod(getVerifyPatientRelationshipMethod())
+              .addMethod(getVerifyReportPatientPhoneMethod())
               .build();
         }
       }

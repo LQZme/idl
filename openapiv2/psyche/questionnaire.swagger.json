@@ -1,0 +1,417 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "psyche/questionnaire.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "QuestionnaireService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/questionnaire/detail": {
+      "get": {
+        "summary": "获取检查下问卷填写详情",
+        "operationId": "QuestionnaireService_GetQuestionnaireDetail",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusGetQuestionnaireDetailResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "description": "检查id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "QuestionnaireService"
+        ]
+      }
+    },
+    "/v1/questionnaire/list": {
+      "get": {
+        "summary": "获取问题模板",
+        "operationId": "QuestionnaireService_QuestionnaireList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusQuestionnaireListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "question_type",
+            "description": "问卷编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "check_id",
+            "description": "检查id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "QuestionnaireService"
+        ]
+      }
+    },
+    "/v1/questionnaire/submit": {
+      "post": {
+        "summary": "提交问题",
+        "operationId": "QuestionnaireService_SubmitQuestionnaire",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusSubmitQuestionnaireResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "description": "检查id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patient_id",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "question_type",
+            "description": "问卷类型",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "sub_group",
+            "description": "子项分组",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "QuestionnaireService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "GetQuestionnaireResultListResponsequestionnaireResultList": {
+      "type": "object",
+      "properties": {
+        "score": {
+          "type": "integer",
+          "format": "int32",
+          "title": "分值"
+        },
+        "levelCode": {
+          "type": "string",
+          "title": "风险编码"
+        },
+        "level": {
+          "type": "string",
+          "title": "风险级别"
+        },
+        "description": {
+          "type": "string",
+          "title": "描述"
+        },
+        "stageNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "阶段"
+        },
+        "moduleCode": {
+          "type": "string",
+          "title": "模块编码"
+        }
+      }
+    },
+    "SubmitQuestionnaireResponseinfoList": {
+      "type": "object",
+      "properties": {
+        "stage_number": {
+          "type": "string",
+          "title": "阶段序号"
+        },
+        "sub_group": {
+          "type": "string",
+          "title": "子项分组"
+        },
+        "score": {
+          "type": "integer",
+          "format": "int32",
+          "title": "分值"
+        },
+        "levelCode": {
+          "type": "string",
+          "title": "风险编码"
+        },
+        "level": {
+          "type": "string",
+          "title": "风险级别"
+        },
+        "description": {
+          "type": "string",
+          "title": "描述"
+        }
+      }
+    },
+    "SubmitQuestionnaireResponseremainCheckList": {
+      "type": "object",
+      "properties": {
+        "check_id": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "questionnaire_code": {
+          "type": "string",
+          "title": "问卷类型编码"
+        },
+        "questionnaire_name": {
+          "type": "string",
+          "title": "问卷类型名称"
+        }
+      }
+    },
+    "perseusGetQuestionnaireDetailResponse": {
+      "type": "object",
+      "properties": {
+        "detail_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusQuestionnaireListResponse"
+          }
+        }
+      }
+    },
+    "perseusGetQuestionnaireResultListResponse": {
+      "type": "object",
+      "properties": {
+        "psychology_type_code": {
+          "type": "string"
+        },
+        "psychology_report_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/GetQuestionnaireResultListResponsequestionnaireResultList"
+          }
+        }
+      }
+    },
+    "perseusQuestionnaireListResponse": {
+      "type": "object",
+      "properties": {
+        "sub_group": {
+          "type": "string",
+          "title": "子项分组"
+        },
+        "question_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusquestionList"
+          },
+          "title": "问题列表"
+        }
+      }
+    },
+    "perseusSubmitQuestionnaireResponse": {
+      "type": "object",
+      "properties": {
+        "err_msg": {
+          "type": "string",
+          "title": "错误提示"
+        },
+        "continueFlag": {
+          "type": "boolean",
+          "title": "是否继续"
+        },
+        "nextStageNumber": {
+          "type": "integer",
+          "format": "int32",
+          "title": "下一阶段序号"
+        },
+        "first_description": {
+          "type": "string",
+          "title": "一阶段描述"
+        },
+        "info_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/SubmitQuestionnaireResponseinfoList"
+          },
+          "title": "结论"
+        },
+        "next_questionList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusquestionList"
+          },
+          "title": "下一阶段问题列表"
+        },
+        "remain_check_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/SubmitQuestionnaireResponseremainCheckList"
+          },
+          "title": "剩余待填写的问卷"
+        }
+      }
+    },
+    "perseusanswerList": {
+      "type": "object",
+      "properties": {
+        "question_order": {
+          "type": "integer",
+          "format": "int32",
+          "title": "问题序号"
+        },
+        "question_code": {
+          "type": "string",
+          "title": "问题编码"
+        },
+        "option_code": {
+          "type": "string",
+          "title": "选项编码"
+        },
+        "stage_number": {
+          "type": "integer",
+          "format": "int32",
+          "title": "问题阶段"
+        }
+      }
+    },
+    "perseusoptionList": {
+      "type": "object",
+      "properties": {
+        "option_code": {
+          "type": "string",
+          "title": "选项编码"
+        },
+        "option_name": {
+          "type": "string",
+          "title": "选项名称"
+        },
+        "checked": {
+          "type": "boolean",
+          "title": "是否选中"
+        }
+      }
+    },
+    "perseusquestionList": {
+      "type": "object",
+      "properties": {
+        "stage_number": {
+          "type": "integer",
+          "format": "int32",
+          "title": "问题阶段"
+        },
+        "question_order": {
+          "type": "integer",
+          "format": "int32",
+          "title": "问题序号"
+        },
+        "question": {
+          "type": "string",
+          "title": "问题名称"
+        },
+        "question_code": {
+          "type": "string",
+          "title": "问题编码"
+        },
+        "option_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusoptionList"
+          },
+          "title": "可选项"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

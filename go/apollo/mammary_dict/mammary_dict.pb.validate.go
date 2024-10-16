@@ -701,6 +701,8 @@ func (m *ArterySource) validate(all bool) error {
 
 	// no validation rules for ArteryDescription
 
+	// no validation rules for RadsLevel
+
 	if len(errors) > 0 {
 		return ArterySourceMultiError(errors)
 	}
@@ -777,3 +779,486 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ArterySourceValidationError{}
+
+// Validate checks the field values on AbnormalHeatSourceRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *AbnormalHeatSourceRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AbnormalHeatSourceRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// AbnormalHeatSourceRequestMultiError, or nil if none found.
+func (m *AbnormalHeatSourceRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AbnormalHeatSourceRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for AreaCode
+
+	// no validation rules for GradeCode
+
+	if len(errors) > 0 {
+		return AbnormalHeatSourceRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// AbnormalHeatSourceRequestMultiError is an error wrapping multiple validation
+// errors returned by AbnormalHeatSourceRequest.ValidateAll() if the
+// designated constraints aren't met.
+type AbnormalHeatSourceRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AbnormalHeatSourceRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AbnormalHeatSourceRequestMultiError) AllErrors() []error { return m }
+
+// AbnormalHeatSourceRequestValidationError is the validation error returned by
+// AbnormalHeatSourceRequest.Validate if the designated constraints aren't met.
+type AbnormalHeatSourceRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AbnormalHeatSourceRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AbnormalHeatSourceRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AbnormalHeatSourceRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AbnormalHeatSourceRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AbnormalHeatSourceRequestValidationError) ErrorName() string {
+	return "AbnormalHeatSourceRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AbnormalHeatSourceRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAbnormalHeatSourceRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AbnormalHeatSourceRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AbnormalHeatSourceRequestValidationError{}
+
+// Validate checks the field values on AbnormalHeatSourceResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *AbnormalHeatSourceResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AbnormalHeatSourceResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// AbnormalHeatSourceResponseMultiError, or nil if none found.
+func (m *AbnormalHeatSourceResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AbnormalHeatSourceResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AbnormalHeatSourceResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AbnormalHeatSourceResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AbnormalHeatSourceResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return AbnormalHeatSourceResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// AbnormalHeatSourceResponseMultiError is an error wrapping multiple
+// validation errors returned by AbnormalHeatSourceResponse.ValidateAll() if
+// the designated constraints aren't met.
+type AbnormalHeatSourceResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AbnormalHeatSourceResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AbnormalHeatSourceResponseMultiError) AllErrors() []error { return m }
+
+// AbnormalHeatSourceResponseValidationError is the validation error returned
+// by AbnormalHeatSourceResponse.Validate if the designated constraints aren't met.
+type AbnormalHeatSourceResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AbnormalHeatSourceResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AbnormalHeatSourceResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AbnormalHeatSourceResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AbnormalHeatSourceResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AbnormalHeatSourceResponseValidationError) ErrorName() string {
+	return "AbnormalHeatSourceResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AbnormalHeatSourceResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAbnormalHeatSourceResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AbnormalHeatSourceResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AbnormalHeatSourceResponseValidationError{}
+
+// Validate checks the field values on AbnormalHeatSourceData with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *AbnormalHeatSourceData) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AbnormalHeatSourceData with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// AbnormalHeatSourceDataMultiError, or nil if none found.
+func (m *AbnormalHeatSourceData) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AbnormalHeatSourceData) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for SourceKey
+
+	for idx, item := range m.GetSourceItem() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AbnormalHeatSourceDataValidationError{
+						field:  fmt.Sprintf("SourceItem[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AbnormalHeatSourceDataValidationError{
+						field:  fmt.Sprintf("SourceItem[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AbnormalHeatSourceDataValidationError{
+					field:  fmt.Sprintf("SourceItem[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return AbnormalHeatSourceDataMultiError(errors)
+	}
+
+	return nil
+}
+
+// AbnormalHeatSourceDataMultiError is an error wrapping multiple validation
+// errors returned by AbnormalHeatSourceData.ValidateAll() if the designated
+// constraints aren't met.
+type AbnormalHeatSourceDataMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AbnormalHeatSourceDataMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AbnormalHeatSourceDataMultiError) AllErrors() []error { return m }
+
+// AbnormalHeatSourceDataValidationError is the validation error returned by
+// AbnormalHeatSourceData.Validate if the designated constraints aren't met.
+type AbnormalHeatSourceDataValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AbnormalHeatSourceDataValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AbnormalHeatSourceDataValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AbnormalHeatSourceDataValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AbnormalHeatSourceDataValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AbnormalHeatSourceDataValidationError) ErrorName() string {
+	return "AbnormalHeatSourceDataValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AbnormalHeatSourceDataValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAbnormalHeatSourceData.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AbnormalHeatSourceDataValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AbnormalHeatSourceDataValidationError{}
+
+// Validate checks the field values on SourceItem with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *SourceItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SourceItem with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in SourceItemMultiError, or
+// nil if none found.
+func (m *SourceItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SourceItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Desc
+
+	// no validation rules for Flag
+
+	if len(errors) > 0 {
+		return SourceItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// SourceItemMultiError is an error wrapping multiple validation errors
+// returned by SourceItem.ValidateAll() if the designated constraints aren't met.
+type SourceItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SourceItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SourceItemMultiError) AllErrors() []error { return m }
+
+// SourceItemValidationError is the validation error returned by
+// SourceItem.Validate if the designated constraints aren't met.
+type SourceItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SourceItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SourceItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SourceItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SourceItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SourceItemValidationError) ErrorName() string { return "SourceItemValidationError" }
+
+// Error satisfies the builtin error interface
+func (e SourceItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSourceItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SourceItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SourceItemValidationError{}

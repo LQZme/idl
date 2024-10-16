@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package hestia.appointment_check_in;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/hestia/appointment_check_in";
+option java_package = "hestia.appointment_check_in";
+option java_outer_classname = "AppointmentCheckInOuterClass";
+
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "apollo/appointment_check_in/appointment_check_in.proto";
+
+
+// 小程序预约登记
+service MiniProgramAppointmentCheckInService {
+  // 查询我的预约列表
+  rpc ListOwn(apollo.appointment_check_in.ListOwnRequest) returns(apollo.appointment_check_in.ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/list_own"
+    };
+  };
+}

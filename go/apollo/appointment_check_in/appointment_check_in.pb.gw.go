@@ -68,18 +68,15 @@ func local_request_AppointmentCheckInService_List_0(ctx context.Context, marshal
 
 }
 
-var (
-	filter_AppointmentCheckInService_ListOwn_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
-)
-
 func request_AppointmentCheckInService_ListOwn_0(ctx context.Context, marshaler runtime.Marshaler, client AppointmentCheckInServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq ListOwnRequest
 	var metadata runtime.ServerMetadata
 
-	if err := req.ParseForm(); err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	newReader, berr := utilities.IOReaderFactory(req.Body)
+	if berr != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_AppointmentCheckInService_ListOwn_0); err != nil {
+	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -92,10 +89,11 @@ func local_request_AppointmentCheckInService_ListOwn_0(ctx context.Context, mars
 	var protoReq ListOwnRequest
 	var metadata runtime.ServerMetadata
 
-	if err := req.ParseForm(); err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	newReader, berr := utilities.IOReaderFactory(req.Body)
+	if berr != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_AppointmentCheckInService_ListOwn_0); err != nil {
+	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -447,7 +445,7 @@ func RegisterAppointmentCheckInServiceHandlerServer(ctx context.Context, mux *ru
 
 	})
 
-	mux.Handle("GET", pattern_AppointmentCheckInService_ListOwn_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_AppointmentCheckInService_ListOwn_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -455,7 +453,7 @@ func RegisterAppointmentCheckInServiceHandlerServer(ctx context.Context, mux *ru
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.appointment_check_in.AppointmentCheckInService/ListOwn", runtime.WithHTTPPathPattern("/v1/appointment_check_in/list_own"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.appointment_check_in.AppointmentCheckInService/ListOwn", runtime.WithHTTPPathPattern("/apollo.appointment_check_in.AppointmentCheckInService/ListOwn"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -760,13 +758,13 @@ func RegisterAppointmentCheckInServiceHandlerClient(ctx context.Context, mux *ru
 
 	})
 
-	mux.Handle("GET", pattern_AppointmentCheckInService_ListOwn_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_AppointmentCheckInService_ListOwn_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.appointment_check_in.AppointmentCheckInService/ListOwn", runtime.WithHTTPPathPattern("/v1/appointment_check_in/list_own"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.appointment_check_in.AppointmentCheckInService/ListOwn", runtime.WithHTTPPathPattern("/apollo.appointment_check_in.AppointmentCheckInService/ListOwn"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -986,7 +984,7 @@ func RegisterAppointmentCheckInServiceHandlerClient(ctx context.Context, mux *ru
 var (
 	pattern_AppointmentCheckInService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "appointment_check_in", "list"}, ""))
 
-	pattern_AppointmentCheckInService_ListOwn_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "appointment_check_in", "list_own"}, ""))
+	pattern_AppointmentCheckInService_ListOwn_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.appointment_check_in.AppointmentCheckInService", "ListOwn"}, ""))
 
 	pattern_AppointmentCheckInService_IsAppointmentDirect_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "appointment_check_in", "is_appointment_direct"}, ""))
 

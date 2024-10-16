@@ -5848,6 +5848,26 @@ public final class MammaryDictClass {
      */
     com.google.protobuf.ByteString
         getArteryDescriptionBytes();
+
+    /**
+     * <pre>
+     *映象等级
+     * </pre>
+     *
+     * <code>string rads_level = 4;</code>
+     * @return The radsLevel.
+     */
+    java.lang.String getRadsLevel();
+    /**
+     * <pre>
+     *映象等级
+     * </pre>
+     *
+     * <code>string rads_level = 4;</code>
+     * @return The bytes for radsLevel.
+     */
+    com.google.protobuf.ByteString
+        getRadsLevelBytes();
   }
   /**
    * Protobuf type {@code apollo.mammary_dict.ArterySource}
@@ -5864,6 +5884,7 @@ public final class MammaryDictClass {
     private ArterySource() {
       riskLevel_ = "";
       arteryDescription_ = "";
+      radsLevel_ = "";
     }
 
     @java.lang.Override
@@ -5991,6 +6012,53 @@ public final class MammaryDictClass {
       }
     }
 
+    public static final int RADS_LEVEL_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object radsLevel_ = "";
+    /**
+     * <pre>
+     *映象等级
+     * </pre>
+     *
+     * <code>string rads_level = 4;</code>
+     * @return The radsLevel.
+     */
+    @java.lang.Override
+    public java.lang.String getRadsLevel() {
+      java.lang.Object ref = radsLevel_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        radsLevel_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *映象等级
+     * </pre>
+     *
+     * <code>string rads_level = 4;</code>
+     * @return The bytes for radsLevel.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRadsLevelBytes() {
+      java.lang.Object ref = radsLevel_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        radsLevel_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -6014,6 +6082,9 @@ public final class MammaryDictClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(arteryDescription_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, arteryDescription_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(radsLevel_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, radsLevel_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -6032,6 +6103,9 @@ public final class MammaryDictClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(arteryDescription_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, arteryDescription_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(radsLevel_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, radsLevel_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -6054,6 +6128,8 @@ public final class MammaryDictClass {
           .equals(other.getRiskLevel())) return false;
       if (!getArteryDescription()
           .equals(other.getArteryDescription())) return false;
+      if (!getRadsLevel()
+          .equals(other.getRadsLevel())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6072,6 +6148,8 @@ public final class MammaryDictClass {
       hash = (53 * hash) + getRiskLevel().hashCode();
       hash = (37 * hash) + ARTERY_DESCRIPTION_FIELD_NUMBER;
       hash = (53 * hash) + getArteryDescription().hashCode();
+      hash = (37 * hash) + RADS_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getRadsLevel().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6206,6 +6284,7 @@ public final class MammaryDictClass {
         id_ = 0L;
         riskLevel_ = "";
         arteryDescription_ = "";
+        radsLevel_ = "";
         return this;
       }
 
@@ -6247,6 +6326,9 @@ public final class MammaryDictClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.arteryDescription_ = arteryDescription_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.radsLevel_ = radsLevel_;
         }
       }
 
@@ -6307,6 +6389,11 @@ public final class MammaryDictClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (!other.getRadsLevel().isEmpty()) {
+          radsLevel_ = other.radsLevel_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -6348,6 +6435,11 @@ public final class MammaryDictClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                radsLevel_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6580,6 +6672,98 @@ public final class MammaryDictClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object radsLevel_ = "";
+      /**
+       * <pre>
+       *映象等级
+       * </pre>
+       *
+       * <code>string rads_level = 4;</code>
+       * @return The radsLevel.
+       */
+      public java.lang.String getRadsLevel() {
+        java.lang.Object ref = radsLevel_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          radsLevel_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *映象等级
+       * </pre>
+       *
+       * <code>string rads_level = 4;</code>
+       * @return The bytes for radsLevel.
+       */
+      public com.google.protobuf.ByteString
+          getRadsLevelBytes() {
+        java.lang.Object ref = radsLevel_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          radsLevel_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *映象等级
+       * </pre>
+       *
+       * <code>string rads_level = 4;</code>
+       * @param value The radsLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRadsLevel(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        radsLevel_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *映象等级
+       * </pre>
+       *
+       * <code>string rads_level = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRadsLevel() {
+        radsLevel_ = getDefaultInstance().getRadsLevel();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *映象等级
+       * </pre>
+       *
+       * <code>string rads_level = 4;</code>
+       * @param value The bytes for radsLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRadsLevelBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        radsLevel_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -6644,6 +6828,3410 @@ public final class MammaryDictClass {
 
   }
 
+  public interface AbnormalHeatSourceRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mammary_dict.AbnormalHeatSourceRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *部位编码
+     * </pre>
+     *
+     * <code>string area_code = 1;</code>
+     * @return The areaCode.
+     */
+    java.lang.String getAreaCode();
+    /**
+     * <pre>
+     *部位编码
+     * </pre>
+     *
+     * <code>string area_code = 1;</code>
+     * @return The bytes for areaCode.
+     */
+    com.google.protobuf.ByteString
+        getAreaCodeBytes();
+
+    /**
+     * <pre>
+     *风险编码
+     * </pre>
+     *
+     * <code>string grade_code = 2;</code>
+     * @return The gradeCode.
+     */
+    java.lang.String getGradeCode();
+    /**
+     * <pre>
+     *风险编码
+     * </pre>
+     *
+     * <code>string grade_code = 2;</code>
+     * @return The bytes for gradeCode.
+     */
+    com.google.protobuf.ByteString
+        getGradeCodeBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.mammary_dict.AbnormalHeatSourceRequest}
+   */
+  public static final class AbnormalHeatSourceRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.mammary_dict.AbnormalHeatSourceRequest)
+      AbnormalHeatSourceRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use AbnormalHeatSourceRequest.newBuilder() to construct.
+    private AbnormalHeatSourceRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private AbnormalHeatSourceRequest() {
+      areaCode_ = "";
+      gradeCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new AbnormalHeatSourceRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest.class, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest.Builder.class);
+    }
+
+    public static final int AREA_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object areaCode_ = "";
+    /**
+     * <pre>
+     *部位编码
+     * </pre>
+     *
+     * <code>string area_code = 1;</code>
+     * @return The areaCode.
+     */
+    @java.lang.Override
+    public java.lang.String getAreaCode() {
+      java.lang.Object ref = areaCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        areaCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *部位编码
+     * </pre>
+     *
+     * <code>string area_code = 1;</code>
+     * @return The bytes for areaCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAreaCodeBytes() {
+      java.lang.Object ref = areaCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        areaCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int GRADE_CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object gradeCode_ = "";
+    /**
+     * <pre>
+     *风险编码
+     * </pre>
+     *
+     * <code>string grade_code = 2;</code>
+     * @return The gradeCode.
+     */
+    @java.lang.Override
+    public java.lang.String getGradeCode() {
+      java.lang.Object ref = gradeCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        gradeCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *风险编码
+     * </pre>
+     *
+     * <code>string grade_code = 2;</code>
+     * @return The bytes for gradeCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGradeCodeBytes() {
+      java.lang.Object ref = gradeCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        gradeCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(areaCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, areaCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gradeCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, gradeCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(areaCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, areaCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gradeCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, gradeCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest)) {
+        return super.equals(obj);
+      }
+      apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest other = (apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest) obj;
+
+      if (!getAreaCode()
+          .equals(other.getAreaCode())) return false;
+      if (!getGradeCode()
+          .equals(other.getGradeCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + AREA_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getAreaCode().hashCode();
+      hash = (37 * hash) + GRADE_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getGradeCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.mammary_dict.AbnormalHeatSourceRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.mammary_dict.AbnormalHeatSourceRequest)
+        apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest.class, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest.Builder.class);
+      }
+
+      // Construct using apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        areaCode_ = "";
+        gradeCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest getDefaultInstanceForType() {
+        return apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest build() {
+        apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest buildPartial() {
+        apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest result = new apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.areaCode_ = areaCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.gradeCode_ = gradeCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest) {
+          return mergeFrom((apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest other) {
+        if (other == apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest.getDefaultInstance()) return this;
+        if (!other.getAreaCode().isEmpty()) {
+          areaCode_ = other.areaCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getGradeCode().isEmpty()) {
+          gradeCode_ = other.gradeCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                areaCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                gradeCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object areaCode_ = "";
+      /**
+       * <pre>
+       *部位编码
+       * </pre>
+       *
+       * <code>string area_code = 1;</code>
+       * @return The areaCode.
+       */
+      public java.lang.String getAreaCode() {
+        java.lang.Object ref = areaCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          areaCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *部位编码
+       * </pre>
+       *
+       * <code>string area_code = 1;</code>
+       * @return The bytes for areaCode.
+       */
+      public com.google.protobuf.ByteString
+          getAreaCodeBytes() {
+        java.lang.Object ref = areaCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          areaCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *部位编码
+       * </pre>
+       *
+       * <code>string area_code = 1;</code>
+       * @param value The areaCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAreaCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        areaCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *部位编码
+       * </pre>
+       *
+       * <code>string area_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAreaCode() {
+        areaCode_ = getDefaultInstance().getAreaCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *部位编码
+       * </pre>
+       *
+       * <code>string area_code = 1;</code>
+       * @param value The bytes for areaCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAreaCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        areaCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object gradeCode_ = "";
+      /**
+       * <pre>
+       *风险编码
+       * </pre>
+       *
+       * <code>string grade_code = 2;</code>
+       * @return The gradeCode.
+       */
+      public java.lang.String getGradeCode() {
+        java.lang.Object ref = gradeCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          gradeCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *风险编码
+       * </pre>
+       *
+       * <code>string grade_code = 2;</code>
+       * @return The bytes for gradeCode.
+       */
+      public com.google.protobuf.ByteString
+          getGradeCodeBytes() {
+        java.lang.Object ref = gradeCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          gradeCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *风险编码
+       * </pre>
+       *
+       * <code>string grade_code = 2;</code>
+       * @param value The gradeCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGradeCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        gradeCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *风险编码
+       * </pre>
+       *
+       * <code>string grade_code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGradeCode() {
+        gradeCode_ = getDefaultInstance().getGradeCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *风险编码
+       * </pre>
+       *
+       * <code>string grade_code = 2;</code>
+       * @param value The bytes for gradeCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGradeCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        gradeCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.mammary_dict.AbnormalHeatSourceRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.mammary_dict.AbnormalHeatSourceRequest)
+    private static final apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest();
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<AbnormalHeatSourceRequest>
+        PARSER = new com.google.protobuf.AbstractParser<AbnormalHeatSourceRequest>() {
+      @java.lang.Override
+      public AbnormalHeatSourceRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<AbnormalHeatSourceRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<AbnormalHeatSourceRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface AbnormalHeatSourceResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mammary_dict.AbnormalHeatSourceResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+     */
+    java.util.List<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData> 
+        getItemsList();
+    /**
+     * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+     */
+    apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData getItems(int index);
+    /**
+     * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+     */
+    int getItemsCount();
+    /**
+     * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+     */
+    java.util.List<? extends apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceDataOrBuilder> 
+        getItemsOrBuilderList();
+    /**
+     * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+     */
+    apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceDataOrBuilder getItemsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code apollo.mammary_dict.AbnormalHeatSourceResponse}
+   */
+  public static final class AbnormalHeatSourceResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.mammary_dict.AbnormalHeatSourceResponse)
+      AbnormalHeatSourceResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use AbnormalHeatSourceResponse.newBuilder() to construct.
+    private AbnormalHeatSourceResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private AbnormalHeatSourceResponse() {
+      items_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new AbnormalHeatSourceResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse.class, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse.Builder.class);
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData> items_;
+    /**
+     * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData> getItemsList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceDataOrBuilder> 
+        getItemsOrBuilderList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+     */
+    @java.lang.Override
+    public int getItemsCount() {
+      return items_.size();
+    }
+    /**
+     * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData getItems(int index) {
+      return items_.get(index);
+    }
+    /**
+     * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceDataOrBuilder getItemsOrBuilder(
+        int index) {
+      return items_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < items_.size(); i++) {
+        output.writeMessage(1, items_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < items_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, items_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse)) {
+        return super.equals(obj);
+      }
+      apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse other = (apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse) obj;
+
+      if (!getItemsList()
+          .equals(other.getItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getItemsCount() > 0) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.mammary_dict.AbnormalHeatSourceResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.mammary_dict.AbnormalHeatSourceResponse)
+        apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse.class, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse.Builder.class);
+      }
+
+      // Construct using apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+        } else {
+          items_ = null;
+          itemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse getDefaultInstanceForType() {
+        return apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse build() {
+        apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse buildPartial() {
+        apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse result = new apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse result) {
+        if (itemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            items_ = java.util.Collections.unmodifiableList(items_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.items_ = items_;
+        } else {
+          result.items_ = itemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse) {
+          return mergeFrom((apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse other) {
+        if (other == apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse.getDefaultInstance()) return this;
+        if (itemsBuilder_ == null) {
+          if (!other.items_.isEmpty()) {
+            if (items_.isEmpty()) {
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureItemsIsMutable();
+              items_.addAll(other.items_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.items_.isEmpty()) {
+            if (itemsBuilder_.isEmpty()) {
+              itemsBuilder_.dispose();
+              itemsBuilder_ = null;
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              itemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getItemsFieldBuilder() : null;
+            } else {
+              itemsBuilder_.addAllMessages(other.items_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData m =
+                    input.readMessage(
+                        apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.parser(),
+                        extensionRegistry);
+                if (itemsBuilder_ == null) {
+                  ensureItemsIsMutable();
+                  items_.add(m);
+                } else {
+                  itemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData> items_ =
+        java.util.Collections.emptyList();
+      private void ensureItemsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          items_ = new java.util.ArrayList<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData>(items_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.Builder, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceDataOrBuilder> itemsBuilder_;
+
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public java.util.List<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData> getItemsList() {
+        if (itemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(items_);
+        } else {
+          return itemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public int getItemsCount() {
+        if (itemsBuilder_ == null) {
+          return items_.size();
+        } else {
+          return itemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData getItems(int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);
+        } else {
+          return itemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public Builder setItems(
+          int index, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.set(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public Builder setItems(
+          int index, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public Builder addItems(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public Builder addItems(
+          int index, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public Builder addItems(
+          apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public Builder addItems(
+          int index, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public Builder addAllItems(
+          java.lang.Iterable<? extends apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData> values) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, items_);
+          onChanged();
+        } else {
+          itemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public Builder clearItems() {
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          itemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public Builder removeItems(int index) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.remove(index);
+          onChanged();
+        } else {
+          itemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.Builder getItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceDataOrBuilder getItemsOrBuilder(
+          int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);  } else {
+          return itemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public java.util.List<? extends apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceDataOrBuilder> 
+           getItemsOrBuilderList() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(items_);
+        }
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.Builder addItemsBuilder() {
+        return getItemsFieldBuilder().addBuilder(
+            apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.Builder addItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().addBuilder(
+            index, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.mammary_dict.AbnormalHeatSourceData items = 1;</code>
+       */
+      public java.util.List<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.Builder> 
+           getItemsBuilderList() {
+        return getItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.Builder, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceDataOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.Builder, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceDataOrBuilder>(
+                  items_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          items_ = null;
+        }
+        return itemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.mammary_dict.AbnormalHeatSourceResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.mammary_dict.AbnormalHeatSourceResponse)
+    private static final apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse();
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<AbnormalHeatSourceResponse>
+        PARSER = new com.google.protobuf.AbstractParser<AbnormalHeatSourceResponse>() {
+      @java.lang.Override
+      public AbnormalHeatSourceResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<AbnormalHeatSourceResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<AbnormalHeatSourceResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface AbnormalHeatSourceDataOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mammary_dict.AbnormalHeatSourceData)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *热源key
+     * </pre>
+     *
+     * <code>string source_key = 1;</code>
+     * @return The sourceKey.
+     */
+    java.lang.String getSourceKey();
+    /**
+     * <pre>
+     *热源key
+     * </pre>
+     *
+     * <code>string source_key = 1;</code>
+     * @return The bytes for sourceKey.
+     */
+    com.google.protobuf.ByteString
+        getSourceKeyBytes();
+
+    /**
+     * <pre>
+     *热源列表
+     * </pre>
+     *
+     * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+     */
+    java.util.List<apollo.mammary_dict.MammaryDictClass.SourceItem> 
+        getSourceItemList();
+    /**
+     * <pre>
+     *热源列表
+     * </pre>
+     *
+     * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+     */
+    apollo.mammary_dict.MammaryDictClass.SourceItem getSourceItem(int index);
+    /**
+     * <pre>
+     *热源列表
+     * </pre>
+     *
+     * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+     */
+    int getSourceItemCount();
+    /**
+     * <pre>
+     *热源列表
+     * </pre>
+     *
+     * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+     */
+    java.util.List<? extends apollo.mammary_dict.MammaryDictClass.SourceItemOrBuilder> 
+        getSourceItemOrBuilderList();
+    /**
+     * <pre>
+     *热源列表
+     * </pre>
+     *
+     * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+     */
+    apollo.mammary_dict.MammaryDictClass.SourceItemOrBuilder getSourceItemOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code apollo.mammary_dict.AbnormalHeatSourceData}
+   */
+  public static final class AbnormalHeatSourceData extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.mammary_dict.AbnormalHeatSourceData)
+      AbnormalHeatSourceDataOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use AbnormalHeatSourceData.newBuilder() to construct.
+    private AbnormalHeatSourceData(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private AbnormalHeatSourceData() {
+      sourceKey_ = "";
+      sourceItem_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new AbnormalHeatSourceData();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceData_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceData_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.class, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.Builder.class);
+    }
+
+    public static final int SOURCE_KEY_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object sourceKey_ = "";
+    /**
+     * <pre>
+     *热源key
+     * </pre>
+     *
+     * <code>string source_key = 1;</code>
+     * @return The sourceKey.
+     */
+    @java.lang.Override
+    public java.lang.String getSourceKey() {
+      java.lang.Object ref = sourceKey_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        sourceKey_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *热源key
+     * </pre>
+     *
+     * <code>string source_key = 1;</code>
+     * @return The bytes for sourceKey.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSourceKeyBytes() {
+      java.lang.Object ref = sourceKey_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        sourceKey_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SOURCE_ITEM_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.mammary_dict.MammaryDictClass.SourceItem> sourceItem_;
+    /**
+     * <pre>
+     *热源列表
+     * </pre>
+     *
+     * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.mammary_dict.MammaryDictClass.SourceItem> getSourceItemList() {
+      return sourceItem_;
+    }
+    /**
+     * <pre>
+     *热源列表
+     * </pre>
+     *
+     * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.mammary_dict.MammaryDictClass.SourceItemOrBuilder> 
+        getSourceItemOrBuilderList() {
+      return sourceItem_;
+    }
+    /**
+     * <pre>
+     *热源列表
+     * </pre>
+     *
+     * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+     */
+    @java.lang.Override
+    public int getSourceItemCount() {
+      return sourceItem_.size();
+    }
+    /**
+     * <pre>
+     *热源列表
+     * </pre>
+     *
+     * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+     */
+    @java.lang.Override
+    public apollo.mammary_dict.MammaryDictClass.SourceItem getSourceItem(int index) {
+      return sourceItem_.get(index);
+    }
+    /**
+     * <pre>
+     *热源列表
+     * </pre>
+     *
+     * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+     */
+    @java.lang.Override
+    public apollo.mammary_dict.MammaryDictClass.SourceItemOrBuilder getSourceItemOrBuilder(
+        int index) {
+      return sourceItem_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sourceKey_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, sourceKey_);
+      }
+      for (int i = 0; i < sourceItem_.size(); i++) {
+        output.writeMessage(2, sourceItem_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sourceKey_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, sourceKey_);
+      }
+      for (int i = 0; i < sourceItem_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, sourceItem_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData)) {
+        return super.equals(obj);
+      }
+      apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData other = (apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData) obj;
+
+      if (!getSourceKey()
+          .equals(other.getSourceKey())) return false;
+      if (!getSourceItemList()
+          .equals(other.getSourceItemList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SOURCE_KEY_FIELD_NUMBER;
+      hash = (53 * hash) + getSourceKey().hashCode();
+      if (getSourceItemCount() > 0) {
+        hash = (37 * hash) + SOURCE_ITEM_FIELD_NUMBER;
+        hash = (53 * hash) + getSourceItemList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.mammary_dict.AbnormalHeatSourceData}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.mammary_dict.AbnormalHeatSourceData)
+        apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceDataOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceData_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceData_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.class, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.Builder.class);
+      }
+
+      // Construct using apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        sourceKey_ = "";
+        if (sourceItemBuilder_ == null) {
+          sourceItem_ = java.util.Collections.emptyList();
+        } else {
+          sourceItem_ = null;
+          sourceItemBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_AbnormalHeatSourceData_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData getDefaultInstanceForType() {
+        return apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData build() {
+        apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData buildPartial() {
+        apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData result = new apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData result) {
+        if (sourceItemBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            sourceItem_ = java.util.Collections.unmodifiableList(sourceItem_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.sourceItem_ = sourceItem_;
+        } else {
+          result.sourceItem_ = sourceItemBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.sourceKey_ = sourceKey_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData) {
+          return mergeFrom((apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData other) {
+        if (other == apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData.getDefaultInstance()) return this;
+        if (!other.getSourceKey().isEmpty()) {
+          sourceKey_ = other.sourceKey_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (sourceItemBuilder_ == null) {
+          if (!other.sourceItem_.isEmpty()) {
+            if (sourceItem_.isEmpty()) {
+              sourceItem_ = other.sourceItem_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureSourceItemIsMutable();
+              sourceItem_.addAll(other.sourceItem_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.sourceItem_.isEmpty()) {
+            if (sourceItemBuilder_.isEmpty()) {
+              sourceItemBuilder_.dispose();
+              sourceItemBuilder_ = null;
+              sourceItem_ = other.sourceItem_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              sourceItemBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getSourceItemFieldBuilder() : null;
+            } else {
+              sourceItemBuilder_.addAllMessages(other.sourceItem_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                sourceKey_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                apollo.mammary_dict.MammaryDictClass.SourceItem m =
+                    input.readMessage(
+                        apollo.mammary_dict.MammaryDictClass.SourceItem.parser(),
+                        extensionRegistry);
+                if (sourceItemBuilder_ == null) {
+                  ensureSourceItemIsMutable();
+                  sourceItem_.add(m);
+                } else {
+                  sourceItemBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object sourceKey_ = "";
+      /**
+       * <pre>
+       *热源key
+       * </pre>
+       *
+       * <code>string source_key = 1;</code>
+       * @return The sourceKey.
+       */
+      public java.lang.String getSourceKey() {
+        java.lang.Object ref = sourceKey_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          sourceKey_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *热源key
+       * </pre>
+       *
+       * <code>string source_key = 1;</code>
+       * @return The bytes for sourceKey.
+       */
+      public com.google.protobuf.ByteString
+          getSourceKeyBytes() {
+        java.lang.Object ref = sourceKey_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          sourceKey_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *热源key
+       * </pre>
+       *
+       * <code>string source_key = 1;</code>
+       * @param value The sourceKey to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSourceKey(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        sourceKey_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *热源key
+       * </pre>
+       *
+       * <code>string source_key = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSourceKey() {
+        sourceKey_ = getDefaultInstance().getSourceKey();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *热源key
+       * </pre>
+       *
+       * <code>string source_key = 1;</code>
+       * @param value The bytes for sourceKey to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSourceKeyBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        sourceKey_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<apollo.mammary_dict.MammaryDictClass.SourceItem> sourceItem_ =
+        java.util.Collections.emptyList();
+      private void ensureSourceItemIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          sourceItem_ = new java.util.ArrayList<apollo.mammary_dict.MammaryDictClass.SourceItem>(sourceItem_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.mammary_dict.MammaryDictClass.SourceItem, apollo.mammary_dict.MammaryDictClass.SourceItem.Builder, apollo.mammary_dict.MammaryDictClass.SourceItemOrBuilder> sourceItemBuilder_;
+
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public java.util.List<apollo.mammary_dict.MammaryDictClass.SourceItem> getSourceItemList() {
+        if (sourceItemBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(sourceItem_);
+        } else {
+          return sourceItemBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public int getSourceItemCount() {
+        if (sourceItemBuilder_ == null) {
+          return sourceItem_.size();
+        } else {
+          return sourceItemBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public apollo.mammary_dict.MammaryDictClass.SourceItem getSourceItem(int index) {
+        if (sourceItemBuilder_ == null) {
+          return sourceItem_.get(index);
+        } else {
+          return sourceItemBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public Builder setSourceItem(
+          int index, apollo.mammary_dict.MammaryDictClass.SourceItem value) {
+        if (sourceItemBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSourceItemIsMutable();
+          sourceItem_.set(index, value);
+          onChanged();
+        } else {
+          sourceItemBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public Builder setSourceItem(
+          int index, apollo.mammary_dict.MammaryDictClass.SourceItem.Builder builderForValue) {
+        if (sourceItemBuilder_ == null) {
+          ensureSourceItemIsMutable();
+          sourceItem_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          sourceItemBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public Builder addSourceItem(apollo.mammary_dict.MammaryDictClass.SourceItem value) {
+        if (sourceItemBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSourceItemIsMutable();
+          sourceItem_.add(value);
+          onChanged();
+        } else {
+          sourceItemBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public Builder addSourceItem(
+          int index, apollo.mammary_dict.MammaryDictClass.SourceItem value) {
+        if (sourceItemBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSourceItemIsMutable();
+          sourceItem_.add(index, value);
+          onChanged();
+        } else {
+          sourceItemBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public Builder addSourceItem(
+          apollo.mammary_dict.MammaryDictClass.SourceItem.Builder builderForValue) {
+        if (sourceItemBuilder_ == null) {
+          ensureSourceItemIsMutable();
+          sourceItem_.add(builderForValue.build());
+          onChanged();
+        } else {
+          sourceItemBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public Builder addSourceItem(
+          int index, apollo.mammary_dict.MammaryDictClass.SourceItem.Builder builderForValue) {
+        if (sourceItemBuilder_ == null) {
+          ensureSourceItemIsMutable();
+          sourceItem_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          sourceItemBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public Builder addAllSourceItem(
+          java.lang.Iterable<? extends apollo.mammary_dict.MammaryDictClass.SourceItem> values) {
+        if (sourceItemBuilder_ == null) {
+          ensureSourceItemIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, sourceItem_);
+          onChanged();
+        } else {
+          sourceItemBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public Builder clearSourceItem() {
+        if (sourceItemBuilder_ == null) {
+          sourceItem_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          sourceItemBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public Builder removeSourceItem(int index) {
+        if (sourceItemBuilder_ == null) {
+          ensureSourceItemIsMutable();
+          sourceItem_.remove(index);
+          onChanged();
+        } else {
+          sourceItemBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public apollo.mammary_dict.MammaryDictClass.SourceItem.Builder getSourceItemBuilder(
+          int index) {
+        return getSourceItemFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public apollo.mammary_dict.MammaryDictClass.SourceItemOrBuilder getSourceItemOrBuilder(
+          int index) {
+        if (sourceItemBuilder_ == null) {
+          return sourceItem_.get(index);  } else {
+          return sourceItemBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public java.util.List<? extends apollo.mammary_dict.MammaryDictClass.SourceItemOrBuilder> 
+           getSourceItemOrBuilderList() {
+        if (sourceItemBuilder_ != null) {
+          return sourceItemBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(sourceItem_);
+        }
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public apollo.mammary_dict.MammaryDictClass.SourceItem.Builder addSourceItemBuilder() {
+        return getSourceItemFieldBuilder().addBuilder(
+            apollo.mammary_dict.MammaryDictClass.SourceItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public apollo.mammary_dict.MammaryDictClass.SourceItem.Builder addSourceItemBuilder(
+          int index) {
+        return getSourceItemFieldBuilder().addBuilder(
+            index, apollo.mammary_dict.MammaryDictClass.SourceItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *热源列表
+       * </pre>
+       *
+       * <code>repeated .apollo.mammary_dict.SourceItem source_item = 2;</code>
+       */
+      public java.util.List<apollo.mammary_dict.MammaryDictClass.SourceItem.Builder> 
+           getSourceItemBuilderList() {
+        return getSourceItemFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.mammary_dict.MammaryDictClass.SourceItem, apollo.mammary_dict.MammaryDictClass.SourceItem.Builder, apollo.mammary_dict.MammaryDictClass.SourceItemOrBuilder> 
+          getSourceItemFieldBuilder() {
+        if (sourceItemBuilder_ == null) {
+          sourceItemBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.mammary_dict.MammaryDictClass.SourceItem, apollo.mammary_dict.MammaryDictClass.SourceItem.Builder, apollo.mammary_dict.MammaryDictClass.SourceItemOrBuilder>(
+                  sourceItem_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          sourceItem_ = null;
+        }
+        return sourceItemBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.mammary_dict.AbnormalHeatSourceData)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.mammary_dict.AbnormalHeatSourceData)
+    private static final apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData();
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<AbnormalHeatSourceData>
+        PARSER = new com.google.protobuf.AbstractParser<AbnormalHeatSourceData>() {
+      @java.lang.Override
+      public AbnormalHeatSourceData parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<AbnormalHeatSourceData> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<AbnormalHeatSourceData> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceData getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface SourceItemOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mammary_dict.SourceItem)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *部位名称对应描述 会为空
+     * </pre>
+     *
+     * <code>string desc = 1;</code>
+     * @return The desc.
+     */
+    java.lang.String getDesc();
+    /**
+     * <pre>
+     *部位名称对应描述 会为空
+     * </pre>
+     *
+     * <code>string desc = 1;</code>
+     * @return The bytes for desc.
+     */
+    com.google.protobuf.ByteString
+        getDescBytes();
+
+    /**
+     * <pre>
+     *	部位名称对应高低标识 高：G 低 D 会为空
+     * </pre>
+     *
+     * <code>string flag = 2;</code>
+     * @return The flag.
+     */
+    java.lang.String getFlag();
+    /**
+     * <pre>
+     *	部位名称对应高低标识 高：G 低 D 会为空
+     * </pre>
+     *
+     * <code>string flag = 2;</code>
+     * @return The bytes for flag.
+     */
+    com.google.protobuf.ByteString
+        getFlagBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.mammary_dict.SourceItem}
+   */
+  public static final class SourceItem extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.mammary_dict.SourceItem)
+      SourceItemOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SourceItem.newBuilder() to construct.
+    private SourceItem(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SourceItem() {
+      desc_ = "";
+      flag_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SourceItem();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_SourceItem_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_SourceItem_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.mammary_dict.MammaryDictClass.SourceItem.class, apollo.mammary_dict.MammaryDictClass.SourceItem.Builder.class);
+    }
+
+    public static final int DESC_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object desc_ = "";
+    /**
+     * <pre>
+     *部位名称对应描述 会为空
+     * </pre>
+     *
+     * <code>string desc = 1;</code>
+     * @return The desc.
+     */
+    @java.lang.Override
+    public java.lang.String getDesc() {
+      java.lang.Object ref = desc_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        desc_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *部位名称对应描述 会为空
+     * </pre>
+     *
+     * <code>string desc = 1;</code>
+     * @return The bytes for desc.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDescBytes() {
+      java.lang.Object ref = desc_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        desc_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int FLAG_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object flag_ = "";
+    /**
+     * <pre>
+     *	部位名称对应高低标识 高：G 低 D 会为空
+     * </pre>
+     *
+     * <code>string flag = 2;</code>
+     * @return The flag.
+     */
+    @java.lang.Override
+    public java.lang.String getFlag() {
+      java.lang.Object ref = flag_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        flag_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *	部位名称对应高低标识 高：G 低 D 会为空
+     * </pre>
+     *
+     * <code>string flag = 2;</code>
+     * @return The bytes for flag.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getFlagBytes() {
+      java.lang.Object ref = flag_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        flag_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, desc_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(flag_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, flag_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, desc_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(flag_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, flag_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.mammary_dict.MammaryDictClass.SourceItem)) {
+        return super.equals(obj);
+      }
+      apollo.mammary_dict.MammaryDictClass.SourceItem other = (apollo.mammary_dict.MammaryDictClass.SourceItem) obj;
+
+      if (!getDesc()
+          .equals(other.getDesc())) return false;
+      if (!getFlag()
+          .equals(other.getFlag())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DESC_FIELD_NUMBER;
+      hash = (53 * hash) + getDesc().hashCode();
+      hash = (37 * hash) + FLAG_FIELD_NUMBER;
+      hash = (53 * hash) + getFlag().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.SourceItem parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.SourceItem parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.SourceItem parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.SourceItem parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.SourceItem parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.SourceItem parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.SourceItem parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.SourceItem parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.SourceItem parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.SourceItem parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.SourceItem parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mammary_dict.MammaryDictClass.SourceItem parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.mammary_dict.MammaryDictClass.SourceItem prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.mammary_dict.SourceItem}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.mammary_dict.SourceItem)
+        apollo.mammary_dict.MammaryDictClass.SourceItemOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_SourceItem_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_SourceItem_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.mammary_dict.MammaryDictClass.SourceItem.class, apollo.mammary_dict.MammaryDictClass.SourceItem.Builder.class);
+      }
+
+      // Construct using apollo.mammary_dict.MammaryDictClass.SourceItem.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        desc_ = "";
+        flag_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.mammary_dict.MammaryDictClass.internal_static_apollo_mammary_dict_SourceItem_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.mammary_dict.MammaryDictClass.SourceItem getDefaultInstanceForType() {
+        return apollo.mammary_dict.MammaryDictClass.SourceItem.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.mammary_dict.MammaryDictClass.SourceItem build() {
+        apollo.mammary_dict.MammaryDictClass.SourceItem result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.mammary_dict.MammaryDictClass.SourceItem buildPartial() {
+        apollo.mammary_dict.MammaryDictClass.SourceItem result = new apollo.mammary_dict.MammaryDictClass.SourceItem(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.mammary_dict.MammaryDictClass.SourceItem result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.desc_ = desc_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.flag_ = flag_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.mammary_dict.MammaryDictClass.SourceItem) {
+          return mergeFrom((apollo.mammary_dict.MammaryDictClass.SourceItem)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.mammary_dict.MammaryDictClass.SourceItem other) {
+        if (other == apollo.mammary_dict.MammaryDictClass.SourceItem.getDefaultInstance()) return this;
+        if (!other.getDesc().isEmpty()) {
+          desc_ = other.desc_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getFlag().isEmpty()) {
+          flag_ = other.flag_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                desc_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                flag_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object desc_ = "";
+      /**
+       * <pre>
+       *部位名称对应描述 会为空
+       * </pre>
+       *
+       * <code>string desc = 1;</code>
+       * @return The desc.
+       */
+      public java.lang.String getDesc() {
+        java.lang.Object ref = desc_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          desc_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *部位名称对应描述 会为空
+       * </pre>
+       *
+       * <code>string desc = 1;</code>
+       * @return The bytes for desc.
+       */
+      public com.google.protobuf.ByteString
+          getDescBytes() {
+        java.lang.Object ref = desc_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          desc_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *部位名称对应描述 会为空
+       * </pre>
+       *
+       * <code>string desc = 1;</code>
+       * @param value The desc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDesc(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        desc_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *部位名称对应描述 会为空
+       * </pre>
+       *
+       * <code>string desc = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDesc() {
+        desc_ = getDefaultInstance().getDesc();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *部位名称对应描述 会为空
+       * </pre>
+       *
+       * <code>string desc = 1;</code>
+       * @param value The bytes for desc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDescBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        desc_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object flag_ = "";
+      /**
+       * <pre>
+       *	部位名称对应高低标识 高：G 低 D 会为空
+       * </pre>
+       *
+       * <code>string flag = 2;</code>
+       * @return The flag.
+       */
+      public java.lang.String getFlag() {
+        java.lang.Object ref = flag_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          flag_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *	部位名称对应高低标识 高：G 低 D 会为空
+       * </pre>
+       *
+       * <code>string flag = 2;</code>
+       * @return The bytes for flag.
+       */
+      public com.google.protobuf.ByteString
+          getFlagBytes() {
+        java.lang.Object ref = flag_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          flag_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *	部位名称对应高低标识 高：G 低 D 会为空
+       * </pre>
+       *
+       * <code>string flag = 2;</code>
+       * @param value The flag to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFlag(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        flag_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	部位名称对应高低标识 高：G 低 D 会为空
+       * </pre>
+       *
+       * <code>string flag = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFlag() {
+        flag_ = getDefaultInstance().getFlag();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *	部位名称对应高低标识 高：G 低 D 会为空
+       * </pre>
+       *
+       * <code>string flag = 2;</code>
+       * @param value The bytes for flag to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFlagBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        flag_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.mammary_dict.SourceItem)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.mammary_dict.SourceItem)
+    private static final apollo.mammary_dict.MammaryDictClass.SourceItem DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.mammary_dict.MammaryDictClass.SourceItem();
+    }
+
+    public static apollo.mammary_dict.MammaryDictClass.SourceItem getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SourceItem>
+        PARSER = new com.google.protobuf.AbstractParser<SourceItem>() {
+      @java.lang.Override
+      public SourceItem parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SourceItem> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SourceItem> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.mammary_dict.MammaryDictClass.SourceItem getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_mammary_dict_MammaryRiskResponse_descriptor;
   private static final 
@@ -6674,6 +10262,26 @@ public final class MammaryDictClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_mammary_dict_ArterySource_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_mammary_dict_AbnormalHeatSourceRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_mammary_dict_AbnormalHeatSourceRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_mammary_dict_AbnormalHeatSourceResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_mammary_dict_AbnormalHeatSourceResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_mammary_dict_AbnormalHeatSourceData_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_mammary_dict_AbnormalHeatSourceData_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_mammary_dict_SourceItem_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_mammary_dict_SourceItem_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -6700,9 +10308,17 @@ public final class MammaryDictClass {
       "(\003\022\021\n\theat_code\030\002 \001(\t\022\014\n\004area\030\003 \001(\t\022\022\n\nr" +
       "isk_level\030\004 \001(\t\022\030\n\020heat_description\030\005 \001(" +
       "\t\"H\n\024ArterySourceResponse\0220\n\005items\030\001 \003(\013" +
-      "2!.apollo.mammary_dict.ArterySource\"J\n\014A" +
+      "2!.apollo.mammary_dict.ArterySource\"^\n\014A" +
       "rterySource\022\n\n\002id\030\001 \001(\003\022\022\n\nrisk_level\030\002 " +
-      "\001(\t\022\032\n\022artery_description\030\003 \001(\t2\325\002\n\022Mamm" +
+      "\001(\t\022\032\n\022artery_description\030\003 \001(\t\022\022\n\nrads_" +
+      "level\030\004 \001(\t\"B\n\031AbnormalHeatSourceRequest" +
+      "\022\021\n\tarea_code\030\001 \001(\t\022\022\n\ngrade_code\030\002 \001(\t\"" +
+      "X\n\032AbnormalHeatSourceResponse\022:\n\005items\030\001" +
+      " \003(\0132+.apollo.mammary_dict.AbnormalHeatS" +
+      "ourceData\"b\n\026AbnormalHeatSourceData\022\022\n\ns" +
+      "ource_key\030\001 \001(\t\0224\n\013source_item\030\002 \003(\0132\037.a" +
+      "pollo.mammary_dict.SourceItem\"(\n\nSourceI" +
+      "tem\022\014\n\004desc\030\001 \001(\t\022\014\n\004flag\030\002 \001(\t2\357\003\n\022Mamm" +
       "aryDictService\022i\n\013MammaryRisk\022\026.google.p" +
       "rotobuf.Empty\032(.apollo.mammary_dict.Mamm" +
       "aryRiskResponse\"\030\202\323\344\223\002\022\022\020/v1/mammary_ris" +
@@ -6711,9 +10327,13 @@ public final class MammaryDictClass {
       "\"\027\202\323\344\223\002\021\022\017/v1/heat_source\022l\n\014ArterySourc" +
       "e\022\026.google.protobuf.Empty\032).apollo.mamma" +
       "ry_dict.ArterySourceResponse\"\031\202\323\344\223\002\023\022\021/v" +
-      "1/artery_sourceB^\n\023apollo.mammary_dictB\020" +
-      "MammaryDictClassZ5gitlab.yzygs.com/physi" +
-      "cian/idl/go/apollo/mammary_dictb\006proto3"
+      "1/artery_source\022\227\001\n\022AbnormalHeatSource\022." +
+      ".apollo.mammary_dict.AbnormalHeatSourceR" +
+      "equest\032/.apollo.mammary_dict.AbnormalHea" +
+      "tSourceResponse\" \202\323\344\223\002\032\022\030/v1/abnormal_he" +
+      "at_sourceB^\n\023apollo.mammary_dictB\020Mammar" +
+      "yDictClassZ5gitlab.yzygs.com/physician/i" +
+      "dl/go/apollo/mammary_dictb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6756,7 +10376,31 @@ public final class MammaryDictClass {
     internal_static_apollo_mammary_dict_ArterySource_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mammary_dict_ArterySource_descriptor,
-        new java.lang.String[] { "Id", "RiskLevel", "ArteryDescription", });
+        new java.lang.String[] { "Id", "RiskLevel", "ArteryDescription", "RadsLevel", });
+    internal_static_apollo_mammary_dict_AbnormalHeatSourceRequest_descriptor =
+      getDescriptor().getMessageTypes().get(6);
+    internal_static_apollo_mammary_dict_AbnormalHeatSourceRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_mammary_dict_AbnormalHeatSourceRequest_descriptor,
+        new java.lang.String[] { "AreaCode", "GradeCode", });
+    internal_static_apollo_mammary_dict_AbnormalHeatSourceResponse_descriptor =
+      getDescriptor().getMessageTypes().get(7);
+    internal_static_apollo_mammary_dict_AbnormalHeatSourceResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_mammary_dict_AbnormalHeatSourceResponse_descriptor,
+        new java.lang.String[] { "Items", });
+    internal_static_apollo_mammary_dict_AbnormalHeatSourceData_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_apollo_mammary_dict_AbnormalHeatSourceData_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_mammary_dict_AbnormalHeatSourceData_descriptor,
+        new java.lang.String[] { "SourceKey", "SourceItem", });
+    internal_static_apollo_mammary_dict_SourceItem_descriptor =
+      getDescriptor().getMessageTypes().get(9);
+    internal_static_apollo_mammary_dict_SourceItem_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_mammary_dict_SourceItem_descriptor,
+        new java.lang.String[] { "Desc", "Flag", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

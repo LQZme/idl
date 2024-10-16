@@ -53,6 +53,14 @@ service MiniProgramService {
       };
     }
 
+
+  //根据报告id获取报告摘要
+  rpc GetReportDetail(data.medical.GetDetailRequest) returns (data.medical.GetDetailResponse) {
+    option (google.api.http) = {
+      get: "/v1/report_detail"
+    };
+  }
+
     //获取票号余额
     rpc GetTicket(GetTicketParams) returns (GetTicketResponse) {
       option (google.api.http) = {
@@ -74,6 +82,30 @@ service MiniProgramService {
       };
     }
 
+
+  //获取报告手机号验证码
+  rpc GetReportPhoneCode(GetReportPhoneCodeRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/v1/patient/relationship/phone_code"
+    };
+  }
+
+
+  //校验报告手机号验证码
+  rpc VerifyPhoneCode(VerifyPhoneCodeRequest) returns(VerifyPhoneCodeResponse) {
+    option (google.api.http) = {
+      get: "/v1/patient/relationship/verify_code"
+    };
+  }
+
+
+  //主从关联档案
+  rpc ArchivesRelation(data.medical.ArchivesRelationRequest) returns (data.medical.ArchivesRelationResponse) {
+    option (google.api.http) = {
+      post: "/v1/archives_relation/merge"
+      body: "*"
+    };
+  };
 
 }
 
@@ -142,3 +174,16 @@ message DateRestTicket {
   int64 is_rest = 2; //是否有余票 1;有号 2：无号 3：约满
 }
 
+
+message GetReportPhoneCodeRequest{
+  string phone = 1;//手机号
+}
+
+message VerifyPhoneCodeRequest{
+  string phone = 1; //手机号
+  string code = 2; //验证码
+}
+
+message VerifyPhoneCodeResponse{
+  bool is_verify = 1;//验证码校验是否通过
+}

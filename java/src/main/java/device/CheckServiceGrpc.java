@@ -80,6 +80,37 @@ public final class CheckServiceGrpc {
     return getQueryClinicCheckListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<device.Check.DtoParamRequest,
+      device.Check.CheckInfoListVoPageResponse> getQueryListByParamMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "QueryListByParam",
+      requestType = device.Check.DtoParamRequest.class,
+      responseType = device.Check.CheckInfoListVoPageResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.DtoParamRequest,
+      device.Check.CheckInfoListVoPageResponse> getQueryListByParamMethod() {
+    io.grpc.MethodDescriptor<device.Check.DtoParamRequest, device.Check.CheckInfoListVoPageResponse> getQueryListByParamMethod;
+    if ((getQueryListByParamMethod = CheckServiceGrpc.getQueryListByParamMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getQueryListByParamMethod = CheckServiceGrpc.getQueryListByParamMethod) == null) {
+          CheckServiceGrpc.getQueryListByParamMethod = getQueryListByParamMethod =
+              io.grpc.MethodDescriptor.<device.Check.DtoParamRequest, device.Check.CheckInfoListVoPageResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryListByParam"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.DtoParamRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckInfoListVoPageResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("QueryListByParam"))
+              .build();
+        }
+      }
+    }
+    return getQueryListByParamMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<device.Check.DeviceCheckQueryDtoRequest,
       device.Check.CheckInfoListVoPageResponse> getQueryDeviceCheckListMethod;
 
@@ -171,37 +202,6 @@ public final class CheckServiceGrpc {
       }
     }
     return getCreateClinicCheckRecordMethod;
-  }
-
-  private static volatile io.grpc.MethodDescriptor<device.Check.DtoParamRequest,
-      device.Check.CheckInfoListVoPageResponse> getQueryListByParamMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "QueryListByParam",
-      requestType = device.Check.DtoParamRequest.class,
-      responseType = device.Check.CheckInfoListVoPageResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<device.Check.DtoParamRequest,
-      device.Check.CheckInfoListVoPageResponse> getQueryListByParamMethod() {
-    io.grpc.MethodDescriptor<device.Check.DtoParamRequest, device.Check.CheckInfoListVoPageResponse> getQueryListByParamMethod;
-    if ((getQueryListByParamMethod = CheckServiceGrpc.getQueryListByParamMethod) == null) {
-      synchronized (CheckServiceGrpc.class) {
-        if ((getQueryListByParamMethod = CheckServiceGrpc.getQueryListByParamMethod) == null) {
-          CheckServiceGrpc.getQueryListByParamMethod = getQueryListByParamMethod =
-              io.grpc.MethodDescriptor.<device.Check.DtoParamRequest, device.Check.CheckInfoListVoPageResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryListByParam"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.Check.DtoParamRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.Check.CheckInfoListVoPageResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("QueryListByParam"))
-              .build();
-        }
-      }
-    }
-    return getQueryListByParamMethod;
   }
 
   private static volatile io.grpc.MethodDescriptor<device.Check.CreateCheckRecordInsertDtoRequest,
@@ -680,6 +680,16 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
+     * 根据参数查询检查列表
+     * </pre>
+     */
+    public void queryListByParam(device.Check.DtoParamRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryListByParamMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 设备端红外舌面检查列表
      * </pre>
      */
@@ -706,16 +716,6 @@ public final class CheckServiceGrpc {
     public void createClinicCheckRecord(device.Check.CheckRecord request,
         io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateClinicCheckRecordMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 根据参数查询检查列表
-     * </pre>
-     */
-    public void queryListByParam(device.Check.DtoParamRequest request,
-        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryListByParamMethod(), responseObserver);
     }
 
     /**
@@ -865,6 +865,13 @@ public final class CheckServiceGrpc {
                 device.Check.CheckInfoListVoPageResponse>(
                   this, METHODID_QUERY_CLINIC_CHECK_LIST)))
           .addMethod(
+            getQueryListByParamMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.DtoParamRequest,
+                device.Check.CheckInfoListVoPageResponse>(
+                  this, METHODID_QUERY_LIST_BY_PARAM)))
+          .addMethod(
             getQueryDeviceCheckListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -885,13 +892,6 @@ public final class CheckServiceGrpc {
                 device.Check.CheckRecord,
                 device.Check.CreateCheckResponse>(
                   this, METHODID_CREATE_CLINIC_CHECK_RECORD)))
-          .addMethod(
-            getQueryListByParamMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                device.Check.DtoParamRequest,
-                device.Check.CheckInfoListVoPageResponse>(
-                  this, METHODID_QUERY_LIST_BY_PARAM)))
           .addMethod(
             getCreateDeviceCheckRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -1028,6 +1028,17 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
+     * 根据参数查询检查列表
+     * </pre>
+     */
+    public void queryListByParam(device.Check.DtoParamRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryListByParamMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * 设备端红外舌面检查列表
      * </pre>
      */
@@ -1057,17 +1068,6 @@ public final class CheckServiceGrpc {
         io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateClinicCheckRecordMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 根据参数查询检查列表
-     * </pre>
-     */
-    public void queryListByParam(device.Check.DtoParamRequest request,
-        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getQueryListByParamMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -1253,6 +1253,16 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
+     * 根据参数查询检查列表
+     * </pre>
+     */
+    public device.Check.CheckInfoListVoPageResponse queryListByParam(device.Check.DtoParamRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryListByParamMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 设备端红外舌面检查列表
      * </pre>
      */
@@ -1279,16 +1289,6 @@ public final class CheckServiceGrpc {
     public device.Check.CreateCheckResponse createClinicCheckRecord(device.Check.CheckRecord request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateClinicCheckRecordMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
-     * 根据参数查询检查列表
-     * </pre>
-     */
-    public device.Check.CheckInfoListVoPageResponse queryListByParam(device.Check.DtoParamRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getQueryListByParamMethod(), getCallOptions(), request);
     }
 
     /**
@@ -1463,6 +1463,17 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
+     * 根据参数查询检查列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckInfoListVoPageResponse> queryListByParam(
+        device.Check.DtoParamRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryListByParamMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 设备端红外舌面检查列表
      * </pre>
      */
@@ -1492,17 +1503,6 @@ public final class CheckServiceGrpc {
         device.Check.CheckRecord request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateClinicCheckRecordMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
-     * 根据参数查询检查列表
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckInfoListVoPageResponse> queryListByParam(
-        device.Check.DtoParamRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getQueryListByParamMethod(), getCallOptions()), request);
     }
 
     /**
@@ -1651,10 +1651,10 @@ public final class CheckServiceGrpc {
 
   private static final int METHODID_UPLOAD_INFRARED = 0;
   private static final int METHODID_QUERY_CLINIC_CHECK_LIST = 1;
-  private static final int METHODID_QUERY_DEVICE_CHECK_LIST = 2;
-  private static final int METHODID_REFUND_CHECK = 3;
-  private static final int METHODID_CREATE_CLINIC_CHECK_RECORD = 4;
-  private static final int METHODID_QUERY_LIST_BY_PARAM = 5;
+  private static final int METHODID_QUERY_LIST_BY_PARAM = 2;
+  private static final int METHODID_QUERY_DEVICE_CHECK_LIST = 3;
+  private static final int METHODID_REFUND_CHECK = 4;
+  private static final int METHODID_CREATE_CLINIC_CHECK_RECORD = 5;
   private static final int METHODID_CREATE_DEVICE_CHECK_RECORD = 6;
   private static final int METHODID_GET_DEVICE_CHECK_ALIAS = 7;
   private static final int METHODID_GET_RECORD_BY_ID = 8;
@@ -1694,6 +1694,10 @@ public final class CheckServiceGrpc {
           serviceImpl.queryClinicCheckList((device.Check.ClinicCheckQueryDtoRequest) request,
               (io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse>) responseObserver);
           break;
+        case METHODID_QUERY_LIST_BY_PARAM:
+          serviceImpl.queryListByParam((device.Check.DtoParamRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse>) responseObserver);
+          break;
         case METHODID_QUERY_DEVICE_CHECK_LIST:
           serviceImpl.queryDeviceCheckList((device.Check.DeviceCheckQueryDtoRequest) request,
               (io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse>) responseObserver);
@@ -1705,10 +1709,6 @@ public final class CheckServiceGrpc {
         case METHODID_CREATE_CLINIC_CHECK_RECORD:
           serviceImpl.createClinicCheckRecord((device.Check.CheckRecord) request,
               (io.grpc.stub.StreamObserver<device.Check.CreateCheckResponse>) responseObserver);
-          break;
-        case METHODID_QUERY_LIST_BY_PARAM:
-          serviceImpl.queryListByParam((device.Check.DtoParamRequest) request,
-              (io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse>) responseObserver);
           break;
         case METHODID_CREATE_DEVICE_CHECK_RECORD:
           serviceImpl.createDeviceCheckRecord((device.Check.CreateCheckRecordInsertDtoRequest) request,
@@ -1825,10 +1825,10 @@ public final class CheckServiceGrpc {
               .setSchemaDescriptor(new CheckServiceFileDescriptorSupplier())
               .addMethod(getUploadInfraredMethod())
               .addMethod(getQueryClinicCheckListMethod())
+              .addMethod(getQueryListByParamMethod())
               .addMethod(getQueryDeviceCheckListMethod())
               .addMethod(getRefundCheckMethod())
               .addMethod(getCreateClinicCheckRecordMethod())
-              .addMethod(getQueryListByParamMethod())
               .addMethod(getCreateDeviceCheckRecordMethod())
               .addMethod(getGetDeviceCheckAliasMethod())
               .addMethod(getGetRecordByIdMethod())
