@@ -4252,10 +4252,30 @@ public final class PsyCheQuestionnaireService {
 
     /**
      * <pre>
+     *问卷编码名称
+     * </pre>
+     *
+     * <code>string question_type_name = 2;</code>
+     * @return The questionTypeName.
+     */
+    java.lang.String getQuestionTypeName();
+    /**
+     * <pre>
+     *问卷编码名称
+     * </pre>
+     *
+     * <code>string question_type_name = 2;</code>
+     * @return The bytes for questionTypeName.
+     */
+    com.google.protobuf.ByteString
+        getQuestionTypeNameBytes();
+
+    /**
+     * <pre>
      *检查id
      * </pre>
      *
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 3;</code>
      * @return The checkId.
      */
     java.lang.String getCheckId();
@@ -4264,7 +4284,7 @@ public final class PsyCheQuestionnaireService {
      *检查id
      * </pre>
      *
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 3;</code>
      * @return The bytes for checkId.
      */
     com.google.protobuf.ByteString
@@ -4284,6 +4304,7 @@ public final class PsyCheQuestionnaireService {
     }
     private QuestionnaireListReq() {
       questionType_ = "";
+      questionTypeName_ = "";
       checkId_ = "";
     }
 
@@ -4354,7 +4375,54 @@ public final class PsyCheQuestionnaireService {
       }
     }
 
-    public static final int CHECK_ID_FIELD_NUMBER = 2;
+    public static final int QUESTION_TYPE_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object questionTypeName_ = "";
+    /**
+     * <pre>
+     *问卷编码名称
+     * </pre>
+     *
+     * <code>string question_type_name = 2;</code>
+     * @return The questionTypeName.
+     */
+    @java.lang.Override
+    public java.lang.String getQuestionTypeName() {
+      java.lang.Object ref = questionTypeName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        questionTypeName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *问卷编码名称
+     * </pre>
+     *
+     * <code>string question_type_name = 2;</code>
+     * @return The bytes for questionTypeName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getQuestionTypeNameBytes() {
+      java.lang.Object ref = questionTypeName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        questionTypeName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CHECK_ID_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object checkId_ = "";
     /**
@@ -4362,7 +4430,7 @@ public final class PsyCheQuestionnaireService {
      *检查id
      * </pre>
      *
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 3;</code>
      * @return The checkId.
      */
     @java.lang.Override
@@ -4383,7 +4451,7 @@ public final class PsyCheQuestionnaireService {
      *检查id
      * </pre>
      *
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 3;</code>
      * @return The bytes for checkId.
      */
     @java.lang.Override
@@ -4418,8 +4486,11 @@ public final class PsyCheQuestionnaireService {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionType_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, questionType_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionTypeName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, questionTypeName_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkId_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, checkId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -4433,8 +4504,11 @@ public final class PsyCheQuestionnaireService {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionType_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, questionType_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionTypeName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, questionTypeName_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkId_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, checkId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4453,6 +4527,8 @@ public final class PsyCheQuestionnaireService {
 
       if (!getQuestionType()
           .equals(other.getQuestionType())) return false;
+      if (!getQuestionTypeName()
+          .equals(other.getQuestionTypeName())) return false;
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -4468,6 +4544,8 @@ public final class PsyCheQuestionnaireService {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + QUESTION_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getQuestionType().hashCode();
+      hash = (37 * hash) + QUESTION_TYPE_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getQuestionTypeName().hashCode();
       hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -4602,6 +4680,7 @@ public final class PsyCheQuestionnaireService {
         super.clear();
         bitField0_ = 0;
         questionType_ = "";
+        questionTypeName_ = "";
         checkId_ = "";
         return this;
       }
@@ -4640,6 +4719,9 @@ public final class PsyCheQuestionnaireService {
           result.questionType_ = questionType_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.questionTypeName_ = questionTypeName_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.checkId_ = checkId_;
         }
       }
@@ -4693,9 +4775,14 @@ public final class PsyCheQuestionnaireService {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (!other.getQuestionTypeName().isEmpty()) {
+          questionTypeName_ = other.questionTypeName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         if (!other.getCheckId().isEmpty()) {
           checkId_ = other.checkId_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -4730,10 +4817,15 @@ public final class PsyCheQuestionnaireService {
                 break;
               } // case 10
               case 18: {
-                checkId_ = input.readStringRequireUtf8();
+                questionTypeName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 26: {
+                checkId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4843,13 +4935,105 @@ public final class PsyCheQuestionnaireService {
         return this;
       }
 
+      private java.lang.Object questionTypeName_ = "";
+      /**
+       * <pre>
+       *问卷编码名称
+       * </pre>
+       *
+       * <code>string question_type_name = 2;</code>
+       * @return The questionTypeName.
+       */
+      public java.lang.String getQuestionTypeName() {
+        java.lang.Object ref = questionTypeName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          questionTypeName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *问卷编码名称
+       * </pre>
+       *
+       * <code>string question_type_name = 2;</code>
+       * @return The bytes for questionTypeName.
+       */
+      public com.google.protobuf.ByteString
+          getQuestionTypeNameBytes() {
+        java.lang.Object ref = questionTypeName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          questionTypeName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *问卷编码名称
+       * </pre>
+       *
+       * <code>string question_type_name = 2;</code>
+       * @param value The questionTypeName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuestionTypeName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        questionTypeName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *问卷编码名称
+       * </pre>
+       *
+       * <code>string question_type_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuestionTypeName() {
+        questionTypeName_ = getDefaultInstance().getQuestionTypeName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *问卷编码名称
+       * </pre>
+       *
+       * <code>string question_type_name = 2;</code>
+       * @param value The bytes for questionTypeName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuestionTypeNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        questionTypeName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object checkId_ = "";
       /**
        * <pre>
        *检查id
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 3;</code>
        * @return The checkId.
        */
       public java.lang.String getCheckId() {
@@ -4869,7 +5053,7 @@ public final class PsyCheQuestionnaireService {
        *检查id
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 3;</code>
        * @return The bytes for checkId.
        */
       public com.google.protobuf.ByteString
@@ -4890,7 +5074,7 @@ public final class PsyCheQuestionnaireService {
        *检查id
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 3;</code>
        * @param value The checkId to set.
        * @return This builder for chaining.
        */
@@ -4898,7 +5082,7 @@ public final class PsyCheQuestionnaireService {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         checkId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -4907,12 +5091,12 @@ public final class PsyCheQuestionnaireService {
        *检查id
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckId() {
         checkId_ = getDefaultInstance().getCheckId();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -4921,7 +5105,7 @@ public final class PsyCheQuestionnaireService {
        *检查id
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 3;</code>
        * @param value The bytes for checkId to set.
        * @return This builder for chaining.
        */
@@ -4930,7 +5114,7 @@ public final class PsyCheQuestionnaireService {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         checkId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -16041,53 +16225,53 @@ public final class PsyCheQuestionnaireService {
       "ionnaireResultList\032\210\001\n\027questionnaireResu" +
       "ltList\022\r\n\005score\030\001 \001(\005\022\021\n\tlevelCode\030\002 \001(\t" +
       "\022\r\n\005level\030\003 \001(\t\022\023\n\013description\030\004 \001(\t\022\023\n\013" +
-      "stageNumber\030\005 \001(\005\022\022\n\nmoduleCode\030\006 \001(\t\"?\n" +
+      "stageNumber\030\005 \001(\005\022\022\n\nmoduleCode\030\006 \001(\t\"[\n" +
       "\024QuestionnaireListReq\022\025\n\rquestion_type\030\001" +
-      " \001(\t\022\020\n\010check_id\030\002 \001(\t\"\\\n\031QuestionnaireL" +
-      "istResponse\022\021\n\tsub_group\030\001 \001(\t\022,\n\rquesti" +
-      "on_list\030\002 \003(\0132\025.perseus.questionList\"\222\001\n" +
-      "\026SubmitQuestionnaireReq\022\020\n\010check_id\030\001 \001(" +
-      "\t\022\022\n\npatient_id\030\002 \001(\t\022\025\n\rquestion_type\030\003" +
-      " \001(\t\022\021\n\tsub_group\030\004 \001(\t\022(\n\013answer_list\030\005" +
-      " \003(\0132\023.perseus.answerList\"\251\004\n\033SubmitQues" +
-      "tionnaireResponse\022\017\n\007err_msg\030\001 \001(\t\022\024\n\014co" +
-      "ntinueFlag\030\002 \001(\010\022\027\n\017nextStageNumber\030\003 \001(" +
-      "\005\022\031\n\021first_description\030\004 \001(\t\022@\n\tinfo_lis" +
-      "t\030\005 \003(\0132-.perseus.SubmitQuestionnaireRes" +
-      "ponse.infoList\0220\n\021next_questionList\030\006 \003(" +
-      "\0132\025.perseus.questionList\022O\n\021remain_check" +
-      "_list\030\007 \003(\01324.perseus.SubmitQuestionnair" +
-      "eResponse.remainCheckList\032y\n\010infoList\022\024\n" +
-      "\014stage_number\030\001 \001(\t\022\021\n\tsub_group\030\002 \001(\t\022\r" +
-      "\n\005score\030\003 \001(\005\022\021\n\tlevelCode\030\004 \001(\t\022\r\n\005leve" +
-      "l\030\005 \001(\t\022\023\n\013description\030\006 \001(\t\032o\n\017remainCh" +
-      "eckList\022\020\n\010check_id\030\001 \001(\t\022\022\n\npatient_id\030" +
-      "\002 \001(\t\022\032\n\022questionnaire_code\030\003 \001(\t\022\032\n\022que" +
-      "stionnaire_name\030\004 \001(\t\"f\n\nanswerList\022\026\n\016q" +
-      "uestion_order\030\001 \001(\005\022\025\n\rquestion_code\030\002 \001" +
-      "(\t\022\023\n\013option_code\030\003 \001(\t\022\024\n\014stage_number\030" +
-      "\004 \001(\005\"\217\001\n\014questionList\022\024\n\014stage_number\030\001" +
-      " \001(\005\022\026\n\016question_order\030\002 \001(\005\022\020\n\010question" +
-      "\030\003 \001(\t\022\025\n\rquestion_code\030\004 \001(\t\022(\n\013option_" +
-      "list\030\005 \003(\0132\023.perseus.optionList\"G\n\noptio" +
-      "nList\022\023\n\013option_code\030\001 \001(\t\022\023\n\013option_nam" +
-      "e\030\002 \001(\t\022\017\n\007checked\030\003 \001(\0102\221\004\n\024Questionnai" +
-      "reService\022v\n\021QuestionnaireList\022\035.perseus" +
-      ".QuestionnaireListReq\032\".perseus.Question" +
-      "naireListResponse\"\036\202\323\344\223\002\030\022\026/v1/questionn" +
-      "aire/list\022\201\001\n\023SubmitQuestionnaire\022\037.pers" +
-      "eus.SubmitQuestionnaireReq\032$.perseus.Sub" +
-      "mitQuestionnaireResponse\"#\202\323\344\223\002\035\"\030/v1/qu" +
-      "estionnaire/submit:\001*\022\207\001\n\026GetQuestionnai" +
-      "reDetail\022\".perseus.GetQuestionnaireDetai" +
-      "lReq\032\'.perseus.GetQuestionnaireDetailRes" +
-      "ponse\" \202\323\344\223\002\032\022\030/v1/questionnaire/detail\022" +
-      "s\n\032GetQuestionnaireResultList\022&.perseus." +
-      "GetQuestionnaireResultListReq\032+.perseus." +
-      "GetQuestionnaireResultListResponse\"\000BN\n\006" +
-      "psycheB\032PsyCheQuestionnaireServiceZ(gitl" +
-      "ab.yzygs.com/physician/idl/go/psycheb\006pr" +
-      "oto3"
+      " \001(\t\022\032\n\022question_type_name\030\002 \001(\t\022\020\n\010chec" +
+      "k_id\030\003 \001(\t\"\\\n\031QuestionnaireListResponse\022" +
+      "\021\n\tsub_group\030\001 \001(\t\022,\n\rquestion_list\030\002 \003(" +
+      "\0132\025.perseus.questionList\"\222\001\n\026SubmitQuest" +
+      "ionnaireReq\022\020\n\010check_id\030\001 \001(\t\022\022\n\npatient" +
+      "_id\030\002 \001(\t\022\025\n\rquestion_type\030\003 \001(\t\022\021\n\tsub_" +
+      "group\030\004 \001(\t\022(\n\013answer_list\030\005 \003(\0132\023.perse" +
+      "us.answerList\"\251\004\n\033SubmitQuestionnaireRes" +
+      "ponse\022\017\n\007err_msg\030\001 \001(\t\022\024\n\014continueFlag\030\002" +
+      " \001(\010\022\027\n\017nextStageNumber\030\003 \001(\005\022\031\n\021first_d" +
+      "escription\030\004 \001(\t\022@\n\tinfo_list\030\005 \003(\0132-.pe" +
+      "rseus.SubmitQuestionnaireResponse.infoLi" +
+      "st\0220\n\021next_questionList\030\006 \003(\0132\025.perseus." +
+      "questionList\022O\n\021remain_check_list\030\007 \003(\0132" +
+      "4.perseus.SubmitQuestionnaireResponse.re" +
+      "mainCheckList\032y\n\010infoList\022\024\n\014stage_numbe" +
+      "r\030\001 \001(\t\022\021\n\tsub_group\030\002 \001(\t\022\r\n\005score\030\003 \001(" +
+      "\005\022\021\n\tlevelCode\030\004 \001(\t\022\r\n\005level\030\005 \001(\t\022\023\n\013d" +
+      "escription\030\006 \001(\t\032o\n\017remainCheckList\022\020\n\010c" +
+      "heck_id\030\001 \001(\t\022\022\n\npatient_id\030\002 \001(\t\022\032\n\022que" +
+      "stionnaire_code\030\003 \001(\t\022\032\n\022questionnaire_n" +
+      "ame\030\004 \001(\t\"f\n\nanswerList\022\026\n\016question_orde" +
+      "r\030\001 \001(\005\022\025\n\rquestion_code\030\002 \001(\t\022\023\n\013option" +
+      "_code\030\003 \001(\t\022\024\n\014stage_number\030\004 \001(\005\"\217\001\n\014qu" +
+      "estionList\022\024\n\014stage_number\030\001 \001(\005\022\026\n\016ques" +
+      "tion_order\030\002 \001(\005\022\020\n\010question\030\003 \001(\t\022\025\n\rqu" +
+      "estion_code\030\004 \001(\t\022(\n\013option_list\030\005 \003(\0132\023" +
+      ".perseus.optionList\"G\n\noptionList\022\023\n\013opt" +
+      "ion_code\030\001 \001(\t\022\023\n\013option_name\030\002 \001(\t\022\017\n\007c" +
+      "hecked\030\003 \001(\0102\221\004\n\024QuestionnaireService\022v\n" +
+      "\021QuestionnaireList\022\035.perseus.Questionnai" +
+      "reListReq\032\".perseus.QuestionnaireListRes" +
+      "ponse\"\036\202\323\344\223\002\030\022\026/v1/questionnaire/list\022\201\001" +
+      "\n\023SubmitQuestionnaire\022\037.perseus.SubmitQu" +
+      "estionnaireReq\032$.perseus.SubmitQuestionn" +
+      "aireResponse\"#\202\323\344\223\002\035\"\030/v1/questionnaire/" +
+      "submit:\001*\022\207\001\n\026GetQuestionnaireDetail\022\".p" +
+      "erseus.GetQuestionnaireDetailReq\032\'.perse" +
+      "us.GetQuestionnaireDetailResponse\" \202\323\344\223\002" +
+      "\032\022\030/v1/questionnaire/detail\022s\n\032GetQuesti" +
+      "onnaireResultList\022&.perseus.GetQuestionn" +
+      "aireResultListReq\032+.perseus.GetQuestionn" +
+      "aireResultListResponse\"\000BN\n\006psycheB\032PsyC" +
+      "heQuestionnaireServiceZ(gitlab.yzygs.com" +
+      "/physician/idl/go/psycheb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -16130,7 +16314,7 @@ public final class PsyCheQuestionnaireService {
     internal_static_perseus_QuestionnaireListReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_QuestionnaireListReq_descriptor,
-        new java.lang.String[] { "QuestionType", "CheckId", });
+        new java.lang.String[] { "QuestionType", "QuestionTypeName", "CheckId", });
     internal_static_perseus_QuestionnaireListResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_perseus_QuestionnaireListResponse_fieldAccessorTable = new

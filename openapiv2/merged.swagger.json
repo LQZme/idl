@@ -20853,6 +20853,13 @@
 						"type": "string"
 					},
 					{
+						"description": "问卷编码名称",
+						"in": "query",
+						"name": "question_type_name",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "检查id",
 						"in": "query",
 						"name": "check_id",
