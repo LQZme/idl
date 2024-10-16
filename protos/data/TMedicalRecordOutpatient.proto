@@ -198,9 +198,9 @@ message TMedicalRecordOutpatient {
   //手工输入 中医"四诊"观察结果
   string manualObservations = 69;
 
-  //舌象 (多个舌象使用，分割)
-  string pulseCondition = 70;
   //脉象 (多个脉象使用，分割)
+  string pulseCondition = 70;
+  //舌象 (多个舌象使用，分割)
   string tongueImage = 71;
 
 }
@@ -345,9 +345,9 @@ message CreateTMedicalRecordOutpatientRequest {
   string bedRoom = 65;
   //手工输入 中医"四诊"观察结果
   string manualObservations = 66;
-  //舌象 (多个舌象使用，分割)
-  string pulseCondition = 67;
   //脉象 (多个脉象使用，分割)
+  string pulseCondition = 67;
+  //舌象 (多个舌象使用，分割)
   string tongueImage = 68;
 }
 
@@ -496,9 +496,9 @@ message UpdateTMedicalRecordOutpatientRequest {
   //手工输入 中医"四诊"观察结果
   string manualObservations = 67;
 
-  //舌象 (多个舌象使用，分割)
-  string pulseCondition = 68;
   //脉象 (多个脉象使用，分割)
+  string pulseCondition = 68;
+  //舌象 (多个舌象使用，分割)
   string tongueImage = 69;
 }
 
