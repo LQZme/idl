@@ -75,13 +75,6 @@
             "type": "string"
           },
           {
-            "name": "question_type_name",
-            "description": "问卷编码名称",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
             "name": "check_id",
             "description": "检查id",
             "in": "query",
@@ -244,6 +237,10 @@
         "sub_group": {
           "type": "string",
           "title": "子项分组"
+        },
+        "questionnaire_name": {
+          "type": "string",
+          "title": "问卷编码名称"
         },
         "question_list": {
           "type": "array",

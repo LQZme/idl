@@ -20853,13 +20853,6 @@
 						"type": "string"
 					},
 					{
-						"description": "问卷编码名称",
-						"in": "query",
-						"name": "question_type_name",
-						"required": false,
-						"type": "string"
-					},
-					{
 						"description": "检查id",
 						"in": "query",
 						"name": "check_id",
@@ -53288,6 +53281,10 @@
 					},
 					"title": "问题列表",
 					"type": "array"
+				},
+				"questionnaire_name": {
+					"title": "问卷编码名称",
+					"type": "string"
 				},
 				"sub_group": {
 					"title": "子项分组",

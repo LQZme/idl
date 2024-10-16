@@ -546,8 +546,6 @@ func (m *QuestionnaireListReq) validate(all bool) error {
 
 	// no validation rules for QuestionType
 
-	// no validation rules for QuestionTypeName
-
 	// no validation rules for CheckId
 
 	if len(errors) > 0 {
@@ -653,6 +651,8 @@ func (m *QuestionnaireListResponse) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for SubGroup
+
+	// no validation rules for QuestionnaireName
 
 	for idx, item := range m.GetQuestionList() {
 		_, _ = idx, item
