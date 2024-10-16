@@ -20,6 +20,7 @@ service QuestionnaireService{
   rpc SubmitQuestionnaire(SubmitQuestionnaireReq) returns(SubmitQuestionnaireResponse) {
     option (google.api.http) = {
       post: "/v1/questionnaire/submit"
+      body: "*"
     };
   };
   //获取检查下问卷填写详情
