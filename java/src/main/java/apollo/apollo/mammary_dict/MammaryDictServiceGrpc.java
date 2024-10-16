@@ -108,6 +108,37 @@ public final class MammaryDictServiceGrpc {
     return getArterySourceMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest,
+      apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse> getAbnormalHeatSourceMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "AbnormalHeatSource",
+      requestType = apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest.class,
+      responseType = apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest,
+      apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse> getAbnormalHeatSourceMethod() {
+    io.grpc.MethodDescriptor<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse> getAbnormalHeatSourceMethod;
+    if ((getAbnormalHeatSourceMethod = MammaryDictServiceGrpc.getAbnormalHeatSourceMethod) == null) {
+      synchronized (MammaryDictServiceGrpc.class) {
+        if ((getAbnormalHeatSourceMethod = MammaryDictServiceGrpc.getAbnormalHeatSourceMethod) == null) {
+          MammaryDictServiceGrpc.getAbnormalHeatSourceMethod = getAbnormalHeatSourceMethod =
+              io.grpc.MethodDescriptor.<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest, apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "AbnormalHeatSource"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MammaryDictServiceMethodDescriptorSupplier("AbnormalHeatSource"))
+              .build();
+        }
+      }
+    }
+    return getAbnormalHeatSourceMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -186,6 +217,16 @@ public final class MammaryDictServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getArterySourceMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *异常热源
+     * </pre>
+     */
+    public void abnormalHeatSource(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest request,
+        io.grpc.stub.StreamObserver<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAbnormalHeatSourceMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -209,6 +250,13 @@ public final class MammaryDictServiceGrpc {
                 com.google.protobuf.Empty,
                 apollo.mammary_dict.MammaryDictClass.ArterySourceResponse>(
                   this, METHODID_ARTERY_SOURCE)))
+          .addMethod(
+            getAbnormalHeatSourceMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest,
+                apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse>(
+                  this, METHODID_ABNORMAL_HEAT_SOURCE)))
           .build();
     }
   }
@@ -259,6 +307,17 @@ public final class MammaryDictServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getArterySourceMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *异常热源
+     * </pre>
+     */
+    public void abnormalHeatSource(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest request,
+        io.grpc.stub.StreamObserver<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getAbnormalHeatSourceMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -303,6 +362,16 @@ public final class MammaryDictServiceGrpc {
     public apollo.mammary_dict.MammaryDictClass.ArterySourceResponse arterySource(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getArterySourceMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *异常热源
+     * </pre>
+     */
+    public apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse abnormalHeatSource(apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getAbnormalHeatSourceMethod(), getCallOptions(), request);
     }
   }
 
@@ -352,11 +421,23 @@ public final class MammaryDictServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getArterySourceMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *异常热源
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse> abnormalHeatSource(
+        apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getAbnormalHeatSourceMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_MAMMARY_RISK = 0;
   private static final int METHODID_HEAT_SOURCE = 1;
   private static final int METHODID_ARTERY_SOURCE = 2;
+  private static final int METHODID_ABNORMAL_HEAT_SOURCE = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -386,6 +467,10 @@ public final class MammaryDictServiceGrpc {
         case METHODID_ARTERY_SOURCE:
           serviceImpl.arterySource((com.google.protobuf.Empty) request,
               (io.grpc.stub.StreamObserver<apollo.mammary_dict.MammaryDictClass.ArterySourceResponse>) responseObserver);
+          break;
+        case METHODID_ABNORMAL_HEAT_SOURCE:
+          serviceImpl.abnormalHeatSource((apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.mammary_dict.MammaryDictClass.AbnormalHeatSourceResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -451,6 +536,7 @@ public final class MammaryDictServiceGrpc {
               .addMethod(getMammaryRiskMethod())
               .addMethod(getHeatSourceMethod())
               .addMethod(getArterySourceMethod())
+              .addMethod(getAbnormalHeatSourceMethod())
               .build();
         }
       }

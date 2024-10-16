@@ -28,6 +28,13 @@ service MammaryDictService {
       get: "/v1/artery_source"
     };
   };
+  //异常热源
+  rpc AbnormalHeatSource(AbnormalHeatSourceRequest) returns(AbnormalHeatSourceResponse) {
+    option (google.api.http) = {
+      get: "/v1/abnormal_heat_source"
+    };
+  };
+
 }
 
 
@@ -69,7 +76,27 @@ message ArterySource {
   int64   id = 1;
   string  risk_level = 2;       //分险等级
   string  artery_description = 3;       //血管描述
+  string  rads_level = 4;       //映象等级
 
+}
+
+message AbnormalHeatSourceRequest {
+  string  area_code = 1;       //部位编码
+  string  grade_code = 2;       //风险编码
+}
+
+message AbnormalHeatSourceResponse {
+  repeated AbnormalHeatSourceData items = 1;
+}
+
+message AbnormalHeatSourceData {
+  string source_key = 1;       //热源key
+  repeated SourceItem source_item = 2;       //热源列表
+}
+
+message SourceItem {
+  string desc = 1;       //部位名称对应描述 会为空
+  string flag = 2;  //	部位名称对应高低标识 高：G 低 D 会为空
 }
 
 

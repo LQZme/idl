@@ -35,6 +35,140 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on PatientRelationshipInfo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *PatientRelationshipInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PatientRelationshipInfo with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// PatientRelationshipInfoMultiError, or nil if none found.
+func (m *PatientRelationshipInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PatientRelationshipInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Name
+
+	// no validation rules for Phone
+
+	// no validation rules for Gender
+
+	// no validation rules for IdCard
+
+	// no validation rules for IdCardType
+
+	// no validation rules for Birthday
+
+	// no validation rules for Age
+
+	// no validation rules for PatientId
+
+	// no validation rules for SupPatientId
+
+	// no validation rules for Relationship
+
+	// no validation rules for RelationshipDesc
+
+	// no validation rules for Creator
+
+	// no validation rules for CreateTime
+
+	// no validation rules for Updater
+
+	// no validation rules for UpdateTime
+
+	if len(errors) > 0 {
+		return PatientRelationshipInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// PatientRelationshipInfoMultiError is an error wrapping multiple validation
+// errors returned by PatientRelationshipInfo.ValidateAll() if the designated
+// constraints aren't met.
+type PatientRelationshipInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PatientRelationshipInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PatientRelationshipInfoMultiError) AllErrors() []error { return m }
+
+// PatientRelationshipInfoValidationError is the validation error returned by
+// PatientRelationshipInfo.Validate if the designated constraints aren't met.
+type PatientRelationshipInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PatientRelationshipInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PatientRelationshipInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PatientRelationshipInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PatientRelationshipInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PatientRelationshipInfoValidationError) ErrorName() string {
+	return "PatientRelationshipInfoValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e PatientRelationshipInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPatientRelationshipInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PatientRelationshipInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PatientRelationshipInfoValidationError{}
+
 // Validate checks the field values on Patient with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
@@ -86,6 +220,8 @@ func (m *Patient) validate(all bool) error {
 
 	// no validation rules for CreateTime
 
+	// no validation rules for Creator
+
 	// no validation rules for OutpatientId
 
 	// no validation rules for InpatientId
@@ -93,6 +229,10 @@ func (m *Patient) validate(all bool) error {
 	// no validation rules for PatientId
 
 	// no validation rules for IdCardType
+
+	// no validation rules for Updater
+
+	// no validation rules for UpdateTime
 
 	if len(errors) > 0 {
 		return PatientMultiError(errors)
@@ -203,6 +343,8 @@ func (m *PatientRelationship) validate(all bool) error {
 
 	// no validation rules for IdCard
 
+	// no validation rules for IdCardType
+
 	// no validation rules for Birthday
 
 	// no validation rules for PatientId
@@ -212,6 +354,8 @@ func (m *PatientRelationship) validate(all bool) error {
 	// no validation rules for Relationship
 
 	// no validation rules for RelationshipDesc
+
+	// no validation rules for OpenId
 
 	// no validation rules for Creator
 
@@ -300,842 +444,6 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = PatientRelationshipValidationError{}
-
-// Validate checks the field values on PatientRelationshipInfo with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *PatientRelationshipInfo) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on PatientRelationshipInfo with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// PatientRelationshipInfoMultiError, or nil if none found.
-func (m *PatientRelationshipInfo) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *PatientRelationshipInfo) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Id
-
-	// no validation rules for Name
-
-	// no validation rules for Phone
-
-	// no validation rules for Gender
-
-	// no validation rules for IdCard
-
-	// no validation rules for Birthday
-
-	// no validation rules for Age
-
-	// no validation rules for PatientId
-
-	// no validation rules for SupPatientId
-
-	// no validation rules for Relationship
-
-	// no validation rules for RelationshipDesc
-
-	// no validation rules for Creator
-
-	// no validation rules for CreateTime
-
-	// no validation rules for Updater
-
-	// no validation rules for UpdateTime
-
-	if len(errors) > 0 {
-		return PatientRelationshipInfoMultiError(errors)
-	}
-
-	return nil
-}
-
-// PatientRelationshipInfoMultiError is an error wrapping multiple validation
-// errors returned by PatientRelationshipInfo.ValidateAll() if the designated
-// constraints aren't met.
-type PatientRelationshipInfoMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m PatientRelationshipInfoMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m PatientRelationshipInfoMultiError) AllErrors() []error { return m }
-
-// PatientRelationshipInfoValidationError is the validation error returned by
-// PatientRelationshipInfo.Validate if the designated constraints aren't met.
-type PatientRelationshipInfoValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e PatientRelationshipInfoValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e PatientRelationshipInfoValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e PatientRelationshipInfoValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e PatientRelationshipInfoValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e PatientRelationshipInfoValidationError) ErrorName() string {
-	return "PatientRelationshipInfoValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e PatientRelationshipInfoValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sPatientRelationshipInfo.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = PatientRelationshipInfoValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = PatientRelationshipInfoValidationError{}
-
-// Validate checks the field values on CreateRelationshipRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *CreateRelationshipRequest) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on CreateRelationshipRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// CreateRelationshipRequestMultiError, or nil if none found.
-func (m *CreateRelationshipRequest) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *CreateRelationshipRequest) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Name
-
-	// no validation rules for Phone
-
-	// no validation rules for Gender
-
-	// no validation rules for IdCard
-
-	// no validation rules for Birthday
-
-	// no validation rules for PatientId
-
-	// no validation rules for Relationship
-
-	// no validation rules for RelationshipDesc
-
-	// no validation rules for Creator
-
-	if len(errors) > 0 {
-		return CreateRelationshipRequestMultiError(errors)
-	}
-
-	return nil
-}
-
-// CreateRelationshipRequestMultiError is an error wrapping multiple validation
-// errors returned by CreateRelationshipRequest.ValidateAll() if the
-// designated constraints aren't met.
-type CreateRelationshipRequestMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m CreateRelationshipRequestMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m CreateRelationshipRequestMultiError) AllErrors() []error { return m }
-
-// CreateRelationshipRequestValidationError is the validation error returned by
-// CreateRelationshipRequest.Validate if the designated constraints aren't met.
-type CreateRelationshipRequestValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e CreateRelationshipRequestValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e CreateRelationshipRequestValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e CreateRelationshipRequestValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e CreateRelationshipRequestValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e CreateRelationshipRequestValidationError) ErrorName() string {
-	return "CreateRelationshipRequestValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e CreateRelationshipRequestValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sCreateRelationshipRequest.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = CreateRelationshipRequestValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = CreateRelationshipRequestValidationError{}
-
-// Validate checks the field values on UpdateRelationshipRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *UpdateRelationshipRequest) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on UpdateRelationshipRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// UpdateRelationshipRequestMultiError, or nil if none found.
-func (m *UpdateRelationshipRequest) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *UpdateRelationshipRequest) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Id
-
-	// no validation rules for Name
-
-	// no validation rules for Phone
-
-	// no validation rules for Gender
-
-	// no validation rules for IdCard
-
-	// no validation rules for Birthday
-
-	// no validation rules for PatientId
-
-	// no validation rules for Relationship
-
-	// no validation rules for RelationshipDesc
-
-	// no validation rules for Updater
-
-	if len(errors) > 0 {
-		return UpdateRelationshipRequestMultiError(errors)
-	}
-
-	return nil
-}
-
-// UpdateRelationshipRequestMultiError is an error wrapping multiple validation
-// errors returned by UpdateRelationshipRequest.ValidateAll() if the
-// designated constraints aren't met.
-type UpdateRelationshipRequestMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m UpdateRelationshipRequestMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m UpdateRelationshipRequestMultiError) AllErrors() []error { return m }
-
-// UpdateRelationshipRequestValidationError is the validation error returned by
-// UpdateRelationshipRequest.Validate if the designated constraints aren't met.
-type UpdateRelationshipRequestValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e UpdateRelationshipRequestValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e UpdateRelationshipRequestValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e UpdateRelationshipRequestValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e UpdateRelationshipRequestValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e UpdateRelationshipRequestValidationError) ErrorName() string {
-	return "UpdateRelationshipRequestValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e UpdateRelationshipRequestValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sUpdateRelationshipRequest.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = UpdateRelationshipRequestValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = UpdateRelationshipRequestValidationError{}
-
-// Validate checks the field values on ListPatientRelationshipRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ListPatientRelationshipRequest) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on ListPatientRelationshipRequest with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the result is a list of violation errors wrapped in
-// ListPatientRelationshipRequestMultiError, or nil if none found.
-func (m *ListPatientRelationshipRequest) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *ListPatientRelationshipRequest) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Page
-
-	// no validation rules for PageSize
-
-	// no validation rules for Phone
-
-	// no validation rules for Relationship
-
-	// no validation rules for SupPatientId
-
-	if len(errors) > 0 {
-		return ListPatientRelationshipRequestMultiError(errors)
-	}
-
-	return nil
-}
-
-// ListPatientRelationshipRequestMultiError is an error wrapping multiple
-// validation errors returned by ListPatientRelationshipRequest.ValidateAll()
-// if the designated constraints aren't met.
-type ListPatientRelationshipRequestMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m ListPatientRelationshipRequestMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m ListPatientRelationshipRequestMultiError) AllErrors() []error { return m }
-
-// ListPatientRelationshipRequestValidationError is the validation error
-// returned by ListPatientRelationshipRequest.Validate if the designated
-// constraints aren't met.
-type ListPatientRelationshipRequestValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e ListPatientRelationshipRequestValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e ListPatientRelationshipRequestValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e ListPatientRelationshipRequestValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e ListPatientRelationshipRequestValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e ListPatientRelationshipRequestValidationError) ErrorName() string {
-	return "ListPatientRelationshipRequestValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e ListPatientRelationshipRequestValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sListPatientRelationshipRequest.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = ListPatientRelationshipRequestValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = ListPatientRelationshipRequestValidationError{}
-
-// Validate checks the field values on ListPatientRelationshipResponse with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ListPatientRelationshipResponse) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on ListPatientRelationshipResponse with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the result is a list of violation errors wrapped in
-// ListPatientRelationshipResponseMultiError, or nil if none found.
-func (m *ListPatientRelationshipResponse) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *ListPatientRelationshipResponse) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Total
-
-	for idx, item := range m.GetItems() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, ListPatientRelationshipResponseValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, ListPatientRelationshipResponseValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return ListPatientRelationshipResponseValidationError{
-					field:  fmt.Sprintf("Items[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	if len(errors) > 0 {
-		return ListPatientRelationshipResponseMultiError(errors)
-	}
-
-	return nil
-}
-
-// ListPatientRelationshipResponseMultiError is an error wrapping multiple
-// validation errors returned by ListPatientRelationshipResponse.ValidateAll()
-// if the designated constraints aren't met.
-type ListPatientRelationshipResponseMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m ListPatientRelationshipResponseMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m ListPatientRelationshipResponseMultiError) AllErrors() []error { return m }
-
-// ListPatientRelationshipResponseValidationError is the validation error
-// returned by ListPatientRelationshipResponse.Validate if the designated
-// constraints aren't met.
-type ListPatientRelationshipResponseValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e ListPatientRelationshipResponseValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e ListPatientRelationshipResponseValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e ListPatientRelationshipResponseValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e ListPatientRelationshipResponseValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e ListPatientRelationshipResponseValidationError) ErrorName() string {
-	return "ListPatientRelationshipResponseValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e ListPatientRelationshipResponseValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sListPatientRelationshipResponse.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = ListPatientRelationshipResponseValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = ListPatientRelationshipResponseValidationError{}
-
-// Validate checks the field values on VerifyPhoneBindingRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *VerifyPhoneBindingRequest) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on VerifyPhoneBindingRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// VerifyPhoneBindingRequestMultiError, or nil if none found.
-func (m *VerifyPhoneBindingRequest) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *VerifyPhoneBindingRequest) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Phone
-
-	// no validation rules for Id
-
-	if len(errors) > 0 {
-		return VerifyPhoneBindingRequestMultiError(errors)
-	}
-
-	return nil
-}
-
-// VerifyPhoneBindingRequestMultiError is an error wrapping multiple validation
-// errors returned by VerifyPhoneBindingRequest.ValidateAll() if the
-// designated constraints aren't met.
-type VerifyPhoneBindingRequestMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m VerifyPhoneBindingRequestMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m VerifyPhoneBindingRequestMultiError) AllErrors() []error { return m }
-
-// VerifyPhoneBindingRequestValidationError is the validation error returned by
-// VerifyPhoneBindingRequest.Validate if the designated constraints aren't met.
-type VerifyPhoneBindingRequestValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e VerifyPhoneBindingRequestValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e VerifyPhoneBindingRequestValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e VerifyPhoneBindingRequestValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e VerifyPhoneBindingRequestValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e VerifyPhoneBindingRequestValidationError) ErrorName() string {
-	return "VerifyPhoneBindingRequestValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e VerifyPhoneBindingRequestValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sVerifyPhoneBindingRequest.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = VerifyPhoneBindingRequestValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = VerifyPhoneBindingRequestValidationError{}
-
-// Validate checks the field values on VerifyPhoneBindingResponse with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *VerifyPhoneBindingResponse) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on VerifyPhoneBindingResponse with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// VerifyPhoneBindingResponseMultiError, or nil if none found.
-func (m *VerifyPhoneBindingResponse) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *VerifyPhoneBindingResponse) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for VerifyStatus
-
-	if len(errors) > 0 {
-		return VerifyPhoneBindingResponseMultiError(errors)
-	}
-
-	return nil
-}
-
-// VerifyPhoneBindingResponseMultiError is an error wrapping multiple
-// validation errors returned by VerifyPhoneBindingResponse.ValidateAll() if
-// the designated constraints aren't met.
-type VerifyPhoneBindingResponseMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m VerifyPhoneBindingResponseMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m VerifyPhoneBindingResponseMultiError) AllErrors() []error { return m }
-
-// VerifyPhoneBindingResponseValidationError is the validation error returned
-// by VerifyPhoneBindingResponse.Validate if the designated constraints aren't met.
-type VerifyPhoneBindingResponseValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e VerifyPhoneBindingResponseValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e VerifyPhoneBindingResponseValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e VerifyPhoneBindingResponseValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e VerifyPhoneBindingResponseValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e VerifyPhoneBindingResponseValidationError) ErrorName() string {
-	return "VerifyPhoneBindingResponseValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e VerifyPhoneBindingResponseValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sVerifyPhoneBindingResponse.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = VerifyPhoneBindingResponseValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = VerifyPhoneBindingResponseValidationError{}
 
 // Validate checks the field values on ListRequest with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
@@ -1826,6 +1134,10 @@ func (m *CreateUpdatePatientArchivesRequest) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for Source
+
+	// no validation rules for Operator
+
 	if len(errors) > 0 {
 		return CreateUpdatePatientArchivesRequestMultiError(errors)
 	}
@@ -1907,3 +1219,1498 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = CreateUpdatePatientArchivesRequestValidationError{}
+
+// Validate checks the field values on CreateRelationshipRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CreateRelationshipRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CreateRelationshipRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CreateRelationshipRequestMultiError, or nil if none found.
+func (m *CreateRelationshipRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CreateRelationshipRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Phone
+
+	// no validation rules for Gender
+
+	// no validation rules for IdCard
+
+	// no validation rules for IdCardType
+
+	// no validation rules for Birthday
+
+	// no validation rules for PatientId
+
+	// no validation rules for Relationship
+
+	// no validation rules for RelationshipDesc
+
+	// no validation rules for Creator
+
+	if len(errors) > 0 {
+		return CreateRelationshipRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CreateRelationshipRequestMultiError is an error wrapping multiple validation
+// errors returned by CreateRelationshipRequest.ValidateAll() if the
+// designated constraints aren't met.
+type CreateRelationshipRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CreateRelationshipRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CreateRelationshipRequestMultiError) AllErrors() []error { return m }
+
+// CreateRelationshipRequestValidationError is the validation error returned by
+// CreateRelationshipRequest.Validate if the designated constraints aren't met.
+type CreateRelationshipRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CreateRelationshipRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CreateRelationshipRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CreateRelationshipRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CreateRelationshipRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CreateRelationshipRequestValidationError) ErrorName() string {
+	return "CreateRelationshipRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CreateRelationshipRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCreateRelationshipRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CreateRelationshipRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CreateRelationshipRequestValidationError{}
+
+// Validate checks the field values on UpdateRelationshipRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *UpdateRelationshipRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UpdateRelationshipRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// UpdateRelationshipRequestMultiError, or nil if none found.
+func (m *UpdateRelationshipRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UpdateRelationshipRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Name
+
+	// no validation rules for Phone
+
+	// no validation rules for Gender
+
+	// no validation rules for IdCard
+
+	// no validation rules for IdCardType
+
+	// no validation rules for Birthday
+
+	// no validation rules for PatientId
+
+	// no validation rules for Relationship
+
+	// no validation rules for RelationshipDesc
+
+	// no validation rules for Updater
+
+	if len(errors) > 0 {
+		return UpdateRelationshipRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// UpdateRelationshipRequestMultiError is an error wrapping multiple validation
+// errors returned by UpdateRelationshipRequest.ValidateAll() if the
+// designated constraints aren't met.
+type UpdateRelationshipRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UpdateRelationshipRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UpdateRelationshipRequestMultiError) AllErrors() []error { return m }
+
+// UpdateRelationshipRequestValidationError is the validation error returned by
+// UpdateRelationshipRequest.Validate if the designated constraints aren't met.
+type UpdateRelationshipRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UpdateRelationshipRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UpdateRelationshipRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UpdateRelationshipRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UpdateRelationshipRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UpdateRelationshipRequestValidationError) ErrorName() string {
+	return "UpdateRelationshipRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e UpdateRelationshipRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUpdateRelationshipRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UpdateRelationshipRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UpdateRelationshipRequestValidationError{}
+
+// Validate checks the field values on ListPatientRelationshipRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ListPatientRelationshipRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ListPatientRelationshipRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ListPatientRelationshipRequestMultiError, or nil if none found.
+func (m *ListPatientRelationshipRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ListPatientRelationshipRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
+	// no validation rules for Phone
+
+	// no validation rules for Relationship
+
+	// no validation rules for OpenId
+
+	if len(errors) > 0 {
+		return ListPatientRelationshipRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ListPatientRelationshipRequestMultiError is an error wrapping multiple
+// validation errors returned by ListPatientRelationshipRequest.ValidateAll()
+// if the designated constraints aren't met.
+type ListPatientRelationshipRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ListPatientRelationshipRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ListPatientRelationshipRequestMultiError) AllErrors() []error { return m }
+
+// ListPatientRelationshipRequestValidationError is the validation error
+// returned by ListPatientRelationshipRequest.Validate if the designated
+// constraints aren't met.
+type ListPatientRelationshipRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ListPatientRelationshipRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ListPatientRelationshipRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ListPatientRelationshipRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ListPatientRelationshipRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ListPatientRelationshipRequestValidationError) ErrorName() string {
+	return "ListPatientRelationshipRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ListPatientRelationshipRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sListPatientRelationshipRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ListPatientRelationshipRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ListPatientRelationshipRequestValidationError{}
+
+// Validate checks the field values on ListPatientRelationshipResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ListPatientRelationshipResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ListPatientRelationshipResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ListPatientRelationshipResponseMultiError, or nil if none found.
+func (m *ListPatientRelationshipResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ListPatientRelationshipResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Total
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ListPatientRelationshipResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ListPatientRelationshipResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ListPatientRelationshipResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ListPatientRelationshipResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ListPatientRelationshipResponseMultiError is an error wrapping multiple
+// validation errors returned by ListPatientRelationshipResponse.ValidateAll()
+// if the designated constraints aren't met.
+type ListPatientRelationshipResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ListPatientRelationshipResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ListPatientRelationshipResponseMultiError) AllErrors() []error { return m }
+
+// ListPatientRelationshipResponseValidationError is the validation error
+// returned by ListPatientRelationshipResponse.Validate if the designated
+// constraints aren't met.
+type ListPatientRelationshipResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ListPatientRelationshipResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ListPatientRelationshipResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ListPatientRelationshipResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ListPatientRelationshipResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ListPatientRelationshipResponseValidationError) ErrorName() string {
+	return "ListPatientRelationshipResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ListPatientRelationshipResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sListPatientRelationshipResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ListPatientRelationshipResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ListPatientRelationshipResponseValidationError{}
+
+// Validate checks the field values on VerifyPhoneBindingRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *VerifyPhoneBindingRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on VerifyPhoneBindingRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// VerifyPhoneBindingRequestMultiError, or nil if none found.
+func (m *VerifyPhoneBindingRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *VerifyPhoneBindingRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Phone
+
+	// no validation rules for Id
+
+	// no validation rules for OpenId
+
+	if len(errors) > 0 {
+		return VerifyPhoneBindingRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// VerifyPhoneBindingRequestMultiError is an error wrapping multiple validation
+// errors returned by VerifyPhoneBindingRequest.ValidateAll() if the
+// designated constraints aren't met.
+type VerifyPhoneBindingRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m VerifyPhoneBindingRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m VerifyPhoneBindingRequestMultiError) AllErrors() []error { return m }
+
+// VerifyPhoneBindingRequestValidationError is the validation error returned by
+// VerifyPhoneBindingRequest.Validate if the designated constraints aren't met.
+type VerifyPhoneBindingRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e VerifyPhoneBindingRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e VerifyPhoneBindingRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e VerifyPhoneBindingRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e VerifyPhoneBindingRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e VerifyPhoneBindingRequestValidationError) ErrorName() string {
+	return "VerifyPhoneBindingRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e VerifyPhoneBindingRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sVerifyPhoneBindingRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = VerifyPhoneBindingRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = VerifyPhoneBindingRequestValidationError{}
+
+// Validate checks the field values on VerifyPhoneBindingResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *VerifyPhoneBindingResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on VerifyPhoneBindingResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// VerifyPhoneBindingResponseMultiError, or nil if none found.
+func (m *VerifyPhoneBindingResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *VerifyPhoneBindingResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for VerifyStatus
+
+	if len(errors) > 0 {
+		return VerifyPhoneBindingResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// VerifyPhoneBindingResponseMultiError is an error wrapping multiple
+// validation errors returned by VerifyPhoneBindingResponse.ValidateAll() if
+// the designated constraints aren't met.
+type VerifyPhoneBindingResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m VerifyPhoneBindingResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m VerifyPhoneBindingResponseMultiError) AllErrors() []error { return m }
+
+// VerifyPhoneBindingResponseValidationError is the validation error returned
+// by VerifyPhoneBindingResponse.Validate if the designated constraints aren't met.
+type VerifyPhoneBindingResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e VerifyPhoneBindingResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e VerifyPhoneBindingResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e VerifyPhoneBindingResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e VerifyPhoneBindingResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e VerifyPhoneBindingResponseValidationError) ErrorName() string {
+	return "VerifyPhoneBindingResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e VerifyPhoneBindingResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sVerifyPhoneBindingResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = VerifyPhoneBindingResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = VerifyPhoneBindingResponseValidationError{}
+
+// Validate checks the field values on VerifyPatientRelationshipRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *VerifyPatientRelationshipRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on VerifyPatientRelationshipRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// VerifyPatientRelationshipRequestMultiError, or nil if none found.
+func (m *VerifyPatientRelationshipRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *VerifyPatientRelationshipRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Name
+
+	// no validation rules for Phone
+
+	// no validation rules for Gender
+
+	// no validation rules for Birthday
+
+	// no validation rules for IdCard
+
+	// no validation rules for IdCardType
+
+	// no validation rules for PatientId
+
+	// no validation rules for OpenId
+
+	if len(errors) > 0 {
+		return VerifyPatientRelationshipRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// VerifyPatientRelationshipRequestMultiError is an error wrapping multiple
+// validation errors returned by
+// VerifyPatientRelationshipRequest.ValidateAll() if the designated
+// constraints aren't met.
+type VerifyPatientRelationshipRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m VerifyPatientRelationshipRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m VerifyPatientRelationshipRequestMultiError) AllErrors() []error { return m }
+
+// VerifyPatientRelationshipRequestValidationError is the validation error
+// returned by VerifyPatientRelationshipRequest.Validate if the designated
+// constraints aren't met.
+type VerifyPatientRelationshipRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e VerifyPatientRelationshipRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e VerifyPatientRelationshipRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e VerifyPatientRelationshipRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e VerifyPatientRelationshipRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e VerifyPatientRelationshipRequestValidationError) ErrorName() string {
+	return "VerifyPatientRelationshipRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e VerifyPatientRelationshipRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sVerifyPatientRelationshipRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = VerifyPatientRelationshipRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = VerifyPatientRelationshipRequestValidationError{}
+
+// Validate checks the field values on VerifyPatientRelationshipResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *VerifyPatientRelationshipResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on VerifyPatientRelationshipResponse
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// VerifyPatientRelationshipResponseMultiError, or nil if none found.
+func (m *VerifyPatientRelationshipResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *VerifyPatientRelationshipResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Status
+
+	// no validation rules for HisPatientId
+
+	if all {
+		switch v := interface{}(m.GetAddInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, VerifyPatientRelationshipResponseValidationError{
+					field:  "AddInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, VerifyPatientRelationshipResponseValidationError{
+					field:  "AddInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetAddInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return VerifyPatientRelationshipResponseValidationError{
+				field:  "AddInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if all {
+		switch v := interface{}(m.GetMergeInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, VerifyPatientRelationshipResponseValidationError{
+					field:  "MergeInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, VerifyPatientRelationshipResponseValidationError{
+					field:  "MergeInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetMergeInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return VerifyPatientRelationshipResponseValidationError{
+				field:  "MergeInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if len(errors) > 0 {
+		return VerifyPatientRelationshipResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// VerifyPatientRelationshipResponseMultiError is an error wrapping multiple
+// validation errors returned by
+// VerifyPatientRelationshipResponse.ValidateAll() if the designated
+// constraints aren't met.
+type VerifyPatientRelationshipResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m VerifyPatientRelationshipResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m VerifyPatientRelationshipResponseMultiError) AllErrors() []error { return m }
+
+// VerifyPatientRelationshipResponseValidationError is the validation error
+// returned by VerifyPatientRelationshipResponse.Validate if the designated
+// constraints aren't met.
+type VerifyPatientRelationshipResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e VerifyPatientRelationshipResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e VerifyPatientRelationshipResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e VerifyPatientRelationshipResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e VerifyPatientRelationshipResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e VerifyPatientRelationshipResponseValidationError) ErrorName() string {
+	return "VerifyPatientRelationshipResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e VerifyPatientRelationshipResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sVerifyPatientRelationshipResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = VerifyPatientRelationshipResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = VerifyPatientRelationshipResponseValidationError{}
+
+// Validate checks the field values on MergeInfo with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MergeInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MergeInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MergeInfoMultiError, or nil
+// if none found.
+func (m *MergeInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MergeInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MainPatientId
+
+	// no validation rules for PatientId
+
+	// no validation rules for IsUpdatePatient
+
+	// no validation rules for OldPhone
+
+	// no validation rules for NewPhone
+
+	if all {
+		switch v := interface{}(m.GetUpdateInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, MergeInfoValidationError{
+					field:  "UpdateInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, MergeInfoValidationError{
+					field:  "UpdateInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetUpdateInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return MergeInfoValidationError{
+				field:  "UpdateInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if len(errors) > 0 {
+		return MergeInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// MergeInfoMultiError is an error wrapping multiple validation errors returned
+// by MergeInfo.ValidateAll() if the designated constraints aren't met.
+type MergeInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MergeInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MergeInfoMultiError) AllErrors() []error { return m }
+
+// MergeInfoValidationError is the validation error returned by
+// MergeInfo.Validate if the designated constraints aren't met.
+type MergeInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MergeInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MergeInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MergeInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MergeInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MergeInfoValidationError) ErrorName() string { return "MergeInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MergeInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMergeInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MergeInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MergeInfoValidationError{}
+
+// Validate checks the field values on AddInfo with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *AddInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AddInfo with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in AddInfoMultiError, or nil if none found.
+func (m *AddInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AddInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Phone
+
+	// no validation rules for Gender
+
+	// no validation rules for Birthday
+
+	// no validation rules for IdCard
+
+	// no validation rules for IdCardType
+
+	// no validation rules for PatientId
+
+	if len(errors) > 0 {
+		return AddInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// AddInfoMultiError is an error wrapping multiple validation errors returned
+// by AddInfo.ValidateAll() if the designated constraints aren't met.
+type AddInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AddInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AddInfoMultiError) AllErrors() []error { return m }
+
+// AddInfoValidationError is the validation error returned by AddInfo.Validate
+// if the designated constraints aren't met.
+type AddInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AddInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AddInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AddInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AddInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AddInfoValidationError) ErrorName() string { return "AddInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e AddInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAddInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AddInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AddInfoValidationError{}
+
+// Validate checks the field values on VerifyReportPatientPhoneRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *VerifyReportPatientPhoneRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on VerifyReportPatientPhoneRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// VerifyReportPatientPhoneRequestMultiError, or nil if none found.
+func (m *VerifyReportPatientPhoneRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *VerifyReportPatientPhoneRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PatientId
+
+	// no validation rules for ReportPhone
+
+	if len(errors) > 0 {
+		return VerifyReportPatientPhoneRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// VerifyReportPatientPhoneRequestMultiError is an error wrapping multiple
+// validation errors returned by VerifyReportPatientPhoneRequest.ValidateAll()
+// if the designated constraints aren't met.
+type VerifyReportPatientPhoneRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m VerifyReportPatientPhoneRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m VerifyReportPatientPhoneRequestMultiError) AllErrors() []error { return m }
+
+// VerifyReportPatientPhoneRequestValidationError is the validation error
+// returned by VerifyReportPatientPhoneRequest.Validate if the designated
+// constraints aren't met.
+type VerifyReportPatientPhoneRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e VerifyReportPatientPhoneRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e VerifyReportPatientPhoneRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e VerifyReportPatientPhoneRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e VerifyReportPatientPhoneRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e VerifyReportPatientPhoneRequestValidationError) ErrorName() string {
+	return "VerifyReportPatientPhoneRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e VerifyReportPatientPhoneRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sVerifyReportPatientPhoneRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = VerifyReportPatientPhoneRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = VerifyReportPatientPhoneRequestValidationError{}
+
+// Validate checks the field values on VerifyReportPatientPhoneResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *VerifyReportPatientPhoneResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on VerifyReportPatientPhoneResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// VerifyReportPatientPhoneResponseMultiError, or nil if none found.
+func (m *VerifyReportPatientPhoneResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *VerifyReportPatientPhoneResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for IsSamePhone
+
+	// no validation rules for ReportPhone
+
+	if all {
+		switch v := interface{}(m.GetVerifyInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, VerifyReportPatientPhoneResponseValidationError{
+					field:  "VerifyInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, VerifyReportPatientPhoneResponseValidationError{
+					field:  "VerifyInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetVerifyInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return VerifyReportPatientPhoneResponseValidationError{
+				field:  "VerifyInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if len(errors) > 0 {
+		return VerifyReportPatientPhoneResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// VerifyReportPatientPhoneResponseMultiError is an error wrapping multiple
+// validation errors returned by
+// VerifyReportPatientPhoneResponse.ValidateAll() if the designated
+// constraints aren't met.
+type VerifyReportPatientPhoneResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m VerifyReportPatientPhoneResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m VerifyReportPatientPhoneResponseMultiError) AllErrors() []error { return m }
+
+// VerifyReportPatientPhoneResponseValidationError is the validation error
+// returned by VerifyReportPatientPhoneResponse.Validate if the designated
+// constraints aren't met.
+type VerifyReportPatientPhoneResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e VerifyReportPatientPhoneResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e VerifyReportPatientPhoneResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e VerifyReportPatientPhoneResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e VerifyReportPatientPhoneResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e VerifyReportPatientPhoneResponseValidationError) ErrorName() string {
+	return "VerifyReportPatientPhoneResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e VerifyReportPatientPhoneResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sVerifyReportPatientPhoneResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = VerifyReportPatientPhoneResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = VerifyReportPatientPhoneResponseValidationError{}

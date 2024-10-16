@@ -21,11 +21,7 @@ service AppointmentCheckInService {
   };
 
   // 查询我的预约列表
-  rpc ListOwn(ListOwnRequest) returns(ListResponse) {
-    option (google.api.http) = {
-      get: "/v1/appointment_check_in/list_own"
-    };
-  };
+  rpc ListOwn(ListOwnRequest) returns(ListResponse) {};
 
   // 是否被预约（直接停诊）
   rpc IsAppointmentDirect(IsAppointmentDirectRequest) returns(ListResponse) {
@@ -98,10 +94,11 @@ message ListRequest {
 
 message ListOwnRequest {
   int64 appointment_status = 1; // 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
-  string patient_id = 2; // 患者id
+  repeated string patient_ids = 2; // 患者ids 无需前端传
   string expected_start_time = 3; // 到诊开始时间
   string expected_end_time = 4; // 到诊结束时间
   int64 is_patient = 5; // 是否只查就诊人：0否 1是
+  string open_id = 6;// 无需前端传
 }
 
 message ListResponse {

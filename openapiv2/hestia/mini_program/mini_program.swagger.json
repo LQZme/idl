@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/v1/archives_relation/merge": {
+      "post": {
+        "summary": "主从关联档案",
+        "operationId": "MiniProgramService_ArchivesRelation",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalArchivesRelationResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalArchivesRelationRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MiniProgramService"
+        ]
+      }
+    },
     "/v1/check_list": {
       "get": {
         "summary": "获取检查列表",
@@ -267,6 +300,78 @@
         ]
       }
     },
+    "/v1/patient/relationship/phone_code": {
+      "get": {
+        "summary": "获取报告手机号验证码",
+        "operationId": "MiniProgramService_GetReportPhoneCode",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "phone",
+            "description": "手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MiniProgramService"
+        ]
+      }
+    },
+    "/v1/patient/relationship/verify_code": {
+      "get": {
+        "summary": "校验报告手机号验证码",
+        "operationId": "MiniProgramService_VerifyPhoneCode",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mini_programVerifyPhoneCodeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "phone",
+            "description": "手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "code",
+            "description": "验证码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MiniProgramService"
+        ]
+      }
+    },
     "/v1/range/ticket": {
       "get": {
         "summary": "获取时间段的余票",
@@ -341,6 +446,37 @@
         "parameters": [
           {
             "name": "check_id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MiniProgramService"
+        ]
+      }
+    },
+    "/v1/report_detail": {
+      "get": {
+        "summary": "根据报告id获取报告摘要",
+        "operationId": "MiniProgramService_GetReportDetail",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalGetDetailResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "report_id",
             "in": "query",
             "required": false,
             "type": "string"
@@ -1115,6 +1251,36 @@
         "superior": {
           "type": "string",
           "title": "上级机构"
+        }
+      }
+    },
+    "medicalArchivesRelationRequest": {
+      "type": "object",
+      "properties": {
+        "archivesId": {
+          "type": "string",
+          "title": "档案id"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        }
+      }
+    },
+    "medicalArchivesRelationResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
+    },
+    "medicalGetDetailResponse": {
+      "type": "object",
+      "properties": {
+        "report": {
+          "$ref": "#/definitions/medicalInfraredMedicalReport"
         }
       }
     },
@@ -2004,6 +2170,15 @@
         }
       }
     },
+    "mini_programVerifyPhoneCodeResponse": {
+      "type": "object",
+      "properties": {
+        "is_verify": {
+          "type": "boolean",
+          "title": "验证码校验是否通过"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {
@@ -2055,7 +2230,11 @@
         },
         "id_card": {
           "type": "string",
-          "title": "身份证号"
+          "title": "证件号"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
         },
         "birthday": {
           "type": "string",

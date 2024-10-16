@@ -26,14 +26,14 @@ type CheckServiceClient interface {
 	UploadInfrared(ctx context.Context, in *InfraredDataRequest, opts ...grpc.CallOption) (*InfraredVoResponse, error)
 	// 素问前台红外舌面检查列表
 	QueryClinicCheckList(ctx context.Context, in *ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
+	// 根据参数查询检查列表
+	QueryListByParam(ctx context.Context, in *DtoParamRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
 	// 设备端红外舌面检查列表
 	QueryDeviceCheckList(ctx context.Context, in *DeviceCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
 	// 判断检查是否符合退款条件
 	RefundCheck(ctx context.Context, in *CheckIdRequest, opts ...grpc.CallOption) (*RefundCheckResponse, error)
 	// 外部his,素问检查创建接口
 	CreateClinicCheckRecord(ctx context.Context, in *CheckRecord, opts ...grpc.CallOption) (*CreateCheckResponse, error)
-	// 根据参数查询检查列表
-	QueryListByParam(ctx context.Context, in *DtoParamRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
 	// 设备检查创建接口
 	CreateDeviceCheckRecord(ctx context.Context, in *CreateCheckRecordInsertDtoRequest, opts ...grpc.CallOption) (*CheckRecordVo, error)
 	// 设备端拉取所属机构服务别名列表接口
@@ -88,6 +88,15 @@ func (c *checkServiceClient) QueryClinicCheckList(ctx context.Context, in *Clini
 	return out, nil
 }
 
+func (c *checkServiceClient) QueryListByParam(ctx context.Context, in *DtoParamRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error) {
+	out := new(CheckInfoListVoPageResponse)
+	err := c.cc.Invoke(ctx, "/device.CheckService/QueryListByParam", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *checkServiceClient) QueryDeviceCheckList(ctx context.Context, in *DeviceCheckQueryDtoRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error) {
 	out := new(CheckInfoListVoPageResponse)
 	err := c.cc.Invoke(ctx, "/device.CheckService/QueryDeviceCheckList", in, out, opts...)
@@ -109,15 +118,6 @@ func (c *checkServiceClient) RefundCheck(ctx context.Context, in *CheckIdRequest
 func (c *checkServiceClient) CreateClinicCheckRecord(ctx context.Context, in *CheckRecord, opts ...grpc.CallOption) (*CreateCheckResponse, error) {
 	out := new(CreateCheckResponse)
 	err := c.cc.Invoke(ctx, "/device.CheckService/CreateClinicCheckRecord", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *checkServiceClient) QueryListByParam(ctx context.Context, in *DtoParamRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error) {
-	out := new(CheckInfoListVoPageResponse)
-	err := c.cc.Invoke(ctx, "/device.CheckService/QueryListByParam", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -249,14 +249,14 @@ type CheckServiceServer interface {
 	UploadInfrared(context.Context, *InfraredDataRequest) (*InfraredVoResponse, error)
 	// 素问前台红外舌面检查列表
 	QueryClinicCheckList(context.Context, *ClinicCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error)
+	// 根据参数查询检查列表
+	QueryListByParam(context.Context, *DtoParamRequest) (*CheckInfoListVoPageResponse, error)
 	// 设备端红外舌面检查列表
 	QueryDeviceCheckList(context.Context, *DeviceCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error)
 	// 判断检查是否符合退款条件
 	RefundCheck(context.Context, *CheckIdRequest) (*RefundCheckResponse, error)
 	// 外部his,素问检查创建接口
 	CreateClinicCheckRecord(context.Context, *CheckRecord) (*CreateCheckResponse, error)
-	// 根据参数查询检查列表
-	QueryListByParam(context.Context, *DtoParamRequest) (*CheckInfoListVoPageResponse, error)
 	// 设备检查创建接口
 	CreateDeviceCheckRecord(context.Context, *CreateCheckRecordInsertDtoRequest) (*CheckRecordVo, error)
 	// 设备端拉取所属机构服务别名列表接口
@@ -296,6 +296,9 @@ func (UnimplementedCheckServiceServer) UploadInfrared(context.Context, *Infrared
 func (UnimplementedCheckServiceServer) QueryClinicCheckList(context.Context, *ClinicCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryClinicCheckList not implemented")
 }
+func (UnimplementedCheckServiceServer) QueryListByParam(context.Context, *DtoParamRequest) (*CheckInfoListVoPageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryListByParam not implemented")
+}
 func (UnimplementedCheckServiceServer) QueryDeviceCheckList(context.Context, *DeviceCheckQueryDtoRequest) (*CheckInfoListVoPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryDeviceCheckList not implemented")
 }
@@ -304,9 +307,6 @@ func (UnimplementedCheckServiceServer) RefundCheck(context.Context, *CheckIdRequ
 }
 func (UnimplementedCheckServiceServer) CreateClinicCheckRecord(context.Context, *CheckRecord) (*CreateCheckResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateClinicCheckRecord not implemented")
-}
-func (UnimplementedCheckServiceServer) QueryListByParam(context.Context, *DtoParamRequest) (*CheckInfoListVoPageResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method QueryListByParam not implemented")
 }
 func (UnimplementedCheckServiceServer) CreateDeviceCheckRecord(context.Context, *CreateCheckRecordInsertDtoRequest) (*CheckRecordVo, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateDeviceCheckRecord not implemented")
@@ -396,6 +396,24 @@ func _CheckService_QueryClinicCheckList_Handler(srv interface{}, ctx context.Con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _CheckService_QueryListByParam_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DtoParamRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).QueryListByParam(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/QueryListByParam",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).QueryListByParam(ctx, req.(*DtoParamRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _CheckService_QueryDeviceCheckList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(DeviceCheckQueryDtoRequest)
 	if err := dec(in); err != nil {
@@ -446,24 +464,6 @@ func _CheckService_CreateClinicCheckRecord_Handler(srv interface{}, ctx context.
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(CheckServiceServer).CreateClinicCheckRecord(ctx, req.(*CheckRecord))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _CheckService_QueryListByParam_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(DtoParamRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(CheckServiceServer).QueryListByParam(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/device.CheckService/QueryListByParam",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(CheckServiceServer).QueryListByParam(ctx, req.(*DtoParamRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -718,6 +718,10 @@ var CheckService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _CheckService_QueryClinicCheckList_Handler,
 		},
 		{
+			MethodName: "QueryListByParam",
+			Handler:    _CheckService_QueryListByParam_Handler,
+		},
+		{
 			MethodName: "QueryDeviceCheckList",
 			Handler:    _CheckService_QueryDeviceCheckList_Handler,
 		},
@@ -728,10 +732,6 @@ var CheckService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CreateClinicCheckRecord",
 			Handler:    _CheckService_CreateClinicCheckRecord_Handler,
-		},
-		{
-			MethodName: "QueryListByParam",
-			Handler:    _CheckService_QueryListByParam_Handler,
 		},
 		{
 			MethodName: "CreateDeviceCheckRecord",

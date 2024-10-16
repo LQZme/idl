@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+package generic.sms;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/generic";
+option java_package = "generic";
+option java_outer_classname = "GenericClass";
+
+import "google/protobuf/empty.proto";
+
+service GenericService {
+  // 发短信
+  rpc SendSms(SendSmsRequest) returns (google.protobuf.Empty);
+}
+
+message SendSmsRequest {
+  string phone = 1; // 手机号
+  string origin = 2; // 来源
+  string sign = 5; // 签名
+  string template_code = 3; // 短信模板编码
+  string template_param = 4; // 短信模板变量：内容为map[string]interface{}类型的json字符串
+}
+
+// 消息记录表
+message MessageSmsInfo {
+  int64 id = 1;
+  string phone = 2; // 手机号
+  string origin = 3; // 来源
+  string sign = 7; // 签名：一般是公司或者业务主体签名
+  string template_code = 4; // 短信模板编码
+  string template_param = 5; // 短信模板变量：内容为map[string]interface{}类型的json字符串
+  string create_time = 6; // 创建时间
+}

@@ -67,6 +67,14 @@ func (m *CheckPatientDataExistRequest) validate(all bool) error {
 
 	// no validation rules for IdCardType
 
+	// no validation rules for Name
+
+	// no validation rules for Phone
+
+	// no validation rules for Gender
+
+	// no validation rules for Birthday
+
 	if len(errors) > 0 {
 		return CheckPatientDataExistRequestMultiError(errors)
 	}
@@ -175,6 +183,8 @@ func (m *CheckPatientDataExistResponse) validate(all bool) error {
 	// no validation rules for OutpatientId
 
 	// no validation rules for InpatientId
+
+	// no validation rules for MainInfo
 
 	if all {
 		switch v := interface{}(m.GetPatient()).(type) {

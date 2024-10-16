@@ -1,0 +1,342 @@
+syntax = "proto3";
+
+package apollo.open_consultation;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/open_consultation";
+option java_package = "apollo.open_consultation";
+option java_outer_classname = "OpenConsultationOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+// 开放式问诊
+service OpenConsultationService {
+  // 对话
+  rpc ConversationCall(Conversation) returns(Conversation) {
+    option (google.api.http) = {
+      post: "/v1/open_consultation/process"
+      body: "*"
+    };
+  };
+}
+
+// 问答消息体
+message Conversation {
+  string action = 1; // 当前动作，比如 list（获取历史会话信息）、next（继续对话的下一个步骤。例如，处理用户输入并生成响应）、submit（提交生成电子病历的请求）、diagnosis（智能推荐）、reset（清空记录）、end（结束问诊）
+  repeated Message messages = 2; // 对话中的消息列表（前端传，但是消息只传用户本次输入的数据，旧数据后端自己获取）
+  string model = 3; // 使用的模型名称或标识 默认 auto（暂时未用到）
+  Context context = 4; // 上下文
+  repeated string suggestions = 5; // 系统提供的建议 默认空（暂时未用到）
+  ConversationMode conversation_mode = 6; // 对话模式信息（暂时未用到）
+  string conversation_origin = 7; // 对话的起源或来源 web、mobile、api或者空
+  string error = 8; // 错误信息，如果有的话（后端自己赋值）
+  string mechanism_code = 9; // 机构code
+  string mechanism_name = 10; // 机构名称
+  string dept_id = 11; // 科室id
+  string dept_name = 12; // 科室名称
+  string operator = 13; // 操作人
+}
+
+// 问答消息体
+message Message {
+  string conversation_id = 1; // 对话的唯一标识符（第一次无须传，后端生成，后续前端传）
+  repeated Content content = 2; // 消息的内容（消息只传用户本次输入，病历是诊断时须传）
+  map<string, string> metadata = 3; // 额外的元数据（暂时未用到）
+  string status = 4; // 消息的处理状态（如 "finished_successfully"）（暂时未用到）
+  bool end_turn = 5; // 是否结束了当前回合（暂时未用到）
+  int32 weight = 6; // 消息的权重或优先级（暂时未用到）
+  bool is_complete = 7; // 消息是否完成（暂时未用到）
+}
+
+// 问答内容组装
+message Content {
+  string content_type = 1;  // 内容的类型：text文本 analysis智能分析 record电子病历 diagnosis诊断
+  string message_id = 2; // 消息的唯一标识符
+  string parent_message_id = 3; // 父消息的ID，用于保持上下文（前端须将上一条数据的message_id待入，以保证顺序，如果是新开对话，则无需传入，后端会自行判断是否新开）
+  string question = 4; // 用户输入（只传最新的输入）
+  string flag = 5; // 标记用户的输入是否是有效信息，默认传入空字符串
+  string role = 6;  // 作者的角色（如 "user" 或 "ai"）
+  AiMedicalRecord ai_medical_record = 7; // 电子病历信息（主动诊断时前端须传入数据）
+  DiagnosisResult diagnosis_result = 8; // 诊断结果（只有诊断时会给前端返回，前端无须赋值）
+  int64 update_time = 9; // 消息的更新时间，通常为 null（时间戳）
+}
+
+// 输入的结构体
+message LabelContent {
+  string code = 1;
+  string name = 2; // 输入的标签或内容
+  int32 origin = 3; // 标签：1患者病历中引用 2会话过程中产生
+  int32 status = 4; // 状态：1前端要高亮 2无需高亮
+}
+
+// 电子病历
+message AiMedicalRecord {
+  repeated LabelContent main_suit = 1; // 主诉
+  repeated LabelContent disease_history = 2; // 现病史
+  repeated LabelContent previous_history = 3; // 既往史
+  repeated LabelContent tongue = 4; // 舌诊
+  repeated LabelContent pulse = 5; // 脉诊
+  string four_diagnostic = 6; // 中医四诊
+  repeated LabelContent physical_examination = 7; // 体格检查
+  repeated LabelContent auxiliary_inspection = 8; // 辅助检查
+}
+
+// 诊断结果
+message DiagnosisResult {
+  repeated SimilarMedicalRecommend similar_medical_recommend = 1; // 专家医案
+  repeated AiRecommend ai_recommend = 2; // AI诊断
+  repeated TeachingMaterial teaching_material = 3; // 教科书医案
+  repeated string summary = 4; // 综述
+  string version = 5; // 算法版本号
+}
+
+message SimilarMedicalRecommend {
+  repeated int32 coding = 1; // 医案编码
+  string medical_records = 2; // 医案原文
+  repeated Symptom symptom = 3; // 证型
+  repeated WesternDiseaseName western_disease_name = 4; // 西医病名
+  repeated ChineseDiseaseName chinese_disease_name = 5; // 中医病名
+  repeated string treatment = 6; // 治法治则
+  repeated string provenance = 7; // 医案出处
+  repeated string doctor_advice = 8; // 医嘱
+  repeated PrescriptionInfo prescription_info = 9; // 引用处方信息
+  repeated DisplayPrescriptionInfo display_prescription_info = 10; // 展示处方信息
+  repeated string report = 11; // 报告                    *
+  repeated string chinese_patent_medicine = 12; // 中成药  *
+  repeated string external_treatment = 13; // 外治方案      *
+  repeated string diet_therapy = 14; // 食疗方案            *
+  double score = 15; // 分数
+  repeated string main_suit = 16; // 主诉
+  repeated string disease_symptom = 17; // 症状
+  repeated string coated_tongue = 18; // 舌苔
+  repeated string tongue_quality = 19; // 舌质
+  repeated string pulse_pattern = 20; // 脉象
+  repeated string main_suit_text = 21; // 主诉详情
+  repeated string present_illness_history_text = 22; // 现病史详情
+}
+
+message Symptom {
+  string name = 1;
+  string id = 2;
+}
+
+message WesternDiseaseName {
+  string name = 1;
+  string id = 2;
+}
+
+message ChineseDiseaseName {
+  string name = 1;
+  string id = 2;
+}
+
+message PrescriptionInfo {
+  string name = 1; // 草药名称
+  string id = 2; // 草药id
+  string provenance = 5; // 处方出处
+  string efficacy = 6; // 功效
+  string functions = 7; // 主治
+  repeated Data data = 3; // 草药数量
+  repeated string usage = 4; // 草药单位
+}
+
+message Data {
+  string name = 1;
+  string id = 2;
+  double value = 3;
+  string units = 4;
+  int64 mark = 5; // 标记
+}
+
+message DisplayPrescriptionInfo {
+  string name = 1;
+  string data = 2;
+}
+
+message AiRecommend {
+  repeated Symptom symptom = 1; // 证型
+  repeated ChineseDiseaseName chinese_disease_name = 2; // 中医病名
+  repeated WesternDiseaseName western_disease_name = 3; // 西医病名
+  repeated string treatment = 4; // 治法治则
+  repeated string provenance = 5; // 医案出处( 岐伯问诊使用)
+  repeated PrescriptionInfo prescription_info = 6; // 引用处方信息（实际使用）
+  repeated DisplayPrescriptionInfo display_prescription_info = 7; // 展示处方信息
+  repeated int32 coding = 8; // 医案编码
+  string psychological_advice = 9; // 心理建议
+  string exercise_suggestion = 10; // 运动建议
+  repeated RecommendedRecipe recommended_recipe = 11; // 推荐食谱
+  repeated ChinesePatentMedicine chinese_patent_medicine = 12; // 中成药
+  repeated Teabag teabag = 13; // 茶饮
+  repeated AcupointMassage acupointmassag = 14; // 穴位按摩
+  repeated Diet diet = 15; // 饮食
+  repeated RecommendExercise recommend_exercise = 16; // 推荐运动
+}
+
+message RecommendedRecipe {
+  string name = 1; // 食物名称
+  repeated string ingredient = 2; // 组成成分
+  string image_id = 3; // 匹配图片地址
+  repeated string efficacy = 4; // 功效
+  string creation_method = 5; // 制作方法
+}
+
+message ChinesePatentMedicine {
+  string name = 1; // 名称
+  string id = 2; // 编码
+  string image_id = 3; // 匹配图片地址
+}
+
+message Teabag {
+  string name = 1; // 名称
+  string applicable_symptome = 2; // 适用症状
+  string efficacy = 3; // 功效
+  string creation_method = 4; // 制作方法
+  string image_id = 5; // 匹配图片地址
+}
+
+message AcupointMassage {
+  string name = 1; // 名称
+  string applicable_symptome = 2; // 适用症状
+  string image_id = 3; // 匹配图片地址
+  string efficacy = 4; // 功效
+  string position = 5; // 位置
+  string massage_method = 6; // 按摩方法
+  string time = 7; // 按摩最佳时间
+}
+
+message Diet {
+  string dietary_advice = 1; // 饮食建议
+  repeated ProperFood proper_food = 2; // 宜食
+  repeated Avoid avoid = 3; // 忌口
+}
+
+message RecommendExercise {
+  string category = 1; // 类别
+  repeated Detail detail = 2; // 细节
+}
+
+message Detail {
+  string subject = 1; // 科目
+  string duration = 2; // 持续时间
+  string frequency = 3; // 频率
+  string id = 4; // 编码
+}
+
+message TeachingMaterial {
+  repeated int32 coding = 1; // 医案编码
+  string symptom_presentation = 2; // 证候表现
+  repeated Symptom symptom = 3; // 证型
+  repeated WesternDiseaseName western_disease_name = 4; // 西医病名
+  repeated ChineseDiseaseName chinese_disease_name = 5; // 中医病名
+  repeated OtherName other_name = 6; // 別名
+  repeated string treatment = 7; // 治法治则
+  repeated string provenance = 8; // 医案出处
+  repeated PrescriptionInfo prescription_info = 9; // 引用处方信息
+  repeated DisplayPrescriptionInfo display_prescription_info = 10; // 展示处方信息
+  repeated string add_sub = 11;
+}
+
+message OtherName {
+  string name = 1;
+  string id = 2;
+}
+
+message ProperFood {
+  string category = 1;
+  repeated Food food = 2;
+}
+
+message Avoid {
+  string category = 1;
+  repeated Food food = 2;
+}
+
+message Food {
+  string name = 1;
+  string image_id = 2;
+}
+
+// 上下文
+message Context {
+  BaseInformation base = 1; // 基础信息包
+  repeated MedicalHistory medical_history = 2; // 历史病历信息
+  repeated Inspect inspect = 3; // 历史检查信息
+  BloodPressure blood_pressure = 4; // 血压
+  HeartRate heart_rate = 5; // 心率
+}
+
+// 基础信息
+message BaseInformation {
+  string patient_id = 1; // 患者id（唯一标志）
+  double height = 2; // 用户身高（cm）
+  double weight = 3; // 用户体重（cm）
+  string birthday = 4; // 用户生日
+  int32 gender = 5; // 性别：1男 2女
+}
+
+// 历史病历
+message MedicalHistory {
+  int64 medical_record_id = 1; // 病历id
+  string outpatient_no = 2; // 就诊流水号
+  int64 visit_time = 3; // 就诊时间（时间戳）
+  repeated LabelContent main_suit = 4; // 主诉
+  repeated LabelContent current_medical_history = 5; // 现病史
+  repeated LabelContent past_history = 6; // 既往史
+  repeated LabelContent chinese_disease_name = 7; // 中医诊断 chinese_disease_name
+  repeated LabelContent chinese_syndrome = 8; // 中医证候
+  repeated LabelContent western_disease_name = 9; // 西医诊断 western_disease_name
+  repeated LabelContent physical_examination = 10; // 体格检查
+  repeated LabelContent auxiliary_inspection = 11; // 辅助检查
+  string four_diagnostic = 12; // 中医四诊
+  repeated LabelContent treatment = 13; // 治法治则
+  repeated LabelContent tongue_image = 14; // 舌 tongue
+  repeated LabelContent pulse_condition = 15; // 脉 pulse
+}
+
+message Inspect {
+  string outpatient_no = 1; // 就诊流水号
+  string check_id = 2; // 检查号
+  int64 check_time = 3; // 检查时间（时间戳）
+  string check_type = 4; // 检查类型 红外、舌面、脉、经络、血压、心率
+  string check_sign = 5; // 检查标志 全身、头面、舌面、脉、经络
+  AlgoData algo_result = 8;// 检查的算法数据
+}
+
+message AlgoData {
+  string result = 1; // 算法结果
+}
+
+// 血压
+message BloodPressure {
+  int64 systolic_pressure = 1; // 收缩压(mmHg)
+  int64 diastolic_pressure = 2; // 舒张压(mmHg)
+}
+
+// 心率
+message HeartRate {
+  int64 heart_rate = 1; // 心率（次/分钟）
+}
+
+// 问答模式信息
+message ConversationMode {
+  string kind = 1; // 对话模式的种类：primary_assistant（主要助手）、secondary_assistant（次要助手）、creative_assistant（创意助手）、coding_assistant（编程助手）、task_oriented_assistant（任务导向助手）、exploratory_assistant（探索性助手）、debugging_assistant（调试助手）、learning_assistant（学习助手）
+  // repeated string plugin_ids = 2; // 关联的插件 ID 列表（可以为空）
+}
+
+// 开放式问诊表
+message OpenConsultation {
+  int64 id = 1;
+  string message_id = 2; // 消息id
+  string parent_message_id = 3; // 父消息id
+  string conversation_id = 4; // 会话id
+  string role = 5; // 角色：user输入 ai大模型
+  string mechanism_code = 6; // 机构code
+  string mechanism_name = 7; // 机构名称
+  string outpatient_no = 8; // 门诊流水号
+  string dept_id = 9; // 科室ID
+  string dept_name = 10; // 科室名称
+  string creator = 11; // 创建人
+  string create_time = 12; // 创建时间
+  string updater = 13; // 修改人
+  string update_time = 14; // 更新时间
+  string part = 15; // 消息部分
+}

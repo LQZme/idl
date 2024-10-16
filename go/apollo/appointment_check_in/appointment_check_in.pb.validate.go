@@ -180,13 +180,13 @@ func (m *ListOwnRequest) validate(all bool) error {
 
 	// no validation rules for AppointmentStatus
 
-	// no validation rules for PatientId
-
 	// no validation rules for ExpectedStartTime
 
 	// no validation rules for ExpectedEndTime
 
 	// no validation rules for IsPatient
+
+	// no validation rules for OpenId
 
 	if len(errors) > 0 {
 		return ListOwnRequestMultiError(errors)
