@@ -504,3 +504,4 @@ message ListMedicalRecordUserInfoResponse {
 
   int64 count = 2;
 }
+
