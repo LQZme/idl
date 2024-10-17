@@ -24111,6 +24111,39 @@
 				]
 			}
 		},
+		"/v1/tongue_pulse/get_mutex": {
+			"post": {
+				"operationId": "TonguePulseService_GetMutex",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/tongue_pulseGetMutexRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/tongue_pulseGetMutexResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据多个舌、脉象code获取相斥的code",
+				"tags": [
+					"TonguePulseService"
+				]
+			}
+		},
 		"/v1/tongue_pulse/{id}": {
 			"delete": {
 				"operationId": "TonguePulseService_Delete",
@@ -58870,6 +58903,32 @@
 					"items": {
 						"$ref": "#/definitions/tongue_pulseTonguePulse",
 						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"tongue_pulseGetMutexRequest": {
+			"properties": {
+				"codes": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
+				},
+				"type": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"tongue_pulseGetMutexResponse": {
+			"properties": {
+				"codes": {
+					"items": {
+						"type": "string"
 					},
 					"type": "array"
 				}
