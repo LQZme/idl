@@ -201,6 +201,10 @@
         "questionnaire_name": {
           "type": "string",
           "title": "问卷类型名称"
+        },
+        "question_type": {
+          "type": "string",
+          "title": "问卷类型"
         }
       }
     },

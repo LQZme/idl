@@ -1757,6 +1757,8 @@ func (m *SubmitQuestionnaireResponseRemainCheckList) validate(all bool) error {
 
 	// no validation rules for QuestionnaireName
 
+	// no validation rules for QuestionType
+
 	if len(errors) > 0 {
 		return SubmitQuestionnaireResponseRemainCheckListMultiError(errors)
 	}

@@ -25325,6 +25325,10 @@
 					"title": "患者id",
 					"type": "string"
 				},
+				"question_type": {
+					"title": "问卷类型",
+					"type": "string"
+				},
 				"questionnaire_code": {
 					"title": "问卷类型编码",
 					"type": "string"
