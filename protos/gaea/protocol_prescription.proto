@@ -1,0 +1,287 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "ProtocolPrescription";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service ProtocolPrescriptionService {
+
+  //出库列表单分页查询接口
+  rpc QueryPage(ProtocolPrescriptionPageRequest) returns(ProtocolPrescriptionPageResponse) {
+    option (google.api.http) = {
+      post: "/v1/protocol_prescription/queryPage"
+      body: "*"
+    };
+  };
+
+  // 获取单个记录
+  rpc GetSingle(ProtocolPrescriptionIdRequest) returns(ProtocolPrescriptionVOResponse) {
+    option (google.api.http) = {
+      get: "/v1/protocol_prescription/getSingle"
+    };
+  };
+
+  // 删除协定方
+  rpc DeleteProtocolPrescription(ProtocolPrescriptionIdRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/protocol_prescription/{id}"
+    };
+  };
+
+  //添加协定方
+  rpc SaveData(ProtocolPrescriptionAddRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/protocol_prescription/saveData"
+      body: "*"
+    };
+  };
+
+  // 更新协定方
+  rpc UpdateData(ProtocolPrescriptionModifyRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/protocol_prescription/updateData"
+      body: "*"
+    };
+  };
+}
+
+message ProtocolPrescriptionPageRequest{
+  //分页参数
+  int32 page = 1;
+  int32 page_size = 2;
+  //机构code
+  optional string mechanismCode = 3;
+  //开始查询时间
+  optional string updateStartTime = 4;
+  //结束查询时间
+  optional string updateEndTime = 5;
+  //科室code集合
+  repeated string departmentCodeList = 6;
+  //中医诊断code集合
+  repeated string tcmDiseaseCodeList = 7;
+  //证型code集合
+  repeated string symptomCodeList = 8;
+}
+
+message ProtocolPrescriptionPageResponse{
+  // 总数
+  int32 total = 1;
+  // 集合列表
+  repeated ProtocolPrescriptionVOResponse items = 2;
+}
+
+message ProtocolPrescriptionVOResponse{
+  int32 id = 1;
+  //机构code
+  string mechanismCode = 2;
+  //机构name
+  string mechanismName = 3;
+  //处方名称
+  string name = 4;
+  //处方类型code
+  string type = 5;
+  //处方类型名称
+  string typeName = 6;
+  //相关症状
+  string evidence = 7;
+  //西医诊断编码
+  string westDiseaseCode = 8;
+  //西医诊断名称
+  string westDiseaseName = 9;
+  //用量
+  string dosage = 10;
+  //用法
+  string usage = 11;
+  //频次编码
+  string frequencyCode = 12;
+  //频次名称
+  string frequencyName = 13;
+  //注意事项
+  string remake = 14;
+  //状态， 1启用  -1停用
+  int32 status = 15;
+  //创建人
+  string creator = 16;
+  //修改人
+  string updater = 17;
+  //创建时间
+  string createTime = 18;
+  //修改时间
+  string updateTime = 19;
+  //部门数据集合
+  repeated ProtocolDepartmentVO departmentList = 20;
+  //中医诊断和证型集合
+  repeated ProtocolTmcDiseaseVO diseaseList = 21;
+  //药品集合
+  repeated ProtocolDrugVO drugList = 22;
+}
+
+message ProtocolDepartmentVO{
+  int32 id = 1;
+  //协定处方id
+  int32 protocolPrescriptionId = 2;
+  //科室编码
+  string code = 3;
+  //科室名称
+  string name = 4;
+}
+
+message ProtocolTmcDiseaseVO{
+  int32 id = 1;
+  //协定处方id
+  int32 protocolPrescriptionId = 2;
+  //中医诊断code
+  string diseaseCode = 3;
+  //中医诊断name
+  string diseaseName = 4;
+  //证型code
+  string symptomCode = 5;
+  //证型name
+  string symptomName = 6;
+  //诊断展示顺序
+  int32 orderNum = 7;
+}
+
+message ProtocolDrugVO{
+  int32 id = 1;
+  //协定处方id
+  int32 protocolPrescriptionId = 2;
+  //药材编码
+  string code = 3;
+  //药材名称
+  string name = 4;
+  //药材数量
+  string quantity = 5;
+  //单位
+  string unit = 6;
+  //加工类型
+  string machiningType = 7;
+}
+
+message ProtocolPrescriptionIdRequest{
+  int32 id = 1;
+}
+
+message ProtocolPrescriptionAddRequest{
+  //机构code
+  string mechanismCode = 1;
+  //机构name
+  string mechanismName = 2;
+  //处方名称
+  string name = 3;
+  //处方类型code
+  string type = 4;
+  //相关症状
+  string evidence = 5;
+  //西医诊断编码
+  string westDiseaseCode = 6;
+  //西医诊断名称
+  string westDiseaseName = 7;
+  //用量
+  string dosage = 8;
+  //用法
+  string usage = 9;
+  //频次编码
+  string frequencyCode = 10;
+  //注意事项
+  string remake = 11;
+  //状态， 1启用  -1停用
+  int32 status = 12;
+  //创建人
+  string creator = 13;
+  //修改人
+  string updater = 14;
+  //创建时间
+  string createTime = 15;
+  //修改时间
+  string updateTime = 16;
+  //部门数据集合
+  repeated ProtocolDepartmentAddDtO departmentList = 17;
+  //中医诊断和证型集合
+  repeated ProtocolTmcDiseaseAddDtO diseaseList = 18;
+  //药品集合
+  repeated ProtocolDrugAddDtO drugList = 19;
+}
+
+message ProtocolDepartmentAddDtO{
+  int32 id = 1;
+  //协定处方id
+  int32 protocolPrescriptionId = 2;
+  //科室编码
+  string code = 3;
+  //科室名称
+  string name = 4;
+}
+
+message ProtocolTmcDiseaseAddDtO{
+  int32 id = 1;
+  //协定处方id
+  int32 protocolPrescriptionId = 2;
+  //中医诊断code
+  string diseaseCode = 3;
+  //中医诊断name
+  string diseaseName = 4;
+  //证型code
+  string symptomCode = 5;
+  //证型name
+  string symptomName = 6;
+  //诊断展示顺序
+  int32 orderNum = 7;
+}
+
+message ProtocolDrugAddDtO{
+  int32 id = 1;
+  //协定处方id
+  int32 protocolPrescriptionId = 2;
+  //药材编码
+  string code = 3;
+  //药材名称
+  string name = 4;
+  //药材数量
+  string quantity = 5;
+  //单位
+  string unit = 6;
+  //加工类型
+  string machiningType = 7;
+}
+
+message ProtocolPrescriptionModifyRequest{
+  //机构code
+  string mechanismCode = 1;
+  //
+  int32 id = 2;
+  //处方名称
+  string name = 3;
+  //处方类型code
+  string type = 4;
+  //相关症状
+  string evidence = 5;
+  //西医诊断编码
+  string westDiseaseCode = 6;
+  //西医诊断名称
+  string westDiseaseName = 7;
+  //用量
+  string dosage = 8;
+  //用法
+  string usage = 9;
+  //频次编码
+  string frequencyCode = 10;
+  //注意事项
+  string remake = 11;
+  //修改人
+  string updater = 12;
+  //修改时间
+  string updateTime = 13;
+  //部门数据集合
+  repeated ProtocolDepartmentAddDtO departmentList = 14;
+  //中医诊断和证型集合
+  repeated ProtocolTmcDiseaseAddDtO diseaseList = 15;
+  //药品集合
+  repeated ProtocolDrugAddDtO drugList = 16;
+
+}
+
