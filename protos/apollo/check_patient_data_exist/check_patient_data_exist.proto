@@ -13,7 +13,8 @@ service CheckPatientDataExistService {
   // 检查患者的ID、身份证号、门诊号、住院ID是否存在
   rpc CheckPatientDataExist(CheckPatientDataExistRequest) returns (CheckPatientDataExistResponse) {
     option (google.api.http) = {
-      get: "/v1/check_patient_data_exist"
+      post: "/v1/check_patient_data_exist"
+      body: "*"
     };
   };
 
@@ -25,11 +26,17 @@ message CheckPatientDataExistRequest {
   string outpatient_id = 3; // 门诊号
   string inpatient_id = 4; // 住院ID
   string id_card_type = 5;// 证件号类型
+  string name = 6; // 姓名
+  string phone = 7; // 手机号
+  string gender = 8; // 性别, 1男 2女
+  string birthday = 9; // 生日（出生日期）
 }
+
 
 message CheckPatientDataExistResponse {
   bool id_card = 1; // 身份证号是否存在
   bool outpatient_id = 2; // 门诊号是否存在
   bool inpatient_id = 3; // 住院ID是否存在
+  bool main_info = 5;// 主要信息是否冲突
   zeus.patient.PatientArchives patient = 4; // 信息冲突的患者信息
 }

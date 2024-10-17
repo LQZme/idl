@@ -26,6 +26,14 @@ service CheckService {
         };
     };
 
+    // 根据参数查询检查列表
+    rpc QueryListByParam(DtoParamRequest) returns (CheckInfoListVoPageResponse) {
+        option (google.api.http) = {
+            post: "/infrared-check/clinicCheck/queryListByParam"
+            body: "*"
+        };
+    };
+
     // 设备端红外舌面检查列表
     rpc QueryDeviceCheckList(DeviceCheckQueryDtoRequest) returns (CheckInfoListVoPageResponse) {
         option (google.api.http) = {
@@ -45,14 +53,6 @@ service CheckService {
     rpc CreateClinicCheckRecord(CheckRecord) returns (CreateCheckResponse) {
         option (google.api.http) = {
             post: "/infrared-check/clinicCheck/createRecord"
-            body: "*"
-        };
-    };
-
-    // 根据参数查询检查列表
-    rpc QueryListByParam(DtoParamRequest) returns (CheckInfoListVoPageResponse) {
-        option (google.api.http) = {
-            post: "/infrared-check/clinicCheck/queryListByParam"
             body: "*"
         };
     };
@@ -210,6 +210,7 @@ message ClinicCheckQueryDtoRequest {
     // 排序规则 默认降序 false
     optional bool ascFlag = 12;
 }
+
 
 // 设备端红外舌面检查请求参数
 message DeviceCheckQueryDtoRequest {

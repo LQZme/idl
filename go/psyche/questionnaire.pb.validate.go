@@ -652,6 +652,8 @@ func (m *QuestionnaireListResponse) validate(all bool) error {
 
 	// no validation rules for SubGroup
 
+	// no validation rules for QuestionnaireName
+
 	for idx, item := range m.GetQuestionList() {
 		_, _ = idx, item
 

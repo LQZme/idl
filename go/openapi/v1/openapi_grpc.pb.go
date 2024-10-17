@@ -14,11 +14,13 @@ import (
 	mechanism_model_config "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_model_config"
 	medical_record1 "gitlab.yzygs.com/physician/idl/go/apollo/medical_record"
 	medicine_diagnosis "gitlab.yzygs.com/physician/idl/go/apollo/medicine_diagnosis"
+	open_consultation "gitlab.yzygs.com/physician/idl/go/apollo/open_consultation"
 	report "gitlab.yzygs.com/physician/idl/go/apollo/report"
 	syndrome "gitlab.yzygs.com/physician/idl/go/apollo/syndrome"
 	data "gitlab.yzygs.com/physician/idl/go/data"
 	device "gitlab.yzygs.com/physician/idl/go/device"
 	gaea "gitlab.yzygs.com/physician/idl/go/gaea"
+	external_authorize "gitlab.yzygs.com/physician/idl/go/thallo/external_authorize"
 	medicaladvice "gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	openapi "gitlab.yzygs.com/physician/idl/go/thallo/openapi"
 	order "gitlab.yzygs.com/physician/idl/go/thallo/order"
@@ -109,7 +111,7 @@ type OpenapiClient interface {
 	// 停用外治方案
 	ExternalTreatmentPlanCancel(ctx context.Context, in *openapi.ExternalTreatmentPlanCancelReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 授权外治方案类型
-	ExternalTreatmentEmpower(ctx context.Context, in *openapi.AuthExternalTreatmentPlanTypeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	ExternalTreatmentEmpower(ctx context.Context, in *external_authorize.AuthorizeCreate, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 作废外治外治执行记录
 	ExternalTreatmentExecPlanCancel(ctx context.Context, in *order.InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 根据外治类型检索
@@ -154,6 +156,8 @@ type OpenapiClient interface {
 	SaveWebhookConfig(ctx context.Context, in *mechanism_model_config.SaveWebhookConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新机构信息
 	SaveMechanismInfo(ctx context.Context, in *mechanism_info.SaveMechanismInfoParams, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 开放式问诊
+	OpenConsultation(ctx context.Context, in *OpenConsultationRequest, opts ...grpc.CallOption) (*open_consultation.Conversation, error)
 	// 获取素问报告及his报告
 	GetSuWenAndHisReport(ctx context.Context, in *GetSuWenAndHisReportRequest, opts ...grpc.CallOption) (*GetSuWenAndHisReportResponse, error)
 }
@@ -463,7 +467,7 @@ func (c *openapiClient) ExternalTreatmentPlanCancel(ctx context.Context, in *ope
 	return out, nil
 }
 
-func (c *openapiClient) ExternalTreatmentEmpower(ctx context.Context, in *openapi.AuthExternalTreatmentPlanTypeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *openapiClient) ExternalTreatmentEmpower(ctx context.Context, in *external_authorize.AuthorizeCreate, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ExternalTreatmentEmpower", in, out, opts...)
 	if err != nil {
@@ -670,6 +674,15 @@ func (c *openapiClient) SaveMechanismInfo(ctx context.Context, in *mechanism_inf
 	return out, nil
 }
 
+func (c *openapiClient) OpenConsultation(ctx context.Context, in *OpenConsultationRequest, opts ...grpc.CallOption) (*open_consultation.Conversation, error) {
+	out := new(open_consultation.Conversation)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/OpenConsultation", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *openapiClient) GetSuWenAndHisReport(ctx context.Context, in *GetSuWenAndHisReportRequest, opts ...grpc.CallOption) (*GetSuWenAndHisReportResponse, error) {
 	out := new(GetSuWenAndHisReportResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetSuWenAndHisReport", in, out, opts...)
@@ -752,7 +765,7 @@ type OpenapiServer interface {
 	// 停用外治方案
 	ExternalTreatmentPlanCancel(context.Context, *openapi.ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error)
 	// 授权外治方案类型
-	ExternalTreatmentEmpower(context.Context, *openapi.AuthExternalTreatmentPlanTypeRequest) (*emptypb.Empty, error)
+	ExternalTreatmentEmpower(context.Context, *external_authorize.AuthorizeCreate) (*emptypb.Empty, error)
 	// 作废外治外治执行记录
 	ExternalTreatmentExecPlanCancel(context.Context, *order.InvalidRequest) (*emptypb.Empty, error)
 	// 根据外治类型检索
@@ -797,6 +810,8 @@ type OpenapiServer interface {
 	SaveWebhookConfig(context.Context, *mechanism_model_config.SaveWebhookConfigRequest) (*emptypb.Empty, error)
 	// 更新机构信息
 	SaveMechanismInfo(context.Context, *mechanism_info.SaveMechanismInfoParams) (*emptypb.Empty, error)
+	// 开放式问诊
+	OpenConsultation(context.Context, *OpenConsultationRequest) (*open_consultation.Conversation, error)
 	// 获取素问报告及his报告
 	GetSuWenAndHisReport(context.Context, *GetSuWenAndHisReportRequest) (*GetSuWenAndHisReportResponse, error)
 	mustEmbedUnimplementedOpenapiServer()
@@ -905,7 +920,7 @@ func (UnimplementedOpenapiServer) ExternalTreatmentPlanCreate(context.Context, *
 func (UnimplementedOpenapiServer) ExternalTreatmentPlanCancel(context.Context, *openapi.ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanCancel not implemented")
 }
-func (UnimplementedOpenapiServer) ExternalTreatmentEmpower(context.Context, *openapi.AuthExternalTreatmentPlanTypeRequest) (*emptypb.Empty, error) {
+func (UnimplementedOpenapiServer) ExternalTreatmentEmpower(context.Context, *external_authorize.AuthorizeCreate) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentEmpower not implemented")
 }
 func (UnimplementedOpenapiServer) ExternalTreatmentExecPlanCancel(context.Context, *order.InvalidRequest) (*emptypb.Empty, error) {
@@ -973,6 +988,9 @@ func (UnimplementedOpenapiServer) SaveWebhookConfig(context.Context, *mechanism_
 }
 func (UnimplementedOpenapiServer) SaveMechanismInfo(context.Context, *mechanism_info.SaveMechanismInfoParams) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SaveMechanismInfo not implemented")
+}
+func (UnimplementedOpenapiServer) OpenConsultation(context.Context, *OpenConsultationRequest) (*open_consultation.Conversation, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method OpenConsultation not implemented")
 }
 func (UnimplementedOpenapiServer) GetSuWenAndHisReport(context.Context, *GetSuWenAndHisReportRequest) (*GetSuWenAndHisReportResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetSuWenAndHisReport not implemented")
@@ -1585,7 +1603,7 @@ func _Openapi_ExternalTreatmentPlanCancel_Handler(srv interface{}, ctx context.C
 }
 
 func _Openapi_ExternalTreatmentEmpower_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(openapi.AuthExternalTreatmentPlanTypeRequest)
+	in := new(external_authorize.AuthorizeCreate)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -1597,7 +1615,7 @@ func _Openapi_ExternalTreatmentEmpower_Handler(srv interface{}, ctx context.Cont
 		FullMethod: "/openapi.v1.Openapi/ExternalTreatmentEmpower",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenapiServer).ExternalTreatmentEmpower(ctx, req.(*openapi.AuthExternalTreatmentPlanTypeRequest))
+		return srv.(OpenapiServer).ExternalTreatmentEmpower(ctx, req.(*external_authorize.AuthorizeCreate))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -1998,6 +2016,24 @@ func _Openapi_SaveMechanismInfo_Handler(srv interface{}, ctx context.Context, de
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_OpenConsultation_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(OpenConsultationRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).OpenConsultation(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/OpenConsultation",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).OpenConsultation(ctx, req.(*OpenConsultationRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Openapi_GetSuWenAndHisReport_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(GetSuWenAndHisReportRequest)
 	if err := dec(in); err != nil {
@@ -2246,6 +2282,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "SaveMechanismInfo",
 			Handler:    _Openapi_SaveMechanismInfo_Handler,
+		},
+		{
+			MethodName: "OpenConsultation",
+			Handler:    _Openapi_OpenConsultation_Handler,
 		},
 		{
 			MethodName: "GetSuWenAndHisReport",

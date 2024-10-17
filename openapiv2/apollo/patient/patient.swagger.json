@@ -99,8 +99,8 @@
             "type": "string"
           },
           {
-            "name": "sup_patient_id",
-            "description": "从属上级患者ID",
+            "name": "open_id",
+            "description": "就诊人所属微信对应open_id 无需前端进行传参",
             "in": "query",
             "required": false,
             "type": "string"
@@ -208,6 +208,141 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "open_id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "PatientRelationshipService"
+        ]
+      }
+    },
+    "/v1/patient/relationship/verify/report_phone": {
+      "get": {
+        "summary": "校验报告患者手机号是否存在",
+        "operationId": "PatientRelationshipService_VerifyReportPatientPhone",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/patientVerifyReportPatientPhoneResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "patient_id",
+            "description": "报告患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "report_phone",
+            "description": "报告患者手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "PatientRelationshipService"
+        ]
+      }
+    },
+    "/v1/patient/relationship/verify_patient": {
+      "get": {
+        "summary": "校验就诊人是否已存在",
+        "operationId": "PatientRelationshipService_VerifyPatientRelationship",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/patientVerifyPatientRelationshipResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "就诊人主键id 更新校验时必填",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "name",
+            "description": "姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "phone",
+            "description": "手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "gender",
+            "description": "性别, 1男 2女",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "birthday",
+            "description": "生日（出生日期）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "id_card",
+            "description": "证件号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "id_card_type",
+            "description": "证件号类型",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patient_id",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "open_id",
+            "description": "微信openid 不需要前端传值",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -217,6 +352,40 @@
     }
   },
   "definitions": {
+    "patientAddInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "证件号"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        }
+      }
+    },
     "patientCreateRelationshipRequest": {
       "type": "object",
       "properties": {
@@ -235,7 +404,11 @@
         },
         "id_card": {
           "type": "string",
-          "title": "身份证号"
+          "title": "证件号"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
         },
         "birthday": {
           "type": "string",
@@ -295,6 +468,35 @@
             "$ref": "#/definitions/patientPatientResponse"
           },
           "title": "患者列表"
+        }
+      }
+    },
+    "patientMergeInfo": {
+      "type": "object",
+      "properties": {
+        "main_patient_id": {
+          "type": "string",
+          "title": "患者档案主索引id"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "is_update_patient": {
+          "type": "boolean",
+          "title": "是否更新患者"
+        },
+        "old_phone": {
+          "type": "string",
+          "title": "历史就诊人手机号"
+        },
+        "new_phone": {
+          "type": "string",
+          "title": "二维码新手机号"
+        },
+        "update_info": {
+          "$ref": "#/definitions/patientUpdateRelationshipRequest",
+          "title": "更新信息"
         }
       }
     },
@@ -362,6 +564,10 @@
           "type": "string",
           "title": "创建时间"
         },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
         "outpatient_id": {
           "type": "string",
           "title": "门诊ID"
@@ -377,6 +583,14 @@
         "id_card_type": {
           "type": "string",
           "title": "证件号类型"
+        },
+        "updater": {
+          "type": "string",
+          "title": "修改人"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
         }
       },
       "title": "患者表"
@@ -403,7 +617,11 @@
         },
         "id_card": {
           "type": "string",
-          "title": "身份证号"
+          "title": "证件号"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
         },
         "birthday": {
           "type": "string",
@@ -554,7 +772,11 @@
         },
         "id_card": {
           "type": "string",
-          "title": "身份证号"
+          "title": "证件号"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
         },
         "birthday": {
           "type": "string",
@@ -578,12 +800,51 @@
         }
       }
     },
+    "patientVerifyPatientRelationshipResponse": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "患者合并状态： 1：已合并/已存在 2：未合并 3：新增/不存在"
+        },
+        "his_patient_id": {
+          "type": "string",
+          "title": "历史患者id"
+        },
+        "add_info": {
+          "$ref": "#/definitions/patientAddInfo",
+          "title": "新增信息"
+        },
+        "merge_info": {
+          "$ref": "#/definitions/patientMergeInfo",
+          "title": "合并信息"
+        }
+      }
+    },
     "patientVerifyPhoneBindingResponse": {
       "type": "object",
       "properties": {
         "verify_status": {
           "type": "boolean",
           "title": "验证状态"
+        }
+      }
+    },
+    "patientVerifyReportPatientPhoneResponse": {
+      "type": "object",
+      "properties": {
+        "is_same_phone": {
+          "type": "boolean",
+          "title": "手机号是否相同"
+        },
+        "report_phone": {
+          "type": "string",
+          "title": "报告患者手机号"
+        },
+        "verify_info": {
+          "$ref": "#/definitions/patientVerifyPatientRelationshipResponse",
+          "title": "校验信息"
         }
       }
     },

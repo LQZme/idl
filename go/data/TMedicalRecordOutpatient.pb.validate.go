@@ -430,6 +430,10 @@ func (m *TMedicalRecordOutpatient) validate(all bool) error {
 
 	// no validation rules for ManualObservations
 
+	// no validation rules for PulseCondition
+
+	// no validation rules for TongueImage
+
 	if len(errors) > 0 {
 		return TMedicalRecordOutpatientMultiError(errors)
 	}
@@ -775,6 +779,10 @@ func (m *CreateTMedicalRecordOutpatientRequest) validate(all bool) error {
 	// no validation rules for BedRoom
 
 	// no validation rules for ManualObservations
+
+	// no validation rules for PulseCondition
+
+	// no validation rules for TongueImage
 
 	if len(errors) > 0 {
 		return CreateTMedicalRecordOutpatientRequestMultiError(errors)
@@ -1122,6 +1130,10 @@ func (m *UpdateTMedicalRecordOutpatientRequest) validate(all bool) error {
 	// no validation rules for BedRoom
 
 	// no validation rules for ManualObservations
+
+	// no validation rules for PulseCondition
+
+	// no validation rules for TongueImage
 
 	if len(errors) > 0 {
 		return UpdateTMedicalRecordOutpatientRequestMultiError(errors)

@@ -20,6 +20,7 @@ service QuestionnaireService{
   rpc SubmitQuestionnaire(SubmitQuestionnaireReq) returns(SubmitQuestionnaireResponse) {
     option (google.api.http) = {
       post: "/v1/questionnaire/submit"
+      body: "*"
     };
   };
   //获取检查下问卷填写详情
@@ -78,8 +79,10 @@ message QuestionnaireListReq{
 message QuestionnaireListResponse{
   //子项分组
   string sub_group = 1;
+  //问卷编码名称
+  string questionnaire_name = 2;
   //问题列表
-  repeated questionList question_list = 2;
+  repeated questionList question_list = 3;
 }
 
 message SubmitQuestionnaireReq{
