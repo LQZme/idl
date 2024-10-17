@@ -138,6 +138,8 @@ message SubmitQuestionnaireResponse{
     string questionnaire_code = 3;
     //问卷类型名称
     string questionnaire_name = 4;
+    //问卷类型
+    string question_type = 5;
   }
 }
 
