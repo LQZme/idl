@@ -1,0 +1,43 @@
+syntax = "proto3";
+
+package zeus.multiple_diagnostic_merging;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/multiple_diagnostic_merging";
+option java_package = "zeus.multiple_diagnostic_merging";
+option java_outer_classname = "MultipleDiagnosticMergingClass";
+import "google/api/annotations.proto";
+
+
+
+// 多诊合参服务
+service MultipleDiagnosticMergingService {
+  // 获取最近一次各检查结果
+  rpc GetLastChecks(GetLastChecksStatusRequest) returns(GetLastChecksStatusResponse) {
+    option (google.api.http) = {
+      get: "/v1/multiple_diagnostic/last_checks"
+    };
+  }
+}
+
+message GetLastChecksStatusRequest {
+  string patient_id = 1; // 患者id
+  string outpatient_no = 2; // 门诊流水号
+}
+
+message GetLastChecksStatusResponse {
+  repeated CheckInfo items = 1;
+  MedicalRecord record = 2;
+}
+
+message CheckInfo {
+  string check_id = 1; // 检查号
+  int64 status = 2; // 状态 -1未做检查，1报告生成中，2报告已发布 3 待检查
+  string inspect_type_code = 3; // 检查类型编码
+  string inspect_project_code = 4; // 检查项目编码
+}
+
+message MedicalRecord{
+  int64 systolic_pressure = 1;//收缩压
+  int64 diastolic_pressure = 2;//舒张压
+  int64 heart_rate = 3;//心率(次/分)
+}

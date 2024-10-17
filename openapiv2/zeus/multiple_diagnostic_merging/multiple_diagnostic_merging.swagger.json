@@ -1,0 +1,146 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "zeus/multiple_diagnostic_merging/multiple_diagnostic_merging.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MultipleDiagnosticMergingService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/multiple_diagnostic/last_checks": {
+      "get": {
+        "summary": "获取最近一次各检查结果",
+        "operationId": "MultipleDiagnosticMergingService_GetLastChecks",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/multiple_diagnostic_mergingGetLastChecksStatusResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "patient_id",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "outpatient_no",
+            "description": "门诊流水号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MultipleDiagnosticMergingService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "multiple_diagnostic_mergingCheckInfo": {
+      "type": "object",
+      "properties": {
+        "check_id": {
+          "type": "string",
+          "title": "检查号"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 -1未做检查，1报告生成中，2报告已发布 3 待检查"
+        },
+        "inspect_type_code": {
+          "type": "string",
+          "title": "检查类型编码"
+        },
+        "inspect_project_code": {
+          "type": "string",
+          "title": "检查项目编码"
+        }
+      }
+    },
+    "multiple_diagnostic_mergingGetLastChecksStatusResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/multiple_diagnostic_mergingCheckInfo"
+          }
+        },
+        "record": {
+          "$ref": "#/definitions/multiple_diagnostic_mergingMedicalRecord"
+        }
+      }
+    },
+    "multiple_diagnostic_mergingMedicalRecord": {
+      "type": "object",
+      "properties": {
+        "systolic_pressure": {
+          "type": "string",
+          "format": "int64",
+          "title": "收缩压"
+        },
+        "diastolic_pressure": {
+          "type": "string",
+          "format": "int64",
+          "title": "舒张压"
+        },
+        "heart_rate": {
+          "type": "string",
+          "format": "int64",
+          "title": "心率(次/分)"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

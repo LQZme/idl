@@ -18875,6 +18875,45 @@
 				]
 			}
 		},
+		"/v1/multiple_diagnostic/last_checks": {
+			"get": {
+				"operationId": "MultipleDiagnosticMergingService_GetLastChecks",
+				"parameters": [
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "门诊流水号",
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/multiple_diagnostic_mergingGetLastChecksStatusResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取最近一次各检查结果",
+				"tags": [
+					"MultipleDiagnosticMergingService"
+				]
+			}
+		},
 		"/v1/occupation": {
 			"get": {
 				"operationId": "OccupationService_List",
@@ -50191,6 +50230,63 @@
 				"is_verify": {
 					"title": "验证码校验是否通过",
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"multiple_diagnostic_mergingCheckInfo": {
+			"properties": {
+				"check_id": {
+					"title": "检查号",
+					"type": "string"
+				},
+				"inspect_project_code": {
+					"title": "检查项目编码",
+					"type": "string"
+				},
+				"inspect_type_code": {
+					"title": "检查类型编码",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 -1未做检查，1报告生成中，2报告已发布 3 待检查",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"multiple_diagnostic_mergingGetLastChecksStatusResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/multiple_diagnostic_mergingCheckInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"record": {
+					"$ref": "#/definitions/multiple_diagnostic_mergingMedicalRecord"
+				}
+			},
+			"type": "object"
+		},
+		"multiple_diagnostic_mergingMedicalRecord": {
+			"properties": {
+				"diastolic_pressure": {
+					"format": "int64",
+					"title": "舒张压",
+					"type": "string"
+				},
+				"heart_rate": {
+					"format": "int64",
+					"title": "心率(次/分)",
+					"type": "string"
+				},
+				"systolic_pressure": {
+					"format": "int64",
+					"title": "收缩压",
+					"type": "string"
 				}
 			},
 			"type": "object"
