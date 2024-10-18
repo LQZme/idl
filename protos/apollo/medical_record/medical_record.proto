@@ -146,3 +146,9 @@ message MedicalRecord {
   string chief_complaint_keyword = 56;
   string four_diagnosis = 57; // 中医四诊
 }
+
+message FieldLabel {
+  string code = 1; //编号
+  string name = 2; //名称
+  string label = 3; //标签名
+}
