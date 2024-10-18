@@ -4713,6 +4713,10 @@
 									"title": "医嘱备注信息",
 									"type": "string"
 								},
+								"pulseCondition": {
+									"title": "脉象 (多个脉象使用，分割)",
+									"type": "string"
+								},
 								"receptionDoctorId": {
 									"title": "接诊医生id",
 									"type": "string"
@@ -4748,6 +4752,10 @@
 									"format": "double",
 									"title": "体温",
 									"type": "number"
+								},
+								"tongueImage": {
+									"title": "舌象 (多个舌象使用，分割)",
+									"type": "string"
 								},
 								"weight": {
 									"format": "double",
@@ -39125,6 +39133,10 @@
 					"title": "医嘱备注信息",
 					"type": "string"
 				},
+				"pulseCondition": {
+					"title": "脉象 (多个脉象使用，分割)",
+					"type": "string"
+				},
 				"receptionDoctorId": {
 					"title": "接诊医生id",
 					"type": "string"
@@ -39160,6 +39172,10 @@
 					"format": "double",
 					"title": "体温",
 					"type": "number"
+				},
+				"tongueImage": {
+					"title": "舌象 (多个舌象使用，分割)",
+					"type": "string"
 				},
 				"weight": {
 					"format": "double",
@@ -43371,6 +43387,10 @@
 					"title": "医嘱备注信息",
 					"type": "string"
 				},
+				"pulseCondition": {
+					"title": "脉象 (多个脉象使用，分割)",
+					"type": "string"
+				},
 				"receptionDoctorId": {
 					"title": "接诊医生id",
 					"type": "string"
@@ -43406,6 +43426,10 @@
 					"format": "double",
 					"title": "体温",
 					"type": "number"
+				},
+				"tongueImage": {
+					"title": "舌象 (多个舌象使用，分割)",
+					"type": "string"
 				},
 				"updateTime": {
 					"title": "更新时间",
@@ -47317,6 +47341,10 @@
 					"title": "医嘱备注信息",
 					"type": "string"
 				},
+				"pulseCondition": {
+					"title": "脉象 (多个脉象使用，分割)",
+					"type": "string"
+				},
 				"receptionDoctorId": {
 					"title": "接诊医生id",
 					"type": "string"
@@ -47352,6 +47380,10 @@
 					"format": "double",
 					"title": "体温",
 					"type": "number"
+				},
+				"tongueImage": {
+					"title": "舌象 (多个舌象使用，分割)",
+					"type": "string"
 				},
 				"weight": {
 					"format": "double",
@@ -59302,6 +59334,10 @@
 		},
 		"v1OpenConsultationRequest": {
 			"properties": {
+				"Context": {
+					"$ref": "#/definitions/open_consultationContext",
+					"title": "上下文 （只需要填写素问没有的即可）"
+				},
 				"action": {
 					"title": "业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话",
 					"type": "string"

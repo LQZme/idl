@@ -2354,6 +2354,14 @@
                 "manualObservations": {
                   "type": "string",
                   "title": "手工输入 中医\"四诊\"观察结果"
+                },
+                "pulseCondition": {
+                  "type": "string",
+                  "title": "脉象 (多个脉象使用，分割)"
+                },
+                "tongueImage": {
+                  "type": "string",
+                  "title": "舌象 (多个舌象使用，分割)"
                 }
               }
             }
@@ -5247,6 +5255,14 @@
         "manualObservations": {
           "type": "string",
           "title": "手工输入 中医\"四诊\"观察结果"
+        },
+        "pulseCondition": {
+          "type": "string",
+          "title": "脉象 (多个脉象使用，分割)"
+        },
+        "tongueImage": {
+          "type": "string",
+          "title": "舌象 (多个舌象使用，分割)"
         }
       }
     },
@@ -6742,6 +6758,14 @@
         "manualObservations": {
           "type": "string",
           "title": "手工输入 中医\"四诊\"观察结果"
+        },
+        "pulseCondition": {
+          "type": "string",
+          "title": "脉象 (多个脉象使用，分割)"
+        },
+        "tongueImage": {
+          "type": "string",
+          "title": "舌象 (多个舌象使用，分割)"
         }
       }
     },
@@ -10148,6 +10172,10 @@
         "content": {
           "$ref": "#/definitions/open_consultationContent",
           "title": "消息内容"
+        },
+        "Context": {
+          "$ref": "#/definitions/open_consultationContext",
+          "title": "上下文 （只需要填写素问没有的即可）"
         },
         "mechanism_code": {
           "type": "string",
