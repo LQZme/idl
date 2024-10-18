@@ -594,7 +594,7 @@ message OpenConsultationRequest {
   string patient_id = 3; // 患者id
   string conversation_id = 4; // 会话id
   apollo.open_consultation.Content content = 5; // 消息内容
-  apollo.open_consultation.Context Context = 10; //上下文 （只需要填写素问没有的即可）
+  repeated apollo.open_consultation.Inspect inspect = 3; // 历史检查信息 = 10; //上下文 （只需要填写素问没有的即可）
   string mechanism_code = 6; // 机构code
   string mechanism_name = 7; // 机构名称
   string dept_id = 8; // 科室id
