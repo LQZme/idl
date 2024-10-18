@@ -1210,16 +1210,16 @@ type OpenConsultationRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Action         string                     `protobuf:"bytes,1,opt,name=action,proto3" json:"action,omitempty"`                                       // 业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话
-	OutpatientNo   string                     `protobuf:"bytes,2,opt,name=outpatient_no,json=outpatientNo,proto3" json:"outpatient_no,omitempty"`       // 问诊流水号
-	PatientId      string                     `protobuf:"bytes,3,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`                // 患者id
-	ConversationId string                     `protobuf:"bytes,4,opt,name=conversation_id,json=conversationId,proto3" json:"conversation_id,omitempty"` // 会话id
-	Content        *open_consultation.Content `protobuf:"bytes,5,opt,name=content,proto3" json:"content,omitempty"`                                     // 消息内容
-	Context        *open_consultation.Context `protobuf:"bytes,10,opt,name=Context,proto3" json:"Context,omitempty"`                                    //上下文 （只需要填写素问没有的即可）
-	MechanismCode  string                     `protobuf:"bytes,6,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"`    // 机构code
-	MechanismName  string                     `protobuf:"bytes,7,opt,name=mechanism_name,json=mechanismName,proto3" json:"mechanism_name,omitempty"`    // 机构名称
-	DeptId         string                     `protobuf:"bytes,8,opt,name=dept_id,json=deptId,proto3" json:"dept_id,omitempty"`                         // 科室id
-	DeptName       string                     `protobuf:"bytes,9,opt,name=dept_name,json=deptName,proto3" json:"dept_name,omitempty"`                   // 科室名称
+	Action         string                       `protobuf:"bytes,1,opt,name=action,proto3" json:"action,omitempty"`                                       // 业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话
+	OutpatientNo   string                       `protobuf:"bytes,2,opt,name=outpatient_no,json=outpatientNo,proto3" json:"outpatient_no,omitempty"`       // 问诊流水号
+	PatientId      string                       `protobuf:"bytes,3,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`                // 患者id
+	ConversationId string                       `protobuf:"bytes,4,opt,name=conversation_id,json=conversationId,proto3" json:"conversation_id,omitempty"` // 会话id
+	Content        *open_consultation.Content   `protobuf:"bytes,5,opt,name=content,proto3" json:"content,omitempty"`                                     // 消息内容
+	Inspect        []*open_consultation.Inspect `protobuf:"bytes,10,rep,name=inspect,proto3" json:"inspect,omitempty"`                                    // 历史检查信息
+	MechanismCode  string                       `protobuf:"bytes,6,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"`    // 机构code
+	MechanismName  string                       `protobuf:"bytes,7,opt,name=mechanism_name,json=mechanismName,proto3" json:"mechanism_name,omitempty"`    // 机构名称
+	DeptId         string                       `protobuf:"bytes,8,opt,name=dept_id,json=deptId,proto3" json:"dept_id,omitempty"`                         // 科室id
+	DeptName       string                       `protobuf:"bytes,9,opt,name=dept_name,json=deptName,proto3" json:"dept_name,omitempty"`                   // 科室名称
 }
 
 func (x *OpenConsultationRequest) Reset() {
@@ -1289,9 +1289,9 @@ func (x *OpenConsultationRequest) GetContent() *open_consultation.Content {
 	return nil
 }
 
-func (x *OpenConsultationRequest) GetContext() *open_consultation.Context {
+func (x *OpenConsultationRequest) GetInspect() []*open_consultation.Inspect {
 	if x != nil {
-		return x.Context
+		return x.Inspect
 	}
 	return nil
 }
@@ -1840,11 +1840,11 @@ var file_openapi_v1_openapi_proto_rawDesc = []byte{
 	0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x18, 0x05, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x21, 0x2e, 0x61,
 	0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75,
 	0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x43, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x52,
-	0x07, 0x63, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x12, 0x3b, 0x0a, 0x07, 0x43, 0x6f, 0x6e, 0x74,
-	0x65, 0x78, 0x74, 0x18, 0x0a, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x21, 0x2e, 0x61, 0x70, 0x6f, 0x6c,
+	0x07, 0x63, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x12, 0x3b, 0x0a, 0x07, 0x69, 0x6e, 0x73, 0x70,
+	0x65, 0x63, 0x74, 0x18, 0x0a, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x21, 0x2e, 0x61, 0x70, 0x6f, 0x6c,
 	0x6c, 0x6f, 0x2e, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61,
-	0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x43, 0x6f, 0x6e, 0x74, 0x65, 0x78, 0x74, 0x52, 0x07, 0x43, 0x6f,
-	0x6e, 0x74, 0x65, 0x78, 0x74, 0x12, 0x25, 0x0a, 0x0e, 0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69,
+	0x74, 0x69, 0x6f, 0x6e, 0x2e, 0x49, 0x6e, 0x73, 0x70, 0x65, 0x63, 0x74, 0x52, 0x07, 0x69, 0x6e,
+	0x73, 0x70, 0x65, 0x63, 0x74, 0x12, 0x25, 0x0a, 0x0e, 0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69,
 	0x73, 0x6d, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x06, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0d, 0x6d,
 	0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x25, 0x0a, 0x0e,
 	0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x5f, 0x6e, 0x61, 0x6d, 0x65, 0x18, 0x07,
@@ -2442,7 +2442,7 @@ var file_openapi_v1_openapi_proto_goTypes = []interface{}{
 	(*data.ReportSimpleInfo)(nil),                                         // 22: data.medical.ReportSimpleInfo
 	(*data.CreateTMedicalRecordOutpatientChinesePrescriptionRequest)(nil), // 23: data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest
 	(*open_consultation.Content)(nil),                                     // 24: apollo.open_consultation.Content
-	(*open_consultation.Context)(nil),                                     // 25: apollo.open_consultation.Context
+	(*open_consultation.Inspect)(nil),                                     // 25: apollo.open_consultation.Inspect
 	(*data.CreateTMedicalRecordUserInfoRequest)(nil),                      // 26: data.medical.CreateTMedicalRecordUserInfoRequest
 	(*data.UpdateTMedicalRecordUserInfoRequest)(nil),                      // 27: data.medical.UpdateTMedicalRecordUserInfoRequest
 	(*data.GetTMedicalRecordUserInfoRequest)(nil),                         // 28: data.medical.GetTMedicalRecordUserInfoRequest
@@ -2530,7 +2530,7 @@ var file_openapi_v1_openapi_proto_depIdxs = []int32{
 	23,  // 3: openapi.v1.CreatePrescriptionRequest.items:type_name -> data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest
 	16,  // 4: openapi.v1.ExternalTreatmentChargeParam.list:type_name -> openapi.v1.ExternalTreatmentChargeList
 	24,  // 5: openapi.v1.OpenConsultationRequest.content:type_name -> apollo.open_consultation.Content
-	25,  // 6: openapi.v1.OpenConsultationRequest.Context:type_name -> apollo.open_consultation.Context
+	25,  // 6: openapi.v1.OpenConsultationRequest.inspect:type_name -> apollo.open_consultation.Inspect
 	20,  // 7: openapi.v1.GetSuWenAndHisReportResponse.reports:type_name -> openapi.v1.ReportInfo
 	0,   // 8: openapi.v1.Openapi.Auth:input_type -> openapi.v1.AuthRequest
 	13,  // 9: openapi.v1.Openapi.GetAuthCode:input_type -> openapi.v1.GenAuthorizationCodeRequest

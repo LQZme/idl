@@ -59334,10 +59334,6 @@
 		},
 		"v1OpenConsultationRequest": {
 			"properties": {
-				"Context": {
-					"$ref": "#/definitions/open_consultationContext",
-					"title": "上下文 （只需要填写素问没有的即可）"
-				},
 				"action": {
 					"title": "业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话",
 					"type": "string"
@@ -59357,6 +59353,14 @@
 				"dept_name": {
 					"title": "科室名称",
 					"type": "string"
+				},
+				"inspect": {
+					"items": {
+						"$ref": "#/definitions/open_consultationInspect",
+						"type": "object"
+					},
+					"title": "历史检查信息",
+					"type": "array"
 				},
 				"mechanism_code": {
 					"title": "机构code",

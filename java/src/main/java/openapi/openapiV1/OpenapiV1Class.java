@@ -18796,30 +18796,47 @@ public final class OpenapiV1Class {
 
     /**
      * <pre>
-     *上下文 （只需要填写素问没有的即可）
+     * 历史检查信息
      * </pre>
      *
-     * <code>.apollo.open_consultation.Context Context = 10;</code>
-     * @return Whether the context field is set.
+     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
      */
-    boolean hasContext();
+    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Inspect> 
+        getInspectList();
     /**
      * <pre>
-     *上下文 （只需要填写素问没有的即可）
+     * 历史检查信息
      * </pre>
      *
-     * <code>.apollo.open_consultation.Context Context = 10;</code>
-     * @return The context.
+     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
      */
-    apollo.open_consultation.OpenConsultationOuterClass.Context getContext();
+    apollo.open_consultation.OpenConsultationOuterClass.Inspect getInspect(int index);
     /**
      * <pre>
-     *上下文 （只需要填写素问没有的即可）
+     * 历史检查信息
      * </pre>
      *
-     * <code>.apollo.open_consultation.Context Context = 10;</code>
+     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
      */
-    apollo.open_consultation.OpenConsultationOuterClass.ContextOrBuilder getContextOrBuilder();
+    int getInspectCount();
+    /**
+     * <pre>
+     * 历史检查信息
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+     */
+    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder> 
+        getInspectOrBuilderList();
+    /**
+     * <pre>
+     * 历史检查信息
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+     */
+    apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder getInspectOrBuilder(
+        int index);
 
     /**
      * <pre>
@@ -18918,6 +18935,7 @@ public final class OpenapiV1Class {
       outpatientNo_ = "";
       patientId_ = "";
       conversationId_ = "";
+      inspect_ = java.util.Collections.emptyList();
       mechanismCode_ = "";
       mechanismName_ = "";
       deptId_ = "";
@@ -19170,42 +19188,65 @@ public final class OpenapiV1Class {
       return content_ == null ? apollo.open_consultation.OpenConsultationOuterClass.Content.getDefaultInstance() : content_;
     }
 
-    public static final int CONTEXT_FIELD_NUMBER = 10;
-    private apollo.open_consultation.OpenConsultationOuterClass.Context context_;
+    public static final int INSPECT_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Inspect> inspect_;
     /**
      * <pre>
-     *上下文 （只需要填写素问没有的即可）
+     * 历史检查信息
      * </pre>
      *
-     * <code>.apollo.open_consultation.Context Context = 10;</code>
-     * @return Whether the context field is set.
+     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
      */
     @java.lang.Override
-    public boolean hasContext() {
-      return context_ != null;
+    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Inspect> getInspectList() {
+      return inspect_;
     }
     /**
      * <pre>
-     *上下文 （只需要填写素问没有的即可）
+     * 历史检查信息
      * </pre>
      *
-     * <code>.apollo.open_consultation.Context Context = 10;</code>
-     * @return The context.
+     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
      */
     @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.Context getContext() {
-      return context_ == null ? apollo.open_consultation.OpenConsultationOuterClass.Context.getDefaultInstance() : context_;
+    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder> 
+        getInspectOrBuilderList() {
+      return inspect_;
     }
     /**
      * <pre>
-     *上下文 （只需要填写素问没有的即可）
+     * 历史检查信息
      * </pre>
      *
-     * <code>.apollo.open_consultation.Context Context = 10;</code>
+     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
      */
     @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.ContextOrBuilder getContextOrBuilder() {
-      return context_ == null ? apollo.open_consultation.OpenConsultationOuterClass.Context.getDefaultInstance() : context_;
+    public int getInspectCount() {
+      return inspect_.size();
+    }
+    /**
+     * <pre>
+     * 历史检查信息
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.Inspect getInspect(int index) {
+      return inspect_.get(index);
+    }
+    /**
+     * <pre>
+     * 历史检查信息
+     * </pre>
+     *
+     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+     */
+    @java.lang.Override
+    public apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder getInspectOrBuilder(
+        int index) {
+      return inspect_.get(index);
     }
 
     public static final int MECHANISM_CODE_FIELD_NUMBER = 6;
@@ -19437,8 +19478,8 @@ public final class OpenapiV1Class {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, deptName_);
       }
-      if (context_ != null) {
-        output.writeMessage(10, getContext());
+      for (int i = 0; i < inspect_.size(); i++) {
+        output.writeMessage(10, inspect_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -19477,9 +19518,9 @@ public final class OpenapiV1Class {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, deptName_);
       }
-      if (context_ != null) {
+      for (int i = 0; i < inspect_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getContext());
+          .computeMessageSize(10, inspect_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -19509,11 +19550,8 @@ public final class OpenapiV1Class {
         if (!getContent()
             .equals(other.getContent())) return false;
       }
-      if (hasContext() != other.hasContext()) return false;
-      if (hasContext()) {
-        if (!getContext()
-            .equals(other.getContext())) return false;
-      }
+      if (!getInspectList()
+          .equals(other.getInspectList())) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
       if (!getMechanismName()
@@ -19545,9 +19583,9 @@ public final class OpenapiV1Class {
         hash = (37 * hash) + CONTENT_FIELD_NUMBER;
         hash = (53 * hash) + getContent().hashCode();
       }
-      if (hasContext()) {
-        hash = (37 * hash) + CONTEXT_FIELD_NUMBER;
-        hash = (53 * hash) + getContext().hashCode();
+      if (getInspectCount() > 0) {
+        hash = (37 * hash) + INSPECT_FIELD_NUMBER;
+        hash = (53 * hash) + getInspectList().hashCode();
       }
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
@@ -19697,11 +19735,13 @@ public final class OpenapiV1Class {
           contentBuilder_.dispose();
           contentBuilder_ = null;
         }
-        context_ = null;
-        if (contextBuilder_ != null) {
-          contextBuilder_.dispose();
-          contextBuilder_ = null;
+        if (inspectBuilder_ == null) {
+          inspect_ = java.util.Collections.emptyList();
+        } else {
+          inspect_ = null;
+          inspectBuilder_.clear();
         }
+        bitField0_ = (bitField0_ & ~0x00000020);
         mechanismCode_ = "";
         mechanismName_ = "";
         deptId_ = "";
@@ -19732,9 +19772,22 @@ public final class OpenapiV1Class {
       @java.lang.Override
       public openapiV1.OpenapiV1Class.OpenConsultationRequest buildPartial() {
         openapiV1.OpenapiV1Class.OpenConsultationRequest result = new openapiV1.OpenapiV1Class.OpenConsultationRequest(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(openapiV1.OpenapiV1Class.OpenConsultationRequest result) {
+        if (inspectBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0)) {
+            inspect_ = java.util.Collections.unmodifiableList(inspect_);
+            bitField0_ = (bitField0_ & ~0x00000020);
+          }
+          result.inspect_ = inspect_;
+        } else {
+          result.inspect_ = inspectBuilder_.build();
+        }
       }
 
       private void buildPartial0(openapiV1.OpenapiV1Class.OpenConsultationRequest result) {
@@ -19755,11 +19808,6 @@ public final class OpenapiV1Class {
           result.content_ = contentBuilder_ == null
               ? content_
               : contentBuilder_.build();
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.context_ = contextBuilder_ == null
-              ? context_
-              : contextBuilder_.build();
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.mechanismCode_ = mechanismCode_;
@@ -19842,8 +19890,31 @@ public final class OpenapiV1Class {
         if (other.hasContent()) {
           mergeContent(other.getContent());
         }
-        if (other.hasContext()) {
-          mergeContext(other.getContext());
+        if (inspectBuilder_ == null) {
+          if (!other.inspect_.isEmpty()) {
+            if (inspect_.isEmpty()) {
+              inspect_ = other.inspect_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+            } else {
+              ensureInspectIsMutable();
+              inspect_.addAll(other.inspect_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.inspect_.isEmpty()) {
+            if (inspectBuilder_.isEmpty()) {
+              inspectBuilder_.dispose();
+              inspectBuilder_ = null;
+              inspect_ = other.inspect_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+              inspectBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getInspectFieldBuilder() : null;
+            } else {
+              inspectBuilder_.addAllMessages(other.inspect_);
+            }
+          }
         }
         if (!other.getMechanismCode().isEmpty()) {
           mechanismCode_ = other.mechanismCode_;
@@ -19939,10 +20010,16 @@ public final class OpenapiV1Class {
                 break;
               } // case 74
               case 82: {
-                input.readMessage(
-                    getContextFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000020;
+                apollo.open_consultation.OpenConsultationOuterClass.Inspect m =
+                    input.readMessage(
+                        apollo.open_consultation.OpenConsultationOuterClass.Inspect.parser(),
+                        extensionRegistry);
+                if (inspectBuilder_ == null) {
+                  ensureInspectIsMutable();
+                  inspect_.add(m);
+                } else {
+                  inspectBuilder_.addMessage(m);
+                }
                 break;
               } // case 82
               default: {
@@ -20485,159 +20562,316 @@ public final class OpenapiV1Class {
         return contentBuilder_;
       }
 
-      private apollo.open_consultation.OpenConsultationOuterClass.Context context_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.Context, apollo.open_consultation.OpenConsultationOuterClass.Context.Builder, apollo.open_consultation.OpenConsultationOuterClass.ContextOrBuilder> contextBuilder_;
-      /**
-       * <pre>
-       *上下文 （只需要填写素问没有的即可）
-       * </pre>
-       *
-       * <code>.apollo.open_consultation.Context Context = 10;</code>
-       * @return Whether the context field is set.
-       */
-      public boolean hasContext() {
-        return ((bitField0_ & 0x00000020) != 0);
+      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Inspect> inspect_ =
+        java.util.Collections.emptyList();
+      private void ensureInspectIsMutable() {
+        if (!((bitField0_ & 0x00000020) != 0)) {
+          inspect_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.Inspect>(inspect_);
+          bitField0_ |= 0x00000020;
+         }
       }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.Inspect, apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder, apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder> inspectBuilder_;
+
       /**
        * <pre>
-       *上下文 （只需要填写素问没有的即可）
+       * 历史检查信息
        * </pre>
        *
-       * <code>.apollo.open_consultation.Context Context = 10;</code>
-       * @return The context.
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.Context getContext() {
-        if (contextBuilder_ == null) {
-          return context_ == null ? apollo.open_consultation.OpenConsultationOuterClass.Context.getDefaultInstance() : context_;
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Inspect> getInspectList() {
+        if (inspectBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(inspect_);
         } else {
-          return contextBuilder_.getMessage();
+          return inspectBuilder_.getMessageList();
         }
       }
       /**
        * <pre>
-       *上下文 （只需要填写素问没有的即可）
+       * 历史检查信息
        * </pre>
        *
-       * <code>.apollo.open_consultation.Context Context = 10;</code>
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
        */
-      public Builder setContext(apollo.open_consultation.OpenConsultationOuterClass.Context value) {
-        if (contextBuilder_ == null) {
+      public int getInspectCount() {
+        if (inspectBuilder_ == null) {
+          return inspect_.size();
+        } else {
+          return inspectBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 历史检查信息
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.Inspect getInspect(int index) {
+        if (inspectBuilder_ == null) {
+          return inspect_.get(index);
+        } else {
+          return inspectBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 历史检查信息
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       */
+      public Builder setInspect(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.Inspect value) {
+        if (inspectBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          context_ = value;
+          ensureInspectIsMutable();
+          inspect_.set(index, value);
+          onChanged();
         } else {
-          contextBuilder_.setMessage(value);
+          inspectBuilder_.setMessage(index, value);
         }
-        bitField0_ |= 0x00000020;
-        onChanged();
         return this;
       }
       /**
        * <pre>
-       *上下文 （只需要填写素问没有的即可）
+       * 历史检查信息
        * </pre>
        *
-       * <code>.apollo.open_consultation.Context Context = 10;</code>
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
        */
-      public Builder setContext(
-          apollo.open_consultation.OpenConsultationOuterClass.Context.Builder builderForValue) {
-        if (contextBuilder_ == null) {
-          context_ = builderForValue.build();
+      public Builder setInspect(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder builderForValue) {
+        if (inspectBuilder_ == null) {
+          ensureInspectIsMutable();
+          inspect_.set(index, builderForValue.build());
+          onChanged();
         } else {
-          contextBuilder_.setMessage(builderForValue.build());
+          inspectBuilder_.setMessage(index, builderForValue.build());
         }
-        bitField0_ |= 0x00000020;
-        onChanged();
         return this;
       }
       /**
        * <pre>
-       *上下文 （只需要填写素问没有的即可）
+       * 历史检查信息
        * </pre>
        *
-       * <code>.apollo.open_consultation.Context Context = 10;</code>
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
        */
-      public Builder mergeContext(apollo.open_consultation.OpenConsultationOuterClass.Context value) {
-        if (contextBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0) &&
-            context_ != null &&
-            context_ != apollo.open_consultation.OpenConsultationOuterClass.Context.getDefaultInstance()) {
-            getContextBuilder().mergeFrom(value);
-          } else {
-            context_ = value;
+      public Builder addInspect(apollo.open_consultation.OpenConsultationOuterClass.Inspect value) {
+        if (inspectBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
           }
+          ensureInspectIsMutable();
+          inspect_.add(value);
+          onChanged();
         } else {
-          contextBuilder_.mergeFrom(value);
+          inspectBuilder_.addMessage(value);
         }
-        bitField0_ |= 0x00000020;
-        onChanged();
         return this;
       }
       /**
        * <pre>
-       *上下文 （只需要填写素问没有的即可）
+       * 历史检查信息
        * </pre>
        *
-       * <code>.apollo.open_consultation.Context Context = 10;</code>
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
        */
-      public Builder clearContext() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        context_ = null;
-        if (contextBuilder_ != null) {
-          contextBuilder_.dispose();
-          contextBuilder_ = null;
+      public Builder addInspect(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.Inspect value) {
+        if (inspectBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureInspectIsMutable();
+          inspect_.add(index, value);
+          onChanged();
+        } else {
+          inspectBuilder_.addMessage(index, value);
         }
-        onChanged();
         return this;
       }
       /**
        * <pre>
-       *上下文 （只需要填写素问没有的即可）
+       * 历史检查信息
        * </pre>
        *
-       * <code>.apollo.open_consultation.Context Context = 10;</code>
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.Context.Builder getContextBuilder() {
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return getContextFieldBuilder().getBuilder();
+      public Builder addInspect(
+          apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder builderForValue) {
+        if (inspectBuilder_ == null) {
+          ensureInspectIsMutable();
+          inspect_.add(builderForValue.build());
+          onChanged();
+        } else {
+          inspectBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
       }
       /**
        * <pre>
-       *上下文 （只需要填写素问没有的即可）
+       * 历史检查信息
        * </pre>
        *
-       * <code>.apollo.open_consultation.Context Context = 10;</code>
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.ContextOrBuilder getContextOrBuilder() {
-        if (contextBuilder_ != null) {
-          return contextBuilder_.getMessageOrBuilder();
+      public Builder addInspect(
+          int index, apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder builderForValue) {
+        if (inspectBuilder_ == null) {
+          ensureInspectIsMutable();
+          inspect_.add(index, builderForValue.build());
+          onChanged();
         } else {
-          return context_ == null ?
-              apollo.open_consultation.OpenConsultationOuterClass.Context.getDefaultInstance() : context_;
+          inspectBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 历史检查信息
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       */
+      public Builder addAllInspect(
+          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.Inspect> values) {
+        if (inspectBuilder_ == null) {
+          ensureInspectIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, inspect_);
+          onChanged();
+        } else {
+          inspectBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 历史检查信息
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       */
+      public Builder clearInspect() {
+        if (inspectBuilder_ == null) {
+          inspect_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000020);
+          onChanged();
+        } else {
+          inspectBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 历史检查信息
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       */
+      public Builder removeInspect(int index) {
+        if (inspectBuilder_ == null) {
+          ensureInspectIsMutable();
+          inspect_.remove(index);
+          onChanged();
+        } else {
+          inspectBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 历史检查信息
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder getInspectBuilder(
+          int index) {
+        return getInspectFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 历史检查信息
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder getInspectOrBuilder(
+          int index) {
+        if (inspectBuilder_ == null) {
+          return inspect_.get(index);  } else {
+          return inspectBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
        * <pre>
-       *上下文 （只需要填写素问没有的即可）
+       * 历史检查信息
        * </pre>
        *
-       * <code>.apollo.open_consultation.Context Context = 10;</code>
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
        */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.Context, apollo.open_consultation.OpenConsultationOuterClass.Context.Builder, apollo.open_consultation.OpenConsultationOuterClass.ContextOrBuilder> 
-          getContextFieldBuilder() {
-        if (contextBuilder_ == null) {
-          contextBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.open_consultation.OpenConsultationOuterClass.Context, apollo.open_consultation.OpenConsultationOuterClass.Context.Builder, apollo.open_consultation.OpenConsultationOuterClass.ContextOrBuilder>(
-                  getContext(),
+      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder> 
+           getInspectOrBuilderList() {
+        if (inspectBuilder_ != null) {
+          return inspectBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(inspect_);
+        }
+      }
+      /**
+       * <pre>
+       * 历史检查信息
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder addInspectBuilder() {
+        return getInspectFieldBuilder().addBuilder(
+            apollo.open_consultation.OpenConsultationOuterClass.Inspect.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 历史检查信息
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       */
+      public apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder addInspectBuilder(
+          int index) {
+        return getInspectFieldBuilder().addBuilder(
+            index, apollo.open_consultation.OpenConsultationOuterClass.Inspect.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 历史检查信息
+       * </pre>
+       *
+       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       */
+      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder> 
+           getInspectBuilderList() {
+        return getInspectFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.open_consultation.OpenConsultationOuterClass.Inspect, apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder, apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder> 
+          getInspectFieldBuilder() {
+        if (inspectBuilder_ == null) {
+          inspectBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.open_consultation.OpenConsultationOuterClass.Inspect, apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder, apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder>(
+                  inspect_,
+                  ((bitField0_ & 0x00000020) != 0),
                   getParentForChildren(),
                   isClean());
-          context_ = null;
+          inspect_ = null;
         }
-        return contextBuilder_;
+        return inspectBuilder_;
       }
 
       private java.lang.Object mechanismCode_ = "";
@@ -25098,8 +25332,8 @@ public final class OpenapiV1Class {
       "action\030\001 \001(\t\022\025\n\routpatient_no\030\002 \001(\t\022\022\n\np" +
       "atient_id\030\003 \001(\t\022\027\n\017conversation_id\030\004 \001(\t" +
       "\0222\n\007content\030\005 \001(\0132!.apollo.open_consulta" +
-      "tion.Content\0222\n\007Context\030\n \001(\0132!.apollo.o" +
-      "pen_consultation.Context\022\026\n\016mechanism_co" +
+      "tion.Content\0222\n\007inspect\030\n \003(\0132!.apollo.o" +
+      "pen_consultation.Inspect\022\026\n\016mechanism_co" +
       "de\030\006 \001(\t\022\026\n\016mechanism_name\030\007 \001(\t\022\017\n\007dept" +
       "_id\030\010 \001(\t\022\021\n\tdept_name\030\t \001(\t\"[\n\033GetSuWen" +
       "AndHisReportRequest\022\014\n\004uuid\030\001 \001(\t\022\r\n\005pho" +
@@ -25465,7 +25699,7 @@ public final class OpenapiV1Class {
     internal_static_openapi_v1_OpenConsultationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_OpenConsultationRequest_descriptor,
-        new java.lang.String[] { "Action", "OutpatientNo", "PatientId", "ConversationId", "Content", "Context", "MechanismCode", "MechanismName", "DeptId", "DeptName", });
+        new java.lang.String[] { "Action", "OutpatientNo", "PatientId", "ConversationId", "Content", "Inspect", "MechanismCode", "MechanismName", "DeptId", "DeptName", });
     internal_static_openapi_v1_GetSuWenAndHisReportRequest_descriptor =
       getDescriptor().getMessageTypes().get(18);
     internal_static_openapi_v1_GetSuWenAndHisReportRequest_fieldAccessorTable = new
