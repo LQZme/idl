@@ -124,10 +124,12 @@ message SubmitQuestionnaireResponse{
     //描述
     string description = 6;
   }
+  //下一阶段分组名称
+  string next_sub_group = 6;
   //下一阶段问题列表
-  repeated questionList next_questionList = 6;
+  repeated questionList next_questionList = 7;
   //剩余待填写的问卷
-  repeated remainCheckList remain_check_list = 7;
+  repeated remainCheckList remain_check_list = 8;
 
   message remainCheckList{
     //检查id
