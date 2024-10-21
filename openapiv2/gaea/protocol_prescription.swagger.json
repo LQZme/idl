@@ -331,7 +331,7 @@
           "type": "string",
           "title": "用量"
         },
-        "usage": {
+        "usageMethod": {
           "type": "string",
           "title": "用法"
         },
@@ -425,7 +425,7 @@
           "type": "string",
           "title": "用量"
         },
-        "usage": {
+        "usageMethod": {
           "type": "string",
           "title": "用法"
         },
@@ -579,7 +579,7 @@
           "type": "string",
           "title": "用量"
         },
-        "usage": {
+        "usageMethod": {
           "type": "string",
           "title": "用法"
         },

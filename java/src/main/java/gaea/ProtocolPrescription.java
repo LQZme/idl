@@ -3278,20 +3278,20 @@ public final class ProtocolPrescription {
      *用法
      * </pre>
      *
-     * <code>string usage = 11;</code>
-     * @return The usage.
+     * <code>string usageMethod = 11;</code>
+     * @return The usageMethod.
      */
-    java.lang.String getUsage();
+    java.lang.String getUsageMethod();
     /**
      * <pre>
      *用法
      * </pre>
      *
-     * <code>string usage = 11;</code>
-     * @return The bytes for usage.
+     * <code>string usageMethod = 11;</code>
+     * @return The bytes for usageMethod.
      */
     com.google.protobuf.ByteString
-        getUsageBytes();
+        getUsageMethodBytes();
 
     /**
      * <pre>
@@ -3597,7 +3597,7 @@ public final class ProtocolPrescription {
       westDiseaseCode_ = "";
       westDiseaseName_ = "";
       dosage_ = "";
-      usage_ = "";
+      usageMethod_ = "";
       frequencyCode_ = "";
       frequencyName_ = "";
       remake_ = "";
@@ -4064,27 +4064,27 @@ public final class ProtocolPrescription {
       }
     }
 
-    public static final int USAGE_FIELD_NUMBER = 11;
+    public static final int USAGEMETHOD_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object usage_ = "";
+    private volatile java.lang.Object usageMethod_ = "";
     /**
      * <pre>
      *用法
      * </pre>
      *
-     * <code>string usage = 11;</code>
-     * @return The usage.
+     * <code>string usageMethod = 11;</code>
+     * @return The usageMethod.
      */
     @java.lang.Override
-    public java.lang.String getUsage() {
-      java.lang.Object ref = usage_;
+    public java.lang.String getUsageMethod() {
+      java.lang.Object ref = usageMethod_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        usage_ = s;
+        usageMethod_ = s;
         return s;
       }
     }
@@ -4093,18 +4093,18 @@ public final class ProtocolPrescription {
      *用法
      * </pre>
      *
-     * <code>string usage = 11;</code>
-     * @return The bytes for usage.
+     * <code>string usageMethod = 11;</code>
+     * @return The bytes for usageMethod.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getUsageBytes() {
-      java.lang.Object ref = usage_;
+        getUsageMethodBytes() {
+      java.lang.Object ref = usageMethod_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        usage_ = b;
+        usageMethod_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -4682,8 +4682,8 @@ public final class ProtocolPrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dosage_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, dosage_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(usage_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, usage_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(usageMethod_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, usageMethod_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(frequencyCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 12, frequencyCode_);
@@ -4758,8 +4758,8 @@ public final class ProtocolPrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dosage_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, dosage_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(usage_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, usage_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(usageMethod_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, usageMethod_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(frequencyCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, frequencyCode_);
@@ -4833,8 +4833,8 @@ public final class ProtocolPrescription {
           .equals(other.getWestDiseaseName())) return false;
       if (!getDosage()
           .equals(other.getDosage())) return false;
-      if (!getUsage()
-          .equals(other.getUsage())) return false;
+      if (!getUsageMethod()
+          .equals(other.getUsageMethod())) return false;
       if (!getFrequencyCode()
           .equals(other.getFrequencyCode())) return false;
       if (!getFrequencyName()
@@ -4888,8 +4888,8 @@ public final class ProtocolPrescription {
       hash = (53 * hash) + getWestDiseaseName().hashCode();
       hash = (37 * hash) + DOSAGE_FIELD_NUMBER;
       hash = (53 * hash) + getDosage().hashCode();
-      hash = (37 * hash) + USAGE_FIELD_NUMBER;
-      hash = (53 * hash) + getUsage().hashCode();
+      hash = (37 * hash) + USAGEMETHOD_FIELD_NUMBER;
+      hash = (53 * hash) + getUsageMethod().hashCode();
       hash = (37 * hash) + FREQUENCYCODE_FIELD_NUMBER;
       hash = (53 * hash) + getFrequencyCode().hashCode();
       hash = (37 * hash) + FREQUENCYNAME_FIELD_NUMBER;
@@ -5059,7 +5059,7 @@ public final class ProtocolPrescription {
         westDiseaseCode_ = "";
         westDiseaseName_ = "";
         dosage_ = "";
-        usage_ = "";
+        usageMethod_ = "";
         frequencyCode_ = "";
         frequencyName_ = "";
         remake_ = "";
@@ -5184,7 +5184,7 @@ public final class ProtocolPrescription {
           result.dosage_ = dosage_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.usage_ = usage_;
+          result.usageMethod_ = usageMethod_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
           result.frequencyCode_ = frequencyCode_;
@@ -5304,8 +5304,8 @@ public final class ProtocolPrescription {
           bitField0_ |= 0x00000200;
           onChanged();
         }
-        if (!other.getUsage().isEmpty()) {
-          usage_ = other.usage_;
+        if (!other.getUsageMethod().isEmpty()) {
+          usageMethod_ = other.usageMethod_;
           bitField0_ |= 0x00000400;
           onChanged();
         }
@@ -5502,7 +5502,7 @@ public final class ProtocolPrescription {
                 break;
               } // case 82
               case 90: {
-                usage_ = input.readStringRequireUtf8();
+                usageMethod_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000400;
                 break;
               } // case 90
@@ -6462,22 +6462,22 @@ public final class ProtocolPrescription {
         return this;
       }
 
-      private java.lang.Object usage_ = "";
+      private java.lang.Object usageMethod_ = "";
       /**
        * <pre>
        *用法
        * </pre>
        *
-       * <code>string usage = 11;</code>
-       * @return The usage.
+       * <code>string usageMethod = 11;</code>
+       * @return The usageMethod.
        */
-      public java.lang.String getUsage() {
-        java.lang.Object ref = usage_;
+      public java.lang.String getUsageMethod() {
+        java.lang.Object ref = usageMethod_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          usage_ = s;
+          usageMethod_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -6488,17 +6488,17 @@ public final class ProtocolPrescription {
        *用法
        * </pre>
        *
-       * <code>string usage = 11;</code>
-       * @return The bytes for usage.
+       * <code>string usageMethod = 11;</code>
+       * @return The bytes for usageMethod.
        */
       public com.google.protobuf.ByteString
-          getUsageBytes() {
-        java.lang.Object ref = usage_;
+          getUsageMethodBytes() {
+        java.lang.Object ref = usageMethod_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          usage_ = b;
+          usageMethod_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -6509,14 +6509,14 @@ public final class ProtocolPrescription {
        *用法
        * </pre>
        *
-       * <code>string usage = 11;</code>
-       * @param value The usage to set.
+       * <code>string usageMethod = 11;</code>
+       * @param value The usageMethod to set.
        * @return This builder for chaining.
        */
-      public Builder setUsage(
+      public Builder setUsageMethod(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        usage_ = value;
+        usageMethod_ = value;
         bitField0_ |= 0x00000400;
         onChanged();
         return this;
@@ -6526,11 +6526,11 @@ public final class ProtocolPrescription {
        *用法
        * </pre>
        *
-       * <code>string usage = 11;</code>
+       * <code>string usageMethod = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUsage() {
-        usage_ = getDefaultInstance().getUsage();
+      public Builder clearUsageMethod() {
+        usageMethod_ = getDefaultInstance().getUsageMethod();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
@@ -6540,15 +6540,15 @@ public final class ProtocolPrescription {
        *用法
        * </pre>
        *
-       * <code>string usage = 11;</code>
-       * @param value The bytes for usage to set.
+       * <code>string usageMethod = 11;</code>
+       * @param value The bytes for usageMethod to set.
        * @return This builder for chaining.
        */
-      public Builder setUsageBytes(
+      public Builder setUsageMethodBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        usage_ = value;
+        usageMethod_ = value;
         bitField0_ |= 0x00000400;
         onChanged();
         return this;
@@ -12706,20 +12706,20 @@ public final class ProtocolPrescription {
      *用法
      * </pre>
      *
-     * <code>string usage = 9;</code>
-     * @return The usage.
+     * <code>string usageMethod = 9;</code>
+     * @return The usageMethod.
      */
-    java.lang.String getUsage();
+    java.lang.String getUsageMethod();
     /**
      * <pre>
      *用法
      * </pre>
      *
-     * <code>string usage = 9;</code>
-     * @return The bytes for usage.
+     * <code>string usageMethod = 9;</code>
+     * @return The bytes for usageMethod.
      */
     com.google.protobuf.ByteString
-        getUsageBytes();
+        getUsageMethodBytes();
 
     /**
      * <pre>
@@ -13004,7 +13004,7 @@ public final class ProtocolPrescription {
       westDiseaseCode_ = "";
       westDiseaseName_ = "";
       dosage_ = "";
-      usage_ = "";
+      usageMethod_ = "";
       frequencyCode_ = "";
       remake_ = "";
       creator_ = "";
@@ -13412,27 +13412,27 @@ public final class ProtocolPrescription {
       }
     }
 
-    public static final int USAGE_FIELD_NUMBER = 9;
+    public static final int USAGEMETHOD_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object usage_ = "";
+    private volatile java.lang.Object usageMethod_ = "";
     /**
      * <pre>
      *用法
      * </pre>
      *
-     * <code>string usage = 9;</code>
-     * @return The usage.
+     * <code>string usageMethod = 9;</code>
+     * @return The usageMethod.
      */
     @java.lang.Override
-    public java.lang.String getUsage() {
-      java.lang.Object ref = usage_;
+    public java.lang.String getUsageMethod() {
+      java.lang.Object ref = usageMethod_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        usage_ = s;
+        usageMethod_ = s;
         return s;
       }
     }
@@ -13441,18 +13441,18 @@ public final class ProtocolPrescription {
      *用法
      * </pre>
      *
-     * <code>string usage = 9;</code>
-     * @return The bytes for usage.
+     * <code>string usageMethod = 9;</code>
+     * @return The bytes for usageMethod.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getUsageBytes() {
-      java.lang.Object ref = usage_;
+        getUsageMethodBytes() {
+      java.lang.Object ref = usageMethod_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        usage_ = b;
+        usageMethod_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -13977,8 +13977,8 @@ public final class ProtocolPrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dosage_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, dosage_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(usage_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, usage_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(usageMethod_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, usageMethod_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(frequencyCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, frequencyCode_);
@@ -14043,8 +14043,8 @@ public final class ProtocolPrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dosage_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, dosage_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(usage_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, usage_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(usageMethod_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, usageMethod_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(frequencyCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, frequencyCode_);
@@ -14111,8 +14111,8 @@ public final class ProtocolPrescription {
           .equals(other.getWestDiseaseName())) return false;
       if (!getDosage()
           .equals(other.getDosage())) return false;
-      if (!getUsage()
-          .equals(other.getUsage())) return false;
+      if (!getUsageMethod()
+          .equals(other.getUsageMethod())) return false;
       if (!getFrequencyCode()
           .equals(other.getFrequencyCode())) return false;
       if (!getRemake()
@@ -14160,8 +14160,8 @@ public final class ProtocolPrescription {
       hash = (53 * hash) + getWestDiseaseName().hashCode();
       hash = (37 * hash) + DOSAGE_FIELD_NUMBER;
       hash = (53 * hash) + getDosage().hashCode();
-      hash = (37 * hash) + USAGE_FIELD_NUMBER;
-      hash = (53 * hash) + getUsage().hashCode();
+      hash = (37 * hash) + USAGEMETHOD_FIELD_NUMBER;
+      hash = (53 * hash) + getUsageMethod().hashCode();
       hash = (37 * hash) + FREQUENCYCODE_FIELD_NUMBER;
       hash = (53 * hash) + getFrequencyCode().hashCode();
       hash = (37 * hash) + REMAKE_FIELD_NUMBER;
@@ -14327,7 +14327,7 @@ public final class ProtocolPrescription {
         westDiseaseCode_ = "";
         westDiseaseName_ = "";
         dosage_ = "";
-        usage_ = "";
+        usageMethod_ = "";
         frequencyCode_ = "";
         remake_ = "";
         status_ = 0;
@@ -14445,7 +14445,7 @@ public final class ProtocolPrescription {
           result.dosage_ = dosage_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.usage_ = usage_;
+          result.usageMethod_ = usageMethod_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.frequencyCode_ = frequencyCode_;
@@ -14554,8 +14554,8 @@ public final class ProtocolPrescription {
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (!other.getUsage().isEmpty()) {
-          usage_ = other.usage_;
+        if (!other.getUsageMethod().isEmpty()) {
+          usageMethod_ = other.usageMethod_;
           bitField0_ |= 0x00000100;
           onChanged();
         }
@@ -14737,7 +14737,7 @@ public final class ProtocolPrescription {
                 break;
               } // case 66
               case 74: {
-                usage_ = input.readStringRequireUtf8();
+                usageMethod_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
@@ -15568,22 +15568,22 @@ public final class ProtocolPrescription {
         return this;
       }
 
-      private java.lang.Object usage_ = "";
+      private java.lang.Object usageMethod_ = "";
       /**
        * <pre>
        *用法
        * </pre>
        *
-       * <code>string usage = 9;</code>
-       * @return The usage.
+       * <code>string usageMethod = 9;</code>
+       * @return The usageMethod.
        */
-      public java.lang.String getUsage() {
-        java.lang.Object ref = usage_;
+      public java.lang.String getUsageMethod() {
+        java.lang.Object ref = usageMethod_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          usage_ = s;
+          usageMethod_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -15594,17 +15594,17 @@ public final class ProtocolPrescription {
        *用法
        * </pre>
        *
-       * <code>string usage = 9;</code>
-       * @return The bytes for usage.
+       * <code>string usageMethod = 9;</code>
+       * @return The bytes for usageMethod.
        */
       public com.google.protobuf.ByteString
-          getUsageBytes() {
-        java.lang.Object ref = usage_;
+          getUsageMethodBytes() {
+        java.lang.Object ref = usageMethod_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          usage_ = b;
+          usageMethod_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -15615,14 +15615,14 @@ public final class ProtocolPrescription {
        *用法
        * </pre>
        *
-       * <code>string usage = 9;</code>
-       * @param value The usage to set.
+       * <code>string usageMethod = 9;</code>
+       * @param value The usageMethod to set.
        * @return This builder for chaining.
        */
-      public Builder setUsage(
+      public Builder setUsageMethod(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        usage_ = value;
+        usageMethod_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
@@ -15632,11 +15632,11 @@ public final class ProtocolPrescription {
        *用法
        * </pre>
        *
-       * <code>string usage = 9;</code>
+       * <code>string usageMethod = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUsage() {
-        usage_ = getDefaultInstance().getUsage();
+      public Builder clearUsageMethod() {
+        usageMethod_ = getDefaultInstance().getUsageMethod();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
@@ -15646,15 +15646,15 @@ public final class ProtocolPrescription {
        *用法
        * </pre>
        *
-       * <code>string usage = 9;</code>
-       * @param value The bytes for usage to set.
+       * <code>string usageMethod = 9;</code>
+       * @param value The bytes for usageMethod to set.
        * @return This builder for chaining.
        */
-      public Builder setUsageBytes(
+      public Builder setUsageMethodBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        usage_ = value;
+        usageMethod_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
@@ -21233,20 +21233,20 @@ public final class ProtocolPrescription {
      *用法
      * </pre>
      *
-     * <code>string usage = 9;</code>
-     * @return The usage.
+     * <code>string usageMethod = 9;</code>
+     * @return The usageMethod.
      */
-    java.lang.String getUsage();
+    java.lang.String getUsageMethod();
     /**
      * <pre>
      *用法
      * </pre>
      *
-     * <code>string usage = 9;</code>
-     * @return The bytes for usage.
+     * <code>string usageMethod = 9;</code>
+     * @return The bytes for usageMethod.
      */
     com.google.protobuf.ByteString
-        getUsageBytes();
+        getUsageMethodBytes();
 
     /**
      * <pre>
@@ -21480,7 +21480,7 @@ public final class ProtocolPrescription {
       westDiseaseCode_ = "";
       westDiseaseName_ = "";
       dosage_ = "";
-      usage_ = "";
+      usageMethod_ = "";
       frequencyCode_ = "";
       remake_ = "";
       updater_ = "";
@@ -21853,27 +21853,27 @@ public final class ProtocolPrescription {
       }
     }
 
-    public static final int USAGE_FIELD_NUMBER = 9;
+    public static final int USAGEMETHOD_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object usage_ = "";
+    private volatile java.lang.Object usageMethod_ = "";
     /**
      * <pre>
      *用法
      * </pre>
      *
-     * <code>string usage = 9;</code>
-     * @return The usage.
+     * <code>string usageMethod = 9;</code>
+     * @return The usageMethod.
      */
     @java.lang.Override
-    public java.lang.String getUsage() {
-      java.lang.Object ref = usage_;
+    public java.lang.String getUsageMethod() {
+      java.lang.Object ref = usageMethod_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        usage_ = s;
+        usageMethod_ = s;
         return s;
       }
     }
@@ -21882,18 +21882,18 @@ public final class ProtocolPrescription {
      *用法
      * </pre>
      *
-     * <code>string usage = 9;</code>
-     * @return The bytes for usage.
+     * <code>string usageMethod = 9;</code>
+     * @return The bytes for usageMethod.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getUsageBytes() {
-      java.lang.Object ref = usage_;
+        getUsageMethodBytes() {
+      java.lang.Object ref = usageMethod_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        usage_ = b;
+        usageMethod_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -22309,8 +22309,8 @@ public final class ProtocolPrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dosage_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, dosage_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(usage_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, usage_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(usageMethod_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, usageMethod_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(frequencyCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, frequencyCode_);
@@ -22367,8 +22367,8 @@ public final class ProtocolPrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dosage_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, dosage_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(usage_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, usage_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(usageMethod_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, usageMethod_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(frequencyCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, frequencyCode_);
@@ -22425,8 +22425,8 @@ public final class ProtocolPrescription {
           .equals(other.getWestDiseaseName())) return false;
       if (!getDosage()
           .equals(other.getDosage())) return false;
-      if (!getUsage()
-          .equals(other.getUsage())) return false;
+      if (!getUsageMethod()
+          .equals(other.getUsageMethod())) return false;
       if (!getFrequencyCode()
           .equals(other.getFrequencyCode())) return false;
       if (!getRemake()
@@ -22468,8 +22468,8 @@ public final class ProtocolPrescription {
       hash = (53 * hash) + getWestDiseaseName().hashCode();
       hash = (37 * hash) + DOSAGE_FIELD_NUMBER;
       hash = (53 * hash) + getDosage().hashCode();
-      hash = (37 * hash) + USAGE_FIELD_NUMBER;
-      hash = (53 * hash) + getUsage().hashCode();
+      hash = (37 * hash) + USAGEMETHOD_FIELD_NUMBER;
+      hash = (53 * hash) + getUsageMethod().hashCode();
       hash = (37 * hash) + FREQUENCYCODE_FIELD_NUMBER;
       hash = (53 * hash) + getFrequencyCode().hashCode();
       hash = (37 * hash) + REMAKE_FIELD_NUMBER;
@@ -22629,7 +22629,7 @@ public final class ProtocolPrescription {
         westDiseaseCode_ = "";
         westDiseaseName_ = "";
         dosage_ = "";
-        usage_ = "";
+        usageMethod_ = "";
         frequencyCode_ = "";
         remake_ = "";
         updater_ = "";
@@ -22744,7 +22744,7 @@ public final class ProtocolPrescription {
           result.dosage_ = dosage_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.usage_ = usage_;
+          result.usageMethod_ = usageMethod_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.frequencyCode_ = frequencyCode_;
@@ -22842,8 +22842,8 @@ public final class ProtocolPrescription {
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (!other.getUsage().isEmpty()) {
-          usage_ = other.usage_;
+        if (!other.getUsageMethod().isEmpty()) {
+          usageMethod_ = other.usageMethod_;
           bitField0_ |= 0x00000100;
           onChanged();
         }
@@ -23012,7 +23012,7 @@ public final class ProtocolPrescription {
                 break;
               } // case 66
               case 74: {
-                usage_ = input.readStringRequireUtf8();
+                usageMethod_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
@@ -23777,22 +23777,22 @@ public final class ProtocolPrescription {
         return this;
       }
 
-      private java.lang.Object usage_ = "";
+      private java.lang.Object usageMethod_ = "";
       /**
        * <pre>
        *用法
        * </pre>
        *
-       * <code>string usage = 9;</code>
-       * @return The usage.
+       * <code>string usageMethod = 9;</code>
+       * @return The usageMethod.
        */
-      public java.lang.String getUsage() {
-        java.lang.Object ref = usage_;
+      public java.lang.String getUsageMethod() {
+        java.lang.Object ref = usageMethod_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          usage_ = s;
+          usageMethod_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -23803,17 +23803,17 @@ public final class ProtocolPrescription {
        *用法
        * </pre>
        *
-       * <code>string usage = 9;</code>
-       * @return The bytes for usage.
+       * <code>string usageMethod = 9;</code>
+       * @return The bytes for usageMethod.
        */
       public com.google.protobuf.ByteString
-          getUsageBytes() {
-        java.lang.Object ref = usage_;
+          getUsageMethodBytes() {
+        java.lang.Object ref = usageMethod_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          usage_ = b;
+          usageMethod_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -23824,14 +23824,14 @@ public final class ProtocolPrescription {
        *用法
        * </pre>
        *
-       * <code>string usage = 9;</code>
-       * @param value The usage to set.
+       * <code>string usageMethod = 9;</code>
+       * @param value The usageMethod to set.
        * @return This builder for chaining.
        */
-      public Builder setUsage(
+      public Builder setUsageMethod(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        usage_ = value;
+        usageMethod_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
@@ -23841,11 +23841,11 @@ public final class ProtocolPrescription {
        *用法
        * </pre>
        *
-       * <code>string usage = 9;</code>
+       * <code>string usageMethod = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUsage() {
-        usage_ = getDefaultInstance().getUsage();
+      public Builder clearUsageMethod() {
+        usageMethod_ = getDefaultInstance().getUsageMethod();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
@@ -23855,15 +23855,15 @@ public final class ProtocolPrescription {
        *用法
        * </pre>
        *
-       * <code>string usage = 9;</code>
-       * @param value The bytes for usage to set.
+       * <code>string usageMethod = 9;</code>
+       * @param value The bytes for usageMethod to set.
        * @return This builder for chaining.
        */
-      public Builder setUsageBytes(
+      public Builder setUsageMethodBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        usage_ = value;
+        usageMethod_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
@@ -25317,84 +25317,85 @@ public final class ProtocolPrescription {
       "dateStartTimeB\020\n\016_updateEndTime\"f\n Proto" +
       "colPrescriptionPageResponse\022\r\n\005total\030\001 \001" +
       "(\005\0223\n\005items\030\002 \003(\0132$.gaea.ProtocolPrescri" +
-      "ptionVOResponse\"\220\004\n\036ProtocolPrescription" +
+      "ptionVOResponse\"\226\004\n\036ProtocolPrescription" +
       "VOResponse\022\n\n\002id\030\001 \001(\005\022\025\n\rmechanismCode\030" +
       "\002 \001(\t\022\025\n\rmechanismName\030\003 \001(\t\022\014\n\004name\030\004 \001" +
       "(\t\022\014\n\004type\030\005 \001(\t\022\020\n\010typeName\030\006 \001(\t\022\020\n\010ev" +
       "idence\030\007 \001(\t\022\027\n\017westDiseaseCode\030\010 \001(\t\022\027\n" +
-      "\017westDiseaseName\030\t \001(\t\022\016\n\006dosage\030\n \001(\t\022\r" +
-      "\n\005usage\030\013 \001(\t\022\025\n\rfrequencyCode\030\014 \001(\t\022\025\n\r" +
-      "frequencyName\030\r \001(\t\022\016\n\006remake\030\016 \001(\t\022\016\n\006s" +
-      "tatus\030\017 \001(\005\022\017\n\007creator\030\020 \001(\t\022\017\n\007updater\030" +
-      "\021 \001(\t\022\022\n\ncreateTime\030\022 \001(\t\022\022\n\nupdateTime\030" +
-      "\023 \001(\t\0222\n\016departmentList\030\024 \003(\0132\032.gaea.Pro" +
-      "tocolDepartmentVO\022/\n\013diseaseList\030\025 \003(\0132\032" +
-      ".gaea.ProtocolTmcDiseaseVO\022&\n\010drugList\030\026" +
-      " \003(\0132\024.gaea.ProtocolDrugVO\"^\n\024ProtocolDe" +
-      "partmentVO\022\n\n\002id\030\001 \001(\005\022\036\n\026protocolPrescr" +
-      "iptionId\030\002 \001(\005\022\014\n\004code\030\003 \001(\t\022\014\n\004name\030\004 \001" +
-      "(\t\"\250\001\n\024ProtocolTmcDiseaseVO\022\n\n\002id\030\001 \001(\005\022" +
-      "\036\n\026protocolPrescriptionId\030\002 \001(\005\022\023\n\013disea" +
-      "seCode\030\003 \001(\t\022\023\n\013diseaseName\030\004 \001(\t\022\023\n\013sym" +
-      "ptomCode\030\005 \001(\t\022\023\n\013symptomName\030\006 \001(\t\022\020\n\010o" +
-      "rderNum\030\007 \001(\005\"\217\001\n\016ProtocolDrugVO\022\n\n\002id\030\001" +
-      " \001(\005\022\036\n\026protocolPrescriptionId\030\002 \001(\005\022\014\n\004" +
-      "code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\020\n\010quantity\030\005 \001" +
-      "(\t\022\014\n\004unit\030\006 \001(\t\022\025\n\rmachiningType\030\007 \001(\t\"" +
-      "+\n\035ProtocolPrescriptionIdRequest\022\n\n\002id\030\001" +
-      " \001(\005\"\347\003\n\036ProtocolPrescriptionAddRequest\022" +
-      "\025\n\rmechanismCode\030\001 \001(\t\022\025\n\rmechanismName\030" +
-      "\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\020\n\010evi" +
-      "dence\030\005 \001(\t\022\027\n\017westDiseaseCode\030\006 \001(\t\022\027\n\017" +
-      "westDiseaseName\030\007 \001(\t\022\016\n\006dosage\030\010 \001(\t\022\r\n" +
-      "\005usage\030\t \001(\t\022\025\n\rfrequencyCode\030\n \001(\t\022\016\n\006r" +
-      "emake\030\013 \001(\t\022\016\n\006status\030\014 \001(\005\022\017\n\007creator\030\r" +
-      " \001(\t\022\017\n\007updater\030\016 \001(\t\022\022\n\ncreateTime\030\017 \001(" +
-      "\t\022\022\n\nupdateTime\030\020 \001(\t\0226\n\016departmentList\030" +
-      "\021 \003(\0132\036.gaea.ProtocolDepartmentAddDtO\0223\n" +
-      "\013diseaseList\030\022 \003(\0132\036.gaea.ProtocolTmcDis" +
-      "easeAddDtO\022*\n\010drugList\030\023 \003(\0132\030.gaea.Prot" +
-      "ocolDrugAddDtO\"b\n\030ProtocolDepartmentAddD" +
-      "tO\022\n\n\002id\030\001 \001(\005\022\036\n\026protocolPrescriptionId" +
-      "\030\002 \001(\005\022\014\n\004code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\"\254\001\n\030P" +
-      "rotocolTmcDiseaseAddDtO\022\n\n\002id\030\001 \001(\005\022\036\n\026p" +
-      "rotocolPrescriptionId\030\002 \001(\005\022\023\n\013diseaseCo" +
-      "de\030\003 \001(\t\022\023\n\013diseaseName\030\004 \001(\t\022\023\n\013symptom" +
-      "Code\030\005 \001(\t\022\023\n\013symptomName\030\006 \001(\t\022\020\n\010order" +
-      "Num\030\007 \001(\005\"\223\001\n\022ProtocolDrugAddDtO\022\n\n\002id\030\001" +
-      " \001(\005\022\036\n\026protocolPrescriptionId\030\002 \001(\005\022\014\n\004" +
-      "code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\020\n\010quantity\030\005 \001" +
-      "(\t\022\014\n\004unit\030\006 \001(\t\022\025\n\rmachiningType\030\007 \001(\t\"" +
-      "\252\003\n!ProtocolPrescriptionModifyRequest\022\025\n" +
-      "\rmechanismCode\030\001 \001(\t\022\n\n\002id\030\002 \001(\005\022\014\n\004name" +
-      "\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\020\n\010evidence\030\005 \001(\t\022\027" +
-      "\n\017westDiseaseCode\030\006 \001(\t\022\027\n\017westDiseaseNa" +
-      "me\030\007 \001(\t\022\016\n\006dosage\030\010 \001(\t\022\r\n\005usage\030\t \001(\t\022" +
-      "\025\n\rfrequencyCode\030\n \001(\t\022\016\n\006remake\030\013 \001(\t\022\017" +
-      "\n\007updater\030\014 \001(\t\022\022\n\nupdateTime\030\r \001(\t\0226\n\016d" +
-      "epartmentList\030\016 \003(\0132\036.gaea.ProtocolDepar" +
-      "tmentAddDtO\0223\n\013diseaseList\030\017 \003(\0132\036.gaea." +
-      "ProtocolTmcDiseaseAddDtO\022*\n\010drugList\030\020 \003" +
-      "(\0132\030.gaea.ProtocolDrugAddDtO2\255\005\n\033Protoco" +
-      "lPrescriptionService\022\212\001\n\tQueryPage\022%.gae" +
-      "a.ProtocolPrescriptionPageRequest\032&.gaea" +
-      ".ProtocolPrescriptionPageResponse\".\202\323\344\223\002" +
-      "(\"#/v1/protocol_prescription/queryPage:\001" +
-      "*\022\203\001\n\tGetSingle\022#.gaea.ProtocolPrescript" +
-      "ionIdRequest\032$.gaea.ProtocolPrescription" +
-      "VOResponse\"+\202\323\344\223\002%\022#/v1/protocol_prescri" +
-      "ption/getSingle\022\201\001\n\032DeleteProtocolPrescr" +
-      "iption\022#.gaea.ProtocolPrescriptionIdRequ" +
-      "est\032\026.google.protobuf.Empty\"&\202\323\344\223\002 *\036/v1" +
-      "/protocol_prescription/{id}\022w\n\010SaveData\022" +
-      "$.gaea.ProtocolPrescriptionAddRequest\032\026." +
-      "google.protobuf.Empty\"-\202\323\344\223\002\'\"\"/v1/proto" +
-      "col_prescription/saveData:\001*\022~\n\nUpdateDa" +
-      "ta\022\'.gaea.ProtocolPrescriptionModifyRequ" +
-      "est\032\026.google.protobuf.Empty\"/\202\323\344\223\002)\032$/v1" +
-      "/protocol_prescription/updateData:\001*BD\n\004" +
-      "gaeaB\024ProtocolPrescriptionZ&gitlab.yzygs" +
-      ".com/physician/idl/go/gaeab\006proto3"
+      "\017westDiseaseName\030\t \001(\t\022\016\n\006dosage\030\n \001(\t\022\023" +
+      "\n\013usageMethod\030\013 \001(\t\022\025\n\rfrequencyCode\030\014 \001" +
+      "(\t\022\025\n\rfrequencyName\030\r \001(\t\022\016\n\006remake\030\016 \001(" +
+      "\t\022\016\n\006status\030\017 \001(\005\022\017\n\007creator\030\020 \001(\t\022\017\n\007up" +
+      "dater\030\021 \001(\t\022\022\n\ncreateTime\030\022 \001(\t\022\022\n\nupdat" +
+      "eTime\030\023 \001(\t\0222\n\016departmentList\030\024 \003(\0132\032.ga" +
+      "ea.ProtocolDepartmentVO\022/\n\013diseaseList\030\025" +
+      " \003(\0132\032.gaea.ProtocolTmcDiseaseVO\022&\n\010drug" +
+      "List\030\026 \003(\0132\024.gaea.ProtocolDrugVO\"^\n\024Prot" +
+      "ocolDepartmentVO\022\n\n\002id\030\001 \001(\005\022\036\n\026protocol" +
+      "PrescriptionId\030\002 \001(\005\022\014\n\004code\030\003 \001(\t\022\014\n\004na" +
+      "me\030\004 \001(\t\"\250\001\n\024ProtocolTmcDiseaseVO\022\n\n\002id\030" +
+      "\001 \001(\005\022\036\n\026protocolPrescriptionId\030\002 \001(\005\022\023\n" +
+      "\013diseaseCode\030\003 \001(\t\022\023\n\013diseaseName\030\004 \001(\t\022" +
+      "\023\n\013symptomCode\030\005 \001(\t\022\023\n\013symptomName\030\006 \001(" +
+      "\t\022\020\n\010orderNum\030\007 \001(\005\"\217\001\n\016ProtocolDrugVO\022\n" +
+      "\n\002id\030\001 \001(\005\022\036\n\026protocolPrescriptionId\030\002 \001" +
+      "(\005\022\014\n\004code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\020\n\010quanti" +
+      "ty\030\005 \001(\t\022\014\n\004unit\030\006 \001(\t\022\025\n\rmachiningType\030" +
+      "\007 \001(\t\"+\n\035ProtocolPrescriptionIdRequest\022\n" +
+      "\n\002id\030\001 \001(\005\"\355\003\n\036ProtocolPrescriptionAddRe" +
+      "quest\022\025\n\rmechanismCode\030\001 \001(\t\022\025\n\rmechanis" +
+      "mName\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022" +
+      "\020\n\010evidence\030\005 \001(\t\022\027\n\017westDiseaseCode\030\006 \001" +
+      "(\t\022\027\n\017westDiseaseName\030\007 \001(\t\022\016\n\006dosage\030\010 " +
+      "\001(\t\022\023\n\013usageMethod\030\t \001(\t\022\025\n\rfrequencyCod" +
+      "e\030\n \001(\t\022\016\n\006remake\030\013 \001(\t\022\016\n\006status\030\014 \001(\005\022" +
+      "\017\n\007creator\030\r \001(\t\022\017\n\007updater\030\016 \001(\t\022\022\n\ncre" +
+      "ateTime\030\017 \001(\t\022\022\n\nupdateTime\030\020 \001(\t\0226\n\016dep" +
+      "artmentList\030\021 \003(\0132\036.gaea.ProtocolDepartm" +
+      "entAddDtO\0223\n\013diseaseList\030\022 \003(\0132\036.gaea.Pr" +
+      "otocolTmcDiseaseAddDtO\022*\n\010drugList\030\023 \003(\013" +
+      "2\030.gaea.ProtocolDrugAddDtO\"b\n\030ProtocolDe" +
+      "partmentAddDtO\022\n\n\002id\030\001 \001(\005\022\036\n\026protocolPr" +
+      "escriptionId\030\002 \001(\005\022\014\n\004code\030\003 \001(\t\022\014\n\004name" +
+      "\030\004 \001(\t\"\254\001\n\030ProtocolTmcDiseaseAddDtO\022\n\n\002i" +
+      "d\030\001 \001(\005\022\036\n\026protocolPrescriptionId\030\002 \001(\005\022" +
+      "\023\n\013diseaseCode\030\003 \001(\t\022\023\n\013diseaseName\030\004 \001(" +
+      "\t\022\023\n\013symptomCode\030\005 \001(\t\022\023\n\013symptomName\030\006 " +
+      "\001(\t\022\020\n\010orderNum\030\007 \001(\005\"\223\001\n\022ProtocolDrugAd" +
+      "dDtO\022\n\n\002id\030\001 \001(\005\022\036\n\026protocolPrescription" +
+      "Id\030\002 \001(\005\022\014\n\004code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\020\n\010" +
+      "quantity\030\005 \001(\t\022\014\n\004unit\030\006 \001(\t\022\025\n\rmachinin" +
+      "gType\030\007 \001(\t\"\260\003\n!ProtocolPrescriptionModi" +
+      "fyRequest\022\025\n\rmechanismCode\030\001 \001(\t\022\n\n\002id\030\002" +
+      " \001(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\020\n\010evid" +
+      "ence\030\005 \001(\t\022\027\n\017westDiseaseCode\030\006 \001(\t\022\027\n\017w" +
+      "estDiseaseName\030\007 \001(\t\022\016\n\006dosage\030\010 \001(\t\022\023\n\013" +
+      "usageMethod\030\t \001(\t\022\025\n\rfrequencyCode\030\n \001(\t" +
+      "\022\016\n\006remake\030\013 \001(\t\022\017\n\007updater\030\014 \001(\t\022\022\n\nupd" +
+      "ateTime\030\r \001(\t\0226\n\016departmentList\030\016 \003(\0132\036." +
+      "gaea.ProtocolDepartmentAddDtO\0223\n\013disease" +
+      "List\030\017 \003(\0132\036.gaea.ProtocolTmcDiseaseAddD" +
+      "tO\022*\n\010drugList\030\020 \003(\0132\030.gaea.ProtocolDrug" +
+      "AddDtO2\255\005\n\033ProtocolPrescriptionService\022\212" +
+      "\001\n\tQueryPage\022%.gaea.ProtocolPrescription" +
+      "PageRequest\032&.gaea.ProtocolPrescriptionP" +
+      "ageResponse\".\202\323\344\223\002(\"#/v1/protocol_prescr" +
+      "iption/queryPage:\001*\022\203\001\n\tGetSingle\022#.gaea" +
+      ".ProtocolPrescriptionIdRequest\032$.gaea.Pr" +
+      "otocolPrescriptionVOResponse\"+\202\323\344\223\002%\022#/v" +
+      "1/protocol_prescription/getSingle\022\201\001\n\032De" +
+      "leteProtocolPrescription\022#.gaea.Protocol" +
+      "PrescriptionIdRequest\032\026.google.protobuf." +
+      "Empty\"&\202\323\344\223\002 *\036/v1/protocol_prescription" +
+      "/{id}\022w\n\010SaveData\022$.gaea.ProtocolPrescri" +
+      "ptionAddRequest\032\026.google.protobuf.Empty\"" +
+      "-\202\323\344\223\002\'\"\"/v1/protocol_prescription/saveD" +
+      "ata:\001*\022~\n\nUpdateData\022\'.gaea.ProtocolPres" +
+      "criptionModifyRequest\032\026.google.protobuf." +
+      "Empty\"/\202\323\344\223\002)\032$/v1/protocol_prescription" +
+      "/updateData:\001*BD\n\004gaeaB\024ProtocolPrescrip" +
+      "tionZ&gitlab.yzygs.com/physician/idl/go/" +
+      "gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -25419,7 +25420,7 @@ public final class ProtocolPrescription {
     internal_static_gaea_ProtocolPrescriptionVOResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ProtocolPrescriptionVOResponse_descriptor,
-        new java.lang.String[] { "Id", "MechanismCode", "MechanismName", "Name", "Type", "TypeName", "Evidence", "WestDiseaseCode", "WestDiseaseName", "Dosage", "Usage", "FrequencyCode", "FrequencyName", "Remake", "Status", "Creator", "Updater", "CreateTime", "UpdateTime", "DepartmentList", "DiseaseList", "DrugList", });
+        new java.lang.String[] { "Id", "MechanismCode", "MechanismName", "Name", "Type", "TypeName", "Evidence", "WestDiseaseCode", "WestDiseaseName", "Dosage", "UsageMethod", "FrequencyCode", "FrequencyName", "Remake", "Status", "Creator", "Updater", "CreateTime", "UpdateTime", "DepartmentList", "DiseaseList", "DrugList", });
     internal_static_gaea_ProtocolDepartmentVO_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_gaea_ProtocolDepartmentVO_fieldAccessorTable = new
@@ -25449,7 +25450,7 @@ public final class ProtocolPrescription {
     internal_static_gaea_ProtocolPrescriptionAddRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ProtocolPrescriptionAddRequest_descriptor,
-        new java.lang.String[] { "MechanismCode", "MechanismName", "Name", "Type", "Evidence", "WestDiseaseCode", "WestDiseaseName", "Dosage", "Usage", "FrequencyCode", "Remake", "Status", "Creator", "Updater", "CreateTime", "UpdateTime", "DepartmentList", "DiseaseList", "DrugList", });
+        new java.lang.String[] { "MechanismCode", "MechanismName", "Name", "Type", "Evidence", "WestDiseaseCode", "WestDiseaseName", "Dosage", "UsageMethod", "FrequencyCode", "Remake", "Status", "Creator", "Updater", "CreateTime", "UpdateTime", "DepartmentList", "DiseaseList", "DrugList", });
     internal_static_gaea_ProtocolDepartmentAddDtO_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_gaea_ProtocolDepartmentAddDtO_fieldAccessorTable = new
@@ -25473,7 +25474,7 @@ public final class ProtocolPrescription {
     internal_static_gaea_ProtocolPrescriptionModifyRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ProtocolPrescriptionModifyRequest_descriptor,
-        new java.lang.String[] { "MechanismCode", "Id", "Name", "Type", "Evidence", "WestDiseaseCode", "WestDiseaseName", "Dosage", "Usage", "FrequencyCode", "Remake", "Updater", "UpdateTime", "DepartmentList", "DiseaseList", "DrugList", });
+        new java.lang.String[] { "MechanismCode", "Id", "Name", "Type", "Evidence", "WestDiseaseCode", "WestDiseaseName", "Dosage", "UsageMethod", "FrequencyCode", "Remake", "Updater", "UpdateTime", "DepartmentList", "DiseaseList", "DrugList", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

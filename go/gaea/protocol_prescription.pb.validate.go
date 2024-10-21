@@ -337,7 +337,7 @@ func (m *ProtocolPrescriptionVOResponse) validate(all bool) error {
 
 	// no validation rules for Dosage
 
-	// no validation rules for Usage
+	// no validation rules for UsageMethod
 
 	// no validation rules for FrequencyCode
 
@@ -1021,7 +1021,7 @@ func (m *ProtocolPrescriptionAddRequest) validate(all bool) error {
 
 	// no validation rules for Dosage
 
-	// no validation rules for Usage
+	// no validation rules for UsageMethod
 
 	// no validation rules for FrequencyCode
 
@@ -1601,7 +1601,7 @@ func (m *ProtocolPrescriptionModifyRequest) validate(all bool) error {
 
 	// no validation rules for Dosage
 
-	// no validation rules for Usage
+	// no validation rules for UsageMethod
 
 	// no validation rules for FrequencyCode
 

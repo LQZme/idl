@@ -35845,7 +35845,7 @@
 					"title": "修改人",
 					"type": "string"
 				},
-				"usage": {
+				"usageMethod": {
 					"title": "用法",
 					"type": "string"
 				},
@@ -35926,7 +35926,7 @@
 					"title": "修改人",
 					"type": "string"
 				},
-				"usage": {
+				"usageMethod": {
 					"title": "用法",
 					"type": "string"
 				},
@@ -36097,7 +36097,7 @@
 					"title": "修改人",
 					"type": "string"
 				},
-				"usage": {
+				"usageMethod": {
 					"title": "用法",
 					"type": "string"
 				},
