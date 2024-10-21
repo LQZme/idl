@@ -95,7 +95,7 @@ message ProtocolPrescriptionVOResponse{
   //用量
   string dosage = 10;
   //用法
-  string usage = 11;
+  string usageMethod = 11;
   //频次编码
   string frequencyCode = 12;
   //频次名称
@@ -184,7 +184,7 @@ message ProtocolPrescriptionAddRequest{
   //用量
   string dosage = 8;
   //用法
-  string usage = 9;
+  string usageMethod = 9;
   //频次编码
   string frequencyCode = 10;
   //注意事项
@@ -267,7 +267,7 @@ message ProtocolPrescriptionModifyRequest{
   //用量
   string dosage = 8;
   //用法
-  string usage = 9;
+  string usageMethod = 9;
   //频次编码
   string frequencyCode = 10;
   //注意事项
