@@ -37,6 +37,7 @@ import "thallo/openapi/openApi.proto";
 import "thallo/plan/plan.proto";
 import "thallo/external_authorize/external_authorize.proto";
 import "thallo/plantype/plantype.proto";
+import "thallo/consumable/consumable.proto";
 import "thallo/medicaladvice/MedicalAdviceService.proto";
 import "thallo/order/OrderService.proto";
 import "gaea/medicament_store.proto";
@@ -283,6 +284,12 @@ service Openapi{
     option (google.api.http) = {
       post: "/openapi/v1/external_treatment_plan_allocation"
       body: "*"
+    };
+  };
+  // 获取机构下授权耗材列表
+  rpc ExternalTreatmentConsumableList(thallo.GetAuthListRequest) returns(thallo.GetAuthListResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/external_consumable/auth/list"
     };
   };
 
