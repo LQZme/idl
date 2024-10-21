@@ -3140,6 +3140,38 @@
 				]
 			}
 		},
+		"/openapi/v1/external_consumable/auth/list": {
+			"get": {
+				"operationId": "Openapi_ExternalTreatmentConsumableList",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloGetAuthListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构下授权耗材列表",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/external_treatment_execution_plan": {
 			"post": {
 				"operationId": "OpenApiService_ExternalTreatmentExecPlanCreate",

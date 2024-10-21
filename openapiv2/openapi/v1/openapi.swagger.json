@@ -805,6 +805,38 @@
         ]
       }
     },
+    "/openapi/v1/external_consumable/auth/list": {
+      "get": {
+        "summary": "获取机构下授权耗材列表",
+        "operationId": "Openapi_ExternalTreatmentConsumableList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloGetAuthListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/external_treatment_execution_plan/record/invalid": {
       "post": {
         "summary": "作废外治外治执行记录",
@@ -2901,6 +2933,27 @@
     }
   },
   "definitions": {
+    "GetAuthListResponseGetAuthListItem": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "code(唯一)"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "类型"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        }
+      }
+    },
     "apollomechanism_configConfigItems": {
       "type": "object",
       "properties": {
@@ -9405,6 +9458,18 @@
         }
       },
       "title": "生命能量5s疗法和九象5S特色调理"
+    },
+    "thalloGetAuthListResponse": {
+      "type": "object",
+      "properties": {
+        "itemList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/GetAuthListResponseGetAuthListItem"
+          }
+        }
+      }
     },
     "thalloInvalidRequest": {
       "type": "object",

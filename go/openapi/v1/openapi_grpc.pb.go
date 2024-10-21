@@ -20,6 +20,7 @@ import (
 	data "gitlab.yzygs.com/physician/idl/go/data"
 	device "gitlab.yzygs.com/physician/idl/go/device"
 	gaea "gitlab.yzygs.com/physician/idl/go/gaea"
+	consumable "gitlab.yzygs.com/physician/idl/go/thallo/consumable"
 	external_authorize "gitlab.yzygs.com/physician/idl/go/thallo/external_authorize"
 	medicaladvice "gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice"
 	openapi "gitlab.yzygs.com/physician/idl/go/thallo/openapi"
@@ -112,6 +113,8 @@ type OpenapiClient interface {
 	ExternalTreatmentPlanCancel(ctx context.Context, in *openapi.ExternalTreatmentPlanCancelReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 授权外治方案类型
 	ExternalTreatmentEmpower(ctx context.Context, in *external_authorize.AuthorizeCreate, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 获取机构下授权耗材列表
+	ExternalTreatmentConsumableList(ctx context.Context, in *consumable.GetAuthListRequest, opts ...grpc.CallOption) (*consumable.GetAuthListResponse, error)
 	// 作废外治外治执行记录
 	ExternalTreatmentExecPlanCancel(ctx context.Context, in *order.InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 根据外治类型检索
@@ -476,6 +479,15 @@ func (c *openapiClient) ExternalTreatmentEmpower(ctx context.Context, in *extern
 	return out, nil
 }
 
+func (c *openapiClient) ExternalTreatmentConsumableList(ctx context.Context, in *consumable.GetAuthListRequest, opts ...grpc.CallOption) (*consumable.GetAuthListResponse, error) {
+	out := new(consumable.GetAuthListResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ExternalTreatmentConsumableList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *openapiClient) ExternalTreatmentExecPlanCancel(ctx context.Context, in *order.InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ExternalTreatmentExecPlanCancel", in, out, opts...)
@@ -766,6 +778,8 @@ type OpenapiServer interface {
 	ExternalTreatmentPlanCancel(context.Context, *openapi.ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error)
 	// 授权外治方案类型
 	ExternalTreatmentEmpower(context.Context, *external_authorize.AuthorizeCreate) (*emptypb.Empty, error)
+	// 获取机构下授权耗材列表
+	ExternalTreatmentConsumableList(context.Context, *consumable.GetAuthListRequest) (*consumable.GetAuthListResponse, error)
 	// 作废外治外治执行记录
 	ExternalTreatmentExecPlanCancel(context.Context, *order.InvalidRequest) (*emptypb.Empty, error)
 	// 根据外治类型检索
@@ -922,6 +936,9 @@ func (UnimplementedOpenapiServer) ExternalTreatmentPlanCancel(context.Context, *
 }
 func (UnimplementedOpenapiServer) ExternalTreatmentEmpower(context.Context, *external_authorize.AuthorizeCreate) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentEmpower not implemented")
+}
+func (UnimplementedOpenapiServer) ExternalTreatmentConsumableList(context.Context, *consumable.GetAuthListRequest) (*consumable.GetAuthListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentConsumableList not implemented")
 }
 func (UnimplementedOpenapiServer) ExternalTreatmentExecPlanCancel(context.Context, *order.InvalidRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentExecPlanCancel not implemented")
@@ -1620,6 +1637,24 @@ func _Openapi_ExternalTreatmentEmpower_Handler(srv interface{}, ctx context.Cont
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_ExternalTreatmentConsumableList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(consumable.GetAuthListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).ExternalTreatmentConsumableList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/ExternalTreatmentConsumableList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).ExternalTreatmentConsumableList(ctx, req.(*consumable.GetAuthListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Openapi_ExternalTreatmentExecPlanCancel_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(order.InvalidRequest)
 	if err := dec(in); err != nil {
@@ -2194,6 +2229,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ExternalTreatmentEmpower",
 			Handler:    _Openapi_ExternalTreatmentEmpower_Handler,
+		},
+		{
+			MethodName: "ExternalTreatmentConsumableList",
+			Handler:    _Openapi_ExternalTreatmentConsumableList_Handler,
 		},
 		{
 			MethodName: "ExternalTreatmentExecPlanCancel",
