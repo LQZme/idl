@@ -976,6 +976,8 @@ func (m *SubmitQuestionnaireResponse) validate(all bool) error {
 
 	}
 
+	// no validation rules for NextSubGroup
+
 	for idx, item := range m.GetNextQuestionList() {
 		_, _ = idx, item
 

@@ -313,6 +313,10 @@
           },
           "title": "结论"
         },
+        "next_sub_group": {
+          "type": "string",
+          "title": "下一阶段分组名称"
+        },
         "next_questionList": {
           "type": "array",
           "items": {

@@ -54489,6 +54489,10 @@
 					"title": "下一阶段问题列表",
 					"type": "array"
 				},
+				"next_sub_group": {
+					"title": "下一阶段分组名称",
+					"type": "string"
+				},
 				"remain_check_list": {
 					"items": {
 						"$ref": "#/definitions/SubmitQuestionnaireResponseremainCheckList",
