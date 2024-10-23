@@ -601,13 +601,17 @@ message OpenConsultationRequest {
   string patient_id = 3; // 患者id
   string conversation_id = 4; // 会话id
   apollo.open_consultation.Content content = 5; // 消息内容
-  repeated apollo.open_consultation.Inspect inspect = 10; // 历史检查信息
+  repeated BotCheck bot_checks = 10; // 机器人检查信息
   string mechanism_code = 6; // 机构code
   string mechanism_name = 7; // 机构名称
   string dept_id = 8; // 科室id
   string dept_name = 9; // 科室名称
 }
 
+message BotCheck {
+  string check_id = 1; // 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+  string algo_version = 2; // 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+}
 
 message GetSuWenAndHisReportRequest{
   string uuid = 1; //素问患者id
