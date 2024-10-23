@@ -1755,6 +1755,8 @@ func (m *SubmitQuestionnaireResponseRemainCheckList) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for Phone
+
 	// no validation rules for QuestionnaireCode
 
 	// no validation rules for QuestionnaireName
