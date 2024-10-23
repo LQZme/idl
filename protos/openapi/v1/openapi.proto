@@ -637,3 +637,52 @@ message ReportInfo {
   string report_version = 10;//报告版本
   string report_name = 11;//报告名称、his无
 }
+
+//机器人头面
+message BotFaceAlgoResult{
+  BotFaceData data = 1;//算法数据
+}
+
+message BotFaceData  {
+  BotFaceResult result = 1;
+}
+
+message BotFaceResult {
+  repeated BotFaceSyndrome syndrome = 1;
+}
+
+message BotFaceSyndrome {
+  float score = 1;
+  string GB_code = 2;
+  string name = 3;
+}
+
+//机器人舌诊
+message BotTongueAlgoResult{
+  BigFieldRecord bigFieldRecord = 1;//算法数据
+}
+
+message BigFieldRecord {
+  BotTongueSyndromes syndromes = 1;
+}
+
+message BotTongueSyndromes {
+  string code = 1;
+  string name = 2;
+  repeated Diseaselist diseaseList = 3;
+  repeated Symptomlist symptomList = 4;
+  string desc = 5;
+  string simplifyDesc = 6;
+}
+
+
+message Diseaselist {
+  string diseaseName = 1;
+  string diseaseExplain = 2;
+  string diseaseCode = 3;
+}
+
+message Symptomlist {
+  string symptomCode = 1;
+  string symptomName = 2;
+}
