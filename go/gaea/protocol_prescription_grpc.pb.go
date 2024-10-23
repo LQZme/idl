@@ -34,7 +34,7 @@ type ProtocolPrescriptionServiceClient interface {
 	// 更新协定方
 	UpdateData(ctx context.Context, in *ProtocolPrescriptionModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 频次查询接口
-	GetFrequencyList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*FrequencyVOResponse, error)
+	GetFrequencyList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*FrequencyListResponse, error)
 }
 
 type protocolPrescriptionServiceClient struct {
@@ -90,8 +90,8 @@ func (c *protocolPrescriptionServiceClient) UpdateData(ctx context.Context, in *
 	return out, nil
 }
 
-func (c *protocolPrescriptionServiceClient) GetFrequencyList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*FrequencyVOResponse, error) {
-	out := new(FrequencyVOResponse)
+func (c *protocolPrescriptionServiceClient) GetFrequencyList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*FrequencyListResponse, error) {
+	out := new(FrequencyListResponse)
 	err := c.cc.Invoke(ctx, "/gaea.ProtocolPrescriptionService/GetFrequencyList", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -114,7 +114,7 @@ type ProtocolPrescriptionServiceServer interface {
 	// 更新协定方
 	UpdateData(context.Context, *ProtocolPrescriptionModifyRequest) (*emptypb.Empty, error)
 	// 频次查询接口
-	GetFrequencyList(context.Context, *emptypb.Empty) (*FrequencyVOResponse, error)
+	GetFrequencyList(context.Context, *emptypb.Empty) (*FrequencyListResponse, error)
 	mustEmbedUnimplementedProtocolPrescriptionServiceServer()
 }
 
@@ -137,7 +137,7 @@ func (UnimplementedProtocolPrescriptionServiceServer) SaveData(context.Context, 
 func (UnimplementedProtocolPrescriptionServiceServer) UpdateData(context.Context, *ProtocolPrescriptionModifyRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateData not implemented")
 }
-func (UnimplementedProtocolPrescriptionServiceServer) GetFrequencyList(context.Context, *emptypb.Empty) (*FrequencyVOResponse, error) {
+func (UnimplementedProtocolPrescriptionServiceServer) GetFrequencyList(context.Context, *emptypb.Empty) (*FrequencyListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetFrequencyList not implemented")
 }
 func (UnimplementedProtocolPrescriptionServiceServer) mustEmbedUnimplementedProtocolPrescriptionServiceServer() {

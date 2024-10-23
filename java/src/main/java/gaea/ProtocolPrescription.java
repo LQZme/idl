@@ -25236,6 +25236,900 @@ public final class ProtocolPrescription {
 
   }
 
+  public interface FrequencyListResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.FrequencyListResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 集合列表
+     * </pre>
+     *
+     * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+     */
+    java.util.List<gaea.ProtocolPrescription.FrequencyVOResponse> 
+        getItemsList();
+    /**
+     * <pre>
+     * 集合列表
+     * </pre>
+     *
+     * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+     */
+    gaea.ProtocolPrescription.FrequencyVOResponse getItems(int index);
+    /**
+     * <pre>
+     * 集合列表
+     * </pre>
+     *
+     * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+     */
+    int getItemsCount();
+    /**
+     * <pre>
+     * 集合列表
+     * </pre>
+     *
+     * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+     */
+    java.util.List<? extends gaea.ProtocolPrescription.FrequencyVOResponseOrBuilder> 
+        getItemsOrBuilderList();
+    /**
+     * <pre>
+     * 集合列表
+     * </pre>
+     *
+     * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+     */
+    gaea.ProtocolPrescription.FrequencyVOResponseOrBuilder getItemsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code gaea.FrequencyListResponse}
+   */
+  public static final class FrequencyListResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.FrequencyListResponse)
+      FrequencyListResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use FrequencyListResponse.newBuilder() to construct.
+    private FrequencyListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private FrequencyListResponse() {
+      items_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new FrequencyListResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.ProtocolPrescription.internal_static_gaea_FrequencyListResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.ProtocolPrescription.internal_static_gaea_FrequencyListResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.ProtocolPrescription.FrequencyListResponse.class, gaea.ProtocolPrescription.FrequencyListResponse.Builder.class);
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<gaea.ProtocolPrescription.FrequencyVOResponse> items_;
+    /**
+     * <pre>
+     * 集合列表
+     * </pre>
+     *
+     * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<gaea.ProtocolPrescription.FrequencyVOResponse> getItemsList() {
+      return items_;
+    }
+    /**
+     * <pre>
+     * 集合列表
+     * </pre>
+     *
+     * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends gaea.ProtocolPrescription.FrequencyVOResponseOrBuilder> 
+        getItemsOrBuilderList() {
+      return items_;
+    }
+    /**
+     * <pre>
+     * 集合列表
+     * </pre>
+     *
+     * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+     */
+    @java.lang.Override
+    public int getItemsCount() {
+      return items_.size();
+    }
+    /**
+     * <pre>
+     * 集合列表
+     * </pre>
+     *
+     * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+     */
+    @java.lang.Override
+    public gaea.ProtocolPrescription.FrequencyVOResponse getItems(int index) {
+      return items_.get(index);
+    }
+    /**
+     * <pre>
+     * 集合列表
+     * </pre>
+     *
+     * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+     */
+    @java.lang.Override
+    public gaea.ProtocolPrescription.FrequencyVOResponseOrBuilder getItemsOrBuilder(
+        int index) {
+      return items_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < items_.size(); i++) {
+        output.writeMessage(1, items_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < items_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, items_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.ProtocolPrescription.FrequencyListResponse)) {
+        return super.equals(obj);
+      }
+      gaea.ProtocolPrescription.FrequencyListResponse other = (gaea.ProtocolPrescription.FrequencyListResponse) obj;
+
+      if (!getItemsList()
+          .equals(other.getItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getItemsCount() > 0) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.ProtocolPrescription.FrequencyListResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.ProtocolPrescription.FrequencyListResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.ProtocolPrescription.FrequencyListResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.ProtocolPrescription.FrequencyListResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.ProtocolPrescription.FrequencyListResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.ProtocolPrescription.FrequencyListResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.ProtocolPrescription.FrequencyListResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.ProtocolPrescription.FrequencyListResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.ProtocolPrescription.FrequencyListResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.ProtocolPrescription.FrequencyListResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.ProtocolPrescription.FrequencyListResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.ProtocolPrescription.FrequencyListResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.ProtocolPrescription.FrequencyListResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.FrequencyListResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.FrequencyListResponse)
+        gaea.ProtocolPrescription.FrequencyListResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.ProtocolPrescription.internal_static_gaea_FrequencyListResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.ProtocolPrescription.internal_static_gaea_FrequencyListResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.ProtocolPrescription.FrequencyListResponse.class, gaea.ProtocolPrescription.FrequencyListResponse.Builder.class);
+      }
+
+      // Construct using gaea.ProtocolPrescription.FrequencyListResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+        } else {
+          items_ = null;
+          itemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.ProtocolPrescription.internal_static_gaea_FrequencyListResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.ProtocolPrescription.FrequencyListResponse getDefaultInstanceForType() {
+        return gaea.ProtocolPrescription.FrequencyListResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.ProtocolPrescription.FrequencyListResponse build() {
+        gaea.ProtocolPrescription.FrequencyListResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.ProtocolPrescription.FrequencyListResponse buildPartial() {
+        gaea.ProtocolPrescription.FrequencyListResponse result = new gaea.ProtocolPrescription.FrequencyListResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(gaea.ProtocolPrescription.FrequencyListResponse result) {
+        if (itemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            items_ = java.util.Collections.unmodifiableList(items_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.items_ = items_;
+        } else {
+          result.items_ = itemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(gaea.ProtocolPrescription.FrequencyListResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.ProtocolPrescription.FrequencyListResponse) {
+          return mergeFrom((gaea.ProtocolPrescription.FrequencyListResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.ProtocolPrescription.FrequencyListResponse other) {
+        if (other == gaea.ProtocolPrescription.FrequencyListResponse.getDefaultInstance()) return this;
+        if (itemsBuilder_ == null) {
+          if (!other.items_.isEmpty()) {
+            if (items_.isEmpty()) {
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureItemsIsMutable();
+              items_.addAll(other.items_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.items_.isEmpty()) {
+            if (itemsBuilder_.isEmpty()) {
+              itemsBuilder_.dispose();
+              itemsBuilder_ = null;
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              itemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getItemsFieldBuilder() : null;
+            } else {
+              itemsBuilder_.addAllMessages(other.items_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                gaea.ProtocolPrescription.FrequencyVOResponse m =
+                    input.readMessage(
+                        gaea.ProtocolPrescription.FrequencyVOResponse.parser(),
+                        extensionRegistry);
+                if (itemsBuilder_ == null) {
+                  ensureItemsIsMutable();
+                  items_.add(m);
+                } else {
+                  itemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<gaea.ProtocolPrescription.FrequencyVOResponse> items_ =
+        java.util.Collections.emptyList();
+      private void ensureItemsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          items_ = new java.util.ArrayList<gaea.ProtocolPrescription.FrequencyVOResponse>(items_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.ProtocolPrescription.FrequencyVOResponse, gaea.ProtocolPrescription.FrequencyVOResponse.Builder, gaea.ProtocolPrescription.FrequencyVOResponseOrBuilder> itemsBuilder_;
+
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public java.util.List<gaea.ProtocolPrescription.FrequencyVOResponse> getItemsList() {
+        if (itemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(items_);
+        } else {
+          return itemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public int getItemsCount() {
+        if (itemsBuilder_ == null) {
+          return items_.size();
+        } else {
+          return itemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public gaea.ProtocolPrescription.FrequencyVOResponse getItems(int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);
+        } else {
+          return itemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public Builder setItems(
+          int index, gaea.ProtocolPrescription.FrequencyVOResponse value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.set(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public Builder setItems(
+          int index, gaea.ProtocolPrescription.FrequencyVOResponse.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public Builder addItems(gaea.ProtocolPrescription.FrequencyVOResponse value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public Builder addItems(
+          int index, gaea.ProtocolPrescription.FrequencyVOResponse value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public Builder addItems(
+          gaea.ProtocolPrescription.FrequencyVOResponse.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public Builder addItems(
+          int index, gaea.ProtocolPrescription.FrequencyVOResponse.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public Builder addAllItems(
+          java.lang.Iterable<? extends gaea.ProtocolPrescription.FrequencyVOResponse> values) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, items_);
+          onChanged();
+        } else {
+          itemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public Builder clearItems() {
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          itemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public Builder removeItems(int index) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.remove(index);
+          onChanged();
+        } else {
+          itemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public gaea.ProtocolPrescription.FrequencyVOResponse.Builder getItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public gaea.ProtocolPrescription.FrequencyVOResponseOrBuilder getItemsOrBuilder(
+          int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);  } else {
+          return itemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public java.util.List<? extends gaea.ProtocolPrescription.FrequencyVOResponseOrBuilder> 
+           getItemsOrBuilderList() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(items_);
+        }
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public gaea.ProtocolPrescription.FrequencyVOResponse.Builder addItemsBuilder() {
+        return getItemsFieldBuilder().addBuilder(
+            gaea.ProtocolPrescription.FrequencyVOResponse.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public gaea.ProtocolPrescription.FrequencyVOResponse.Builder addItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().addBuilder(
+            index, gaea.ProtocolPrescription.FrequencyVOResponse.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 集合列表
+       * </pre>
+       *
+       * <code>repeated .gaea.FrequencyVOResponse items = 1;</code>
+       */
+      public java.util.List<gaea.ProtocolPrescription.FrequencyVOResponse.Builder> 
+           getItemsBuilderList() {
+        return getItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.ProtocolPrescription.FrequencyVOResponse, gaea.ProtocolPrescription.FrequencyVOResponse.Builder, gaea.ProtocolPrescription.FrequencyVOResponseOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              gaea.ProtocolPrescription.FrequencyVOResponse, gaea.ProtocolPrescription.FrequencyVOResponse.Builder, gaea.ProtocolPrescription.FrequencyVOResponseOrBuilder>(
+                  items_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          items_ = null;
+        }
+        return itemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.FrequencyListResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.FrequencyListResponse)
+    private static final gaea.ProtocolPrescription.FrequencyListResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.ProtocolPrescription.FrequencyListResponse();
+    }
+
+    public static gaea.ProtocolPrescription.FrequencyListResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<FrequencyListResponse>
+        PARSER = new com.google.protobuf.AbstractParser<FrequencyListResponse>() {
+      @java.lang.Override
+      public FrequencyListResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<FrequencyListResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<FrequencyListResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.ProtocolPrescription.FrequencyListResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface FrequencyVOResponseOrBuilder extends
       // @@protoc_insertion_point(interface_extends:gaea.FrequencyVOResponse)
       com.google.protobuf.MessageOrBuilder {
@@ -26253,6 +27147,11 @@ public final class ProtocolPrescription {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_ProtocolPrescriptionModifyRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_FrequencyListResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_FrequencyListResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_FrequencyVOResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -26337,30 +27236,32 @@ public final class ProtocolPrescription {
       "gaea.ProtocolDepartmentAddDtO\0223\n\013disease" +
       "List\030\017 \003(\0132\036.gaea.ProtocolTmcDiseaseAddD" +
       "tO\022*\n\010drugList\030\020 \003(\0132\030.gaea.ProtocolDrug" +
-      "AddDtO\"?\n\023FrequencyVOResponse\022\014\n\004code\030\001 " +
-      "\001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t2\250\006\n\033Prot" +
-      "ocolPrescriptionService\022\212\001\n\tQueryPage\022%." +
-      "gaea.ProtocolPrescriptionPageRequest\032&.g" +
-      "aea.ProtocolPrescriptionPageResponse\".\202\323" +
-      "\344\223\002(\"#/v1/protocol_prescription/queryPag" +
-      "e:\001*\022\203\001\n\tGetSingle\022#.gaea.ProtocolPrescr" +
-      "iptionIdRequest\032$.gaea.ProtocolPrescript" +
-      "ionVOResponse\"+\202\323\344\223\002%\022#/v1/protocol_pres" +
-      "cription/getSingle\022\201\001\n\032DeleteProtocolPre" +
-      "scription\022#.gaea.ProtocolPrescriptionIdR" +
-      "equest\032\026.google.protobuf.Empty\"&\202\323\344\223\002 *\036" +
-      "/v1/protocol_prescription/{id}\022w\n\010SaveDa" +
-      "ta\022$.gaea.ProtocolPrescriptionAddRequest" +
-      "\032\026.google.protobuf.Empty\"-\202\323\344\223\002\'\"\"/v1/pr" +
-      "otocol_prescription/saveData:\001*\022~\n\nUpdat" +
-      "eData\022\'.gaea.ProtocolPrescriptionModifyR" +
-      "equest\032\026.google.protobuf.Empty\"/\202\323\344\223\002)\032$" +
-      "/v1/protocol_prescription/updateData:\001*\022" +
-      "y\n\020GetFrequencyList\022\026.google.protobuf.Em" +
-      "pty\032\031.gaea.FrequencyVOResponse\"2\202\323\344\223\002,\022*" +
-      "/v1/protocol_prescription/getFrequencyLi" +
-      "stBD\n\004gaeaB\024ProtocolPrescriptionZ&gitlab" +
-      ".yzygs.com/physician/idl/go/gaeab\006proto3"
+      "AddDtO\"A\n\025FrequencyListResponse\022(\n\005items" +
+      "\030\001 \003(\0132\031.gaea.FrequencyVOResponse\"?\n\023Fre" +
+      "quencyVOResponse\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002" +
+      " \001(\t\022\014\n\004unit\030\003 \001(\t2\252\006\n\033ProtocolPrescript" +
+      "ionService\022\212\001\n\tQueryPage\022%.gaea.Protocol" +
+      "PrescriptionPageRequest\032&.gaea.ProtocolP" +
+      "rescriptionPageResponse\".\202\323\344\223\002(\"#/v1/pro" +
+      "tocol_prescription/queryPage:\001*\022\203\001\n\tGetS" +
+      "ingle\022#.gaea.ProtocolPrescriptionIdReque" +
+      "st\032$.gaea.ProtocolPrescriptionVOResponse" +
+      "\"+\202\323\344\223\002%\022#/v1/protocol_prescription/getS" +
+      "ingle\022\201\001\n\032DeleteProtocolPrescription\022#.g" +
+      "aea.ProtocolPrescriptionIdRequest\032\026.goog" +
+      "le.protobuf.Empty\"&\202\323\344\223\002 *\036/v1/protocol_" +
+      "prescription/{id}\022w\n\010SaveData\022$.gaea.Pro" +
+      "tocolPrescriptionAddRequest\032\026.google.pro" +
+      "tobuf.Empty\"-\202\323\344\223\002\'\"\"/v1/protocol_prescr" +
+      "iption/saveData:\001*\022~\n\nUpdateData\022\'.gaea." +
+      "ProtocolPrescriptionModifyRequest\032\026.goog" +
+      "le.protobuf.Empty\"/\202\323\344\223\002)\032$/v1/protocol_" +
+      "prescription/updateData:\001*\022{\n\020GetFrequen" +
+      "cyList\022\026.google.protobuf.Empty\032\033.gaea.Fr" +
+      "equencyListResponse\"2\202\323\344\223\002,\022*/v1/protoco" +
+      "l_prescription/getFrequencyListBD\n\004gaeaB" +
+      "\024ProtocolPrescriptionZ&gitlab.yzygs.com/" +
+      "physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -26440,8 +27341,14 @@ public final class ProtocolPrescription {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ProtocolPrescriptionModifyRequest_descriptor,
         new java.lang.String[] { "MechanismCode", "Id", "Name", "Type", "Evidence", "WestDiseaseCode", "WestDiseaseName", "Dosage", "UsageMethod", "FrequencyCode", "Remake", "Updater", "UpdateTime", "DepartmentList", "DiseaseList", "DrugList", });
-    internal_static_gaea_FrequencyVOResponse_descriptor =
+    internal_static_gaea_FrequencyListResponse_descriptor =
       getDescriptor().getMessageTypes().get(12);
+    internal_static_gaea_FrequencyListResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_FrequencyListResponse_descriptor,
+        new java.lang.String[] { "Items", });
+    internal_static_gaea_FrequencyVOResponse_descriptor =
+      getDescriptor().getMessageTypes().get(13);
     internal_static_gaea_FrequencyVOResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_FrequencyVOResponse_descriptor,

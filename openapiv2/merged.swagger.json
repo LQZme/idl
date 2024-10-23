@@ -20576,7 +20576,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/gaeaFrequencyVOResponse"
+							"$ref": "#/definitions/gaeaFrequencyListResponse"
 						}
 					},
 					"default": {
@@ -33931,6 +33931,19 @@
 				"flag": {
 					"title": "状态",
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaFrequencyListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaFrequencyVOResponse",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
 				}
 			},
 			"type": "object"

@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/gaeaFrequencyVOResponse"
+              "$ref": "#/definitions/gaeaFrequencyListResponse"
             }
           },
           "default": {
@@ -207,6 +207,19 @@
     }
   },
   "definitions": {
+    "gaeaFrequencyListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaFrequencyVOResponse"
+          },
+          "title": "集合列表"
+        }
+      }
+    },
     "gaeaFrequencyVOResponse": {
       "type": "object",
       "properties": {
