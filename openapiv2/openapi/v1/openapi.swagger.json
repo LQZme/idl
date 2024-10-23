@@ -9934,6 +9934,19 @@
       },
       "title": "认证结果"
     },
+    "v1BotCheck": {
+      "type": "object",
+      "properties": {
+        "check_id": {
+          "type": "string",
+          "title": "检查号 舌面诊断 传 requestId；机器人头面 传 checkId"
+        },
+        "algo_version": {
+          "type": "string",
+          "title": "算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE"
+        }
+      }
+    },
     "v1CreateOrganizationReq": {
       "type": "object",
       "properties": {
@@ -10238,13 +10251,13 @@
           "$ref": "#/definitions/open_consultationContent",
           "title": "消息内容"
         },
-        "inspect": {
+        "bot_checks": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/open_consultationInspect"
+            "$ref": "#/definitions/v1BotCheck"
           },
-          "title": "历史检查信息"
+          "title": "机器人检查信息"
         },
         "mechanism_code": {
           "type": "string",

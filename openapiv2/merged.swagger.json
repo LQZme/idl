@@ -59083,6 +59083,19 @@
 			"title": "认证结果",
 			"type": "object"
 		},
+		"v1BotCheck": {
+			"properties": {
+				"algo_version": {
+					"title": "算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE",
+					"type": "string"
+				},
+				"check_id": {
+					"title": "检查号 舌面诊断 传 requestId；机器人头面 传 checkId",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"v1CreateOrganizationReq": {
 			"properties": {
 				"code": {
@@ -59370,6 +59383,14 @@
 					"title": "业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话",
 					"type": "string"
 				},
+				"bot_checks": {
+					"items": {
+						"$ref": "#/definitions/v1BotCheck",
+						"type": "object"
+					},
+					"title": "机器人检查信息",
+					"type": "array"
+				},
 				"content": {
 					"$ref": "#/definitions/open_consultationContent",
 					"title": "消息内容"
@@ -59385,14 +59406,6 @@
 				"dept_name": {
 					"title": "科室名称",
 					"type": "string"
-				},
-				"inspect": {
-					"items": {
-						"$ref": "#/definitions/open_consultationInspect",
-						"type": "object"
-					},
-					"title": "历史检查信息",
-					"type": "array"
 				},
 				"mechanism_code": {
 					"title": "机构code",

@@ -18796,46 +18796,46 @@ public final class OpenapiV1Class {
 
     /**
      * <pre>
-     * 历史检查信息
+     * 机器人检查信息
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
      */
-    java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Inspect> 
-        getInspectList();
+    java.util.List<openapiV1.OpenapiV1Class.BotCheck> 
+        getBotChecksList();
     /**
      * <pre>
-     * 历史检查信息
+     * 机器人检查信息
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
      */
-    apollo.open_consultation.OpenConsultationOuterClass.Inspect getInspect(int index);
+    openapiV1.OpenapiV1Class.BotCheck getBotChecks(int index);
     /**
      * <pre>
-     * 历史检查信息
+     * 机器人检查信息
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
      */
-    int getInspectCount();
+    int getBotChecksCount();
     /**
      * <pre>
-     * 历史检查信息
+     * 机器人检查信息
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
      */
-    java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder> 
-        getInspectOrBuilderList();
+    java.util.List<? extends openapiV1.OpenapiV1Class.BotCheckOrBuilder> 
+        getBotChecksOrBuilderList();
     /**
      * <pre>
-     * 历史检查信息
+     * 机器人检查信息
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
      */
-    apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder getInspectOrBuilder(
+    openapiV1.OpenapiV1Class.BotCheckOrBuilder getBotChecksOrBuilder(
         int index);
 
     /**
@@ -18935,7 +18935,7 @@ public final class OpenapiV1Class {
       outpatientNo_ = "";
       patientId_ = "";
       conversationId_ = "";
-      inspect_ = java.util.Collections.emptyList();
+      botChecks_ = java.util.Collections.emptyList();
       mechanismCode_ = "";
       mechanismName_ = "";
       deptId_ = "";
@@ -19188,65 +19188,65 @@ public final class OpenapiV1Class {
       return content_ == null ? apollo.open_consultation.OpenConsultationOuterClass.Content.getDefaultInstance() : content_;
     }
 
-    public static final int INSPECT_FIELD_NUMBER = 10;
+    public static final int BOT_CHECKS_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Inspect> inspect_;
+    private java.util.List<openapiV1.OpenapiV1Class.BotCheck> botChecks_;
     /**
      * <pre>
-     * 历史检查信息
+     * 机器人检查信息
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Inspect> getInspectList() {
-      return inspect_;
+    public java.util.List<openapiV1.OpenapiV1Class.BotCheck> getBotChecksList() {
+      return botChecks_;
     }
     /**
      * <pre>
-     * 历史检查信息
+     * 机器人检查信息
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder> 
-        getInspectOrBuilderList() {
-      return inspect_;
+    public java.util.List<? extends openapiV1.OpenapiV1Class.BotCheckOrBuilder> 
+        getBotChecksOrBuilderList() {
+      return botChecks_;
     }
     /**
      * <pre>
-     * 历史检查信息
+     * 机器人检查信息
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
      */
     @java.lang.Override
-    public int getInspectCount() {
-      return inspect_.size();
+    public int getBotChecksCount() {
+      return botChecks_.size();
     }
     /**
      * <pre>
-     * 历史检查信息
+     * 机器人检查信息
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
      */
     @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.Inspect getInspect(int index) {
-      return inspect_.get(index);
+    public openapiV1.OpenapiV1Class.BotCheck getBotChecks(int index) {
+      return botChecks_.get(index);
     }
     /**
      * <pre>
-     * 历史检查信息
+     * 机器人检查信息
      * </pre>
      *
-     * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
      */
     @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder getInspectOrBuilder(
+    public openapiV1.OpenapiV1Class.BotCheckOrBuilder getBotChecksOrBuilder(
         int index) {
-      return inspect_.get(index);
+      return botChecks_.get(index);
     }
 
     public static final int MECHANISM_CODE_FIELD_NUMBER = 6;
@@ -19478,8 +19478,8 @@ public final class OpenapiV1Class {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, deptName_);
       }
-      for (int i = 0; i < inspect_.size(); i++) {
-        output.writeMessage(10, inspect_.get(i));
+      for (int i = 0; i < botChecks_.size(); i++) {
+        output.writeMessage(10, botChecks_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -19518,9 +19518,9 @@ public final class OpenapiV1Class {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, deptName_);
       }
-      for (int i = 0; i < inspect_.size(); i++) {
+      for (int i = 0; i < botChecks_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, inspect_.get(i));
+          .computeMessageSize(10, botChecks_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -19550,8 +19550,8 @@ public final class OpenapiV1Class {
         if (!getContent()
             .equals(other.getContent())) return false;
       }
-      if (!getInspectList()
-          .equals(other.getInspectList())) return false;
+      if (!getBotChecksList()
+          .equals(other.getBotChecksList())) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
       if (!getMechanismName()
@@ -19583,9 +19583,9 @@ public final class OpenapiV1Class {
         hash = (37 * hash) + CONTENT_FIELD_NUMBER;
         hash = (53 * hash) + getContent().hashCode();
       }
-      if (getInspectCount() > 0) {
-        hash = (37 * hash) + INSPECT_FIELD_NUMBER;
-        hash = (53 * hash) + getInspectList().hashCode();
+      if (getBotChecksCount() > 0) {
+        hash = (37 * hash) + BOT_CHECKS_FIELD_NUMBER;
+        hash = (53 * hash) + getBotChecksList().hashCode();
       }
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
@@ -19735,11 +19735,11 @@ public final class OpenapiV1Class {
           contentBuilder_.dispose();
           contentBuilder_ = null;
         }
-        if (inspectBuilder_ == null) {
-          inspect_ = java.util.Collections.emptyList();
+        if (botChecksBuilder_ == null) {
+          botChecks_ = java.util.Collections.emptyList();
         } else {
-          inspect_ = null;
-          inspectBuilder_.clear();
+          botChecks_ = null;
+          botChecksBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000020);
         mechanismCode_ = "";
@@ -19779,14 +19779,14 @@ public final class OpenapiV1Class {
       }
 
       private void buildPartialRepeatedFields(openapiV1.OpenapiV1Class.OpenConsultationRequest result) {
-        if (inspectBuilder_ == null) {
+        if (botChecksBuilder_ == null) {
           if (((bitField0_ & 0x00000020) != 0)) {
-            inspect_ = java.util.Collections.unmodifiableList(inspect_);
+            botChecks_ = java.util.Collections.unmodifiableList(botChecks_);
             bitField0_ = (bitField0_ & ~0x00000020);
           }
-          result.inspect_ = inspect_;
+          result.botChecks_ = botChecks_;
         } else {
-          result.inspect_ = inspectBuilder_.build();
+          result.botChecks_ = botChecksBuilder_.build();
         }
       }
 
@@ -19890,29 +19890,29 @@ public final class OpenapiV1Class {
         if (other.hasContent()) {
           mergeContent(other.getContent());
         }
-        if (inspectBuilder_ == null) {
-          if (!other.inspect_.isEmpty()) {
-            if (inspect_.isEmpty()) {
-              inspect_ = other.inspect_;
+        if (botChecksBuilder_ == null) {
+          if (!other.botChecks_.isEmpty()) {
+            if (botChecks_.isEmpty()) {
+              botChecks_ = other.botChecks_;
               bitField0_ = (bitField0_ & ~0x00000020);
             } else {
-              ensureInspectIsMutable();
-              inspect_.addAll(other.inspect_);
+              ensureBotChecksIsMutable();
+              botChecks_.addAll(other.botChecks_);
             }
             onChanged();
           }
         } else {
-          if (!other.inspect_.isEmpty()) {
-            if (inspectBuilder_.isEmpty()) {
-              inspectBuilder_.dispose();
-              inspectBuilder_ = null;
-              inspect_ = other.inspect_;
+          if (!other.botChecks_.isEmpty()) {
+            if (botChecksBuilder_.isEmpty()) {
+              botChecksBuilder_.dispose();
+              botChecksBuilder_ = null;
+              botChecks_ = other.botChecks_;
               bitField0_ = (bitField0_ & ~0x00000020);
-              inspectBuilder_ = 
+              botChecksBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getInspectFieldBuilder() : null;
+                   getBotChecksFieldBuilder() : null;
             } else {
-              inspectBuilder_.addAllMessages(other.inspect_);
+              botChecksBuilder_.addAllMessages(other.botChecks_);
             }
           }
         }
@@ -20010,15 +20010,15 @@ public final class OpenapiV1Class {
                 break;
               } // case 74
               case 82: {
-                apollo.open_consultation.OpenConsultationOuterClass.Inspect m =
+                openapiV1.OpenapiV1Class.BotCheck m =
                     input.readMessage(
-                        apollo.open_consultation.OpenConsultationOuterClass.Inspect.parser(),
+                        openapiV1.OpenapiV1Class.BotCheck.parser(),
                         extensionRegistry);
-                if (inspectBuilder_ == null) {
-                  ensureInspectIsMutable();
-                  inspect_.add(m);
+                if (botChecksBuilder_ == null) {
+                  ensureBotChecksIsMutable();
+                  botChecks_.add(m);
                 } else {
-                  inspectBuilder_.addMessage(m);
+                  botChecksBuilder_.addMessage(m);
                 }
                 break;
               } // case 82
@@ -20562,316 +20562,316 @@ public final class OpenapiV1Class {
         return contentBuilder_;
       }
 
-      private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Inspect> inspect_ =
+      private java.util.List<openapiV1.OpenapiV1Class.BotCheck> botChecks_ =
         java.util.Collections.emptyList();
-      private void ensureInspectIsMutable() {
+      private void ensureBotChecksIsMutable() {
         if (!((bitField0_ & 0x00000020) != 0)) {
-          inspect_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.Inspect>(inspect_);
+          botChecks_ = new java.util.ArrayList<openapiV1.OpenapiV1Class.BotCheck>(botChecks_);
           bitField0_ |= 0x00000020;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.Inspect, apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder, apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder> inspectBuilder_;
+          openapiV1.OpenapiV1Class.BotCheck, openapiV1.OpenapiV1Class.BotCheck.Builder, openapiV1.OpenapiV1Class.BotCheckOrBuilder> botChecksBuilder_;
 
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Inspect> getInspectList() {
-        if (inspectBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(inspect_);
+      public java.util.List<openapiV1.OpenapiV1Class.BotCheck> getBotChecksList() {
+        if (botChecksBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(botChecks_);
         } else {
-          return inspectBuilder_.getMessageList();
+          return botChecksBuilder_.getMessageList();
         }
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public int getInspectCount() {
-        if (inspectBuilder_ == null) {
-          return inspect_.size();
+      public int getBotChecksCount() {
+        if (botChecksBuilder_ == null) {
+          return botChecks_.size();
         } else {
-          return inspectBuilder_.getCount();
+          return botChecksBuilder_.getCount();
         }
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.Inspect getInspect(int index) {
-        if (inspectBuilder_ == null) {
-          return inspect_.get(index);
+      public openapiV1.OpenapiV1Class.BotCheck getBotChecks(int index) {
+        if (botChecksBuilder_ == null) {
+          return botChecks_.get(index);
         } else {
-          return inspectBuilder_.getMessage(index);
+          return botChecksBuilder_.getMessage(index);
         }
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public Builder setInspect(
-          int index, apollo.open_consultation.OpenConsultationOuterClass.Inspect value) {
-        if (inspectBuilder_ == null) {
+      public Builder setBotChecks(
+          int index, openapiV1.OpenapiV1Class.BotCheck value) {
+        if (botChecksBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureInspectIsMutable();
-          inspect_.set(index, value);
+          ensureBotChecksIsMutable();
+          botChecks_.set(index, value);
           onChanged();
         } else {
-          inspectBuilder_.setMessage(index, value);
+          botChecksBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public Builder setInspect(
-          int index, apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder builderForValue) {
-        if (inspectBuilder_ == null) {
-          ensureInspectIsMutable();
-          inspect_.set(index, builderForValue.build());
+      public Builder setBotChecks(
+          int index, openapiV1.OpenapiV1Class.BotCheck.Builder builderForValue) {
+        if (botChecksBuilder_ == null) {
+          ensureBotChecksIsMutable();
+          botChecks_.set(index, builderForValue.build());
           onChanged();
         } else {
-          inspectBuilder_.setMessage(index, builderForValue.build());
+          botChecksBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public Builder addInspect(apollo.open_consultation.OpenConsultationOuterClass.Inspect value) {
-        if (inspectBuilder_ == null) {
+      public Builder addBotChecks(openapiV1.OpenapiV1Class.BotCheck value) {
+        if (botChecksBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureInspectIsMutable();
-          inspect_.add(value);
+          ensureBotChecksIsMutable();
+          botChecks_.add(value);
           onChanged();
         } else {
-          inspectBuilder_.addMessage(value);
+          botChecksBuilder_.addMessage(value);
         }
         return this;
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public Builder addInspect(
-          int index, apollo.open_consultation.OpenConsultationOuterClass.Inspect value) {
-        if (inspectBuilder_ == null) {
+      public Builder addBotChecks(
+          int index, openapiV1.OpenapiV1Class.BotCheck value) {
+        if (botChecksBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureInspectIsMutable();
-          inspect_.add(index, value);
+          ensureBotChecksIsMutable();
+          botChecks_.add(index, value);
           onChanged();
         } else {
-          inspectBuilder_.addMessage(index, value);
+          botChecksBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public Builder addInspect(
-          apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder builderForValue) {
-        if (inspectBuilder_ == null) {
-          ensureInspectIsMutable();
-          inspect_.add(builderForValue.build());
+      public Builder addBotChecks(
+          openapiV1.OpenapiV1Class.BotCheck.Builder builderForValue) {
+        if (botChecksBuilder_ == null) {
+          ensureBotChecksIsMutable();
+          botChecks_.add(builderForValue.build());
           onChanged();
         } else {
-          inspectBuilder_.addMessage(builderForValue.build());
+          botChecksBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public Builder addInspect(
-          int index, apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder builderForValue) {
-        if (inspectBuilder_ == null) {
-          ensureInspectIsMutable();
-          inspect_.add(index, builderForValue.build());
+      public Builder addBotChecks(
+          int index, openapiV1.OpenapiV1Class.BotCheck.Builder builderForValue) {
+        if (botChecksBuilder_ == null) {
+          ensureBotChecksIsMutable();
+          botChecks_.add(index, builderForValue.build());
           onChanged();
         } else {
-          inspectBuilder_.addMessage(index, builderForValue.build());
+          botChecksBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public Builder addAllInspect(
-          java.lang.Iterable<? extends apollo.open_consultation.OpenConsultationOuterClass.Inspect> values) {
-        if (inspectBuilder_ == null) {
-          ensureInspectIsMutable();
+      public Builder addAllBotChecks(
+          java.lang.Iterable<? extends openapiV1.OpenapiV1Class.BotCheck> values) {
+        if (botChecksBuilder_ == null) {
+          ensureBotChecksIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, inspect_);
+              values, botChecks_);
           onChanged();
         } else {
-          inspectBuilder_.addAllMessages(values);
+          botChecksBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public Builder clearInspect() {
-        if (inspectBuilder_ == null) {
-          inspect_ = java.util.Collections.emptyList();
+      public Builder clearBotChecks() {
+        if (botChecksBuilder_ == null) {
+          botChecks_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000020);
           onChanged();
         } else {
-          inspectBuilder_.clear();
+          botChecksBuilder_.clear();
         }
         return this;
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public Builder removeInspect(int index) {
-        if (inspectBuilder_ == null) {
-          ensureInspectIsMutable();
-          inspect_.remove(index);
+      public Builder removeBotChecks(int index) {
+        if (botChecksBuilder_ == null) {
+          ensureBotChecksIsMutable();
+          botChecks_.remove(index);
           onChanged();
         } else {
-          inspectBuilder_.remove(index);
+          botChecksBuilder_.remove(index);
         }
         return this;
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder getInspectBuilder(
+      public openapiV1.OpenapiV1Class.BotCheck.Builder getBotChecksBuilder(
           int index) {
-        return getInspectFieldBuilder().getBuilder(index);
+        return getBotChecksFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder getInspectOrBuilder(
+      public openapiV1.OpenapiV1Class.BotCheckOrBuilder getBotChecksOrBuilder(
           int index) {
-        if (inspectBuilder_ == null) {
-          return inspect_.get(index);  } else {
-          return inspectBuilder_.getMessageOrBuilder(index);
+        if (botChecksBuilder_ == null) {
+          return botChecks_.get(index);  } else {
+          return botChecksBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public java.util.List<? extends apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder> 
-           getInspectOrBuilderList() {
-        if (inspectBuilder_ != null) {
-          return inspectBuilder_.getMessageOrBuilderList();
+      public java.util.List<? extends openapiV1.OpenapiV1Class.BotCheckOrBuilder> 
+           getBotChecksOrBuilderList() {
+        if (botChecksBuilder_ != null) {
+          return botChecksBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(inspect_);
+          return java.util.Collections.unmodifiableList(botChecks_);
         }
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder addInspectBuilder() {
-        return getInspectFieldBuilder().addBuilder(
-            apollo.open_consultation.OpenConsultationOuterClass.Inspect.getDefaultInstance());
+      public openapiV1.OpenapiV1Class.BotCheck.Builder addBotChecksBuilder() {
+        return getBotChecksFieldBuilder().addBuilder(
+            openapiV1.OpenapiV1Class.BotCheck.getDefaultInstance());
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder addInspectBuilder(
+      public openapiV1.OpenapiV1Class.BotCheck.Builder addBotChecksBuilder(
           int index) {
-        return getInspectFieldBuilder().addBuilder(
-            index, apollo.open_consultation.OpenConsultationOuterClass.Inspect.getDefaultInstance());
+        return getBotChecksFieldBuilder().addBuilder(
+            index, openapiV1.OpenapiV1Class.BotCheck.getDefaultInstance());
       }
       /**
        * <pre>
-       * 历史检查信息
+       * 机器人检查信息
        * </pre>
        *
-       * <code>repeated .apollo.open_consultation.Inspect inspect = 10;</code>
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
        */
-      public java.util.List<apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder> 
-           getInspectBuilderList() {
-        return getInspectFieldBuilder().getBuilderList();
+      public java.util.List<openapiV1.OpenapiV1Class.BotCheck.Builder> 
+           getBotChecksBuilderList() {
+        return getBotChecksFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.Inspect, apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder, apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder> 
-          getInspectFieldBuilder() {
-        if (inspectBuilder_ == null) {
-          inspectBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.open_consultation.OpenConsultationOuterClass.Inspect, apollo.open_consultation.OpenConsultationOuterClass.Inspect.Builder, apollo.open_consultation.OpenConsultationOuterClass.InspectOrBuilder>(
-                  inspect_,
+          openapiV1.OpenapiV1Class.BotCheck, openapiV1.OpenapiV1Class.BotCheck.Builder, openapiV1.OpenapiV1Class.BotCheckOrBuilder> 
+          getBotChecksFieldBuilder() {
+        if (botChecksBuilder_ == null) {
+          botChecksBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              openapiV1.OpenapiV1Class.BotCheck, openapiV1.OpenapiV1Class.BotCheck.Builder, openapiV1.OpenapiV1Class.BotCheckOrBuilder>(
+                  botChecks_,
                   ((bitField0_ & 0x00000020) != 0),
                   getParentForChildren(),
                   isClean());
-          inspect_ = null;
+          botChecks_ = null;
         }
-        return inspectBuilder_;
+        return botChecksBuilder_;
       }
 
       private java.lang.Object mechanismCode_ = "";
@@ -21300,6 +21300,778 @@ public final class OpenapiV1Class {
 
     @java.lang.Override
     public openapiV1.OpenapiV1Class.OpenConsultationRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface BotCheckOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.BotCheck)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    java.lang.String getCheckId();
+    /**
+     * <pre>
+     * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    com.google.protobuf.ByteString
+        getCheckIdBytes();
+
+    /**
+     * <pre>
+     * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+     * </pre>
+     *
+     * <code>string algo_version = 2;</code>
+     * @return The algoVersion.
+     */
+    java.lang.String getAlgoVersion();
+    /**
+     * <pre>
+     * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+     * </pre>
+     *
+     * <code>string algo_version = 2;</code>
+     * @return The bytes for algoVersion.
+     */
+    com.google.protobuf.ByteString
+        getAlgoVersionBytes();
+  }
+  /**
+   * Protobuf type {@code openapi.v1.BotCheck}
+   */
+  public static final class BotCheck extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.BotCheck)
+      BotCheckOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use BotCheck.newBuilder() to construct.
+    private BotCheck(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private BotCheck() {
+      checkId_ = "";
+      algoVersion_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new BotCheck();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotCheck_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotCheck_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.BotCheck.class, openapiV1.OpenapiV1Class.BotCheck.Builder.class);
+    }
+
+    public static final int CHECK_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkId_ = "";
+    /**
+     * <pre>
+     * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckId() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckIdBytes() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ALGO_VERSION_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object algoVersion_ = "";
+    /**
+     * <pre>
+     * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+     * </pre>
+     *
+     * <code>string algo_version = 2;</code>
+     * @return The algoVersion.
+     */
+    @java.lang.Override
+    public java.lang.String getAlgoVersion() {
+      java.lang.Object ref = algoVersion_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        algoVersion_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+     * </pre>
+     *
+     * <code>string algo_version = 2;</code>
+     * @return The bytes for algoVersion.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAlgoVersionBytes() {
+      java.lang.Object ref = algoVersion_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        algoVersion_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(algoVersion_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, algoVersion_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(algoVersion_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, algoVersion_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.BotCheck)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.BotCheck other = (openapiV1.OpenapiV1Class.BotCheck) obj;
+
+      if (!getCheckId()
+          .equals(other.getCheckId())) return false;
+      if (!getAlgoVersion()
+          .equals(other.getAlgoVersion())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckId().hashCode();
+      hash = (37 * hash) + ALGO_VERSION_FIELD_NUMBER;
+      hash = (53 * hash) + getAlgoVersion().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotCheck parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotCheck parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.BotCheck prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.BotCheck}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.BotCheck)
+        openapiV1.OpenapiV1Class.BotCheckOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotCheck_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotCheck_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.BotCheck.class, openapiV1.OpenapiV1Class.BotCheck.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.BotCheck.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        checkId_ = "";
+        algoVersion_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotCheck_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotCheck getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.BotCheck.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotCheck build() {
+        openapiV1.OpenapiV1Class.BotCheck result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotCheck buildPartial() {
+        openapiV1.OpenapiV1Class.BotCheck result = new openapiV1.OpenapiV1Class.BotCheck(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.BotCheck result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.checkId_ = checkId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.algoVersion_ = algoVersion_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.BotCheck) {
+          return mergeFrom((openapiV1.OpenapiV1Class.BotCheck)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.BotCheck other) {
+        if (other == openapiV1.OpenapiV1Class.BotCheck.getDefaultInstance()) return this;
+        if (!other.getCheckId().isEmpty()) {
+          checkId_ = other.checkId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getAlgoVersion().isEmpty()) {
+          algoVersion_ = other.algoVersion_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                checkId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                algoVersion_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object checkId_ = "";
+      /**
+       * <pre>
+       * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return The checkId.
+       */
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return The bytes for checkId.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @param value The checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckId() {
+        checkId_ = getDefaultInstance().getCheckId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @param value The bytes for checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object algoVersion_ = "";
+      /**
+       * <pre>
+       * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+       * </pre>
+       *
+       * <code>string algo_version = 2;</code>
+       * @return The algoVersion.
+       */
+      public java.lang.String getAlgoVersion() {
+        java.lang.Object ref = algoVersion_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          algoVersion_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+       * </pre>
+       *
+       * <code>string algo_version = 2;</code>
+       * @return The bytes for algoVersion.
+       */
+      public com.google.protobuf.ByteString
+          getAlgoVersionBytes() {
+        java.lang.Object ref = algoVersion_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          algoVersion_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+       * </pre>
+       *
+       * <code>string algo_version = 2;</code>
+       * @param value The algoVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAlgoVersion(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        algoVersion_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+       * </pre>
+       *
+       * <code>string algo_version = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAlgoVersion() {
+        algoVersion_ = getDefaultInstance().getAlgoVersion();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+       * </pre>
+       *
+       * <code>string algo_version = 2;</code>
+       * @param value The bytes for algoVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAlgoVersionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        algoVersion_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.BotCheck)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.BotCheck)
+    private static final openapiV1.OpenapiV1Class.BotCheck DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.BotCheck();
+    }
+
+    public static openapiV1.OpenapiV1Class.BotCheck getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<BotCheck>
+        PARSER = new com.google.protobuf.AbstractParser<BotCheck>() {
+      @java.lang.Override
+      public BotCheck parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<BotCheck> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<BotCheck> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotCheck getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -25219,6 +25991,11 @@ public final class OpenapiV1Class {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_openapi_v1_OpenConsultationRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_BotCheck_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_BotCheck_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_openapi_v1_GetSuWenAndHisReportRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -25329,233 +26106,234 @@ public final class OpenapiV1Class {
       "\n\013paymentDate\030\n \001(\t\022\022\n\ndoctorCode\030\013 \001(\t\022" +
       "\022\n\ndoctorName\030\014 \001(\t\022\023\n\013cashierCode\030\r \001(\t" +
       "\022\023\n\013cashierName\030\016 \001(\t\022\025\n\rpaymentSource\030\017" +
-      " \001(\005\"\251\002\n\027OpenConsultationRequest\022\016\n\006acti" +
+      " \001(\005\"\237\002\n\027OpenConsultationRequest\022\016\n\006acti" +
       "on\030\001 \001(\t\022\025\n\routpatient_no\030\002 \001(\t\022\022\n\npatie" +
       "nt_id\030\003 \001(\t\022\027\n\017conversation_id\030\004 \001(\t\0222\n\007" +
       "content\030\005 \001(\0132!.apollo.open_consultation" +
-      ".Content\0222\n\007inspect\030\n \003(\0132!.apollo.open_" +
-      "consultation.Inspect\022\026\n\016mechanism_code\030\006" +
-      " \001(\t\022\026\n\016mechanism_name\030\007 \001(\t\022\017\n\007dept_id\030" +
-      "\010 \001(\t\022\021\n\tdept_name\030\t \001(\t\"[\n\033GetSuWenAndH" +
-      "isReportRequest\022\014\n\004uuid\030\001 \001(\t\022\r\n\005phone\030\002" +
-      " \001(\t\022\014\n\004page\030\003 \001(\003\022\021\n\tpage_size\030\004 \001(\003\"V\n" +
-      "\034GetSuWenAndHisReportResponse\022\r\n\005total\030\001" +
-      " \001(\003\022\'\n\007reports\030\002 \003(\0132\026.openapi.v1.Repor" +
-      "tInfo\"\274\001\n\nReportInfo\022\021\n\treport_id\030\001 \001(\t\022" +
-      "\020\n\010check_id\030\002 \001(\t\022\022\n\npatient_id\030\014 \001(\t\022\017\n" +
-      "\007pdf_url\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022\022\n\ncheck_" +
-      "type\030\005 \001(\003\022\023\n\013report_time\030\007 \001(\t\022\026\n\016repor" +
-      "t_version\030\n \001(\t\022\023\n\013report_name\030\013 \001(\t2\365@\n" +
-      "\007Openapi\022V\n\004Auth\022\027.openapi.v1.AuthReques" +
-      "t\032\030.openapi.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/op" +
-      "enapi/v1/auth:\001*\022\202\001\n\013GetAuthCode\022\'.opena" +
-      "pi.v1.GenAuthorizationCodeRequest\032(.open" +
-      "api.v1.GenAuthorizationCodeResponse\" \202\323\344" +
-      "\223\002\032\"\025/openapi/v1/oidc/code:\001*\022t\n\022CreateO" +
-      "rganization\022!.openapi.v1.CreateOrganizat" +
-      "ionReq\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\"\030" +
-      "/openapi/v1/organization:\001*\022|\n\026UpdateOrg" +
-      "anizationName\022%.openapi.v1.UpdateOrganiz" +
-      "ationNameReq\032\026.google.protobuf.Empty\"#\202\323" +
-      "\344\223\002\035\032\030/openapi/v1/organization:\001*\022\226\001\n\rPa" +
-      "tientCreate\0221.data.medical.CreateTMedica" +
-      "lRecordUserInfoRequest\0322.data.medical.Cr" +
-      "eateTMedicalRecordUserInfoResponse\"\036\202\323\344\223" +
-      "\002\030\"\023/openapi/v1/patient:\001*\022\242\001\n\rPatientUp" +
-      "date\0221.data.medical.UpdateTMedicalRecord" +
-      "UserInfoRequest\0322.data.medical.UpdateTMe" +
-      "dicalRecordUserInfoResponse\"*\202\323\344\223\002$\032\037/op" +
-      "enapi/v1/patient/{patientId}:\001*\022\213\001\n\nPati" +
-      "entGet\022..data.medical.GetTMedicalRecordU" +
-      "serInfoRequest\032$.data.medical.TMedicalRe" +
-      "cordUserInfo\"\'\202\323\344\223\002!\022\037/openapi/v1/patien" +
-      "t/{patientId}\022\215\001\n\013PatientList\0220.data.med" +
-      "ical.QueryTMedicalRecordUserInfoRequest\032" +
-      "/.data.medical.ListMedicalRecordUserInfo" +
-      "Response\"\033\202\323\344\223\002\025\022\023/openapi/v1/patient\022\266\001" +
-      "\n\032PatientMedicalRecordCreate\0223.data.medi" +
-      "cal.CreateTMedicalRecordOutpatientReques" +
-      "t\0324.data.medical.CreateTMedicalRecordOut" +
-      "patientResponse\"-\202\323\344\223\002\'\"\"/openapi/v1/pat" +
-      "ient/medical/record:\001*\022\305\001\n\032PatientMedica" +
-      "lRecordUpdate\0223.data.medical.UpdateTMedi" +
-      "calRecordOutpatientRequest\0324.data.medica" +
-      "l.UpdateTMedicalRecordOutpatientResponse" +
-      "\"<\202\323\344\223\0026\0321/openapi/v1/patient/medical/re" +
-      "cord/{outpatientId}:\001*\022\256\001\n\027PatientMedica" +
-      "lRecordGet\0220.data.medical.GetTMedicalRec" +
-      "ordOutpatientRequest\032&.data.medical.TMed" +
-      "icalRecordOutpatient\"9\202\323\344\223\0023\0221/openapi/v" +
-      "1/patient/medical/record/{outpatientId}\022" +
-      "\255\001\n\030PatientMedicalRecordList\0222.data.medi" +
-      "cal.QueryTMedicalRecordOutpatientRequest" +
-      "\0321.data.medical.ListMedicalRecordOutpati" +
-      "entResponse\"*\202\323\344\223\002$\022\"/openapi/v1/patient" +
-      "/medical/record\022\220\001\n\021MedicalRecordFile\022/." +
-      "zeus.medical_record.UpdateMedicalRecordR" +
-      "equest\032\026.google.protobuf.Empty\"2\202\323\344\223\002,\"\'" +
-      "/openapi/v1/patient/medical/record/file:" +
-      "\001*\022z\n\023UpdateMedicalRecord\022$.apollo.medic" +
-      "al_record.MedicalRecord\032\026.google.protobu" +
-      "f.Empty\"%\202\323\344\223\002\037\032\032/openapi/v1/medical_rec" +
-      "ord:\001*\022\250\001\n\026CheckTypeFromMechanism\0223.apol" +
-      "lo.mechanism_config.MechanismConfigListR" +
-      "equest\0324.apollo.mechanism_config.Mechani" +
-      "smConfigListResponse\"#\202\323\344\223\002\035\022\033/openapi/v" +
-      "1/check/mechanism\022\205\001\n\030CheckReportFromMec" +
-      "hanism\022 .apollo.report.MechanismCheckReq" +
-      "\032\033.apollo.report.ListResponse\"*\202\323\344\223\002$\022\"/" +
-      "openapi/v1/check/mechanism/report\022\227\001\n\022Cr" +
-      "eatePatientCheck\0220.data.medical.CreateTM" +
-      "edicalRecordInspectRequest\0321.data.medica" +
-      "l.CreateTMedicalRecordInspectResponse\"\034\202" +
-      "\323\344\223\002\026\"\021/openapi/v1/check:\001*\022s\n\022CancelPat" +
-      "ientCheck\022\034.device.CheckIdStatusRequest\032" +
-      "\035.device.CheckIdStatusResponse\" \202\323\344\223\002\032\022\030" +
-      "/openapi/v1/check/cancel\022Z\n\tCheckInfo\022\026." +
-      "device.CheckIdRequest\032\025.device.CheckReco" +
-      "rdVo\"\036\202\323\344\223\002\030\022\026/openapi/v1/check/info\022u\n\t" +
-      "CheckList\022\".device.ClinicCheckQueryDtoRe" +
-      "quest\032#.device.CheckInfoListVoPageRespon" +
-      "se\"\037\202\323\344\223\002\031\022\027/openapi/v1/check/query\022\225\001\n\034" +
-      "QueryEnableDeviceModelByType\022%.device.Qu" +
-      "eryDeviceModelByTypeRequest\032&.device.Que" +
-      "ryDeviceModelByTypeResponse\"&\202\323\344\223\002 \022\036/op" +
-      "enapi/v1/device/enable_list\022\203\001\n\007GetList\022" +
-      "\034.data.medical.GetListRequest\032\035.data.med" +
-      "ical.GetListResponse\";\202\323\344\223\0025\0223/openapi/v" +
-      "1/infrared/medical/report/list/{check_id" +
-      "}\022\216\001\n\rInfraredImage\022&.data.medical.GetTI" +
-      "nfraredCheckRequest\032\'.data.medical.ListI" +
-      "nfraredCheckResponse\",\202\323\344\223\002&\022$/openapi/v" +
-      "1/infrared/check/{checkId}\022\200\001\n\rTPatientI" +
-      "mage\022%.data.medical.GetTPatientImageRequ" +
-      "est\032\033.data.medical.TPatientImage\"+\202\323\344\223\002%" +
-      "\022#/openapi/v1/patient/image/{checkId}\022q\n" +
-      "\016GetTAlgoRecord\022#.data.medical.GetTAlgoR" +
-      "ecordRequest\032\031.data.medical.TAlgoRecord\"" +
-      "\037\202\323\344\223\002\031\022\027/openapi/v1/algo/record\022\307\001\n(Get" +
-      "InfraredDetectionReportByOutpatientNo\022/." +
-      "apollo.medical_record.GetByOutpatientNoR" +
-      "equest\032+.openapi.v1.InfraredDetectionRep" +
-      "ortListResp\"=\202\323\344\223\0027\0225/openapi/v1/infrare" +
-      "d/detection/report/{outpatient_no}\022\220\001\n\022G" +
-      "etTAlgoRecordData\022#.data.medical.GetTAlg" +
-      "oRecordRequest\032\".openapi.v1.GetTAlgoReco" +
-      "rdDataResp\"1\202\323\344\223\002+\022)/openapi/v1/algorith" +
-      "m/prescription/record\022\217\001\n\034ExternalTreatm" +
-      "entPlanTypeGet\022\026.google.protobuf.Empty\032%" +
-      ".thallo.ExternalTreatmentPlanTypeResp\"0\202" +
-      "\323\344\223\002*\022(/openapi/v1/external_treatment_pl" +
-      "an/type\022\216\001\n\036ExternalTreatmentPlanMechani" +
-      "sm\022\031.thallo.SearchPlanRequest\032\032.thallo.S" +
-      "earchPlanResponse\"5\202\323\344\223\002/\022-/openapi/v1/e" +
-      "xternal_treatment_plan/mechanism\022\200\001\n\031Ext" +
-      "ernalTreatmentPlanList\022\027.thallo.ListPlan" +
-      "Request\032\030.thallo.ListPlanResponse\"0\202\323\344\223\002" +
-      "*\022(/openapi/v1/external_treatment_plan/l" +
-      "ist\022\215\001\n\031ExternalTreatmentPlanInfo\022$.thal" +
-      "lo.ExternalTreatmentPlanInfoReq\032\030.thallo" +
-      ".ListPlanResponse\"0\202\323\344\223\002*\022(/openapi/v1/e" +
-      "xternal_treatment_plan/info\022\213\001\n\033External" +
-      "TreatmentPlanCreate\022\035.thallo.ExternalTre" +
-      "atmentPlan\032\035.thallo.ExternalTreatmentPla" +
-      "n\".\202\323\344\223\002(\"#/openapi/v1/external_treatmen" +
-      "t_plan:\001*\022\230\001\n\033ExternalTreatmentPlanCance" +
-      "l\022&.thallo.ExternalTreatmentPlanCancelRe" +
-      "q\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\0321/open" +
-      "api/v1/external_treatment_plan/cancel/{c" +
-      "ode}\022\206\001\n\030ExternalTreatmentEmpower\022\027.thal" +
-      "lo.AuthorizeCreate\032\026.google.protobuf.Emp" +
-      "ty\"9\202\323\344\223\0023\"./openapi/v1/external_treatme" +
-      "nt_plan_allocation:\001*\022\215\001\n\037ExternalTreatm" +
-      "entConsumableList\022\032.thallo.GetAuthListRe" +
-      "quest\032\033.thallo.GetAuthListResponse\"1\202\323\344\223" +
-      "\002+\022)/openapi/v1/external_consumable/auth" +
-      "/list\022\232\001\n\037ExternalTreatmentExecPlanCance" +
-      "l\022\026.thallo.InvalidRequest\032\026.google.proto" +
-      "buf.Empty\"G\202\323\344\223\002A\"</openapi/v1/external_" +
-      "treatment_execution_plan/record/invalid:" +
-      "\001*\022\274\001\n\037ExternalTreatmentPlanListByType\022." +
-      ".thallo.ExternalTreatmentPlanListByTypeR" +
-      "equest\032/.thallo.ExternalTreatmentPlanLis" +
-      "tByTypeResponse\"8\202\323\344\223\0022\0220/openapi/v1/ext" +
-      "ernal_treatment_plan/list_by_type\022\211\001\n\023Me" +
-      "dicalReportDetail\022\036.data.medical.GetDeta" +
-      "ilRequest\032#.openapi.v1.MedicalReportDeta" +
-      "ilResp\"-\202\323\344\223\002\'\022%/openapi/v1/report/detai" +
-      "l/{report_id}\022\224\001\n\030InfraredMedicalReportP" +
-      "df\022\036.data.medical.GetDetailRequest\032,.ope" +
-      "napi.v1.InfraredMedicalReportPdfResponse" +
-      "\"*\202\323\344\223\002$\022\"/openapi/v1/report/pdf/{report" +
-      "_id}\022\202\001\n\025InfraredMedicalReport\022\037.apollo." +
-      "report.GetByReportIdReq\032 .apollo.report." +
-      "GetByReportIdResp\"&\202\323\344\223\002 \022\036/openapi/v1/r" +
-      "eport/{report_id}\022\243\001\n\031AddDeviceAndBindMe" +
-      "chanism\022,.openapi.v1.AddDeviceAndBindMec" +
-      "hanismRequest\032-.openapi.v1.AddDeviceAndB" +
-      "indMechanismResponse\")\202\323\344\223\002#\"\036/openapi/v" +
-      "1/device/create_bind:\001*\022c\n\014UnbindDevice\022" +
-      "\025.device.UnBindRequest\032\026.device.UnBindRe" +
-      "sponse\"$\202\323\344\223\002\036\"\031/openapi/v1/device/unbin" +
-      "d:\001*\022o\n\014UpdateDevice\022\033.device.UpdateDevi" +
-      "ceRequest\032\034.device.UpdateDeviceResponse\"" +
-      "$\202\323\344\223\002\036\"\031/openapi/v1/device/update:\001*\022\221\001" +
-      "\n\020GetMechanismInfo\022/.apollo.mechanism_in" +
-      "fo.QueryMechanismInfoParams\032(.apollo.mec" +
-      "hanism_info.MechanismInfoItem\"\"\202\323\344\223\002\034\022\032/" +
-      "openapi/v1/mechanism/info\022u\n\016CreateOrUpd" +
-      "ate\022\'.gaea.MedicamentStoreFromOutsideReq" +
-      "uest\032\026.google.protobuf.Empty\"\"\202\323\344\223\002\034\"\027/o" +
-      "penapi/v1/drug/update:\001*\022x\n\022CreatePrescr" +
-      "iption\022%.openapi.v1.CreatePrescriptionRe" +
-      "quest\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/" +
-      "openapi/v1/prescription:\001*\022\216\001\n\023MedicalAd" +
-      "viceUpdate\022,.thallo.ExternalTreatmentMed" +
-      "icalAdviceDetail\032\034.thallo.CreateUpdateRe" +
-      "sponse\"+\202\323\344\223\002%\" /openapi/v1/medicalAdvic" +
-      "e/update:\001*\022t\n\016SyndromeSearch\022\036.apollo.s" +
-      "yndrome.SearchRequest\032\035.apollo.syndrome." +
-      "ListResponse\"#\202\323\344\223\002\035\022\033/openapi/v1/syndro" +
-      "me/search\022\233\001\n\027MedicineDiagnosisSearch\022(." +
-      "apollo.medicine_diagnosis.SearchRequest\032" +
-      "\'.apollo.medicine_diagnosis.ListResponse" +
-      "\"-\202\323\344\223\002\'\022%/openapi/v1/medicine_diagnosis" +
-      "/search\022i\n\023ChargeCreateTCharge\022\025.data.me" +
-      "dical.TCharge\032\034.data.medical.ChargeRespo" +
-      "nse\"\035\202\323\344\223\002\027\"\022/openapi/v1/charge:\001*\022\220\001\n\033S" +
-      "yncExternalTreatmentCharge\022(.openapi.v1." +
-      "ExternalTreatmentChargeParam\032\026.google.pr" +
-      "otobuf.Empty\"/\202\323\344\223\002)\"$/openapi/v1/extern" +
-      "alTreatment/charge:\001*\022x\n\024GetTChargeByThi" +
-      "rdIds\022\032.data.medical.ThirdRequest\032\037.data" +
-      ".medical.ListChargeRequest\"#\202\323\344\223\002\035\"\030/ope" +
-      "napi/v1/charge/third:\001*\022p\n\016RefundsTCharg" +
-      "e\022\034.data.medical.RefundsRequest\032\034.data.m" +
-      "edical.ChargeResponse\"\"\202\323\344\223\002\034\022\032/openapi/" +
-      "v1/charge/refunds\022v\n\016PaymentTCharge\022\037.da" +
-      "ta.medical.ListChargeRequest\032\034.data.medi" +
-      "cal.ChargeResponse\"%\202\323\344\223\002\037\032\032/openapi/v1/" +
-      "charge/payment:\001*\022z\n\020DepartmentCreate\022\'." +
-      "apollo.department.DepartmentAddRequest\032\026" +
-      ".google.protobuf.Empty\"%\202\323\344\223\002\037\"\032/openapi" +
-      "/v1/department/add:\001*\022\213\001\n\021SaveWebhookCon" +
-      "fig\0227.apollo.mechanism_model_config.Save" +
-      "WebhookConfigRequest\032\026.google.protobuf.E" +
-      "mpty\"%\202\323\344\223\002\037\"\032/openapi/v1/webhook_config" +
-      ":\001*\022\202\001\n\021SaveMechanismInfo\022..apollo.mecha" +
-      "nism_info.SaveMechanismInfoParams\032\026.goog" +
-      "le.protobuf.Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/m" +
-      "echanism_info:\001*\022\211\001\n\020OpenConsultation\022#." +
-      "openapi.v1.OpenConsultationRequest\032&.apo" +
-      "llo.open_consultation.Conversation\"(\202\323\344\223" +
-      "\002\"\"\035/openapi/v1/open_consultation:\001*\022\225\001\n" +
-      "\024GetSuWenAndHisReport\022\'.openapi.v1.GetSu" +
-      "WenAndHisReportRequest\032(.openapi.v1.GetS" +
-      "uWenAndHisReportResponse\"*\202\323\344\223\002$\"\037/opena" +
-      "pi/v1/report/summary_list:\001*BI\n\topenapiV" +
-      "1B\016OpenapiV1ClassZ,gitlab.yzygs.com/phys" +
-      "ician/idl/go/openapi/v1b\006proto3"
+      ".Content\022(\n\nbot_checks\030\n \003(\0132\024.openapi.v" +
+      "1.BotCheck\022\026\n\016mechanism_code\030\006 \001(\t\022\026\n\016me" +
+      "chanism_name\030\007 \001(\t\022\017\n\007dept_id\030\010 \001(\t\022\021\n\td" +
+      "ept_name\030\t \001(\t\"2\n\010BotCheck\022\020\n\010check_id\030\001" +
+      " \001(\t\022\024\n\014algo_version\030\002 \001(\t\"[\n\033GetSuWenAn" +
+      "dHisReportRequest\022\014\n\004uuid\030\001 \001(\t\022\r\n\005phone" +
+      "\030\002 \001(\t\022\014\n\004page\030\003 \001(\003\022\021\n\tpage_size\030\004 \001(\003\"" +
+      "V\n\034GetSuWenAndHisReportResponse\022\r\n\005total" +
+      "\030\001 \001(\003\022\'\n\007reports\030\002 \003(\0132\026.openapi.v1.Rep" +
+      "ortInfo\"\274\001\n\nReportInfo\022\021\n\treport_id\030\001 \001(" +
+      "\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\npatient_id\030\014 \001(\t\022" +
+      "\017\n\007pdf_url\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022\022\n\nchec" +
+      "k_type\030\005 \001(\003\022\023\n\013report_time\030\007 \001(\t\022\026\n\016rep" +
+      "ort_version\030\n \001(\t\022\023\n\013report_name\030\013 \001(\t2\365" +
+      "@\n\007Openapi\022V\n\004Auth\022\027.openapi.v1.AuthRequ" +
+      "est\032\030.openapi.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/" +
+      "openapi/v1/auth:\001*\022\202\001\n\013GetAuthCode\022\'.ope" +
+      "napi.v1.GenAuthorizationCodeRequest\032(.op" +
+      "enapi.v1.GenAuthorizationCodeResponse\" \202" +
+      "\323\344\223\002\032\"\025/openapi/v1/oidc/code:\001*\022t\n\022Creat" +
+      "eOrganization\022!.openapi.v1.CreateOrganiz" +
+      "ationReq\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035" +
+      "\"\030/openapi/v1/organization:\001*\022|\n\026UpdateO" +
+      "rganizationName\022%.openapi.v1.UpdateOrgan" +
+      "izationNameReq\032\026.google.protobuf.Empty\"#" +
+      "\202\323\344\223\002\035\032\030/openapi/v1/organization:\001*\022\226\001\n\r" +
+      "PatientCreate\0221.data.medical.CreateTMedi" +
+      "calRecordUserInfoRequest\0322.data.medical." +
+      "CreateTMedicalRecordUserInfoResponse\"\036\202\323" +
+      "\344\223\002\030\"\023/openapi/v1/patient:\001*\022\242\001\n\rPatient" +
+      "Update\0221.data.medical.UpdateTMedicalReco" +
+      "rdUserInfoRequest\0322.data.medical.UpdateT" +
+      "MedicalRecordUserInfoResponse\"*\202\323\344\223\002$\032\037/" +
+      "openapi/v1/patient/{patientId}:\001*\022\213\001\n\nPa" +
+      "tientGet\022..data.medical.GetTMedicalRecor" +
+      "dUserInfoRequest\032$.data.medical.TMedical" +
+      "RecordUserInfo\"\'\202\323\344\223\002!\022\037/openapi/v1/pati" +
+      "ent/{patientId}\022\215\001\n\013PatientList\0220.data.m" +
+      "edical.QueryTMedicalRecordUserInfoReques" +
+      "t\032/.data.medical.ListMedicalRecordUserIn" +
+      "foResponse\"\033\202\323\344\223\002\025\022\023/openapi/v1/patient\022" +
+      "\266\001\n\032PatientMedicalRecordCreate\0223.data.me" +
+      "dical.CreateTMedicalRecordOutpatientRequ" +
+      "est\0324.data.medical.CreateTMedicalRecordO" +
+      "utpatientResponse\"-\202\323\344\223\002\'\"\"/openapi/v1/p" +
+      "atient/medical/record:\001*\022\305\001\n\032PatientMedi" +
+      "calRecordUpdate\0223.data.medical.UpdateTMe" +
+      "dicalRecordOutpatientRequest\0324.data.medi" +
+      "cal.UpdateTMedicalRecordOutpatientRespon" +
+      "se\"<\202\323\344\223\0026\0321/openapi/v1/patient/medical/" +
+      "record/{outpatientId}:\001*\022\256\001\n\027PatientMedi" +
+      "calRecordGet\0220.data.medical.GetTMedicalR" +
+      "ecordOutpatientRequest\032&.data.medical.TM" +
+      "edicalRecordOutpatient\"9\202\323\344\223\0023\0221/openapi" +
+      "/v1/patient/medical/record/{outpatientId" +
+      "}\022\255\001\n\030PatientMedicalRecordList\0222.data.me" +
+      "dical.QueryTMedicalRecordOutpatientReque" +
+      "st\0321.data.medical.ListMedicalRecordOutpa" +
+      "tientResponse\"*\202\323\344\223\002$\022\"/openapi/v1/patie" +
+      "nt/medical/record\022\220\001\n\021MedicalRecordFile\022" +
+      "/.zeus.medical_record.UpdateMedicalRecor" +
+      "dRequest\032\026.google.protobuf.Empty\"2\202\323\344\223\002," +
+      "\"\'/openapi/v1/patient/medical/record/fil" +
+      "e:\001*\022z\n\023UpdateMedicalRecord\022$.apollo.med" +
+      "ical_record.MedicalRecord\032\026.google.proto" +
+      "buf.Empty\"%\202\323\344\223\002\037\032\032/openapi/v1/medical_r" +
+      "ecord:\001*\022\250\001\n\026CheckTypeFromMechanism\0223.ap" +
+      "ollo.mechanism_config.MechanismConfigLis" +
+      "tRequest\0324.apollo.mechanism_config.Mecha" +
+      "nismConfigListResponse\"#\202\323\344\223\002\035\022\033/openapi" +
+      "/v1/check/mechanism\022\205\001\n\030CheckReportFromM" +
+      "echanism\022 .apollo.report.MechanismCheckR" +
+      "eq\032\033.apollo.report.ListResponse\"*\202\323\344\223\002$\022" +
+      "\"/openapi/v1/check/mechanism/report\022\227\001\n\022" +
+      "CreatePatientCheck\0220.data.medical.Create" +
+      "TMedicalRecordInspectRequest\0321.data.medi" +
+      "cal.CreateTMedicalRecordInspectResponse\"" +
+      "\034\202\323\344\223\002\026\"\021/openapi/v1/check:\001*\022s\n\022CancelP" +
+      "atientCheck\022\034.device.CheckIdStatusReques" +
+      "t\032\035.device.CheckIdStatusResponse\" \202\323\344\223\002\032" +
+      "\022\030/openapi/v1/check/cancel\022Z\n\tCheckInfo\022" +
+      "\026.device.CheckIdRequest\032\025.device.CheckRe" +
+      "cordVo\"\036\202\323\344\223\002\030\022\026/openapi/v1/check/info\022u" +
+      "\n\tCheckList\022\".device.ClinicCheckQueryDto" +
+      "Request\032#.device.CheckInfoListVoPageResp" +
+      "onse\"\037\202\323\344\223\002\031\022\027/openapi/v1/check/query\022\225\001" +
+      "\n\034QueryEnableDeviceModelByType\022%.device." +
+      "QueryDeviceModelByTypeRequest\032&.device.Q" +
+      "ueryDeviceModelByTypeResponse\"&\202\323\344\223\002 \022\036/" +
+      "openapi/v1/device/enable_list\022\203\001\n\007GetLis" +
+      "t\022\034.data.medical.GetListRequest\032\035.data.m" +
+      "edical.GetListResponse\";\202\323\344\223\0025\0223/openapi" +
+      "/v1/infrared/medical/report/list/{check_" +
+      "id}\022\216\001\n\rInfraredImage\022&.data.medical.Get" +
+      "TInfraredCheckRequest\032\'.data.medical.Lis" +
+      "tInfraredCheckResponse\",\202\323\344\223\002&\022$/openapi" +
+      "/v1/infrared/check/{checkId}\022\200\001\n\rTPatien" +
+      "tImage\022%.data.medical.GetTPatientImageRe" +
+      "quest\032\033.data.medical.TPatientImage\"+\202\323\344\223" +
+      "\002%\022#/openapi/v1/patient/image/{checkId}\022" +
+      "q\n\016GetTAlgoRecord\022#.data.medical.GetTAlg" +
+      "oRecordRequest\032\031.data.medical.TAlgoRecor" +
+      "d\"\037\202\323\344\223\002\031\022\027/openapi/v1/algo/record\022\307\001\n(G" +
+      "etInfraredDetectionReportByOutpatientNo\022" +
+      "/.apollo.medical_record.GetByOutpatientN" +
+      "oRequest\032+.openapi.v1.InfraredDetectionR" +
+      "eportListResp\"=\202\323\344\223\0027\0225/openapi/v1/infra" +
+      "red/detection/report/{outpatient_no}\022\220\001\n" +
+      "\022GetTAlgoRecordData\022#.data.medical.GetTA" +
+      "lgoRecordRequest\032\".openapi.v1.GetTAlgoRe" +
+      "cordDataResp\"1\202\323\344\223\002+\022)/openapi/v1/algori" +
+      "thm/prescription/record\022\217\001\n\034ExternalTrea" +
+      "tmentPlanTypeGet\022\026.google.protobuf.Empty" +
+      "\032%.thallo.ExternalTreatmentPlanTypeResp\"" +
+      "0\202\323\344\223\002*\022(/openapi/v1/external_treatment_" +
+      "plan/type\022\216\001\n\036ExternalTreatmentPlanMecha" +
+      "nism\022\031.thallo.SearchPlanRequest\032\032.thallo" +
+      ".SearchPlanResponse\"5\202\323\344\223\002/\022-/openapi/v1" +
+      "/external_treatment_plan/mechanism\022\200\001\n\031E" +
+      "xternalTreatmentPlanList\022\027.thallo.ListPl" +
+      "anRequest\032\030.thallo.ListPlanResponse\"0\202\323\344" +
+      "\223\002*\022(/openapi/v1/external_treatment_plan" +
+      "/list\022\215\001\n\031ExternalTreatmentPlanInfo\022$.th" +
+      "allo.ExternalTreatmentPlanInfoReq\032\030.thal" +
+      "lo.ListPlanResponse\"0\202\323\344\223\002*\022(/openapi/v1" +
+      "/external_treatment_plan/info\022\213\001\n\033Extern" +
+      "alTreatmentPlanCreate\022\035.thallo.ExternalT" +
+      "reatmentPlan\032\035.thallo.ExternalTreatmentP" +
+      "lan\".\202\323\344\223\002(\"#/openapi/v1/external_treatm" +
+      "ent_plan:\001*\022\230\001\n\033ExternalTreatmentPlanCan" +
+      "cel\022&.thallo.ExternalTreatmentPlanCancel" +
+      "Req\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\0321/op" +
+      "enapi/v1/external_treatment_plan/cancel/" +
+      "{code}\022\206\001\n\030ExternalTreatmentEmpower\022\027.th" +
+      "allo.AuthorizeCreate\032\026.google.protobuf.E" +
+      "mpty\"9\202\323\344\223\0023\"./openapi/v1/external_treat" +
+      "ment_plan_allocation:\001*\022\215\001\n\037ExternalTrea" +
+      "tmentConsumableList\022\032.thallo.GetAuthList" +
+      "Request\032\033.thallo.GetAuthListResponse\"1\202\323" +
+      "\344\223\002+\022)/openapi/v1/external_consumable/au" +
+      "th/list\022\232\001\n\037ExternalTreatmentExecPlanCan" +
+      "cel\022\026.thallo.InvalidRequest\032\026.google.pro" +
+      "tobuf.Empty\"G\202\323\344\223\002A\"</openapi/v1/externa" +
+      "l_treatment_execution_plan/record/invali" +
+      "d:\001*\022\274\001\n\037ExternalTreatmentPlanListByType" +
+      "\022..thallo.ExternalTreatmentPlanListByTyp" +
+      "eRequest\032/.thallo.ExternalTreatmentPlanL" +
+      "istByTypeResponse\"8\202\323\344\223\0022\0220/openapi/v1/e" +
+      "xternal_treatment_plan/list_by_type\022\211\001\n\023" +
+      "MedicalReportDetail\022\036.data.medical.GetDe" +
+      "tailRequest\032#.openapi.v1.MedicalReportDe" +
+      "tailResp\"-\202\323\344\223\002\'\022%/openapi/v1/report/det" +
+      "ail/{report_id}\022\224\001\n\030InfraredMedicalRepor" +
+      "tPdf\022\036.data.medical.GetDetailRequest\032,.o" +
+      "penapi.v1.InfraredMedicalReportPdfRespon" +
+      "se\"*\202\323\344\223\002$\022\"/openapi/v1/report/pdf/{repo" +
+      "rt_id}\022\202\001\n\025InfraredMedicalReport\022\037.apoll" +
+      "o.report.GetByReportIdReq\032 .apollo.repor" +
+      "t.GetByReportIdResp\"&\202\323\344\223\002 \022\036/openapi/v1" +
+      "/report/{report_id}\022\243\001\n\031AddDeviceAndBind" +
+      "Mechanism\022,.openapi.v1.AddDeviceAndBindM" +
+      "echanismRequest\032-.openapi.v1.AddDeviceAn" +
+      "dBindMechanismResponse\")\202\323\344\223\002#\"\036/openapi" +
+      "/v1/device/create_bind:\001*\022c\n\014UnbindDevic" +
+      "e\022\025.device.UnBindRequest\032\026.device.UnBind" +
+      "Response\"$\202\323\344\223\002\036\"\031/openapi/v1/device/unb" +
+      "ind:\001*\022o\n\014UpdateDevice\022\033.device.UpdateDe" +
+      "viceRequest\032\034.device.UpdateDeviceRespons" +
+      "e\"$\202\323\344\223\002\036\"\031/openapi/v1/device/update:\001*\022" +
+      "\221\001\n\020GetMechanismInfo\022/.apollo.mechanism_" +
+      "info.QueryMechanismInfoParams\032(.apollo.m" +
+      "echanism_info.MechanismInfoItem\"\"\202\323\344\223\002\034\022" +
+      "\032/openapi/v1/mechanism/info\022u\n\016CreateOrU" +
+      "pdate\022\'.gaea.MedicamentStoreFromOutsideR" +
+      "equest\032\026.google.protobuf.Empty\"\"\202\323\344\223\002\034\"\027" +
+      "/openapi/v1/drug/update:\001*\022x\n\022CreatePres" +
+      "cription\022%.openapi.v1.CreatePrescription" +
+      "Request\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\"" +
+      "\030/openapi/v1/prescription:\001*\022\216\001\n\023Medical" +
+      "AdviceUpdate\022,.thallo.ExternalTreatmentM" +
+      "edicalAdviceDetail\032\034.thallo.CreateUpdate" +
+      "Response\"+\202\323\344\223\002%\" /openapi/v1/medicalAdv" +
+      "ice/update:\001*\022t\n\016SyndromeSearch\022\036.apollo" +
+      ".syndrome.SearchRequest\032\035.apollo.syndrom" +
+      "e.ListResponse\"#\202\323\344\223\002\035\022\033/openapi/v1/synd" +
+      "rome/search\022\233\001\n\027MedicineDiagnosisSearch\022" +
+      "(.apollo.medicine_diagnosis.SearchReques" +
+      "t\032\'.apollo.medicine_diagnosis.ListRespon" +
+      "se\"-\202\323\344\223\002\'\022%/openapi/v1/medicine_diagnos" +
+      "is/search\022i\n\023ChargeCreateTCharge\022\025.data." +
+      "medical.TCharge\032\034.data.medical.ChargeRes" +
+      "ponse\"\035\202\323\344\223\002\027\"\022/openapi/v1/charge:\001*\022\220\001\n" +
+      "\033SyncExternalTreatmentCharge\022(.openapi.v" +
+      "1.ExternalTreatmentChargeParam\032\026.google." +
+      "protobuf.Empty\"/\202\323\344\223\002)\"$/openapi/v1/exte" +
+      "rnalTreatment/charge:\001*\022x\n\024GetTChargeByT" +
+      "hirdIds\022\032.data.medical.ThirdRequest\032\037.da" +
+      "ta.medical.ListChargeRequest\"#\202\323\344\223\002\035\"\030/o" +
+      "penapi/v1/charge/third:\001*\022p\n\016RefundsTCha" +
+      "rge\022\034.data.medical.RefundsRequest\032\034.data" +
+      ".medical.ChargeResponse\"\"\202\323\344\223\002\034\022\032/openap" +
+      "i/v1/charge/refunds\022v\n\016PaymentTCharge\022\037." +
+      "data.medical.ListChargeRequest\032\034.data.me" +
+      "dical.ChargeResponse\"%\202\323\344\223\002\037\032\032/openapi/v" +
+      "1/charge/payment:\001*\022z\n\020DepartmentCreate\022" +
+      "\'.apollo.department.DepartmentAddRequest" +
+      "\032\026.google.protobuf.Empty\"%\202\323\344\223\002\037\"\032/opena" +
+      "pi/v1/department/add:\001*\022\213\001\n\021SaveWebhookC" +
+      "onfig\0227.apollo.mechanism_model_config.Sa" +
+      "veWebhookConfigRequest\032\026.google.protobuf" +
+      ".Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/webhook_conf" +
+      "ig:\001*\022\202\001\n\021SaveMechanismInfo\022..apollo.mec" +
+      "hanism_info.SaveMechanismInfoParams\032\026.go" +
+      "ogle.protobuf.Empty\"%\202\323\344\223\002\037\"\032/openapi/v1" +
+      "/mechanism_info:\001*\022\211\001\n\020OpenConsultation\022" +
+      "#.openapi.v1.OpenConsultationRequest\032&.a" +
+      "pollo.open_consultation.Conversation\"(\202\323" +
+      "\344\223\002\"\"\035/openapi/v1/open_consultation:\001*\022\225" +
+      "\001\n\024GetSuWenAndHisReport\022\'.openapi.v1.Get" +
+      "SuWenAndHisReportRequest\032(.openapi.v1.Ge" +
+      "tSuWenAndHisReportResponse\"*\202\323\344\223\002$\"\037/ope" +
+      "napi/v1/report/summary_list:\001*BI\n\topenap" +
+      "iV1B\016OpenapiV1ClassZ,gitlab.yzygs.com/ph" +
+      "ysician/idl/go/openapi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -25704,21 +26482,27 @@ public final class OpenapiV1Class {
     internal_static_openapi_v1_OpenConsultationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_OpenConsultationRequest_descriptor,
-        new java.lang.String[] { "Action", "OutpatientNo", "PatientId", "ConversationId", "Content", "Inspect", "MechanismCode", "MechanismName", "DeptId", "DeptName", });
-    internal_static_openapi_v1_GetSuWenAndHisReportRequest_descriptor =
+        new java.lang.String[] { "Action", "OutpatientNo", "PatientId", "ConversationId", "Content", "BotChecks", "MechanismCode", "MechanismName", "DeptId", "DeptName", });
+    internal_static_openapi_v1_BotCheck_descriptor =
       getDescriptor().getMessageTypes().get(18);
+    internal_static_openapi_v1_BotCheck_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_BotCheck_descriptor,
+        new java.lang.String[] { "CheckId", "AlgoVersion", });
+    internal_static_openapi_v1_GetSuWenAndHisReportRequest_descriptor =
+      getDescriptor().getMessageTypes().get(19);
     internal_static_openapi_v1_GetSuWenAndHisReportRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_GetSuWenAndHisReportRequest_descriptor,
         new java.lang.String[] { "Uuid", "Phone", "Page", "PageSize", });
     internal_static_openapi_v1_GetSuWenAndHisReportResponse_descriptor =
-      getDescriptor().getMessageTypes().get(19);
+      getDescriptor().getMessageTypes().get(20);
     internal_static_openapi_v1_GetSuWenAndHisReportResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_GetSuWenAndHisReportResponse_descriptor,
         new java.lang.String[] { "Total", "Reports", });
     internal_static_openapi_v1_ReportInfo_descriptor =
-      getDescriptor().getMessageTypes().get(20);
+      getDescriptor().getMessageTypes().get(21);
     internal_static_openapi_v1_ReportInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_ReportInfo_descriptor,
