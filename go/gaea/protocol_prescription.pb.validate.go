@@ -1794,3 +1794,111 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ProtocolPrescriptionModifyRequestValidationError{}
+
+// Validate checks the field values on FrequencyVOResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *FrequencyVOResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on FrequencyVOResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// FrequencyVOResponseMultiError, or nil if none found.
+func (m *FrequencyVOResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *FrequencyVOResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	// no validation rules for Unit
+
+	if len(errors) > 0 {
+		return FrequencyVOResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// FrequencyVOResponseMultiError is an error wrapping multiple validation
+// errors returned by FrequencyVOResponse.ValidateAll() if the designated
+// constraints aren't met.
+type FrequencyVOResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m FrequencyVOResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m FrequencyVOResponseMultiError) AllErrors() []error { return m }
+
+// FrequencyVOResponseValidationError is the validation error returned by
+// FrequencyVOResponse.Validate if the designated constraints aren't met.
+type FrequencyVOResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e FrequencyVOResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e FrequencyVOResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e FrequencyVOResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e FrequencyVOResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e FrequencyVOResponseValidationError) ErrorName() string {
+	return "FrequencyVOResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e FrequencyVOResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sFrequencyVOResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = FrequencyVOResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = FrequencyVOResponseValidationError{}

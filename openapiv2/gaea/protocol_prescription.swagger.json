@@ -16,6 +16,29 @@
     "application/json"
   ],
   "paths": {
+    "/v1/protocol_prescription/getFrequencyList": {
+      "get": {
+        "summary": "频次查询接口",
+        "operationId": "ProtocolPrescriptionService_GetFrequencyList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaFrequencyVOResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "ProtocolPrescriptionService"
+        ]
+      }
+    },
     "/v1/protocol_prescription/getSingle": {
       "get": {
         "summary": "获取单个记录",
@@ -184,6 +207,23 @@
     }
   },
   "definitions": {
+    "gaeaFrequencyVOResponse": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        }
+      }
+    },
     "gaeaProtocolDepartmentAddDtO": {
       "type": "object",
       "properties": {

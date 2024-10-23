@@ -170,6 +170,37 @@ public final class ProtocolPrescriptionServiceGrpc {
     return getUpdateDataMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      gaea.ProtocolPrescription.FrequencyVOResponse> getGetFrequencyListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetFrequencyList",
+      requestType = com.google.protobuf.Empty.class,
+      responseType = gaea.ProtocolPrescription.FrequencyVOResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      gaea.ProtocolPrescription.FrequencyVOResponse> getGetFrequencyListMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, gaea.ProtocolPrescription.FrequencyVOResponse> getGetFrequencyListMethod;
+    if ((getGetFrequencyListMethod = ProtocolPrescriptionServiceGrpc.getGetFrequencyListMethod) == null) {
+      synchronized (ProtocolPrescriptionServiceGrpc.class) {
+        if ((getGetFrequencyListMethod = ProtocolPrescriptionServiceGrpc.getGetFrequencyListMethod) == null) {
+          ProtocolPrescriptionServiceGrpc.getGetFrequencyListMethod = getGetFrequencyListMethod =
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, gaea.ProtocolPrescription.FrequencyVOResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetFrequencyList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.ProtocolPrescription.FrequencyVOResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ProtocolPrescriptionServiceMethodDescriptorSupplier("GetFrequencyList"))
+              .build();
+        }
+      }
+    }
+    return getGetFrequencyListMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -268,6 +299,16 @@ public final class ProtocolPrescriptionServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateDataMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 频次查询接口
+     * </pre>
+     */
+    public void getFrequencyList(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<gaea.ProtocolPrescription.FrequencyVOResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetFrequencyListMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -305,6 +346,13 @@ public final class ProtocolPrescriptionServiceGrpc {
                 gaea.ProtocolPrescription.ProtocolPrescriptionModifyRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_UPDATE_DATA)))
+          .addMethod(
+            getGetFrequencyListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                com.google.protobuf.Empty,
+                gaea.ProtocolPrescription.FrequencyVOResponse>(
+                  this, METHODID_GET_FREQUENCY_LIST)))
           .build();
     }
   }
@@ -377,6 +425,17 @@ public final class ProtocolPrescriptionServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdateDataMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 频次查询接口
+     * </pre>
+     */
+    public void getFrequencyList(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<gaea.ProtocolPrescription.FrequencyVOResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetFrequencyListMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -441,6 +500,16 @@ public final class ProtocolPrescriptionServiceGrpc {
     public com.google.protobuf.Empty updateData(gaea.ProtocolPrescription.ProtocolPrescriptionModifyRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdateDataMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 频次查询接口
+     * </pre>
+     */
+    public gaea.ProtocolPrescription.FrequencyVOResponse getFrequencyList(com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetFrequencyListMethod(), getCallOptions(), request);
     }
   }
 
@@ -512,6 +581,17 @@ public final class ProtocolPrescriptionServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdateDataMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 频次查询接口
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.ProtocolPrescription.FrequencyVOResponse> getFrequencyList(
+        com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetFrequencyListMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_QUERY_PAGE = 0;
@@ -519,6 +599,7 @@ public final class ProtocolPrescriptionServiceGrpc {
   private static final int METHODID_DELETE_PROTOCOL_PRESCRIPTION = 2;
   private static final int METHODID_SAVE_DATA = 3;
   private static final int METHODID_UPDATE_DATA = 4;
+  private static final int METHODID_GET_FREQUENCY_LIST = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -556,6 +637,10 @@ public final class ProtocolPrescriptionServiceGrpc {
         case METHODID_UPDATE_DATA:
           serviceImpl.updateData((gaea.ProtocolPrescription.ProtocolPrescriptionModifyRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_GET_FREQUENCY_LIST:
+          serviceImpl.getFrequencyList((com.google.protobuf.Empty) request,
+              (io.grpc.stub.StreamObserver<gaea.ProtocolPrescription.FrequencyVOResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -623,6 +708,7 @@ public final class ProtocolPrescriptionServiceGrpc {
               .addMethod(getDeleteProtocolPrescriptionMethod())
               .addMethod(getSaveDataMethod())
               .addMethod(getUpdateDataMethod())
+              .addMethod(getGetFrequencyListMethod())
               .build();
         }
       }

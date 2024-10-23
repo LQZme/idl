@@ -20569,6 +20569,29 @@
 				]
 			}
 		},
+		"/v1/protocol_prescription/getFrequencyList": {
+			"get": {
+				"operationId": "ProtocolPrescriptionService_GetFrequencyList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaFrequencyVOResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "频次查询接口",
+				"tags": [
+					"ProtocolPrescriptionService"
+				]
+			}
+		},
 		"/v1/protocol_prescription/getSingle": {
 			"get": {
 				"operationId": "ProtocolPrescriptionService_GetSingle",
@@ -33908,6 +33931,23 @@
 				"flag": {
 					"title": "状态",
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaFrequencyVOResponse": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
 				}
 			},
 			"type": "object"

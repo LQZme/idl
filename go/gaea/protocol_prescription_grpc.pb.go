@@ -33,6 +33,8 @@ type ProtocolPrescriptionServiceClient interface {
 	SaveData(ctx context.Context, in *ProtocolPrescriptionAddRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新协定方
 	UpdateData(ctx context.Context, in *ProtocolPrescriptionModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 频次查询接口
+	GetFrequencyList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*FrequencyVOResponse, error)
 }
 
 type protocolPrescriptionServiceClient struct {
@@ -88,6 +90,15 @@ func (c *protocolPrescriptionServiceClient) UpdateData(ctx context.Context, in *
 	return out, nil
 }
 
+func (c *protocolPrescriptionServiceClient) GetFrequencyList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*FrequencyVOResponse, error) {
+	out := new(FrequencyVOResponse)
+	err := c.cc.Invoke(ctx, "/gaea.ProtocolPrescriptionService/GetFrequencyList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ProtocolPrescriptionServiceServer is the server API for ProtocolPrescriptionService service.
 // All implementations must embed UnimplementedProtocolPrescriptionServiceServer
 // for forward compatibility
@@ -102,6 +113,8 @@ type ProtocolPrescriptionServiceServer interface {
 	SaveData(context.Context, *ProtocolPrescriptionAddRequest) (*emptypb.Empty, error)
 	// 更新协定方
 	UpdateData(context.Context, *ProtocolPrescriptionModifyRequest) (*emptypb.Empty, error)
+	// 频次查询接口
+	GetFrequencyList(context.Context, *emptypb.Empty) (*FrequencyVOResponse, error)
 	mustEmbedUnimplementedProtocolPrescriptionServiceServer()
 }
 
@@ -123,6 +136,9 @@ func (UnimplementedProtocolPrescriptionServiceServer) SaveData(context.Context, 
 }
 func (UnimplementedProtocolPrescriptionServiceServer) UpdateData(context.Context, *ProtocolPrescriptionModifyRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateData not implemented")
+}
+func (UnimplementedProtocolPrescriptionServiceServer) GetFrequencyList(context.Context, *emptypb.Empty) (*FrequencyVOResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetFrequencyList not implemented")
 }
 func (UnimplementedProtocolPrescriptionServiceServer) mustEmbedUnimplementedProtocolPrescriptionServiceServer() {
 }
@@ -228,6 +244,24 @@ func _ProtocolPrescriptionService_UpdateData_Handler(srv interface{}, ctx contex
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ProtocolPrescriptionService_GetFrequencyList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ProtocolPrescriptionServiceServer).GetFrequencyList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/gaea.ProtocolPrescriptionService/GetFrequencyList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ProtocolPrescriptionServiceServer).GetFrequencyList(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ProtocolPrescriptionService_ServiceDesc is the grpc.ServiceDesc for ProtocolPrescriptionService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -254,6 +288,10 @@ var ProtocolPrescriptionService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "UpdateData",
 			Handler:    _ProtocolPrescriptionService_UpdateData_Handler,
+		},
+		{
+			MethodName: "GetFrequencyList",
+			Handler:    _ProtocolPrescriptionService_GetFrequencyList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
