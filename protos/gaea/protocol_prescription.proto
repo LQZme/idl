@@ -47,6 +47,13 @@ service ProtocolPrescriptionService {
       body: "*"
     };
   };
+
+  // 频次查询接口
+  rpc GetFrequencyList(google.protobuf.Empty) returns(FrequencyVOResponse) {
+    option (google.api.http) = {
+      get: "/v1/protocol_prescription/getFrequencyList"
+    };
+  };
 }
 
 message ProtocolPrescriptionPageRequest{
@@ -283,5 +290,14 @@ message ProtocolPrescriptionModifyRequest{
   //药品集合
   repeated ProtocolDrugAddDtO drugList = 16;
 
+}
+
+message FrequencyVOResponse{
+  // 编码
+  string code = 1;
+  // 名称
+  string name = 2;
+  // 单位
+  string unit = 3;
 }
 
