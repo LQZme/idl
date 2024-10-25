@@ -1,9 +1,9 @@
 syntax = "proto3";
 
-package zeus.common_diseases;
+package apollo.common_diseases;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/common_diseases";
-option java_package = "zeus.common_diseases";
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/common_diseases";
+option java_package = "apollo.common_diseases";
 option java_outer_classname = "CommonDiseasesOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
