@@ -106,13 +106,13 @@ message PrescriptionRecommendResponse {
 
 message PrescriptionItem {
   Item disease_info = 1; //中医诊断信息集
-  repeated PrescriptionInfo items = 2;
+  repeated PrescriptionInfo prescription_info = 2;
 }
 
 message PrescriptionInfo {
   string syndrome_code = 1; // 证型编码
   string syndrome_name = 2; // 证型名称
-  repeated Prescription prescriptions = 3; // 处方信息集
+  repeated Prescription prescription = 3; // 处方信息集
 }
 
 message Prescription {
