@@ -1494,7 +1494,7 @@ func (m *PrescriptionItem) validate(all bool) error {
 		}
 	}
 
-	for idx, item := range m.GetItems() {
+	for idx, item := range m.GetPrescriptionInfo() {
 		_, _ = idx, item
 
 		if all {
@@ -1502,7 +1502,7 @@ func (m *PrescriptionItem) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, PrescriptionItemValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
+						field:  fmt.Sprintf("PrescriptionInfo[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1510,7 +1510,7 @@ func (m *PrescriptionItem) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, PrescriptionItemValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
+						field:  fmt.Sprintf("PrescriptionInfo[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1519,7 +1519,7 @@ func (m *PrescriptionItem) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return PrescriptionItemValidationError{
-					field:  fmt.Sprintf("Items[%v]", idx),
+					field:  fmt.Sprintf("PrescriptionInfo[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -1632,7 +1632,7 @@ func (m *PrescriptionInfo) validate(all bool) error {
 
 	// no validation rules for SyndromeName
 
-	for idx, item := range m.GetPrescriptions() {
+	for idx, item := range m.GetPrescription() {
 		_, _ = idx, item
 
 		if all {
@@ -1640,7 +1640,7 @@ func (m *PrescriptionInfo) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, PrescriptionInfoValidationError{
-						field:  fmt.Sprintf("Prescriptions[%v]", idx),
+						field:  fmt.Sprintf("Prescription[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1648,7 +1648,7 @@ func (m *PrescriptionInfo) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, PrescriptionInfoValidationError{
-						field:  fmt.Sprintf("Prescriptions[%v]", idx),
+						field:  fmt.Sprintf("Prescription[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1657,7 +1657,7 @@ func (m *PrescriptionInfo) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return PrescriptionInfoValidationError{
-					field:  fmt.Sprintf("Prescriptions[%v]", idx),
+					field:  fmt.Sprintf("Prescription[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}

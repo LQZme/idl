@@ -356,7 +356,7 @@
           "type": "string",
           "title": "证型名称"
         },
-        "prescriptions": {
+        "prescription": {
           "type": "array",
           "items": {
             "type": "object",
@@ -373,7 +373,7 @@
           "$ref": "#/definitions/common_diseasesItem",
           "title": "中医诊断信息集"
         },
-        "items": {
+        "prescription_info": {
           "type": "array",
           "items": {
             "type": "object",

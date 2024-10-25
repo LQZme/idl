@@ -28883,7 +28883,7 @@
 		},
 		"common_diseasesPrescriptionInfo": {
 			"properties": {
-				"prescriptions": {
+				"prescription": {
 					"items": {
 						"$ref": "#/definitions/common_diseasesPrescription",
 						"type": "object"
@@ -28908,7 +28908,7 @@
 					"$ref": "#/definitions/common_diseasesItem",
 					"title": "中医诊断信息集"
 				},
-				"items": {
+				"prescription_info": {
 					"items": {
 						"$ref": "#/definitions/common_diseasesPrescriptionInfo",
 						"type": "object"

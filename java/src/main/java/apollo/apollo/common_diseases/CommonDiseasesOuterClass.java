@@ -12316,27 +12316,27 @@ public final class CommonDiseasesOuterClass {
     apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder getDiseaseInfoOrBuilder();
 
     /**
-     * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+     * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
      */
     java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo> 
-        getItemsList();
+        getPrescriptionInfoList();
     /**
-     * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+     * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
      */
-    apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo getItems(int index);
+    apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo getPrescriptionInfo(int index);
     /**
-     * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+     * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
      */
-    int getItemsCount();
+    int getPrescriptionInfoCount();
     /**
-     * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+     * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
      */
     java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfoOrBuilder> 
-        getItemsOrBuilderList();
+        getPrescriptionInfoOrBuilderList();
     /**
-     * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+     * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
      */
-    apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfoOrBuilder getItemsOrBuilder(
+    apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfoOrBuilder getPrescriptionInfoOrBuilder(
         int index);
   }
   /**
@@ -12352,7 +12352,7 @@ public final class CommonDiseasesOuterClass {
       super(builder);
     }
     private PrescriptionItem() {
-      items_ = java.util.Collections.emptyList();
+      prescriptionInfo_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -12413,45 +12413,45 @@ public final class CommonDiseasesOuterClass {
       return diseaseInfo_ == null ? apollo.common_diseases.CommonDiseasesOuterClass.Item.getDefaultInstance() : diseaseInfo_;
     }
 
-    public static final int ITEMS_FIELD_NUMBER = 2;
+    public static final int PRESCRIPTION_INFO_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo> items_;
+    private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo> prescriptionInfo_;
     /**
-     * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+     * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo> getItemsList() {
-      return items_;
+    public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo> getPrescriptionInfoList() {
+      return prescriptionInfo_;
     }
     /**
-     * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+     * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfoOrBuilder> 
-        getItemsOrBuilderList() {
-      return items_;
+        getPrescriptionInfoOrBuilderList() {
+      return prescriptionInfo_;
     }
     /**
-     * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+     * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
      */
     @java.lang.Override
-    public int getItemsCount() {
-      return items_.size();
+    public int getPrescriptionInfoCount() {
+      return prescriptionInfo_.size();
     }
     /**
-     * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+     * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
      */
     @java.lang.Override
-    public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo getItems(int index) {
-      return items_.get(index);
+    public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo getPrescriptionInfo(int index) {
+      return prescriptionInfo_.get(index);
     }
     /**
-     * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+     * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
      */
     @java.lang.Override
-    public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfoOrBuilder getItemsOrBuilder(
+    public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfoOrBuilder getPrescriptionInfoOrBuilder(
         int index) {
-      return items_.get(index);
+      return prescriptionInfo_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -12471,8 +12471,8 @@ public final class CommonDiseasesOuterClass {
       if (diseaseInfo_ != null) {
         output.writeMessage(1, getDiseaseInfo());
       }
-      for (int i = 0; i < items_.size(); i++) {
-        output.writeMessage(2, items_.get(i));
+      for (int i = 0; i < prescriptionInfo_.size(); i++) {
+        output.writeMessage(2, prescriptionInfo_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -12487,9 +12487,9 @@ public final class CommonDiseasesOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, getDiseaseInfo());
       }
-      for (int i = 0; i < items_.size(); i++) {
+      for (int i = 0; i < prescriptionInfo_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, items_.get(i));
+          .computeMessageSize(2, prescriptionInfo_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -12511,8 +12511,8 @@ public final class CommonDiseasesOuterClass {
         if (!getDiseaseInfo()
             .equals(other.getDiseaseInfo())) return false;
       }
-      if (!getItemsList()
-          .equals(other.getItemsList())) return false;
+      if (!getPrescriptionInfoList()
+          .equals(other.getPrescriptionInfoList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12528,9 +12528,9 @@ public final class CommonDiseasesOuterClass {
         hash = (37 * hash) + DISEASE_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getDiseaseInfo().hashCode();
       }
-      if (getItemsCount() > 0) {
-        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
-        hash = (53 * hash) + getItemsList().hashCode();
+      if (getPrescriptionInfoCount() > 0) {
+        hash = (37 * hash) + PRESCRIPTION_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getPrescriptionInfoList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -12668,11 +12668,11 @@ public final class CommonDiseasesOuterClass {
           diseaseInfoBuilder_.dispose();
           diseaseInfoBuilder_ = null;
         }
-        if (itemsBuilder_ == null) {
-          items_ = java.util.Collections.emptyList();
+        if (prescriptionInfoBuilder_ == null) {
+          prescriptionInfo_ = java.util.Collections.emptyList();
         } else {
-          items_ = null;
-          itemsBuilder_.clear();
+          prescriptionInfo_ = null;
+          prescriptionInfoBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
         return this;
@@ -12708,14 +12708,14 @@ public final class CommonDiseasesOuterClass {
       }
 
       private void buildPartialRepeatedFields(apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionItem result) {
-        if (itemsBuilder_ == null) {
+        if (prescriptionInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0)) {
-            items_ = java.util.Collections.unmodifiableList(items_);
+            prescriptionInfo_ = java.util.Collections.unmodifiableList(prescriptionInfo_);
             bitField0_ = (bitField0_ & ~0x00000002);
           }
-          result.items_ = items_;
+          result.prescriptionInfo_ = prescriptionInfo_;
         } else {
-          result.items_ = itemsBuilder_.build();
+          result.prescriptionInfo_ = prescriptionInfoBuilder_.build();
         }
       }
 
@@ -12775,29 +12775,29 @@ public final class CommonDiseasesOuterClass {
         if (other.hasDiseaseInfo()) {
           mergeDiseaseInfo(other.getDiseaseInfo());
         }
-        if (itemsBuilder_ == null) {
-          if (!other.items_.isEmpty()) {
-            if (items_.isEmpty()) {
-              items_ = other.items_;
+        if (prescriptionInfoBuilder_ == null) {
+          if (!other.prescriptionInfo_.isEmpty()) {
+            if (prescriptionInfo_.isEmpty()) {
+              prescriptionInfo_ = other.prescriptionInfo_;
               bitField0_ = (bitField0_ & ~0x00000002);
             } else {
-              ensureItemsIsMutable();
-              items_.addAll(other.items_);
+              ensurePrescriptionInfoIsMutable();
+              prescriptionInfo_.addAll(other.prescriptionInfo_);
             }
             onChanged();
           }
         } else {
-          if (!other.items_.isEmpty()) {
-            if (itemsBuilder_.isEmpty()) {
-              itemsBuilder_.dispose();
-              itemsBuilder_ = null;
-              items_ = other.items_;
+          if (!other.prescriptionInfo_.isEmpty()) {
+            if (prescriptionInfoBuilder_.isEmpty()) {
+              prescriptionInfoBuilder_.dispose();
+              prescriptionInfoBuilder_ = null;
+              prescriptionInfo_ = other.prescriptionInfo_;
               bitField0_ = (bitField0_ & ~0x00000002);
-              itemsBuilder_ = 
+              prescriptionInfoBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getItemsFieldBuilder() : null;
+                   getPrescriptionInfoFieldBuilder() : null;
             } else {
-              itemsBuilder_.addAllMessages(other.items_);
+              prescriptionInfoBuilder_.addAllMessages(other.prescriptionInfo_);
             }
           }
         }
@@ -12839,11 +12839,11 @@ public final class CommonDiseasesOuterClass {
                     input.readMessage(
                         apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.parser(),
                         extensionRegistry);
-                if (itemsBuilder_ == null) {
-                  ensureItemsIsMutable();
-                  items_.add(m);
+                if (prescriptionInfoBuilder_ == null) {
+                  ensurePrescriptionInfoIsMutable();
+                  prescriptionInfo_.add(m);
                 } else {
-                  itemsBuilder_.addMessage(m);
+                  prescriptionInfoBuilder_.addMessage(m);
                 }
                 break;
               } // case 18
@@ -13019,244 +13019,244 @@ public final class CommonDiseasesOuterClass {
         return diseaseInfoBuilder_;
       }
 
-      private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo> items_ =
+      private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo> prescriptionInfo_ =
         java.util.Collections.emptyList();
-      private void ensureItemsIsMutable() {
+      private void ensurePrescriptionInfoIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          items_ = new java.util.ArrayList<apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo>(items_);
+          prescriptionInfo_ = new java.util.ArrayList<apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo>(prescriptionInfo_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.Builder, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfoOrBuilder> itemsBuilder_;
+          apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.Builder, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfoOrBuilder> prescriptionInfoBuilder_;
 
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo> getItemsList() {
-        if (itemsBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(items_);
+      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo> getPrescriptionInfoList() {
+        if (prescriptionInfoBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(prescriptionInfo_);
         } else {
-          return itemsBuilder_.getMessageList();
+          return prescriptionInfoBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public int getItemsCount() {
-        if (itemsBuilder_ == null) {
-          return items_.size();
+      public int getPrescriptionInfoCount() {
+        if (prescriptionInfoBuilder_ == null) {
+          return prescriptionInfo_.size();
         } else {
-          return itemsBuilder_.getCount();
+          return prescriptionInfoBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo getItems(int index) {
-        if (itemsBuilder_ == null) {
-          return items_.get(index);
+      public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo getPrescriptionInfo(int index) {
+        if (prescriptionInfoBuilder_ == null) {
+          return prescriptionInfo_.get(index);
         } else {
-          return itemsBuilder_.getMessage(index);
+          return prescriptionInfoBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public Builder setItems(
+      public Builder setPrescriptionInfo(
           int index, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo value) {
-        if (itemsBuilder_ == null) {
+        if (prescriptionInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureItemsIsMutable();
-          items_.set(index, value);
+          ensurePrescriptionInfoIsMutable();
+          prescriptionInfo_.set(index, value);
           onChanged();
         } else {
-          itemsBuilder_.setMessage(index, value);
+          prescriptionInfoBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public Builder setItems(
+      public Builder setPrescriptionInfo(
           int index, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.set(index, builderForValue.build());
+        if (prescriptionInfoBuilder_ == null) {
+          ensurePrescriptionInfoIsMutable();
+          prescriptionInfo_.set(index, builderForValue.build());
           onChanged();
         } else {
-          itemsBuilder_.setMessage(index, builderForValue.build());
+          prescriptionInfoBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public Builder addItems(apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo value) {
-        if (itemsBuilder_ == null) {
+      public Builder addPrescriptionInfo(apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo value) {
+        if (prescriptionInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureItemsIsMutable();
-          items_.add(value);
+          ensurePrescriptionInfoIsMutable();
+          prescriptionInfo_.add(value);
           onChanged();
         } else {
-          itemsBuilder_.addMessage(value);
+          prescriptionInfoBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public Builder addItems(
+      public Builder addPrescriptionInfo(
           int index, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo value) {
-        if (itemsBuilder_ == null) {
+        if (prescriptionInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureItemsIsMutable();
-          items_.add(index, value);
+          ensurePrescriptionInfoIsMutable();
+          prescriptionInfo_.add(index, value);
           onChanged();
         } else {
-          itemsBuilder_.addMessage(index, value);
+          prescriptionInfoBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public Builder addItems(
+      public Builder addPrescriptionInfo(
           apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.add(builderForValue.build());
+        if (prescriptionInfoBuilder_ == null) {
+          ensurePrescriptionInfoIsMutable();
+          prescriptionInfo_.add(builderForValue.build());
           onChanged();
         } else {
-          itemsBuilder_.addMessage(builderForValue.build());
+          prescriptionInfoBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public Builder addItems(
+      public Builder addPrescriptionInfo(
           int index, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.add(index, builderForValue.build());
+        if (prescriptionInfoBuilder_ == null) {
+          ensurePrescriptionInfoIsMutable();
+          prescriptionInfo_.add(index, builderForValue.build());
           onChanged();
         } else {
-          itemsBuilder_.addMessage(index, builderForValue.build());
+          prescriptionInfoBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public Builder addAllItems(
+      public Builder addAllPrescriptionInfo(
           java.lang.Iterable<? extends apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo> values) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
+        if (prescriptionInfoBuilder_ == null) {
+          ensurePrescriptionInfoIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, items_);
+              values, prescriptionInfo_);
           onChanged();
         } else {
-          itemsBuilder_.addAllMessages(values);
+          prescriptionInfoBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public Builder clearItems() {
-        if (itemsBuilder_ == null) {
-          items_ = java.util.Collections.emptyList();
+      public Builder clearPrescriptionInfo() {
+        if (prescriptionInfoBuilder_ == null) {
+          prescriptionInfo_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
-          itemsBuilder_.clear();
+          prescriptionInfoBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public Builder removeItems(int index) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.remove(index);
+      public Builder removePrescriptionInfo(int index) {
+        if (prescriptionInfoBuilder_ == null) {
+          ensurePrescriptionInfoIsMutable();
+          prescriptionInfo_.remove(index);
           onChanged();
         } else {
-          itemsBuilder_.remove(index);
+          prescriptionInfoBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.Builder getItemsBuilder(
+      public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.Builder getPrescriptionInfoBuilder(
           int index) {
-        return getItemsFieldBuilder().getBuilder(index);
+        return getPrescriptionInfoFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfoOrBuilder getItemsOrBuilder(
+      public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfoOrBuilder getPrescriptionInfoOrBuilder(
           int index) {
-        if (itemsBuilder_ == null) {
-          return items_.get(index);  } else {
-          return itemsBuilder_.getMessageOrBuilder(index);
+        if (prescriptionInfoBuilder_ == null) {
+          return prescriptionInfo_.get(index);  } else {
+          return prescriptionInfoBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
       public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfoOrBuilder> 
-           getItemsOrBuilderList() {
-        if (itemsBuilder_ != null) {
-          return itemsBuilder_.getMessageOrBuilderList();
+           getPrescriptionInfoOrBuilderList() {
+        if (prescriptionInfoBuilder_ != null) {
+          return prescriptionInfoBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(items_);
+          return java.util.Collections.unmodifiableList(prescriptionInfo_);
         }
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.Builder addItemsBuilder() {
-        return getItemsFieldBuilder().addBuilder(
+      public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.Builder addPrescriptionInfoBuilder() {
+        return getPrescriptionInfoFieldBuilder().addBuilder(
             apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.Builder addItemsBuilder(
+      public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.Builder addPrescriptionInfoBuilder(
           int index) {
-        return getItemsFieldBuilder().addBuilder(
+        return getPrescriptionInfoFieldBuilder().addBuilder(
             index, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.common_diseases.PrescriptionInfo items = 2;</code>
+       * <code>repeated .apollo.common_diseases.PrescriptionInfo prescription_info = 2;</code>
        */
       public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.Builder> 
-           getItemsBuilderList() {
-        return getItemsFieldBuilder().getBuilderList();
+           getPrescriptionInfoBuilderList() {
+        return getPrescriptionInfoFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
           apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.Builder, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfoOrBuilder> 
-          getItemsFieldBuilder() {
-        if (itemsBuilder_ == null) {
-          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+          getPrescriptionInfoFieldBuilder() {
+        if (prescriptionInfoBuilder_ == null) {
+          prescriptionInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo.Builder, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfoOrBuilder>(
-                  items_,
+                  prescriptionInfo_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
-          items_ = null;
+          prescriptionInfo_ = null;
         }
-        return itemsBuilder_;
+        return prescriptionInfoBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -13371,43 +13371,43 @@ public final class CommonDiseasesOuterClass {
      * 处方信息集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+     * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
      */
     java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Prescription> 
-        getPrescriptionsList();
+        getPrescriptionList();
     /**
      * <pre>
      * 处方信息集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+     * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
      */
-    apollo.common_diseases.CommonDiseasesOuterClass.Prescription getPrescriptions(int index);
+    apollo.common_diseases.CommonDiseasesOuterClass.Prescription getPrescription(int index);
     /**
      * <pre>
      * 处方信息集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+     * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
      */
-    int getPrescriptionsCount();
+    int getPrescriptionCount();
     /**
      * <pre>
      * 处方信息集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+     * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
      */
     java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionOrBuilder> 
-        getPrescriptionsOrBuilderList();
+        getPrescriptionOrBuilderList();
     /**
      * <pre>
      * 处方信息集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+     * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
      */
-    apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionOrBuilder getPrescriptionsOrBuilder(
+    apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionOrBuilder getPrescriptionOrBuilder(
         int index);
   }
   /**
@@ -13425,7 +13425,7 @@ public final class CommonDiseasesOuterClass {
     private PrescriptionInfo() {
       syndromeCode_ = "";
       syndromeName_ = "";
-      prescriptions_ = java.util.Collections.emptyList();
+      prescription_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -13542,65 +13542,65 @@ public final class CommonDiseasesOuterClass {
       }
     }
 
-    public static final int PRESCRIPTIONS_FIELD_NUMBER = 3;
+    public static final int PRESCRIPTION_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Prescription> prescriptions_;
+    private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Prescription> prescription_;
     /**
      * <pre>
      * 处方信息集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+     * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Prescription> getPrescriptionsList() {
-      return prescriptions_;
+    public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Prescription> getPrescriptionList() {
+      return prescription_;
     }
     /**
      * <pre>
      * 处方信息集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+     * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionOrBuilder> 
-        getPrescriptionsOrBuilderList() {
-      return prescriptions_;
+        getPrescriptionOrBuilderList() {
+      return prescription_;
     }
     /**
      * <pre>
      * 处方信息集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+     * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
      */
     @java.lang.Override
-    public int getPrescriptionsCount() {
-      return prescriptions_.size();
+    public int getPrescriptionCount() {
+      return prescription_.size();
     }
     /**
      * <pre>
      * 处方信息集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+     * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
      */
     @java.lang.Override
-    public apollo.common_diseases.CommonDiseasesOuterClass.Prescription getPrescriptions(int index) {
-      return prescriptions_.get(index);
+    public apollo.common_diseases.CommonDiseasesOuterClass.Prescription getPrescription(int index) {
+      return prescription_.get(index);
     }
     /**
      * <pre>
      * 处方信息集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+     * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
      */
     @java.lang.Override
-    public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionOrBuilder getPrescriptionsOrBuilder(
+    public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionOrBuilder getPrescriptionOrBuilder(
         int index) {
-      return prescriptions_.get(index);
+      return prescription_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -13623,8 +13623,8 @@ public final class CommonDiseasesOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndromeName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, syndromeName_);
       }
-      for (int i = 0; i < prescriptions_.size(); i++) {
-        output.writeMessage(3, prescriptions_.get(i));
+      for (int i = 0; i < prescription_.size(); i++) {
+        output.writeMessage(3, prescription_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -13641,9 +13641,9 @@ public final class CommonDiseasesOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndromeName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, syndromeName_);
       }
-      for (int i = 0; i < prescriptions_.size(); i++) {
+      for (int i = 0; i < prescription_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, prescriptions_.get(i));
+          .computeMessageSize(3, prescription_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -13664,8 +13664,8 @@ public final class CommonDiseasesOuterClass {
           .equals(other.getSyndromeCode())) return false;
       if (!getSyndromeName()
           .equals(other.getSyndromeName())) return false;
-      if (!getPrescriptionsList()
-          .equals(other.getPrescriptionsList())) return false;
+      if (!getPrescriptionList()
+          .equals(other.getPrescriptionList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13681,9 +13681,9 @@ public final class CommonDiseasesOuterClass {
       hash = (53 * hash) + getSyndromeCode().hashCode();
       hash = (37 * hash) + SYNDROME_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getSyndromeName().hashCode();
-      if (getPrescriptionsCount() > 0) {
-        hash = (37 * hash) + PRESCRIPTIONS_FIELD_NUMBER;
-        hash = (53 * hash) + getPrescriptionsList().hashCode();
+      if (getPrescriptionCount() > 0) {
+        hash = (37 * hash) + PRESCRIPTION_FIELD_NUMBER;
+        hash = (53 * hash) + getPrescriptionList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -13818,11 +13818,11 @@ public final class CommonDiseasesOuterClass {
         bitField0_ = 0;
         syndromeCode_ = "";
         syndromeName_ = "";
-        if (prescriptionsBuilder_ == null) {
-          prescriptions_ = java.util.Collections.emptyList();
+        if (prescriptionBuilder_ == null) {
+          prescription_ = java.util.Collections.emptyList();
         } else {
-          prescriptions_ = null;
-          prescriptionsBuilder_.clear();
+          prescription_ = null;
+          prescriptionBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
         return this;
@@ -13858,14 +13858,14 @@ public final class CommonDiseasesOuterClass {
       }
 
       private void buildPartialRepeatedFields(apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionInfo result) {
-        if (prescriptionsBuilder_ == null) {
+        if (prescriptionBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0)) {
-            prescriptions_ = java.util.Collections.unmodifiableList(prescriptions_);
+            prescription_ = java.util.Collections.unmodifiableList(prescription_);
             bitField0_ = (bitField0_ & ~0x00000004);
           }
-          result.prescriptions_ = prescriptions_;
+          result.prescription_ = prescription_;
         } else {
-          result.prescriptions_ = prescriptionsBuilder_.build();
+          result.prescription_ = prescriptionBuilder_.build();
         }
       }
 
@@ -13933,29 +13933,29 @@ public final class CommonDiseasesOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (prescriptionsBuilder_ == null) {
-          if (!other.prescriptions_.isEmpty()) {
-            if (prescriptions_.isEmpty()) {
-              prescriptions_ = other.prescriptions_;
+        if (prescriptionBuilder_ == null) {
+          if (!other.prescription_.isEmpty()) {
+            if (prescription_.isEmpty()) {
+              prescription_ = other.prescription_;
               bitField0_ = (bitField0_ & ~0x00000004);
             } else {
-              ensurePrescriptionsIsMutable();
-              prescriptions_.addAll(other.prescriptions_);
+              ensurePrescriptionIsMutable();
+              prescription_.addAll(other.prescription_);
             }
             onChanged();
           }
         } else {
-          if (!other.prescriptions_.isEmpty()) {
-            if (prescriptionsBuilder_.isEmpty()) {
-              prescriptionsBuilder_.dispose();
-              prescriptionsBuilder_ = null;
-              prescriptions_ = other.prescriptions_;
+          if (!other.prescription_.isEmpty()) {
+            if (prescriptionBuilder_.isEmpty()) {
+              prescriptionBuilder_.dispose();
+              prescriptionBuilder_ = null;
+              prescription_ = other.prescription_;
               bitField0_ = (bitField0_ & ~0x00000004);
-              prescriptionsBuilder_ = 
+              prescriptionBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getPrescriptionsFieldBuilder() : null;
+                   getPrescriptionFieldBuilder() : null;
             } else {
-              prescriptionsBuilder_.addAllMessages(other.prescriptions_);
+              prescriptionBuilder_.addAllMessages(other.prescription_);
             }
           }
         }
@@ -14000,11 +14000,11 @@ public final class CommonDiseasesOuterClass {
                     input.readMessage(
                         apollo.common_diseases.CommonDiseasesOuterClass.Prescription.parser(),
                         extensionRegistry);
-                if (prescriptionsBuilder_ == null) {
-                  ensurePrescriptionsIsMutable();
-                  prescriptions_.add(m);
+                if (prescriptionBuilder_ == null) {
+                  ensurePrescriptionIsMutable();
+                  prescription_.add(m);
                 } else {
-                  prescriptionsBuilder_.addMessage(m);
+                  prescriptionBuilder_.addMessage(m);
                 }
                 break;
               } // case 26
@@ -14209,30 +14209,30 @@ public final class CommonDiseasesOuterClass {
         return this;
       }
 
-      private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Prescription> prescriptions_ =
+      private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Prescription> prescription_ =
         java.util.Collections.emptyList();
-      private void ensurePrescriptionsIsMutable() {
+      private void ensurePrescriptionIsMutable() {
         if (!((bitField0_ & 0x00000004) != 0)) {
-          prescriptions_ = new java.util.ArrayList<apollo.common_diseases.CommonDiseasesOuterClass.Prescription>(prescriptions_);
+          prescription_ = new java.util.ArrayList<apollo.common_diseases.CommonDiseasesOuterClass.Prescription>(prescription_);
           bitField0_ |= 0x00000004;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.common_diseases.CommonDiseasesOuterClass.Prescription, apollo.common_diseases.CommonDiseasesOuterClass.Prescription.Builder, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionOrBuilder> prescriptionsBuilder_;
+          apollo.common_diseases.CommonDiseasesOuterClass.Prescription, apollo.common_diseases.CommonDiseasesOuterClass.Prescription.Builder, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionOrBuilder> prescriptionBuilder_;
 
       /**
        * <pre>
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Prescription> getPrescriptionsList() {
-        if (prescriptionsBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(prescriptions_);
+      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Prescription> getPrescriptionList() {
+        if (prescriptionBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(prescription_);
         } else {
-          return prescriptionsBuilder_.getMessageList();
+          return prescriptionBuilder_.getMessageList();
         }
       }
       /**
@@ -14240,13 +14240,13 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public int getPrescriptionsCount() {
-        if (prescriptionsBuilder_ == null) {
-          return prescriptions_.size();
+      public int getPrescriptionCount() {
+        if (prescriptionBuilder_ == null) {
+          return prescription_.size();
         } else {
-          return prescriptionsBuilder_.getCount();
+          return prescriptionBuilder_.getCount();
         }
       }
       /**
@@ -14254,13 +14254,13 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.Prescription getPrescriptions(int index) {
-        if (prescriptionsBuilder_ == null) {
-          return prescriptions_.get(index);
+      public apollo.common_diseases.CommonDiseasesOuterClass.Prescription getPrescription(int index) {
+        if (prescriptionBuilder_ == null) {
+          return prescription_.get(index);
         } else {
-          return prescriptionsBuilder_.getMessage(index);
+          return prescriptionBuilder_.getMessage(index);
         }
       }
       /**
@@ -14268,19 +14268,19 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public Builder setPrescriptions(
+      public Builder setPrescription(
           int index, apollo.common_diseases.CommonDiseasesOuterClass.Prescription value) {
-        if (prescriptionsBuilder_ == null) {
+        if (prescriptionBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensurePrescriptionsIsMutable();
-          prescriptions_.set(index, value);
+          ensurePrescriptionIsMutable();
+          prescription_.set(index, value);
           onChanged();
         } else {
-          prescriptionsBuilder_.setMessage(index, value);
+          prescriptionBuilder_.setMessage(index, value);
         }
         return this;
       }
@@ -14289,16 +14289,16 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public Builder setPrescriptions(
+      public Builder setPrescription(
           int index, apollo.common_diseases.CommonDiseasesOuterClass.Prescription.Builder builderForValue) {
-        if (prescriptionsBuilder_ == null) {
-          ensurePrescriptionsIsMutable();
-          prescriptions_.set(index, builderForValue.build());
+        if (prescriptionBuilder_ == null) {
+          ensurePrescriptionIsMutable();
+          prescription_.set(index, builderForValue.build());
           onChanged();
         } else {
-          prescriptionsBuilder_.setMessage(index, builderForValue.build());
+          prescriptionBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -14307,18 +14307,18 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public Builder addPrescriptions(apollo.common_diseases.CommonDiseasesOuterClass.Prescription value) {
-        if (prescriptionsBuilder_ == null) {
+      public Builder addPrescription(apollo.common_diseases.CommonDiseasesOuterClass.Prescription value) {
+        if (prescriptionBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensurePrescriptionsIsMutable();
-          prescriptions_.add(value);
+          ensurePrescriptionIsMutable();
+          prescription_.add(value);
           onChanged();
         } else {
-          prescriptionsBuilder_.addMessage(value);
+          prescriptionBuilder_.addMessage(value);
         }
         return this;
       }
@@ -14327,19 +14327,19 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public Builder addPrescriptions(
+      public Builder addPrescription(
           int index, apollo.common_diseases.CommonDiseasesOuterClass.Prescription value) {
-        if (prescriptionsBuilder_ == null) {
+        if (prescriptionBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensurePrescriptionsIsMutable();
-          prescriptions_.add(index, value);
+          ensurePrescriptionIsMutable();
+          prescription_.add(index, value);
           onChanged();
         } else {
-          prescriptionsBuilder_.addMessage(index, value);
+          prescriptionBuilder_.addMessage(index, value);
         }
         return this;
       }
@@ -14348,16 +14348,16 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public Builder addPrescriptions(
+      public Builder addPrescription(
           apollo.common_diseases.CommonDiseasesOuterClass.Prescription.Builder builderForValue) {
-        if (prescriptionsBuilder_ == null) {
-          ensurePrescriptionsIsMutable();
-          prescriptions_.add(builderForValue.build());
+        if (prescriptionBuilder_ == null) {
+          ensurePrescriptionIsMutable();
+          prescription_.add(builderForValue.build());
           onChanged();
         } else {
-          prescriptionsBuilder_.addMessage(builderForValue.build());
+          prescriptionBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
@@ -14366,16 +14366,16 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public Builder addPrescriptions(
+      public Builder addPrescription(
           int index, apollo.common_diseases.CommonDiseasesOuterClass.Prescription.Builder builderForValue) {
-        if (prescriptionsBuilder_ == null) {
-          ensurePrescriptionsIsMutable();
-          prescriptions_.add(index, builderForValue.build());
+        if (prescriptionBuilder_ == null) {
+          ensurePrescriptionIsMutable();
+          prescription_.add(index, builderForValue.build());
           onChanged();
         } else {
-          prescriptionsBuilder_.addMessage(index, builderForValue.build());
+          prescriptionBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -14384,17 +14384,17 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public Builder addAllPrescriptions(
+      public Builder addAllPrescription(
           java.lang.Iterable<? extends apollo.common_diseases.CommonDiseasesOuterClass.Prescription> values) {
-        if (prescriptionsBuilder_ == null) {
-          ensurePrescriptionsIsMutable();
+        if (prescriptionBuilder_ == null) {
+          ensurePrescriptionIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, prescriptions_);
+              values, prescription_);
           onChanged();
         } else {
-          prescriptionsBuilder_.addAllMessages(values);
+          prescriptionBuilder_.addAllMessages(values);
         }
         return this;
       }
@@ -14403,15 +14403,15 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public Builder clearPrescriptions() {
-        if (prescriptionsBuilder_ == null) {
-          prescriptions_ = java.util.Collections.emptyList();
+      public Builder clearPrescription() {
+        if (prescriptionBuilder_ == null) {
+          prescription_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
-          prescriptionsBuilder_.clear();
+          prescriptionBuilder_.clear();
         }
         return this;
       }
@@ -14420,15 +14420,15 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public Builder removePrescriptions(int index) {
-        if (prescriptionsBuilder_ == null) {
-          ensurePrescriptionsIsMutable();
-          prescriptions_.remove(index);
+      public Builder removePrescription(int index) {
+        if (prescriptionBuilder_ == null) {
+          ensurePrescriptionIsMutable();
+          prescription_.remove(index);
           onChanged();
         } else {
-          prescriptionsBuilder_.remove(index);
+          prescriptionBuilder_.remove(index);
         }
         return this;
       }
@@ -14437,24 +14437,24 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.Prescription.Builder getPrescriptionsBuilder(
+      public apollo.common_diseases.CommonDiseasesOuterClass.Prescription.Builder getPrescriptionBuilder(
           int index) {
-        return getPrescriptionsFieldBuilder().getBuilder(index);
+        return getPrescriptionFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionOrBuilder getPrescriptionsOrBuilder(
+      public apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionOrBuilder getPrescriptionOrBuilder(
           int index) {
-        if (prescriptionsBuilder_ == null) {
-          return prescriptions_.get(index);  } else {
-          return prescriptionsBuilder_.getMessageOrBuilder(index);
+        if (prescriptionBuilder_ == null) {
+          return prescription_.get(index);  } else {
+          return prescriptionBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -14462,14 +14462,14 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
       public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionOrBuilder> 
-           getPrescriptionsOrBuilderList() {
-        if (prescriptionsBuilder_ != null) {
-          return prescriptionsBuilder_.getMessageOrBuilderList();
+           getPrescriptionOrBuilderList() {
+        if (prescriptionBuilder_ != null) {
+          return prescriptionBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(prescriptions_);
+          return java.util.Collections.unmodifiableList(prescription_);
         }
       }
       /**
@@ -14477,10 +14477,10 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.Prescription.Builder addPrescriptionsBuilder() {
-        return getPrescriptionsFieldBuilder().addBuilder(
+      public apollo.common_diseases.CommonDiseasesOuterClass.Prescription.Builder addPrescriptionBuilder() {
+        return getPrescriptionFieldBuilder().addBuilder(
             apollo.common_diseases.CommonDiseasesOuterClass.Prescription.getDefaultInstance());
       }
       /**
@@ -14488,11 +14488,11 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.Prescription.Builder addPrescriptionsBuilder(
+      public apollo.common_diseases.CommonDiseasesOuterClass.Prescription.Builder addPrescriptionBuilder(
           int index) {
-        return getPrescriptionsFieldBuilder().addBuilder(
+        return getPrescriptionFieldBuilder().addBuilder(
             index, apollo.common_diseases.CommonDiseasesOuterClass.Prescription.getDefaultInstance());
       }
       /**
@@ -14500,25 +14500,25 @@ public final class CommonDiseasesOuterClass {
        * 处方信息集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Prescription prescriptions = 3;</code>
+       * <code>repeated .apollo.common_diseases.Prescription prescription = 3;</code>
        */
       public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Prescription.Builder> 
-           getPrescriptionsBuilderList() {
-        return getPrescriptionsFieldBuilder().getBuilderList();
+           getPrescriptionBuilderList() {
+        return getPrescriptionFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
           apollo.common_diseases.CommonDiseasesOuterClass.Prescription, apollo.common_diseases.CommonDiseasesOuterClass.Prescription.Builder, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionOrBuilder> 
-          getPrescriptionsFieldBuilder() {
-        if (prescriptionsBuilder_ == null) {
-          prescriptionsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+          getPrescriptionFieldBuilder() {
+        if (prescriptionBuilder_ == null) {
+          prescriptionBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.common_diseases.CommonDiseasesOuterClass.Prescription, apollo.common_diseases.CommonDiseasesOuterClass.Prescription.Builder, apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionOrBuilder>(
-                  prescriptions_,
+                  prescription_,
                   ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
-          prescriptions_ = null;
+          prescription_ = null;
         }
-        return prescriptionsBuilder_;
+        return prescriptionBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -17199,40 +17199,40 @@ public final class CommonDiseasesOuterClass {
       "items\030\001 \003(\0132\'.apollo.common_diseases.Cer" +
       "tificateItem\"X\n\035PrescriptionRecommendRes" +
       "ponse\0227\n\005items\030\001 \003(\0132(.apollo.common_dis" +
-      "eases.PrescriptionItem\"\177\n\020PrescriptionIt" +
-      "em\0222\n\014disease_info\030\001 \001(\0132\034.apollo.common" +
-      "_diseases.Item\0227\n\005items\030\002 \003(\0132(.apollo.c" +
-      "ommon_diseases.PrescriptionInfo\"}\n\020Presc" +
-      "riptionInfo\022\025\n\rsyndrome_code\030\001 \001(\t\022\025\n\rsy" +
-      "ndrome_name\030\002 \001(\t\022;\n\rprescriptions\030\003 \003(\013" +
-      "2$.apollo.common_diseases.Prescription\"m" +
-      "\n\014Prescription\022\014\n\004name\030\001 \001(\t\022\022\n\npercenta" +
-      "ge\030\002 \001(\t\022\016\n\006source\030\003 \001(\t\022+\n\005drugs\030\004 \003(\0132" +
-      "\034.apollo.common_diseases.Drug\"@\n\004Drug\022\014\n" +
-      "\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\016\n\006number\030\003 \001(" +
-      "\003\022\014\n\004unit\030\004 \001(\t2\353\005\n\025CommonDiseasesServic" +
-      "e\022\254\001\n\023DiseasesSymptomList\0222.apollo.commo" +
-      "n_diseases.DiseasesSymptomListRequest\0323." +
+      "eases.PrescriptionItem\"\213\001\n\020PrescriptionI" +
+      "tem\0222\n\014disease_info\030\001 \001(\0132\034.apollo.commo" +
+      "n_diseases.Item\022C\n\021prescription_info\030\002 \003" +
+      "(\0132(.apollo.common_diseases.Prescription" +
+      "Info\"|\n\020PrescriptionInfo\022\025\n\rsyndrome_cod" +
+      "e\030\001 \001(\t\022\025\n\rsyndrome_name\030\002 \001(\t\022:\n\014prescr" +
+      "iption\030\003 \003(\0132$.apollo.common_diseases.Pr" +
+      "escription\"m\n\014Prescription\022\014\n\004name\030\001 \001(\t" +
+      "\022\022\n\npercentage\030\002 \001(\t\022\016\n\006source\030\003 \001(\t\022+\n\005" +
+      "drugs\030\004 \003(\0132\034.apollo.common_diseases.Dru" +
+      "g\"@\n\004Drug\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\016\n" +
+      "\006number\030\003 \001(\003\022\014\n\004unit\030\004 \001(\t2\353\005\n\025CommonDi" +
+      "seasesService\022\254\001\n\023DiseasesSymptomList\0222." +
       "apollo.common_diseases.DiseasesSymptomLi" +
-      "stResponse\",\202\323\344\223\002&\022$/v1/common_diseases/" +
-      "diseases_symptom\022\262\001\n\021DiseasesRecommend\0220" +
-      ".apollo.common_diseases.DiseasesRecommen" +
-      "dRequest\0328.apollo.common_diseases.Diseas" +
-      "esSymptomRecommendResponse\"1\202\323\344\223\002+\"&/v1/" +
-      "common_diseases/diseases_recommend:\001*\022\257\001" +
-      "\n\020SymptomRecommend\022/.apollo.common_disea" +
-      "ses.SymptomRecommendRequest\0328.apollo.com" +
-      "mon_diseases.DiseasesSymptomRecommendRes" +
-      "ponse\"0\202\323\344\223\002*\"%/v1/common_diseases/sympt" +
-      "om_recommend:\001*\022\273\001\n\025PrescriptionRecommen" +
-      "d\0224.apollo.common_diseases.PrescriptionR" +
-      "ecommendRequest\0325.apollo.common_diseases" +
-      ".PrescriptionRecommendResponse\"5\202\323\344\223\002/\"*" +
-      "/v1/common_diseases/prescription_recomme" +
-      "nd:\001*Bl\n\026apollo.common_diseasesB\030CommonD" +
-      "iseasesOuterClassZ8gitlab.yzygs.com/phys" +
-      "ician/idl/go/apollo/common_diseasesb\006pro" +
-      "to3"
+      "stRequest\0323.apollo.common_diseases.Disea" +
+      "sesSymptomListResponse\",\202\323\344\223\002&\022$/v1/comm" +
+      "on_diseases/diseases_symptom\022\262\001\n\021Disease" +
+      "sRecommend\0220.apollo.common_diseases.Dise" +
+      "asesRecommendRequest\0328.apollo.common_dis" +
+      "eases.DiseasesSymptomRecommendResponse\"1" +
+      "\202\323\344\223\002+\"&/v1/common_diseases/diseases_rec" +
+      "ommend:\001*\022\257\001\n\020SymptomRecommend\022/.apollo." +
+      "common_diseases.SymptomRecommendRequest\032" +
+      "8.apollo.common_diseases.DiseasesSymptom" +
+      "RecommendResponse\"0\202\323\344\223\002*\"%/v1/common_di" +
+      "seases/symptom_recommend:\001*\022\273\001\n\025Prescrip" +
+      "tionRecommend\0224.apollo.common_diseases.P" +
+      "rescriptionRecommendRequest\0325.apollo.com" +
+      "mon_diseases.PrescriptionRecommendRespon" +
+      "se\"5\202\323\344\223\002/\"*/v1/common_diseases/prescrip" +
+      "tion_recommend:\001*Bl\n\026apollo.common_disea" +
+      "sesB\030CommonDiseasesOuterClassZ8gitlab.yz" +
+      "ygs.com/physician/idl/go/apollo/common_d" +
+      "iseasesb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17312,13 +17312,13 @@ public final class CommonDiseasesOuterClass {
     internal_static_apollo_common_diseases_PrescriptionItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_PrescriptionItem_descriptor,
-        new java.lang.String[] { "DiseaseInfo", "Items", });
+        new java.lang.String[] { "DiseaseInfo", "PrescriptionInfo", });
     internal_static_apollo_common_diseases_PrescriptionInfo_descriptor =
       getDescriptor().getMessageTypes().get(12);
     internal_static_apollo_common_diseases_PrescriptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_PrescriptionInfo_descriptor,
-        new java.lang.String[] { "SyndromeCode", "SyndromeName", "Prescriptions", });
+        new java.lang.String[] { "SyndromeCode", "SyndromeName", "Prescription", });
     internal_static_apollo_common_diseases_Prescription_descriptor =
       getDescriptor().getMessageTypes().get(13);
     internal_static_apollo_common_diseases_Prescription_fieldAccessorTable = new
