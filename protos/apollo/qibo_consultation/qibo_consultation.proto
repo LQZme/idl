@@ -93,6 +93,17 @@ message ConsultationRequest{
    repeated string main_suit_free_input_content = 10; // 用户自定义输入的主诉
    repeated string main_suit_input_keyword = 11;
    repeated string present_history_input_keyword = 12;
+   repeated ChineseDiseaseName chinese_disease_name = 13; //中医病名
+   repeated  Symptom symptom = 14; //证型
+}
+
+message ChineseDiseaseName{
+  string id = 1; //id
+  string name = 2; //名称
+}
+message Symptom{
+  string id = 1; //id
+  string name = 2; //名称
 }
 
 message ConsultationResponse{
