@@ -47,28 +47,28 @@ public final class CommonDiseasesServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest,
-      apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse> getDiseasesRecommendMethod;
+      apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse> getDiseasesRecommendMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "DiseasesRecommend",
       requestType = apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest.class,
-      responseType = apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse.class,
+      responseType = apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest,
-      apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse> getDiseasesRecommendMethod() {
-    io.grpc.MethodDescriptor<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse> getDiseasesRecommendMethod;
+      apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse> getDiseasesRecommendMethod() {
+    io.grpc.MethodDescriptor<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse> getDiseasesRecommendMethod;
     if ((getDiseasesRecommendMethod = CommonDiseasesServiceGrpc.getDiseasesRecommendMethod) == null) {
       synchronized (CommonDiseasesServiceGrpc.class) {
         if ((getDiseasesRecommendMethod = CommonDiseasesServiceGrpc.getDiseasesRecommendMethod) == null) {
           CommonDiseasesServiceGrpc.getDiseasesRecommendMethod = getDiseasesRecommendMethod =
-              io.grpc.MethodDescriptor.<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DiseasesRecommend"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse.getDefaultInstance()))
+                  apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse.getDefaultInstance()))
               .setSchemaDescriptor(new CommonDiseasesServiceMethodDescriptorSupplier("DiseasesRecommend"))
               .build();
         }
@@ -78,28 +78,28 @@ public final class CommonDiseasesServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest,
-      apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse> getSymptomRecommendMethod;
+      apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse> getSymptomRecommendMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "SymptomRecommend",
       requestType = apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest.class,
-      responseType = apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse.class,
+      responseType = apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest,
-      apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse> getSymptomRecommendMethod() {
-    io.grpc.MethodDescriptor<apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse> getSymptomRecommendMethod;
+      apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse> getSymptomRecommendMethod() {
+    io.grpc.MethodDescriptor<apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest, apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse> getSymptomRecommendMethod;
     if ((getSymptomRecommendMethod = CommonDiseasesServiceGrpc.getSymptomRecommendMethod) == null) {
       synchronized (CommonDiseasesServiceGrpc.class) {
         if ((getSymptomRecommendMethod = CommonDiseasesServiceGrpc.getSymptomRecommendMethod) == null) {
           CommonDiseasesServiceGrpc.getSymptomRecommendMethod = getSymptomRecommendMethod =
-              io.grpc.MethodDescriptor.<apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest, apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SymptomRecommend"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse.getDefaultInstance()))
+                  apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse.getDefaultInstance()))
               .setSchemaDescriptor(new CommonDiseasesServiceMethodDescriptorSupplier("SymptomRecommend"))
               .build();
         }
@@ -203,7 +203,7 @@ public final class CommonDiseasesServiceGrpc {
      * </pre>
      */
     public void diseasesRecommend(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest request,
-        io.grpc.stub.StreamObserver<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDiseasesRecommendMethod(), responseObserver);
     }
 
@@ -213,7 +213,7 @@ public final class CommonDiseasesServiceGrpc {
      * </pre>
      */
     public void symptomRecommend(apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest request,
-        io.grpc.stub.StreamObserver<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSymptomRecommendMethod(), responseObserver);
     }
 
@@ -241,14 +241,14 @@ public final class CommonDiseasesServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest,
-                apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse>(
+                apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse>(
                   this, METHODID_DISEASES_RECOMMEND)))
           .addMethod(
             getSymptomRecommendMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest,
-                apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse>(
+                apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse>(
                   this, METHODID_SYMPTOM_RECOMMEND)))
           .addMethod(
             getPrescriptionRecommendMethod(),
@@ -292,7 +292,7 @@ public final class CommonDiseasesServiceGrpc {
      * </pre>
      */
     public void diseasesRecommend(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest request,
-        io.grpc.stub.StreamObserver<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getDiseasesRecommendMethod(), getCallOptions()), request, responseObserver);
     }
@@ -303,7 +303,7 @@ public final class CommonDiseasesServiceGrpc {
      * </pre>
      */
     public void symptomRecommend(apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest request,
-        io.grpc.stub.StreamObserver<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getSymptomRecommendMethod(), getCallOptions()), request, responseObserver);
     }
@@ -349,7 +349,7 @@ public final class CommonDiseasesServiceGrpc {
      * 根据症状推荐疾病
      * </pre>
      */
-    public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse diseasesRecommend(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest request) {
+    public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse diseasesRecommend(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getDiseasesRecommendMethod(), getCallOptions(), request);
     }
@@ -359,7 +359,7 @@ public final class CommonDiseasesServiceGrpc {
      * 根据疾病推荐症候
      * </pre>
      */
-    public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse symptomRecommend(apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest request) {
+    public apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse symptomRecommend(apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getSymptomRecommendMethod(), getCallOptions(), request);
     }
@@ -405,7 +405,7 @@ public final class CommonDiseasesServiceGrpc {
      * 根据症状推荐疾病
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse> diseasesRecommend(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse> diseasesRecommend(
         apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getDiseasesRecommendMethod(), getCallOptions()), request);
@@ -416,7 +416,7 @@ public final class CommonDiseasesServiceGrpc {
      * 根据疾病推荐症候
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse> symptomRecommend(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse> symptomRecommend(
         apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getSymptomRecommendMethod(), getCallOptions()), request);
@@ -462,11 +462,11 @@ public final class CommonDiseasesServiceGrpc {
           break;
         case METHODID_DISEASES_RECOMMEND:
           serviceImpl.diseasesRecommend((apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse>) responseObserver);
+              (io.grpc.stub.StreamObserver<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse>) responseObserver);
           break;
         case METHODID_SYMPTOM_RECOMMEND:
           serviceImpl.symptomRecommend((apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse>) responseObserver);
+              (io.grpc.stub.StreamObserver<apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse>) responseObserver);
           break;
         case METHODID_PRESCRIPTION_RECOMMEND:
           serviceImpl.prescriptionRecommend((apollo.common_diseases.CommonDiseasesOuterClass.PrescriptionRecommendRequest) request,

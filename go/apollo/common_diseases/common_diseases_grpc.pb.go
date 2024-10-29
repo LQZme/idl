@@ -25,9 +25,9 @@ type CommonDiseasesServiceClient interface {
 	// 中医疾病和症状列表
 	DiseasesSymptomList(ctx context.Context, in *DiseasesSymptomListRequest, opts ...grpc.CallOption) (*DiseasesSymptomListResponse, error)
 	// 根据症状推荐疾病
-	DiseasesRecommend(ctx context.Context, in *DiseasesRecommendRequest, opts ...grpc.CallOption) (*DiseasesSymptomRecommendResponse, error)
+	DiseasesRecommend(ctx context.Context, in *DiseasesRecommendRequest, opts ...grpc.CallOption) (*DiseasesRecommendResponse, error)
 	// 根据疾病推荐症候
-	SymptomRecommend(ctx context.Context, in *SymptomRecommendRequest, opts ...grpc.CallOption) (*DiseasesSymptomRecommendResponse, error)
+	SymptomRecommend(ctx context.Context, in *SymptomRecommendRequest, opts ...grpc.CallOption) (*SymptomRecommendResponse, error)
 	// 根据证型推荐处方
 	PrescriptionRecommend(ctx context.Context, in *PrescriptionRecommendRequest, opts ...grpc.CallOption) (*PrescriptionRecommendResponse, error)
 }
@@ -49,8 +49,8 @@ func (c *commonDiseasesServiceClient) DiseasesSymptomList(ctx context.Context, i
 	return out, nil
 }
 
-func (c *commonDiseasesServiceClient) DiseasesRecommend(ctx context.Context, in *DiseasesRecommendRequest, opts ...grpc.CallOption) (*DiseasesSymptomRecommendResponse, error) {
-	out := new(DiseasesSymptomRecommendResponse)
+func (c *commonDiseasesServiceClient) DiseasesRecommend(ctx context.Context, in *DiseasesRecommendRequest, opts ...grpc.CallOption) (*DiseasesRecommendResponse, error) {
+	out := new(DiseasesRecommendResponse)
 	err := c.cc.Invoke(ctx, "/apollo.common_diseases.CommonDiseasesService/DiseasesRecommend", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -58,8 +58,8 @@ func (c *commonDiseasesServiceClient) DiseasesRecommend(ctx context.Context, in 
 	return out, nil
 }
 
-func (c *commonDiseasesServiceClient) SymptomRecommend(ctx context.Context, in *SymptomRecommendRequest, opts ...grpc.CallOption) (*DiseasesSymptomRecommendResponse, error) {
-	out := new(DiseasesSymptomRecommendResponse)
+func (c *commonDiseasesServiceClient) SymptomRecommend(ctx context.Context, in *SymptomRecommendRequest, opts ...grpc.CallOption) (*SymptomRecommendResponse, error) {
+	out := new(SymptomRecommendResponse)
 	err := c.cc.Invoke(ctx, "/apollo.common_diseases.CommonDiseasesService/SymptomRecommend", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -83,9 +83,9 @@ type CommonDiseasesServiceServer interface {
 	// 中医疾病和症状列表
 	DiseasesSymptomList(context.Context, *DiseasesSymptomListRequest) (*DiseasesSymptomListResponse, error)
 	// 根据症状推荐疾病
-	DiseasesRecommend(context.Context, *DiseasesRecommendRequest) (*DiseasesSymptomRecommendResponse, error)
+	DiseasesRecommend(context.Context, *DiseasesRecommendRequest) (*DiseasesRecommendResponse, error)
 	// 根据疾病推荐症候
-	SymptomRecommend(context.Context, *SymptomRecommendRequest) (*DiseasesSymptomRecommendResponse, error)
+	SymptomRecommend(context.Context, *SymptomRecommendRequest) (*SymptomRecommendResponse, error)
 	// 根据证型推荐处方
 	PrescriptionRecommend(context.Context, *PrescriptionRecommendRequest) (*PrescriptionRecommendResponse, error)
 	mustEmbedUnimplementedCommonDiseasesServiceServer()
@@ -98,10 +98,10 @@ type UnimplementedCommonDiseasesServiceServer struct {
 func (UnimplementedCommonDiseasesServiceServer) DiseasesSymptomList(context.Context, *DiseasesSymptomListRequest) (*DiseasesSymptomListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DiseasesSymptomList not implemented")
 }
-func (UnimplementedCommonDiseasesServiceServer) DiseasesRecommend(context.Context, *DiseasesRecommendRequest) (*DiseasesSymptomRecommendResponse, error) {
+func (UnimplementedCommonDiseasesServiceServer) DiseasesRecommend(context.Context, *DiseasesRecommendRequest) (*DiseasesRecommendResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DiseasesRecommend not implemented")
 }
-func (UnimplementedCommonDiseasesServiceServer) SymptomRecommend(context.Context, *SymptomRecommendRequest) (*DiseasesSymptomRecommendResponse, error) {
+func (UnimplementedCommonDiseasesServiceServer) SymptomRecommend(context.Context, *SymptomRecommendRequest) (*SymptomRecommendResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SymptomRecommend not implemented")
 }
 func (UnimplementedCommonDiseasesServiceServer) PrescriptionRecommend(context.Context, *PrescriptionRecommendRequest) (*PrescriptionRecommendResponse, error) {

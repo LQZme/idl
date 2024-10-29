@@ -7632,7 +7632,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/common_diseasesDiseasesSymptomRecommendResponse"
+							"$ref": "#/definitions/common_diseasesDiseasesRecommendResponse"
 						}
 					},
 					"default": {
@@ -7730,7 +7730,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/common_diseasesDiseasesSymptomRecommendResponse"
+							"$ref": "#/definitions/common_diseasesSymptomRecommendResponse"
 						}
 					},
 					"default": {
@@ -28742,6 +28742,27 @@
 			},
 			"type": "object"
 		},
+		"common_diseasesDiseasesRecommendResponse": {
+			"properties": {
+				"recommended_diseases_list": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesItem",
+						"type": "object"
+					},
+					"title": "疾病数据集",
+					"type": "array"
+				},
+				"related_symptom_list": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesItem",
+						"type": "object"
+					},
+					"title": "关联症状数据集",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"common_diseasesDiseasesSymptomListItem": {
 			"properties": {
 				"child": {
@@ -28773,27 +28794,6 @@
 			"properties": {
 				"node": {
 					"$ref": "#/definitions/common_diseasesItem"
-				}
-			},
-			"type": "object"
-		},
-		"common_diseasesDiseasesSymptomRecommendResponse": {
-			"properties": {
-				"recommended_diseases_list": {
-					"items": {
-						"$ref": "#/definitions/common_diseasesItem",
-						"type": "object"
-					},
-					"title": "疾病数据集",
-					"type": "array"
-				},
-				"related_symptom_list": {
-					"items": {
-						"$ref": "#/definitions/common_diseasesItem",
-						"type": "object"
-					},
-					"title": "关联症状数据集",
-					"type": "array"
 				}
 			},
 			"type": "object"
@@ -28989,6 +28989,27 @@
 						"type": "string"
 					},
 					"title": "舌诊编码",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesSymptomRecommendResponse": {
+			"properties": {
+				"recommended_syndrome_list": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesItem",
+						"type": "object"
+					},
+					"title": "推荐证型集合",
+					"type": "array"
+				},
+				"related_symptom_list": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesItem",
+						"type": "object"
+					},
+					"title": "关联症状数据集",
 					"type": "array"
 				}
 			},

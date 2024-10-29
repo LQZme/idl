@@ -6379,8 +6379,8 @@ public final class CommonDiseasesOuterClass {
 
   }
 
-  public interface DiseasesSymptomRecommendResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.common_diseases.DiseasesSymptomRecommendResponse)
+  public interface DiseasesRecommendResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.common_diseases.DiseasesRecommendResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -6472,18 +6472,18 @@ public final class CommonDiseasesOuterClass {
         int index);
   }
   /**
-   * Protobuf type {@code apollo.common_diseases.DiseasesSymptomRecommendResponse}
+   * Protobuf type {@code apollo.common_diseases.DiseasesRecommendResponse}
    */
-  public static final class DiseasesSymptomRecommendResponse extends
+  public static final class DiseasesRecommendResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.common_diseases.DiseasesSymptomRecommendResponse)
-      DiseasesSymptomRecommendResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.common_diseases.DiseasesRecommendResponse)
+      DiseasesRecommendResponseOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use DiseasesSymptomRecommendResponse.newBuilder() to construct.
-    private DiseasesSymptomRecommendResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use DiseasesRecommendResponse.newBuilder() to construct.
+    private DiseasesRecommendResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private DiseasesSymptomRecommendResponse() {
+    private DiseasesRecommendResponse() {
       relatedSymptomList_ = java.util.Collections.emptyList();
       recommendedDiseasesList_ = java.util.Collections.emptyList();
     }
@@ -6492,20 +6492,20 @@ public final class CommonDiseasesOuterClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new DiseasesSymptomRecommendResponse();
+      return new DiseasesRecommendResponse();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesSymptomRecommendResponse_descriptor;
+      return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesRecommendResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesSymptomRecommendResponse_fieldAccessorTable
+      return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesRecommendResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse.class, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse.Builder.class);
+              apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse.class, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse.Builder.class);
     }
 
     public static final int RELATED_SYMPTOM_LIST_FIELD_NUMBER = 1;
@@ -6677,10 +6677,10 @@ public final class CommonDiseasesOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse)) {
+      if (!(obj instanceof apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse)) {
         return super.equals(obj);
       }
-      apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse other = (apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse) obj;
+      apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse other = (apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse) obj;
 
       if (!getRelatedSymptomListList()
           .equals(other.getRelatedSymptomListList())) return false;
@@ -6710,44 +6710,44 @@ public final class CommonDiseasesOuterClass {
       return hash;
     }
 
-    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse parseFrom(
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse parseFrom(
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse parseFrom(
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse parseFrom(
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse parseFrom(byte[] data)
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse parseFrom(
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse parseFrom(java.io.InputStream input)
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse parseFrom(
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -6755,26 +6755,26 @@ public final class CommonDiseasesOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse parseDelimitedFrom(
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse parseFrom(
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse parseFrom(
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -6787,7 +6787,7 @@ public final class CommonDiseasesOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse prototype) {
+    public static Builder newBuilder(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -6803,26 +6803,26 @@ public final class CommonDiseasesOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code apollo.common_diseases.DiseasesSymptomRecommendResponse}
+     * Protobuf type {@code apollo.common_diseases.DiseasesRecommendResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.common_diseases.DiseasesSymptomRecommendResponse)
-        apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.common_diseases.DiseasesRecommendResponse)
+        apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesSymptomRecommendResponse_descriptor;
+        return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesRecommendResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesSymptomRecommendResponse_fieldAccessorTable
+        return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesRecommendResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse.class, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse.Builder.class);
+                apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse.class, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse.Builder.class);
       }
 
-      // Construct using apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse.newBuilder()
+      // Construct using apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse.newBuilder()
       private Builder() {
 
       }
@@ -6856,17 +6856,17 @@ public final class CommonDiseasesOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesSymptomRecommendResponse_descriptor;
+        return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesRecommendResponse_descriptor;
       }
 
       @java.lang.Override
-      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse getDefaultInstanceForType() {
-        return apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse.getDefaultInstance();
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse getDefaultInstanceForType() {
+        return apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse build() {
-        apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse result = buildPartial();
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse build() {
+        apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -6874,15 +6874,15 @@ public final class CommonDiseasesOuterClass {
       }
 
       @java.lang.Override
-      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse buildPartial() {
-        apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse result = new apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse(this);
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse buildPartial() {
+        apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse result = new apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse result) {
+      private void buildPartialRepeatedFields(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse result) {
         if (relatedSymptomListBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
             relatedSymptomList_ = java.util.Collections.unmodifiableList(relatedSymptomList_);
@@ -6903,7 +6903,7 @@ public final class CommonDiseasesOuterClass {
         }
       }
 
-      private void buildPartial0(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse result) {
+      private void buildPartial0(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse result) {
         int from_bitField0_ = bitField0_;
       }
 
@@ -6941,16 +6941,16 @@ public final class CommonDiseasesOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse) {
-          return mergeFrom((apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse)other);
+        if (other instanceof apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse) {
+          return mergeFrom((apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse other) {
-        if (other == apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse other) {
+        if (other == apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse.getDefaultInstance()) return this;
         if (relatedSymptomListBuilder_ == null) {
           if (!other.relatedSymptomList_.isEmpty()) {
             if (relatedSymptomList_.isEmpty()) {
@@ -7708,23 +7708,23 @@ public final class CommonDiseasesOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.common_diseases.DiseasesSymptomRecommendResponse)
+      // @@protoc_insertion_point(builder_scope:apollo.common_diseases.DiseasesRecommendResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.common_diseases.DiseasesSymptomRecommendResponse)
-    private static final apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.common_diseases.DiseasesRecommendResponse)
+    private static final apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse();
+      DEFAULT_INSTANCE = new apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse();
     }
 
-    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse getDefaultInstance() {
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<DiseasesSymptomRecommendResponse>
-        PARSER = new com.google.protobuf.AbstractParser<DiseasesSymptomRecommendResponse>() {
+    private static final com.google.protobuf.Parser<DiseasesRecommendResponse>
+        PARSER = new com.google.protobuf.AbstractParser<DiseasesRecommendResponse>() {
       @java.lang.Override
-      public DiseasesSymptomRecommendResponse parsePartialFrom(
+      public DiseasesRecommendResponse parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -7743,17 +7743,17 @@ public final class CommonDiseasesOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<DiseasesSymptomRecommendResponse> parser() {
+    public static com.google.protobuf.Parser<DiseasesRecommendResponse> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<DiseasesSymptomRecommendResponse> getParserForType() {
+    public com.google.protobuf.Parser<DiseasesRecommendResponse> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomRecommendResponse getDefaultInstanceForType() {
+    public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesRecommendResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -9943,6 +9943,1386 @@ public final class CommonDiseasesOuterClass {
 
     @java.lang.Override
     public apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface SymptomRecommendResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.common_diseases.SymptomRecommendResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 关联症状数据集
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+     */
+    java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> 
+        getRelatedSymptomListList();
+    /**
+     * <pre>
+     * 关联症状数据集
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+     */
+    apollo.common_diseases.CommonDiseasesOuterClass.Item getRelatedSymptomList(int index);
+    /**
+     * <pre>
+     * 关联症状数据集
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+     */
+    int getRelatedSymptomListCount();
+    /**
+     * <pre>
+     * 关联症状数据集
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+     */
+    java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+        getRelatedSymptomListOrBuilderList();
+    /**
+     * <pre>
+     * 关联症状数据集
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+     */
+    apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder getRelatedSymptomListOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     * 推荐证型集合
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     */
+    java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> 
+        getRecommendedSyndromeListList();
+    /**
+     * <pre>
+     * 推荐证型集合
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     */
+    apollo.common_diseases.CommonDiseasesOuterClass.Item getRecommendedSyndromeList(int index);
+    /**
+     * <pre>
+     * 推荐证型集合
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     */
+    int getRecommendedSyndromeListCount();
+    /**
+     * <pre>
+     * 推荐证型集合
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     */
+    java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+        getRecommendedSyndromeListOrBuilderList();
+    /**
+     * <pre>
+     * 推荐证型集合
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     */
+    apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder getRecommendedSyndromeListOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code apollo.common_diseases.SymptomRecommendResponse}
+   */
+  public static final class SymptomRecommendResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.common_diseases.SymptomRecommendResponse)
+      SymptomRecommendResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SymptomRecommendResponse.newBuilder() to construct.
+    private SymptomRecommendResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SymptomRecommendResponse() {
+      relatedSymptomList_ = java.util.Collections.emptyList();
+      recommendedSyndromeList_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SymptomRecommendResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_SymptomRecommendResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_SymptomRecommendResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse.class, apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse.Builder.class);
+    }
+
+    public static final int RELATED_SYMPTOM_LIST_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> relatedSymptomList_;
+    /**
+     * <pre>
+     * 关联症状数据集
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> getRelatedSymptomListList() {
+      return relatedSymptomList_;
+    }
+    /**
+     * <pre>
+     * 关联症状数据集
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+        getRelatedSymptomListOrBuilderList() {
+      return relatedSymptomList_;
+    }
+    /**
+     * <pre>
+     * 关联症状数据集
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+     */
+    @java.lang.Override
+    public int getRelatedSymptomListCount() {
+      return relatedSymptomList_.size();
+    }
+    /**
+     * <pre>
+     * 关联症状数据集
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.common_diseases.CommonDiseasesOuterClass.Item getRelatedSymptomList(int index) {
+      return relatedSymptomList_.get(index);
+    }
+    /**
+     * <pre>
+     * 关联症状数据集
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder getRelatedSymptomListOrBuilder(
+        int index) {
+      return relatedSymptomList_.get(index);
+    }
+
+    public static final int RECOMMENDED_SYNDROME_LIST_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> recommendedSyndromeList_;
+    /**
+     * <pre>
+     * 推荐证型集合
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> getRecommendedSyndromeListList() {
+      return recommendedSyndromeList_;
+    }
+    /**
+     * <pre>
+     * 推荐证型集合
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+        getRecommendedSyndromeListOrBuilderList() {
+      return recommendedSyndromeList_;
+    }
+    /**
+     * <pre>
+     * 推荐证型集合
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     */
+    @java.lang.Override
+    public int getRecommendedSyndromeListCount() {
+      return recommendedSyndromeList_.size();
+    }
+    /**
+     * <pre>
+     * 推荐证型集合
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     */
+    @java.lang.Override
+    public apollo.common_diseases.CommonDiseasesOuterClass.Item getRecommendedSyndromeList(int index) {
+      return recommendedSyndromeList_.get(index);
+    }
+    /**
+     * <pre>
+     * 推荐证型集合
+     * </pre>
+     *
+     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     */
+    @java.lang.Override
+    public apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder getRecommendedSyndromeListOrBuilder(
+        int index) {
+      return recommendedSyndromeList_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < relatedSymptomList_.size(); i++) {
+        output.writeMessage(1, relatedSymptomList_.get(i));
+      }
+      for (int i = 0; i < recommendedSyndromeList_.size(); i++) {
+        output.writeMessage(2, recommendedSyndromeList_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < relatedSymptomList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, relatedSymptomList_.get(i));
+      }
+      for (int i = 0; i < recommendedSyndromeList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, recommendedSyndromeList_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse)) {
+        return super.equals(obj);
+      }
+      apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse other = (apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse) obj;
+
+      if (!getRelatedSymptomListList()
+          .equals(other.getRelatedSymptomListList())) return false;
+      if (!getRecommendedSyndromeListList()
+          .equals(other.getRecommendedSyndromeListList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getRelatedSymptomListCount() > 0) {
+        hash = (37 * hash) + RELATED_SYMPTOM_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getRelatedSymptomListList().hashCode();
+      }
+      if (getRecommendedSyndromeListCount() > 0) {
+        hash = (37 * hash) + RECOMMENDED_SYNDROME_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getRecommendedSyndromeListList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.common_diseases.SymptomRecommendResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.common_diseases.SymptomRecommendResponse)
+        apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_SymptomRecommendResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_SymptomRecommendResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse.class, apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse.Builder.class);
+      }
+
+      // Construct using apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (relatedSymptomListBuilder_ == null) {
+          relatedSymptomList_ = java.util.Collections.emptyList();
+        } else {
+          relatedSymptomList_ = null;
+          relatedSymptomListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        if (recommendedSyndromeListBuilder_ == null) {
+          recommendedSyndromeList_ = java.util.Collections.emptyList();
+        } else {
+          recommendedSyndromeList_ = null;
+          recommendedSyndromeListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_SymptomRecommendResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse getDefaultInstanceForType() {
+        return apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse build() {
+        apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse buildPartial() {
+        apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse result = new apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse result) {
+        if (relatedSymptomListBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            relatedSymptomList_ = java.util.Collections.unmodifiableList(relatedSymptomList_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.relatedSymptomList_ = relatedSymptomList_;
+        } else {
+          result.relatedSymptomList_ = relatedSymptomListBuilder_.build();
+        }
+        if (recommendedSyndromeListBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            recommendedSyndromeList_ = java.util.Collections.unmodifiableList(recommendedSyndromeList_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.recommendedSyndromeList_ = recommendedSyndromeList_;
+        } else {
+          result.recommendedSyndromeList_ = recommendedSyndromeListBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse) {
+          return mergeFrom((apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse other) {
+        if (other == apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse.getDefaultInstance()) return this;
+        if (relatedSymptomListBuilder_ == null) {
+          if (!other.relatedSymptomList_.isEmpty()) {
+            if (relatedSymptomList_.isEmpty()) {
+              relatedSymptomList_ = other.relatedSymptomList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureRelatedSymptomListIsMutable();
+              relatedSymptomList_.addAll(other.relatedSymptomList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.relatedSymptomList_.isEmpty()) {
+            if (relatedSymptomListBuilder_.isEmpty()) {
+              relatedSymptomListBuilder_.dispose();
+              relatedSymptomListBuilder_ = null;
+              relatedSymptomList_ = other.relatedSymptomList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              relatedSymptomListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getRelatedSymptomListFieldBuilder() : null;
+            } else {
+              relatedSymptomListBuilder_.addAllMessages(other.relatedSymptomList_);
+            }
+          }
+        }
+        if (recommendedSyndromeListBuilder_ == null) {
+          if (!other.recommendedSyndromeList_.isEmpty()) {
+            if (recommendedSyndromeList_.isEmpty()) {
+              recommendedSyndromeList_ = other.recommendedSyndromeList_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureRecommendedSyndromeListIsMutable();
+              recommendedSyndromeList_.addAll(other.recommendedSyndromeList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.recommendedSyndromeList_.isEmpty()) {
+            if (recommendedSyndromeListBuilder_.isEmpty()) {
+              recommendedSyndromeListBuilder_.dispose();
+              recommendedSyndromeListBuilder_ = null;
+              recommendedSyndromeList_ = other.recommendedSyndromeList_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              recommendedSyndromeListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getRecommendedSyndromeListFieldBuilder() : null;
+            } else {
+              recommendedSyndromeListBuilder_.addAllMessages(other.recommendedSyndromeList_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                apollo.common_diseases.CommonDiseasesOuterClass.Item m =
+                    input.readMessage(
+                        apollo.common_diseases.CommonDiseasesOuterClass.Item.parser(),
+                        extensionRegistry);
+                if (relatedSymptomListBuilder_ == null) {
+                  ensureRelatedSymptomListIsMutable();
+                  relatedSymptomList_.add(m);
+                } else {
+                  relatedSymptomListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              case 18: {
+                apollo.common_diseases.CommonDiseasesOuterClass.Item m =
+                    input.readMessage(
+                        apollo.common_diseases.CommonDiseasesOuterClass.Item.parser(),
+                        extensionRegistry);
+                if (recommendedSyndromeListBuilder_ == null) {
+                  ensureRecommendedSyndromeListIsMutable();
+                  recommendedSyndromeList_.add(m);
+                } else {
+                  recommendedSyndromeListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> relatedSymptomList_ =
+        java.util.Collections.emptyList();
+      private void ensureRelatedSymptomListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          relatedSymptomList_ = new java.util.ArrayList<apollo.common_diseases.CommonDiseasesOuterClass.Item>(relatedSymptomList_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.common_diseases.CommonDiseasesOuterClass.Item, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder, apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> relatedSymptomListBuilder_;
+
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> getRelatedSymptomListList() {
+        if (relatedSymptomListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(relatedSymptomList_);
+        } else {
+          return relatedSymptomListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public int getRelatedSymptomListCount() {
+        if (relatedSymptomListBuilder_ == null) {
+          return relatedSymptomList_.size();
+        } else {
+          return relatedSymptomListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public apollo.common_diseases.CommonDiseasesOuterClass.Item getRelatedSymptomList(int index) {
+        if (relatedSymptomListBuilder_ == null) {
+          return relatedSymptomList_.get(index);
+        } else {
+          return relatedSymptomListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public Builder setRelatedSymptomList(
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item value) {
+        if (relatedSymptomListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRelatedSymptomListIsMutable();
+          relatedSymptomList_.set(index, value);
+          onChanged();
+        } else {
+          relatedSymptomListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public Builder setRelatedSymptomList(
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder builderForValue) {
+        if (relatedSymptomListBuilder_ == null) {
+          ensureRelatedSymptomListIsMutable();
+          relatedSymptomList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          relatedSymptomListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public Builder addRelatedSymptomList(apollo.common_diseases.CommonDiseasesOuterClass.Item value) {
+        if (relatedSymptomListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRelatedSymptomListIsMutable();
+          relatedSymptomList_.add(value);
+          onChanged();
+        } else {
+          relatedSymptomListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public Builder addRelatedSymptomList(
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item value) {
+        if (relatedSymptomListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRelatedSymptomListIsMutable();
+          relatedSymptomList_.add(index, value);
+          onChanged();
+        } else {
+          relatedSymptomListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public Builder addRelatedSymptomList(
+          apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder builderForValue) {
+        if (relatedSymptomListBuilder_ == null) {
+          ensureRelatedSymptomListIsMutable();
+          relatedSymptomList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          relatedSymptomListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public Builder addRelatedSymptomList(
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder builderForValue) {
+        if (relatedSymptomListBuilder_ == null) {
+          ensureRelatedSymptomListIsMutable();
+          relatedSymptomList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          relatedSymptomListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public Builder addAllRelatedSymptomList(
+          java.lang.Iterable<? extends apollo.common_diseases.CommonDiseasesOuterClass.Item> values) {
+        if (relatedSymptomListBuilder_ == null) {
+          ensureRelatedSymptomListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, relatedSymptomList_);
+          onChanged();
+        } else {
+          relatedSymptomListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public Builder clearRelatedSymptomList() {
+        if (relatedSymptomListBuilder_ == null) {
+          relatedSymptomList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          relatedSymptomListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public Builder removeRelatedSymptomList(int index) {
+        if (relatedSymptomListBuilder_ == null) {
+          ensureRelatedSymptomListIsMutable();
+          relatedSymptomList_.remove(index);
+          onChanged();
+        } else {
+          relatedSymptomListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder getRelatedSymptomListBuilder(
+          int index) {
+        return getRelatedSymptomListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder getRelatedSymptomListOrBuilder(
+          int index) {
+        if (relatedSymptomListBuilder_ == null) {
+          return relatedSymptomList_.get(index);  } else {
+          return relatedSymptomListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+           getRelatedSymptomListOrBuilderList() {
+        if (relatedSymptomListBuilder_ != null) {
+          return relatedSymptomListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(relatedSymptomList_);
+        }
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder addRelatedSymptomListBuilder() {
+        return getRelatedSymptomListFieldBuilder().addBuilder(
+            apollo.common_diseases.CommonDiseasesOuterClass.Item.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder addRelatedSymptomListBuilder(
+          int index) {
+        return getRelatedSymptomListFieldBuilder().addBuilder(
+            index, apollo.common_diseases.CommonDiseasesOuterClass.Item.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 关联症状数据集
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item related_symptom_list = 1;</code>
+       */
+      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder> 
+           getRelatedSymptomListBuilderList() {
+        return getRelatedSymptomListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.common_diseases.CommonDiseasesOuterClass.Item, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder, apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+          getRelatedSymptomListFieldBuilder() {
+        if (relatedSymptomListBuilder_ == null) {
+          relatedSymptomListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.common_diseases.CommonDiseasesOuterClass.Item, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder, apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder>(
+                  relatedSymptomList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          relatedSymptomList_ = null;
+        }
+        return relatedSymptomListBuilder_;
+      }
+
+      private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> recommendedSyndromeList_ =
+        java.util.Collections.emptyList();
+      private void ensureRecommendedSyndromeListIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          recommendedSyndromeList_ = new java.util.ArrayList<apollo.common_diseases.CommonDiseasesOuterClass.Item>(recommendedSyndromeList_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.common_diseases.CommonDiseasesOuterClass.Item, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder, apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> recommendedSyndromeListBuilder_;
+
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> getRecommendedSyndromeListList() {
+        if (recommendedSyndromeListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(recommendedSyndromeList_);
+        } else {
+          return recommendedSyndromeListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public int getRecommendedSyndromeListCount() {
+        if (recommendedSyndromeListBuilder_ == null) {
+          return recommendedSyndromeList_.size();
+        } else {
+          return recommendedSyndromeListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public apollo.common_diseases.CommonDiseasesOuterClass.Item getRecommendedSyndromeList(int index) {
+        if (recommendedSyndromeListBuilder_ == null) {
+          return recommendedSyndromeList_.get(index);
+        } else {
+          return recommendedSyndromeListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public Builder setRecommendedSyndromeList(
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item value) {
+        if (recommendedSyndromeListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRecommendedSyndromeListIsMutable();
+          recommendedSyndromeList_.set(index, value);
+          onChanged();
+        } else {
+          recommendedSyndromeListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public Builder setRecommendedSyndromeList(
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder builderForValue) {
+        if (recommendedSyndromeListBuilder_ == null) {
+          ensureRecommendedSyndromeListIsMutable();
+          recommendedSyndromeList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          recommendedSyndromeListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public Builder addRecommendedSyndromeList(apollo.common_diseases.CommonDiseasesOuterClass.Item value) {
+        if (recommendedSyndromeListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRecommendedSyndromeListIsMutable();
+          recommendedSyndromeList_.add(value);
+          onChanged();
+        } else {
+          recommendedSyndromeListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public Builder addRecommendedSyndromeList(
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item value) {
+        if (recommendedSyndromeListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRecommendedSyndromeListIsMutable();
+          recommendedSyndromeList_.add(index, value);
+          onChanged();
+        } else {
+          recommendedSyndromeListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public Builder addRecommendedSyndromeList(
+          apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder builderForValue) {
+        if (recommendedSyndromeListBuilder_ == null) {
+          ensureRecommendedSyndromeListIsMutable();
+          recommendedSyndromeList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          recommendedSyndromeListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public Builder addRecommendedSyndromeList(
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder builderForValue) {
+        if (recommendedSyndromeListBuilder_ == null) {
+          ensureRecommendedSyndromeListIsMutable();
+          recommendedSyndromeList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          recommendedSyndromeListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public Builder addAllRecommendedSyndromeList(
+          java.lang.Iterable<? extends apollo.common_diseases.CommonDiseasesOuterClass.Item> values) {
+        if (recommendedSyndromeListBuilder_ == null) {
+          ensureRecommendedSyndromeListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, recommendedSyndromeList_);
+          onChanged();
+        } else {
+          recommendedSyndromeListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public Builder clearRecommendedSyndromeList() {
+        if (recommendedSyndromeListBuilder_ == null) {
+          recommendedSyndromeList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          recommendedSyndromeListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public Builder removeRecommendedSyndromeList(int index) {
+        if (recommendedSyndromeListBuilder_ == null) {
+          ensureRecommendedSyndromeListIsMutable();
+          recommendedSyndromeList_.remove(index);
+          onChanged();
+        } else {
+          recommendedSyndromeListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder getRecommendedSyndromeListBuilder(
+          int index) {
+        return getRecommendedSyndromeListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder getRecommendedSyndromeListOrBuilder(
+          int index) {
+        if (recommendedSyndromeListBuilder_ == null) {
+          return recommendedSyndromeList_.get(index);  } else {
+          return recommendedSyndromeListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+           getRecommendedSyndromeListOrBuilderList() {
+        if (recommendedSyndromeListBuilder_ != null) {
+          return recommendedSyndromeListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(recommendedSyndromeList_);
+        }
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder addRecommendedSyndromeListBuilder() {
+        return getRecommendedSyndromeListFieldBuilder().addBuilder(
+            apollo.common_diseases.CommonDiseasesOuterClass.Item.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder addRecommendedSyndromeListBuilder(
+          int index) {
+        return getRecommendedSyndromeListFieldBuilder().addBuilder(
+            index, apollo.common_diseases.CommonDiseasesOuterClass.Item.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 推荐证型集合
+       * </pre>
+       *
+       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       */
+      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder> 
+           getRecommendedSyndromeListBuilderList() {
+        return getRecommendedSyndromeListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.common_diseases.CommonDiseasesOuterClass.Item, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder, apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+          getRecommendedSyndromeListFieldBuilder() {
+        if (recommendedSyndromeListBuilder_ == null) {
+          recommendedSyndromeListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.common_diseases.CommonDiseasesOuterClass.Item, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder, apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder>(
+                  recommendedSyndromeList_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          recommendedSyndromeList_ = null;
+        }
+        return recommendedSyndromeListBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.common_diseases.SymptomRecommendResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.common_diseases.SymptomRecommendResponse)
+    private static final apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse();
+    }
+
+    public static apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SymptomRecommendResponse>
+        PARSER = new com.google.protobuf.AbstractParser<SymptomRecommendResponse>() {
+      @java.lang.Override
+      public SymptomRecommendResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SymptomRecommendResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SymptomRecommendResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.common_diseases.CommonDiseasesOuterClass.SymptomRecommendResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -17110,15 +18490,20 @@ public final class CommonDiseasesOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_common_diseases_DiseasesRecommendRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_common_diseases_DiseasesSymptomRecommendResponse_descriptor;
+    internal_static_apollo_common_diseases_DiseasesRecommendResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_common_diseases_DiseasesSymptomRecommendResponse_fieldAccessorTable;
+      internal_static_apollo_common_diseases_DiseasesRecommendResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_common_diseases_SymptomRecommendRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_common_diseases_SymptomRecommendRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_common_diseases_SymptomRecommendResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_common_diseases_SymptomRecommendResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_common_diseases_CertificateItem_descriptor;
   private static final 
@@ -17183,56 +18568,59 @@ public final class CommonDiseasesOuterClass {
       "code_list\030\002 \003(\t\022\034\n\024chief_complaint_list\030" +
       "\003 \003(\t\022&\n\036chief_complaint_splitting_list\030" +
       "\004 \003(\t\022\034\n\024present_illness_list\030\005 \003(\t\022&\n\036p" +
-      "resent_illness_splitting_list\030\006 \003(\t\"\237\001\n " +
-      "DiseasesSymptomRecommendResponse\022:\n\024rela" +
-      "ted_symptom_list\030\001 \003(\0132\034.apollo.common_d" +
-      "iseases.Item\022?\n\031recommended_diseases_lis" +
-      "t\030\002 \003(\0132\034.apollo.common_diseases.Item\"\332\001" +
-      "\n\027SymptomRecommendRequest\022\031\n\021disease_cod" +
-      "e_list\030\001 \003(\t\022\031\n\021symptom_code_list\030\002 \003(\t\022" +
-      "\022\n\nheart_rate\030\003 \001(\003\022\022\n\npsychology\030\004 \003(\t\022" +
-      "!\n\031infrared_symptom_gb_codes\030\005 \003(\t\022\036\n\026fa" +
-      "ce2_symptom_gb_codes\030\006 \003(\t\022\036\n\026tongue_dia" +
-      "gnosis_codes\030\007 \003(\t\"@\n\017CertificateItem\022\025\n" +
-      "\rdiseases_code\030\001 \001(\t\022\026\n\016syndromes_code\030\002" +
-      " \001(\t\"V\n\034PrescriptionRecommendRequest\0226\n\005" +
-      "items\030\001 \003(\0132\'.apollo.common_diseases.Cer" +
-      "tificateItem\"X\n\035PrescriptionRecommendRes" +
-      "ponse\0227\n\005items\030\001 \003(\0132(.apollo.common_dis" +
-      "eases.PrescriptionItem\"\213\001\n\020PrescriptionI" +
-      "tem\0222\n\014disease_info\030\001 \001(\0132\034.apollo.commo" +
-      "n_diseases.Item\022C\n\021prescription_info\030\002 \003" +
-      "(\0132(.apollo.common_diseases.Prescription" +
-      "Info\"|\n\020PrescriptionInfo\022\025\n\rsyndrome_cod" +
-      "e\030\001 \001(\t\022\025\n\rsyndrome_name\030\002 \001(\t\022:\n\014prescr" +
-      "iption\030\003 \003(\0132$.apollo.common_diseases.Pr" +
-      "escription\"m\n\014Prescription\022\014\n\004name\030\001 \001(\t" +
-      "\022\022\n\npercentage\030\002 \001(\t\022\016\n\006source\030\003 \001(\t\022+\n\005" +
-      "drugs\030\004 \003(\0132\034.apollo.common_diseases.Dru" +
-      "g\"@\n\004Drug\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\016\n" +
-      "\006number\030\003 \001(\003\022\014\n\004unit\030\004 \001(\t2\353\005\n\025CommonDi" +
-      "seasesService\022\254\001\n\023DiseasesSymptomList\0222." +
-      "apollo.common_diseases.DiseasesSymptomLi" +
-      "stRequest\0323.apollo.common_diseases.Disea" +
-      "sesSymptomListResponse\",\202\323\344\223\002&\022$/v1/comm" +
-      "on_diseases/diseases_symptom\022\262\001\n\021Disease" +
-      "sRecommend\0220.apollo.common_diseases.Dise" +
-      "asesRecommendRequest\0328.apollo.common_dis" +
-      "eases.DiseasesSymptomRecommendResponse\"1" +
-      "\202\323\344\223\002+\"&/v1/common_diseases/diseases_rec" +
-      "ommend:\001*\022\257\001\n\020SymptomRecommend\022/.apollo." +
-      "common_diseases.SymptomRecommendRequest\032" +
-      "8.apollo.common_diseases.DiseasesSymptom" +
-      "RecommendResponse\"0\202\323\344\223\002*\"%/v1/common_di" +
-      "seases/symptom_recommend:\001*\022\273\001\n\025Prescrip" +
-      "tionRecommend\0224.apollo.common_diseases.P" +
-      "rescriptionRecommendRequest\0325.apollo.com" +
-      "mon_diseases.PrescriptionRecommendRespon" +
-      "se\"5\202\323\344\223\002/\"*/v1/common_diseases/prescrip" +
-      "tion_recommend:\001*Bl\n\026apollo.common_disea" +
-      "sesB\030CommonDiseasesOuterClassZ8gitlab.yz" +
-      "ygs.com/physician/idl/go/apollo/common_d" +
-      "iseasesb\006proto3"
+      "resent_illness_splitting_list\030\006 \003(\t\"\230\001\n\031" +
+      "DiseasesRecommendResponse\022:\n\024related_sym" +
+      "ptom_list\030\001 \003(\0132\034.apollo.common_diseases" +
+      ".Item\022?\n\031recommended_diseases_list\030\002 \003(\013" +
+      "2\034.apollo.common_diseases.Item\"\332\001\n\027Sympt" +
+      "omRecommendRequest\022\031\n\021disease_code_list\030" +
+      "\001 \003(\t\022\031\n\021symptom_code_list\030\002 \003(\t\022\022\n\nhear" +
+      "t_rate\030\003 \001(\003\022\022\n\npsychology\030\004 \003(\t\022!\n\031infr" +
+      "ared_symptom_gb_codes\030\005 \003(\t\022\036\n\026face2_sym" +
+      "ptom_gb_codes\030\006 \003(\t\022\036\n\026tongue_diagnosis_" +
+      "codes\030\007 \003(\t\"\227\001\n\030SymptomRecommendResponse" +
+      "\022:\n\024related_symptom_list\030\001 \003(\0132\034.apollo." +
+      "common_diseases.Item\022?\n\031recommended_synd" +
+      "rome_list\030\002 \003(\0132\034.apollo.common_diseases" +
+      ".Item\"@\n\017CertificateItem\022\025\n\rdiseases_cod" +
+      "e\030\001 \001(\t\022\026\n\016syndromes_code\030\002 \001(\t\"V\n\034Presc" +
+      "riptionRecommendRequest\0226\n\005items\030\001 \003(\0132\'" +
+      ".apollo.common_diseases.CertificateItem\"" +
+      "X\n\035PrescriptionRecommendResponse\0227\n\005item" +
+      "s\030\001 \003(\0132(.apollo.common_diseases.Prescri" +
+      "ptionItem\"\213\001\n\020PrescriptionItem\0222\n\014diseas" +
+      "e_info\030\001 \001(\0132\034.apollo.common_diseases.It" +
+      "em\022C\n\021prescription_info\030\002 \003(\0132(.apollo.c" +
+      "ommon_diseases.PrescriptionInfo\"|\n\020Presc" +
+      "riptionInfo\022\025\n\rsyndrome_code\030\001 \001(\t\022\025\n\rsy" +
+      "ndrome_name\030\002 \001(\t\022:\n\014prescription\030\003 \003(\0132" +
+      "$.apollo.common_diseases.Prescription\"m\n" +
+      "\014Prescription\022\014\n\004name\030\001 \001(\t\022\022\n\npercentag" +
+      "e\030\002 \001(\t\022\016\n\006source\030\003 \001(\t\022+\n\005drugs\030\004 \003(\0132\034" +
+      ".apollo.common_diseases.Drug\"@\n\004Drug\022\014\n\004" +
+      "name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\016\n\006number\030\003 \001(\003" +
+      "\022\014\n\004unit\030\004 \001(\t2\334\005\n\025CommonDiseasesService" +
+      "\022\254\001\n\023DiseasesSymptomList\0222.apollo.common" +
+      "_diseases.DiseasesSymptomListRequest\0323.a" +
+      "pollo.common_diseases.DiseasesSymptomLis" +
+      "tResponse\",\202\323\344\223\002&\022$/v1/common_diseases/d" +
+      "iseases_symptom\022\253\001\n\021DiseasesRecommend\0220." +
+      "apollo.common_diseases.DiseasesRecommend" +
+      "Request\0321.apollo.common_diseases.Disease" +
+      "sRecommendResponse\"1\202\323\344\223\002+\"&/v1/common_d" +
+      "iseases/diseases_recommend:\001*\022\247\001\n\020Sympto" +
+      "mRecommend\022/.apollo.common_diseases.Symp" +
+      "tomRecommendRequest\0320.apollo.common_dise" +
+      "ases.SymptomRecommendResponse\"0\202\323\344\223\002*\"%/" +
+      "v1/common_diseases/symptom_recommend:\001*\022" +
+      "\273\001\n\025PrescriptionRecommend\0224.apollo.commo" +
+      "n_diseases.PrescriptionRecommendRequest\032" +
+      "5.apollo.common_diseases.PrescriptionRec" +
+      "ommendResponse\"5\202\323\344\223\002/\"*/v1/common_disea" +
+      "ses/prescription_recommend:\001*Bl\n\026apollo." +
+      "common_diseasesB\030CommonDiseasesOuterClas" +
+      "sZ8gitlab.yzygs.com/physician/idl/go/apo" +
+      "llo/common_diseasesb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17277,11 +18665,11 @@ public final class CommonDiseasesOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_DiseasesRecommendRequest_descriptor,
         new java.lang.String[] { "Gender", "SymptomCodeList", "ChiefComplaintList", "ChiefComplaintSplittingList", "PresentIllnessList", "PresentIllnessSplittingList", });
-    internal_static_apollo_common_diseases_DiseasesSymptomRecommendResponse_descriptor =
+    internal_static_apollo_common_diseases_DiseasesRecommendResponse_descriptor =
       getDescriptor().getMessageTypes().get(6);
-    internal_static_apollo_common_diseases_DiseasesSymptomRecommendResponse_fieldAccessorTable = new
+    internal_static_apollo_common_diseases_DiseasesRecommendResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_common_diseases_DiseasesSymptomRecommendResponse_descriptor,
+        internal_static_apollo_common_diseases_DiseasesRecommendResponse_descriptor,
         new java.lang.String[] { "RelatedSymptomList", "RecommendedDiseasesList", });
     internal_static_apollo_common_diseases_SymptomRecommendRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
@@ -17289,44 +18677,50 @@ public final class CommonDiseasesOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_SymptomRecommendRequest_descriptor,
         new java.lang.String[] { "DiseaseCodeList", "SymptomCodeList", "HeartRate", "Psychology", "InfraredSymptomGbCodes", "Face2SymptomGbCodes", "TongueDiagnosisCodes", });
-    internal_static_apollo_common_diseases_CertificateItem_descriptor =
+    internal_static_apollo_common_diseases_SymptomRecommendResponse_descriptor =
       getDescriptor().getMessageTypes().get(8);
+    internal_static_apollo_common_diseases_SymptomRecommendResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_common_diseases_SymptomRecommendResponse_descriptor,
+        new java.lang.String[] { "RelatedSymptomList", "RecommendedSyndromeList", });
+    internal_static_apollo_common_diseases_CertificateItem_descriptor =
+      getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_common_diseases_CertificateItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_CertificateItem_descriptor,
         new java.lang.String[] { "DiseasesCode", "SyndromesCode", });
     internal_static_apollo_common_diseases_PrescriptionRecommendRequest_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_common_diseases_PrescriptionRecommendRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_PrescriptionRecommendRequest_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_common_diseases_PrescriptionRecommendResponse_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_common_diseases_PrescriptionRecommendResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_PrescriptionRecommendResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_common_diseases_PrescriptionItem_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_apollo_common_diseases_PrescriptionItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_PrescriptionItem_descriptor,
         new java.lang.String[] { "DiseaseInfo", "PrescriptionInfo", });
     internal_static_apollo_common_diseases_PrescriptionInfo_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_apollo_common_diseases_PrescriptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_PrescriptionInfo_descriptor,
         new java.lang.String[] { "SyndromeCode", "SyndromeName", "Prescription", });
     internal_static_apollo_common_diseases_Prescription_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_apollo_common_diseases_Prescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_Prescription_descriptor,
         new java.lang.String[] { "Name", "Percentage", "Source", "Drugs", });
     internal_static_apollo_common_diseases_Drug_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_apollo_common_diseases_Drug_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_Drug_descriptor,
