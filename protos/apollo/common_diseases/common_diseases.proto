@@ -1,0 +1,130 @@
+syntax = "proto3";
+
+package apollo.common_diseases;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/common_diseases";
+option java_package = "apollo.common_diseases";
+option java_outer_classname = "CommonDiseasesOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "validate/validate.proto";
+
+service CommonDiseasesService {
+  // 中医疾病和症状列表
+  rpc DiseasesSymptomList(DiseasesSymptomListRequest) returns(DiseasesSymptomListResponse) {
+    option (google.api.http) = {
+      get: "/v1/common_diseases/diseases_symptom"
+    };
+  }
+  // 根据症状推荐疾病
+  rpc DiseasesRecommend(DiseasesRecommendRequest) returns(DiseasesSymptomRecommendResponse) {
+    option (google.api.http) = {
+      post: "/v1/common_diseases/diseases_recommend"
+      body: "*"
+    };
+  }
+  // 根据疾病推荐症候
+  rpc SymptomRecommend(SymptomRecommendRequest) returns(DiseasesSymptomRecommendResponse) {
+    option (google.api.http) = {
+      post: "/v1/common_diseases/symptom_recommend"
+      body: "*"
+    };
+  }
+  // 根据证型推荐处方
+  rpc PrescriptionRecommend(PrescriptionRecommendRequest) returns(PrescriptionRecommendResponse) {
+    option (google.api.http) = {
+      post: "/v1/common_diseases/prescription_recommend"
+      body: "*"
+    };
+  }
+}
+
+
+message DiseasesSymptomListRequest {
+  string data_type = 1; // 数据类型，中医疾病:disease;常见症状:symptom
+}
+
+message Item {
+  string name = 1; // 名称
+  string code = 2; // 编码
+  string position = 3; // 回显位置
+  int64 sequence = 4; // 序列
+  string gender = 5; // 性别范围（F：女性，M：男性，N：通用）
+  int64 score = 6; // 权重得分；权重得分取值1-6
+  int64 classification = 7; // 症状分类；1：主症；2：兼证；3：舌象；4：脉象
+}
+
+message DiseasesSymptomNode {
+  Item node = 1;
+}
+
+message DiseasesSymptomListItem {
+  Item node = 1;
+  repeated DiseasesSymptomNode child = 2;
+}
+
+message DiseasesSymptomListResponse {
+  repeated DiseasesSymptomListItem tree = 1;
+}
+
+message DiseasesRecommendRequest {
+  string gender = 1; // 性别 F：女性，M：男性
+  repeated string symptom_code_list = 2; // 症状编码集合
+  repeated string chief_complaint_list = 3; // 主诉
+  repeated string chief_complaint_splitting_list = 4; // 主诉拆词
+  repeated string present_illness_list = 5; // 现病史
+  repeated string present_illness_splitting_list = 6; // 现病史拆词
+}
+
+message DiseasesSymptomRecommendResponse {
+  repeated Item related_symptom_list = 1; // 关联症状数据集
+  repeated Item recommended_diseases_list = 2; // 疾病数据集
+}
+
+message SymptomRecommendRequest {
+  repeated string disease_code_list = 1; // 疾病编码集合
+  repeated string symptom_code_list = 2; // 症状编码集合
+  int64 heart_rate = 3; // 心率
+  repeated string psychology = 4; // 心理症状
+  repeated string infrared_symptom_gb_codes = 5; // 红外证候编码
+  repeated string face2_symptom_gb_codes = 6; // 头面证候编码
+  repeated string tongue_diagnosis_codes = 7; // 舌诊编码
+}
+
+message CertificateItem {
+  string diseases_code = 1; // 疾病编码
+  string syndromes_code = 2; // 证型编码
+}
+
+message PrescriptionRecommendRequest {
+  repeated CertificateItem items = 1;
+}
+
+message PrescriptionRecommendResponse {
+  repeated PrescriptionItem items = 1;
+}
+
+message PrescriptionItem {
+  Item disease_info = 1; //中医诊断信息集
+  repeated PrescriptionInfo prescription_info = 2;
+}
+
+message PrescriptionInfo {
+  string syndrome_code = 1; // 证型编码
+  string syndrome_name = 2; // 证型名称
+  repeated Prescription prescription = 3; // 处方信息集
+}
+
+message Prescription {
+  string name = 1; //处方名称
+  string percentage = 2; //处方推荐百分比
+  string source = 3; //药材出处
+  repeated Drug drugs = 4; //药方数据集
+}
+
+message Drug {
+  string name = 1; // 药材名称
+  string code = 2; // 药材编码
+  int64 number = 3; // 药材数量
+  string unit = 4; // 药材单位
+}

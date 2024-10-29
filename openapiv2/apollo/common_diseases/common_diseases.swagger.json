@@ -1,0 +1,490 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/common_diseases/common_diseases.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "CommonDiseasesService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/common_diseases/diseases_recommend": {
+      "post": {
+        "summary": "根据症状推荐疾病",
+        "operationId": "CommonDiseasesService_DiseasesRecommend",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/common_diseasesDiseasesSymptomRecommendResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/common_diseasesDiseasesRecommendRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CommonDiseasesService"
+        ]
+      }
+    },
+    "/v1/common_diseases/diseases_symptom": {
+      "get": {
+        "summary": "中医疾病和症状列表",
+        "operationId": "CommonDiseasesService_DiseasesSymptomList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/common_diseasesDiseasesSymptomListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "data_type",
+            "description": "数据类型，中医疾病:disease;常见症状:symptom",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "CommonDiseasesService"
+        ]
+      }
+    },
+    "/v1/common_diseases/prescription_recommend": {
+      "post": {
+        "summary": "根据证型推荐处方",
+        "operationId": "CommonDiseasesService_PrescriptionRecommend",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/common_diseasesPrescriptionRecommendResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/common_diseasesPrescriptionRecommendRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CommonDiseasesService"
+        ]
+      }
+    },
+    "/v1/common_diseases/symptom_recommend": {
+      "post": {
+        "summary": "根据疾病推荐症候",
+        "operationId": "CommonDiseasesService_SymptomRecommend",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/common_diseasesDiseasesSymptomRecommendResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/common_diseasesSymptomRecommendRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CommonDiseasesService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "common_diseasesCertificateItem": {
+      "type": "object",
+      "properties": {
+        "diseases_code": {
+          "type": "string",
+          "title": "疾病编码"
+        },
+        "syndromes_code": {
+          "type": "string",
+          "title": "证型编码"
+        }
+      }
+    },
+    "common_diseasesDiseasesRecommendRequest": {
+      "type": "object",
+      "properties": {
+        "gender": {
+          "type": "string",
+          "title": "性别 F：女性，M：男性"
+        },
+        "symptom_code_list": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "症状编码集合"
+        },
+        "chief_complaint_list": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "主诉"
+        },
+        "chief_complaint_splitting_list": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "主诉拆词"
+        },
+        "present_illness_list": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "现病史"
+        },
+        "present_illness_splitting_list": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "现病史拆词"
+        }
+      }
+    },
+    "common_diseasesDiseasesSymptomListItem": {
+      "type": "object",
+      "properties": {
+        "node": {
+          "$ref": "#/definitions/common_diseasesItem"
+        },
+        "child": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/common_diseasesDiseasesSymptomNode"
+          }
+        }
+      }
+    },
+    "common_diseasesDiseasesSymptomListResponse": {
+      "type": "object",
+      "properties": {
+        "tree": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/common_diseasesDiseasesSymptomListItem"
+          }
+        }
+      }
+    },
+    "common_diseasesDiseasesSymptomNode": {
+      "type": "object",
+      "properties": {
+        "node": {
+          "$ref": "#/definitions/common_diseasesItem"
+        }
+      }
+    },
+    "common_diseasesDiseasesSymptomRecommendResponse": {
+      "type": "object",
+      "properties": {
+        "related_symptom_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/common_diseasesItem"
+          },
+          "title": "关联症状数据集"
+        },
+        "recommended_diseases_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/common_diseasesItem"
+          },
+          "title": "疾病数据集"
+        }
+      }
+    },
+    "common_diseasesDrug": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "药材名称"
+        },
+        "code": {
+          "type": "string",
+          "title": "药材编码"
+        },
+        "number": {
+          "type": "string",
+          "format": "int64",
+          "title": "药材数量"
+        },
+        "unit": {
+          "type": "string",
+          "title": "药材单位"
+        }
+      }
+    },
+    "common_diseasesItem": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
+        },
+        "position": {
+          "type": "string",
+          "title": "回显位置"
+        },
+        "sequence": {
+          "type": "string",
+          "format": "int64",
+          "title": "序列"
+        },
+        "gender": {
+          "type": "string",
+          "title": "性别范围（F：女性，M：男性，N：通用）"
+        },
+        "score": {
+          "type": "string",
+          "format": "int64",
+          "title": "权重得分；权重得分取值1-6"
+        },
+        "classification": {
+          "type": "string",
+          "format": "int64",
+          "title": "症状分类；1：主症；2：兼证；3：舌象；4：脉象"
+        }
+      }
+    },
+    "common_diseasesPrescription": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "处方名称"
+        },
+        "percentage": {
+          "type": "string",
+          "title": "处方推荐百分比"
+        },
+        "source": {
+          "type": "string",
+          "title": "药材出处"
+        },
+        "drugs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/common_diseasesDrug"
+          },
+          "title": "药方数据集"
+        }
+      }
+    },
+    "common_diseasesPrescriptionInfo": {
+      "type": "object",
+      "properties": {
+        "syndrome_code": {
+          "type": "string",
+          "title": "证型编码"
+        },
+        "syndrome_name": {
+          "type": "string",
+          "title": "证型名称"
+        },
+        "prescription": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/common_diseasesPrescription"
+          },
+          "title": "处方信息集"
+        }
+      }
+    },
+    "common_diseasesPrescriptionItem": {
+      "type": "object",
+      "properties": {
+        "disease_info": {
+          "$ref": "#/definitions/common_diseasesItem",
+          "title": "中医诊断信息集"
+        },
+        "prescription_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/common_diseasesPrescriptionInfo"
+          }
+        }
+      }
+    },
+    "common_diseasesPrescriptionRecommendRequest": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/common_diseasesCertificateItem"
+          }
+        }
+      }
+    },
+    "common_diseasesPrescriptionRecommendResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/common_diseasesPrescriptionItem"
+          }
+        }
+      }
+    },
+    "common_diseasesSymptomRecommendRequest": {
+      "type": "object",
+      "properties": {
+        "disease_code_list": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "疾病编码集合"
+        },
+        "symptom_code_list": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "症状编码集合"
+        },
+        "heart_rate": {
+          "type": "string",
+          "format": "int64",
+          "title": "心率"
+        },
+        "psychology": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "心理症状"
+        },
+        "infrared_symptom_gb_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "红外证候编码"
+        },
+        "face2_symptom_gb_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "头面证候编码"
+        },
+        "tongue_diagnosis_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "舌诊编码"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

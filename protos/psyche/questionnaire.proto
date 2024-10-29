@@ -136,12 +136,14 @@ message SubmitQuestionnaireResponse{
     string check_id = 1;
     //患者id
     string patient_id = 2;
+    //患者id
+    string phone = 3;
     //问卷类型编码
-    string questionnaire_code = 3;
+    string questionnaire_code = 4;
     //问卷类型名称
-    string questionnaire_name = 4;
+    string questionnaire_name = 5;
     //问卷类型
-    string question_type = 5;
+    string question_type = 6;
   }
 }
 

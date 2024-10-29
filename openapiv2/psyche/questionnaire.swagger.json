@@ -194,6 +194,10 @@
           "type": "string",
           "title": "患者id"
         },
+        "phone": {
+          "type": "string",
+          "title": "患者id"
+        },
         "questionnaire_code": {
           "type": "string",
           "title": "问卷类型编码"
