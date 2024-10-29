@@ -31,7 +31,7 @@ message GetLastChecksStatusResponse {
 
 message CheckInfo {
   string check_id = 1; // 检查号
-  int64 status = 2; // 状态 -1未做检查，1报告生成中，2报告已发布 3 待检查
+  int64 status = 2; // 状态 -1未做检查，60报告已发布
   string inspect_type_code = 3; // 检查类型编码
   string inspect_project_code = 4; // 检查项目编码
 }
