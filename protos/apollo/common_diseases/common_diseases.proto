@@ -17,14 +17,14 @@ service CommonDiseasesService {
     };
   }
   // 根据症状推荐疾病
-  rpc DiseasesRecommend(DiseasesRecommendRequest) returns(DiseasesSymptomRecommendResponse) {
+  rpc DiseasesRecommend(DiseasesRecommendRequest) returns(DiseasesRecommendResponse) {
     option (google.api.http) = {
       post: "/v1/common_diseases/diseases_recommend"
       body: "*"
     };
   }
   // 根据疾病推荐症候
-  rpc SymptomRecommend(SymptomRecommendRequest) returns(DiseasesSymptomRecommendResponse) {
+  rpc SymptomRecommend(SymptomRecommendRequest) returns(SymptomRecommendResponse) {
     option (google.api.http) = {
       post: "/v1/common_diseases/symptom_recommend"
       body: "*"
@@ -76,7 +76,7 @@ message DiseasesRecommendRequest {
   repeated string present_illness_splitting_list = 6; // 现病史拆词
 }
 
-message DiseasesSymptomRecommendResponse {
+message DiseasesRecommendResponse {
   repeated Item related_symptom_list = 1; // 关联症状数据集
   repeated Item recommended_diseases_list = 2; // 疾病数据集
 }
@@ -89,6 +89,11 @@ message SymptomRecommendRequest {
   repeated string infrared_symptom_gb_codes = 5; // 红外证候编码
   repeated string face2_symptom_gb_codes = 6; // 头面证候编码
   repeated string tongue_diagnosis_codes = 7; // 舌诊编码
+}
+
+message SymptomRecommendResponse {
+  repeated Item related_symptom_list = 1; // 关联症状数据集
+  repeated Item recommended_syndrome_list = 2; // 推荐证型集合
 }
 
 message CertificateItem {
