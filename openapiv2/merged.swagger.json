@@ -51445,7 +51445,7 @@
 				},
 				"status": {
 					"format": "int64",
-					"title": "状态 -1未做检查，1报告生成中，2报告已发布 3 待检查",
+					"title": "状态 -1未做检查，60报告已发布",
 					"type": "string"
 				}
 			},
@@ -55515,6 +55515,19 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationChineseDiseaseName": {
+			"properties": {
+				"id": {
+					"title": "id",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationConsultationRequest": {
 			"properties": {
 				"age": {
@@ -55523,6 +55536,14 @@
 				},
 				"ai_recommend": {
 					"type": "boolean"
+				},
+				"chinese_disease_name": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationChineseDiseaseName",
+						"type": "object"
+					},
+					"title": "中医病名",
+					"type": "array"
 				},
 				"content": {
 					"items": {
@@ -55581,6 +55602,14 @@
 						"type": "object"
 					},
 					"title": "首次发送时为空数组",
+					"type": "array"
+				},
+				"symptom": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationSymptom",
+						"type": "object"
+					},
+					"title": "证型",
 					"type": "array"
 				},
 				"tongue": {
@@ -55937,6 +55966,19 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationSymptom": {
+			"properties": {
+				"id": {
+					"title": "id",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
 				}
 			},
 			"type": "object"

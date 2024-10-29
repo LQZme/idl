@@ -1790,7 +1790,7 @@ public final class MultipleDiagnosticMergingClass {
 
     /**
      * <pre>
-     * 状态 -1未做检查，1报告生成中，2报告已发布 3 待检查
+     * 状态 -1未做检查，60报告已发布
      * </pre>
      *
      * <code>int64 status = 2;</code>
@@ -1927,7 +1927,7 @@ public final class MultipleDiagnosticMergingClass {
     private long status_ = 0L;
     /**
      * <pre>
-     * 状态 -1未做检查，1报告生成中，2报告已发布 3 待检查
+     * 状态 -1未做检查，60报告已发布
      * </pre>
      *
      * <code>int64 status = 2;</code>
@@ -2525,7 +2525,7 @@ public final class MultipleDiagnosticMergingClass {
       private long status_ ;
       /**
        * <pre>
-       * 状态 -1未做检查，1报告生成中，2报告已发布 3 待检查
+       * 状态 -1未做检查，60报告已发布
        * </pre>
        *
        * <code>int64 status = 2;</code>
@@ -2537,7 +2537,7 @@ public final class MultipleDiagnosticMergingClass {
       }
       /**
        * <pre>
-       * 状态 -1未做检查，1报告生成中，2报告已发布 3 待检查
+       * 状态 -1未做检查，60报告已发布
        * </pre>
        *
        * <code>int64 status = 2;</code>
@@ -2553,7 +2553,7 @@ public final class MultipleDiagnosticMergingClass {
       }
       /**
        * <pre>
-       * 状态 -1未做检查，1报告生成中，2报告已发布 3 待检查
+       * 状态 -1未做检查，60报告已发布
        * </pre>
        *
        * <code>int64 status = 2;</code>

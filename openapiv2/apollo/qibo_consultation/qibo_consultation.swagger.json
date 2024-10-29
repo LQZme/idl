@@ -572,6 +572,19 @@
         }
       }
     },
+    "qibo_consultationChineseDiseaseName": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "title": "id"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        }
+      }
+    },
     "qibo_consultationConsultationRequest": {
       "type": "object",
       "properties": {
@@ -646,6 +659,22 @@
           "items": {
             "type": "string"
           }
+        },
+        "chinese_disease_name": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationChineseDiseaseName"
+          },
+          "title": "中医病名"
+        },
+        "symptom": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationSymptom"
+          },
+          "title": "证型"
         }
       }
     },
@@ -995,6 +1024,19 @@
             "type": "object",
             "$ref": "#/definitions/qibo_consultationword"
           }
+        }
+      }
+    },
+    "qibo_consultationSymptom": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "title": "id"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
         }
       }
     },

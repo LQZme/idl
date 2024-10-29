@@ -137,7 +137,7 @@ type CheckInfo struct {
 	unknownFields protoimpl.UnknownFields
 
 	CheckId            string `protobuf:"bytes,1,opt,name=check_id,json=checkId,proto3" json:"check_id,omitempty"`                                    // 检查号
-	Status             int64  `protobuf:"varint,2,opt,name=status,proto3" json:"status,omitempty"`                                                    // 状态 -1未做检查，1报告生成中，2报告已发布 3 待检查
+	Status             int64  `protobuf:"varint,2,opt,name=status,proto3" json:"status,omitempty"`                                                    // 状态 -1未做检查，60报告已发布
 	InspectTypeCode    string `protobuf:"bytes,3,opt,name=inspect_type_code,json=inspectTypeCode,proto3" json:"inspect_type_code,omitempty"`          // 检查类型编码
 	InspectProjectCode string `protobuf:"bytes,4,opt,name=inspect_project_code,json=inspectProjectCode,proto3" json:"inspect_project_code,omitempty"` // 检查项目编码
 }
