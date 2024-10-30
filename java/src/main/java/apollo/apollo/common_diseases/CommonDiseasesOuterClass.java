@@ -2021,6 +2021,1426 @@ public final class CommonDiseasesOuterClass {
 
   }
 
+  public interface DiseasesSymptomItemOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.common_diseases.DiseasesSymptomItem)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 名称
+     * </pre>
+     *
+     * <code>string name = 1;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <pre>
+     * 名称
+     * </pre>
+     *
+     * <code>string name = 1;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <pre>
+     * 回显位置
+     * </pre>
+     *
+     * <code>string position = 3;</code>
+     * @return The position.
+     */
+    java.lang.String getPosition();
+    /**
+     * <pre>
+     * 回显位置
+     * </pre>
+     *
+     * <code>string position = 3;</code>
+     * @return The bytes for position.
+     */
+    com.google.protobuf.ByteString
+        getPositionBytes();
+
+    /**
+     * <pre>
+     * 序列
+     * </pre>
+     *
+     * <code>int64 sequence = 4;</code>
+     * @return The sequence.
+     */
+    long getSequence();
+
+    /**
+     * <pre>
+     * 性别范围（F：女性，M：男性，N：通用）
+     * </pre>
+     *
+     * <code>string gender = 5;</code>
+     * @return The gender.
+     */
+    java.lang.String getGender();
+    /**
+     * <pre>
+     * 性别范围（F：女性，M：男性，N：通用）
+     * </pre>
+     *
+     * <code>string gender = 5;</code>
+     * @return The bytes for gender.
+     */
+    com.google.protobuf.ByteString
+        getGenderBytes();
+
+    /**
+     * <pre>
+     * 权重得分；权重得分取值1-6
+     * </pre>
+     *
+     * <code>float score = 6;</code>
+     * @return The score.
+     */
+    float getScore();
+
+    /**
+     * <pre>
+     * 症状分类；1：主症；2：兼证；3：舌象；4：脉象
+     * </pre>
+     *
+     * <code>int64 classification = 7;</code>
+     * @return The classification.
+     */
+    long getClassification();
+  }
+  /**
+   * Protobuf type {@code apollo.common_diseases.DiseasesSymptomItem}
+   */
+  public static final class DiseasesSymptomItem extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.common_diseases.DiseasesSymptomItem)
+      DiseasesSymptomItemOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use DiseasesSymptomItem.newBuilder() to construct.
+    private DiseasesSymptomItem(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private DiseasesSymptomItem() {
+      name_ = "";
+      code_ = "";
+      position_ = "";
+      gender_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new DiseasesSymptomItem();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesSymptomItem_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesSymptomItem_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.class, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder.class);
+    }
+
+    public static final int NAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <pre>
+     * 名称
+     * </pre>
+     *
+     * <code>string name = 1;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 名称
+     * </pre>
+     *
+     * <code>string name = 1;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int POSITION_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object position_ = "";
+    /**
+     * <pre>
+     * 回显位置
+     * </pre>
+     *
+     * <code>string position = 3;</code>
+     * @return The position.
+     */
+    @java.lang.Override
+    public java.lang.String getPosition() {
+      java.lang.Object ref = position_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        position_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 回显位置
+     * </pre>
+     *
+     * <code>string position = 3;</code>
+     * @return The bytes for position.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPositionBytes() {
+      java.lang.Object ref = position_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        position_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SEQUENCE_FIELD_NUMBER = 4;
+    private long sequence_ = 0L;
+    /**
+     * <pre>
+     * 序列
+     * </pre>
+     *
+     * <code>int64 sequence = 4;</code>
+     * @return The sequence.
+     */
+    @java.lang.Override
+    public long getSequence() {
+      return sequence_;
+    }
+
+    public static final int GENDER_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object gender_ = "";
+    /**
+     * <pre>
+     * 性别范围（F：女性，M：男性，N：通用）
+     * </pre>
+     *
+     * <code>string gender = 5;</code>
+     * @return The gender.
+     */
+    @java.lang.Override
+    public java.lang.String getGender() {
+      java.lang.Object ref = gender_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        gender_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 性别范围（F：女性，M：男性，N：通用）
+     * </pre>
+     *
+     * <code>string gender = 5;</code>
+     * @return The bytes for gender.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGenderBytes() {
+      java.lang.Object ref = gender_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        gender_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SCORE_FIELD_NUMBER = 6;
+    private float score_ = 0F;
+    /**
+     * <pre>
+     * 权重得分；权重得分取值1-6
+     * </pre>
+     *
+     * <code>float score = 6;</code>
+     * @return The score.
+     */
+    @java.lang.Override
+    public float getScore() {
+      return score_;
+    }
+
+    public static final int CLASSIFICATION_FIELD_NUMBER = 7;
+    private long classification_ = 0L;
+    /**
+     * <pre>
+     * 症状分类；1：主症；2：兼证；3：舌象；4：脉象
+     * </pre>
+     *
+     * <code>int64 classification = 7;</code>
+     * @return The classification.
+     */
+    @java.lang.Override
+    public long getClassification() {
+      return classification_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(position_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, position_);
+      }
+      if (sequence_ != 0L) {
+        output.writeInt64(4, sequence_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gender_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, gender_);
+      }
+      if (java.lang.Float.floatToRawIntBits(score_) != 0) {
+        output.writeFloat(6, score_);
+      }
+      if (classification_ != 0L) {
+        output.writeInt64(7, classification_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(position_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, position_);
+      }
+      if (sequence_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, sequence_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gender_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, gender_);
+      }
+      if (java.lang.Float.floatToRawIntBits(score_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(6, score_);
+      }
+      if (classification_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, classification_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem)) {
+        return super.equals(obj);
+      }
+      apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem other = (apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem) obj;
+
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getPosition()
+          .equals(other.getPosition())) return false;
+      if (getSequence()
+          != other.getSequence()) return false;
+      if (!getGender()
+          .equals(other.getGender())) return false;
+      if (java.lang.Float.floatToIntBits(getScore())
+          != java.lang.Float.floatToIntBits(
+              other.getScore())) return false;
+      if (getClassification()
+          != other.getClassification()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + POSITION_FIELD_NUMBER;
+      hash = (53 * hash) + getPosition().hashCode();
+      hash = (37 * hash) + SEQUENCE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSequence());
+      hash = (37 * hash) + GENDER_FIELD_NUMBER;
+      hash = (53 * hash) + getGender().hashCode();
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getScore());
+      hash = (37 * hash) + CLASSIFICATION_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getClassification());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.common_diseases.DiseasesSymptomItem}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.common_diseases.DiseasesSymptomItem)
+        apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesSymptomItem_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesSymptomItem_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.class, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder.class);
+      }
+
+      // Construct using apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        name_ = "";
+        code_ = "";
+        position_ = "";
+        sequence_ = 0L;
+        gender_ = "";
+        score_ = 0F;
+        classification_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.common_diseases.CommonDiseasesOuterClass.internal_static_apollo_common_diseases_DiseasesSymptomItem_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem getDefaultInstanceForType() {
+        return apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem build() {
+        apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem buildPartial() {
+        apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem result = new apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.position_ = position_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.sequence_ = sequence_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.gender_ = gender_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.score_ = score_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.classification_ = classification_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem) {
+          return mergeFrom((apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem other) {
+        if (other == apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.getDefaultInstance()) return this;
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getPosition().isEmpty()) {
+          position_ = other.position_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (other.getSequence() != 0L) {
+          setSequence(other.getSequence());
+        }
+        if (!other.getGender().isEmpty()) {
+          gender_ = other.gender_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (other.getScore() != 0F) {
+          setScore(other.getScore());
+        }
+        if (other.getClassification() != 0L) {
+          setClassification(other.getClassification());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                position_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 32: {
+                sequence_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 42: {
+                gender_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 53: {
+                score_ = input.readFloat();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 53
+              case 56: {
+                classification_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object name_ = "";
+      /**
+       * <pre>
+       * 名称
+       * </pre>
+       *
+       * <code>string name = 1;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 名称
+       * </pre>
+       *
+       * <code>string name = 1;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 名称
+       * </pre>
+       *
+       * <code>string name = 1;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 名称
+       * </pre>
+       *
+       * <code>string name = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 名称
+       * </pre>
+       *
+       * <code>string name = 1;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object code_ = "";
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object position_ = "";
+      /**
+       * <pre>
+       * 回显位置
+       * </pre>
+       *
+       * <code>string position = 3;</code>
+       * @return The position.
+       */
+      public java.lang.String getPosition() {
+        java.lang.Object ref = position_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          position_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 回显位置
+       * </pre>
+       *
+       * <code>string position = 3;</code>
+       * @return The bytes for position.
+       */
+      public com.google.protobuf.ByteString
+          getPositionBytes() {
+        java.lang.Object ref = position_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          position_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 回显位置
+       * </pre>
+       *
+       * <code>string position = 3;</code>
+       * @param value The position to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPosition(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        position_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 回显位置
+       * </pre>
+       *
+       * <code>string position = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPosition() {
+        position_ = getDefaultInstance().getPosition();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 回显位置
+       * </pre>
+       *
+       * <code>string position = 3;</code>
+       * @param value The bytes for position to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPositionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        position_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private long sequence_ ;
+      /**
+       * <pre>
+       * 序列
+       * </pre>
+       *
+       * <code>int64 sequence = 4;</code>
+       * @return The sequence.
+       */
+      @java.lang.Override
+      public long getSequence() {
+        return sequence_;
+      }
+      /**
+       * <pre>
+       * 序列
+       * </pre>
+       *
+       * <code>int64 sequence = 4;</code>
+       * @param value The sequence to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSequence(long value) {
+
+        sequence_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 序列
+       * </pre>
+       *
+       * <code>int64 sequence = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSequence() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        sequence_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object gender_ = "";
+      /**
+       * <pre>
+       * 性别范围（F：女性，M：男性，N：通用）
+       * </pre>
+       *
+       * <code>string gender = 5;</code>
+       * @return The gender.
+       */
+      public java.lang.String getGender() {
+        java.lang.Object ref = gender_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          gender_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 性别范围（F：女性，M：男性，N：通用）
+       * </pre>
+       *
+       * <code>string gender = 5;</code>
+       * @return The bytes for gender.
+       */
+      public com.google.protobuf.ByteString
+          getGenderBytes() {
+        java.lang.Object ref = gender_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          gender_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 性别范围（F：女性，M：男性，N：通用）
+       * </pre>
+       *
+       * <code>string gender = 5;</code>
+       * @param value The gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGender(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        gender_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 性别范围（F：女性，M：男性，N：通用）
+       * </pre>
+       *
+       * <code>string gender = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGender() {
+        gender_ = getDefaultInstance().getGender();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 性别范围（F：女性，M：男性，N：通用）
+       * </pre>
+       *
+       * <code>string gender = 5;</code>
+       * @param value The bytes for gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGenderBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        gender_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private float score_ ;
+      /**
+       * <pre>
+       * 权重得分；权重得分取值1-6
+       * </pre>
+       *
+       * <code>float score = 6;</code>
+       * @return The score.
+       */
+      @java.lang.Override
+      public float getScore() {
+        return score_;
+      }
+      /**
+       * <pre>
+       * 权重得分；权重得分取值1-6
+       * </pre>
+       *
+       * <code>float score = 6;</code>
+       * @param value The score to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScore(float value) {
+
+        score_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 权重得分；权重得分取值1-6
+       * </pre>
+       *
+       * <code>float score = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScore() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        score_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private long classification_ ;
+      /**
+       * <pre>
+       * 症状分类；1：主症；2：兼证；3：舌象；4：脉象
+       * </pre>
+       *
+       * <code>int64 classification = 7;</code>
+       * @return The classification.
+       */
+      @java.lang.Override
+      public long getClassification() {
+        return classification_;
+      }
+      /**
+       * <pre>
+       * 症状分类；1：主症；2：兼证；3：舌象；4：脉象
+       * </pre>
+       *
+       * <code>int64 classification = 7;</code>
+       * @param value The classification to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClassification(long value) {
+
+        classification_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 症状分类；1：主症；2：兼证；3：舌象；4：脉象
+       * </pre>
+       *
+       * <code>int64 classification = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClassification() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        classification_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.common_diseases.DiseasesSymptomItem)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.common_diseases.DiseasesSymptomItem)
+    private static final apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem();
+    }
+
+    public static apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<DiseasesSymptomItem>
+        PARSER = new com.google.protobuf.AbstractParser<DiseasesSymptomItem>() {
+      @java.lang.Override
+      public DiseasesSymptomItem parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<DiseasesSymptomItem> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<DiseasesSymptomItem> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface DiseasesSymptomNodeOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.common_diseases.DiseasesSymptomNode)
       com.google.protobuf.MessageOrBuilder {
@@ -6432,24 +7852,24 @@ public final class CommonDiseasesOuterClass {
      * 疾病数据集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
      */
-    java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> 
+    java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem> 
         getRecommendedDiseasesListList();
     /**
      * <pre>
      * 疾病数据集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
      */
-    apollo.common_diseases.CommonDiseasesOuterClass.Item getRecommendedDiseasesList(int index);
+    apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem getRecommendedDiseasesList(int index);
     /**
      * <pre>
      * 疾病数据集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
      */
     int getRecommendedDiseasesListCount();
     /**
@@ -6457,18 +7877,18 @@ public final class CommonDiseasesOuterClass {
      * 疾病数据集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
      */
-    java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+    java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder> 
         getRecommendedDiseasesListOrBuilderList();
     /**
      * <pre>
      * 疾病数据集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
      */
-    apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder getRecommendedDiseasesListOrBuilder(
+    apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder getRecommendedDiseasesListOrBuilder(
         int index);
   }
   /**
@@ -6571,16 +7991,16 @@ public final class CommonDiseasesOuterClass {
 
     public static final int RECOMMENDED_DISEASES_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> recommendedDiseasesList_;
+    private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem> recommendedDiseasesList_;
     /**
      * <pre>
      * 疾病数据集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> getRecommendedDiseasesListList() {
+    public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem> getRecommendedDiseasesListList() {
       return recommendedDiseasesList_;
     }
     /**
@@ -6588,10 +8008,10 @@ public final class CommonDiseasesOuterClass {
      * 疾病数据集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+    public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder> 
         getRecommendedDiseasesListOrBuilderList() {
       return recommendedDiseasesList_;
     }
@@ -6600,7 +8020,7 @@ public final class CommonDiseasesOuterClass {
      * 疾病数据集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
      */
     @java.lang.Override
     public int getRecommendedDiseasesListCount() {
@@ -6611,10 +8031,10 @@ public final class CommonDiseasesOuterClass {
      * 疾病数据集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
      */
     @java.lang.Override
-    public apollo.common_diseases.CommonDiseasesOuterClass.Item getRecommendedDiseasesList(int index) {
+    public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem getRecommendedDiseasesList(int index) {
       return recommendedDiseasesList_.get(index);
     }
     /**
@@ -6622,10 +8042,10 @@ public final class CommonDiseasesOuterClass {
      * 疾病数据集
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
      */
     @java.lang.Override
-    public apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder getRecommendedDiseasesListOrBuilder(
+    public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder getRecommendedDiseasesListOrBuilder(
         int index) {
       return recommendedDiseasesList_.get(index);
     }
@@ -7043,9 +8463,9 @@ public final class CommonDiseasesOuterClass {
                 break;
               } // case 10
               case 18: {
-                apollo.common_diseases.CommonDiseasesOuterClass.Item m =
+                apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem m =
                     input.readMessage(
-                        apollo.common_diseases.CommonDiseasesOuterClass.Item.parser(),
+                        apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.parser(),
                         extensionRegistry);
                 if (recommendedDiseasesListBuilder_ == null) {
                   ensureRecommendedDiseasesListIsMutable();
@@ -7384,26 +8804,26 @@ public final class CommonDiseasesOuterClass {
         return relatedSymptomListBuilder_;
       }
 
-      private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> recommendedDiseasesList_ =
+      private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem> recommendedDiseasesList_ =
         java.util.Collections.emptyList();
       private void ensureRecommendedDiseasesListIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          recommendedDiseasesList_ = new java.util.ArrayList<apollo.common_diseases.CommonDiseasesOuterClass.Item>(recommendedDiseasesList_);
+          recommendedDiseasesList_ = new java.util.ArrayList<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem>(recommendedDiseasesList_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.common_diseases.CommonDiseasesOuterClass.Item, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder, apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> recommendedDiseasesListBuilder_;
+          apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder> recommendedDiseasesListBuilder_;
 
       /**
        * <pre>
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
-      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> getRecommendedDiseasesListList() {
+      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem> getRecommendedDiseasesListList() {
         if (recommendedDiseasesListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(recommendedDiseasesList_);
         } else {
@@ -7415,7 +8835,7 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
       public int getRecommendedDiseasesListCount() {
         if (recommendedDiseasesListBuilder_ == null) {
@@ -7429,9 +8849,9 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.Item getRecommendedDiseasesList(int index) {
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem getRecommendedDiseasesList(int index) {
         if (recommendedDiseasesListBuilder_ == null) {
           return recommendedDiseasesList_.get(index);
         } else {
@@ -7443,10 +8863,10 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
       public Builder setRecommendedDiseasesList(
-          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item value) {
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem value) {
         if (recommendedDiseasesListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7464,10 +8884,10 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
       public Builder setRecommendedDiseasesList(
-          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder builderForValue) {
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder builderForValue) {
         if (recommendedDiseasesListBuilder_ == null) {
           ensureRecommendedDiseasesListIsMutable();
           recommendedDiseasesList_.set(index, builderForValue.build());
@@ -7482,9 +8902,9 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
-      public Builder addRecommendedDiseasesList(apollo.common_diseases.CommonDiseasesOuterClass.Item value) {
+      public Builder addRecommendedDiseasesList(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem value) {
         if (recommendedDiseasesListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7502,10 +8922,10 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
       public Builder addRecommendedDiseasesList(
-          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item value) {
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem value) {
         if (recommendedDiseasesListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7523,10 +8943,10 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
       public Builder addRecommendedDiseasesList(
-          apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder builderForValue) {
+          apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder builderForValue) {
         if (recommendedDiseasesListBuilder_ == null) {
           ensureRecommendedDiseasesListIsMutable();
           recommendedDiseasesList_.add(builderForValue.build());
@@ -7541,10 +8961,10 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
       public Builder addRecommendedDiseasesList(
-          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder builderForValue) {
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder builderForValue) {
         if (recommendedDiseasesListBuilder_ == null) {
           ensureRecommendedDiseasesListIsMutable();
           recommendedDiseasesList_.add(index, builderForValue.build());
@@ -7559,10 +8979,10 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
       public Builder addAllRecommendedDiseasesList(
-          java.lang.Iterable<? extends apollo.common_diseases.CommonDiseasesOuterClass.Item> values) {
+          java.lang.Iterable<? extends apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem> values) {
         if (recommendedDiseasesListBuilder_ == null) {
           ensureRecommendedDiseasesListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -7578,7 +8998,7 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
       public Builder clearRecommendedDiseasesList() {
         if (recommendedDiseasesListBuilder_ == null) {
@@ -7595,7 +9015,7 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
       public Builder removeRecommendedDiseasesList(int index) {
         if (recommendedDiseasesListBuilder_ == null) {
@@ -7612,9 +9032,9 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder getRecommendedDiseasesListBuilder(
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder getRecommendedDiseasesListBuilder(
           int index) {
         return getRecommendedDiseasesListFieldBuilder().getBuilder(index);
       }
@@ -7623,9 +9043,9 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder getRecommendedDiseasesListOrBuilder(
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder getRecommendedDiseasesListOrBuilder(
           int index) {
         if (recommendedDiseasesListBuilder_ == null) {
           return recommendedDiseasesList_.get(index);  } else {
@@ -7637,9 +9057,9 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
-      public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+      public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder> 
            getRecommendedDiseasesListOrBuilderList() {
         if (recommendedDiseasesListBuilder_ != null) {
           return recommendedDiseasesListBuilder_.getMessageOrBuilderList();
@@ -7652,41 +9072,41 @@ public final class CommonDiseasesOuterClass {
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder addRecommendedDiseasesListBuilder() {
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder addRecommendedDiseasesListBuilder() {
         return getRecommendedDiseasesListFieldBuilder().addBuilder(
-            apollo.common_diseases.CommonDiseasesOuterClass.Item.getDefaultInstance());
+            apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.getDefaultInstance());
       }
       /**
        * <pre>
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder addRecommendedDiseasesListBuilder(
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder addRecommendedDiseasesListBuilder(
           int index) {
         return getRecommendedDiseasesListFieldBuilder().addBuilder(
-            index, apollo.common_diseases.CommonDiseasesOuterClass.Item.getDefaultInstance());
+            index, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.getDefaultInstance());
       }
       /**
        * <pre>
        * 疾病数据集
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_diseases_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_diseases_list = 2;</code>
        */
-      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder> 
+      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder> 
            getRecommendedDiseasesListBuilderList() {
         return getRecommendedDiseasesListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.common_diseases.CommonDiseasesOuterClass.Item, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder, apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+          apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder> 
           getRecommendedDiseasesListFieldBuilder() {
         if (recommendedDiseasesListBuilder_ == null) {
           recommendedDiseasesListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.common_diseases.CommonDiseasesOuterClass.Item, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder, apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder>(
+              apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder>(
                   recommendedDiseasesList_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
@@ -10001,24 +11421,24 @@ public final class CommonDiseasesOuterClass {
      * 推荐证型集合
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
      */
-    java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> 
+    java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem> 
         getRecommendedSyndromeListList();
     /**
      * <pre>
      * 推荐证型集合
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
      */
-    apollo.common_diseases.CommonDiseasesOuterClass.Item getRecommendedSyndromeList(int index);
+    apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem getRecommendedSyndromeList(int index);
     /**
      * <pre>
      * 推荐证型集合
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
      */
     int getRecommendedSyndromeListCount();
     /**
@@ -10026,18 +11446,18 @@ public final class CommonDiseasesOuterClass {
      * 推荐证型集合
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
      */
-    java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+    java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder> 
         getRecommendedSyndromeListOrBuilderList();
     /**
      * <pre>
      * 推荐证型集合
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
      */
-    apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder getRecommendedSyndromeListOrBuilder(
+    apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder getRecommendedSyndromeListOrBuilder(
         int index);
   }
   /**
@@ -10140,16 +11560,16 @@ public final class CommonDiseasesOuterClass {
 
     public static final int RECOMMENDED_SYNDROME_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> recommendedSyndromeList_;
+    private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem> recommendedSyndromeList_;
     /**
      * <pre>
      * 推荐证型集合
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> getRecommendedSyndromeListList() {
+    public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem> getRecommendedSyndromeListList() {
       return recommendedSyndromeList_;
     }
     /**
@@ -10157,10 +11577,10 @@ public final class CommonDiseasesOuterClass {
      * 推荐证型集合
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+    public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder> 
         getRecommendedSyndromeListOrBuilderList() {
       return recommendedSyndromeList_;
     }
@@ -10169,7 +11589,7 @@ public final class CommonDiseasesOuterClass {
      * 推荐证型集合
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
      */
     @java.lang.Override
     public int getRecommendedSyndromeListCount() {
@@ -10180,10 +11600,10 @@ public final class CommonDiseasesOuterClass {
      * 推荐证型集合
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
      */
     @java.lang.Override
-    public apollo.common_diseases.CommonDiseasesOuterClass.Item getRecommendedSyndromeList(int index) {
+    public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem getRecommendedSyndromeList(int index) {
       return recommendedSyndromeList_.get(index);
     }
     /**
@@ -10191,10 +11611,10 @@ public final class CommonDiseasesOuterClass {
      * 推荐证型集合
      * </pre>
      *
-     * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+     * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
      */
     @java.lang.Override
-    public apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder getRecommendedSyndromeListOrBuilder(
+    public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder getRecommendedSyndromeListOrBuilder(
         int index) {
       return recommendedSyndromeList_.get(index);
     }
@@ -10612,9 +12032,9 @@ public final class CommonDiseasesOuterClass {
                 break;
               } // case 10
               case 18: {
-                apollo.common_diseases.CommonDiseasesOuterClass.Item m =
+                apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem m =
                     input.readMessage(
-                        apollo.common_diseases.CommonDiseasesOuterClass.Item.parser(),
+                        apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.parser(),
                         extensionRegistry);
                 if (recommendedSyndromeListBuilder_ == null) {
                   ensureRecommendedSyndromeListIsMutable();
@@ -10953,26 +12373,26 @@ public final class CommonDiseasesOuterClass {
         return relatedSymptomListBuilder_;
       }
 
-      private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> recommendedSyndromeList_ =
+      private java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem> recommendedSyndromeList_ =
         java.util.Collections.emptyList();
       private void ensureRecommendedSyndromeListIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          recommendedSyndromeList_ = new java.util.ArrayList<apollo.common_diseases.CommonDiseasesOuterClass.Item>(recommendedSyndromeList_);
+          recommendedSyndromeList_ = new java.util.ArrayList<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem>(recommendedSyndromeList_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.common_diseases.CommonDiseasesOuterClass.Item, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder, apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> recommendedSyndromeListBuilder_;
+          apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder> recommendedSyndromeListBuilder_;
 
       /**
        * <pre>
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
-      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item> getRecommendedSyndromeListList() {
+      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem> getRecommendedSyndromeListList() {
         if (recommendedSyndromeListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(recommendedSyndromeList_);
         } else {
@@ -10984,7 +12404,7 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
       public int getRecommendedSyndromeListCount() {
         if (recommendedSyndromeListBuilder_ == null) {
@@ -10998,9 +12418,9 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.Item getRecommendedSyndromeList(int index) {
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem getRecommendedSyndromeList(int index) {
         if (recommendedSyndromeListBuilder_ == null) {
           return recommendedSyndromeList_.get(index);
         } else {
@@ -11012,10 +12432,10 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
       public Builder setRecommendedSyndromeList(
-          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item value) {
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem value) {
         if (recommendedSyndromeListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -11033,10 +12453,10 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
       public Builder setRecommendedSyndromeList(
-          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder builderForValue) {
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder builderForValue) {
         if (recommendedSyndromeListBuilder_ == null) {
           ensureRecommendedSyndromeListIsMutable();
           recommendedSyndromeList_.set(index, builderForValue.build());
@@ -11051,9 +12471,9 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
-      public Builder addRecommendedSyndromeList(apollo.common_diseases.CommonDiseasesOuterClass.Item value) {
+      public Builder addRecommendedSyndromeList(apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem value) {
         if (recommendedSyndromeListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -11071,10 +12491,10 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
       public Builder addRecommendedSyndromeList(
-          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item value) {
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem value) {
         if (recommendedSyndromeListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -11092,10 +12512,10 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
       public Builder addRecommendedSyndromeList(
-          apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder builderForValue) {
+          apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder builderForValue) {
         if (recommendedSyndromeListBuilder_ == null) {
           ensureRecommendedSyndromeListIsMutable();
           recommendedSyndromeList_.add(builderForValue.build());
@@ -11110,10 +12530,10 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
       public Builder addRecommendedSyndromeList(
-          int index, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder builderForValue) {
+          int index, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder builderForValue) {
         if (recommendedSyndromeListBuilder_ == null) {
           ensureRecommendedSyndromeListIsMutable();
           recommendedSyndromeList_.add(index, builderForValue.build());
@@ -11128,10 +12548,10 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
       public Builder addAllRecommendedSyndromeList(
-          java.lang.Iterable<? extends apollo.common_diseases.CommonDiseasesOuterClass.Item> values) {
+          java.lang.Iterable<? extends apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem> values) {
         if (recommendedSyndromeListBuilder_ == null) {
           ensureRecommendedSyndromeListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -11147,7 +12567,7 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
       public Builder clearRecommendedSyndromeList() {
         if (recommendedSyndromeListBuilder_ == null) {
@@ -11164,7 +12584,7 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
       public Builder removeRecommendedSyndromeList(int index) {
         if (recommendedSyndromeListBuilder_ == null) {
@@ -11181,9 +12601,9 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder getRecommendedSyndromeListBuilder(
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder getRecommendedSyndromeListBuilder(
           int index) {
         return getRecommendedSyndromeListFieldBuilder().getBuilder(index);
       }
@@ -11192,9 +12612,9 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder getRecommendedSyndromeListOrBuilder(
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder getRecommendedSyndromeListOrBuilder(
           int index) {
         if (recommendedSyndromeListBuilder_ == null) {
           return recommendedSyndromeList_.get(index);  } else {
@@ -11206,9 +12626,9 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
-      public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+      public java.util.List<? extends apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder> 
            getRecommendedSyndromeListOrBuilderList() {
         if (recommendedSyndromeListBuilder_ != null) {
           return recommendedSyndromeListBuilder_.getMessageOrBuilderList();
@@ -11221,41 +12641,41 @@ public final class CommonDiseasesOuterClass {
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder addRecommendedSyndromeListBuilder() {
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder addRecommendedSyndromeListBuilder() {
         return getRecommendedSyndromeListFieldBuilder().addBuilder(
-            apollo.common_diseases.CommonDiseasesOuterClass.Item.getDefaultInstance());
+            apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.getDefaultInstance());
       }
       /**
        * <pre>
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
-      public apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder addRecommendedSyndromeListBuilder(
+      public apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder addRecommendedSyndromeListBuilder(
           int index) {
         return getRecommendedSyndromeListFieldBuilder().addBuilder(
-            index, apollo.common_diseases.CommonDiseasesOuterClass.Item.getDefaultInstance());
+            index, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.getDefaultInstance());
       }
       /**
        * <pre>
        * 推荐证型集合
        * </pre>
        *
-       * <code>repeated .apollo.common_diseases.Item recommended_syndrome_list = 2;</code>
+       * <code>repeated .apollo.common_diseases.DiseasesSymptomItem recommended_syndrome_list = 2;</code>
        */
-      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder> 
+      public java.util.List<apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder> 
            getRecommendedSyndromeListBuilderList() {
         return getRecommendedSyndromeListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.common_diseases.CommonDiseasesOuterClass.Item, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder, apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder> 
+          apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder> 
           getRecommendedSyndromeListFieldBuilder() {
         if (recommendedSyndromeListBuilder_ == null) {
           recommendedSyndromeListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.common_diseases.CommonDiseasesOuterClass.Item, apollo.common_diseases.CommonDiseasesOuterClass.Item.Builder, apollo.common_diseases.CommonDiseasesOuterClass.ItemOrBuilder>(
+              apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItem.Builder, apollo.common_diseases.CommonDiseasesOuterClass.DiseasesSymptomItemOrBuilder>(
                   recommendedSyndromeList_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
@@ -18470,6 +19890,11 @@ public final class CommonDiseasesOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_common_diseases_Item_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_common_diseases_DiseasesSymptomItem_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_common_diseases_DiseasesSymptomItem_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_common_diseases_DiseasesSymptomNode_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -18556,71 +19981,75 @@ public final class CommonDiseasesOuterClass {
       "\001(\t\"}\n\004Item\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022" +
       "\020\n\010position\030\003 \001(\t\022\020\n\010sequence\030\004 \001(\003\022\016\n\006g" +
       "ender\030\005 \001(\t\022\r\n\005score\030\006 \001(\003\022\026\n\016classifica" +
-      "tion\030\007 \001(\003\"A\n\023DiseasesSymptomNode\022*\n\004nod" +
-      "e\030\001 \001(\0132\034.apollo.common_diseases.Item\"\201\001" +
-      "\n\027DiseasesSymptomListItem\022*\n\004node\030\001 \001(\0132" +
-      "\034.apollo.common_diseases.Item\022:\n\005child\030\002" +
-      " \003(\0132+.apollo.common_diseases.DiseasesSy" +
-      "mptomNode\"\\\n\033DiseasesSymptomListResponse" +
-      "\022=\n\004tree\030\001 \003(\0132/.apollo.common_diseases." +
-      "DiseasesSymptomListItem\"\321\001\n\030DiseasesReco" +
-      "mmendRequest\022\016\n\006gender\030\001 \001(\t\022\031\n\021symptom_" +
-      "code_list\030\002 \003(\t\022\034\n\024chief_complaint_list\030" +
-      "\003 \003(\t\022&\n\036chief_complaint_splitting_list\030" +
-      "\004 \003(\t\022\034\n\024present_illness_list\030\005 \003(\t\022&\n\036p" +
-      "resent_illness_splitting_list\030\006 \003(\t\"\230\001\n\031" +
-      "DiseasesRecommendResponse\022:\n\024related_sym" +
-      "ptom_list\030\001 \003(\0132\034.apollo.common_diseases" +
-      ".Item\022?\n\031recommended_diseases_list\030\002 \003(\013" +
-      "2\034.apollo.common_diseases.Item\"\332\001\n\027Sympt" +
-      "omRecommendRequest\022\031\n\021disease_code_list\030" +
-      "\001 \003(\t\022\031\n\021symptom_code_list\030\002 \003(\t\022\022\n\nhear" +
-      "t_rate\030\003 \001(\003\022\022\n\npsychology\030\004 \003(\t\022!\n\031infr" +
-      "ared_symptom_gb_codes\030\005 \003(\t\022\036\n\026face2_sym" +
-      "ptom_gb_codes\030\006 \003(\t\022\036\n\026tongue_diagnosis_" +
-      "codes\030\007 \003(\t\"\227\001\n\030SymptomRecommendResponse" +
-      "\022:\n\024related_symptom_list\030\001 \003(\0132\034.apollo." +
-      "common_diseases.Item\022?\n\031recommended_synd" +
-      "rome_list\030\002 \003(\0132\034.apollo.common_diseases" +
-      ".Item\"@\n\017CertificateItem\022\025\n\rdiseases_cod" +
-      "e\030\001 \001(\t\022\026\n\016syndromes_code\030\002 \001(\t\"V\n\034Presc" +
-      "riptionRecommendRequest\0226\n\005items\030\001 \003(\0132\'" +
-      ".apollo.common_diseases.CertificateItem\"" +
-      "X\n\035PrescriptionRecommendResponse\0227\n\005item" +
-      "s\030\001 \003(\0132(.apollo.common_diseases.Prescri" +
-      "ptionItem\"\213\001\n\020PrescriptionItem\0222\n\014diseas" +
-      "e_info\030\001 \001(\0132\034.apollo.common_diseases.It" +
-      "em\022C\n\021prescription_info\030\002 \003(\0132(.apollo.c" +
-      "ommon_diseases.PrescriptionInfo\"|\n\020Presc" +
-      "riptionInfo\022\025\n\rsyndrome_code\030\001 \001(\t\022\025\n\rsy" +
-      "ndrome_name\030\002 \001(\t\022:\n\014prescription\030\003 \003(\0132" +
-      "$.apollo.common_diseases.Prescription\"m\n" +
-      "\014Prescription\022\014\n\004name\030\001 \001(\t\022\022\n\npercentag" +
-      "e\030\002 \001(\t\022\016\n\006source\030\003 \001(\t\022+\n\005drugs\030\004 \003(\0132\034" +
-      ".apollo.common_diseases.Drug\"@\n\004Drug\022\014\n\004" +
-      "name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\016\n\006number\030\003 \001(\003" +
-      "\022\014\n\004unit\030\004 \001(\t2\334\005\n\025CommonDiseasesService" +
-      "\022\254\001\n\023DiseasesSymptomList\0222.apollo.common" +
-      "_diseases.DiseasesSymptomListRequest\0323.a" +
-      "pollo.common_diseases.DiseasesSymptomLis" +
-      "tResponse\",\202\323\344\223\002&\022$/v1/common_diseases/d" +
-      "iseases_symptom\022\253\001\n\021DiseasesRecommend\0220." +
-      "apollo.common_diseases.DiseasesRecommend" +
-      "Request\0321.apollo.common_diseases.Disease" +
-      "sRecommendResponse\"1\202\323\344\223\002+\"&/v1/common_d" +
-      "iseases/diseases_recommend:\001*\022\247\001\n\020Sympto" +
-      "mRecommend\022/.apollo.common_diseases.Symp" +
-      "tomRecommendRequest\0320.apollo.common_dise" +
-      "ases.SymptomRecommendResponse\"0\202\323\344\223\002*\"%/" +
-      "v1/common_diseases/symptom_recommend:\001*\022" +
-      "\273\001\n\025PrescriptionRecommend\0224.apollo.commo" +
-      "n_diseases.PrescriptionRecommendRequest\032" +
-      "5.apollo.common_diseases.PrescriptionRec" +
-      "ommendResponse\"5\202\323\344\223\002/\"*/v1/common_disea" +
-      "ses/prescription_recommend:\001*Bl\n\026apollo." +
-      "common_diseasesB\030CommonDiseasesOuterClas" +
-      "sZ8gitlab.yzygs.com/physician/idl/go/apo" +
-      "llo/common_diseasesb\006proto3"
+      "tion\030\007 \001(\003\"\214\001\n\023DiseasesSymptomItem\022\014\n\004na" +
+      "me\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\020\n\010position\030\003 \001(\t" +
+      "\022\020\n\010sequence\030\004 \001(\003\022\016\n\006gender\030\005 \001(\t\022\r\n\005sc" +
+      "ore\030\006 \001(\002\022\026\n\016classification\030\007 \001(\003\"A\n\023Dis" +
+      "easesSymptomNode\022*\n\004node\030\001 \001(\0132\034.apollo." +
+      "common_diseases.Item\"\201\001\n\027DiseasesSymptom" +
+      "ListItem\022*\n\004node\030\001 \001(\0132\034.apollo.common_d" +
+      "iseases.Item\022:\n\005child\030\002 \003(\0132+.apollo.com" +
+      "mon_diseases.DiseasesSymptomNode\"\\\n\033Dise" +
+      "asesSymptomListResponse\022=\n\004tree\030\001 \003(\0132/." +
+      "apollo.common_diseases.DiseasesSymptomLi" +
+      "stItem\"\321\001\n\030DiseasesRecommendRequest\022\016\n\006g" +
+      "ender\030\001 \001(\t\022\031\n\021symptom_code_list\030\002 \003(\t\022\034" +
+      "\n\024chief_complaint_list\030\003 \003(\t\022&\n\036chief_co" +
+      "mplaint_splitting_list\030\004 \003(\t\022\034\n\024present_" +
+      "illness_list\030\005 \003(\t\022&\n\036present_illness_sp" +
+      "litting_list\030\006 \003(\t\"\247\001\n\031DiseasesRecommend" +
+      "Response\022:\n\024related_symptom_list\030\001 \003(\0132\034" +
+      ".apollo.common_diseases.Item\022N\n\031recommen" +
+      "ded_diseases_list\030\002 \003(\0132+.apollo.common_" +
+      "diseases.DiseasesSymptomItem\"\332\001\n\027Symptom" +
+      "RecommendRequest\022\031\n\021disease_code_list\030\001 " +
+      "\003(\t\022\031\n\021symptom_code_list\030\002 \003(\t\022\022\n\nheart_" +
+      "rate\030\003 \001(\003\022\022\n\npsychology\030\004 \003(\t\022!\n\031infrar" +
+      "ed_symptom_gb_codes\030\005 \003(\t\022\036\n\026face2_sympt" +
+      "om_gb_codes\030\006 \003(\t\022\036\n\026tongue_diagnosis_co" +
+      "des\030\007 \003(\t\"\246\001\n\030SymptomRecommendResponse\022:" +
+      "\n\024related_symptom_list\030\001 \003(\0132\034.apollo.co" +
+      "mmon_diseases.Item\022N\n\031recommended_syndro" +
+      "me_list\030\002 \003(\0132+.apollo.common_diseases.D" +
+      "iseasesSymptomItem\"@\n\017CertificateItem\022\025\n" +
+      "\rdiseases_code\030\001 \001(\t\022\026\n\016syndromes_code\030\002" +
+      " \001(\t\"V\n\034PrescriptionRecommendRequest\0226\n\005" +
+      "items\030\001 \003(\0132\'.apollo.common_diseases.Cer" +
+      "tificateItem\"X\n\035PrescriptionRecommendRes" +
+      "ponse\0227\n\005items\030\001 \003(\0132(.apollo.common_dis" +
+      "eases.PrescriptionItem\"\213\001\n\020PrescriptionI" +
+      "tem\0222\n\014disease_info\030\001 \001(\0132\034.apollo.commo" +
+      "n_diseases.Item\022C\n\021prescription_info\030\002 \003" +
+      "(\0132(.apollo.common_diseases.Prescription" +
+      "Info\"|\n\020PrescriptionInfo\022\025\n\rsyndrome_cod" +
+      "e\030\001 \001(\t\022\025\n\rsyndrome_name\030\002 \001(\t\022:\n\014prescr" +
+      "iption\030\003 \003(\0132$.apollo.common_diseases.Pr" +
+      "escription\"m\n\014Prescription\022\014\n\004name\030\001 \001(\t" +
+      "\022\022\n\npercentage\030\002 \001(\t\022\016\n\006source\030\003 \001(\t\022+\n\005" +
+      "drugs\030\004 \003(\0132\034.apollo.common_diseases.Dru" +
+      "g\"@\n\004Drug\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\016\n" +
+      "\006number\030\003 \001(\003\022\014\n\004unit\030\004 \001(\t2\334\005\n\025CommonDi" +
+      "seasesService\022\254\001\n\023DiseasesSymptomList\0222." +
+      "apollo.common_diseases.DiseasesSymptomLi" +
+      "stRequest\0323.apollo.common_diseases.Disea" +
+      "sesSymptomListResponse\",\202\323\344\223\002&\022$/v1/comm" +
+      "on_diseases/diseases_symptom\022\253\001\n\021Disease" +
+      "sRecommend\0220.apollo.common_diseases.Dise" +
+      "asesRecommendRequest\0321.apollo.common_dis" +
+      "eases.DiseasesRecommendResponse\"1\202\323\344\223\002+\"" +
+      "&/v1/common_diseases/diseases_recommend:" +
+      "\001*\022\247\001\n\020SymptomRecommend\022/.apollo.common_" +
+      "diseases.SymptomRecommendRequest\0320.apoll" +
+      "o.common_diseases.SymptomRecommendRespon" +
+      "se\"0\202\323\344\223\002*\"%/v1/common_diseases/symptom_" +
+      "recommend:\001*\022\273\001\n\025PrescriptionRecommend\0224" +
+      ".apollo.common_diseases.PrescriptionReco" +
+      "mmendRequest\0325.apollo.common_diseases.Pr" +
+      "escriptionRecommendResponse\"5\202\323\344\223\002/\"*/v1" +
+      "/common_diseases/prescription_recommend:" +
+      "\001*Bl\n\026apollo.common_diseasesB\030CommonDise" +
+      "asesOuterClassZ8gitlab.yzygs.com/physici" +
+      "an/idl/go/apollo/common_diseasesb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -18641,86 +20070,92 @@ public final class CommonDiseasesOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_Item_descriptor,
         new java.lang.String[] { "Name", "Code", "Position", "Sequence", "Gender", "Score", "Classification", });
-    internal_static_apollo_common_diseases_DiseasesSymptomNode_descriptor =
+    internal_static_apollo_common_diseases_DiseasesSymptomItem_descriptor =
       getDescriptor().getMessageTypes().get(2);
+    internal_static_apollo_common_diseases_DiseasesSymptomItem_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_common_diseases_DiseasesSymptomItem_descriptor,
+        new java.lang.String[] { "Name", "Code", "Position", "Sequence", "Gender", "Score", "Classification", });
+    internal_static_apollo_common_diseases_DiseasesSymptomNode_descriptor =
+      getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_common_diseases_DiseasesSymptomNode_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_DiseasesSymptomNode_descriptor,
         new java.lang.String[] { "Node", });
     internal_static_apollo_common_diseases_DiseasesSymptomListItem_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_common_diseases_DiseasesSymptomListItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_DiseasesSymptomListItem_descriptor,
         new java.lang.String[] { "Node", "Child", });
     internal_static_apollo_common_diseases_DiseasesSymptomListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_common_diseases_DiseasesSymptomListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_DiseasesSymptomListResponse_descriptor,
         new java.lang.String[] { "Tree", });
     internal_static_apollo_common_diseases_DiseasesRecommendRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_common_diseases_DiseasesRecommendRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_DiseasesRecommendRequest_descriptor,
         new java.lang.String[] { "Gender", "SymptomCodeList", "ChiefComplaintList", "ChiefComplaintSplittingList", "PresentIllnessList", "PresentIllnessSplittingList", });
     internal_static_apollo_common_diseases_DiseasesRecommendResponse_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_common_diseases_DiseasesRecommendResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_DiseasesRecommendResponse_descriptor,
         new java.lang.String[] { "RelatedSymptomList", "RecommendedDiseasesList", });
     internal_static_apollo_common_diseases_SymptomRecommendRequest_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_common_diseases_SymptomRecommendRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_SymptomRecommendRequest_descriptor,
         new java.lang.String[] { "DiseaseCodeList", "SymptomCodeList", "HeartRate", "Psychology", "InfraredSymptomGbCodes", "Face2SymptomGbCodes", "TongueDiagnosisCodes", });
     internal_static_apollo_common_diseases_SymptomRecommendResponse_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_common_diseases_SymptomRecommendResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_SymptomRecommendResponse_descriptor,
         new java.lang.String[] { "RelatedSymptomList", "RecommendedSyndromeList", });
     internal_static_apollo_common_diseases_CertificateItem_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_common_diseases_CertificateItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_CertificateItem_descriptor,
         new java.lang.String[] { "DiseasesCode", "SyndromesCode", });
     internal_static_apollo_common_diseases_PrescriptionRecommendRequest_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_common_diseases_PrescriptionRecommendRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_PrescriptionRecommendRequest_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_common_diseases_PrescriptionRecommendResponse_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_apollo_common_diseases_PrescriptionRecommendResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_PrescriptionRecommendResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_common_diseases_PrescriptionItem_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_apollo_common_diseases_PrescriptionItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_PrescriptionItem_descriptor,
         new java.lang.String[] { "DiseaseInfo", "PrescriptionInfo", });
     internal_static_apollo_common_diseases_PrescriptionInfo_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_apollo_common_diseases_PrescriptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_PrescriptionInfo_descriptor,
         new java.lang.String[] { "SyndromeCode", "SyndromeName", "Prescription", });
     internal_static_apollo_common_diseases_Prescription_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_apollo_common_diseases_Prescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_Prescription_descriptor,
         new java.lang.String[] { "Name", "Percentage", "Source", "Drugs", });
     internal_static_apollo_common_diseases_Drug_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_apollo_common_diseases_Drug_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_common_diseases_Drug_descriptor,

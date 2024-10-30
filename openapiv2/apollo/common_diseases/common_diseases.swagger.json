@@ -221,9 +221,45 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/common_diseasesItem"
+            "$ref": "#/definitions/common_diseasesDiseasesSymptomItem"
           },
           "title": "疾病数据集"
+        }
+      }
+    },
+    "common_diseasesDiseasesSymptomItem": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
+        },
+        "position": {
+          "type": "string",
+          "title": "回显位置"
+        },
+        "sequence": {
+          "type": "string",
+          "format": "int64",
+          "title": "序列"
+        },
+        "gender": {
+          "type": "string",
+          "title": "性别范围（F：女性，M：男性，N：通用）"
+        },
+        "score": {
+          "type": "number",
+          "format": "float",
+          "title": "权重得分；权重得分取值1-6"
+        },
+        "classification": {
+          "type": "string",
+          "format": "int64",
+          "title": "症状分类；1：主症；2：兼证；3：舌象；4：脉象"
         }
       }
     },
@@ -473,7 +509,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/common_diseasesItem"
+            "$ref": "#/definitions/common_diseasesDiseasesSymptomItem"
           },
           "title": "推荐证型集合"
         }

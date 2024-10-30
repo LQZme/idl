@@ -28746,7 +28746,7 @@
 			"properties": {
 				"recommended_diseases_list": {
 					"items": {
-						"$ref": "#/definitions/common_diseasesItem",
+						"$ref": "#/definitions/common_diseasesDiseasesSymptomItem",
 						"type": "object"
 					},
 					"title": "疾病数据集",
@@ -28759,6 +28759,42 @@
 					},
 					"title": "关联症状数据集",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesDiseasesSymptomItem": {
+			"properties": {
+				"classification": {
+					"format": "int64",
+					"title": "症状分类；1：主症；2：兼证；3：舌象；4：脉象",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"gender": {
+					"title": "性别范围（F：女性，M：男性，N：通用）",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"position": {
+					"title": "回显位置",
+					"type": "string"
+				},
+				"score": {
+					"format": "float",
+					"title": "权重得分；权重得分取值1-6",
+					"type": "number"
+				},
+				"sequence": {
+					"format": "int64",
+					"title": "序列",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -28998,7 +29034,7 @@
 			"properties": {
 				"recommended_syndrome_list": {
 					"items": {
-						"$ref": "#/definitions/common_diseasesItem",
+						"$ref": "#/definitions/common_diseasesDiseasesSymptomItem",
 						"type": "object"
 					},
 					"title": "推荐证型集合",
