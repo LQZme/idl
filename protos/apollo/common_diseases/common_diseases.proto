@@ -54,6 +54,16 @@ message Item {
   int64 classification = 7; // 症状分类；1：主症；2：兼证；3：舌象；4：脉象
 }
 
+message DiseasesSymptomItem {
+  string name = 1; // 名称
+  string code = 2; // 编码
+  string position = 3; // 回显位置
+  int64 sequence = 4; // 序列
+  string gender = 5; // 性别范围（F：女性，M：男性，N：通用）
+  float score = 6; // 权重得分；权重得分取值1-6
+  int64 classification = 7; // 症状分类；1：主症；2：兼证；3：舌象；4：脉象
+}
+
 message DiseasesSymptomNode {
   Item node = 1;
 }
@@ -78,7 +88,7 @@ message DiseasesRecommendRequest {
 
 message DiseasesRecommendResponse {
   repeated Item related_symptom_list = 1; // 关联症状数据集
-  repeated Item recommended_diseases_list = 2; // 疾病数据集
+  repeated DiseasesSymptomItem recommended_diseases_list = 2; // 疾病数据集
 }
 
 message SymptomRecommendRequest {
@@ -93,7 +103,7 @@ message SymptomRecommendRequest {
 
 message SymptomRecommendResponse {
   repeated Item related_symptom_list = 1; // 关联症状数据集
-  repeated Item recommended_syndrome_list = 2; // 推荐证型集合
+  repeated DiseasesSymptomItem recommended_syndrome_list = 2; // 推荐证型集合
 }
 
 message CertificateItem {
