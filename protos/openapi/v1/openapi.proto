@@ -466,7 +466,7 @@ service Openapi{
   };
 
   // 通过手机号获取报告列表
-  rpc GetReportByPhone(GetReportByPhoneRequest) returns (GetReportByPhoneResponse) {
+  rpc GetReportByPhone(GetReportsByPhoneRequest) returns (GetReportsByPhoneResponse) {
     option (google.api.http) = {
       post: "/openapi/v1/report/phone/list"
       body: "*"
@@ -635,7 +635,7 @@ message ReportInfo {
 }
 
 
-message GetReportByPhoneRequest{
+message GetReportsByPhoneRequest{
   string phone = 1; //素问患者手机号
   string clinic_code = 2; //机构code
   optional string inspect_type_code = 3; //检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
@@ -643,7 +643,11 @@ message GetReportByPhoneRequest{
   optional string end_time = 5; // 检查申请结束时间  2023-09-11 19:33
 }
 
-message GetReportByPhoneResponse {
+message GetReportsByPhoneResponse {
+  repeated ReportAndBaseInfo reports = 1; //报告列表
+}
+
+message ReportAndBaseInfo {
   string patient_id = 1;//患者id
   string name = 2;//患者姓名
   int64 age = 3;//患者年龄/岁
