@@ -24638,6 +24638,4522 @@ public final class OpenapiV1Class {
 
   }
 
+  public interface GetReportByPhoneRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.GetReportByPhoneRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *素问患者手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     *素问患者手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string clinic_code = 2;</code>
+     * @return The clinicCode.
+     */
+    java.lang.String getClinicCode();
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string clinic_code = 2;</code>
+     * @return The bytes for clinicCode.
+     */
+    com.google.protobuf.ByteString
+        getClinicCodeBytes();
+
+    /**
+     * <pre>
+     *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>optional string inspect_type_code = 3;</code>
+     * @return Whether the inspectTypeCode field is set.
+     */
+    boolean hasInspectTypeCode();
+    /**
+     * <pre>
+     *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>optional string inspect_type_code = 3;</code>
+     * @return The inspectTypeCode.
+     */
+    java.lang.String getInspectTypeCode();
+    /**
+     * <pre>
+     *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>optional string inspect_type_code = 3;</code>
+     * @return The bytes for inspectTypeCode.
+     */
+    com.google.protobuf.ByteString
+        getInspectTypeCodeBytes();
+
+    /**
+     * <pre>
+     *检查申请开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string start_time = 4;</code>
+     * @return Whether the startTime field is set.
+     */
+    boolean hasStartTime();
+    /**
+     * <pre>
+     *检查申请开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string start_time = 4;</code>
+     * @return The startTime.
+     */
+    java.lang.String getStartTime();
+    /**
+     * <pre>
+     *检查申请开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string start_time = 4;</code>
+     * @return The bytes for startTime.
+     */
+    com.google.protobuf.ByteString
+        getStartTimeBytes();
+
+    /**
+     * <pre>
+     * 检查申请结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string end_time = 5;</code>
+     * @return Whether the endTime field is set.
+     */
+    boolean hasEndTime();
+    /**
+     * <pre>
+     * 检查申请结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string end_time = 5;</code>
+     * @return The endTime.
+     */
+    java.lang.String getEndTime();
+    /**
+     * <pre>
+     * 检查申请结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string end_time = 5;</code>
+     * @return The bytes for endTime.
+     */
+    com.google.protobuf.ByteString
+        getEndTimeBytes();
+  }
+  /**
+   * Protobuf type {@code openapi.v1.GetReportByPhoneRequest}
+   */
+  public static final class GetReportByPhoneRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.GetReportByPhoneRequest)
+      GetReportByPhoneRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetReportByPhoneRequest.newBuilder() to construct.
+    private GetReportByPhoneRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetReportByPhoneRequest() {
+      phone_ = "";
+      clinicCode_ = "";
+      inspectTypeCode_ = "";
+      startTime_ = "";
+      endTime_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetReportByPhoneRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.GetReportByPhoneRequest.class, openapiV1.OpenapiV1Class.GetReportByPhoneRequest.Builder.class);
+    }
+
+    private int bitField0_;
+    public static final int PHONE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     *素问患者手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *素问患者手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CLINIC_CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object clinicCode_ = "";
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string clinic_code = 2;</code>
+     * @return The clinicCode.
+     */
+    @java.lang.Override
+    public java.lang.String getClinicCode() {
+      java.lang.Object ref = clinicCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        clinicCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string clinic_code = 2;</code>
+     * @return The bytes for clinicCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getClinicCodeBytes() {
+      java.lang.Object ref = clinicCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        clinicCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int INSPECT_TYPE_CODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object inspectTypeCode_ = "";
+    /**
+     * <pre>
+     *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>optional string inspect_type_code = 3;</code>
+     * @return Whether the inspectTypeCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasInspectTypeCode() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>optional string inspect_type_code = 3;</code>
+     * @return The inspectTypeCode.
+     */
+    @java.lang.Override
+    public java.lang.String getInspectTypeCode() {
+      java.lang.Object ref = inspectTypeCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        inspectTypeCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>optional string inspect_type_code = 3;</code>
+     * @return The bytes for inspectTypeCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getInspectTypeCodeBytes() {
+      java.lang.Object ref = inspectTypeCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        inspectTypeCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int START_TIME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object startTime_ = "";
+    /**
+     * <pre>
+     *检查申请开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string start_time = 4;</code>
+     * @return Whether the startTime field is set.
+     */
+    @java.lang.Override
+    public boolean hasStartTime() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     *检查申请开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string start_time = 4;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public java.lang.String getStartTime() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        startTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查申请开始时间  2023-09-11 15:33
+     * </pre>
+     *
+     * <code>optional string start_time = 4;</code>
+     * @return The bytes for startTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStartTimeBytes() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        startTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int END_TIME_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object endTime_ = "";
+    /**
+     * <pre>
+     * 检查申请结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string end_time = 5;</code>
+     * @return Whether the endTime field is set.
+     */
+    @java.lang.Override
+    public boolean hasEndTime() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     * 检查申请结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string end_time = 5;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public java.lang.String getEndTime() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        endTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 检查申请结束时间  2023-09-11 19:33
+     * </pre>
+     *
+     * <code>optional string end_time = 5;</code>
+     * @return The bytes for endTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEndTimeBytes() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        endTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, clinicCode_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, inspectTypeCode_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, startTime_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, endTime_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, clinicCode_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, inspectTypeCode_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, startTime_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, endTime_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.GetReportByPhoneRequest)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.GetReportByPhoneRequest other = (openapiV1.OpenapiV1Class.GetReportByPhoneRequest) obj;
+
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (!getClinicCode()
+          .equals(other.getClinicCode())) return false;
+      if (hasInspectTypeCode() != other.hasInspectTypeCode()) return false;
+      if (hasInspectTypeCode()) {
+        if (!getInspectTypeCode()
+            .equals(other.getInspectTypeCode())) return false;
+      }
+      if (hasStartTime() != other.hasStartTime()) return false;
+      if (hasStartTime()) {
+        if (!getStartTime()
+            .equals(other.getStartTime())) return false;
+      }
+      if (hasEndTime() != other.hasEndTime()) return false;
+      if (hasEndTime()) {
+        if (!getEndTime()
+            .equals(other.getEndTime())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + CLINIC_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getClinicCode().hashCode();
+      if (hasInspectTypeCode()) {
+        hash = (37 * hash) + INSPECT_TYPE_CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getInspectTypeCode().hashCode();
+      }
+      if (hasStartTime()) {
+        hash = (37 * hash) + START_TIME_FIELD_NUMBER;
+        hash = (53 * hash) + getStartTime().hashCode();
+      }
+      if (hasEndTime()) {
+        hash = (37 * hash) + END_TIME_FIELD_NUMBER;
+        hash = (53 * hash) + getEndTime().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.GetReportByPhoneRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.GetReportByPhoneRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.GetReportByPhoneRequest)
+        openapiV1.OpenapiV1Class.GetReportByPhoneRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.GetReportByPhoneRequest.class, openapiV1.OpenapiV1Class.GetReportByPhoneRequest.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.GetReportByPhoneRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        phone_ = "";
+        clinicCode_ = "";
+        inspectTypeCode_ = "";
+        startTime_ = "";
+        endTime_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GetReportByPhoneRequest getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.GetReportByPhoneRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GetReportByPhoneRequest build() {
+        openapiV1.OpenapiV1Class.GetReportByPhoneRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GetReportByPhoneRequest buildPartial() {
+        openapiV1.OpenapiV1Class.GetReportByPhoneRequest result = new openapiV1.OpenapiV1Class.GetReportByPhoneRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.GetReportByPhoneRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.clinicCode_ = clinicCode_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.inspectTypeCode_ = inspectTypeCode_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.startTime_ = startTime_;
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.endTime_ = endTime_;
+          to_bitField0_ |= 0x00000004;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.GetReportByPhoneRequest) {
+          return mergeFrom((openapiV1.OpenapiV1Class.GetReportByPhoneRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.GetReportByPhoneRequest other) {
+        if (other == openapiV1.OpenapiV1Class.GetReportByPhoneRequest.getDefaultInstance()) return this;
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getClinicCode().isEmpty()) {
+          clinicCode_ = other.clinicCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (other.hasInspectTypeCode()) {
+          inspectTypeCode_ = other.inspectTypeCode_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (other.hasStartTime()) {
+          startTime_ = other.startTime_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (other.hasEndTime()) {
+          endTime_ = other.endTime_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                clinicCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                inspectTypeCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                startTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                endTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       *素问患者手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *素问患者手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *素问患者手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *素问患者手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *素问患者手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object clinicCode_ = "";
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string clinic_code = 2;</code>
+       * @return The clinicCode.
+       */
+      public java.lang.String getClinicCode() {
+        java.lang.Object ref = clinicCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          clinicCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string clinic_code = 2;</code>
+       * @return The bytes for clinicCode.
+       */
+      public com.google.protobuf.ByteString
+          getClinicCodeBytes() {
+        java.lang.Object ref = clinicCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          clinicCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string clinic_code = 2;</code>
+       * @param value The clinicCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        clinicCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string clinic_code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClinicCode() {
+        clinicCode_ = getDefaultInstance().getClinicCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string clinic_code = 2;</code>
+       * @param value The bytes for clinicCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        clinicCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object inspectTypeCode_ = "";
+      /**
+       * <pre>
+       *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>optional string inspect_type_code = 3;</code>
+       * @return Whether the inspectTypeCode field is set.
+       */
+      public boolean hasInspectTypeCode() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>optional string inspect_type_code = 3;</code>
+       * @return The inspectTypeCode.
+       */
+      public java.lang.String getInspectTypeCode() {
+        java.lang.Object ref = inspectTypeCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          inspectTypeCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>optional string inspect_type_code = 3;</code>
+       * @return The bytes for inspectTypeCode.
+       */
+      public com.google.protobuf.ByteString
+          getInspectTypeCodeBytes() {
+        java.lang.Object ref = inspectTypeCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          inspectTypeCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>optional string inspect_type_code = 3;</code>
+       * @param value The inspectTypeCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectTypeCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        inspectTypeCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>optional string inspect_type_code = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInspectTypeCode() {
+        inspectTypeCode_ = getDefaultInstance().getInspectTypeCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>optional string inspect_type_code = 3;</code>
+       * @param value The bytes for inspectTypeCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectTypeCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        inspectTypeCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object startTime_ = "";
+      /**
+       * <pre>
+       *检查申请开始时间  2023-09-11 15:33
+       * </pre>
+       *
+       * <code>optional string start_time = 4;</code>
+       * @return Whether the startTime field is set.
+       */
+      public boolean hasStartTime() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       *检查申请开始时间  2023-09-11 15:33
+       * </pre>
+       *
+       * <code>optional string start_time = 4;</code>
+       * @return The startTime.
+       */
+      public java.lang.String getStartTime() {
+        java.lang.Object ref = startTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          startTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查申请开始时间  2023-09-11 15:33
+       * </pre>
+       *
+       * <code>optional string start_time = 4;</code>
+       * @return The bytes for startTime.
+       */
+      public com.google.protobuf.ByteString
+          getStartTimeBytes() {
+        java.lang.Object ref = startTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          startTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查申请开始时间  2023-09-11 15:33
+       * </pre>
+       *
+       * <code>optional string start_time = 4;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        startTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查申请开始时间  2023-09-11 15:33
+       * </pre>
+       *
+       * <code>optional string start_time = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        startTime_ = getDefaultInstance().getStartTime();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查申请开始时间  2023-09-11 15:33
+       * </pre>
+       *
+       * <code>optional string start_time = 4;</code>
+       * @param value The bytes for startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        startTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object endTime_ = "";
+      /**
+       * <pre>
+       * 检查申请结束时间  2023-09-11 19:33
+       * </pre>
+       *
+       * <code>optional string end_time = 5;</code>
+       * @return Whether the endTime field is set.
+       */
+      public boolean hasEndTime() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * 检查申请结束时间  2023-09-11 19:33
+       * </pre>
+       *
+       * <code>optional string end_time = 5;</code>
+       * @return The endTime.
+       */
+      public java.lang.String getEndTime() {
+        java.lang.Object ref = endTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          endTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查申请结束时间  2023-09-11 19:33
+       * </pre>
+       *
+       * <code>optional string end_time = 5;</code>
+       * @return The bytes for endTime.
+       */
+      public com.google.protobuf.ByteString
+          getEndTimeBytes() {
+        java.lang.Object ref = endTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          endTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查申请结束时间  2023-09-11 19:33
+       * </pre>
+       *
+       * <code>optional string end_time = 5;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        endTime_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查申请结束时间  2023-09-11 19:33
+       * </pre>
+       *
+       * <code>optional string end_time = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        endTime_ = getDefaultInstance().getEndTime();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查申请结束时间  2023-09-11 19:33
+       * </pre>
+       *
+       * <code>optional string end_time = 5;</code>
+       * @param value The bytes for endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        endTime_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.GetReportByPhoneRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.GetReportByPhoneRequest)
+    private static final openapiV1.OpenapiV1Class.GetReportByPhoneRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.GetReportByPhoneRequest();
+    }
+
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetReportByPhoneRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetReportByPhoneRequest>() {
+      @java.lang.Override
+      public GetReportByPhoneRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetReportByPhoneRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetReportByPhoneRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.GetReportByPhoneRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetReportByPhoneResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.GetReportByPhoneResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patient_id = 1;</code>
+     * @return The patientId.
+     */
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patient_id = 1;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
+
+    /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <pre>
+     *患者年龄/岁
+     * </pre>
+     *
+     * <code>int64 age = 3;</code>
+     * @return The age.
+     */
+    long getAge();
+
+    /**
+     * <pre>
+     *患者性别
+     * </pre>
+     *
+     * <code>int64 sex = 4;</code>
+     * @return The sex.
+     */
+    long getSex();
+
+    /**
+     * <pre>
+     *报告id
+     * </pre>
+     *
+     * <code>string report_id = 5;</code>
+     * @return The reportId.
+     */
+    java.lang.String getReportId();
+    /**
+     * <pre>
+     *报告id
+     * </pre>
+     *
+     * <code>string report_id = 5;</code>
+     * @return The bytes for reportId.
+     */
+    com.google.protobuf.ByteString
+        getReportIdBytes();
+
+    /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
+     * <code>string check_id = 6;</code>
+     * @return The checkId.
+     */
+    java.lang.String getCheckId();
+    /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
+     * <code>string check_id = 6;</code>
+     * @return The bytes for checkId.
+     */
+    com.google.protobuf.ByteString
+        getCheckIdBytes();
+
+    /**
+     * <pre>
+     *首次报告时间
+     * </pre>
+     *
+     * <code>string report_time = 7;</code>
+     * @return The reportTime.
+     */
+    java.lang.String getReportTime();
+    /**
+     * <pre>
+     *首次报告时间
+     * </pre>
+     *
+     * <code>string report_time = 7;</code>
+     * @return The bytes for reportTime.
+     */
+    com.google.protobuf.ByteString
+        getReportTimeBytes();
+
+    /**
+     * <pre>
+     *医生姓名
+     * </pre>
+     *
+     * <code>string doctor_name = 8;</code>
+     * @return The doctorName.
+     */
+    java.lang.String getDoctorName();
+    /**
+     * <pre>
+     *医生姓名
+     * </pre>
+     *
+     * <code>string doctor_name = 8;</code>
+     * @return The bytes for doctorName.
+     */
+    com.google.protobuf.ByteString
+        getDoctorNameBytes();
+
+    /**
+     * <pre>
+     *最后更新时间
+     * </pre>
+     *
+     * <code>string last_update_time = 9;</code>
+     * @return The lastUpdateTime.
+     */
+    java.lang.String getLastUpdateTime();
+    /**
+     * <pre>
+     *最后更新时间
+     * </pre>
+     *
+     * <code>string last_update_time = 9;</code>
+     * @return The bytes for lastUpdateTime.
+     */
+    com.google.protobuf.ByteString
+        getLastUpdateTimeBytes();
+
+    /**
+     * <pre>
+     *报告url
+     * </pre>
+     *
+     * <code>string pdf_url = 10;</code>
+     * @return The pdfUrl.
+     */
+    java.lang.String getPdfUrl();
+    /**
+     * <pre>
+     *报告url
+     * </pre>
+     *
+     * <code>string pdf_url = 10;</code>
+     * @return The bytes for pdfUrl.
+     */
+    com.google.protobuf.ByteString
+        getPdfUrlBytes();
+
+    /**
+     * <pre>
+     * 报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）
+     * </pre>
+     *
+     * <code>int64 status = 11;</code>
+     * @return The status.
+     */
+    long getStatus();
+
+    /**
+     * <pre>
+     *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>string inspect_type_code = 12;</code>
+     * @return The inspectTypeCode.
+     */
+    java.lang.String getInspectTypeCode();
+    /**
+     * <pre>
+     *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>string inspect_type_code = 12;</code>
+     * @return The bytes for inspectTypeCode.
+     */
+    com.google.protobuf.ByteString
+        getInspectTypeCodeBytes();
+
+    /**
+     * <pre>
+     *检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+     * </pre>
+     *
+     * <code>string inspect_project_code = 13;</code>
+     * @return The inspectProjectCode.
+     */
+    java.lang.String getInspectProjectCode();
+    /**
+     * <pre>
+     *检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+     * </pre>
+     *
+     * <code>string inspect_project_code = 13;</code>
+     * @return The bytes for inspectProjectCode.
+     */
+    com.google.protobuf.ByteString
+        getInspectProjectCodeBytes();
+
+    /**
+     * <pre>
+     *检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+     * </pre>
+     *
+     * <code>string inspect_project_name = 14;</code>
+     * @return The inspectProjectName.
+     */
+    java.lang.String getInspectProjectName();
+    /**
+     * <pre>
+     *检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+     * </pre>
+     *
+     * <code>string inspect_project_name = 14;</code>
+     * @return The bytes for inspectProjectName.
+     */
+    com.google.protobuf.ByteString
+        getInspectProjectNameBytes();
+
+    /**
+     * <pre>
+     *报告版本
+     * </pre>
+     *
+     * <code>string report_version = 15;</code>
+     * @return The reportVersion.
+     */
+    java.lang.String getReportVersion();
+    /**
+     * <pre>
+     *报告版本
+     * </pre>
+     *
+     * <code>string report_version = 15;</code>
+     * @return The bytes for reportVersion.
+     */
+    com.google.protobuf.ByteString
+        getReportVersionBytes();
+
+    /**
+     * <pre>
+     *报告名称
+     * </pre>
+     *
+     * <code>string report_name = 16;</code>
+     * @return The reportName.
+     */
+    java.lang.String getReportName();
+    /**
+     * <pre>
+     *报告名称
+     * </pre>
+     *
+     * <code>string report_name = 16;</code>
+     * @return The bytes for reportName.
+     */
+    com.google.protobuf.ByteString
+        getReportNameBytes();
+  }
+  /**
+   * Protobuf type {@code openapi.v1.GetReportByPhoneResponse}
+   */
+  public static final class GetReportByPhoneResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.GetReportByPhoneResponse)
+      GetReportByPhoneResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetReportByPhoneResponse.newBuilder() to construct.
+    private GetReportByPhoneResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetReportByPhoneResponse() {
+      patientId_ = "";
+      name_ = "";
+      reportId_ = "";
+      checkId_ = "";
+      reportTime_ = "";
+      doctorName_ = "";
+      lastUpdateTime_ = "";
+      pdfUrl_ = "";
+      inspectTypeCode_ = "";
+      inspectProjectCode_ = "";
+      inspectProjectName_ = "";
+      reportVersion_ = "";
+      reportName_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetReportByPhoneResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.GetReportByPhoneResponse.class, openapiV1.OpenapiV1Class.GetReportByPhoneResponse.Builder.class);
+    }
+
+    public static final int PATIENT_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patient_id = 1;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patient_id = 1;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *患者姓名
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int AGE_FIELD_NUMBER = 3;
+    private long age_ = 0L;
+    /**
+     * <pre>
+     *患者年龄/岁
+     * </pre>
+     *
+     * <code>int64 age = 3;</code>
+     * @return The age.
+     */
+    @java.lang.Override
+    public long getAge() {
+      return age_;
+    }
+
+    public static final int SEX_FIELD_NUMBER = 4;
+    private long sex_ = 0L;
+    /**
+     * <pre>
+     *患者性别
+     * </pre>
+     *
+     * <code>int64 sex = 4;</code>
+     * @return The sex.
+     */
+    @java.lang.Override
+    public long getSex() {
+      return sex_;
+    }
+
+    public static final int REPORT_ID_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object reportId_ = "";
+    /**
+     * <pre>
+     *报告id
+     * </pre>
+     *
+     * <code>string report_id = 5;</code>
+     * @return The reportId.
+     */
+    @java.lang.Override
+    public java.lang.String getReportId() {
+      java.lang.Object ref = reportId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        reportId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *报告id
+     * </pre>
+     *
+     * <code>string report_id = 5;</code>
+     * @return The bytes for reportId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getReportIdBytes() {
+      java.lang.Object ref = reportId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        reportId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CHECK_ID_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkId_ = "";
+    /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
+     * <code>string check_id = 6;</code>
+     * @return The checkId.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckId() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
+     * <code>string check_id = 6;</code>
+     * @return The bytes for checkId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckIdBytes() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REPORT_TIME_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object reportTime_ = "";
+    /**
+     * <pre>
+     *首次报告时间
+     * </pre>
+     *
+     * <code>string report_time = 7;</code>
+     * @return The reportTime.
+     */
+    @java.lang.Override
+    public java.lang.String getReportTime() {
+      java.lang.Object ref = reportTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        reportTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *首次报告时间
+     * </pre>
+     *
+     * <code>string report_time = 7;</code>
+     * @return The bytes for reportTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getReportTimeBytes() {
+      java.lang.Object ref = reportTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        reportTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOCTOR_NAME_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctorName_ = "";
+    /**
+     * <pre>
+     *医生姓名
+     * </pre>
+     *
+     * <code>string doctor_name = 8;</code>
+     * @return The doctorName.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctorName() {
+      java.lang.Object ref = doctorName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctorName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *医生姓名
+     * </pre>
+     *
+     * <code>string doctor_name = 8;</code>
+     * @return The bytes for doctorName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorNameBytes() {
+      java.lang.Object ref = doctorName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctorName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int LAST_UPDATE_TIME_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object lastUpdateTime_ = "";
+    /**
+     * <pre>
+     *最后更新时间
+     * </pre>
+     *
+     * <code>string last_update_time = 9;</code>
+     * @return The lastUpdateTime.
+     */
+    @java.lang.Override
+    public java.lang.String getLastUpdateTime() {
+      java.lang.Object ref = lastUpdateTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        lastUpdateTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *最后更新时间
+     * </pre>
+     *
+     * <code>string last_update_time = 9;</code>
+     * @return The bytes for lastUpdateTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getLastUpdateTimeBytes() {
+      java.lang.Object ref = lastUpdateTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        lastUpdateTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PDF_URL_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object pdfUrl_ = "";
+    /**
+     * <pre>
+     *报告url
+     * </pre>
+     *
+     * <code>string pdf_url = 10;</code>
+     * @return The pdfUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getPdfUrl() {
+      java.lang.Object ref = pdfUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        pdfUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *报告url
+     * </pre>
+     *
+     * <code>string pdf_url = 10;</code>
+     * @return The bytes for pdfUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPdfUrlBytes() {
+      java.lang.Object ref = pdfUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        pdfUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int STATUS_FIELD_NUMBER = 11;
+    private long status_ = 0L;
+    /**
+     * <pre>
+     * 报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）
+     * </pre>
+     *
+     * <code>int64 status = 11;</code>
+     * @return The status.
+     */
+    @java.lang.Override
+    public long getStatus() {
+      return status_;
+    }
+
+    public static final int INSPECT_TYPE_CODE_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object inspectTypeCode_ = "";
+    /**
+     * <pre>
+     *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>string inspect_type_code = 12;</code>
+     * @return The inspectTypeCode.
+     */
+    @java.lang.Override
+    public java.lang.String getInspectTypeCode() {
+      java.lang.Object ref = inspectTypeCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        inspectTypeCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+     * </pre>
+     *
+     * <code>string inspect_type_code = 12;</code>
+     * @return The bytes for inspectTypeCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getInspectTypeCodeBytes() {
+      java.lang.Object ref = inspectTypeCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        inspectTypeCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int INSPECT_PROJECT_CODE_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object inspectProjectCode_ = "";
+    /**
+     * <pre>
+     *检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+     * </pre>
+     *
+     * <code>string inspect_project_code = 13;</code>
+     * @return The inspectProjectCode.
+     */
+    @java.lang.Override
+    public java.lang.String getInspectProjectCode() {
+      java.lang.Object ref = inspectProjectCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        inspectProjectCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+     * </pre>
+     *
+     * <code>string inspect_project_code = 13;</code>
+     * @return The bytes for inspectProjectCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getInspectProjectCodeBytes() {
+      java.lang.Object ref = inspectProjectCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        inspectProjectCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int INSPECT_PROJECT_NAME_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object inspectProjectName_ = "";
+    /**
+     * <pre>
+     *检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+     * </pre>
+     *
+     * <code>string inspect_project_name = 14;</code>
+     * @return The inspectProjectName.
+     */
+    @java.lang.Override
+    public java.lang.String getInspectProjectName() {
+      java.lang.Object ref = inspectProjectName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        inspectProjectName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+     * </pre>
+     *
+     * <code>string inspect_project_name = 14;</code>
+     * @return The bytes for inspectProjectName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getInspectProjectNameBytes() {
+      java.lang.Object ref = inspectProjectName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        inspectProjectName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REPORT_VERSION_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object reportVersion_ = "";
+    /**
+     * <pre>
+     *报告版本
+     * </pre>
+     *
+     * <code>string report_version = 15;</code>
+     * @return The reportVersion.
+     */
+    @java.lang.Override
+    public java.lang.String getReportVersion() {
+      java.lang.Object ref = reportVersion_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        reportVersion_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *报告版本
+     * </pre>
+     *
+     * <code>string report_version = 15;</code>
+     * @return The bytes for reportVersion.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getReportVersionBytes() {
+      java.lang.Object ref = reportVersion_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        reportVersion_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REPORT_NAME_FIELD_NUMBER = 16;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object reportName_ = "";
+    /**
+     * <pre>
+     *报告名称
+     * </pre>
+     *
+     * <code>string report_name = 16;</code>
+     * @return The reportName.
+     */
+    @java.lang.Override
+    public java.lang.String getReportName() {
+      java.lang.Object ref = reportName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        reportName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *报告名称
+     * </pre>
+     *
+     * <code>string report_name = 16;</code>
+     * @return The bytes for reportName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getReportNameBytes() {
+      java.lang.Object ref = reportName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        reportName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+      }
+      if (age_ != 0L) {
+        output.writeInt64(3, age_);
+      }
+      if (sex_ != 0L) {
+        output.writeInt64(4, sex_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, reportId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, checkId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, reportTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, doctorName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(lastUpdateTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, lastUpdateTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pdfUrl_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, pdfUrl_);
+      }
+      if (status_ != 0L) {
+        output.writeInt64(11, status_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectTypeCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, inspectTypeCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectProjectCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, inspectProjectCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectProjectName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, inspectProjectName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersion_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, reportVersion_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, reportName_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+      }
+      if (age_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, age_);
+      }
+      if (sex_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, sex_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, reportId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, checkId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, reportTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, doctorName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(lastUpdateTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, lastUpdateTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pdfUrl_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, pdfUrl_);
+      }
+      if (status_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(11, status_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectTypeCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, inspectTypeCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectProjectCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, inspectProjectCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inspectProjectName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, inspectProjectName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersion_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, reportVersion_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, reportName_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.GetReportByPhoneResponse)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.GetReportByPhoneResponse other = (openapiV1.OpenapiV1Class.GetReportByPhoneResponse) obj;
+
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (getAge()
+          != other.getAge()) return false;
+      if (getSex()
+          != other.getSex()) return false;
+      if (!getReportId()
+          .equals(other.getReportId())) return false;
+      if (!getCheckId()
+          .equals(other.getCheckId())) return false;
+      if (!getReportTime()
+          .equals(other.getReportTime())) return false;
+      if (!getDoctorName()
+          .equals(other.getDoctorName())) return false;
+      if (!getLastUpdateTime()
+          .equals(other.getLastUpdateTime())) return false;
+      if (!getPdfUrl()
+          .equals(other.getPdfUrl())) return false;
+      if (getStatus()
+          != other.getStatus()) return false;
+      if (!getInspectTypeCode()
+          .equals(other.getInspectTypeCode())) return false;
+      if (!getInspectProjectCode()
+          .equals(other.getInspectProjectCode())) return false;
+      if (!getInspectProjectName()
+          .equals(other.getInspectProjectName())) return false;
+      if (!getReportVersion()
+          .equals(other.getReportVersion())) return false;
+      if (!getReportName()
+          .equals(other.getReportName())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientId().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + AGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAge());
+      hash = (37 * hash) + SEX_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSex());
+      hash = (37 * hash) + REPORT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getReportId().hashCode();
+      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckId().hashCode();
+      hash = (37 * hash) + REPORT_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getReportTime().hashCode();
+      hash = (37 * hash) + DOCTOR_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctorName().hashCode();
+      hash = (37 * hash) + LAST_UPDATE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getLastUpdateTime().hashCode();
+      hash = (37 * hash) + PDF_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getPdfUrl().hashCode();
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getStatus());
+      hash = (37 * hash) + INSPECT_TYPE_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getInspectTypeCode().hashCode();
+      hash = (37 * hash) + INSPECT_PROJECT_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getInspectProjectCode().hashCode();
+      hash = (37 * hash) + INSPECT_PROJECT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getInspectProjectName().hashCode();
+      hash = (37 * hash) + REPORT_VERSION_FIELD_NUMBER;
+      hash = (53 * hash) + getReportVersion().hashCode();
+      hash = (37 * hash) + REPORT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getReportName().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.GetReportByPhoneResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.GetReportByPhoneResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.GetReportByPhoneResponse)
+        openapiV1.OpenapiV1Class.GetReportByPhoneResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.GetReportByPhoneResponse.class, openapiV1.OpenapiV1Class.GetReportByPhoneResponse.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.GetReportByPhoneResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        patientId_ = "";
+        name_ = "";
+        age_ = 0L;
+        sex_ = 0L;
+        reportId_ = "";
+        checkId_ = "";
+        reportTime_ = "";
+        doctorName_ = "";
+        lastUpdateTime_ = "";
+        pdfUrl_ = "";
+        status_ = 0L;
+        inspectTypeCode_ = "";
+        inspectProjectCode_ = "";
+        inspectProjectName_ = "";
+        reportVersion_ = "";
+        reportName_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GetReportByPhoneResponse getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.GetReportByPhoneResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GetReportByPhoneResponse build() {
+        openapiV1.OpenapiV1Class.GetReportByPhoneResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GetReportByPhoneResponse buildPartial() {
+        openapiV1.OpenapiV1Class.GetReportByPhoneResponse result = new openapiV1.OpenapiV1Class.GetReportByPhoneResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.GetReportByPhoneResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.patientId_ = patientId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.age_ = age_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.sex_ = sex_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.reportId_ = reportId_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.checkId_ = checkId_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.reportTime_ = reportTime_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.doctorName_ = doctorName_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.lastUpdateTime_ = lastUpdateTime_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.pdfUrl_ = pdfUrl_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.inspectTypeCode_ = inspectTypeCode_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.inspectProjectCode_ = inspectProjectCode_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.inspectProjectName_ = inspectProjectName_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.reportVersion_ = reportVersion_;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.reportName_ = reportName_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.GetReportByPhoneResponse) {
+          return mergeFrom((openapiV1.OpenapiV1Class.GetReportByPhoneResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.GetReportByPhoneResponse other) {
+        if (other == openapiV1.OpenapiV1Class.GetReportByPhoneResponse.getDefaultInstance()) return this;
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (other.getAge() != 0L) {
+          setAge(other.getAge());
+        }
+        if (other.getSex() != 0L) {
+          setSex(other.getSex());
+        }
+        if (!other.getReportId().isEmpty()) {
+          reportId_ = other.reportId_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getCheckId().isEmpty()) {
+          checkId_ = other.checkId_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getReportTime().isEmpty()) {
+          reportTime_ = other.reportTime_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getDoctorName().isEmpty()) {
+          doctorName_ = other.doctorName_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getLastUpdateTime().isEmpty()) {
+          lastUpdateTime_ = other.lastUpdateTime_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getPdfUrl().isEmpty()) {
+          pdfUrl_ = other.pdfUrl_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (other.getStatus() != 0L) {
+          setStatus(other.getStatus());
+        }
+        if (!other.getInspectTypeCode().isEmpty()) {
+          inspectTypeCode_ = other.inspectTypeCode_;
+          bitField0_ |= 0x00000800;
+          onChanged();
+        }
+        if (!other.getInspectProjectCode().isEmpty()) {
+          inspectProjectCode_ = other.inspectProjectCode_;
+          bitField0_ |= 0x00001000;
+          onChanged();
+        }
+        if (!other.getInspectProjectName().isEmpty()) {
+          inspectProjectName_ = other.inspectProjectName_;
+          bitField0_ |= 0x00002000;
+          onChanged();
+        }
+        if (!other.getReportVersion().isEmpty()) {
+          reportVersion_ = other.reportVersion_;
+          bitField0_ |= 0x00004000;
+          onChanged();
+        }
+        if (!other.getReportName().isEmpty()) {
+          reportName_ = other.reportName_;
+          bitField0_ |= 0x00008000;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                patientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 24: {
+                age_ = input.readInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                sex_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 42: {
+                reportId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
+                checkId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
+                reportTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 66: {
+                doctorName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                lastUpdateTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 82: {
+                pdfUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              case 88: {
+                status_ = input.readInt64();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 88
+              case 98: {
+                inspectTypeCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 98
+              case 106: {
+                inspectProjectCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 106
+              case 114: {
+                inspectProjectName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 114
+              case 122: {
+                reportVersion_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 122
+              case 130: {
+                reportName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 130
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object patientId_ = "";
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @return The patientId.
+       */
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private long age_ ;
+      /**
+       * <pre>
+       *患者年龄/岁
+       * </pre>
+       *
+       * <code>int64 age = 3;</code>
+       * @return The age.
+       */
+      @java.lang.Override
+      public long getAge() {
+        return age_;
+      }
+      /**
+       * <pre>
+       *患者年龄/岁
+       * </pre>
+       *
+       * <code>int64 age = 3;</code>
+       * @param value The age to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAge(long value) {
+
+        age_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者年龄/岁
+       * </pre>
+       *
+       * <code>int64 age = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAge() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        age_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long sex_ ;
+      /**
+       * <pre>
+       *患者性别
+       * </pre>
+       *
+       * <code>int64 sex = 4;</code>
+       * @return The sex.
+       */
+      @java.lang.Override
+      public long getSex() {
+        return sex_;
+      }
+      /**
+       * <pre>
+       *患者性别
+       * </pre>
+       *
+       * <code>int64 sex = 4;</code>
+       * @param value The sex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSex(long value) {
+
+        sex_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者性别
+       * </pre>
+       *
+       * <code>int64 sex = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSex() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        sex_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object reportId_ = "";
+      /**
+       * <pre>
+       *报告id
+       * </pre>
+       *
+       * <code>string report_id = 5;</code>
+       * @return The reportId.
+       */
+      public java.lang.String getReportId() {
+        java.lang.Object ref = reportId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          reportId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *报告id
+       * </pre>
+       *
+       * <code>string report_id = 5;</code>
+       * @return The bytes for reportId.
+       */
+      public com.google.protobuf.ByteString
+          getReportIdBytes() {
+        java.lang.Object ref = reportId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          reportId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *报告id
+       * </pre>
+       *
+       * <code>string report_id = 5;</code>
+       * @param value The reportId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        reportId_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告id
+       * </pre>
+       *
+       * <code>string report_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportId() {
+        reportId_ = getDefaultInstance().getReportId();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告id
+       * </pre>
+       *
+       * <code>string report_id = 5;</code>
+       * @param value The bytes for reportId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        reportId_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object checkId_ = "";
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 6;</code>
+       * @return The checkId.
+       */
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 6;</code>
+       * @return The bytes for checkId.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 6;</code>
+       * @param value The checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkId_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckId() {
+        checkId_ = getDefaultInstance().getCheckId();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 6;</code>
+       * @param value The bytes for checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkId_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object reportTime_ = "";
+      /**
+       * <pre>
+       *首次报告时间
+       * </pre>
+       *
+       * <code>string report_time = 7;</code>
+       * @return The reportTime.
+       */
+      public java.lang.String getReportTime() {
+        java.lang.Object ref = reportTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          reportTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *首次报告时间
+       * </pre>
+       *
+       * <code>string report_time = 7;</code>
+       * @return The bytes for reportTime.
+       */
+      public com.google.protobuf.ByteString
+          getReportTimeBytes() {
+        java.lang.Object ref = reportTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          reportTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *首次报告时间
+       * </pre>
+       *
+       * <code>string report_time = 7;</code>
+       * @param value The reportTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        reportTime_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *首次报告时间
+       * </pre>
+       *
+       * <code>string report_time = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportTime() {
+        reportTime_ = getDefaultInstance().getReportTime();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *首次报告时间
+       * </pre>
+       *
+       * <code>string report_time = 7;</code>
+       * @param value The bytes for reportTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        reportTime_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object doctorName_ = "";
+      /**
+       * <pre>
+       *医生姓名
+       * </pre>
+       *
+       * <code>string doctor_name = 8;</code>
+       * @return The doctorName.
+       */
+      public java.lang.String getDoctorName() {
+        java.lang.Object ref = doctorName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctorName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *医生姓名
+       * </pre>
+       *
+       * <code>string doctor_name = 8;</code>
+       * @return The bytes for doctorName.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorNameBytes() {
+        java.lang.Object ref = doctorName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctorName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *医生姓名
+       * </pre>
+       *
+       * <code>string doctor_name = 8;</code>
+       * @param value The doctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctorName_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *医生姓名
+       * </pre>
+       *
+       * <code>string doctor_name = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctorName() {
+        doctorName_ = getDefaultInstance().getDoctorName();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *医生姓名
+       * </pre>
+       *
+       * <code>string doctor_name = 8;</code>
+       * @param value The bytes for doctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctorName_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object lastUpdateTime_ = "";
+      /**
+       * <pre>
+       *最后更新时间
+       * </pre>
+       *
+       * <code>string last_update_time = 9;</code>
+       * @return The lastUpdateTime.
+       */
+      public java.lang.String getLastUpdateTime() {
+        java.lang.Object ref = lastUpdateTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          lastUpdateTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *最后更新时间
+       * </pre>
+       *
+       * <code>string last_update_time = 9;</code>
+       * @return The bytes for lastUpdateTime.
+       */
+      public com.google.protobuf.ByteString
+          getLastUpdateTimeBytes() {
+        java.lang.Object ref = lastUpdateTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          lastUpdateTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *最后更新时间
+       * </pre>
+       *
+       * <code>string last_update_time = 9;</code>
+       * @param value The lastUpdateTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLastUpdateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        lastUpdateTime_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *最后更新时间
+       * </pre>
+       *
+       * <code>string last_update_time = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLastUpdateTime() {
+        lastUpdateTime_ = getDefaultInstance().getLastUpdateTime();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *最后更新时间
+       * </pre>
+       *
+       * <code>string last_update_time = 9;</code>
+       * @param value The bytes for lastUpdateTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLastUpdateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        lastUpdateTime_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object pdfUrl_ = "";
+      /**
+       * <pre>
+       *报告url
+       * </pre>
+       *
+       * <code>string pdf_url = 10;</code>
+       * @return The pdfUrl.
+       */
+      public java.lang.String getPdfUrl() {
+        java.lang.Object ref = pdfUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          pdfUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *报告url
+       * </pre>
+       *
+       * <code>string pdf_url = 10;</code>
+       * @return The bytes for pdfUrl.
+       */
+      public com.google.protobuf.ByteString
+          getPdfUrlBytes() {
+        java.lang.Object ref = pdfUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          pdfUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *报告url
+       * </pre>
+       *
+       * <code>string pdf_url = 10;</code>
+       * @param value The pdfUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPdfUrl(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        pdfUrl_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告url
+       * </pre>
+       *
+       * <code>string pdf_url = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPdfUrl() {
+        pdfUrl_ = getDefaultInstance().getPdfUrl();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告url
+       * </pre>
+       *
+       * <code>string pdf_url = 10;</code>
+       * @param value The bytes for pdfUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPdfUrlBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        pdfUrl_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private long status_ ;
+      /**
+       * <pre>
+       * 报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）
+       * </pre>
+       *
+       * <code>int64 status = 11;</code>
+       * @return The status.
+       */
+      @java.lang.Override
+      public long getStatus() {
+        return status_;
+      }
+      /**
+       * <pre>
+       * 报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）
+       * </pre>
+       *
+       * <code>int64 status = 11;</code>
+       * @param value The status to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStatus(long value) {
+
+        status_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）
+       * </pre>
+       *
+       * <code>int64 status = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStatus() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        status_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object inspectTypeCode_ = "";
+      /**
+       * <pre>
+       *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>string inspect_type_code = 12;</code>
+       * @return The inspectTypeCode.
+       */
+      public java.lang.String getInspectTypeCode() {
+        java.lang.Object ref = inspectTypeCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          inspectTypeCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>string inspect_type_code = 12;</code>
+       * @return The bytes for inspectTypeCode.
+       */
+      public com.google.protobuf.ByteString
+          getInspectTypeCodeBytes() {
+        java.lang.Object ref = inspectTypeCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          inspectTypeCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>string inspect_type_code = 12;</code>
+       * @param value The inspectTypeCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectTypeCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        inspectTypeCode_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>string inspect_type_code = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInspectTypeCode() {
+        inspectTypeCode_ = getDefaultInstance().getInspectTypeCode();
+        bitField0_ = (bitField0_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+       * </pre>
+       *
+       * <code>string inspect_type_code = 12;</code>
+       * @param value The bytes for inspectTypeCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectTypeCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        inspectTypeCode_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object inspectProjectCode_ = "";
+      /**
+       * <pre>
+       *检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+       * </pre>
+       *
+       * <code>string inspect_project_code = 13;</code>
+       * @return The inspectProjectCode.
+       */
+      public java.lang.String getInspectProjectCode() {
+        java.lang.Object ref = inspectProjectCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          inspectProjectCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+       * </pre>
+       *
+       * <code>string inspect_project_code = 13;</code>
+       * @return The bytes for inspectProjectCode.
+       */
+      public com.google.protobuf.ByteString
+          getInspectProjectCodeBytes() {
+        java.lang.Object ref = inspectProjectCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          inspectProjectCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+       * </pre>
+       *
+       * <code>string inspect_project_code = 13;</code>
+       * @param value The inspectProjectCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectProjectCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        inspectProjectCode_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+       * </pre>
+       *
+       * <code>string inspect_project_code = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInspectProjectCode() {
+        inspectProjectCode_ = getDefaultInstance().getInspectProjectCode();
+        bitField0_ = (bitField0_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+       * </pre>
+       *
+       * <code>string inspect_project_code = 13;</code>
+       * @param value The bytes for inspectProjectCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectProjectCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        inspectProjectCode_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object inspectProjectName_ = "";
+      /**
+       * <pre>
+       *检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+       * </pre>
+       *
+       * <code>string inspect_project_name = 14;</code>
+       * @return The inspectProjectName.
+       */
+      public java.lang.String getInspectProjectName() {
+        java.lang.Object ref = inspectProjectName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          inspectProjectName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+       * </pre>
+       *
+       * <code>string inspect_project_name = 14;</code>
+       * @return The bytes for inspectProjectName.
+       */
+      public com.google.protobuf.ByteString
+          getInspectProjectNameBytes() {
+        java.lang.Object ref = inspectProjectName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          inspectProjectName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+       * </pre>
+       *
+       * <code>string inspect_project_name = 14;</code>
+       * @param value The inspectProjectName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectProjectName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        inspectProjectName_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+       * </pre>
+       *
+       * <code>string inspect_project_name = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInspectProjectName() {
+        inspectProjectName_ = getDefaultInstance().getInspectProjectName();
+        bitField0_ = (bitField0_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+       * </pre>
+       *
+       * <code>string inspect_project_name = 14;</code>
+       * @param value The bytes for inspectProjectName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectProjectNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        inspectProjectName_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object reportVersion_ = "";
+      /**
+       * <pre>
+       *报告版本
+       * </pre>
+       *
+       * <code>string report_version = 15;</code>
+       * @return The reportVersion.
+       */
+      public java.lang.String getReportVersion() {
+        java.lang.Object ref = reportVersion_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          reportVersion_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *报告版本
+       * </pre>
+       *
+       * <code>string report_version = 15;</code>
+       * @return The bytes for reportVersion.
+       */
+      public com.google.protobuf.ByteString
+          getReportVersionBytes() {
+        java.lang.Object ref = reportVersion_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          reportVersion_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *报告版本
+       * </pre>
+       *
+       * <code>string report_version = 15;</code>
+       * @param value The reportVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportVersion(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        reportVersion_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告版本
+       * </pre>
+       *
+       * <code>string report_version = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportVersion() {
+        reportVersion_ = getDefaultInstance().getReportVersion();
+        bitField0_ = (bitField0_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告版本
+       * </pre>
+       *
+       * <code>string report_version = 15;</code>
+       * @param value The bytes for reportVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportVersionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        reportVersion_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object reportName_ = "";
+      /**
+       * <pre>
+       *报告名称
+       * </pre>
+       *
+       * <code>string report_name = 16;</code>
+       * @return The reportName.
+       */
+      public java.lang.String getReportName() {
+        java.lang.Object ref = reportName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          reportName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *报告名称
+       * </pre>
+       *
+       * <code>string report_name = 16;</code>
+       * @return The bytes for reportName.
+       */
+      public com.google.protobuf.ByteString
+          getReportNameBytes() {
+        java.lang.Object ref = reportName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          reportName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *报告名称
+       * </pre>
+       *
+       * <code>string report_name = 16;</code>
+       * @param value The reportName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        reportName_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告名称
+       * </pre>
+       *
+       * <code>string report_name = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportName() {
+        reportName_ = getDefaultInstance().getReportName();
+        bitField0_ = (bitField0_ & ~0x00008000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告名称
+       * </pre>
+       *
+       * <code>string report_name = 16;</code>
+       * @param value The bytes for reportName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        reportName_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.GetReportByPhoneResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.GetReportByPhoneResponse)
+    private static final openapiV1.OpenapiV1Class.GetReportByPhoneResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.GetReportByPhoneResponse();
+    }
+
+    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetReportByPhoneResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetReportByPhoneResponse>() {
+      @java.lang.Override
+      public GetReportByPhoneResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetReportByPhoneResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetReportByPhoneResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.GetReportByPhoneResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_openapi_v1_AuthRequest_descriptor;
   private static final 
@@ -24743,6 +29259,16 @@ public final class OpenapiV1Class {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_openapi_v1_ReportInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_GetReportByPhoneRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_GetReportByPhoneRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_GetReportByPhoneResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_GetReportByPhoneResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -24853,213 +29379,231 @@ public final class OpenapiV1Class {
       "_id\030\002 \001(\t\022\022\n\npatient_id\030\014 \001(\t\022\017\n\007pdf_url" +
       "\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022\022\n\ncheck_type\030\005 \001" +
       "(\003\022\023\n\013report_time\030\007 \001(\t\022\026\n\016report_versio" +
-      "n\030\n \001(\t\022\023\n\013report_name\030\013 \001(\t2\345?\n\007Openapi" +
-      "\022V\n\004Auth\022\027.openapi.v1.AuthRequest\032\030.open" +
-      "api.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/openapi/v1" +
-      "/auth:\001*\022\202\001\n\013GetAuthCode\022\'.openapi.v1.Ge" +
-      "nAuthorizationCodeRequest\032(.openapi.v1.G" +
-      "enAuthorizationCodeResponse\" \202\323\344\223\002\032\"\025/op" +
-      "enapi/v1/oidc/code:\001*\022t\n\022CreateOrganizat" +
-      "ion\022!.openapi.v1.CreateOrganizationReq\032\026" +
-      ".google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/openapi" +
-      "/v1/organization:\001*\022|\n\026UpdateOrganizatio" +
-      "nName\022%.openapi.v1.UpdateOrganizationNam" +
-      "eReq\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\032\030/o" +
-      "penapi/v1/organization:\001*\022\226\001\n\rPatientCre" +
-      "ate\0221.data.medical.CreateTMedicalRecordU" +
-      "serInfoRequest\0322.data.medical.CreateTMed" +
-      "icalRecordUserInfoResponse\"\036\202\323\344\223\002\030\"\023/ope" +
-      "napi/v1/patient:\001*\022\242\001\n\rPatientUpdate\0221.d" +
-      "ata.medical.UpdateTMedicalRecordUserInfo" +
-      "Request\0322.data.medical.UpdateTMedicalRec" +
-      "ordUserInfoResponse\"*\202\323\344\223\002$\032\037/openapi/v1" +
-      "/patient/{patientId}:\001*\022\213\001\n\nPatientGet\022." +
-      ".data.medical.GetTMedicalRecordUserInfoR" +
-      "equest\032$.data.medical.TMedicalRecordUser" +
-      "Info\"\'\202\323\344\223\002!\022\037/openapi/v1/patient/{patie" +
-      "ntId}\022\215\001\n\013PatientList\0220.data.medical.Que" +
-      "ryTMedicalRecordUserInfoRequest\032/.data.m" +
-      "edical.ListMedicalRecordUserInfoResponse" +
-      "\"\033\202\323\344\223\002\025\022\023/openapi/v1/patient\022\266\001\n\032Patien" +
-      "tMedicalRecordCreate\0223.data.medical.Crea" +
-      "teTMedicalRecordOutpatientRequest\0324.data" +
-      ".medical.CreateTMedicalRecordOutpatientR" +
-      "esponse\"-\202\323\344\223\002\'\"\"/openapi/v1/patient/med" +
-      "ical/record:\001*\022\305\001\n\032PatientMedicalRecordU" +
-      "pdate\0223.data.medical.UpdateTMedicalRecor" +
-      "dOutpatientRequest\0324.data.medical.Update" +
-      "TMedicalRecordOutpatientResponse\"<\202\323\344\223\0026" +
-      "\0321/openapi/v1/patient/medical/record/{ou" +
-      "tpatientId}:\001*\022\256\001\n\027PatientMedicalRecordG" +
-      "et\0220.data.medical.GetTMedicalRecordOutpa" +
-      "tientRequest\032&.data.medical.TMedicalReco" +
-      "rdOutpatient\"9\202\323\344\223\0023\0221/openapi/v1/patien" +
-      "t/medical/record/{outpatientId}\022\255\001\n\030Pati" +
-      "entMedicalRecordList\0222.data.medical.Quer" +
-      "yTMedicalRecordOutpatientRequest\0321.data." +
-      "medical.ListMedicalRecordOutpatientRespo" +
-      "nse\"*\202\323\344\223\002$\022\"/openapi/v1/patient/medical" +
-      "/record\022\220\001\n\021MedicalRecordFile\022/.zeus.med" +
-      "ical_record.UpdateMedicalRecordRequest\032\026" +
-      ".google.protobuf.Empty\"2\202\323\344\223\002,\"\'/openapi" +
-      "/v1/patient/medical/record/file:\001*\022z\n\023Up" +
-      "dateMedicalRecord\022$.apollo.medical_recor" +
-      "d.MedicalRecord\032\026.google.protobuf.Empty\"" +
-      "%\202\323\344\223\002\037\032\032/openapi/v1/medical_record:\001*\022\250" +
-      "\001\n\026CheckTypeFromMechanism\0223.apollo.mecha" +
-      "nism_config.MechanismConfigListRequest\0324" +
-      ".apollo.mechanism_config.MechanismConfig" +
-      "ListResponse\"#\202\323\344\223\002\035\022\033/openapi/v1/check/" +
-      "mechanism\022\205\001\n\030CheckReportFromMechanism\022 " +
-      ".apollo.report.MechanismCheckReq\032\033.apoll" +
-      "o.report.ListResponse\"*\202\323\344\223\002$\022\"/openapi/" +
-      "v1/check/mechanism/report\022\227\001\n\022CreatePati" +
-      "entCheck\0220.data.medical.CreateTMedicalRe" +
-      "cordInspectRequest\0321.data.medical.Create" +
-      "TMedicalRecordInspectResponse\"\034\202\323\344\223\002\026\"\021/" +
-      "openapi/v1/check:\001*\022s\n\022CancelPatientChec" +
-      "k\022\034.device.CheckIdStatusRequest\032\035.device" +
-      ".CheckIdStatusResponse\" \202\323\344\223\002\032\022\030/openapi" +
-      "/v1/check/cancel\022Z\n\tCheckInfo\022\026.device.C" +
-      "heckIdRequest\032\025.device.CheckRecordVo\"\036\202\323" +
-      "\344\223\002\030\022\026/openapi/v1/check/info\022u\n\tCheckLis" +
-      "t\022\".device.ClinicCheckQueryDtoRequest\032#." +
-      "device.CheckInfoListVoPageResponse\"\037\202\323\344\223" +
-      "\002\031\022\027/openapi/v1/check/query\022\225\001\n\034QueryEna" +
-      "bleDeviceModelByType\022%.device.QueryDevic" +
-      "eModelByTypeRequest\032&.device.QueryDevice" +
-      "ModelByTypeResponse\"&\202\323\344\223\002 \022\036/openapi/v1" +
-      "/device/enable_list\022\203\001\n\007GetList\022\034.data.m" +
-      "edical.GetListRequest\032\035.data.medical.Get" +
-      "ListResponse\";\202\323\344\223\0025\0223/openapi/v1/infrar" +
-      "ed/medical/report/list/{check_id}\022\216\001\n\rIn" +
-      "fraredImage\022&.data.medical.GetTInfraredC" +
-      "heckRequest\032\'.data.medical.ListInfraredC" +
-      "heckResponse\",\202\323\344\223\002&\022$/openapi/v1/infrar" +
-      "ed/check/{checkId}\022\200\001\n\rTPatientImage\022%.d" +
-      "ata.medical.GetTPatientImageRequest\032\033.da" +
-      "ta.medical.TPatientImage\"+\202\323\344\223\002%\022#/opena" +
-      "pi/v1/patient/image/{checkId}\022q\n\016GetTAlg" +
-      "oRecord\022#.data.medical.GetTAlgoRecordReq" +
-      "uest\032\031.data.medical.TAlgoRecord\"\037\202\323\344\223\002\031\022" +
-      "\027/openapi/v1/algo/record\022\307\001\n(GetInfrared" +
-      "DetectionReportByOutpatientNo\022/.apollo.m" +
-      "edical_record.GetByOutpatientNoRequest\032+" +
-      ".openapi.v1.InfraredDetectionReportListR" +
-      "esp\"=\202\323\344\223\0027\0225/openapi/v1/infrared/detect" +
-      "ion/report/{outpatient_no}\022\220\001\n\022GetTAlgoR" +
-      "ecordData\022#.data.medical.GetTAlgoRecordR" +
-      "equest\032\".openapi.v1.GetTAlgoRecordDataRe" +
-      "sp\"1\202\323\344\223\002+\022)/openapi/v1/algorithm/prescr" +
-      "iption/record\022\217\001\n\034ExternalTreatmentPlanT" +
-      "ypeGet\022\026.google.protobuf.Empty\032%.thallo." +
-      "ExternalTreatmentPlanTypeResp\"0\202\323\344\223\002*\022(/" +
-      "openapi/v1/external_treatment_plan/type\022" +
-      "\216\001\n\036ExternalTreatmentPlanMechanism\022\031.tha" +
-      "llo.SearchPlanRequest\032\032.thallo.SearchPla" +
-      "nResponse\"5\202\323\344\223\002/\022-/openapi/v1/external_" +
-      "treatment_plan/mechanism\022\200\001\n\031ExternalTre" +
-      "atmentPlanList\022\027.thallo.ListPlanRequest\032" +
-      "\030.thallo.ListPlanResponse\"0\202\323\344\223\002*\022(/open" +
-      "api/v1/external_treatment_plan/list\022\215\001\n\031" +
-      "ExternalTreatmentPlanInfo\022$.thallo.Exter" +
-      "nalTreatmentPlanInfoReq\032\030.thallo.ListPla" +
-      "nResponse\"0\202\323\344\223\002*\022(/openapi/v1/external_" +
-      "treatment_plan/info\022\213\001\n\033ExternalTreatmen" +
-      "tPlanCreate\022\035.thallo.ExternalTreatmentPl" +
-      "an\032\035.thallo.ExternalTreatmentPlan\".\202\323\344\223\002" +
-      "(\"#/openapi/v1/external_treatment_plan:\001" +
-      "*\022\230\001\n\033ExternalTreatmentPlanCancel\022&.thal" +
-      "lo.ExternalTreatmentPlanCancelReq\032\026.goog" +
-      "le.protobuf.Empty\"9\202\323\344\223\0023\0321/openapi/v1/e" +
-      "xternal_treatment_plan/cancel/{code}\022\206\001\n" +
-      "\030ExternalTreatmentEmpower\022\027.thallo.Autho" +
-      "rizeCreate\032\026.google.protobuf.Empty\"9\202\323\344\223" +
-      "\0023\"./openapi/v1/external_treatment_plan_" +
-      "allocation:\001*\022\232\001\n\037ExternalTreatmentExecP" +
-      "lanCancel\022\026.thallo.InvalidRequest\032\026.goog" +
-      "le.protobuf.Empty\"G\202\323\344\223\002A\"</openapi/v1/e" +
-      "xternal_treatment_execution_plan/record/" +
-      "invalid:\001*\022\274\001\n\037ExternalTreatmentPlanList" +
-      "ByType\022..thallo.ExternalTreatmentPlanLis" +
-      "tByTypeRequest\032/.thallo.ExternalTreatmen" +
-      "tPlanListByTypeResponse\"8\202\323\344\223\0022\0220/openap" +
-      "i/v1/external_treatment_plan/list_by_typ" +
-      "e\022\211\001\n\023MedicalReportDetail\022\036.data.medical" +
-      ".GetDetailRequest\032#.openapi.v1.MedicalRe" +
-      "portDetailResp\"-\202\323\344\223\002\'\022%/openapi/v1/repo" +
-      "rt/detail/{report_id}\022\224\001\n\030InfraredMedica" +
-      "lReportPdf\022\036.data.medical.GetDetailReque" +
-      "st\032,.openapi.v1.InfraredMedicalReportPdf" +
-      "Response\"*\202\323\344\223\002$\022\"/openapi/v1/report/pdf" +
-      "/{report_id}\022\202\001\n\025InfraredMedicalReport\022\037" +
-      ".apollo.report.GetByReportIdReq\032 .apollo" +
-      ".report.GetByReportIdResp\"&\202\323\344\223\002 \022\036/open" +
-      "api/v1/report/{report_id}\022\243\001\n\031AddDeviceA" +
-      "ndBindMechanism\022,.openapi.v1.AddDeviceAn" +
-      "dBindMechanismRequest\032-.openapi.v1.AddDe" +
-      "viceAndBindMechanismResponse\")\202\323\344\223\002#\"\036/o" +
-      "penapi/v1/device/create_bind:\001*\022c\n\014Unbin" +
-      "dDevice\022\025.device.UnBindRequest\032\026.device." +
-      "UnBindResponse\"$\202\323\344\223\002\036\"\031/openapi/v1/devi" +
-      "ce/unbind:\001*\022o\n\014UpdateDevice\022\033.device.Up" +
-      "dateDeviceRequest\032\034.device.UpdateDeviceR" +
-      "esponse\"$\202\323\344\223\002\036\"\031/openapi/v1/device/upda" +
-      "te:\001*\022\221\001\n\020GetMechanismInfo\022/.apollo.mech" +
-      "anism_info.QueryMechanismInfoParams\032(.ap" +
-      "ollo.mechanism_info.MechanismInfoItem\"\"\202" +
-      "\323\344\223\002\034\022\032/openapi/v1/mechanism/info\022u\n\016Cre" +
-      "ateOrUpdate\022\'.gaea.MedicamentStoreFromOu" +
-      "tsideRequest\032\026.google.protobuf.Empty\"\"\202\323" +
-      "\344\223\002\034\"\027/openapi/v1/drug/update:\001*\022x\n\022Crea" +
-      "tePrescription\022%.openapi.v1.CreatePrescr" +
-      "iptionRequest\032\026.google.protobuf.Empty\"#\202" +
-      "\323\344\223\002\035\"\030/openapi/v1/prescription:\001*\022\216\001\n\023M" +
-      "edicalAdviceUpdate\022,.thallo.ExternalTrea" +
-      "tmentMedicalAdviceDetail\032\034.thallo.Create" +
-      "UpdateResponse\"+\202\323\344\223\002%\" /openapi/v1/medi" +
-      "calAdvice/update:\001*\022t\n\016SyndromeSearch\022\036." +
-      "apollo.syndrome.SearchRequest\032\035.apollo.s" +
-      "yndrome.ListResponse\"#\202\323\344\223\002\035\022\033/openapi/v" +
-      "1/syndrome/search\022\233\001\n\027MedicineDiagnosisS" +
-      "earch\022(.apollo.medicine_diagnosis.Search" +
-      "Request\032\'.apollo.medicine_diagnosis.List" +
-      "Response\"-\202\323\344\223\002\'\022%/openapi/v1/medicine_d" +
-      "iagnosis/search\022i\n\023ChargeCreateTCharge\022\025" +
-      ".data.medical.TCharge\032\034.data.medical.Cha" +
-      "rgeResponse\"\035\202\323\344\223\002\027\"\022/openapi/v1/charge:" +
-      "\001*\022\220\001\n\033SyncExternalTreatmentCharge\022(.ope" +
-      "napi.v1.ExternalTreatmentChargeParam\032\026.g" +
-      "oogle.protobuf.Empty\"/\202\323\344\223\002)\"$/openapi/v" +
-      "1/externalTreatment/charge:\001*\022x\n\024GetTCha" +
-      "rgeByThirdIds\022\032.data.medical.ThirdReques" +
-      "t\032\037.data.medical.ListChargeRequest\"#\202\323\344\223" +
-      "\002\035\"\030/openapi/v1/charge/third:\001*\022p\n\016Refun" +
-      "dsTCharge\022\034.data.medical.RefundsRequest\032" +
-      "\034.data.medical.ChargeResponse\"\"\202\323\344\223\002\034\022\032/" +
-      "openapi/v1/charge/refunds\022v\n\016PaymentTCha" +
-      "rge\022\037.data.medical.ListChargeRequest\032\034.d" +
-      "ata.medical.ChargeResponse\"%\202\323\344\223\002\037\032\032/ope" +
-      "napi/v1/charge/payment:\001*\022z\n\020DepartmentC" +
-      "reate\022\'.apollo.department.DepartmentAddR" +
-      "equest\032\026.google.protobuf.Empty\"%\202\323\344\223\002\037\"\032" +
-      "/openapi/v1/department/add:\001*\022\213\001\n\021SaveWe" +
-      "bhookConfig\0227.apollo.mechanism_model_con" +
-      "fig.SaveWebhookConfigRequest\032\026.google.pr" +
-      "otobuf.Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/webhoo" +
-      "k_config:\001*\022\202\001\n\021SaveMechanismInfo\022..apol" +
-      "lo.mechanism_info.SaveMechanismInfoParam" +
-      "s\032\026.google.protobuf.Empty\"%\202\323\344\223\002\037\"\032/open" +
-      "api/v1/mechanism_info:\001*\022\211\001\n\020OpenConsult" +
-      "ation\022#.openapi.v1.OpenConsultationReque" +
-      "st\032&.apollo.open_consultation.Conversati" +
-      "on\"(\202\323\344\223\002\"\"\035/openapi/v1/open_consultatio" +
-      "n:\001*\022\225\001\n\024GetSuWenAndHisReport\022\'.openapi." +
-      "v1.GetSuWenAndHisReportRequest\032(.openapi" +
-      ".v1.GetSuWenAndHisReportResponse\"*\202\323\344\223\002$" +
-      "\"\037/openapi/v1/report/summary_list:\001*BI\n\t" +
-      "openapiV1B\016OpenapiV1ClassZ,gitlab.yzygs." +
-      "com/physician/idl/go/openapi/v1b\006proto3"
+      "n\030\n \001(\t\022\023\n\013report_name\030\013 \001(\t\"\277\001\n\027GetRepo" +
+      "rtByPhoneRequest\022\r\n\005phone\030\001 \001(\t\022\023\n\013clini" +
+      "c_code\030\002 \001(\t\022\036\n\021inspect_type_code\030\003 \001(\tH" +
+      "\000\210\001\001\022\027\n\nstart_time\030\004 \001(\tH\001\210\001\001\022\025\n\010end_tim" +
+      "e\030\005 \001(\tH\002\210\001\001B\024\n\022_inspect_type_codeB\r\n\013_s" +
+      "tart_timeB\013\n\t_end_time\"\344\002\n\030GetReportByPh" +
+      "oneResponse\022\022\n\npatient_id\030\001 \001(\t\022\014\n\004name\030" +
+      "\002 \001(\t\022\013\n\003age\030\003 \001(\003\022\013\n\003sex\030\004 \001(\003\022\021\n\trepor" +
+      "t_id\030\005 \001(\t\022\020\n\010check_id\030\006 \001(\t\022\023\n\013report_t" +
+      "ime\030\007 \001(\t\022\023\n\013doctor_name\030\010 \001(\t\022\030\n\020last_u" +
+      "pdate_time\030\t \001(\t\022\017\n\007pdf_url\030\n \001(\t\022\016\n\006sta" +
+      "tus\030\013 \001(\003\022\031\n\021inspect_type_code\030\014 \001(\t\022\034\n\024" +
+      "inspect_project_code\030\r \001(\t\022\034\n\024inspect_pr" +
+      "oject_name\030\016 \001(\t\022\026\n\016report_version\030\017 \001(\t" +
+      "\022\023\n\013report_name\030\020 \001(\t2\357@\n\007Openapi\022V\n\004Aut" +
+      "h\022\027.openapi.v1.AuthRequest\032\030.openapi.v1." +
+      "AuthResponse\"\033\202\323\344\223\002\025\"\020/openapi/v1/auth:\001" +
+      "*\022\202\001\n\013GetAuthCode\022\'.openapi.v1.GenAuthor" +
+      "izationCodeRequest\032(.openapi.v1.GenAutho" +
+      "rizationCodeResponse\" \202\323\344\223\002\032\"\025/openapi/v" +
+      "1/oidc/code:\001*\022t\n\022CreateOrganization\022!.o" +
+      "penapi.v1.CreateOrganizationReq\032\026.google" +
+      ".protobuf.Empty\"#\202\323\344\223\002\035\"\030/openapi/v1/org" +
+      "anization:\001*\022|\n\026UpdateOrganizationName\022%" +
+      ".openapi.v1.UpdateOrganizationNameReq\032\026." +
+      "google.protobuf.Empty\"#\202\323\344\223\002\035\032\030/openapi/" +
+      "v1/organization:\001*\022\226\001\n\rPatientCreate\0221.d" +
+      "ata.medical.CreateTMedicalRecordUserInfo" +
+      "Request\0322.data.medical.CreateTMedicalRec" +
+      "ordUserInfoResponse\"\036\202\323\344\223\002\030\"\023/openapi/v1" +
+      "/patient:\001*\022\242\001\n\rPatientUpdate\0221.data.med" +
+      "ical.UpdateTMedicalRecordUserInfoRequest" +
+      "\0322.data.medical.UpdateTMedicalRecordUser" +
+      "InfoResponse\"*\202\323\344\223\002$\032\037/openapi/v1/patien" +
+      "t/{patientId}:\001*\022\213\001\n\nPatientGet\022..data.m" +
+      "edical.GetTMedicalRecordUserInfoRequest\032" +
+      "$.data.medical.TMedicalRecordUserInfo\"\'\202" +
+      "\323\344\223\002!\022\037/openapi/v1/patient/{patientId}\022\215" +
+      "\001\n\013PatientList\0220.data.medical.QueryTMedi" +
+      "calRecordUserInfoRequest\032/.data.medical." +
+      "ListMedicalRecordUserInfoResponse\"\033\202\323\344\223\002" +
+      "\025\022\023/openapi/v1/patient\022\266\001\n\032PatientMedica" +
+      "lRecordCreate\0223.data.medical.CreateTMedi" +
+      "calRecordOutpatientRequest\0324.data.medica" +
+      "l.CreateTMedicalRecordOutpatientResponse" +
+      "\"-\202\323\344\223\002\'\"\"/openapi/v1/patient/medical/re" +
+      "cord:\001*\022\305\001\n\032PatientMedicalRecordUpdate\0223" +
+      ".data.medical.UpdateTMedicalRecordOutpat" +
+      "ientRequest\0324.data.medical.UpdateTMedica" +
+      "lRecordOutpatientResponse\"<\202\323\344\223\0026\0321/open" +
+      "api/v1/patient/medical/record/{outpatien" +
+      "tId}:\001*\022\256\001\n\027PatientMedicalRecordGet\0220.da" +
+      "ta.medical.GetTMedicalRecordOutpatientRe" +
+      "quest\032&.data.medical.TMedicalRecordOutpa" +
+      "tient\"9\202\323\344\223\0023\0221/openapi/v1/patient/medic" +
+      "al/record/{outpatientId}\022\255\001\n\030PatientMedi" +
+      "calRecordList\0222.data.medical.QueryTMedic" +
+      "alRecordOutpatientRequest\0321.data.medical" +
+      ".ListMedicalRecordOutpatientResponse\"*\202\323" +
+      "\344\223\002$\022\"/openapi/v1/patient/medical/record" +
+      "\022\220\001\n\021MedicalRecordFile\022/.zeus.medical_re" +
+      "cord.UpdateMedicalRecordRequest\032\026.google" +
+      ".protobuf.Empty\"2\202\323\344\223\002,\"\'/openapi/v1/pat" +
+      "ient/medical/record/file:\001*\022z\n\023UpdateMed" +
+      "icalRecord\022$.apollo.medical_record.Medic" +
+      "alRecord\032\026.google.protobuf.Empty\"%\202\323\344\223\002\037" +
+      "\032\032/openapi/v1/medical_record:\001*\022\250\001\n\026Chec" +
+      "kTypeFromMechanism\0223.apollo.mechanism_co" +
+      "nfig.MechanismConfigListRequest\0324.apollo" +
+      ".mechanism_config.MechanismConfigListRes" +
+      "ponse\"#\202\323\344\223\002\035\022\033/openapi/v1/check/mechani" +
+      "sm\022\205\001\n\030CheckReportFromMechanism\022 .apollo" +
+      ".report.MechanismCheckReq\032\033.apollo.repor" +
+      "t.ListResponse\"*\202\323\344\223\002$\022\"/openapi/v1/chec" +
+      "k/mechanism/report\022\227\001\n\022CreatePatientChec" +
+      "k\0220.data.medical.CreateTMedicalRecordIns" +
+      "pectRequest\0321.data.medical.CreateTMedica" +
+      "lRecordInspectResponse\"\034\202\323\344\223\002\026\"\021/openapi" +
+      "/v1/check:\001*\022s\n\022CancelPatientCheck\022\034.dev" +
+      "ice.CheckIdStatusRequest\032\035.device.CheckI" +
+      "dStatusResponse\" \202\323\344\223\002\032\022\030/openapi/v1/che" +
+      "ck/cancel\022Z\n\tCheckInfo\022\026.device.CheckIdR" +
+      "equest\032\025.device.CheckRecordVo\"\036\202\323\344\223\002\030\022\026/" +
+      "openapi/v1/check/info\022u\n\tCheckList\022\".dev" +
+      "ice.ClinicCheckQueryDtoRequest\032#.device." +
+      "CheckInfoListVoPageResponse\"\037\202\323\344\223\002\031\022\027/op" +
+      "enapi/v1/check/query\022\225\001\n\034QueryEnableDevi" +
+      "ceModelByType\022%.device.QueryDeviceModelB" +
+      "yTypeRequest\032&.device.QueryDeviceModelBy" +
+      "TypeResponse\"&\202\323\344\223\002 \022\036/openapi/v1/device" +
+      "/enable_list\022\203\001\n\007GetList\022\034.data.medical." +
+      "GetListRequest\032\035.data.medical.GetListRes" +
+      "ponse\";\202\323\344\223\0025\0223/openapi/v1/infrared/medi" +
+      "cal/report/list/{check_id}\022\216\001\n\rInfraredI" +
+      "mage\022&.data.medical.GetTInfraredCheckReq" +
+      "uest\032\'.data.medical.ListInfraredCheckRes" +
+      "ponse\",\202\323\344\223\002&\022$/openapi/v1/infrared/chec" +
+      "k/{checkId}\022\200\001\n\rTPatientImage\022%.data.med" +
+      "ical.GetTPatientImageRequest\032\033.data.medi" +
+      "cal.TPatientImage\"+\202\323\344\223\002%\022#/openapi/v1/p" +
+      "atient/image/{checkId}\022q\n\016GetTAlgoRecord" +
+      "\022#.data.medical.GetTAlgoRecordRequest\032\031." +
+      "data.medical.TAlgoRecord\"\037\202\323\344\223\002\031\022\027/opena" +
+      "pi/v1/algo/record\022\307\001\n(GetInfraredDetecti" +
+      "onReportByOutpatientNo\022/.apollo.medical_" +
+      "record.GetByOutpatientNoRequest\032+.openap" +
+      "i.v1.InfraredDetectionReportListResp\"=\202\323" +
+      "\344\223\0027\0225/openapi/v1/infrared/detection/rep" +
+      "ort/{outpatient_no}\022\220\001\n\022GetTAlgoRecordDa" +
+      "ta\022#.data.medical.GetTAlgoRecordRequest\032" +
+      "\".openapi.v1.GetTAlgoRecordDataResp\"1\202\323\344" +
+      "\223\002+\022)/openapi/v1/algorithm/prescription/" +
+      "record\022\217\001\n\034ExternalTreatmentPlanTypeGet\022" +
+      "\026.google.protobuf.Empty\032%.thallo.Externa" +
+      "lTreatmentPlanTypeResp\"0\202\323\344\223\002*\022(/openapi" +
+      "/v1/external_treatment_plan/type\022\216\001\n\036Ext" +
+      "ernalTreatmentPlanMechanism\022\031.thallo.Sea" +
+      "rchPlanRequest\032\032.thallo.SearchPlanRespon" +
+      "se\"5\202\323\344\223\002/\022-/openapi/v1/external_treatme" +
+      "nt_plan/mechanism\022\200\001\n\031ExternalTreatmentP" +
+      "lanList\022\027.thallo.ListPlanRequest\032\030.thall" +
+      "o.ListPlanResponse\"0\202\323\344\223\002*\022(/openapi/v1/" +
+      "external_treatment_plan/list\022\215\001\n\031Externa" +
+      "lTreatmentPlanInfo\022$.thallo.ExternalTrea" +
+      "tmentPlanInfoReq\032\030.thallo.ListPlanRespon" +
+      "se\"0\202\323\344\223\002*\022(/openapi/v1/external_treatme" +
+      "nt_plan/info\022\213\001\n\033ExternalTreatmentPlanCr" +
+      "eate\022\035.thallo.ExternalTreatmentPlan\032\035.th" +
+      "allo.ExternalTreatmentPlan\".\202\323\344\223\002(\"#/ope" +
+      "napi/v1/external_treatment_plan:\001*\022\230\001\n\033E" +
+      "xternalTreatmentPlanCancel\022&.thallo.Exte" +
+      "rnalTreatmentPlanCancelReq\032\026.google.prot" +
+      "obuf.Empty\"9\202\323\344\223\0023\0321/openapi/v1/external" +
+      "_treatment_plan/cancel/{code}\022\206\001\n\030Extern" +
+      "alTreatmentEmpower\022\027.thallo.AuthorizeCre" +
+      "ate\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\"./op" +
+      "enapi/v1/external_treatment_plan_allocat" +
+      "ion:\001*\022\232\001\n\037ExternalTreatmentExecPlanCanc" +
+      "el\022\026.thallo.InvalidRequest\032\026.google.prot" +
+      "obuf.Empty\"G\202\323\344\223\002A\"</openapi/v1/external" +
+      "_treatment_execution_plan/record/invalid" +
+      ":\001*\022\274\001\n\037ExternalTreatmentPlanListByType\022" +
+      "..thallo.ExternalTreatmentPlanListByType" +
+      "Request\032/.thallo.ExternalTreatmentPlanLi" +
+      "stByTypeResponse\"8\202\323\344\223\0022\0220/openapi/v1/ex" +
+      "ternal_treatment_plan/list_by_type\022\211\001\n\023M" +
+      "edicalReportDetail\022\036.data.medical.GetDet" +
+      "ailRequest\032#.openapi.v1.MedicalReportDet" +
+      "ailResp\"-\202\323\344\223\002\'\022%/openapi/v1/report/deta" +
+      "il/{report_id}\022\224\001\n\030InfraredMedicalReport" +
+      "Pdf\022\036.data.medical.GetDetailRequest\032,.op" +
+      "enapi.v1.InfraredMedicalReportPdfRespons" +
+      "e\"*\202\323\344\223\002$\022\"/openapi/v1/report/pdf/{repor" +
+      "t_id}\022\202\001\n\025InfraredMedicalReport\022\037.apollo" +
+      ".report.GetByReportIdReq\032 .apollo.report" +
+      ".GetByReportIdResp\"&\202\323\344\223\002 \022\036/openapi/v1/" +
+      "report/{report_id}\022\243\001\n\031AddDeviceAndBindM" +
+      "echanism\022,.openapi.v1.AddDeviceAndBindMe" +
+      "chanismRequest\032-.openapi.v1.AddDeviceAnd" +
+      "BindMechanismResponse\")\202\323\344\223\002#\"\036/openapi/" +
+      "v1/device/create_bind:\001*\022c\n\014UnbindDevice" +
+      "\022\025.device.UnBindRequest\032\026.device.UnBindR" +
+      "esponse\"$\202\323\344\223\002\036\"\031/openapi/v1/device/unbi" +
+      "nd:\001*\022o\n\014UpdateDevice\022\033.device.UpdateDev" +
+      "iceRequest\032\034.device.UpdateDeviceResponse" +
+      "\"$\202\323\344\223\002\036\"\031/openapi/v1/device/update:\001*\022\221" +
+      "\001\n\020GetMechanismInfo\022/.apollo.mechanism_i" +
+      "nfo.QueryMechanismInfoParams\032(.apollo.me" +
+      "chanism_info.MechanismInfoItem\"\"\202\323\344\223\002\034\022\032" +
+      "/openapi/v1/mechanism/info\022u\n\016CreateOrUp" +
+      "date\022\'.gaea.MedicamentStoreFromOutsideRe" +
+      "quest\032\026.google.protobuf.Empty\"\"\202\323\344\223\002\034\"\027/" +
+      "openapi/v1/drug/update:\001*\022x\n\022CreatePresc" +
+      "ription\022%.openapi.v1.CreatePrescriptionR" +
+      "equest\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\"\030" +
+      "/openapi/v1/prescription:\001*\022\216\001\n\023MedicalA" +
+      "dviceUpdate\022,.thallo.ExternalTreatmentMe" +
+      "dicalAdviceDetail\032\034.thallo.CreateUpdateR" +
+      "esponse\"+\202\323\344\223\002%\" /openapi/v1/medicalAdvi" +
+      "ce/update:\001*\022t\n\016SyndromeSearch\022\036.apollo." +
+      "syndrome.SearchRequest\032\035.apollo.syndrome" +
+      ".ListResponse\"#\202\323\344\223\002\035\022\033/openapi/v1/syndr" +
+      "ome/search\022\233\001\n\027MedicineDiagnosisSearch\022(" +
+      ".apollo.medicine_diagnosis.SearchRequest" +
+      "\032\'.apollo.medicine_diagnosis.ListRespons" +
+      "e\"-\202\323\344\223\002\'\022%/openapi/v1/medicine_diagnosi" +
+      "s/search\022i\n\023ChargeCreateTCharge\022\025.data.m" +
+      "edical.TCharge\032\034.data.medical.ChargeResp" +
+      "onse\"\035\202\323\344\223\002\027\"\022/openapi/v1/charge:\001*\022\220\001\n\033" +
+      "SyncExternalTreatmentCharge\022(.openapi.v1" +
+      ".ExternalTreatmentChargeParam\032\026.google.p" +
+      "rotobuf.Empty\"/\202\323\344\223\002)\"$/openapi/v1/exter" +
+      "nalTreatment/charge:\001*\022x\n\024GetTChargeByTh" +
+      "irdIds\022\032.data.medical.ThirdRequest\032\037.dat" +
+      "a.medical.ListChargeRequest\"#\202\323\344\223\002\035\"\030/op" +
+      "enapi/v1/charge/third:\001*\022p\n\016RefundsTChar" +
+      "ge\022\034.data.medical.RefundsRequest\032\034.data." +
+      "medical.ChargeResponse\"\"\202\323\344\223\002\034\022\032/openapi" +
+      "/v1/charge/refunds\022v\n\016PaymentTCharge\022\037.d" +
+      "ata.medical.ListChargeRequest\032\034.data.med" +
+      "ical.ChargeResponse\"%\202\323\344\223\002\037\032\032/openapi/v1" +
+      "/charge/payment:\001*\022z\n\020DepartmentCreate\022\'" +
+      ".apollo.department.DepartmentAddRequest\032" +
+      "\026.google.protobuf.Empty\"%\202\323\344\223\002\037\"\032/openap" +
+      "i/v1/department/add:\001*\022\213\001\n\021SaveWebhookCo" +
+      "nfig\0227.apollo.mechanism_model_config.Sav" +
+      "eWebhookConfigRequest\032\026.google.protobuf." +
+      "Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/webhook_confi" +
+      "g:\001*\022\202\001\n\021SaveMechanismInfo\022..apollo.mech" +
+      "anism_info.SaveMechanismInfoParams\032\026.goo" +
+      "gle.protobuf.Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/" +
+      "mechanism_info:\001*\022\211\001\n\020OpenConsultation\022#" +
+      ".openapi.v1.OpenConsultationRequest\032&.ap" +
+      "ollo.open_consultation.Conversation\"(\202\323\344" +
+      "\223\002\"\"\035/openapi/v1/open_consultation:\001*\022\225\001" +
+      "\n\024GetSuWenAndHisReport\022\'.openapi.v1.GetS" +
+      "uWenAndHisReportRequest\032(.openapi.v1.Get" +
+      "SuWenAndHisReportResponse\"*\202\323\344\223\002$\"\037/open" +
+      "api/v1/report/summary_list:\001*\022\207\001\n\020GetRep" +
+      "ortByPhone\022#.openapi.v1.GetReportByPhone" +
+      "Request\032$.openapi.v1.GetReportByPhoneRes" +
+      "ponse\"(\202\323\344\223\002\"\"\035/openapi/v1/report/phone/" +
+      "list:\001*BI\n\topenapiV1B\016OpenapiV1ClassZ,gi" +
+      "tlab.yzygs.com/physician/idl/go/openapi/" +
+      "v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -25226,6 +29770,18 @@ public final class OpenapiV1Class {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_ReportInfo_descriptor,
         new java.lang.String[] { "ReportId", "CheckId", "PatientId", "PdfUrl", "Status", "CheckType", "ReportTime", "ReportVersion", "ReportName", });
+    internal_static_openapi_v1_GetReportByPhoneRequest_descriptor =
+      getDescriptor().getMessageTypes().get(21);
+    internal_static_openapi_v1_GetReportByPhoneRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_GetReportByPhoneRequest_descriptor,
+        new java.lang.String[] { "Phone", "ClinicCode", "InspectTypeCode", "StartTime", "EndTime", "InspectTypeCode", "StartTime", "EndTime", });
+    internal_static_openapi_v1_GetReportByPhoneResponse_descriptor =
+      getDescriptor().getMessageTypes().get(22);
+    internal_static_openapi_v1_GetReportByPhoneResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_GetReportByPhoneResponse_descriptor,
+        new java.lang.String[] { "PatientId", "Name", "Age", "Sex", "ReportId", "CheckId", "ReportTime", "DoctorName", "LastUpdateTime", "PdfUrl", "Status", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "ReportVersion", "ReportName", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

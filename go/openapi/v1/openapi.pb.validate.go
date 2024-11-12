@@ -2576,3 +2576,255 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ReportInfoValidationError{}
+
+// Validate checks the field values on GetReportByPhoneRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetReportByPhoneRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetReportByPhoneRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetReportByPhoneRequestMultiError, or nil if none found.
+func (m *GetReportByPhoneRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetReportByPhoneRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Phone
+
+	// no validation rules for ClinicCode
+
+	if m.InspectTypeCode != nil {
+		// no validation rules for InspectTypeCode
+	}
+
+	if m.StartTime != nil {
+		// no validation rules for StartTime
+	}
+
+	if m.EndTime != nil {
+		// no validation rules for EndTime
+	}
+
+	if len(errors) > 0 {
+		return GetReportByPhoneRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetReportByPhoneRequestMultiError is an error wrapping multiple validation
+// errors returned by GetReportByPhoneRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetReportByPhoneRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetReportByPhoneRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetReportByPhoneRequestMultiError) AllErrors() []error { return m }
+
+// GetReportByPhoneRequestValidationError is the validation error returned by
+// GetReportByPhoneRequest.Validate if the designated constraints aren't met.
+type GetReportByPhoneRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetReportByPhoneRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetReportByPhoneRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetReportByPhoneRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetReportByPhoneRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetReportByPhoneRequestValidationError) ErrorName() string {
+	return "GetReportByPhoneRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetReportByPhoneRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetReportByPhoneRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetReportByPhoneRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetReportByPhoneRequestValidationError{}
+
+// Validate checks the field values on GetReportByPhoneResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetReportByPhoneResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetReportByPhoneResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetReportByPhoneResponseMultiError, or nil if none found.
+func (m *GetReportByPhoneResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetReportByPhoneResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PatientId
+
+	// no validation rules for Name
+
+	// no validation rules for Age
+
+	// no validation rules for Sex
+
+	// no validation rules for ReportId
+
+	// no validation rules for CheckId
+
+	// no validation rules for ReportTime
+
+	// no validation rules for DoctorName
+
+	// no validation rules for LastUpdateTime
+
+	// no validation rules for PdfUrl
+
+	// no validation rules for Status
+
+	// no validation rules for InspectTypeCode
+
+	// no validation rules for InspectProjectCode
+
+	// no validation rules for InspectProjectName
+
+	// no validation rules for ReportVersion
+
+	// no validation rules for ReportName
+
+	if len(errors) > 0 {
+		return GetReportByPhoneResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetReportByPhoneResponseMultiError is an error wrapping multiple validation
+// errors returned by GetReportByPhoneResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetReportByPhoneResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetReportByPhoneResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetReportByPhoneResponseMultiError) AllErrors() []error { return m }
+
+// GetReportByPhoneResponseValidationError is the validation error returned by
+// GetReportByPhoneResponse.Validate if the designated constraints aren't met.
+type GetReportByPhoneResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetReportByPhoneResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetReportByPhoneResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetReportByPhoneResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetReportByPhoneResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetReportByPhoneResponseValidationError) ErrorName() string {
+	return "GetReportByPhoneResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetReportByPhoneResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetReportByPhoneResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetReportByPhoneResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetReportByPhoneResponseValidationError{}

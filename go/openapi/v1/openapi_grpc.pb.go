@@ -160,6 +160,8 @@ type OpenapiClient interface {
 	OpenConsultation(ctx context.Context, in *OpenConsultationRequest, opts ...grpc.CallOption) (*open_consultation.Conversation, error)
 	// 获取素问报告及his报告
 	GetSuWenAndHisReport(ctx context.Context, in *GetSuWenAndHisReportRequest, opts ...grpc.CallOption) (*GetSuWenAndHisReportResponse, error)
+	// 通过手机号获取报告列表
+	GetReportByPhone(ctx context.Context, in *GetReportByPhoneRequest, opts ...grpc.CallOption) (*GetReportByPhoneResponse, error)
 }
 
 type openapiClient struct {
@@ -692,6 +694,15 @@ func (c *openapiClient) GetSuWenAndHisReport(ctx context.Context, in *GetSuWenAn
 	return out, nil
 }
 
+func (c *openapiClient) GetReportByPhone(ctx context.Context, in *GetReportByPhoneRequest, opts ...grpc.CallOption) (*GetReportByPhoneResponse, error) {
+	out := new(GetReportByPhoneResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetReportByPhone", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OpenapiServer is the server API for Openapi service.
 // All implementations must embed UnimplementedOpenapiServer
 // for forward compatibility
@@ -814,6 +825,8 @@ type OpenapiServer interface {
 	OpenConsultation(context.Context, *OpenConsultationRequest) (*open_consultation.Conversation, error)
 	// 获取素问报告及his报告
 	GetSuWenAndHisReport(context.Context, *GetSuWenAndHisReportRequest) (*GetSuWenAndHisReportResponse, error)
+	// 通过手机号获取报告列表
+	GetReportByPhone(context.Context, *GetReportByPhoneRequest) (*GetReportByPhoneResponse, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -994,6 +1007,9 @@ func (UnimplementedOpenapiServer) OpenConsultation(context.Context, *OpenConsult
 }
 func (UnimplementedOpenapiServer) GetSuWenAndHisReport(context.Context, *GetSuWenAndHisReportRequest) (*GetSuWenAndHisReportResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetSuWenAndHisReport not implemented")
+}
+func (UnimplementedOpenapiServer) GetReportByPhone(context.Context, *GetReportByPhoneRequest) (*GetReportByPhoneResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetReportByPhone not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -2052,6 +2068,24 @@ func _Openapi_GetSuWenAndHisReport_Handler(srv interface{}, ctx context.Context,
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_GetReportByPhone_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetReportByPhoneRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).GetReportByPhone(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/GetReportByPhone",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).GetReportByPhone(ctx, req.(*GetReportByPhoneRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Openapi_ServiceDesc is the grpc.ServiceDesc for Openapi service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -2290,6 +2324,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetSuWenAndHisReport",
 			Handler:    _Openapi_GetSuWenAndHisReport_Handler,
+		},
+		{
+			MethodName: "GetReportByPhone",
+			Handler:    _Openapi_GetReportByPhone_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
