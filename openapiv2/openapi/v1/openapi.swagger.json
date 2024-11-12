@@ -2769,7 +2769,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/v1GetReportByPhoneResponse"
+              "$ref": "#/definitions/v1GetReportsByPhoneResponse"
             }
           },
           "default": {
@@ -2785,7 +2785,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/v1GetReportByPhoneRequest"
+              "$ref": "#/definitions/v1GetReportsByPhoneRequest"
             }
           }
         ],
@@ -10057,7 +10057,7 @@
         }
       }
     },
-    "v1GetReportByPhoneRequest": {
+    "v1GetReportsByPhoneRequest": {
       "type": "object",
       "properties": {
         "phone": {
@@ -10082,75 +10082,16 @@
         }
       }
     },
-    "v1GetReportByPhoneResponse": {
+    "v1GetReportsByPhoneResponse": {
       "type": "object",
       "properties": {
-        "patient_id": {
-          "type": "string",
-          "title": "患者id"
-        },
-        "name": {
-          "type": "string",
-          "title": "患者姓名"
-        },
-        "age": {
-          "type": "string",
-          "format": "int64",
-          "title": "患者年龄/岁"
-        },
-        "sex": {
-          "type": "string",
-          "format": "int64",
-          "title": "患者性别"
-        },
-        "report_id": {
-          "type": "string",
-          "title": "报告id"
-        },
-        "check_id": {
-          "type": "string",
-          "title": "检查id"
-        },
-        "report_time": {
-          "type": "string",
-          "title": "首次报告时间"
-        },
-        "doctor_name": {
-          "type": "string",
-          "title": "医生姓名"
-        },
-        "last_update_time": {
-          "type": "string",
-          "title": "最后更新时间"
-        },
-        "pdf_url": {
-          "type": "string",
-          "title": "报告url"
-        },
-        "status": {
-          "type": "string",
-          "format": "int64",
-          "title": "报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）"
-        },
-        "inspect_type_code": {
-          "type": "string",
-          "title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
-        },
-        "inspect_project_code": {
-          "type": "string",
-          "title": "检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
-        },
-        "inspect_project_name": {
-          "type": "string",
-          "title": "检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
-        },
-        "report_version": {
-          "type": "string",
-          "title": "报告版本"
-        },
-        "report_name": {
-          "type": "string",
-          "title": "报告名称"
+        "reports": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1ReportAndBaseInfo"
+          },
+          "title": "报告列表"
         }
       }
     },
@@ -10294,6 +10235,78 @@
         "dept_name": {
           "type": "string",
           "title": "科室名称"
+        }
+      }
+    },
+    "v1ReportAndBaseInfo": {
+      "type": "object",
+      "properties": {
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "患者年龄/岁"
+        },
+        "sex": {
+          "type": "string",
+          "format": "int64",
+          "title": "患者性别"
+        },
+        "report_id": {
+          "type": "string",
+          "title": "报告id"
+        },
+        "check_id": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "report_time": {
+          "type": "string",
+          "title": "首次报告时间"
+        },
+        "doctor_name": {
+          "type": "string",
+          "title": "医生姓名"
+        },
+        "last_update_time": {
+          "type": "string",
+          "title": "最后更新时间"
+        },
+        "pdf_url": {
+          "type": "string",
+          "title": "报告url"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）"
+        },
+        "inspect_type_code": {
+          "type": "string",
+          "title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
+        },
+        "inspect_project_code": {
+          "type": "string",
+          "title": "检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
+        },
+        "inspect_project_name": {
+          "type": "string",
+          "title": "检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
+        },
+        "report_version": {
+          "type": "string",
+          "title": "报告版本"
+        },
+        "report_name": {
+          "type": "string",
+          "title": "报告名称"
         }
       }
     },

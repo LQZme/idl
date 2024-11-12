@@ -1813,29 +1813,29 @@ public final class OpenapiGrpc {
     return getGetSuWenAndHisReportMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetReportByPhoneRequest,
-      openapiV1.OpenapiV1Class.GetReportByPhoneResponse> getGetReportByPhoneMethod;
+  private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetReportsByPhoneRequest,
+      openapiV1.OpenapiV1Class.GetReportsByPhoneResponse> getGetReportByPhoneMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetReportByPhone",
-      requestType = openapiV1.OpenapiV1Class.GetReportByPhoneRequest.class,
-      responseType = openapiV1.OpenapiV1Class.GetReportByPhoneResponse.class,
+      requestType = openapiV1.OpenapiV1Class.GetReportsByPhoneRequest.class,
+      responseType = openapiV1.OpenapiV1Class.GetReportsByPhoneResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetReportByPhoneRequest,
-      openapiV1.OpenapiV1Class.GetReportByPhoneResponse> getGetReportByPhoneMethod() {
-    io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetReportByPhoneRequest, openapiV1.OpenapiV1Class.GetReportByPhoneResponse> getGetReportByPhoneMethod;
+  public static io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetReportsByPhoneRequest,
+      openapiV1.OpenapiV1Class.GetReportsByPhoneResponse> getGetReportByPhoneMethod() {
+    io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GetReportsByPhoneRequest, openapiV1.OpenapiV1Class.GetReportsByPhoneResponse> getGetReportByPhoneMethod;
     if ((getGetReportByPhoneMethod = OpenapiGrpc.getGetReportByPhoneMethod) == null) {
       synchronized (OpenapiGrpc.class) {
         if ((getGetReportByPhoneMethod = OpenapiGrpc.getGetReportByPhoneMethod) == null) {
           OpenapiGrpc.getGetReportByPhoneMethod = getGetReportByPhoneMethod =
-              io.grpc.MethodDescriptor.<openapiV1.OpenapiV1Class.GetReportByPhoneRequest, openapiV1.OpenapiV1Class.GetReportByPhoneResponse>newBuilder()
+              io.grpc.MethodDescriptor.<openapiV1.OpenapiV1Class.GetReportsByPhoneRequest, openapiV1.OpenapiV1Class.GetReportsByPhoneResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetReportByPhone"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  openapiV1.OpenapiV1Class.GetReportByPhoneRequest.getDefaultInstance()))
+                  openapiV1.OpenapiV1Class.GetReportsByPhoneRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  openapiV1.OpenapiV1Class.GetReportByPhoneResponse.getDefaultInstance()))
+                  openapiV1.OpenapiV1Class.GetReportsByPhoneResponse.getDefaultInstance()))
               .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("GetReportByPhone"))
               .build();
         }
@@ -2479,8 +2479,8 @@ public final class OpenapiGrpc {
      * 通过手机号获取报告列表
      * </pre>
      */
-    public void getReportByPhone(openapiV1.OpenapiV1Class.GetReportByPhoneRequest request,
-        io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetReportByPhoneResponse> responseObserver) {
+    public void getReportByPhone(openapiV1.OpenapiV1Class.GetReportsByPhoneRequest request,
+        io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetReportsByPhoneResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetReportByPhoneMethod(), responseObserver);
     }
 
@@ -2896,8 +2896,8 @@ public final class OpenapiGrpc {
             getGetReportByPhoneMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                openapiV1.OpenapiV1Class.GetReportByPhoneRequest,
-                openapiV1.OpenapiV1Class.GetReportByPhoneResponse>(
+                openapiV1.OpenapiV1Class.GetReportsByPhoneRequest,
+                openapiV1.OpenapiV1Class.GetReportsByPhoneResponse>(
                   this, METHODID_GET_REPORT_BY_PHONE)))
           .build();
     }
@@ -3562,8 +3562,8 @@ public final class OpenapiGrpc {
      * 通过手机号获取报告列表
      * </pre>
      */
-    public void getReportByPhone(openapiV1.OpenapiV1Class.GetReportByPhoneRequest request,
-        io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetReportByPhoneResponse> responseObserver) {
+    public void getReportByPhone(openapiV1.OpenapiV1Class.GetReportsByPhoneRequest request,
+        io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetReportsByPhoneResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetReportByPhoneMethod(), getCallOptions()), request, responseObserver);
     }
@@ -4170,7 +4170,7 @@ public final class OpenapiGrpc {
      * 通过手机号获取报告列表
      * </pre>
      */
-    public openapiV1.OpenapiV1Class.GetReportByPhoneResponse getReportByPhone(openapiV1.OpenapiV1Class.GetReportByPhoneRequest request) {
+    public openapiV1.OpenapiV1Class.GetReportsByPhoneResponse getReportByPhone(openapiV1.OpenapiV1Class.GetReportsByPhoneRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetReportByPhoneMethod(), getCallOptions(), request);
     }
@@ -4835,8 +4835,8 @@ public final class OpenapiGrpc {
      * 通过手机号获取报告列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<openapiV1.OpenapiV1Class.GetReportByPhoneResponse> getReportByPhone(
-        openapiV1.OpenapiV1Class.GetReportByPhoneRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<openapiV1.OpenapiV1Class.GetReportsByPhoneResponse> getReportByPhone(
+        openapiV1.OpenapiV1Class.GetReportsByPhoneRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetReportByPhoneMethod(), getCallOptions()), request);
     }
@@ -5152,8 +5152,8 @@ public final class OpenapiGrpc {
               (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetSuWenAndHisReportResponse>) responseObserver);
           break;
         case METHODID_GET_REPORT_BY_PHONE:
-          serviceImpl.getReportByPhone((openapiV1.OpenapiV1Class.GetReportByPhoneRequest) request,
-              (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetReportByPhoneResponse>) responseObserver);
+          serviceImpl.getReportByPhone((openapiV1.OpenapiV1Class.GetReportsByPhoneRequest) request,
+              (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GetReportsByPhoneResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();

@@ -24638,8 +24638,8 @@ public final class OpenapiV1Class {
 
   }
 
-  public interface GetReportByPhoneRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:openapi.v1.GetReportByPhoneRequest)
+  public interface GetReportsByPhoneRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.GetReportsByPhoneRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -24770,18 +24770,18 @@ public final class OpenapiV1Class {
         getEndTimeBytes();
   }
   /**
-   * Protobuf type {@code openapi.v1.GetReportByPhoneRequest}
+   * Protobuf type {@code openapi.v1.GetReportsByPhoneRequest}
    */
-  public static final class GetReportByPhoneRequest extends
+  public static final class GetReportsByPhoneRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:openapi.v1.GetReportByPhoneRequest)
-      GetReportByPhoneRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:openapi.v1.GetReportsByPhoneRequest)
+      GetReportsByPhoneRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use GetReportByPhoneRequest.newBuilder() to construct.
-    private GetReportByPhoneRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use GetReportsByPhoneRequest.newBuilder() to construct.
+    private GetReportsByPhoneRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private GetReportByPhoneRequest() {
+    private GetReportsByPhoneRequest() {
       phone_ = "";
       clinicCode_ = "";
       inspectTypeCode_ = "";
@@ -24793,20 +24793,20 @@ public final class OpenapiV1Class {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new GetReportByPhoneRequest();
+      return new GetReportsByPhoneRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneRequest_descriptor;
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportsByPhoneRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneRequest_fieldAccessorTable
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportsByPhoneRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              openapiV1.OpenapiV1Class.GetReportByPhoneRequest.class, openapiV1.OpenapiV1Class.GetReportByPhoneRequest.Builder.class);
+              openapiV1.OpenapiV1Class.GetReportsByPhoneRequest.class, openapiV1.OpenapiV1Class.GetReportsByPhoneRequest.Builder.class);
     }
 
     private int bitField0_;
@@ -25144,10 +25144,10 @@ public final class OpenapiV1Class {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof openapiV1.OpenapiV1Class.GetReportByPhoneRequest)) {
+      if (!(obj instanceof openapiV1.OpenapiV1Class.GetReportsByPhoneRequest)) {
         return super.equals(obj);
       }
-      openapiV1.OpenapiV1Class.GetReportByPhoneRequest other = (openapiV1.OpenapiV1Class.GetReportByPhoneRequest) obj;
+      openapiV1.OpenapiV1Class.GetReportsByPhoneRequest other = (openapiV1.OpenapiV1Class.GetReportsByPhoneRequest) obj;
 
       if (!getPhone()
           .equals(other.getPhone())) return false;
@@ -25200,44 +25200,44 @@ public final class OpenapiV1Class {
       return hash;
     }
 
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(byte[] data)
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(java.io.InputStream input)
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -25245,26 +25245,26 @@ public final class OpenapiV1Class {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseDelimitedFrom(java.io.InputStream input)
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseDelimitedFrom(
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest parseFrom(
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -25277,7 +25277,7 @@ public final class OpenapiV1Class {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(openapiV1.OpenapiV1Class.GetReportByPhoneRequest prototype) {
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.GetReportsByPhoneRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -25293,26 +25293,26 @@ public final class OpenapiV1Class {
       return builder;
     }
     /**
-     * Protobuf type {@code openapi.v1.GetReportByPhoneRequest}
+     * Protobuf type {@code openapi.v1.GetReportsByPhoneRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:openapi.v1.GetReportByPhoneRequest)
-        openapiV1.OpenapiV1Class.GetReportByPhoneRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:openapi.v1.GetReportsByPhoneRequest)
+        openapiV1.OpenapiV1Class.GetReportsByPhoneRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneRequest_descriptor;
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportsByPhoneRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneRequest_fieldAccessorTable
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportsByPhoneRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                openapiV1.OpenapiV1Class.GetReportByPhoneRequest.class, openapiV1.OpenapiV1Class.GetReportByPhoneRequest.Builder.class);
+                openapiV1.OpenapiV1Class.GetReportsByPhoneRequest.class, openapiV1.OpenapiV1Class.GetReportsByPhoneRequest.Builder.class);
       }
 
-      // Construct using openapiV1.OpenapiV1Class.GetReportByPhoneRequest.newBuilder()
+      // Construct using openapiV1.OpenapiV1Class.GetReportsByPhoneRequest.newBuilder()
       private Builder() {
 
       }
@@ -25337,17 +25337,17 @@ public final class OpenapiV1Class {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneRequest_descriptor;
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportsByPhoneRequest_descriptor;
       }
 
       @java.lang.Override
-      public openapiV1.OpenapiV1Class.GetReportByPhoneRequest getDefaultInstanceForType() {
-        return openapiV1.OpenapiV1Class.GetReportByPhoneRequest.getDefaultInstance();
+      public openapiV1.OpenapiV1Class.GetReportsByPhoneRequest getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.GetReportsByPhoneRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public openapiV1.OpenapiV1Class.GetReportByPhoneRequest build() {
-        openapiV1.OpenapiV1Class.GetReportByPhoneRequest result = buildPartial();
+      public openapiV1.OpenapiV1Class.GetReportsByPhoneRequest build() {
+        openapiV1.OpenapiV1Class.GetReportsByPhoneRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -25355,14 +25355,14 @@ public final class OpenapiV1Class {
       }
 
       @java.lang.Override
-      public openapiV1.OpenapiV1Class.GetReportByPhoneRequest buildPartial() {
-        openapiV1.OpenapiV1Class.GetReportByPhoneRequest result = new openapiV1.OpenapiV1Class.GetReportByPhoneRequest(this);
+      public openapiV1.OpenapiV1Class.GetReportsByPhoneRequest buildPartial() {
+        openapiV1.OpenapiV1Class.GetReportsByPhoneRequest result = new openapiV1.OpenapiV1Class.GetReportsByPhoneRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(openapiV1.OpenapiV1Class.GetReportByPhoneRequest result) {
+      private void buildPartial0(openapiV1.OpenapiV1Class.GetReportsByPhoneRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.phone_ = phone_;
@@ -25420,16 +25420,16 @@ public final class OpenapiV1Class {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof openapiV1.OpenapiV1Class.GetReportByPhoneRequest) {
-          return mergeFrom((openapiV1.OpenapiV1Class.GetReportByPhoneRequest)other);
+        if (other instanceof openapiV1.OpenapiV1Class.GetReportsByPhoneRequest) {
+          return mergeFrom((openapiV1.OpenapiV1Class.GetReportsByPhoneRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(openapiV1.OpenapiV1Class.GetReportByPhoneRequest other) {
-        if (other == openapiV1.OpenapiV1Class.GetReportByPhoneRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.GetReportsByPhoneRequest other) {
+        if (other == openapiV1.OpenapiV1Class.GetReportsByPhoneRequest.getDefaultInstance()) return this;
         if (!other.getPhone().isEmpty()) {
           phone_ = other.phone_;
           bitField0_ |= 0x00000001;
@@ -26028,23 +26028,23 @@ public final class OpenapiV1Class {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:openapi.v1.GetReportByPhoneRequest)
+      // @@protoc_insertion_point(builder_scope:openapi.v1.GetReportsByPhoneRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:openapi.v1.GetReportByPhoneRequest)
-    private static final openapiV1.OpenapiV1Class.GetReportByPhoneRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:openapi.v1.GetReportsByPhoneRequest)
+    private static final openapiV1.OpenapiV1Class.GetReportsByPhoneRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.GetReportByPhoneRequest();
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.GetReportsByPhoneRequest();
     }
 
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneRequest getDefaultInstance() {
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<GetReportByPhoneRequest>
-        PARSER = new com.google.protobuf.AbstractParser<GetReportByPhoneRequest>() {
+    private static final com.google.protobuf.Parser<GetReportsByPhoneRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetReportsByPhoneRequest>() {
       @java.lang.Override
-      public GetReportByPhoneRequest parsePartialFrom(
+      public GetReportsByPhoneRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -26063,24 +26063,918 @@ public final class OpenapiV1Class {
       }
     };
 
-    public static com.google.protobuf.Parser<GetReportByPhoneRequest> parser() {
+    public static com.google.protobuf.Parser<GetReportsByPhoneRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<GetReportByPhoneRequest> getParserForType() {
+    public com.google.protobuf.Parser<GetReportsByPhoneRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public openapiV1.OpenapiV1Class.GetReportByPhoneRequest getDefaultInstanceForType() {
+    public openapiV1.OpenapiV1Class.GetReportsByPhoneRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
-  public interface GetReportByPhoneResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:openapi.v1.GetReportByPhoneResponse)
+  public interface GetReportsByPhoneResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.GetReportsByPhoneResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *报告列表
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+     */
+    java.util.List<openapiV1.OpenapiV1Class.ReportAndBaseInfo> 
+        getReportsList();
+    /**
+     * <pre>
+     *报告列表
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+     */
+    openapiV1.OpenapiV1Class.ReportAndBaseInfo getReports(int index);
+    /**
+     * <pre>
+     *报告列表
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+     */
+    int getReportsCount();
+    /**
+     * <pre>
+     *报告列表
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+     */
+    java.util.List<? extends openapiV1.OpenapiV1Class.ReportAndBaseInfoOrBuilder> 
+        getReportsOrBuilderList();
+    /**
+     * <pre>
+     *报告列表
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+     */
+    openapiV1.OpenapiV1Class.ReportAndBaseInfoOrBuilder getReportsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code openapi.v1.GetReportsByPhoneResponse}
+   */
+  public static final class GetReportsByPhoneResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.GetReportsByPhoneResponse)
+      GetReportsByPhoneResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetReportsByPhoneResponse.newBuilder() to construct.
+    private GetReportsByPhoneResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetReportsByPhoneResponse() {
+      reports_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetReportsByPhoneResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportsByPhoneResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportsByPhoneResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.GetReportsByPhoneResponse.class, openapiV1.OpenapiV1Class.GetReportsByPhoneResponse.Builder.class);
+    }
+
+    public static final int REPORTS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<openapiV1.OpenapiV1Class.ReportAndBaseInfo> reports_;
+    /**
+     * <pre>
+     *报告列表
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<openapiV1.OpenapiV1Class.ReportAndBaseInfo> getReportsList() {
+      return reports_;
+    }
+    /**
+     * <pre>
+     *报告列表
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends openapiV1.OpenapiV1Class.ReportAndBaseInfoOrBuilder> 
+        getReportsOrBuilderList() {
+      return reports_;
+    }
+    /**
+     * <pre>
+     *报告列表
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+     */
+    @java.lang.Override
+    public int getReportsCount() {
+      return reports_.size();
+    }
+    /**
+     * <pre>
+     *报告列表
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.ReportAndBaseInfo getReports(int index) {
+      return reports_.get(index);
+    }
+    /**
+     * <pre>
+     *报告列表
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.ReportAndBaseInfoOrBuilder getReportsOrBuilder(
+        int index) {
+      return reports_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < reports_.size(); i++) {
+        output.writeMessage(1, reports_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < reports_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, reports_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.GetReportsByPhoneResponse)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.GetReportsByPhoneResponse other = (openapiV1.OpenapiV1Class.GetReportsByPhoneResponse) obj;
+
+      if (!getReportsList()
+          .equals(other.getReportsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getReportsCount() > 0) {
+        hash = (37 * hash) + REPORTS_FIELD_NUMBER;
+        hash = (53 * hash) + getReportsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.GetReportsByPhoneResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.GetReportsByPhoneResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.GetReportsByPhoneResponse)
+        openapiV1.OpenapiV1Class.GetReportsByPhoneResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportsByPhoneResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportsByPhoneResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.GetReportsByPhoneResponse.class, openapiV1.OpenapiV1Class.GetReportsByPhoneResponse.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.GetReportsByPhoneResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (reportsBuilder_ == null) {
+          reports_ = java.util.Collections.emptyList();
+        } else {
+          reports_ = null;
+          reportsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportsByPhoneResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GetReportsByPhoneResponse getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.GetReportsByPhoneResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GetReportsByPhoneResponse build() {
+        openapiV1.OpenapiV1Class.GetReportsByPhoneResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GetReportsByPhoneResponse buildPartial() {
+        openapiV1.OpenapiV1Class.GetReportsByPhoneResponse result = new openapiV1.OpenapiV1Class.GetReportsByPhoneResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(openapiV1.OpenapiV1Class.GetReportsByPhoneResponse result) {
+        if (reportsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            reports_ = java.util.Collections.unmodifiableList(reports_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.reports_ = reports_;
+        } else {
+          result.reports_ = reportsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.GetReportsByPhoneResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.GetReportsByPhoneResponse) {
+          return mergeFrom((openapiV1.OpenapiV1Class.GetReportsByPhoneResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.GetReportsByPhoneResponse other) {
+        if (other == openapiV1.OpenapiV1Class.GetReportsByPhoneResponse.getDefaultInstance()) return this;
+        if (reportsBuilder_ == null) {
+          if (!other.reports_.isEmpty()) {
+            if (reports_.isEmpty()) {
+              reports_ = other.reports_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureReportsIsMutable();
+              reports_.addAll(other.reports_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.reports_.isEmpty()) {
+            if (reportsBuilder_.isEmpty()) {
+              reportsBuilder_.dispose();
+              reportsBuilder_ = null;
+              reports_ = other.reports_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              reportsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getReportsFieldBuilder() : null;
+            } else {
+              reportsBuilder_.addAllMessages(other.reports_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                openapiV1.OpenapiV1Class.ReportAndBaseInfo m =
+                    input.readMessage(
+                        openapiV1.OpenapiV1Class.ReportAndBaseInfo.parser(),
+                        extensionRegistry);
+                if (reportsBuilder_ == null) {
+                  ensureReportsIsMutable();
+                  reports_.add(m);
+                } else {
+                  reportsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<openapiV1.OpenapiV1Class.ReportAndBaseInfo> reports_ =
+        java.util.Collections.emptyList();
+      private void ensureReportsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          reports_ = new java.util.ArrayList<openapiV1.OpenapiV1Class.ReportAndBaseInfo>(reports_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          openapiV1.OpenapiV1Class.ReportAndBaseInfo, openapiV1.OpenapiV1Class.ReportAndBaseInfo.Builder, openapiV1.OpenapiV1Class.ReportAndBaseInfoOrBuilder> reportsBuilder_;
+
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public java.util.List<openapiV1.OpenapiV1Class.ReportAndBaseInfo> getReportsList() {
+        if (reportsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(reports_);
+        } else {
+          return reportsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public int getReportsCount() {
+        if (reportsBuilder_ == null) {
+          return reports_.size();
+        } else {
+          return reportsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.ReportAndBaseInfo getReports(int index) {
+        if (reportsBuilder_ == null) {
+          return reports_.get(index);
+        } else {
+          return reportsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public Builder setReports(
+          int index, openapiV1.OpenapiV1Class.ReportAndBaseInfo value) {
+        if (reportsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureReportsIsMutable();
+          reports_.set(index, value);
+          onChanged();
+        } else {
+          reportsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public Builder setReports(
+          int index, openapiV1.OpenapiV1Class.ReportAndBaseInfo.Builder builderForValue) {
+        if (reportsBuilder_ == null) {
+          ensureReportsIsMutable();
+          reports_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          reportsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public Builder addReports(openapiV1.OpenapiV1Class.ReportAndBaseInfo value) {
+        if (reportsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureReportsIsMutable();
+          reports_.add(value);
+          onChanged();
+        } else {
+          reportsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public Builder addReports(
+          int index, openapiV1.OpenapiV1Class.ReportAndBaseInfo value) {
+        if (reportsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureReportsIsMutable();
+          reports_.add(index, value);
+          onChanged();
+        } else {
+          reportsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public Builder addReports(
+          openapiV1.OpenapiV1Class.ReportAndBaseInfo.Builder builderForValue) {
+        if (reportsBuilder_ == null) {
+          ensureReportsIsMutable();
+          reports_.add(builderForValue.build());
+          onChanged();
+        } else {
+          reportsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public Builder addReports(
+          int index, openapiV1.OpenapiV1Class.ReportAndBaseInfo.Builder builderForValue) {
+        if (reportsBuilder_ == null) {
+          ensureReportsIsMutable();
+          reports_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          reportsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public Builder addAllReports(
+          java.lang.Iterable<? extends openapiV1.OpenapiV1Class.ReportAndBaseInfo> values) {
+        if (reportsBuilder_ == null) {
+          ensureReportsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, reports_);
+          onChanged();
+        } else {
+          reportsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public Builder clearReports() {
+        if (reportsBuilder_ == null) {
+          reports_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          reportsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public Builder removeReports(int index) {
+        if (reportsBuilder_ == null) {
+          ensureReportsIsMutable();
+          reports_.remove(index);
+          onChanged();
+        } else {
+          reportsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.ReportAndBaseInfo.Builder getReportsBuilder(
+          int index) {
+        return getReportsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.ReportAndBaseInfoOrBuilder getReportsOrBuilder(
+          int index) {
+        if (reportsBuilder_ == null) {
+          return reports_.get(index);  } else {
+          return reportsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public java.util.List<? extends openapiV1.OpenapiV1Class.ReportAndBaseInfoOrBuilder> 
+           getReportsOrBuilderList() {
+        if (reportsBuilder_ != null) {
+          return reportsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(reports_);
+        }
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.ReportAndBaseInfo.Builder addReportsBuilder() {
+        return getReportsFieldBuilder().addBuilder(
+            openapiV1.OpenapiV1Class.ReportAndBaseInfo.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.ReportAndBaseInfo.Builder addReportsBuilder(
+          int index) {
+        return getReportsFieldBuilder().addBuilder(
+            index, openapiV1.OpenapiV1Class.ReportAndBaseInfo.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *报告列表
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.ReportAndBaseInfo reports = 1;</code>
+       */
+      public java.util.List<openapiV1.OpenapiV1Class.ReportAndBaseInfo.Builder> 
+           getReportsBuilderList() {
+        return getReportsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          openapiV1.OpenapiV1Class.ReportAndBaseInfo, openapiV1.OpenapiV1Class.ReportAndBaseInfo.Builder, openapiV1.OpenapiV1Class.ReportAndBaseInfoOrBuilder> 
+          getReportsFieldBuilder() {
+        if (reportsBuilder_ == null) {
+          reportsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              openapiV1.OpenapiV1Class.ReportAndBaseInfo, openapiV1.OpenapiV1Class.ReportAndBaseInfo.Builder, openapiV1.OpenapiV1Class.ReportAndBaseInfoOrBuilder>(
+                  reports_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          reports_ = null;
+        }
+        return reportsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.GetReportsByPhoneResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.GetReportsByPhoneResponse)
+    private static final openapiV1.OpenapiV1Class.GetReportsByPhoneResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.GetReportsByPhoneResponse();
+    }
+
+    public static openapiV1.OpenapiV1Class.GetReportsByPhoneResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetReportsByPhoneResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetReportsByPhoneResponse>() {
+      @java.lang.Override
+      public GetReportsByPhoneResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetReportsByPhoneResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetReportsByPhoneResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.GetReportsByPhoneResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ReportAndBaseInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.ReportAndBaseInfo)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -26374,18 +27268,18 @@ public final class OpenapiV1Class {
         getReportNameBytes();
   }
   /**
-   * Protobuf type {@code openapi.v1.GetReportByPhoneResponse}
+   * Protobuf type {@code openapi.v1.ReportAndBaseInfo}
    */
-  public static final class GetReportByPhoneResponse extends
+  public static final class ReportAndBaseInfo extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:openapi.v1.GetReportByPhoneResponse)
-      GetReportByPhoneResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:openapi.v1.ReportAndBaseInfo)
+      ReportAndBaseInfoOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use GetReportByPhoneResponse.newBuilder() to construct.
-    private GetReportByPhoneResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use ReportAndBaseInfo.newBuilder() to construct.
+    private ReportAndBaseInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private GetReportByPhoneResponse() {
+    private ReportAndBaseInfo() {
       patientId_ = "";
       name_ = "";
       reportId_ = "";
@@ -26405,20 +27299,20 @@ public final class OpenapiV1Class {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new GetReportByPhoneResponse();
+      return new ReportAndBaseInfo();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneResponse_descriptor;
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_ReportAndBaseInfo_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneResponse_fieldAccessorTable
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_ReportAndBaseInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              openapiV1.OpenapiV1Class.GetReportByPhoneResponse.class, openapiV1.OpenapiV1Class.GetReportByPhoneResponse.Builder.class);
+              openapiV1.OpenapiV1Class.ReportAndBaseInfo.class, openapiV1.OpenapiV1Class.ReportAndBaseInfo.Builder.class);
     }
 
     public static final int PATIENT_ID_FIELD_NUMBER = 1;
@@ -27209,10 +28103,10 @@ public final class OpenapiV1Class {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof openapiV1.OpenapiV1Class.GetReportByPhoneResponse)) {
+      if (!(obj instanceof openapiV1.OpenapiV1Class.ReportAndBaseInfo)) {
         return super.equals(obj);
       }
-      openapiV1.OpenapiV1Class.GetReportByPhoneResponse other = (openapiV1.OpenapiV1Class.GetReportByPhoneResponse) obj;
+      openapiV1.OpenapiV1Class.ReportAndBaseInfo other = (openapiV1.OpenapiV1Class.ReportAndBaseInfo) obj;
 
       if (!getPatientId()
           .equals(other.getPatientId())) return false;
@@ -27297,44 +28191,44 @@ public final class OpenapiV1Class {
       return hash;
     }
 
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+    public static openapiV1.OpenapiV1Class.ReportAndBaseInfo parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+    public static openapiV1.OpenapiV1Class.ReportAndBaseInfo parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+    public static openapiV1.OpenapiV1Class.ReportAndBaseInfo parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+    public static openapiV1.OpenapiV1Class.ReportAndBaseInfo parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(byte[] data)
+    public static openapiV1.OpenapiV1Class.ReportAndBaseInfo parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+    public static openapiV1.OpenapiV1Class.ReportAndBaseInfo parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(java.io.InputStream input)
+    public static openapiV1.OpenapiV1Class.ReportAndBaseInfo parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+    public static openapiV1.OpenapiV1Class.ReportAndBaseInfo parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -27342,26 +28236,26 @@ public final class OpenapiV1Class {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseDelimitedFrom(java.io.InputStream input)
+    public static openapiV1.OpenapiV1Class.ReportAndBaseInfo parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseDelimitedFrom(
+    public static openapiV1.OpenapiV1Class.ReportAndBaseInfo parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+    public static openapiV1.OpenapiV1Class.ReportAndBaseInfo parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse parseFrom(
+    public static openapiV1.OpenapiV1Class.ReportAndBaseInfo parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -27374,7 +28268,7 @@ public final class OpenapiV1Class {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(openapiV1.OpenapiV1Class.GetReportByPhoneResponse prototype) {
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.ReportAndBaseInfo prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -27390,26 +28284,26 @@ public final class OpenapiV1Class {
       return builder;
     }
     /**
-     * Protobuf type {@code openapi.v1.GetReportByPhoneResponse}
+     * Protobuf type {@code openapi.v1.ReportAndBaseInfo}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:openapi.v1.GetReportByPhoneResponse)
-        openapiV1.OpenapiV1Class.GetReportByPhoneResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:openapi.v1.ReportAndBaseInfo)
+        openapiV1.OpenapiV1Class.ReportAndBaseInfoOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneResponse_descriptor;
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_ReportAndBaseInfo_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneResponse_fieldAccessorTable
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_ReportAndBaseInfo_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                openapiV1.OpenapiV1Class.GetReportByPhoneResponse.class, openapiV1.OpenapiV1Class.GetReportByPhoneResponse.Builder.class);
+                openapiV1.OpenapiV1Class.ReportAndBaseInfo.class, openapiV1.OpenapiV1Class.ReportAndBaseInfo.Builder.class);
       }
 
-      // Construct using openapiV1.OpenapiV1Class.GetReportByPhoneResponse.newBuilder()
+      // Construct using openapiV1.OpenapiV1Class.ReportAndBaseInfo.newBuilder()
       private Builder() {
 
       }
@@ -27445,17 +28339,17 @@ public final class OpenapiV1Class {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GetReportByPhoneResponse_descriptor;
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_ReportAndBaseInfo_descriptor;
       }
 
       @java.lang.Override
-      public openapiV1.OpenapiV1Class.GetReportByPhoneResponse getDefaultInstanceForType() {
-        return openapiV1.OpenapiV1Class.GetReportByPhoneResponse.getDefaultInstance();
+      public openapiV1.OpenapiV1Class.ReportAndBaseInfo getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.ReportAndBaseInfo.getDefaultInstance();
       }
 
       @java.lang.Override
-      public openapiV1.OpenapiV1Class.GetReportByPhoneResponse build() {
-        openapiV1.OpenapiV1Class.GetReportByPhoneResponse result = buildPartial();
+      public openapiV1.OpenapiV1Class.ReportAndBaseInfo build() {
+        openapiV1.OpenapiV1Class.ReportAndBaseInfo result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -27463,14 +28357,14 @@ public final class OpenapiV1Class {
       }
 
       @java.lang.Override
-      public openapiV1.OpenapiV1Class.GetReportByPhoneResponse buildPartial() {
-        openapiV1.OpenapiV1Class.GetReportByPhoneResponse result = new openapiV1.OpenapiV1Class.GetReportByPhoneResponse(this);
+      public openapiV1.OpenapiV1Class.ReportAndBaseInfo buildPartial() {
+        openapiV1.OpenapiV1Class.ReportAndBaseInfo result = new openapiV1.OpenapiV1Class.ReportAndBaseInfo(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(openapiV1.OpenapiV1Class.GetReportByPhoneResponse result) {
+      private void buildPartial0(openapiV1.OpenapiV1Class.ReportAndBaseInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.patientId_ = patientId_;
@@ -27556,16 +28450,16 @@ public final class OpenapiV1Class {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof openapiV1.OpenapiV1Class.GetReportByPhoneResponse) {
-          return mergeFrom((openapiV1.OpenapiV1Class.GetReportByPhoneResponse)other);
+        if (other instanceof openapiV1.OpenapiV1Class.ReportAndBaseInfo) {
+          return mergeFrom((openapiV1.OpenapiV1Class.ReportAndBaseInfo)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(openapiV1.OpenapiV1Class.GetReportByPhoneResponse other) {
-        if (other == openapiV1.OpenapiV1Class.GetReportByPhoneResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.ReportAndBaseInfo other) {
+        if (other == openapiV1.OpenapiV1Class.ReportAndBaseInfo.getDefaultInstance()) return this;
         if (!other.getPatientId().isEmpty()) {
           patientId_ = other.patientId_;
           bitField0_ |= 0x00000001;
@@ -29103,23 +29997,23 @@ public final class OpenapiV1Class {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:openapi.v1.GetReportByPhoneResponse)
+      // @@protoc_insertion_point(builder_scope:openapi.v1.ReportAndBaseInfo)
     }
 
-    // @@protoc_insertion_point(class_scope:openapi.v1.GetReportByPhoneResponse)
-    private static final openapiV1.OpenapiV1Class.GetReportByPhoneResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:openapi.v1.ReportAndBaseInfo)
+    private static final openapiV1.OpenapiV1Class.ReportAndBaseInfo DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.GetReportByPhoneResponse();
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.ReportAndBaseInfo();
     }
 
-    public static openapiV1.OpenapiV1Class.GetReportByPhoneResponse getDefaultInstance() {
+    public static openapiV1.OpenapiV1Class.ReportAndBaseInfo getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<GetReportByPhoneResponse>
-        PARSER = new com.google.protobuf.AbstractParser<GetReportByPhoneResponse>() {
+    private static final com.google.protobuf.Parser<ReportAndBaseInfo>
+        PARSER = new com.google.protobuf.AbstractParser<ReportAndBaseInfo>() {
       @java.lang.Override
-      public GetReportByPhoneResponse parsePartialFrom(
+      public ReportAndBaseInfo parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -29138,17 +30032,17 @@ public final class OpenapiV1Class {
       }
     };
 
-    public static com.google.protobuf.Parser<GetReportByPhoneResponse> parser() {
+    public static com.google.protobuf.Parser<ReportAndBaseInfo> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<GetReportByPhoneResponse> getParserForType() {
+    public com.google.protobuf.Parser<ReportAndBaseInfo> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public openapiV1.OpenapiV1Class.GetReportByPhoneResponse getDefaultInstanceForType() {
+    public openapiV1.OpenapiV1Class.ReportAndBaseInfo getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -29260,15 +30154,20 @@ public final class OpenapiV1Class {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_openapi_v1_ReportInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_openapi_v1_GetReportByPhoneRequest_descriptor;
+    internal_static_openapi_v1_GetReportsByPhoneRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_openapi_v1_GetReportByPhoneRequest_fieldAccessorTable;
+      internal_static_openapi_v1_GetReportsByPhoneRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_openapi_v1_GetReportByPhoneResponse_descriptor;
+    internal_static_openapi_v1_GetReportsByPhoneResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_openapi_v1_GetReportByPhoneResponse_fieldAccessorTable;
+      internal_static_openapi_v1_GetReportsByPhoneResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_ReportAndBaseInfo_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_ReportAndBaseInfo_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -29379,231 +30278,233 @@ public final class OpenapiV1Class {
       "_id\030\002 \001(\t\022\022\n\npatient_id\030\014 \001(\t\022\017\n\007pdf_url" +
       "\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022\022\n\ncheck_type\030\005 \001" +
       "(\003\022\023\n\013report_time\030\007 \001(\t\022\026\n\016report_versio" +
-      "n\030\n \001(\t\022\023\n\013report_name\030\013 \001(\t\"\277\001\n\027GetRepo" +
-      "rtByPhoneRequest\022\r\n\005phone\030\001 \001(\t\022\023\n\013clini" +
-      "c_code\030\002 \001(\t\022\036\n\021inspect_type_code\030\003 \001(\tH" +
-      "\000\210\001\001\022\027\n\nstart_time\030\004 \001(\tH\001\210\001\001\022\025\n\010end_tim" +
-      "e\030\005 \001(\tH\002\210\001\001B\024\n\022_inspect_type_codeB\r\n\013_s" +
-      "tart_timeB\013\n\t_end_time\"\344\002\n\030GetReportByPh" +
-      "oneResponse\022\022\n\npatient_id\030\001 \001(\t\022\014\n\004name\030" +
-      "\002 \001(\t\022\013\n\003age\030\003 \001(\003\022\013\n\003sex\030\004 \001(\003\022\021\n\trepor" +
-      "t_id\030\005 \001(\t\022\020\n\010check_id\030\006 \001(\t\022\023\n\013report_t" +
-      "ime\030\007 \001(\t\022\023\n\013doctor_name\030\010 \001(\t\022\030\n\020last_u" +
-      "pdate_time\030\t \001(\t\022\017\n\007pdf_url\030\n \001(\t\022\016\n\006sta" +
-      "tus\030\013 \001(\003\022\031\n\021inspect_type_code\030\014 \001(\t\022\034\n\024" +
-      "inspect_project_code\030\r \001(\t\022\034\n\024inspect_pr" +
-      "oject_name\030\016 \001(\t\022\026\n\016report_version\030\017 \001(\t" +
-      "\022\023\n\013report_name\030\020 \001(\t2\357@\n\007Openapi\022V\n\004Aut" +
-      "h\022\027.openapi.v1.AuthRequest\032\030.openapi.v1." +
-      "AuthResponse\"\033\202\323\344\223\002\025\"\020/openapi/v1/auth:\001" +
-      "*\022\202\001\n\013GetAuthCode\022\'.openapi.v1.GenAuthor" +
-      "izationCodeRequest\032(.openapi.v1.GenAutho" +
-      "rizationCodeResponse\" \202\323\344\223\002\032\"\025/openapi/v" +
-      "1/oidc/code:\001*\022t\n\022CreateOrganization\022!.o" +
-      "penapi.v1.CreateOrganizationReq\032\026.google" +
-      ".protobuf.Empty\"#\202\323\344\223\002\035\"\030/openapi/v1/org" +
-      "anization:\001*\022|\n\026UpdateOrganizationName\022%" +
-      ".openapi.v1.UpdateOrganizationNameReq\032\026." +
-      "google.protobuf.Empty\"#\202\323\344\223\002\035\032\030/openapi/" +
-      "v1/organization:\001*\022\226\001\n\rPatientCreate\0221.d" +
-      "ata.medical.CreateTMedicalRecordUserInfo" +
-      "Request\0322.data.medical.CreateTMedicalRec" +
-      "ordUserInfoResponse\"\036\202\323\344\223\002\030\"\023/openapi/v1" +
-      "/patient:\001*\022\242\001\n\rPatientUpdate\0221.data.med" +
-      "ical.UpdateTMedicalRecordUserInfoRequest" +
-      "\0322.data.medical.UpdateTMedicalRecordUser" +
-      "InfoResponse\"*\202\323\344\223\002$\032\037/openapi/v1/patien" +
-      "t/{patientId}:\001*\022\213\001\n\nPatientGet\022..data.m" +
-      "edical.GetTMedicalRecordUserInfoRequest\032" +
-      "$.data.medical.TMedicalRecordUserInfo\"\'\202" +
-      "\323\344\223\002!\022\037/openapi/v1/patient/{patientId}\022\215" +
-      "\001\n\013PatientList\0220.data.medical.QueryTMedi" +
-      "calRecordUserInfoRequest\032/.data.medical." +
-      "ListMedicalRecordUserInfoResponse\"\033\202\323\344\223\002" +
-      "\025\022\023/openapi/v1/patient\022\266\001\n\032PatientMedica" +
-      "lRecordCreate\0223.data.medical.CreateTMedi" +
-      "calRecordOutpatientRequest\0324.data.medica" +
-      "l.CreateTMedicalRecordOutpatientResponse" +
-      "\"-\202\323\344\223\002\'\"\"/openapi/v1/patient/medical/re" +
-      "cord:\001*\022\305\001\n\032PatientMedicalRecordUpdate\0223" +
-      ".data.medical.UpdateTMedicalRecordOutpat" +
-      "ientRequest\0324.data.medical.UpdateTMedica" +
-      "lRecordOutpatientResponse\"<\202\323\344\223\0026\0321/open" +
-      "api/v1/patient/medical/record/{outpatien" +
-      "tId}:\001*\022\256\001\n\027PatientMedicalRecordGet\0220.da" +
-      "ta.medical.GetTMedicalRecordOutpatientRe" +
-      "quest\032&.data.medical.TMedicalRecordOutpa" +
-      "tient\"9\202\323\344\223\0023\0221/openapi/v1/patient/medic" +
-      "al/record/{outpatientId}\022\255\001\n\030PatientMedi" +
-      "calRecordList\0222.data.medical.QueryTMedic" +
-      "alRecordOutpatientRequest\0321.data.medical" +
-      ".ListMedicalRecordOutpatientResponse\"*\202\323" +
-      "\344\223\002$\022\"/openapi/v1/patient/medical/record" +
-      "\022\220\001\n\021MedicalRecordFile\022/.zeus.medical_re" +
-      "cord.UpdateMedicalRecordRequest\032\026.google" +
-      ".protobuf.Empty\"2\202\323\344\223\002,\"\'/openapi/v1/pat" +
-      "ient/medical/record/file:\001*\022z\n\023UpdateMed" +
-      "icalRecord\022$.apollo.medical_record.Medic" +
-      "alRecord\032\026.google.protobuf.Empty\"%\202\323\344\223\002\037" +
-      "\032\032/openapi/v1/medical_record:\001*\022\250\001\n\026Chec" +
-      "kTypeFromMechanism\0223.apollo.mechanism_co" +
-      "nfig.MechanismConfigListRequest\0324.apollo" +
-      ".mechanism_config.MechanismConfigListRes" +
-      "ponse\"#\202\323\344\223\002\035\022\033/openapi/v1/check/mechani" +
-      "sm\022\205\001\n\030CheckReportFromMechanism\022 .apollo" +
-      ".report.MechanismCheckReq\032\033.apollo.repor" +
-      "t.ListResponse\"*\202\323\344\223\002$\022\"/openapi/v1/chec" +
-      "k/mechanism/report\022\227\001\n\022CreatePatientChec" +
-      "k\0220.data.medical.CreateTMedicalRecordIns" +
-      "pectRequest\0321.data.medical.CreateTMedica" +
-      "lRecordInspectResponse\"\034\202\323\344\223\002\026\"\021/openapi" +
-      "/v1/check:\001*\022s\n\022CancelPatientCheck\022\034.dev" +
-      "ice.CheckIdStatusRequest\032\035.device.CheckI" +
-      "dStatusResponse\" \202\323\344\223\002\032\022\030/openapi/v1/che" +
-      "ck/cancel\022Z\n\tCheckInfo\022\026.device.CheckIdR" +
-      "equest\032\025.device.CheckRecordVo\"\036\202\323\344\223\002\030\022\026/" +
-      "openapi/v1/check/info\022u\n\tCheckList\022\".dev" +
-      "ice.ClinicCheckQueryDtoRequest\032#.device." +
-      "CheckInfoListVoPageResponse\"\037\202\323\344\223\002\031\022\027/op" +
-      "enapi/v1/check/query\022\225\001\n\034QueryEnableDevi" +
-      "ceModelByType\022%.device.QueryDeviceModelB" +
-      "yTypeRequest\032&.device.QueryDeviceModelBy" +
-      "TypeResponse\"&\202\323\344\223\002 \022\036/openapi/v1/device" +
-      "/enable_list\022\203\001\n\007GetList\022\034.data.medical." +
-      "GetListRequest\032\035.data.medical.GetListRes" +
-      "ponse\";\202\323\344\223\0025\0223/openapi/v1/infrared/medi" +
-      "cal/report/list/{check_id}\022\216\001\n\rInfraredI" +
-      "mage\022&.data.medical.GetTInfraredCheckReq" +
-      "uest\032\'.data.medical.ListInfraredCheckRes" +
-      "ponse\",\202\323\344\223\002&\022$/openapi/v1/infrared/chec" +
-      "k/{checkId}\022\200\001\n\rTPatientImage\022%.data.med" +
-      "ical.GetTPatientImageRequest\032\033.data.medi" +
-      "cal.TPatientImage\"+\202\323\344\223\002%\022#/openapi/v1/p" +
-      "atient/image/{checkId}\022q\n\016GetTAlgoRecord" +
-      "\022#.data.medical.GetTAlgoRecordRequest\032\031." +
-      "data.medical.TAlgoRecord\"\037\202\323\344\223\002\031\022\027/opena" +
-      "pi/v1/algo/record\022\307\001\n(GetInfraredDetecti" +
-      "onReportByOutpatientNo\022/.apollo.medical_" +
-      "record.GetByOutpatientNoRequest\032+.openap" +
-      "i.v1.InfraredDetectionReportListResp\"=\202\323" +
-      "\344\223\0027\0225/openapi/v1/infrared/detection/rep" +
-      "ort/{outpatient_no}\022\220\001\n\022GetTAlgoRecordDa" +
-      "ta\022#.data.medical.GetTAlgoRecordRequest\032" +
-      "\".openapi.v1.GetTAlgoRecordDataResp\"1\202\323\344" +
-      "\223\002+\022)/openapi/v1/algorithm/prescription/" +
-      "record\022\217\001\n\034ExternalTreatmentPlanTypeGet\022" +
-      "\026.google.protobuf.Empty\032%.thallo.Externa" +
-      "lTreatmentPlanTypeResp\"0\202\323\344\223\002*\022(/openapi" +
-      "/v1/external_treatment_plan/type\022\216\001\n\036Ext" +
-      "ernalTreatmentPlanMechanism\022\031.thallo.Sea" +
-      "rchPlanRequest\032\032.thallo.SearchPlanRespon" +
-      "se\"5\202\323\344\223\002/\022-/openapi/v1/external_treatme" +
-      "nt_plan/mechanism\022\200\001\n\031ExternalTreatmentP" +
-      "lanList\022\027.thallo.ListPlanRequest\032\030.thall" +
-      "o.ListPlanResponse\"0\202\323\344\223\002*\022(/openapi/v1/" +
-      "external_treatment_plan/list\022\215\001\n\031Externa" +
-      "lTreatmentPlanInfo\022$.thallo.ExternalTrea" +
-      "tmentPlanInfoReq\032\030.thallo.ListPlanRespon" +
-      "se\"0\202\323\344\223\002*\022(/openapi/v1/external_treatme" +
-      "nt_plan/info\022\213\001\n\033ExternalTreatmentPlanCr" +
-      "eate\022\035.thallo.ExternalTreatmentPlan\032\035.th" +
-      "allo.ExternalTreatmentPlan\".\202\323\344\223\002(\"#/ope" +
-      "napi/v1/external_treatment_plan:\001*\022\230\001\n\033E" +
-      "xternalTreatmentPlanCancel\022&.thallo.Exte" +
-      "rnalTreatmentPlanCancelReq\032\026.google.prot" +
-      "obuf.Empty\"9\202\323\344\223\0023\0321/openapi/v1/external" +
-      "_treatment_plan/cancel/{code}\022\206\001\n\030Extern" +
-      "alTreatmentEmpower\022\027.thallo.AuthorizeCre" +
-      "ate\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\"./op" +
-      "enapi/v1/external_treatment_plan_allocat" +
-      "ion:\001*\022\232\001\n\037ExternalTreatmentExecPlanCanc" +
-      "el\022\026.thallo.InvalidRequest\032\026.google.prot" +
-      "obuf.Empty\"G\202\323\344\223\002A\"</openapi/v1/external" +
-      "_treatment_execution_plan/record/invalid" +
-      ":\001*\022\274\001\n\037ExternalTreatmentPlanListByType\022" +
-      "..thallo.ExternalTreatmentPlanListByType" +
-      "Request\032/.thallo.ExternalTreatmentPlanLi" +
-      "stByTypeResponse\"8\202\323\344\223\0022\0220/openapi/v1/ex" +
-      "ternal_treatment_plan/list_by_type\022\211\001\n\023M" +
-      "edicalReportDetail\022\036.data.medical.GetDet" +
-      "ailRequest\032#.openapi.v1.MedicalReportDet" +
-      "ailResp\"-\202\323\344\223\002\'\022%/openapi/v1/report/deta" +
-      "il/{report_id}\022\224\001\n\030InfraredMedicalReport" +
-      "Pdf\022\036.data.medical.GetDetailRequest\032,.op" +
-      "enapi.v1.InfraredMedicalReportPdfRespons" +
-      "e\"*\202\323\344\223\002$\022\"/openapi/v1/report/pdf/{repor" +
-      "t_id}\022\202\001\n\025InfraredMedicalReport\022\037.apollo" +
-      ".report.GetByReportIdReq\032 .apollo.report" +
-      ".GetByReportIdResp\"&\202\323\344\223\002 \022\036/openapi/v1/" +
-      "report/{report_id}\022\243\001\n\031AddDeviceAndBindM" +
-      "echanism\022,.openapi.v1.AddDeviceAndBindMe" +
-      "chanismRequest\032-.openapi.v1.AddDeviceAnd" +
-      "BindMechanismResponse\")\202\323\344\223\002#\"\036/openapi/" +
-      "v1/device/create_bind:\001*\022c\n\014UnbindDevice" +
-      "\022\025.device.UnBindRequest\032\026.device.UnBindR" +
-      "esponse\"$\202\323\344\223\002\036\"\031/openapi/v1/device/unbi" +
-      "nd:\001*\022o\n\014UpdateDevice\022\033.device.UpdateDev" +
-      "iceRequest\032\034.device.UpdateDeviceResponse" +
-      "\"$\202\323\344\223\002\036\"\031/openapi/v1/device/update:\001*\022\221" +
-      "\001\n\020GetMechanismInfo\022/.apollo.mechanism_i" +
-      "nfo.QueryMechanismInfoParams\032(.apollo.me" +
-      "chanism_info.MechanismInfoItem\"\"\202\323\344\223\002\034\022\032" +
-      "/openapi/v1/mechanism/info\022u\n\016CreateOrUp" +
-      "date\022\'.gaea.MedicamentStoreFromOutsideRe" +
-      "quest\032\026.google.protobuf.Empty\"\"\202\323\344\223\002\034\"\027/" +
-      "openapi/v1/drug/update:\001*\022x\n\022CreatePresc" +
-      "ription\022%.openapi.v1.CreatePrescriptionR" +
-      "equest\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\"\030" +
-      "/openapi/v1/prescription:\001*\022\216\001\n\023MedicalA" +
-      "dviceUpdate\022,.thallo.ExternalTreatmentMe" +
-      "dicalAdviceDetail\032\034.thallo.CreateUpdateR" +
-      "esponse\"+\202\323\344\223\002%\" /openapi/v1/medicalAdvi" +
-      "ce/update:\001*\022t\n\016SyndromeSearch\022\036.apollo." +
-      "syndrome.SearchRequest\032\035.apollo.syndrome" +
-      ".ListResponse\"#\202\323\344\223\002\035\022\033/openapi/v1/syndr" +
-      "ome/search\022\233\001\n\027MedicineDiagnosisSearch\022(" +
-      ".apollo.medicine_diagnosis.SearchRequest" +
-      "\032\'.apollo.medicine_diagnosis.ListRespons" +
-      "e\"-\202\323\344\223\002\'\022%/openapi/v1/medicine_diagnosi" +
-      "s/search\022i\n\023ChargeCreateTCharge\022\025.data.m" +
-      "edical.TCharge\032\034.data.medical.ChargeResp" +
-      "onse\"\035\202\323\344\223\002\027\"\022/openapi/v1/charge:\001*\022\220\001\n\033" +
-      "SyncExternalTreatmentCharge\022(.openapi.v1" +
-      ".ExternalTreatmentChargeParam\032\026.google.p" +
-      "rotobuf.Empty\"/\202\323\344\223\002)\"$/openapi/v1/exter" +
-      "nalTreatment/charge:\001*\022x\n\024GetTChargeByTh" +
-      "irdIds\022\032.data.medical.ThirdRequest\032\037.dat" +
-      "a.medical.ListChargeRequest\"#\202\323\344\223\002\035\"\030/op" +
-      "enapi/v1/charge/third:\001*\022p\n\016RefundsTChar" +
-      "ge\022\034.data.medical.RefundsRequest\032\034.data." +
-      "medical.ChargeResponse\"\"\202\323\344\223\002\034\022\032/openapi" +
-      "/v1/charge/refunds\022v\n\016PaymentTCharge\022\037.d" +
-      "ata.medical.ListChargeRequest\032\034.data.med" +
-      "ical.ChargeResponse\"%\202\323\344\223\002\037\032\032/openapi/v1" +
-      "/charge/payment:\001*\022z\n\020DepartmentCreate\022\'" +
-      ".apollo.department.DepartmentAddRequest\032" +
-      "\026.google.protobuf.Empty\"%\202\323\344\223\002\037\"\032/openap" +
-      "i/v1/department/add:\001*\022\213\001\n\021SaveWebhookCo" +
-      "nfig\0227.apollo.mechanism_model_config.Sav" +
-      "eWebhookConfigRequest\032\026.google.protobuf." +
-      "Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/webhook_confi" +
-      "g:\001*\022\202\001\n\021SaveMechanismInfo\022..apollo.mech" +
-      "anism_info.SaveMechanismInfoParams\032\026.goo" +
-      "gle.protobuf.Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/" +
-      "mechanism_info:\001*\022\211\001\n\020OpenConsultation\022#" +
-      ".openapi.v1.OpenConsultationRequest\032&.ap" +
-      "ollo.open_consultation.Conversation\"(\202\323\344" +
-      "\223\002\"\"\035/openapi/v1/open_consultation:\001*\022\225\001" +
-      "\n\024GetSuWenAndHisReport\022\'.openapi.v1.GetS" +
-      "uWenAndHisReportRequest\032(.openapi.v1.Get" +
-      "SuWenAndHisReportResponse\"*\202\323\344\223\002$\"\037/open" +
-      "api/v1/report/summary_list:\001*\022\207\001\n\020GetRep" +
-      "ortByPhone\022#.openapi.v1.GetReportByPhone" +
-      "Request\032$.openapi.v1.GetReportByPhoneRes" +
-      "ponse\"(\202\323\344\223\002\"\"\035/openapi/v1/report/phone/" +
-      "list:\001*BI\n\topenapiV1B\016OpenapiV1ClassZ,gi" +
-      "tlab.yzygs.com/physician/idl/go/openapi/" +
-      "v1b\006proto3"
+      "n\030\n \001(\t\022\023\n\013report_name\030\013 \001(\t\"\300\001\n\030GetRepo" +
+      "rtsByPhoneRequest\022\r\n\005phone\030\001 \001(\t\022\023\n\013clin" +
+      "ic_code\030\002 \001(\t\022\036\n\021inspect_type_code\030\003 \001(\t" +
+      "H\000\210\001\001\022\027\n\nstart_time\030\004 \001(\tH\001\210\001\001\022\025\n\010end_ti" +
+      "me\030\005 \001(\tH\002\210\001\001B\024\n\022_inspect_type_codeB\r\n\013_" +
+      "start_timeB\013\n\t_end_time\"K\n\031GetReportsByP" +
+      "honeResponse\022.\n\007reports\030\001 \003(\0132\035.openapi." +
+      "v1.ReportAndBaseInfo\"\335\002\n\021ReportAndBaseIn" +
+      "fo\022\022\n\npatient_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\013\n\003" +
+      "age\030\003 \001(\003\022\013\n\003sex\030\004 \001(\003\022\021\n\treport_id\030\005 \001(" +
+      "\t\022\020\n\010check_id\030\006 \001(\t\022\023\n\013report_time\030\007 \001(\t" +
+      "\022\023\n\013doctor_name\030\010 \001(\t\022\030\n\020last_update_tim" +
+      "e\030\t \001(\t\022\017\n\007pdf_url\030\n \001(\t\022\016\n\006status\030\013 \001(\003" +
+      "\022\031\n\021inspect_type_code\030\014 \001(\t\022\034\n\024inspect_p" +
+      "roject_code\030\r \001(\t\022\034\n\024inspect_project_nam" +
+      "e\030\016 \001(\t\022\026\n\016report_version\030\017 \001(\t\022\023\n\013repor" +
+      "t_name\030\020 \001(\t2\361@\n\007Openapi\022V\n\004Auth\022\027.opena" +
+      "pi.v1.AuthRequest\032\030.openapi.v1.AuthRespo" +
+      "nse\"\033\202\323\344\223\002\025\"\020/openapi/v1/auth:\001*\022\202\001\n\013Get" +
+      "AuthCode\022\'.openapi.v1.GenAuthorizationCo" +
+      "deRequest\032(.openapi.v1.GenAuthorizationC" +
+      "odeResponse\" \202\323\344\223\002\032\"\025/openapi/v1/oidc/co" +
+      "de:\001*\022t\n\022CreateOrganization\022!.openapi.v1" +
+      ".CreateOrganizationReq\032\026.google.protobuf" +
+      ".Empty\"#\202\323\344\223\002\035\"\030/openapi/v1/organization" +
+      ":\001*\022|\n\026UpdateOrganizationName\022%.openapi." +
+      "v1.UpdateOrganizationNameReq\032\026.google.pr" +
+      "otobuf.Empty\"#\202\323\344\223\002\035\032\030/openapi/v1/organi" +
+      "zation:\001*\022\226\001\n\rPatientCreate\0221.data.medic" +
+      "al.CreateTMedicalRecordUserInfoRequest\0322" +
+      ".data.medical.CreateTMedicalRecordUserIn" +
+      "foResponse\"\036\202\323\344\223\002\030\"\023/openapi/v1/patient:" +
+      "\001*\022\242\001\n\rPatientUpdate\0221.data.medical.Upda" +
+      "teTMedicalRecordUserInfoRequest\0322.data.m" +
+      "edical.UpdateTMedicalRecordUserInfoRespo" +
+      "nse\"*\202\323\344\223\002$\032\037/openapi/v1/patient/{patien" +
+      "tId}:\001*\022\213\001\n\nPatientGet\022..data.medical.Ge" +
+      "tTMedicalRecordUserInfoRequest\032$.data.me" +
+      "dical.TMedicalRecordUserInfo\"\'\202\323\344\223\002!\022\037/o" +
+      "penapi/v1/patient/{patientId}\022\215\001\n\013Patien" +
+      "tList\0220.data.medical.QueryTMedicalRecord" +
+      "UserInfoRequest\032/.data.medical.ListMedic" +
+      "alRecordUserInfoResponse\"\033\202\323\344\223\002\025\022\023/opena" +
+      "pi/v1/patient\022\266\001\n\032PatientMedicalRecordCr" +
+      "eate\0223.data.medical.CreateTMedicalRecord" +
+      "OutpatientRequest\0324.data.medical.CreateT" +
+      "MedicalRecordOutpatientResponse\"-\202\323\344\223\002\'\"" +
+      "\"/openapi/v1/patient/medical/record:\001*\022\305" +
+      "\001\n\032PatientMedicalRecordUpdate\0223.data.med" +
+      "ical.UpdateTMedicalRecordOutpatientReque" +
+      "st\0324.data.medical.UpdateTMedicalRecordOu" +
+      "tpatientResponse\"<\202\323\344\223\0026\0321/openapi/v1/pa" +
+      "tient/medical/record/{outpatientId}:\001*\022\256" +
+      "\001\n\027PatientMedicalRecordGet\0220.data.medica" +
+      "l.GetTMedicalRecordOutpatientRequest\032&.d" +
+      "ata.medical.TMedicalRecordOutpatient\"9\202\323" +
+      "\344\223\0023\0221/openapi/v1/patient/medical/record" +
+      "/{outpatientId}\022\255\001\n\030PatientMedicalRecord" +
+      "List\0222.data.medical.QueryTMedicalRecordO" +
+      "utpatientRequest\0321.data.medical.ListMedi" +
+      "calRecordOutpatientResponse\"*\202\323\344\223\002$\022\"/op" +
+      "enapi/v1/patient/medical/record\022\220\001\n\021Medi" +
+      "calRecordFile\022/.zeus.medical_record.Upda" +
+      "teMedicalRecordRequest\032\026.google.protobuf" +
+      ".Empty\"2\202\323\344\223\002,\"\'/openapi/v1/patient/medi" +
+      "cal/record/file:\001*\022z\n\023UpdateMedicalRecor" +
+      "d\022$.apollo.medical_record.MedicalRecord\032" +
+      "\026.google.protobuf.Empty\"%\202\323\344\223\002\037\032\032/openap" +
+      "i/v1/medical_record:\001*\022\250\001\n\026CheckTypeFrom" +
+      "Mechanism\0223.apollo.mechanism_config.Mech" +
+      "anismConfigListRequest\0324.apollo.mechanis" +
+      "m_config.MechanismConfigListResponse\"#\202\323" +
+      "\344\223\002\035\022\033/openapi/v1/check/mechanism\022\205\001\n\030Ch" +
+      "eckReportFromMechanism\022 .apollo.report.M" +
+      "echanismCheckReq\032\033.apollo.report.ListRes" +
+      "ponse\"*\202\323\344\223\002$\022\"/openapi/v1/check/mechani" +
+      "sm/report\022\227\001\n\022CreatePatientCheck\0220.data." +
+      "medical.CreateTMedicalRecordInspectReque" +
+      "st\0321.data.medical.CreateTMedicalRecordIn" +
+      "spectResponse\"\034\202\323\344\223\002\026\"\021/openapi/v1/check" +
+      ":\001*\022s\n\022CancelPatientCheck\022\034.device.Check" +
+      "IdStatusRequest\032\035.device.CheckIdStatusRe" +
+      "sponse\" \202\323\344\223\002\032\022\030/openapi/v1/check/cancel" +
+      "\022Z\n\tCheckInfo\022\026.device.CheckIdRequest\032\025." +
+      "device.CheckRecordVo\"\036\202\323\344\223\002\030\022\026/openapi/v" +
+      "1/check/info\022u\n\tCheckList\022\".device.Clini" +
+      "cCheckQueryDtoRequest\032#.device.CheckInfo" +
+      "ListVoPageResponse\"\037\202\323\344\223\002\031\022\027/openapi/v1/" +
+      "check/query\022\225\001\n\034QueryEnableDeviceModelBy" +
+      "Type\022%.device.QueryDeviceModelByTypeRequ" +
+      "est\032&.device.QueryDeviceModelByTypeRespo" +
+      "nse\"&\202\323\344\223\002 \022\036/openapi/v1/device/enable_l" +
+      "ist\022\203\001\n\007GetList\022\034.data.medical.GetListRe" +
+      "quest\032\035.data.medical.GetListResponse\";\202\323" +
+      "\344\223\0025\0223/openapi/v1/infrared/medical/repor" +
+      "t/list/{check_id}\022\216\001\n\rInfraredImage\022&.da" +
+      "ta.medical.GetTInfraredCheckRequest\032\'.da" +
+      "ta.medical.ListInfraredCheckResponse\",\202\323" +
+      "\344\223\002&\022$/openapi/v1/infrared/check/{checkI" +
+      "d}\022\200\001\n\rTPatientImage\022%.data.medical.GetT" +
+      "PatientImageRequest\032\033.data.medical.TPati" +
+      "entImage\"+\202\323\344\223\002%\022#/openapi/v1/patient/im" +
+      "age/{checkId}\022q\n\016GetTAlgoRecord\022#.data.m" +
+      "edical.GetTAlgoRecordRequest\032\031.data.medi" +
+      "cal.TAlgoRecord\"\037\202\323\344\223\002\031\022\027/openapi/v1/alg" +
+      "o/record\022\307\001\n(GetInfraredDetectionReportB" +
+      "yOutpatientNo\022/.apollo.medical_record.Ge" +
+      "tByOutpatientNoRequest\032+.openapi.v1.Infr" +
+      "aredDetectionReportListResp\"=\202\323\344\223\0027\0225/op" +
+      "enapi/v1/infrared/detection/report/{outp" +
+      "atient_no}\022\220\001\n\022GetTAlgoRecordData\022#.data" +
+      ".medical.GetTAlgoRecordRequest\032\".openapi" +
+      ".v1.GetTAlgoRecordDataResp\"1\202\323\344\223\002+\022)/ope" +
+      "napi/v1/algorithm/prescription/record\022\217\001" +
+      "\n\034ExternalTreatmentPlanTypeGet\022\026.google." +
+      "protobuf.Empty\032%.thallo.ExternalTreatmen" +
+      "tPlanTypeResp\"0\202\323\344\223\002*\022(/openapi/v1/exter" +
+      "nal_treatment_plan/type\022\216\001\n\036ExternalTrea" +
+      "tmentPlanMechanism\022\031.thallo.SearchPlanRe" +
+      "quest\032\032.thallo.SearchPlanResponse\"5\202\323\344\223\002" +
+      "/\022-/openapi/v1/external_treatment_plan/m" +
+      "echanism\022\200\001\n\031ExternalTreatmentPlanList\022\027" +
+      ".thallo.ListPlanRequest\032\030.thallo.ListPla" +
+      "nResponse\"0\202\323\344\223\002*\022(/openapi/v1/external_" +
+      "treatment_plan/list\022\215\001\n\031ExternalTreatmen" +
+      "tPlanInfo\022$.thallo.ExternalTreatmentPlan" +
+      "InfoReq\032\030.thallo.ListPlanResponse\"0\202\323\344\223\002" +
+      "*\022(/openapi/v1/external_treatment_plan/i" +
+      "nfo\022\213\001\n\033ExternalTreatmentPlanCreate\022\035.th" +
+      "allo.ExternalTreatmentPlan\032\035.thallo.Exte" +
+      "rnalTreatmentPlan\".\202\323\344\223\002(\"#/openapi/v1/e" +
+      "xternal_treatment_plan:\001*\022\230\001\n\033ExternalTr" +
+      "eatmentPlanCancel\022&.thallo.ExternalTreat" +
+      "mentPlanCancelReq\032\026.google.protobuf.Empt" +
+      "y\"9\202\323\344\223\0023\0321/openapi/v1/external_treatmen" +
+      "t_plan/cancel/{code}\022\206\001\n\030ExternalTreatme" +
+      "ntEmpower\022\027.thallo.AuthorizeCreate\032\026.goo" +
+      "gle.protobuf.Empty\"9\202\323\344\223\0023\"./openapi/v1/" +
+      "external_treatment_plan_allocation:\001*\022\232\001" +
+      "\n\037ExternalTreatmentExecPlanCancel\022\026.thal" +
+      "lo.InvalidRequest\032\026.google.protobuf.Empt" +
+      "y\"G\202\323\344\223\002A\"</openapi/v1/external_treatmen" +
+      "t_execution_plan/record/invalid:\001*\022\274\001\n\037E" +
+      "xternalTreatmentPlanListByType\022..thallo." +
+      "ExternalTreatmentPlanListByTypeRequest\032/" +
+      ".thallo.ExternalTreatmentPlanListByTypeR" +
+      "esponse\"8\202\323\344\223\0022\0220/openapi/v1/external_tr" +
+      "eatment_plan/list_by_type\022\211\001\n\023MedicalRep" +
+      "ortDetail\022\036.data.medical.GetDetailReques" +
+      "t\032#.openapi.v1.MedicalReportDetailResp\"-" +
+      "\202\323\344\223\002\'\022%/openapi/v1/report/detail/{repor" +
+      "t_id}\022\224\001\n\030InfraredMedicalReportPdf\022\036.dat" +
+      "a.medical.GetDetailRequest\032,.openapi.v1." +
+      "InfraredMedicalReportPdfResponse\"*\202\323\344\223\002$" +
+      "\022\"/openapi/v1/report/pdf/{report_id}\022\202\001\n" +
+      "\025InfraredMedicalReport\022\037.apollo.report.G" +
+      "etByReportIdReq\032 .apollo.report.GetByRep" +
+      "ortIdResp\"&\202\323\344\223\002 \022\036/openapi/v1/report/{r" +
+      "eport_id}\022\243\001\n\031AddDeviceAndBindMechanism\022" +
+      ",.openapi.v1.AddDeviceAndBindMechanismRe" +
+      "quest\032-.openapi.v1.AddDeviceAndBindMecha" +
+      "nismResponse\")\202\323\344\223\002#\"\036/openapi/v1/device" +
+      "/create_bind:\001*\022c\n\014UnbindDevice\022\025.device" +
+      ".UnBindRequest\032\026.device.UnBindResponse\"$" +
+      "\202\323\344\223\002\036\"\031/openapi/v1/device/unbind:\001*\022o\n\014" +
+      "UpdateDevice\022\033.device.UpdateDeviceReques" +
+      "t\032\034.device.UpdateDeviceResponse\"$\202\323\344\223\002\036\"" +
+      "\031/openapi/v1/device/update:\001*\022\221\001\n\020GetMec" +
+      "hanismInfo\022/.apollo.mechanism_info.Query" +
+      "MechanismInfoParams\032(.apollo.mechanism_i" +
+      "nfo.MechanismInfoItem\"\"\202\323\344\223\002\034\022\032/openapi/" +
+      "v1/mechanism/info\022u\n\016CreateOrUpdate\022\'.ga" +
+      "ea.MedicamentStoreFromOutsideRequest\032\026.g" +
+      "oogle.protobuf.Empty\"\"\202\323\344\223\002\034\"\027/openapi/v" +
+      "1/drug/update:\001*\022x\n\022CreatePrescription\022%" +
+      ".openapi.v1.CreatePrescriptionRequest\032\026." +
+      "google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/openapi/" +
+      "v1/prescription:\001*\022\216\001\n\023MedicalAdviceUpda" +
+      "te\022,.thallo.ExternalTreatmentMedicalAdvi" +
+      "ceDetail\032\034.thallo.CreateUpdateResponse\"+" +
+      "\202\323\344\223\002%\" /openapi/v1/medicalAdvice/update" +
+      ":\001*\022t\n\016SyndromeSearch\022\036.apollo.syndrome." +
+      "SearchRequest\032\035.apollo.syndrome.ListResp" +
+      "onse\"#\202\323\344\223\002\035\022\033/openapi/v1/syndrome/searc" +
+      "h\022\233\001\n\027MedicineDiagnosisSearch\022(.apollo.m" +
+      "edicine_diagnosis.SearchRequest\032\'.apollo" +
+      ".medicine_diagnosis.ListResponse\"-\202\323\344\223\002\'" +
+      "\022%/openapi/v1/medicine_diagnosis/search\022" +
+      "i\n\023ChargeCreateTCharge\022\025.data.medical.TC" +
+      "harge\032\034.data.medical.ChargeResponse\"\035\202\323\344" +
+      "\223\002\027\"\022/openapi/v1/charge:\001*\022\220\001\n\033SyncExter" +
+      "nalTreatmentCharge\022(.openapi.v1.External" +
+      "TreatmentChargeParam\032\026.google.protobuf.E" +
+      "mpty\"/\202\323\344\223\002)\"$/openapi/v1/externalTreatm" +
+      "ent/charge:\001*\022x\n\024GetTChargeByThirdIds\022\032." +
+      "data.medical.ThirdRequest\032\037.data.medical" +
+      ".ListChargeRequest\"#\202\323\344\223\002\035\"\030/openapi/v1/" +
+      "charge/third:\001*\022p\n\016RefundsTCharge\022\034.data" +
+      ".medical.RefundsRequest\032\034.data.medical.C" +
+      "hargeResponse\"\"\202\323\344\223\002\034\022\032/openapi/v1/charg" +
+      "e/refunds\022v\n\016PaymentTCharge\022\037.data.medic" +
+      "al.ListChargeRequest\032\034.data.medical.Char" +
+      "geResponse\"%\202\323\344\223\002\037\032\032/openapi/v1/charge/p" +
+      "ayment:\001*\022z\n\020DepartmentCreate\022\'.apollo.d" +
+      "epartment.DepartmentAddRequest\032\026.google." +
+      "protobuf.Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/depa" +
+      "rtment/add:\001*\022\213\001\n\021SaveWebhookConfig\0227.ap" +
+      "ollo.mechanism_model_config.SaveWebhookC" +
+      "onfigRequest\032\026.google.protobuf.Empty\"%\202\323" +
+      "\344\223\002\037\"\032/openapi/v1/webhook_config:\001*\022\202\001\n\021" +
+      "SaveMechanismInfo\022..apollo.mechanism_inf" +
+      "o.SaveMechanismInfoParams\032\026.google.proto" +
+      "buf.Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/mechanism" +
+      "_info:\001*\022\211\001\n\020OpenConsultation\022#.openapi." +
+      "v1.OpenConsultationRequest\032&.apollo.open" +
+      "_consultation.Conversation\"(\202\323\344\223\002\"\"\035/ope" +
+      "napi/v1/open_consultation:\001*\022\225\001\n\024GetSuWe" +
+      "nAndHisReport\022\'.openapi.v1.GetSuWenAndHi" +
+      "sReportRequest\032(.openapi.v1.GetSuWenAndH" +
+      "isReportResponse\"*\202\323\344\223\002$\"\037/openapi/v1/re" +
+      "port/summary_list:\001*\022\211\001\n\020GetReportByPhon" +
+      "e\022$.openapi.v1.GetReportsByPhoneRequest\032" +
+      "%.openapi.v1.GetReportsByPhoneResponse\"(" +
+      "\202\323\344\223\002\"\"\035/openapi/v1/report/phone/list:\001*" +
+      "BI\n\topenapiV1B\016OpenapiV1ClassZ,gitlab.yz" +
+      "ygs.com/physician/idl/go/openapi/v1b\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -29770,17 +30671,23 @@ public final class OpenapiV1Class {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_ReportInfo_descriptor,
         new java.lang.String[] { "ReportId", "CheckId", "PatientId", "PdfUrl", "Status", "CheckType", "ReportTime", "ReportVersion", "ReportName", });
-    internal_static_openapi_v1_GetReportByPhoneRequest_descriptor =
+    internal_static_openapi_v1_GetReportsByPhoneRequest_descriptor =
       getDescriptor().getMessageTypes().get(21);
-    internal_static_openapi_v1_GetReportByPhoneRequest_fieldAccessorTable = new
+    internal_static_openapi_v1_GetReportsByPhoneRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_openapi_v1_GetReportByPhoneRequest_descriptor,
+        internal_static_openapi_v1_GetReportsByPhoneRequest_descriptor,
         new java.lang.String[] { "Phone", "ClinicCode", "InspectTypeCode", "StartTime", "EndTime", "InspectTypeCode", "StartTime", "EndTime", });
-    internal_static_openapi_v1_GetReportByPhoneResponse_descriptor =
+    internal_static_openapi_v1_GetReportsByPhoneResponse_descriptor =
       getDescriptor().getMessageTypes().get(22);
-    internal_static_openapi_v1_GetReportByPhoneResponse_fieldAccessorTable = new
+    internal_static_openapi_v1_GetReportsByPhoneResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_openapi_v1_GetReportByPhoneResponse_descriptor,
+        internal_static_openapi_v1_GetReportsByPhoneResponse_descriptor,
+        new java.lang.String[] { "Reports", });
+    internal_static_openapi_v1_ReportAndBaseInfo_descriptor =
+      getDescriptor().getMessageTypes().get(23);
+    internal_static_openapi_v1_ReportAndBaseInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_ReportAndBaseInfo_descriptor,
         new java.lang.String[] { "PatientId", "Name", "Age", "Sex", "ReportId", "CheckId", "ReportTime", "DoctorName", "LastUpdateTime", "PdfUrl", "Status", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "ReportVersion", "ReportName", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();

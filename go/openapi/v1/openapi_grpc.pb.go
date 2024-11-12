@@ -161,7 +161,7 @@ type OpenapiClient interface {
 	// 获取素问报告及his报告
 	GetSuWenAndHisReport(ctx context.Context, in *GetSuWenAndHisReportRequest, opts ...grpc.CallOption) (*GetSuWenAndHisReportResponse, error)
 	// 通过手机号获取报告列表
-	GetReportByPhone(ctx context.Context, in *GetReportByPhoneRequest, opts ...grpc.CallOption) (*GetReportByPhoneResponse, error)
+	GetReportByPhone(ctx context.Context, in *GetReportsByPhoneRequest, opts ...grpc.CallOption) (*GetReportsByPhoneResponse, error)
 }
 
 type openapiClient struct {
@@ -694,8 +694,8 @@ func (c *openapiClient) GetSuWenAndHisReport(ctx context.Context, in *GetSuWenAn
 	return out, nil
 }
 
-func (c *openapiClient) GetReportByPhone(ctx context.Context, in *GetReportByPhoneRequest, opts ...grpc.CallOption) (*GetReportByPhoneResponse, error) {
-	out := new(GetReportByPhoneResponse)
+func (c *openapiClient) GetReportByPhone(ctx context.Context, in *GetReportsByPhoneRequest, opts ...grpc.CallOption) (*GetReportsByPhoneResponse, error) {
+	out := new(GetReportsByPhoneResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetReportByPhone", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -826,7 +826,7 @@ type OpenapiServer interface {
 	// 获取素问报告及his报告
 	GetSuWenAndHisReport(context.Context, *GetSuWenAndHisReportRequest) (*GetSuWenAndHisReportResponse, error)
 	// 通过手机号获取报告列表
-	GetReportByPhone(context.Context, *GetReportByPhoneRequest) (*GetReportByPhoneResponse, error)
+	GetReportByPhone(context.Context, *GetReportsByPhoneRequest) (*GetReportsByPhoneResponse, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -1008,7 +1008,7 @@ func (UnimplementedOpenapiServer) OpenConsultation(context.Context, *OpenConsult
 func (UnimplementedOpenapiServer) GetSuWenAndHisReport(context.Context, *GetSuWenAndHisReportRequest) (*GetSuWenAndHisReportResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetSuWenAndHisReport not implemented")
 }
-func (UnimplementedOpenapiServer) GetReportByPhone(context.Context, *GetReportByPhoneRequest) (*GetReportByPhoneResponse, error) {
+func (UnimplementedOpenapiServer) GetReportByPhone(context.Context, *GetReportsByPhoneRequest) (*GetReportsByPhoneResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetReportByPhone not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
@@ -2069,7 +2069,7 @@ func _Openapi_GetSuWenAndHisReport_Handler(srv interface{}, ctx context.Context,
 }
 
 func _Openapi_GetReportByPhone_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetReportByPhoneRequest)
+	in := new(GetReportsByPhoneRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -2081,7 +2081,7 @@ func _Openapi_GetReportByPhone_Handler(srv interface{}, ctx context.Context, dec
 		FullMethod: "/openapi.v1.Openapi/GetReportByPhone",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenapiServer).GetReportByPhone(ctx, req.(*GetReportByPhoneRequest))
+		return srv.(OpenapiServer).GetReportByPhone(ctx, req.(*GetReportsByPhoneRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

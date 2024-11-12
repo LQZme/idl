@@ -2326,7 +2326,7 @@ func local_request_Openapi_GetSuWenAndHisReport_0(ctx context.Context, marshaler
 }
 
 func request_Openapi_GetReportByPhone_0(ctx context.Context, marshaler runtime.Marshaler, client OpenapiClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetReportByPhoneRequest
+	var protoReq GetReportsByPhoneRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -2343,7 +2343,7 @@ func request_Openapi_GetReportByPhone_0(ctx context.Context, marshaler runtime.M
 }
 
 func local_request_Openapi_GetReportByPhone_0(ctx context.Context, marshaler runtime.Marshaler, server OpenapiServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetReportByPhoneRequest
+	var protoReq GetReportsByPhoneRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
