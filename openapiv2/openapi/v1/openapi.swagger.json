@@ -2761,39 +2761,6 @@
         ]
       }
     },
-    "/openapi/v1/report/phone/list": {
-      "post": {
-        "summary": "通过手机号获取报告列表",
-        "operationId": "Openapi_GetReportByPhone",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/v1GetReportsByPhoneResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/v1GetReportsByPhoneRequest"
-            }
-          }
-        ],
-        "tags": [
-          "Openapi"
-        ]
-      }
-    },
     "/openapi/v1/report/summary_list": {
       "post": {
         "summary": "获取素问报告及his报告",
@@ -2819,6 +2786,39 @@
             "required": true,
             "schema": {
               "$ref": "#/definitions/v1GetSuWenAndHisReportRequest"
+            }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
+    "/openapi/v1/report/wc/list": {
+      "post": {
+        "summary": "通过手机号获取报告列表",
+        "operationId": "Openapi_GetReportByPhone",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/v1GetReportsByPhoneResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/v1GetReportsByPhoneRequest"
             }
           }
         ],
@@ -10079,12 +10079,27 @@
         "end_time": {
           "type": "string",
           "title": "检查申请结束时间  2023-09-11 19:33"
+        },
+        "page": {
+          "type": "string",
+          "format": "int64",
+          "title": "页码"
+        },
+        "page_size": {
+          "type": "string",
+          "format": "int64",
+          "title": "页大小"
         }
       }
     },
     "v1GetReportsByPhoneResponse": {
       "type": "object",
       "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
         "reports": {
           "type": "array",
           "items": {

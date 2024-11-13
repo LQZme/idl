@@ -2603,6 +2603,10 @@ func (m *GetReportsByPhoneRequest) validate(all bool) error {
 
 	// no validation rules for ClinicCode
 
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
 	if m.InspectTypeCode != nil {
 		// no validation rules for InspectTypeCode
 	}
@@ -2716,6 +2720,8 @@ func (m *GetReportsByPhoneResponse) validate(all bool) error {
 	}
 
 	var errors []error
+
+	// no validation rules for Total
 
 	for idx, item := range m.GetReports() {
 		_, _ = idx, item

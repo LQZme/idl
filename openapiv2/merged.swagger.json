@@ -5176,39 +5176,6 @@
 				]
 			}
 		},
-		"/openapi/v1/report/phone/list": {
-			"post": {
-				"operationId": "Openapi_GetReportByPhone",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/v1GetReportsByPhoneRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/v1GetReportsByPhoneResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "通过手机号获取报告列表",
-				"tags": [
-					"Openapi"
-				]
-			}
-		},
 		"/openapi/v1/report/summary_list": {
 			"post": {
 				"operationId": "Openapi_GetSuWenAndHisReport",
@@ -5237,6 +5204,39 @@
 					}
 				},
 				"summary": "获取素问报告及his报告",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/report/wc/list": {
+			"post": {
+				"operationId": "Openapi_GetReportByPhone",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1GetReportsByPhoneRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1GetReportsByPhoneResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过手机号获取报告列表",
 				"tags": [
 					"Openapi"
 				]
@@ -59245,6 +59245,16 @@
 					"title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】",
 					"type": "string"
 				},
+				"page": {
+					"format": "int64",
+					"title": "页码",
+					"type": "string"
+				},
+				"page_size": {
+					"format": "int64",
+					"title": "页大小",
+					"type": "string"
+				},
 				"phone": {
 					"title": "素问患者手机号",
 					"type": "string"
@@ -59265,6 +59275,11 @@
 					},
 					"title": "报告列表",
 					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
 				}
 			},
 			"type": "object"
