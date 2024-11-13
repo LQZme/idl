@@ -468,7 +468,7 @@ service Openapi{
   // 通过手机号获取报告列表
   rpc GetReportByPhone(GetReportsByPhoneRequest) returns (GetReportsByPhoneResponse) {
     option (google.api.http) = {
-      post: "/openapi/v1/report/phone/list"
+      post: "/openapi/v1/report/wc/list"
       body: "*"
     };
   };
@@ -641,10 +641,13 @@ message GetReportsByPhoneRequest{
   optional string inspect_type_code = 3; //检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
   optional string start_time = 4;//检查申请开始时间  2023-09-11 15:33
   optional string end_time = 5; // 检查申请结束时间  2023-09-11 19:33
+  int64 page = 6;//页码
+  int64 page_size = 7;//页大小
 }
 
 message GetReportsByPhoneResponse {
-  repeated ReportAndBaseInfo reports = 1; //报告列表
+  int64 total = 1; // 总数
+  repeated ReportAndBaseInfo reports = 2; //报告列表
 }
 
 message ReportAndBaseInfo {
