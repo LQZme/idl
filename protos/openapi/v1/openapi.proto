@@ -657,6 +657,7 @@ message ReportAndBaseInfo {
   int64 sex = 4;//患者性别
   string report_id = 5;//报告id
   string check_id = 6;//检查id
+  string application_time = 17;//  检查申请时间
   string report_time = 7;//首次报告时间
   string doctor_name = 8;//医生姓名
   string last_update_time = 9;//最后更新时间
