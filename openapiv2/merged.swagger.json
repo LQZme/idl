@@ -59434,6 +59434,10 @@
 					"title": "患者年龄/岁",
 					"type": "string"
 				},
+				"application_time": {
+					"title": "检查申请时间",
+					"type": "string"
+				},
 				"check_id": {
 					"title": "检查id",
 					"type": "string"

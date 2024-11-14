@@ -10282,6 +10282,10 @@
           "type": "string",
           "title": "检查id"
         },
+        "application_time": {
+          "type": "string",
+          "title": "检查申请时间"
+        },
         "report_time": {
           "type": "string",
           "title": "首次报告时间"

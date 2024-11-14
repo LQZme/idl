@@ -2871,6 +2871,8 @@ func (m *ReportAndBaseInfo) validate(all bool) error {
 
 	// no validation rules for CheckId
 
+	// no validation rules for ApplicationTime
+
 	// no validation rules for ReportTime
 
 	// no validation rules for DoctorName
