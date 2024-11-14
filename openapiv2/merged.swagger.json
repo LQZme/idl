@@ -5209,6 +5209,39 @@
 				]
 			}
 		},
+		"/openapi/v1/report/wc/list": {
+			"post": {
+				"operationId": "Openapi_GetReportByPhone",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1GetReportsByPhoneRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1GetReportsByPhoneResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过手机号获取报告列表",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/report/{report_id}": {
 			"get": {
 				"operationId": "Openapi_InfraredMedicalReport",
@@ -59198,6 +59231,59 @@
 			},
 			"type": "object"
 		},
+		"v1GetReportsByPhoneRequest": {
+			"properties": {
+				"clinic_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"end_time": {
+					"title": "检查申请结束时间  2023-09-11 19:33",
+					"type": "string"
+				},
+				"inspect_type_code": {
+					"title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】",
+					"type": "string"
+				},
+				"page": {
+					"format": "int64",
+					"title": "页码",
+					"type": "string"
+				},
+				"page_size": {
+					"format": "int64",
+					"title": "页大小",
+					"type": "string"
+				},
+				"phone": {
+					"title": "素问患者手机号",
+					"type": "string"
+				},
+				"start_time": {
+					"title": "检查申请开始时间  2023-09-11 15:33",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1GetReportsByPhoneResponse": {
+			"properties": {
+				"reports": {
+					"items": {
+						"$ref": "#/definitions/v1ReportAndBaseInfo",
+						"type": "object"
+					},
+					"title": "报告列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"v1GetSuWenAndHisReportRequest": {
 			"properties": {
 				"page": {
@@ -59336,6 +59422,82 @@
 				},
 				"patient_id": {
 					"title": "患者id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1ReportAndBaseInfo": {
+			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "患者年龄/岁",
+					"type": "string"
+				},
+				"application_time": {
+					"title": "检查申请时间",
+					"type": "string"
+				},
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"doctor_name": {
+					"title": "医生姓名",
+					"type": "string"
+				},
+				"inspect_project_code": {
+					"title": "检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】",
+					"type": "string"
+				},
+				"inspect_project_name": {
+					"title": "检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】",
+					"type": "string"
+				},
+				"inspect_type_code": {
+					"title": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】",
+					"type": "string"
+				},
+				"last_update_time": {
+					"title": "最后更新时间",
+					"type": "string"
+				},
+				"name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"pdf_url": {
+					"title": "报告url",
+					"type": "string"
+				},
+				"report_id": {
+					"title": "报告id",
+					"type": "string"
+				},
+				"report_name": {
+					"title": "报告名称",
+					"type": "string"
+				},
+				"report_time": {
+					"title": "首次报告时间",
+					"type": "string"
+				},
+				"report_version": {
+					"title": "报告版本",
+					"type": "string"
+				},
+				"sex": {
+					"format": "int64",
+					"title": "患者性别",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）",
 					"type": "string"
 				}
 			},
