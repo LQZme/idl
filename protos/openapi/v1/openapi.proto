@@ -465,6 +465,14 @@ service Openapi{
     };
   };
 
+  // 通过手机号获取报告列表
+  rpc GetReportByPhone(GetReportsByPhoneRequest) returns (GetReportsByPhoneResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/report/wc/list"
+      body: "*"
+    };
+  };
+
 }
 
 
@@ -624,4 +632,40 @@ message ReportInfo {
   string report_time = 7;//报告发布时间
   string report_version = 10;//报告版本
   string report_name = 11;//报告名称、his无
+}
+
+
+message GetReportsByPhoneRequest{
+  string phone = 1; //素问患者手机号
+  string clinic_code = 2; //机构code
+  optional string inspect_type_code = 3; //检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+  optional string start_time = 4;//检查申请开始时间  2023-09-11 15:33
+  optional string end_time = 5; // 检查申请结束时间  2023-09-11 19:33
+  int64 page = 6;//页码
+  int64 page_size = 7;//页大小
+}
+
+message GetReportsByPhoneResponse {
+  int64 total = 1; // 总数
+  repeated ReportAndBaseInfo reports = 2; //报告列表
+}
+
+message ReportAndBaseInfo {
+  string patient_id = 1;//患者id
+  string name = 2;//患者姓名
+  int64 age = 3;//患者年龄/岁
+  int64 sex = 4;//患者性别
+  string report_id = 5;//报告id
+  string check_id = 6;//检查id
+  string application_time = 17;//  检查申请时间
+  string report_time = 7;//首次报告时间
+  string doctor_name = 8;//医生姓名
+  string last_update_time = 9;//最后更新时间
+  string pdf_url = 10;//报告url
+  int64 status = 11; // 报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）
+  string inspect_type_code = 12;  //检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+  string inspect_project_code = 13;  //检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+  string inspect_project_name = 14;  //检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+  string report_version = 15;//报告版本
+  string report_name = 16;//报告名称
 }
