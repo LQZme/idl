@@ -15,6 +15,8 @@ service MedicalRecordService {
   rpc GetMedicalRecordList(GetMedicalRecordListRequest) returns(GetMedicalRecordListResponse) {};
   // 更新病历
   rpc UpdateMedicalRecord(MedicalRecord) returns(MedicalRecord) {};
+  // 每天更新病例状态
+  rpc DailyUpdateStatus(MedicalRecord) returns(google.protobuf.Empty) {};
   // 删除病历
   rpc DeleteMedicalRecord(DeleteMedicalRecordRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
