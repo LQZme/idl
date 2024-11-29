@@ -663,7 +663,7 @@ message BotTongueAlgoResult{
 }
 
 message BigFieldRecord {
-  BotTongueSyndromes syndromes = 1;
+  repeated BotTongueSyndromes syndromes = 1;
 }
 
 message BotTongueSyndromes {
