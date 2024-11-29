@@ -29397,19 +29397,28 @@ public final class OpenapiV1Class {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
-     * @return Whether the syndromes field is set.
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
      */
-    boolean hasSyndromes();
+    java.util.List<openapiV1.OpenapiV1Class.BotTongueSyndromes> 
+        getSyndromesList();
     /**
-     * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
-     * @return The syndromes.
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
      */
-    openapiV1.OpenapiV1Class.BotTongueSyndromes getSyndromes();
+    openapiV1.OpenapiV1Class.BotTongueSyndromes getSyndromes(int index);
     /**
-     * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
      */
-    openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder getSyndromesOrBuilder();
+    int getSyndromesCount();
+    /**
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     */
+    java.util.List<? extends openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder> 
+        getSyndromesOrBuilderList();
+    /**
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     */
+    openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder getSyndromesOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code openapi.v1.BigFieldRecord}
@@ -29424,6 +29433,7 @@ public final class OpenapiV1Class {
       super(builder);
     }
     private BigFieldRecord() {
+      syndromes_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -29447,29 +29457,44 @@ public final class OpenapiV1Class {
     }
 
     public static final int SYNDROMES_FIELD_NUMBER = 1;
-    private openapiV1.OpenapiV1Class.BotTongueSyndromes syndromes_;
+    @SuppressWarnings("serial")
+    private java.util.List<openapiV1.OpenapiV1Class.BotTongueSyndromes> syndromes_;
     /**
-     * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
-     * @return Whether the syndromes field is set.
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
      */
     @java.lang.Override
-    public boolean hasSyndromes() {
-      return syndromes_ != null;
+    public java.util.List<openapiV1.OpenapiV1Class.BotTongueSyndromes> getSyndromesList() {
+      return syndromes_;
     }
     /**
-     * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
-     * @return The syndromes.
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
      */
     @java.lang.Override
-    public openapiV1.OpenapiV1Class.BotTongueSyndromes getSyndromes() {
-      return syndromes_ == null ? openapiV1.OpenapiV1Class.BotTongueSyndromes.getDefaultInstance() : syndromes_;
+    public java.util.List<? extends openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder> 
+        getSyndromesOrBuilderList() {
+      return syndromes_;
     }
     /**
-     * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
      */
     @java.lang.Override
-    public openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder getSyndromesOrBuilder() {
-      return syndromes_ == null ? openapiV1.OpenapiV1Class.BotTongueSyndromes.getDefaultInstance() : syndromes_;
+    public int getSyndromesCount() {
+      return syndromes_.size();
+    }
+    /**
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotTongueSyndromes getSyndromes(int index) {
+      return syndromes_.get(index);
+    }
+    /**
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder getSyndromesOrBuilder(
+        int index) {
+      return syndromes_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -29486,8 +29511,8 @@ public final class OpenapiV1Class {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (syndromes_ != null) {
-        output.writeMessage(1, getSyndromes());
+      for (int i = 0; i < syndromes_.size(); i++) {
+        output.writeMessage(1, syndromes_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -29498,9 +29523,9 @@ public final class OpenapiV1Class {
       if (size != -1) return size;
 
       size = 0;
-      if (syndromes_ != null) {
+      for (int i = 0; i < syndromes_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getSyndromes());
+          .computeMessageSize(1, syndromes_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -29517,11 +29542,8 @@ public final class OpenapiV1Class {
       }
       openapiV1.OpenapiV1Class.BigFieldRecord other = (openapiV1.OpenapiV1Class.BigFieldRecord) obj;
 
-      if (hasSyndromes() != other.hasSyndromes()) return false;
-      if (hasSyndromes()) {
-        if (!getSyndromes()
-            .equals(other.getSyndromes())) return false;
-      }
+      if (!getSyndromesList()
+          .equals(other.getSyndromesList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -29533,9 +29555,9 @@ public final class OpenapiV1Class {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasSyndromes()) {
+      if (getSyndromesCount() > 0) {
         hash = (37 * hash) + SYNDROMES_FIELD_NUMBER;
-        hash = (53 * hash) + getSyndromes().hashCode();
+        hash = (53 * hash) + getSyndromesList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -29668,11 +29690,13 @@ public final class OpenapiV1Class {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        syndromes_ = null;
-        if (syndromesBuilder_ != null) {
-          syndromesBuilder_.dispose();
-          syndromesBuilder_ = null;
+        if (syndromesBuilder_ == null) {
+          syndromes_ = java.util.Collections.emptyList();
+        } else {
+          syndromes_ = null;
+          syndromesBuilder_.clear();
         }
+        bitField0_ = (bitField0_ & ~0x00000001);
         return this;
       }
 
@@ -29699,18 +29723,26 @@ public final class OpenapiV1Class {
       @java.lang.Override
       public openapiV1.OpenapiV1Class.BigFieldRecord buildPartial() {
         openapiV1.OpenapiV1Class.BigFieldRecord result = new openapiV1.OpenapiV1Class.BigFieldRecord(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
+      private void buildPartialRepeatedFields(openapiV1.OpenapiV1Class.BigFieldRecord result) {
+        if (syndromesBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            syndromes_ = java.util.Collections.unmodifiableList(syndromes_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.syndromes_ = syndromes_;
+        } else {
+          result.syndromes_ = syndromesBuilder_.build();
+        }
+      }
+
       private void buildPartial0(openapiV1.OpenapiV1Class.BigFieldRecord result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.syndromes_ = syndromesBuilder_ == null
-              ? syndromes_
-              : syndromesBuilder_.build();
-        }
       }
 
       @java.lang.Override
@@ -29757,8 +29789,31 @@ public final class OpenapiV1Class {
 
       public Builder mergeFrom(openapiV1.OpenapiV1Class.BigFieldRecord other) {
         if (other == openapiV1.OpenapiV1Class.BigFieldRecord.getDefaultInstance()) return this;
-        if (other.hasSyndromes()) {
-          mergeSyndromes(other.getSyndromes());
+        if (syndromesBuilder_ == null) {
+          if (!other.syndromes_.isEmpty()) {
+            if (syndromes_.isEmpty()) {
+              syndromes_ = other.syndromes_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureSyndromesIsMutable();
+              syndromes_.addAll(other.syndromes_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.syndromes_.isEmpty()) {
+            if (syndromesBuilder_.isEmpty()) {
+              syndromesBuilder_.dispose();
+              syndromesBuilder_ = null;
+              syndromes_ = other.syndromes_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              syndromesBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getSyndromesFieldBuilder() : null;
+            } else {
+              syndromesBuilder_.addAllMessages(other.syndromes_);
+            }
+          }
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -29787,10 +29842,16 @@ public final class OpenapiV1Class {
                 done = true;
                 break;
               case 10: {
-                input.readMessage(
-                    getSyndromesFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
+                openapiV1.OpenapiV1Class.BotTongueSyndromes m =
+                    input.readMessage(
+                        openapiV1.OpenapiV1Class.BotTongueSyndromes.parser(),
+                        extensionRegistry);
+                if (syndromesBuilder_ == null) {
+                  ensureSyndromesIsMutable();
+                  syndromes_.add(m);
+                } else {
+                  syndromesBuilder_.addMessage(m);
+                }
                 break;
               } // case 10
               default: {
@@ -29810,118 +29871,239 @@ public final class OpenapiV1Class {
       }
       private int bitField0_;
 
-      private openapiV1.OpenapiV1Class.BotTongueSyndromes syndromes_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          openapiV1.OpenapiV1Class.BotTongueSyndromes, openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder, openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder> syndromesBuilder_;
-      /**
-       * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
-       * @return Whether the syndromes field is set.
-       */
-      public boolean hasSyndromes() {
-        return ((bitField0_ & 0x00000001) != 0);
+      private java.util.List<openapiV1.OpenapiV1Class.BotTongueSyndromes> syndromes_ =
+        java.util.Collections.emptyList();
+      private void ensureSyndromesIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          syndromes_ = new java.util.ArrayList<openapiV1.OpenapiV1Class.BotTongueSyndromes>(syndromes_);
+          bitField0_ |= 0x00000001;
+         }
       }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          openapiV1.OpenapiV1Class.BotTongueSyndromes, openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder, openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder> syndromesBuilder_;
+
       /**
-       * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
-       * @return The syndromes.
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
        */
-      public openapiV1.OpenapiV1Class.BotTongueSyndromes getSyndromes() {
+      public java.util.List<openapiV1.OpenapiV1Class.BotTongueSyndromes> getSyndromesList() {
         if (syndromesBuilder_ == null) {
-          return syndromes_ == null ? openapiV1.OpenapiV1Class.BotTongueSyndromes.getDefaultInstance() : syndromes_;
+          return java.util.Collections.unmodifiableList(syndromes_);
         } else {
-          return syndromesBuilder_.getMessage();
+          return syndromesBuilder_.getMessageList();
         }
       }
       /**
-       * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
        */
-      public Builder setSyndromes(openapiV1.OpenapiV1Class.BotTongueSyndromes value) {
+      public int getSyndromesCount() {
+        if (syndromesBuilder_ == null) {
+          return syndromes_.size();
+        } else {
+          return syndromesBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotTongueSyndromes getSyndromes(int index) {
+        if (syndromesBuilder_ == null) {
+          return syndromes_.get(index);
+        } else {
+          return syndromesBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public Builder setSyndromes(
+          int index, openapiV1.OpenapiV1Class.BotTongueSyndromes value) {
         if (syndromesBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          syndromes_ = value;
+          ensureSyndromesIsMutable();
+          syndromes_.set(index, value);
+          onChanged();
         } else {
-          syndromesBuilder_.setMessage(value);
+          syndromesBuilder_.setMessage(index, value);
         }
-        bitField0_ |= 0x00000001;
-        onChanged();
         return this;
       }
       /**
-       * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
        */
       public Builder setSyndromes(
+          int index, openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder builderForValue) {
+        if (syndromesBuilder_ == null) {
+          ensureSyndromesIsMutable();
+          syndromes_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          syndromesBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public Builder addSyndromes(openapiV1.OpenapiV1Class.BotTongueSyndromes value) {
+        if (syndromesBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSyndromesIsMutable();
+          syndromes_.add(value);
+          onChanged();
+        } else {
+          syndromesBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public Builder addSyndromes(
+          int index, openapiV1.OpenapiV1Class.BotTongueSyndromes value) {
+        if (syndromesBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSyndromesIsMutable();
+          syndromes_.add(index, value);
+          onChanged();
+        } else {
+          syndromesBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public Builder addSyndromes(
           openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder builderForValue) {
         if (syndromesBuilder_ == null) {
-          syndromes_ = builderForValue.build();
+          ensureSyndromesIsMutable();
+          syndromes_.add(builderForValue.build());
+          onChanged();
         } else {
-          syndromesBuilder_.setMessage(builderForValue.build());
+          syndromesBuilder_.addMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
-        onChanged();
         return this;
       }
       /**
-       * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
        */
-      public Builder mergeSyndromes(openapiV1.OpenapiV1Class.BotTongueSyndromes value) {
+      public Builder addSyndromes(
+          int index, openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder builderForValue) {
         if (syndromesBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            syndromes_ != null &&
-            syndromes_ != openapiV1.OpenapiV1Class.BotTongueSyndromes.getDefaultInstance()) {
-            getSyndromesBuilder().mergeFrom(value);
-          } else {
-            syndromes_ = value;
-          }
+          ensureSyndromesIsMutable();
+          syndromes_.add(index, builderForValue.build());
+          onChanged();
         } else {
-          syndromesBuilder_.mergeFrom(value);
+          syndromesBuilder_.addMessage(index, builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
-        onChanged();
         return this;
       }
       /**
-       * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public Builder addAllSyndromes(
+          java.lang.Iterable<? extends openapiV1.OpenapiV1Class.BotTongueSyndromes> values) {
+        if (syndromesBuilder_ == null) {
+          ensureSyndromesIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, syndromes_);
+          onChanged();
+        } else {
+          syndromesBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
        */
       public Builder clearSyndromes() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        syndromes_ = null;
-        if (syndromesBuilder_ != null) {
-          syndromesBuilder_.dispose();
-          syndromesBuilder_ = null;
+        if (syndromesBuilder_ == null) {
+          syndromes_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          syndromesBuilder_.clear();
         }
-        onChanged();
         return this;
       }
       /**
-       * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
        */
-      public openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder getSyndromesBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return getSyndromesFieldBuilder().getBuilder();
+      public Builder removeSyndromes(int index) {
+        if (syndromesBuilder_ == null) {
+          ensureSyndromesIsMutable();
+          syndromes_.remove(index);
+          onChanged();
+        } else {
+          syndromesBuilder_.remove(index);
+        }
+        return this;
       }
       /**
-       * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
        */
-      public openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder getSyndromesOrBuilder() {
-        if (syndromesBuilder_ != null) {
-          return syndromesBuilder_.getMessageOrBuilder();
-        } else {
-          return syndromes_ == null ?
-              openapiV1.OpenapiV1Class.BotTongueSyndromes.getDefaultInstance() : syndromes_;
+      public openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder getSyndromesBuilder(
+          int index) {
+        return getSyndromesFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder getSyndromesOrBuilder(
+          int index) {
+        if (syndromesBuilder_ == null) {
+          return syndromes_.get(index);  } else {
+          return syndromesBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>.openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
        */
-      private com.google.protobuf.SingleFieldBuilderV3<
+      public java.util.List<? extends openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder> 
+           getSyndromesOrBuilderList() {
+        if (syndromesBuilder_ != null) {
+          return syndromesBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(syndromes_);
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder addSyndromesBuilder() {
+        return getSyndromesFieldBuilder().addBuilder(
+            openapiV1.OpenapiV1Class.BotTongueSyndromes.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder addSyndromesBuilder(
+          int index) {
+        return getSyndromesFieldBuilder().addBuilder(
+            index, openapiV1.OpenapiV1Class.BotTongueSyndromes.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public java.util.List<openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder> 
+           getSyndromesBuilderList() {
+        return getSyndromesFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
           openapiV1.OpenapiV1Class.BotTongueSyndromes, openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder, openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder> 
           getSyndromesFieldBuilder() {
         if (syndromesBuilder_ == null) {
-          syndromesBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+          syndromesBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               openapiV1.OpenapiV1Class.BotTongueSyndromes, openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder, openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder>(
-                  getSyndromes(),
+                  syndromes_,
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           syndromes_ = null;
@@ -33565,7 +33747,7 @@ public final class OpenapiV1Class {
       "\r\n\005score\030\001 \001(\002\022\017\n\007GB_code\030\002 \001(\t\022\014\n\004name\030" +
       "\003 \001(\t\"I\n\023BotTongueAlgoResult\0222\n\016bigField" +
       "Record\030\001 \001(\0132\032.openapi.v1.BigFieldRecord" +
-      "\"C\n\016BigFieldRecord\0221\n\tsyndromes\030\001 \001(\0132\036." +
+      "\"C\n\016BigFieldRecord\0221\n\tsyndromes\030\001 \003(\0132\036." +
       "openapi.v1.BotTongueSyndromes\"\260\001\n\022BotTon" +
       "gueSyndromes\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t" +
       "\022,\n\013diseaseList\030\003 \003(\0132\027.openapi.v1.Disea" +

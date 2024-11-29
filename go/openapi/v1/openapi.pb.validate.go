@@ -3366,33 +3366,38 @@ func (m *BigFieldRecord) validate(all bool) error {
 
 	var errors []error
 
-	if all {
-		switch v := interface{}(m.GetSyndromes()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, BigFieldRecordValidationError{
-					field:  "Syndromes",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
+	for idx, item := range m.GetSyndromes() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, BigFieldRecordValidationError{
+						field:  fmt.Sprintf("Syndromes[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, BigFieldRecordValidationError{
+						field:  fmt.Sprintf("Syndromes[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
 			}
-		case interface{ Validate() error }:
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				errors = append(errors, BigFieldRecordValidationError{
-					field:  "Syndromes",
+				return BigFieldRecordValidationError{
+					field:  fmt.Sprintf("Syndromes[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
-				})
+				}
 			}
 		}
-	} else if v, ok := interface{}(m.GetSyndromes()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return BigFieldRecordValidationError{
-				field:  "Syndromes",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
+
 	}
 
 	if len(errors) > 0 {
