@@ -38503,6 +38503,11 @@
 		},
 		"mechanism_model_configConfigItems": {
 			"properties": {
+				"auto_generate": {
+					"format": "int64",
+					"title": "是否自动生成报告",
+					"type": "string"
+				},
 				"auto_publish": {
 					"format": "int64",
 					"title": "是否自动发布",

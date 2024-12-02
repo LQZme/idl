@@ -1071,6 +1071,8 @@ func (m *ConfigItems) validate(all bool) error {
 
 	// no validation rules for AutoPublish
 
+	// no validation rules for AutoGenerate
+
 	if len(errors) > 0 {
 		return ConfigItemsMultiError(errors)
 	}
