@@ -170,8 +170,13 @@ message  ExternalTreatment {
   string recommend_course = 4;
   string remark = 5;
   string source = 6;
-  string main_acupoint = 7;
-  string matching_acupoint = 8;
+  repeated Acupoint main_acupoint = 7;
+  repeated Acupoint matching_acupoint = 8;
+}
+
+message Acupoint {
+  string name = 1;
+  string code = 2;
 }
 
 message DisplayPrescriptionInfo {
