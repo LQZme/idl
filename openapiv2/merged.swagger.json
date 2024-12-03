@@ -55787,6 +55787,37 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationExternalTreatment": {
+			"properties": {
+				"disease": {
+					"title": "病名",
+					"type": "string"
+				},
+				"main_acupoint": {
+					"type": "string"
+				},
+				"matching_acupoint": {
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"recommend_action": {
+					"type": "string"
+				},
+				"recommend_course": {
+					"type": "string"
+				},
+				"remark": {
+					"type": "string"
+				},
+				"source": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationGetLastChecksStatusResponse": {
 			"properties": {
 				"items": {
@@ -55951,11 +55982,8 @@
 					"type": "array"
 				},
 				"external_treatment": {
-					"items": {
-						"type": "string"
-					},
-					"title": "外治方案",
-					"type": "array"
+					"$ref": "#/definitions/qibo_consultationExternalTreatment",
+					"title": "外治方案"
 				},
 				"external_treats": {
 					"items": {

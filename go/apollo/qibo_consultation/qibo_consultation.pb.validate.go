@@ -1542,6 +1542,35 @@ func (m *Recommend) validate(all bool) error {
 
 	}
 
+	if all {
+		switch v := interface{}(m.GetExternalTreatment()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, RecommendValidationError{
+					field:  "ExternalTreatment",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, RecommendValidationError{
+					field:  "ExternalTreatment",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetExternalTreatment()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return RecommendValidationError{
+				field:  "ExternalTreatment",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
 	for idx, item := range m.GetPrescriptionInfo() {
 		_, _ = idx, item
 
@@ -1724,6 +1753,124 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = RecommendValidationError{}
+
+// Validate checks the field values on ExternalTreatment with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *ExternalTreatment) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalTreatment with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ExternalTreatmentMultiError, or nil if none found.
+func (m *ExternalTreatment) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalTreatment) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Disease
+
+	// no validation rules for RecommendAction
+
+	// no validation rules for RecommendCourse
+
+	// no validation rules for Remark
+
+	// no validation rules for Source
+
+	// no validation rules for MainAcupoint
+
+	// no validation rules for MatchingAcupoint
+
+	if len(errors) > 0 {
+		return ExternalTreatmentMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalTreatmentMultiError is an error wrapping multiple validation errors
+// returned by ExternalTreatment.ValidateAll() if the designated constraints
+// aren't met.
+type ExternalTreatmentMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalTreatmentMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalTreatmentMultiError) AllErrors() []error { return m }
+
+// ExternalTreatmentValidationError is the validation error returned by
+// ExternalTreatment.Validate if the designated constraints aren't met.
+type ExternalTreatmentValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalTreatmentValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalTreatmentValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalTreatmentValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalTreatmentValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalTreatmentValidationError) ErrorName() string {
+	return "ExternalTreatmentValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalTreatmentValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalTreatment.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalTreatmentValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalTreatmentValidationError{}
 
 // Validate checks the field values on DisplayPrescriptionInfo with the rules
 // defined in the proto definition for this message. If any rules are
