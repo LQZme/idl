@@ -20655,28 +20655,52 @@ public final class QiboConsultationClass {
         getSourceBytes();
 
     /**
-     * <code>string main_acupoint = 7;</code>
-     * @return The mainAcupoint.
+     * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
      */
-    java.lang.String getMainAcupoint();
+    java.util.List<apollo.qibo_consultation.QiboConsultationClass.Acupoint> 
+        getMainAcupointList();
     /**
-     * <code>string main_acupoint = 7;</code>
-     * @return The bytes for mainAcupoint.
+     * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
      */
-    com.google.protobuf.ByteString
-        getMainAcupointBytes();
+    apollo.qibo_consultation.QiboConsultationClass.Acupoint getMainAcupoint(int index);
+    /**
+     * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+     */
+    int getMainAcupointCount();
+    /**
+     * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+     */
+    java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder> 
+        getMainAcupointOrBuilderList();
+    /**
+     * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+     */
+    apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder getMainAcupointOrBuilder(
+        int index);
 
     /**
-     * <code>string matching_acupoint = 8;</code>
-     * @return The matchingAcupoint.
+     * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
      */
-    java.lang.String getMatchingAcupoint();
+    java.util.List<apollo.qibo_consultation.QiboConsultationClass.Acupoint> 
+        getMatchingAcupointList();
     /**
-     * <code>string matching_acupoint = 8;</code>
-     * @return The bytes for matchingAcupoint.
+     * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
      */
-    com.google.protobuf.ByteString
-        getMatchingAcupointBytes();
+    apollo.qibo_consultation.QiboConsultationClass.Acupoint getMatchingAcupoint(int index);
+    /**
+     * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+     */
+    int getMatchingAcupointCount();
+    /**
+     * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+     */
+    java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder> 
+        getMatchingAcupointOrBuilderList();
+    /**
+     * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+     */
+    apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder getMatchingAcupointOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code apollo.qibo_consultation.ExternalTreatment}
@@ -20697,8 +20721,8 @@ public final class QiboConsultationClass {
       recommendCourse_ = "";
       remark_ = "";
       source_ = "";
-      mainAcupoint_ = "";
-      matchingAcupoint_ = "";
+      mainAcupoint_ = java.util.Collections.emptyList();
+      matchingAcupoint_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -20973,80 +20997,84 @@ public final class QiboConsultationClass {
 
     public static final int MAIN_ACUPOINT_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object mainAcupoint_ = "";
+    private java.util.List<apollo.qibo_consultation.QiboConsultationClass.Acupoint> mainAcupoint_;
     /**
-     * <code>string main_acupoint = 7;</code>
-     * @return The mainAcupoint.
+     * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
      */
     @java.lang.Override
-    public java.lang.String getMainAcupoint() {
-      java.lang.Object ref = mainAcupoint_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        mainAcupoint_ = s;
-        return s;
-      }
+    public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Acupoint> getMainAcupointList() {
+      return mainAcupoint_;
     }
     /**
-     * <code>string main_acupoint = 7;</code>
-     * @return The bytes for mainAcupoint.
+     * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMainAcupointBytes() {
-      java.lang.Object ref = mainAcupoint_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        mainAcupoint_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder> 
+        getMainAcupointOrBuilderList() {
+      return mainAcupoint_;
+    }
+    /**
+     * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+     */
+    @java.lang.Override
+    public int getMainAcupointCount() {
+      return mainAcupoint_.size();
+    }
+    /**
+     * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+     */
+    @java.lang.Override
+    public apollo.qibo_consultation.QiboConsultationClass.Acupoint getMainAcupoint(int index) {
+      return mainAcupoint_.get(index);
+    }
+    /**
+     * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+     */
+    @java.lang.Override
+    public apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder getMainAcupointOrBuilder(
+        int index) {
+      return mainAcupoint_.get(index);
     }
 
     public static final int MATCHING_ACUPOINT_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object matchingAcupoint_ = "";
+    private java.util.List<apollo.qibo_consultation.QiboConsultationClass.Acupoint> matchingAcupoint_;
     /**
-     * <code>string matching_acupoint = 8;</code>
-     * @return The matchingAcupoint.
+     * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
      */
     @java.lang.Override
-    public java.lang.String getMatchingAcupoint() {
-      java.lang.Object ref = matchingAcupoint_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        matchingAcupoint_ = s;
-        return s;
-      }
+    public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Acupoint> getMatchingAcupointList() {
+      return matchingAcupoint_;
     }
     /**
-     * <code>string matching_acupoint = 8;</code>
-     * @return The bytes for matchingAcupoint.
+     * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMatchingAcupointBytes() {
-      java.lang.Object ref = matchingAcupoint_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        matchingAcupoint_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder> 
+        getMatchingAcupointOrBuilderList() {
+      return matchingAcupoint_;
+    }
+    /**
+     * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+     */
+    @java.lang.Override
+    public int getMatchingAcupointCount() {
+      return matchingAcupoint_.size();
+    }
+    /**
+     * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+     */
+    @java.lang.Override
+    public apollo.qibo_consultation.QiboConsultationClass.Acupoint getMatchingAcupoint(int index) {
+      return matchingAcupoint_.get(index);
+    }
+    /**
+     * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+     */
+    @java.lang.Override
+    public apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder getMatchingAcupointOrBuilder(
+        int index) {
+      return matchingAcupoint_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -21081,11 +21109,11 @@ public final class QiboConsultationClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(source_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, source_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mainAcupoint_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, mainAcupoint_);
+      for (int i = 0; i < mainAcupoint_.size(); i++) {
+        output.writeMessage(7, mainAcupoint_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(matchingAcupoint_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, matchingAcupoint_);
+      for (int i = 0; i < matchingAcupoint_.size(); i++) {
+        output.writeMessage(8, matchingAcupoint_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -21114,11 +21142,13 @@ public final class QiboConsultationClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(source_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, source_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mainAcupoint_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, mainAcupoint_);
+      for (int i = 0; i < mainAcupoint_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(7, mainAcupoint_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(matchingAcupoint_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, matchingAcupoint_);
+      for (int i = 0; i < matchingAcupoint_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(8, matchingAcupoint_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -21147,10 +21177,10 @@ public final class QiboConsultationClass {
           .equals(other.getRemark())) return false;
       if (!getSource()
           .equals(other.getSource())) return false;
-      if (!getMainAcupoint()
-          .equals(other.getMainAcupoint())) return false;
-      if (!getMatchingAcupoint()
-          .equals(other.getMatchingAcupoint())) return false;
+      if (!getMainAcupointList()
+          .equals(other.getMainAcupointList())) return false;
+      if (!getMatchingAcupointList()
+          .equals(other.getMatchingAcupointList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -21174,10 +21204,14 @@ public final class QiboConsultationClass {
       hash = (53 * hash) + getRemark().hashCode();
       hash = (37 * hash) + SOURCE_FIELD_NUMBER;
       hash = (53 * hash) + getSource().hashCode();
-      hash = (37 * hash) + MAIN_ACUPOINT_FIELD_NUMBER;
-      hash = (53 * hash) + getMainAcupoint().hashCode();
-      hash = (37 * hash) + MATCHING_ACUPOINT_FIELD_NUMBER;
-      hash = (53 * hash) + getMatchingAcupoint().hashCode();
+      if (getMainAcupointCount() > 0) {
+        hash = (37 * hash) + MAIN_ACUPOINT_FIELD_NUMBER;
+        hash = (53 * hash) + getMainAcupointList().hashCode();
+      }
+      if (getMatchingAcupointCount() > 0) {
+        hash = (37 * hash) + MATCHING_ACUPOINT_FIELD_NUMBER;
+        hash = (53 * hash) + getMatchingAcupointList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -21315,8 +21349,20 @@ public final class QiboConsultationClass {
         recommendCourse_ = "";
         remark_ = "";
         source_ = "";
-        mainAcupoint_ = "";
-        matchingAcupoint_ = "";
+        if (mainAcupointBuilder_ == null) {
+          mainAcupoint_ = java.util.Collections.emptyList();
+        } else {
+          mainAcupoint_ = null;
+          mainAcupointBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000040);
+        if (matchingAcupointBuilder_ == null) {
+          matchingAcupoint_ = java.util.Collections.emptyList();
+        } else {
+          matchingAcupoint_ = null;
+          matchingAcupointBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000080);
         return this;
       }
 
@@ -21343,9 +21389,31 @@ public final class QiboConsultationClass {
       @java.lang.Override
       public apollo.qibo_consultation.QiboConsultationClass.ExternalTreatment buildPartial() {
         apollo.qibo_consultation.QiboConsultationClass.ExternalTreatment result = new apollo.qibo_consultation.QiboConsultationClass.ExternalTreatment(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.qibo_consultation.QiboConsultationClass.ExternalTreatment result) {
+        if (mainAcupointBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0)) {
+            mainAcupoint_ = java.util.Collections.unmodifiableList(mainAcupoint_);
+            bitField0_ = (bitField0_ & ~0x00000040);
+          }
+          result.mainAcupoint_ = mainAcupoint_;
+        } else {
+          result.mainAcupoint_ = mainAcupointBuilder_.build();
+        }
+        if (matchingAcupointBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0)) {
+            matchingAcupoint_ = java.util.Collections.unmodifiableList(matchingAcupoint_);
+            bitField0_ = (bitField0_ & ~0x00000080);
+          }
+          result.matchingAcupoint_ = matchingAcupoint_;
+        } else {
+          result.matchingAcupoint_ = matchingAcupointBuilder_.build();
+        }
       }
 
       private void buildPartial0(apollo.qibo_consultation.QiboConsultationClass.ExternalTreatment result) {
@@ -21367,12 +21435,6 @@ public final class QiboConsultationClass {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.source_ = source_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.mainAcupoint_ = mainAcupoint_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.matchingAcupoint_ = matchingAcupoint_;
         }
       }
 
@@ -21450,15 +21512,57 @@ public final class QiboConsultationClass {
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (!other.getMainAcupoint().isEmpty()) {
-          mainAcupoint_ = other.mainAcupoint_;
-          bitField0_ |= 0x00000040;
-          onChanged();
+        if (mainAcupointBuilder_ == null) {
+          if (!other.mainAcupoint_.isEmpty()) {
+            if (mainAcupoint_.isEmpty()) {
+              mainAcupoint_ = other.mainAcupoint_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+            } else {
+              ensureMainAcupointIsMutable();
+              mainAcupoint_.addAll(other.mainAcupoint_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.mainAcupoint_.isEmpty()) {
+            if (mainAcupointBuilder_.isEmpty()) {
+              mainAcupointBuilder_.dispose();
+              mainAcupointBuilder_ = null;
+              mainAcupoint_ = other.mainAcupoint_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+              mainAcupointBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getMainAcupointFieldBuilder() : null;
+            } else {
+              mainAcupointBuilder_.addAllMessages(other.mainAcupoint_);
+            }
+          }
         }
-        if (!other.getMatchingAcupoint().isEmpty()) {
-          matchingAcupoint_ = other.matchingAcupoint_;
-          bitField0_ |= 0x00000080;
-          onChanged();
+        if (matchingAcupointBuilder_ == null) {
+          if (!other.matchingAcupoint_.isEmpty()) {
+            if (matchingAcupoint_.isEmpty()) {
+              matchingAcupoint_ = other.matchingAcupoint_;
+              bitField0_ = (bitField0_ & ~0x00000080);
+            } else {
+              ensureMatchingAcupointIsMutable();
+              matchingAcupoint_.addAll(other.matchingAcupoint_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.matchingAcupoint_.isEmpty()) {
+            if (matchingAcupointBuilder_.isEmpty()) {
+              matchingAcupointBuilder_.dispose();
+              matchingAcupointBuilder_ = null;
+              matchingAcupoint_ = other.matchingAcupoint_;
+              bitField0_ = (bitField0_ & ~0x00000080);
+              matchingAcupointBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getMatchingAcupointFieldBuilder() : null;
+            } else {
+              matchingAcupointBuilder_.addAllMessages(other.matchingAcupoint_);
+            }
+          }
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -21517,13 +21621,29 @@ public final class QiboConsultationClass {
                 break;
               } // case 50
               case 58: {
-                mainAcupoint_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                apollo.qibo_consultation.QiboConsultationClass.Acupoint m =
+                    input.readMessage(
+                        apollo.qibo_consultation.QiboConsultationClass.Acupoint.parser(),
+                        extensionRegistry);
+                if (mainAcupointBuilder_ == null) {
+                  ensureMainAcupointIsMutable();
+                  mainAcupoint_.add(m);
+                } else {
+                  mainAcupointBuilder_.addMessage(m);
+                }
                 break;
               } // case 58
               case 66: {
-                matchingAcupoint_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                apollo.qibo_consultation.QiboConsultationClass.Acupoint m =
+                    input.readMessage(
+                        apollo.qibo_consultation.QiboConsultationClass.Acupoint.parser(),
+                        extensionRegistry);
+                if (matchingAcupointBuilder_ == null) {
+                  ensureMatchingAcupointIsMutable();
+                  matchingAcupoint_.add(m);
+                } else {
+                  matchingAcupointBuilder_.addMessage(m);
+                }
                 break;
               } // case 66
               default: {
@@ -22015,148 +22135,484 @@ public final class QiboConsultationClass {
         return this;
       }
 
-      private java.lang.Object mainAcupoint_ = "";
-      /**
-       * <code>string main_acupoint = 7;</code>
-       * @return The mainAcupoint.
-       */
-      public java.lang.String getMainAcupoint() {
-        java.lang.Object ref = mainAcupoint_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          mainAcupoint_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string main_acupoint = 7;</code>
-       * @return The bytes for mainAcupoint.
-       */
-      public com.google.protobuf.ByteString
-          getMainAcupointBytes() {
-        java.lang.Object ref = mainAcupoint_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          mainAcupoint_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string main_acupoint = 7;</code>
-       * @param value The mainAcupoint to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMainAcupoint(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        mainAcupoint_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string main_acupoint = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMainAcupoint() {
-        mainAcupoint_ = getDefaultInstance().getMainAcupoint();
-        bitField0_ = (bitField0_ & ~0x00000040);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string main_acupoint = 7;</code>
-       * @param value The bytes for mainAcupoint to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMainAcupointBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        mainAcupoint_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
+      private java.util.List<apollo.qibo_consultation.QiboConsultationClass.Acupoint> mainAcupoint_ =
+        java.util.Collections.emptyList();
+      private void ensureMainAcupointIsMutable() {
+        if (!((bitField0_ & 0x00000040) != 0)) {
+          mainAcupoint_ = new java.util.ArrayList<apollo.qibo_consultation.QiboConsultationClass.Acupoint>(mainAcupoint_);
+          bitField0_ |= 0x00000040;
+         }
       }
 
-      private java.lang.Object matchingAcupoint_ = "";
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.qibo_consultation.QiboConsultationClass.Acupoint, apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder, apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder> mainAcupointBuilder_;
+
       /**
-       * <code>string matching_acupoint = 8;</code>
-       * @return The matchingAcupoint.
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
        */
-      public java.lang.String getMatchingAcupoint() {
-        java.lang.Object ref = matchingAcupoint_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          matchingAcupoint_ = s;
-          return s;
+      public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Acupoint> getMainAcupointList() {
+        if (mainAcupointBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(mainAcupoint_);
         } else {
-          return (java.lang.String) ref;
+          return mainAcupointBuilder_.getMessageList();
         }
       }
       /**
-       * <code>string matching_acupoint = 8;</code>
-       * @return The bytes for matchingAcupoint.
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
        */
-      public com.google.protobuf.ByteString
-          getMatchingAcupointBytes() {
-        java.lang.Object ref = matchingAcupoint_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          matchingAcupoint_ = b;
-          return b;
+      public int getMainAcupointCount() {
+        if (mainAcupointBuilder_ == null) {
+          return mainAcupoint_.size();
         } else {
-          return (com.google.protobuf.ByteString) ref;
+          return mainAcupointBuilder_.getCount();
         }
       }
       /**
-       * <code>string matching_acupoint = 8;</code>
-       * @param value The matchingAcupoint to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Acupoint getMainAcupoint(int index) {
+        if (mainAcupointBuilder_ == null) {
+          return mainAcupoint_.get(index);
+        } else {
+          return mainAcupointBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public Builder setMainAcupoint(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Acupoint value) {
+        if (mainAcupointBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMainAcupointIsMutable();
+          mainAcupoint_.set(index, value);
+          onChanged();
+        } else {
+          mainAcupointBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public Builder setMainAcupoint(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder builderForValue) {
+        if (mainAcupointBuilder_ == null) {
+          ensureMainAcupointIsMutable();
+          mainAcupoint_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          mainAcupointBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public Builder addMainAcupoint(apollo.qibo_consultation.QiboConsultationClass.Acupoint value) {
+        if (mainAcupointBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMainAcupointIsMutable();
+          mainAcupoint_.add(value);
+          onChanged();
+        } else {
+          mainAcupointBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public Builder addMainAcupoint(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Acupoint value) {
+        if (mainAcupointBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMainAcupointIsMutable();
+          mainAcupoint_.add(index, value);
+          onChanged();
+        } else {
+          mainAcupointBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public Builder addMainAcupoint(
+          apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder builderForValue) {
+        if (mainAcupointBuilder_ == null) {
+          ensureMainAcupointIsMutable();
+          mainAcupoint_.add(builderForValue.build());
+          onChanged();
+        } else {
+          mainAcupointBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public Builder addMainAcupoint(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder builderForValue) {
+        if (mainAcupointBuilder_ == null) {
+          ensureMainAcupointIsMutable();
+          mainAcupoint_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          mainAcupointBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public Builder addAllMainAcupoint(
+          java.lang.Iterable<? extends apollo.qibo_consultation.QiboConsultationClass.Acupoint> values) {
+        if (mainAcupointBuilder_ == null) {
+          ensureMainAcupointIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, mainAcupoint_);
+          onChanged();
+        } else {
+          mainAcupointBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public Builder clearMainAcupoint() {
+        if (mainAcupointBuilder_ == null) {
+          mainAcupoint_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000040);
+          onChanged();
+        } else {
+          mainAcupointBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public Builder removeMainAcupoint(int index) {
+        if (mainAcupointBuilder_ == null) {
+          ensureMainAcupointIsMutable();
+          mainAcupoint_.remove(index);
+          onChanged();
+        } else {
+          mainAcupointBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder getMainAcupointBuilder(
+          int index) {
+        return getMainAcupointFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder getMainAcupointOrBuilder(
+          int index) {
+        if (mainAcupointBuilder_ == null) {
+          return mainAcupoint_.get(index);  } else {
+          return mainAcupointBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder> 
+           getMainAcupointOrBuilderList() {
+        if (mainAcupointBuilder_ != null) {
+          return mainAcupointBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(mainAcupoint_);
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder addMainAcupointBuilder() {
+        return getMainAcupointFieldBuilder().addBuilder(
+            apollo.qibo_consultation.QiboConsultationClass.Acupoint.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder addMainAcupointBuilder(
+          int index) {
+        return getMainAcupointFieldBuilder().addBuilder(
+            index, apollo.qibo_consultation.QiboConsultationClass.Acupoint.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint main_acupoint = 7;</code>
+       */
+      public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder> 
+           getMainAcupointBuilderList() {
+        return getMainAcupointFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.qibo_consultation.QiboConsultationClass.Acupoint, apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder, apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder> 
+          getMainAcupointFieldBuilder() {
+        if (mainAcupointBuilder_ == null) {
+          mainAcupointBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.qibo_consultation.QiboConsultationClass.Acupoint, apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder, apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder>(
+                  mainAcupoint_,
+                  ((bitField0_ & 0x00000040) != 0),
+                  getParentForChildren(),
+                  isClean());
+          mainAcupoint_ = null;
+        }
+        return mainAcupointBuilder_;
+      }
+
+      private java.util.List<apollo.qibo_consultation.QiboConsultationClass.Acupoint> matchingAcupoint_ =
+        java.util.Collections.emptyList();
+      private void ensureMatchingAcupointIsMutable() {
+        if (!((bitField0_ & 0x00000080) != 0)) {
+          matchingAcupoint_ = new java.util.ArrayList<apollo.qibo_consultation.QiboConsultationClass.Acupoint>(matchingAcupoint_);
+          bitField0_ |= 0x00000080;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.qibo_consultation.QiboConsultationClass.Acupoint, apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder, apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder> matchingAcupointBuilder_;
+
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Acupoint> getMatchingAcupointList() {
+        if (matchingAcupointBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(matchingAcupoint_);
+        } else {
+          return matchingAcupointBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public int getMatchingAcupointCount() {
+        if (matchingAcupointBuilder_ == null) {
+          return matchingAcupoint_.size();
+        } else {
+          return matchingAcupointBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Acupoint getMatchingAcupoint(int index) {
+        if (matchingAcupointBuilder_ == null) {
+          return matchingAcupoint_.get(index);
+        } else {
+          return matchingAcupointBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
        */
       public Builder setMatchingAcupoint(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        matchingAcupoint_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
+          int index, apollo.qibo_consultation.QiboConsultationClass.Acupoint value) {
+        if (matchingAcupointBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMatchingAcupointIsMutable();
+          matchingAcupoint_.set(index, value);
+          onChanged();
+        } else {
+          matchingAcupointBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
-       * <code>string matching_acupoint = 8;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public Builder setMatchingAcupoint(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder builderForValue) {
+        if (matchingAcupointBuilder_ == null) {
+          ensureMatchingAcupointIsMutable();
+          matchingAcupoint_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          matchingAcupointBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public Builder addMatchingAcupoint(apollo.qibo_consultation.QiboConsultationClass.Acupoint value) {
+        if (matchingAcupointBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMatchingAcupointIsMutable();
+          matchingAcupoint_.add(value);
+          onChanged();
+        } else {
+          matchingAcupointBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public Builder addMatchingAcupoint(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Acupoint value) {
+        if (matchingAcupointBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMatchingAcupointIsMutable();
+          matchingAcupoint_.add(index, value);
+          onChanged();
+        } else {
+          matchingAcupointBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public Builder addMatchingAcupoint(
+          apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder builderForValue) {
+        if (matchingAcupointBuilder_ == null) {
+          ensureMatchingAcupointIsMutable();
+          matchingAcupoint_.add(builderForValue.build());
+          onChanged();
+        } else {
+          matchingAcupointBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public Builder addMatchingAcupoint(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder builderForValue) {
+        if (matchingAcupointBuilder_ == null) {
+          ensureMatchingAcupointIsMutable();
+          matchingAcupoint_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          matchingAcupointBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public Builder addAllMatchingAcupoint(
+          java.lang.Iterable<? extends apollo.qibo_consultation.QiboConsultationClass.Acupoint> values) {
+        if (matchingAcupointBuilder_ == null) {
+          ensureMatchingAcupointIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, matchingAcupoint_);
+          onChanged();
+        } else {
+          matchingAcupointBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
        */
       public Builder clearMatchingAcupoint() {
-        matchingAcupoint_ = getDefaultInstance().getMatchingAcupoint();
-        bitField0_ = (bitField0_ & ~0x00000080);
-        onChanged();
+        if (matchingAcupointBuilder_ == null) {
+          matchingAcupoint_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000080);
+          onChanged();
+        } else {
+          matchingAcupointBuilder_.clear();
+        }
         return this;
       }
       /**
-       * <code>string matching_acupoint = 8;</code>
-       * @param value The bytes for matchingAcupoint to set.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
        */
-      public Builder setMatchingAcupointBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        matchingAcupoint_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
+      public Builder removeMatchingAcupoint(int index) {
+        if (matchingAcupointBuilder_ == null) {
+          ensureMatchingAcupointIsMutable();
+          matchingAcupoint_.remove(index);
+          onChanged();
+        } else {
+          matchingAcupointBuilder_.remove(index);
+        }
         return this;
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder getMatchingAcupointBuilder(
+          int index) {
+        return getMatchingAcupointFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder getMatchingAcupointOrBuilder(
+          int index) {
+        if (matchingAcupointBuilder_ == null) {
+          return matchingAcupoint_.get(index);  } else {
+          return matchingAcupointBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder> 
+           getMatchingAcupointOrBuilderList() {
+        if (matchingAcupointBuilder_ != null) {
+          return matchingAcupointBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(matchingAcupoint_);
+        }
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder addMatchingAcupointBuilder() {
+        return getMatchingAcupointFieldBuilder().addBuilder(
+            apollo.qibo_consultation.QiboConsultationClass.Acupoint.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder addMatchingAcupointBuilder(
+          int index) {
+        return getMatchingAcupointFieldBuilder().addBuilder(
+            index, apollo.qibo_consultation.QiboConsultationClass.Acupoint.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.qibo_consultation.Acupoint matching_acupoint = 8;</code>
+       */
+      public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder> 
+           getMatchingAcupointBuilderList() {
+        return getMatchingAcupointFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.qibo_consultation.QiboConsultationClass.Acupoint, apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder, apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder> 
+          getMatchingAcupointFieldBuilder() {
+        if (matchingAcupointBuilder_ == null) {
+          matchingAcupointBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.qibo_consultation.QiboConsultationClass.Acupoint, apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder, apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder>(
+                  matchingAcupoint_,
+                  ((bitField0_ & 0x00000080) != 0),
+                  getParentForChildren(),
+                  isClean());
+          matchingAcupoint_ = null;
+        }
+        return matchingAcupointBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -22217,6 +22673,706 @@ public final class QiboConsultationClass {
 
     @java.lang.Override
     public apollo.qibo_consultation.QiboConsultationClass.ExternalTreatment getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface AcupointOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.qibo_consultation.Acupoint)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string name = 1;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <code>string name = 1;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <code>string code = 2;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.qibo_consultation.Acupoint}
+   */
+  public static final class Acupoint extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.qibo_consultation.Acupoint)
+      AcupointOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use Acupoint.newBuilder() to construct.
+    private Acupoint(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private Acupoint() {
+      name_ = "";
+      code_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new Acupoint();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_Acupoint_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_Acupoint_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.qibo_consultation.QiboConsultationClass.Acupoint.class, apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder.class);
+    }
+
+    public static final int NAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <code>string name = 1;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string name = 1;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <code>string code = 2;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, code_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.qibo_consultation.QiboConsultationClass.Acupoint)) {
+        return super.equals(obj);
+      }
+      apollo.qibo_consultation.QiboConsultationClass.Acupoint other = (apollo.qibo_consultation.QiboConsultationClass.Acupoint) obj;
+
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.qibo_consultation.QiboConsultationClass.Acupoint parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.qibo_consultation.QiboConsultationClass.Acupoint parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.qibo_consultation.QiboConsultationClass.Acupoint parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.qibo_consultation.QiboConsultationClass.Acupoint parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.qibo_consultation.QiboConsultationClass.Acupoint parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.qibo_consultation.QiboConsultationClass.Acupoint parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.qibo_consultation.QiboConsultationClass.Acupoint parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.qibo_consultation.QiboConsultationClass.Acupoint parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.qibo_consultation.QiboConsultationClass.Acupoint parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.qibo_consultation.QiboConsultationClass.Acupoint parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.qibo_consultation.QiboConsultationClass.Acupoint parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.qibo_consultation.QiboConsultationClass.Acupoint parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.qibo_consultation.QiboConsultationClass.Acupoint prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.qibo_consultation.Acupoint}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.qibo_consultation.Acupoint)
+        apollo.qibo_consultation.QiboConsultationClass.AcupointOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_Acupoint_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_Acupoint_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.qibo_consultation.QiboConsultationClass.Acupoint.class, apollo.qibo_consultation.QiboConsultationClass.Acupoint.Builder.class);
+      }
+
+      // Construct using apollo.qibo_consultation.QiboConsultationClass.Acupoint.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        name_ = "";
+        code_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_Acupoint_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.qibo_consultation.QiboConsultationClass.Acupoint getDefaultInstanceForType() {
+        return apollo.qibo_consultation.QiboConsultationClass.Acupoint.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.qibo_consultation.QiboConsultationClass.Acupoint build() {
+        apollo.qibo_consultation.QiboConsultationClass.Acupoint result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.qibo_consultation.QiboConsultationClass.Acupoint buildPartial() {
+        apollo.qibo_consultation.QiboConsultationClass.Acupoint result = new apollo.qibo_consultation.QiboConsultationClass.Acupoint(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.qibo_consultation.QiboConsultationClass.Acupoint result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.code_ = code_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.qibo_consultation.QiboConsultationClass.Acupoint) {
+          return mergeFrom((apollo.qibo_consultation.QiboConsultationClass.Acupoint)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.qibo_consultation.QiboConsultationClass.Acupoint other) {
+        if (other == apollo.qibo_consultation.QiboConsultationClass.Acupoint.getDefaultInstance()) return this;
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object name_ = "";
+      /**
+       * <code>string name = 1;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object code_ = "";
+      /**
+       * <code>string code = 2;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string code = 2;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string code = 2;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 2;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.qibo_consultation.Acupoint)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.qibo_consultation.Acupoint)
+    private static final apollo.qibo_consultation.QiboConsultationClass.Acupoint DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.qibo_consultation.QiboConsultationClass.Acupoint();
+    }
+
+    public static apollo.qibo_consultation.QiboConsultationClass.Acupoint getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<Acupoint>
+        PARSER = new com.google.protobuf.AbstractParser<Acupoint>() {
+      @java.lang.Override
+      public Acupoint parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<Acupoint> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<Acupoint> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.qibo_consultation.QiboConsultationClass.Acupoint getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -34834,6 +35990,11 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_qibo_consultation_ExternalTreatment_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_qibo_consultation_Acupoint_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_qibo_consultation_Acupoint_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_qibo_consultation_DisplayPrescriptionInfo_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -34968,79 +36129,82 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "lse_pattern\030\022 \003(\t\022\016\n\006coding\030\024 \003(\003\0226\n\017ext" +
       "ernal_treats\030\023 \003(\0132\035.thallo.ExternalTrea" +
       "tmentPlan\022\034\n\024symptom_presentation\030\025 \001(\t\"" +
-      "\270\001\n\021ExternalTreatment\022\014\n\004name\030\001 \001(\t\022\017\n\007d" +
+      "\200\002\n\021ExternalTreatment\022\014\n\004name\030\001 \001(\t\022\017\n\007d" +
       "isease\030\002 \001(\t\022\030\n\020recommend_action\030\003 \001(\t\022\030" +
       "\n\020recommend_course\030\004 \001(\t\022\016\n\006remark\030\005 \001(\t" +
-      "\022\016\n\006source\030\006 \001(\t\022\025\n\rmain_acupoint\030\007 \001(\t\022" +
-      "\031\n\021matching_acupoint\030\010 \001(\t\"5\n\027DisplayPre" +
-      "scriptionInfo\022\014\n\004name\030\001 \001(\t\022\014\n\004data\030\002 \001(" +
-      "\t\"\320\001\n\rDiagnosisItem\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030" +
-      "\002 \001(\t\022\r\n\005value\030\003 \001(\002\022\r\n\005units\030\004 \001(\t\022\r\n\005u" +
-      "sage\030\005 \003(\t\0225\n\004data\030\006 \003(\0132\'.apollo.qibo_c" +
-      "onsultation.DiagnosisItem\022A\n\020decocting_m" +
-      "ethod\030\007 \003(\0132\'.apollo.qibo_consultation.D" +
-      "iagnosisItem\"\211\002\n\022QiboFeedbackRecord\022\n\n\002i" +
-      "d\030\001 \001(\003\022\017\n\007content\030\002 \001(\t\022\033\n\023medical_reco" +
-      "rd_info\030\003 \001(\t\022\016\n\006status\030\010 \001(\003\022\020\n\010usernam" +
-      "e\030\004 \001(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\026\n\016mecha" +
-      "nism_name\030\006 \001(\t\022\023\n\013create_time\030\007 \001(\t\022\023\n\013" +
-      "update_time\030\t \001(\t\022\022\n\npatient_id\030\n \001(\t\022\024\n" +
-      "\014patient_name\030\013 \001(\t\022\023\n\013patient_age\030\014 \001(\003" +
-      "\"G\n\032GetLastChecksStatusRequest\022\022\n\npatien" +
-      "t_id\030\001 \001(\t\022\025\n\routpatient_no\030\002 \001(\t\"Q\n\033Get" +
-      "LastChecksStatusResponse\0222\n\005items\030\001 \003(\0132" +
-      "#.apollo.qibo_consultation.CheckInfo\"f\n\t" +
-      "CheckInfo\022\020\n\010check_id\030\001 \001(\t\022\016\n\006status\030\002 " +
-      "\001(\003\022\031\n\021inspect_type_code\030\003 \001(\t\022\034\n\024inspec" +
-      "t_project_code\030\004 \001(\t\"5\n\021ParticipleReques" +
-      "t\022\020\n\010contents\030\001 \003(\t\022\016\n\006source\030\002 \001(\003\"\271\001\n\022" +
-      "ParticipleResponse\022H\n\006result\030\001 \003(\01328.apo" +
-      "llo.qibo_consultation.ParticipleResponse" +
-      ".ResultEntry\032Y\n\013ResultEntry\022\013\n\003key\030\001 \001(\t" +
-      "\0229\n\005value\030\002 \001(\0132*.apollo.qibo_consultati" +
-      "on.MainSuitResponse:\0028\001\"N\n\036ChiefComplain" +
-      "tSplitWordRequest\022,\n\004word\030\001 \003(\0132\036.apollo" +
-      ".qibo_consultation.word\"V\n\037ChiefComplain" +
-      "tSplitWordResponse\0223\n\006result\030\001 \003(\0132#.apo" +
-      "llo.qibo_consultation.SplitWord\"U\n\tSplit" +
-      "Word\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022,\n\004word" +
-      "\030\003 \003(\0132\036.apollo.qibo_consultation.word\"\"" +
-      "\n\004word\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t2\353\t\n\027Q" +
-      "iboConsultationService\022\217\001\n\014Consultation\022" +
-      "-.apollo.qibo_consultation.ConsultationR" +
-      "equest\032..apollo.qibo_consultation.Consul" +
-      "tationResponse\" \202\323\344\223\002\032\"\025/v1/qibo/consult" +
-      "ation:\001*\022\212\001\n\010MainSuit\022).apollo.qibo_cons" +
-      "ultation.MainSuitRequest\032*.apollo.qibo_c" +
-      "onsultation.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v" +
-      "1/qibo/consultation/main_suit\022\237\001\n\tDiagno" +
-      "sis\022-.apollo.qibo_consultation.Consultat" +
-      "ionRequest\032D.apollo.assisted_consultatio" +
-      "n.GetDiseaseInfoAndTreatmentPlanResponse" +
-      "\"\035\202\323\344\223\002\027\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022Trea" +
-      "tmentRecommend\022-.apollo.qibo_consultatio" +
-      "n.ConsultationRequest\0324.apollo.qibo_cons" +
-      "ultation.TreatmentRecommendResponse\"\'\202\323\344" +
-      "\223\002!\"\034/v1/qibo/treatment_recommend:\001*\022\204\001\n" +
-      "\010Feedback\022,.apollo.qibo_consultation.Qib" +
-      "oFeedbackRecord\032,.apollo.qibo_consultati" +
-      "on.QiboFeedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/" +
-      "feedback:\001*\022\232\001\n\rGetLastChecks\0224.apollo.q" +
-      "ibo_consultation.GetLastChecksStatusRequ" +
-      "est\0325.apollo.qibo_consultation.GetLastCh" +
-      "ecksStatusResponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/las" +
-      "t_checks\022\204\001\n\nParticiple\022+.apollo.qibo_co" +
-      "nsultation.ParticipleRequest\032,.apollo.qi" +
-      "bo_consultation.ParticipleResponse\"\033\202\323\344\223" +
-      "\002\025\022\023/v1/qibo/participle\022\276\001\n\027ChiefComplai" +
-      "ntSplitWord\0228.apollo.qibo_consultation.C" +
-      "hiefComplaintSplitWordRequest\0329.apollo.q" +
-      "ibo_consultation.ChiefComplaintSplitWord" +
-      "Response\".\202\323\344\223\002(\"#/v1/qibo/chief_complai" +
-      "nt/split_word:\001*Bm\n\030apollo.qibo_consulta" +
-      "tionB\025QiboConsultationClassZ:gitlab.yzyg" +
-      "s.com/physician/idl/go/apollo/qibo_consu" +
-      "ltationb\006proto3"
+      "\022\016\n\006source\030\006 \001(\t\0229\n\rmain_acupoint\030\007 \003(\0132" +
+      "\".apollo.qibo_consultation.Acupoint\022=\n\021m" +
+      "atching_acupoint\030\010 \003(\0132\".apollo.qibo_con" +
+      "sultation.Acupoint\"&\n\010Acupoint\022\014\n\004name\030\001" +
+      " \001(\t\022\014\n\004code\030\002 \001(\t\"5\n\027DisplayPrescriptio" +
+      "nInfo\022\014\n\004name\030\001 \001(\t\022\014\n\004data\030\002 \001(\t\"\320\001\n\rDi" +
+      "agnosisItem\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n" +
+      "\005value\030\003 \001(\002\022\r\n\005units\030\004 \001(\t\022\r\n\005usage\030\005 \003" +
+      "(\t\0225\n\004data\030\006 \003(\0132\'.apollo.qibo_consultat" +
+      "ion.DiagnosisItem\022A\n\020decocting_method\030\007 " +
+      "\003(\0132\'.apollo.qibo_consultation.Diagnosis" +
+      "Item\"\211\002\n\022QiboFeedbackRecord\022\n\n\002id\030\001 \001(\003\022" +
+      "\017\n\007content\030\002 \001(\t\022\033\n\023medical_record_info\030" +
+      "\003 \001(\t\022\016\n\006status\030\010 \001(\003\022\020\n\010username\030\004 \001(\t\022" +
+      "\026\n\016mechanism_code\030\005 \001(\t\022\026\n\016mechanism_nam" +
+      "e\030\006 \001(\t\022\023\n\013create_time\030\007 \001(\t\022\023\n\013update_t" +
+      "ime\030\t \001(\t\022\022\n\npatient_id\030\n \001(\t\022\024\n\014patient" +
+      "_name\030\013 \001(\t\022\023\n\013patient_age\030\014 \001(\003\"G\n\032GetL" +
+      "astChecksStatusRequest\022\022\n\npatient_id\030\001 \001" +
+      "(\t\022\025\n\routpatient_no\030\002 \001(\t\"Q\n\033GetLastChec" +
+      "ksStatusResponse\0222\n\005items\030\001 \003(\0132#.apollo" +
+      ".qibo_consultation.CheckInfo\"f\n\tCheckInf" +
+      "o\022\020\n\010check_id\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\022\031\n\021i" +
+      "nspect_type_code\030\003 \001(\t\022\034\n\024inspect_projec" +
+      "t_code\030\004 \001(\t\"5\n\021ParticipleRequest\022\020\n\010con" +
+      "tents\030\001 \003(\t\022\016\n\006source\030\002 \001(\003\"\271\001\n\022Particip" +
+      "leResponse\022H\n\006result\030\001 \003(\01328.apollo.qibo" +
+      "_consultation.ParticipleResponse.ResultE" +
+      "ntry\032Y\n\013ResultEntry\022\013\n\003key\030\001 \001(\t\0229\n\005valu" +
+      "e\030\002 \001(\0132*.apollo.qibo_consultation.MainS" +
+      "uitResponse:\0028\001\"N\n\036ChiefComplaintSplitWo" +
+      "rdRequest\022,\n\004word\030\001 \003(\0132\036.apollo.qibo_co" +
+      "nsultation.word\"V\n\037ChiefComplaintSplitWo" +
+      "rdResponse\0223\n\006result\030\001 \003(\0132#.apollo.qibo" +
+      "_consultation.SplitWord\"U\n\tSplitWord\022\014\n\004" +
+      "name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022,\n\004word\030\003 \003(\0132\036" +
+      ".apollo.qibo_consultation.word\"\"\n\004word\022\014" +
+      "\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t2\353\t\n\027QiboConsu" +
+      "ltationService\022\217\001\n\014Consultation\022-.apollo" +
+      ".qibo_consultation.ConsultationRequest\032." +
+      ".apollo.qibo_consultation.ConsultationRe" +
+      "sponse\" \202\323\344\223\002\032\"\025/v1/qibo/consultation:\001*" +
+      "\022\212\001\n\010MainSuit\022).apollo.qibo_consultation" +
+      ".MainSuitRequest\032*.apollo.qibo_consultat" +
+      "ion.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v1/qibo/c" +
+      "onsultation/main_suit\022\237\001\n\tDiagnosis\022-.ap" +
+      "ollo.qibo_consultation.ConsultationReque" +
+      "st\032D.apollo.assisted_consultation.GetDis" +
+      "easeInfoAndTreatmentPlanResponse\"\035\202\323\344\223\002\027" +
+      "\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022TreatmentRec" +
+      "ommend\022-.apollo.qibo_consultation.Consul" +
+      "tationRequest\0324.apollo.qibo_consultation" +
+      ".TreatmentRecommendResponse\"\'\202\323\344\223\002!\"\034/v1" +
+      "/qibo/treatment_recommend:\001*\022\204\001\n\010Feedbac" +
+      "k\022,.apollo.qibo_consultation.QiboFeedbac" +
+      "kRecord\032,.apollo.qibo_consultation.QiboF" +
+      "eedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/feedback" +
+      ":\001*\022\232\001\n\rGetLastChecks\0224.apollo.qibo_cons" +
+      "ultation.GetLastChecksStatusRequest\0325.ap" +
+      "ollo.qibo_consultation.GetLastChecksStat" +
+      "usResponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/last_checks" +
+      "\022\204\001\n\nParticiple\022+.apollo.qibo_consultati" +
+      "on.ParticipleRequest\032,.apollo.qibo_consu" +
+      "ltation.ParticipleResponse\"\033\202\323\344\223\002\025\022\023/v1/" +
+      "qibo/participle\022\276\001\n\027ChiefComplaintSplitW" +
+      "ord\0228.apollo.qibo_consultation.ChiefComp" +
+      "laintSplitWordRequest\0329.apollo.qibo_cons" +
+      "ultation.ChiefComplaintSplitWordResponse" +
+      "\".\202\323\344\223\002(\"#/v1/qibo/chief_complaint/split" +
+      "_word:\001*Bm\n\030apollo.qibo_consultationB\025Qi" +
+      "boConsultationClassZ:gitlab.yzygs.com/ph" +
+      "ysician/idl/go/apollo/qibo_consultationb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -35116,50 +36280,56 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_ExternalTreatment_descriptor,
         new java.lang.String[] { "Name", "Disease", "RecommendAction", "RecommendCourse", "Remark", "Source", "MainAcupoint", "MatchingAcupoint", });
-    internal_static_apollo_qibo_consultation_DisplayPrescriptionInfo_descriptor =
+    internal_static_apollo_qibo_consultation_Acupoint_descriptor =
       getDescriptor().getMessageTypes().get(11);
+    internal_static_apollo_qibo_consultation_Acupoint_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_qibo_consultation_Acupoint_descriptor,
+        new java.lang.String[] { "Name", "Code", });
+    internal_static_apollo_qibo_consultation_DisplayPrescriptionInfo_descriptor =
+      getDescriptor().getMessageTypes().get(12);
     internal_static_apollo_qibo_consultation_DisplayPrescriptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_DisplayPrescriptionInfo_descriptor,
         new java.lang.String[] { "Name", "Data", });
     internal_static_apollo_qibo_consultation_DiagnosisItem_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_apollo_qibo_consultation_DiagnosisItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_DiagnosisItem_descriptor,
         new java.lang.String[] { "Id", "Name", "Value", "Units", "Usage", "Data", "DecoctingMethod", });
     internal_static_apollo_qibo_consultation_QiboFeedbackRecord_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_apollo_qibo_consultation_QiboFeedbackRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_QiboFeedbackRecord_descriptor,
         new java.lang.String[] { "Id", "Content", "MedicalRecordInfo", "Status", "Username", "MechanismCode", "MechanismName", "CreateTime", "UpdateTime", "PatientId", "PatientName", "PatientAge", });
     internal_static_apollo_qibo_consultation_GetLastChecksStatusRequest_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_apollo_qibo_consultation_GetLastChecksStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_GetLastChecksStatusRequest_descriptor,
         new java.lang.String[] { "PatientId", "OutpatientNo", });
     internal_static_apollo_qibo_consultation_GetLastChecksStatusResponse_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_apollo_qibo_consultation_GetLastChecksStatusResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_GetLastChecksStatusResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_qibo_consultation_CheckInfo_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_apollo_qibo_consultation_CheckInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_CheckInfo_descriptor,
         new java.lang.String[] { "CheckId", "Status", "InspectTypeCode", "InspectProjectCode", });
     internal_static_apollo_qibo_consultation_ParticipleRequest_descriptor =
-      getDescriptor().getMessageTypes().get(17);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_apollo_qibo_consultation_ParticipleRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_ParticipleRequest_descriptor,
         new java.lang.String[] { "Contents", "Source", });
     internal_static_apollo_qibo_consultation_ParticipleResponse_descriptor =
-      getDescriptor().getMessageTypes().get(18);
+      getDescriptor().getMessageTypes().get(19);
     internal_static_apollo_qibo_consultation_ParticipleResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_ParticipleResponse_descriptor,
@@ -35171,25 +36341,25 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
         internal_static_apollo_qibo_consultation_ParticipleResponse_ResultEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     internal_static_apollo_qibo_consultation_ChiefComplaintSplitWordRequest_descriptor =
-      getDescriptor().getMessageTypes().get(19);
+      getDescriptor().getMessageTypes().get(20);
     internal_static_apollo_qibo_consultation_ChiefComplaintSplitWordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_ChiefComplaintSplitWordRequest_descriptor,
         new java.lang.String[] { "Word", });
     internal_static_apollo_qibo_consultation_ChiefComplaintSplitWordResponse_descriptor =
-      getDescriptor().getMessageTypes().get(20);
+      getDescriptor().getMessageTypes().get(21);
     internal_static_apollo_qibo_consultation_ChiefComplaintSplitWordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_ChiefComplaintSplitWordResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_apollo_qibo_consultation_SplitWord_descriptor =
-      getDescriptor().getMessageTypes().get(21);
+      getDescriptor().getMessageTypes().get(22);
     internal_static_apollo_qibo_consultation_SplitWord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_SplitWord_descriptor,
         new java.lang.String[] { "Name", "Code", "Word", });
     internal_static_apollo_qibo_consultation_word_descriptor =
-      getDescriptor().getMessageTypes().get(22);
+      getDescriptor().getMessageTypes().get(23);
     internal_static_apollo_qibo_consultation_word_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_word_descriptor,

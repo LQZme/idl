@@ -526,6 +526,17 @@
       },
       "additionalProperties": {}
     },
+    "qibo_consultationAcupoint": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        }
+      }
+    },
     "qibo_consultationCheckInfo": {
       "type": "object",
       "properties": {
@@ -773,10 +784,18 @@
           "type": "string"
         },
         "main_acupoint": {
-          "type": "string"
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationAcupoint"
+          }
         },
         "matching_acupoint": {
-          "type": "string"
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationAcupoint"
+          }
         }
       }
     },

@@ -55564,6 +55564,17 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationAcupoint": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationCheckInfo": {
 			"properties": {
 				"check_id": {
@@ -55794,10 +55805,18 @@
 					"type": "string"
 				},
 				"main_acupoint": {
-					"type": "string"
+					"items": {
+						"$ref": "#/definitions/qibo_consultationAcupoint",
+						"type": "object"
+					},
+					"type": "array"
 				},
 				"matching_acupoint": {
-					"type": "string"
+					"items": {
+						"$ref": "#/definitions/qibo_consultationAcupoint",
+						"type": "object"
+					},
+					"type": "array"
 				},
 				"name": {
 					"title": "名称",
