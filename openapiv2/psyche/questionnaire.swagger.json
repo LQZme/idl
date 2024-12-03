@@ -147,9 +147,9 @@
           "format": "int32",
           "title": "阶段"
         },
-        "moduleCode": {
+        "subGroup": {
           "type": "string",
-          "title": "模块编码"
+          "title": "子项分组"
         }
       }
     },

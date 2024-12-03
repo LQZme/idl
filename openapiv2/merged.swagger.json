@@ -24995,10 +24995,6 @@
 					"title": "风险编码",
 					"type": "string"
 				},
-				"moduleCode": {
-					"title": "模块编码",
-					"type": "string"
-				},
 				"score": {
 					"format": "int32",
 					"title": "分值",
@@ -25008,6 +25004,10 @@
 					"format": "int32",
 					"title": "阶段",
 					"type": "integer"
+				},
+				"subGroup": {
+					"title": "子项分组",
+					"type": "string"
 				}
 			},
 			"type": "object"

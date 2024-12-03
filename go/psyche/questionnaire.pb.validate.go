@@ -1515,7 +1515,7 @@ func (m *GetQuestionnaireResultListResponseQuestionnaireResultList) validate(all
 
 	// no validation rules for StageNumber
 
-	// no validation rules for ModuleCode
+	// no validation rules for SubGroup
 
 	if len(errors) > 0 {
 		return GetQuestionnaireResultListResponseQuestionnaireResultListMultiError(errors)
