@@ -595,6 +595,11 @@
           "format": "int32",
           "title": "处方类型"
         },
+        "type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "处方类型"
+        },
         "drugs": {
           "type": "array",
           "items": {
@@ -648,6 +653,11 @@
           "title": "药材信息"
         },
         "prescription_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "处方类型"
+        },
+        "type": {
           "type": "integer",
           "format": "int32",
           "title": "处方类型"

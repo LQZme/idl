@@ -34216,6 +34216,11 @@
 					"format": "int32",
 					"title": "处方类型",
 					"type": "integer"
+				},
+				"type": {
+					"format": "int32",
+					"title": "处方类型",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -34266,6 +34271,11 @@
 					"type": "string"
 				},
 				"prescription_type": {
+					"format": "int32",
+					"title": "处方类型",
+					"type": "integer"
+				},
+				"type": {
 					"format": "int32",
 					"title": "处方类型",
 					"type": "integer"

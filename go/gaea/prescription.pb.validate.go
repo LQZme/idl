@@ -3894,6 +3894,8 @@ func (m *CollectPrescriptionRequest) validate(all bool) error {
 
 	// no validation rules for PrescriptionType
 
+	// no validation rules for Type
+
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item
 
@@ -4323,6 +4325,8 @@ func (m *CollectedPrescriptionInfo) validate(all bool) error {
 	}
 
 	// no validation rules for PrescriptionType
+
+	// no validation rules for Type
 
 	// no validation rules for CreateTime
 
