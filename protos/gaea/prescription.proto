@@ -512,6 +512,7 @@ message CollectPrescriptionRequest {
   int64 daily_frequency = 6; // 分几次服用
   string desc = 7; // 处方说明
   int32 prescription_type = 8; // 处方类型
+  int32 type = 10; // 处方类型
   repeated DrugInfo drugs = 9; // 药材信息
 }
 
@@ -533,5 +534,6 @@ message CollectedPrescriptionInfo {
   string desc = 7; // 处方说明
   repeated DrugInfo drugs = 8; // 药材信息
   int32 prescription_type = 9; // 处方类型
+  int32 type = 11; //处方类型
   string create_time = 10; // 收藏时间
 }
