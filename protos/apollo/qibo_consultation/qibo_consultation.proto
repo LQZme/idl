@@ -148,7 +148,7 @@ message Recommend {
   repeated string provenance = 7; // 医案出处
   repeated string doctor_advice = 8; // 医嘱
   repeated string chinese_patent_medicine = 9; // 中成药
-  repeated string external_treatment = 10; // 外治方案
+  ExternalTreatment external_treatment = 10; // 外治方案
   repeated string diet_therapy = 11; // 食疗方案
   repeated DiagnosisItem prescription_info = 12; // 处方信息
   repeated DisplayPrescriptionInfo display_prescription_info = 22;
@@ -161,6 +161,17 @@ message Recommend {
   repeated int64 coding = 20;
   repeated thallo.ExternalTreatmentPlan external_treats = 19; // 外治方案列表
   string symptom_presentation = 21; // 教科医案-症状表现
+}
+
+message  ExternalTreatment {
+  string name = 1; //名称
+  string disease = 2; //病名
+  string recommend_action = 3;
+  string recommend_course = 4;
+  string remark = 5;
+  string source = 6;
+  string main_acupoint = 7;
+  string matching_acupoint = 8;
 }
 
 message DisplayPrescriptionInfo {
