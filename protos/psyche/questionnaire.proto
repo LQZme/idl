@@ -64,8 +64,8 @@ message GetQuestionnaireResultListResponse{
     string description = 4;
     //阶段
     int32  stageNumber = 5;
-    //模块编码
-    string moduleCode = 6;
+    //子项分组
+    string subGroup = 6;
   }
 }
 
