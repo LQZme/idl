@@ -2122,6 +2122,40 @@ func (m *OpenConsultationRequest) validate(all bool) error {
 		}
 	}
 
+	for idx, item := range m.GetBotChecks() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, OpenConsultationRequestValidationError{
+						field:  fmt.Sprintf("BotChecks[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, OpenConsultationRequestValidationError{
+						field:  fmt.Sprintf("BotChecks[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return OpenConsultationRequestValidationError{
+					field:  fmt.Sprintf("BotChecks[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
 	// no validation rules for MechanismCode
 
 	// no validation rules for MechanismName
@@ -2209,6 +2243,109 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = OpenConsultationRequestValidationError{}
+
+// Validate checks the field values on BotCheck with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *BotCheck) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BotCheck with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in BotCheckMultiError, or nil
+// if none found.
+func (m *BotCheck) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BotCheck) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CheckId
+
+	// no validation rules for AlgoVersion
+
+	if len(errors) > 0 {
+		return BotCheckMultiError(errors)
+	}
+
+	return nil
+}
+
+// BotCheckMultiError is an error wrapping multiple validation errors returned
+// by BotCheck.ValidateAll() if the designated constraints aren't met.
+type BotCheckMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BotCheckMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BotCheckMultiError) AllErrors() []error { return m }
+
+// BotCheckValidationError is the validation error returned by
+// BotCheck.Validate if the designated constraints aren't met.
+type BotCheckValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BotCheckValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BotCheckValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BotCheckValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BotCheckValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BotCheckValidationError) ErrorName() string { return "BotCheckValidationError" }
+
+// Error satisfies the builtin error interface
+func (e BotCheckValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBotCheck.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BotCheckValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BotCheckValidationError{}
 
 // Validate checks the field values on GetSuWenAndHisReportRequest with the
 // rules defined in the proto definition for this message. If any rules are
@@ -2577,62 +2714,71 @@ var _ interface {
 	ErrorName() string
 } = ReportInfoValidationError{}
 
-// Validate checks the field values on GetReportsByPhoneRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *GetReportsByPhoneRequest) Validate() error {
+// Validate checks the field values on BotFaceAlgoResult with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *BotFaceAlgoResult) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on GetReportsByPhoneRequest with the
-// rules defined in the proto definition for this message. If any rules are
+// ValidateAll checks the field values on BotFaceAlgoResult with the rules
+// defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// GetReportsByPhoneRequestMultiError, or nil if none found.
-func (m *GetReportsByPhoneRequest) ValidateAll() error {
+// BotFaceAlgoResultMultiError, or nil if none found.
+func (m *BotFaceAlgoResult) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *GetReportsByPhoneRequest) validate(all bool) error {
+func (m *BotFaceAlgoResult) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-	// no validation rules for Phone
-
-	// no validation rules for ClinicCode
-
-	// no validation rules for Page
-
-	// no validation rules for PageSize
-
-	if m.InspectTypeCode != nil {
-		// no validation rules for InspectTypeCode
-	}
-
-	if m.StartTime != nil {
-		// no validation rules for StartTime
-	}
-
-	if m.EndTime != nil {
-		// no validation rules for EndTime
+	if all {
+		switch v := interface{}(m.GetData()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, BotFaceAlgoResultValidationError{
+					field:  "Data",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, BotFaceAlgoResultValidationError{
+					field:  "Data",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetData()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return BotFaceAlgoResultValidationError{
+				field:  "Data",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
 	}
 
 	if len(errors) > 0 {
-		return GetReportsByPhoneRequestMultiError(errors)
+		return BotFaceAlgoResultMultiError(errors)
 	}
 
 	return nil
 }
 
-// GetReportsByPhoneRequestMultiError is an error wrapping multiple validation
-// errors returned by GetReportsByPhoneRequest.ValidateAll() if the designated
-// constraints aren't met.
-type GetReportsByPhoneRequestMultiError []error
+// BotFaceAlgoResultMultiError is an error wrapping multiple validation errors
+// returned by BotFaceAlgoResult.ValidateAll() if the designated constraints
+// aren't met.
+type BotFaceAlgoResultMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m GetReportsByPhoneRequestMultiError) Error() string {
+func (m BotFaceAlgoResultMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -2641,11 +2787,11 @@ func (m GetReportsByPhoneRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m GetReportsByPhoneRequestMultiError) AllErrors() []error { return m }
+func (m BotFaceAlgoResultMultiError) AllErrors() []error { return m }
 
-// GetReportsByPhoneRequestValidationError is the validation error returned by
-// GetReportsByPhoneRequest.Validate if the designated constraints aren't met.
-type GetReportsByPhoneRequestValidationError struct {
+// BotFaceAlgoResultValidationError is the validation error returned by
+// BotFaceAlgoResult.Validate if the designated constraints aren't met.
+type BotFaceAlgoResultValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -2653,24 +2799,24 @@ type GetReportsByPhoneRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e GetReportsByPhoneRequestValidationError) Field() string { return e.field }
+func (e BotFaceAlgoResultValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e GetReportsByPhoneRequestValidationError) Reason() string { return e.reason }
+func (e BotFaceAlgoResultValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e GetReportsByPhoneRequestValidationError) Cause() error { return e.cause }
+func (e BotFaceAlgoResultValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e GetReportsByPhoneRequestValidationError) Key() bool { return e.key }
+func (e BotFaceAlgoResultValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e GetReportsByPhoneRequestValidationError) ErrorName() string {
-	return "GetReportsByPhoneRequestValidationError"
+func (e BotFaceAlgoResultValidationError) ErrorName() string {
+	return "BotFaceAlgoResultValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e GetReportsByPhoneRequestValidationError) Error() string {
+func (e BotFaceAlgoResultValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -2682,14 +2828,14 @@ func (e GetReportsByPhoneRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sGetReportsByPhoneRequest.%s: %s%s",
+		"invalid %sBotFaceAlgoResult.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = GetReportsByPhoneRequestValidationError{}
+var _ error = BotFaceAlgoResultValidationError{}
 
 var _ interface {
 	Field() string
@@ -2697,49 +2843,175 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = GetReportsByPhoneRequestValidationError{}
+} = BotFaceAlgoResultValidationError{}
 
-// Validate checks the field values on GetReportsByPhoneResponse with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *GetReportsByPhoneResponse) Validate() error {
+// Validate checks the field values on BotFaceData with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *BotFaceData) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on GetReportsByPhoneResponse with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// GetReportsByPhoneResponseMultiError, or nil if none found.
-func (m *GetReportsByPhoneResponse) ValidateAll() error {
+// ValidateAll checks the field values on BotFaceData with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in BotFaceDataMultiError, or
+// nil if none found.
+func (m *BotFaceData) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *GetReportsByPhoneResponse) validate(all bool) error {
+func (m *BotFaceData) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-	// no validation rules for Total
+	if all {
+		switch v := interface{}(m.GetResult()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, BotFaceDataValidationError{
+					field:  "Result",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, BotFaceDataValidationError{
+					field:  "Result",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetResult()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return BotFaceDataValidationError{
+				field:  "Result",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
 
-	for idx, item := range m.GetReports() {
+	if len(errors) > 0 {
+		return BotFaceDataMultiError(errors)
+	}
+
+	return nil
+}
+
+// BotFaceDataMultiError is an error wrapping multiple validation errors
+// returned by BotFaceData.ValidateAll() if the designated constraints aren't met.
+type BotFaceDataMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BotFaceDataMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BotFaceDataMultiError) AllErrors() []error { return m }
+
+// BotFaceDataValidationError is the validation error returned by
+// BotFaceData.Validate if the designated constraints aren't met.
+type BotFaceDataValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BotFaceDataValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BotFaceDataValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BotFaceDataValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BotFaceDataValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BotFaceDataValidationError) ErrorName() string { return "BotFaceDataValidationError" }
+
+// Error satisfies the builtin error interface
+func (e BotFaceDataValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBotFaceData.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BotFaceDataValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BotFaceDataValidationError{}
+
+// Validate checks the field values on BotFaceResult with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *BotFaceResult) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BotFaceResult with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in BotFaceResultMultiError, or
+// nil if none found.
+func (m *BotFaceResult) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BotFaceResult) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetSyndrome() {
 		_, _ = idx, item
 
 		if all {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, GetReportsByPhoneResponseValidationError{
-						field:  fmt.Sprintf("Reports[%v]", idx),
+					errors = append(errors, BotFaceResultValidationError{
+						field:  fmt.Sprintf("Syndrome[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, GetReportsByPhoneResponseValidationError{
-						field:  fmt.Sprintf("Reports[%v]", idx),
+					errors = append(errors, BotFaceResultValidationError{
+						field:  fmt.Sprintf("Syndrome[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -2747,8 +3019,8 @@ func (m *GetReportsByPhoneResponse) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return GetReportsByPhoneResponseValidationError{
-					field:  fmt.Sprintf("Reports[%v]", idx),
+				return BotFaceResultValidationError{
+					field:  fmt.Sprintf("Syndrome[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -2758,19 +3030,19 @@ func (m *GetReportsByPhoneResponse) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return GetReportsByPhoneResponseMultiError(errors)
+		return BotFaceResultMultiError(errors)
 	}
 
 	return nil
 }
 
-// GetReportsByPhoneResponseMultiError is an error wrapping multiple validation
-// errors returned by GetReportsByPhoneResponse.ValidateAll() if the
-// designated constraints aren't met.
-type GetReportsByPhoneResponseMultiError []error
+// BotFaceResultMultiError is an error wrapping multiple validation errors
+// returned by BotFaceResult.ValidateAll() if the designated constraints
+// aren't met.
+type BotFaceResultMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m GetReportsByPhoneResponseMultiError) Error() string {
+func (m BotFaceResultMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -2779,11 +3051,11 @@ func (m GetReportsByPhoneResponseMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m GetReportsByPhoneResponseMultiError) AllErrors() []error { return m }
+func (m BotFaceResultMultiError) AllErrors() []error { return m }
 
-// GetReportsByPhoneResponseValidationError is the validation error returned by
-// GetReportsByPhoneResponse.Validate if the designated constraints aren't met.
-type GetReportsByPhoneResponseValidationError struct {
+// BotFaceResultValidationError is the validation error returned by
+// BotFaceResult.Validate if the designated constraints aren't met.
+type BotFaceResultValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -2791,24 +3063,22 @@ type GetReportsByPhoneResponseValidationError struct {
 }
 
 // Field function returns field value.
-func (e GetReportsByPhoneResponseValidationError) Field() string { return e.field }
+func (e BotFaceResultValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e GetReportsByPhoneResponseValidationError) Reason() string { return e.reason }
+func (e BotFaceResultValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e GetReportsByPhoneResponseValidationError) Cause() error { return e.cause }
+func (e BotFaceResultValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e GetReportsByPhoneResponseValidationError) Key() bool { return e.key }
+func (e BotFaceResultValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e GetReportsByPhoneResponseValidationError) ErrorName() string {
-	return "GetReportsByPhoneResponseValidationError"
-}
+func (e BotFaceResultValidationError) ErrorName() string { return "BotFaceResultValidationError" }
 
 // Error satisfies the builtin error interface
-func (e GetReportsByPhoneResponseValidationError) Error() string {
+func (e BotFaceResultValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -2820,14 +3090,14 @@ func (e GetReportsByPhoneResponseValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sGetReportsByPhoneResponse.%s: %s%s",
+		"invalid %sBotFaceResult.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = GetReportsByPhoneResponseValidationError{}
+var _ error = BotFaceResultValidationError{}
 
 var _ interface {
 	Field() string
@@ -2835,78 +3105,50 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = GetReportsByPhoneResponseValidationError{}
+} = BotFaceResultValidationError{}
 
-// Validate checks the field values on ReportAndBaseInfo with the rules defined
+// Validate checks the field values on BotFaceSyndrome with the rules defined
 // in the proto definition for this message. If any rules are violated, the
 // first error encountered is returned, or nil if there are no violations.
-func (m *ReportAndBaseInfo) Validate() error {
+func (m *BotFaceSyndrome) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ReportAndBaseInfo with the rules
+// ValidateAll checks the field values on BotFaceSyndrome with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// ReportAndBaseInfoMultiError, or nil if none found.
-func (m *ReportAndBaseInfo) ValidateAll() error {
+// BotFaceSyndromeMultiError, or nil if none found.
+func (m *BotFaceSyndrome) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ReportAndBaseInfo) validate(all bool) error {
+func (m *BotFaceSyndrome) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-	// no validation rules for PatientId
+	// no validation rules for Score
+
+	// no validation rules for GBCode
 
 	// no validation rules for Name
 
-	// no validation rules for Age
-
-	// no validation rules for Sex
-
-	// no validation rules for ReportId
-
-	// no validation rules for CheckId
-
-	// no validation rules for ApplicationTime
-
-	// no validation rules for ReportTime
-
-	// no validation rules for DoctorName
-
-	// no validation rules for LastUpdateTime
-
-	// no validation rules for PdfUrl
-
-	// no validation rules for Status
-
-	// no validation rules for InspectTypeCode
-
-	// no validation rules for InspectProjectCode
-
-	// no validation rules for InspectProjectName
-
-	// no validation rules for ReportVersion
-
-	// no validation rules for ReportName
-
 	if len(errors) > 0 {
-		return ReportAndBaseInfoMultiError(errors)
+		return BotFaceSyndromeMultiError(errors)
 	}
 
 	return nil
 }
 
-// ReportAndBaseInfoMultiError is an error wrapping multiple validation errors
-// returned by ReportAndBaseInfo.ValidateAll() if the designated constraints
+// BotFaceSyndromeMultiError is an error wrapping multiple validation errors
+// returned by BotFaceSyndrome.ValidateAll() if the designated constraints
 // aren't met.
-type ReportAndBaseInfoMultiError []error
+type BotFaceSyndromeMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ReportAndBaseInfoMultiError) Error() string {
+func (m BotFaceSyndromeMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -2915,11 +3157,11 @@ func (m ReportAndBaseInfoMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ReportAndBaseInfoMultiError) AllErrors() []error { return m }
+func (m BotFaceSyndromeMultiError) AllErrors() []error { return m }
 
-// ReportAndBaseInfoValidationError is the validation error returned by
-// ReportAndBaseInfo.Validate if the designated constraints aren't met.
-type ReportAndBaseInfoValidationError struct {
+// BotFaceSyndromeValidationError is the validation error returned by
+// BotFaceSyndrome.Validate if the designated constraints aren't met.
+type BotFaceSyndromeValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -2927,24 +3169,22 @@ type ReportAndBaseInfoValidationError struct {
 }
 
 // Field function returns field value.
-func (e ReportAndBaseInfoValidationError) Field() string { return e.field }
+func (e BotFaceSyndromeValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ReportAndBaseInfoValidationError) Reason() string { return e.reason }
+func (e BotFaceSyndromeValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ReportAndBaseInfoValidationError) Cause() error { return e.cause }
+func (e BotFaceSyndromeValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ReportAndBaseInfoValidationError) Key() bool { return e.key }
+func (e BotFaceSyndromeValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ReportAndBaseInfoValidationError) ErrorName() string {
-	return "ReportAndBaseInfoValidationError"
-}
+func (e BotFaceSyndromeValidationError) ErrorName() string { return "BotFaceSyndromeValidationError" }
 
 // Error satisfies the builtin error interface
-func (e ReportAndBaseInfoValidationError) Error() string {
+func (e BotFaceSyndromeValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -2956,14 +3196,14 @@ func (e ReportAndBaseInfoValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sReportAndBaseInfo.%s: %s%s",
+		"invalid %sBotFaceSyndrome.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ReportAndBaseInfoValidationError{}
+var _ error = BotFaceSyndromeValidationError{}
 
 var _ interface {
 	Field() string
@@ -2971,4 +3211,655 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ReportAndBaseInfoValidationError{}
+} = BotFaceSyndromeValidationError{}
+
+// Validate checks the field values on BotTongueAlgoResult with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *BotTongueAlgoResult) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BotTongueAlgoResult with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// BotTongueAlgoResultMultiError, or nil if none found.
+func (m *BotTongueAlgoResult) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BotTongueAlgoResult) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if all {
+		switch v := interface{}(m.GetBigFieldRecord()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, BotTongueAlgoResultValidationError{
+					field:  "BigFieldRecord",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, BotTongueAlgoResultValidationError{
+					field:  "BigFieldRecord",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetBigFieldRecord()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return BotTongueAlgoResultValidationError{
+				field:  "BigFieldRecord",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if len(errors) > 0 {
+		return BotTongueAlgoResultMultiError(errors)
+	}
+
+	return nil
+}
+
+// BotTongueAlgoResultMultiError is an error wrapping multiple validation
+// errors returned by BotTongueAlgoResult.ValidateAll() if the designated
+// constraints aren't met.
+type BotTongueAlgoResultMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BotTongueAlgoResultMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BotTongueAlgoResultMultiError) AllErrors() []error { return m }
+
+// BotTongueAlgoResultValidationError is the validation error returned by
+// BotTongueAlgoResult.Validate if the designated constraints aren't met.
+type BotTongueAlgoResultValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BotTongueAlgoResultValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BotTongueAlgoResultValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BotTongueAlgoResultValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BotTongueAlgoResultValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BotTongueAlgoResultValidationError) ErrorName() string {
+	return "BotTongueAlgoResultValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e BotTongueAlgoResultValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBotTongueAlgoResult.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BotTongueAlgoResultValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BotTongueAlgoResultValidationError{}
+
+// Validate checks the field values on BigFieldRecord with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *BigFieldRecord) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BigFieldRecord with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in BigFieldRecordMultiError,
+// or nil if none found.
+func (m *BigFieldRecord) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BigFieldRecord) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetSyndromes() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, BigFieldRecordValidationError{
+						field:  fmt.Sprintf("Syndromes[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, BigFieldRecordValidationError{
+						field:  fmt.Sprintf("Syndromes[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return BigFieldRecordValidationError{
+					field:  fmt.Sprintf("Syndromes[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return BigFieldRecordMultiError(errors)
+	}
+
+	return nil
+}
+
+// BigFieldRecordMultiError is an error wrapping multiple validation errors
+// returned by BigFieldRecord.ValidateAll() if the designated constraints
+// aren't met.
+type BigFieldRecordMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BigFieldRecordMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BigFieldRecordMultiError) AllErrors() []error { return m }
+
+// BigFieldRecordValidationError is the validation error returned by
+// BigFieldRecord.Validate if the designated constraints aren't met.
+type BigFieldRecordValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BigFieldRecordValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BigFieldRecordValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BigFieldRecordValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BigFieldRecordValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BigFieldRecordValidationError) ErrorName() string { return "BigFieldRecordValidationError" }
+
+// Error satisfies the builtin error interface
+func (e BigFieldRecordValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBigFieldRecord.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BigFieldRecordValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BigFieldRecordValidationError{}
+
+// Validate checks the field values on BotTongueSyndromes with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *BotTongueSyndromes) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BotTongueSyndromes with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// BotTongueSyndromesMultiError, or nil if none found.
+func (m *BotTongueSyndromes) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BotTongueSyndromes) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	for idx, item := range m.GetDiseaseList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, BotTongueSyndromesValidationError{
+						field:  fmt.Sprintf("DiseaseList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, BotTongueSyndromesValidationError{
+						field:  fmt.Sprintf("DiseaseList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return BotTongueSyndromesValidationError{
+					field:  fmt.Sprintf("DiseaseList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetSymptomList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, BotTongueSyndromesValidationError{
+						field:  fmt.Sprintf("SymptomList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, BotTongueSyndromesValidationError{
+						field:  fmt.Sprintf("SymptomList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return BotTongueSyndromesValidationError{
+					field:  fmt.Sprintf("SymptomList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for Desc
+
+	// no validation rules for SimplifyDesc
+
+	if len(errors) > 0 {
+		return BotTongueSyndromesMultiError(errors)
+	}
+
+	return nil
+}
+
+// BotTongueSyndromesMultiError is an error wrapping multiple validation errors
+// returned by BotTongueSyndromes.ValidateAll() if the designated constraints
+// aren't met.
+type BotTongueSyndromesMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BotTongueSyndromesMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BotTongueSyndromesMultiError) AllErrors() []error { return m }
+
+// BotTongueSyndromesValidationError is the validation error returned by
+// BotTongueSyndromes.Validate if the designated constraints aren't met.
+type BotTongueSyndromesValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BotTongueSyndromesValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BotTongueSyndromesValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BotTongueSyndromesValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BotTongueSyndromesValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BotTongueSyndromesValidationError) ErrorName() string {
+	return "BotTongueSyndromesValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e BotTongueSyndromesValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBotTongueSyndromes.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BotTongueSyndromesValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BotTongueSyndromesValidationError{}
+
+// Validate checks the field values on Diseaselist with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *Diseaselist) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on Diseaselist with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in DiseaselistMultiError, or
+// nil if none found.
+func (m *Diseaselist) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *Diseaselist) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for DiseaseName
+
+	// no validation rules for DiseaseExplain
+
+	// no validation rules for DiseaseCode
+
+	if len(errors) > 0 {
+		return DiseaselistMultiError(errors)
+	}
+
+	return nil
+}
+
+// DiseaselistMultiError is an error wrapping multiple validation errors
+// returned by Diseaselist.ValidateAll() if the designated constraints aren't met.
+type DiseaselistMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DiseaselistMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DiseaselistMultiError) AllErrors() []error { return m }
+
+// DiseaselistValidationError is the validation error returned by
+// Diseaselist.Validate if the designated constraints aren't met.
+type DiseaselistValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DiseaselistValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DiseaselistValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DiseaselistValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DiseaselistValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DiseaselistValidationError) ErrorName() string { return "DiseaselistValidationError" }
+
+// Error satisfies the builtin error interface
+func (e DiseaselistValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDiseaselist.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DiseaselistValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DiseaselistValidationError{}
+
+// Validate checks the field values on Symptomlist with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *Symptomlist) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on Symptomlist with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in SymptomlistMultiError, or
+// nil if none found.
+func (m *Symptomlist) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *Symptomlist) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for SymptomCode
+
+	// no validation rules for SymptomName
+
+	if len(errors) > 0 {
+		return SymptomlistMultiError(errors)
+	}
+
+	return nil
+}
+
+// SymptomlistMultiError is an error wrapping multiple validation errors
+// returned by Symptomlist.ValidateAll() if the designated constraints aren't met.
+type SymptomlistMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SymptomlistMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SymptomlistMultiError) AllErrors() []error { return m }
+
+// SymptomlistValidationError is the validation error returned by
+// Symptomlist.Validate if the designated constraints aren't met.
+type SymptomlistValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SymptomlistValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SymptomlistValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SymptomlistValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SymptomlistValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SymptomlistValidationError) ErrorName() string { return "SymptomlistValidationError" }
+
+// Error satisfies the builtin error interface
+func (e SymptomlistValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSymptomlist.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SymptomlistValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SymptomlistValidationError{}
