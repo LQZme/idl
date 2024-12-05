@@ -18796,6 +18796,50 @@ public final class OpenapiV1Class {
 
     /**
      * <pre>
+     * 机器人检查信息
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+     */
+    java.util.List<openapiV1.OpenapiV1Class.BotCheck> 
+        getBotChecksList();
+    /**
+     * <pre>
+     * 机器人检查信息
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+     */
+    openapiV1.OpenapiV1Class.BotCheck getBotChecks(int index);
+    /**
+     * <pre>
+     * 机器人检查信息
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+     */
+    int getBotChecksCount();
+    /**
+     * <pre>
+     * 机器人检查信息
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+     */
+    java.util.List<? extends openapiV1.OpenapiV1Class.BotCheckOrBuilder> 
+        getBotChecksOrBuilderList();
+    /**
+     * <pre>
+     * 机器人检查信息
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+     */
+    openapiV1.OpenapiV1Class.BotCheckOrBuilder getBotChecksOrBuilder(
+        int index);
+
+    /**
+     * <pre>
      * 机构code
      * </pre>
      *
@@ -18891,6 +18935,7 @@ public final class OpenapiV1Class {
       outpatientNo_ = "";
       patientId_ = "";
       conversationId_ = "";
+      botChecks_ = java.util.Collections.emptyList();
       mechanismCode_ = "";
       mechanismName_ = "";
       deptId_ = "";
@@ -19143,6 +19188,67 @@ public final class OpenapiV1Class {
       return content_ == null ? apollo.open_consultation.OpenConsultationOuterClass.Content.getDefaultInstance() : content_;
     }
 
+    public static final int BOT_CHECKS_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private java.util.List<openapiV1.OpenapiV1Class.BotCheck> botChecks_;
+    /**
+     * <pre>
+     * 机器人检查信息
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+     */
+    @java.lang.Override
+    public java.util.List<openapiV1.OpenapiV1Class.BotCheck> getBotChecksList() {
+      return botChecks_;
+    }
+    /**
+     * <pre>
+     * 机器人检查信息
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends openapiV1.OpenapiV1Class.BotCheckOrBuilder> 
+        getBotChecksOrBuilderList() {
+      return botChecks_;
+    }
+    /**
+     * <pre>
+     * 机器人检查信息
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+     */
+    @java.lang.Override
+    public int getBotChecksCount() {
+      return botChecks_.size();
+    }
+    /**
+     * <pre>
+     * 机器人检查信息
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotCheck getBotChecks(int index) {
+      return botChecks_.get(index);
+    }
+    /**
+     * <pre>
+     * 机器人检查信息
+     * </pre>
+     *
+     * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotCheckOrBuilder getBotChecksOrBuilder(
+        int index) {
+      return botChecks_.get(index);
+    }
+
     public static final int MECHANISM_CODE_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object mechanismCode_ = "";
@@ -19372,6 +19478,9 @@ public final class OpenapiV1Class {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, deptName_);
       }
+      for (int i = 0; i < botChecks_.size(); i++) {
+        output.writeMessage(10, botChecks_.get(i));
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -19409,6 +19518,10 @@ public final class OpenapiV1Class {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, deptName_);
       }
+      for (int i = 0; i < botChecks_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(10, botChecks_.get(i));
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -19437,6 +19550,8 @@ public final class OpenapiV1Class {
         if (!getContent()
             .equals(other.getContent())) return false;
       }
+      if (!getBotChecksList()
+          .equals(other.getBotChecksList())) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
       if (!getMechanismName()
@@ -19467,6 +19582,10 @@ public final class OpenapiV1Class {
       if (hasContent()) {
         hash = (37 * hash) + CONTENT_FIELD_NUMBER;
         hash = (53 * hash) + getContent().hashCode();
+      }
+      if (getBotChecksCount() > 0) {
+        hash = (37 * hash) + BOT_CHECKS_FIELD_NUMBER;
+        hash = (53 * hash) + getBotChecksList().hashCode();
       }
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
@@ -19616,6 +19735,13 @@ public final class OpenapiV1Class {
           contentBuilder_.dispose();
           contentBuilder_ = null;
         }
+        if (botChecksBuilder_ == null) {
+          botChecks_ = java.util.Collections.emptyList();
+        } else {
+          botChecks_ = null;
+          botChecksBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000020);
         mechanismCode_ = "";
         mechanismName_ = "";
         deptId_ = "";
@@ -19646,9 +19772,22 @@ public final class OpenapiV1Class {
       @java.lang.Override
       public openapiV1.OpenapiV1Class.OpenConsultationRequest buildPartial() {
         openapiV1.OpenapiV1Class.OpenConsultationRequest result = new openapiV1.OpenapiV1Class.OpenConsultationRequest(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(openapiV1.OpenapiV1Class.OpenConsultationRequest result) {
+        if (botChecksBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0)) {
+            botChecks_ = java.util.Collections.unmodifiableList(botChecks_);
+            bitField0_ = (bitField0_ & ~0x00000020);
+          }
+          result.botChecks_ = botChecks_;
+        } else {
+          result.botChecks_ = botChecksBuilder_.build();
+        }
       }
 
       private void buildPartial0(openapiV1.OpenapiV1Class.OpenConsultationRequest result) {
@@ -19670,16 +19809,16 @@ public final class OpenapiV1Class {
               ? content_
               : contentBuilder_.build();
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.mechanismCode_ = mechanismCode_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.mechanismName_ = mechanismName_;
         }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.deptId_ = deptId_;
         }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.deptName_ = deptName_;
         }
       }
@@ -19751,24 +19890,50 @@ public final class OpenapiV1Class {
         if (other.hasContent()) {
           mergeContent(other.getContent());
         }
+        if (botChecksBuilder_ == null) {
+          if (!other.botChecks_.isEmpty()) {
+            if (botChecks_.isEmpty()) {
+              botChecks_ = other.botChecks_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+            } else {
+              ensureBotChecksIsMutable();
+              botChecks_.addAll(other.botChecks_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.botChecks_.isEmpty()) {
+            if (botChecksBuilder_.isEmpty()) {
+              botChecksBuilder_.dispose();
+              botChecksBuilder_ = null;
+              botChecks_ = other.botChecks_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+              botChecksBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getBotChecksFieldBuilder() : null;
+            } else {
+              botChecksBuilder_.addAllMessages(other.botChecks_);
+            }
+          }
+        }
         if (!other.getMechanismCode().isEmpty()) {
           mechanismCode_ = other.mechanismCode_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (!other.getMechanismName().isEmpty()) {
           mechanismName_ = other.mechanismName_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         if (!other.getDeptId().isEmpty()) {
           deptId_ = other.deptId_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getDeptName().isEmpty()) {
           deptName_ = other.deptName_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -19826,24 +19991,37 @@ public final class OpenapiV1Class {
               } // case 42
               case 50: {
                 mechanismCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 50
               case 58: {
                 mechanismName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 58
               case 66: {
                 deptId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 66
               case 74: {
                 deptName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 74
+              case 82: {
+                openapiV1.OpenapiV1Class.BotCheck m =
+                    input.readMessage(
+                        openapiV1.OpenapiV1Class.BotCheck.parser(),
+                        extensionRegistry);
+                if (botChecksBuilder_ == null) {
+                  ensureBotChecksIsMutable();
+                  botChecks_.add(m);
+                } else {
+                  botChecksBuilder_.addMessage(m);
+                }
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -20384,6 +20562,318 @@ public final class OpenapiV1Class {
         return contentBuilder_;
       }
 
+      private java.util.List<openapiV1.OpenapiV1Class.BotCheck> botChecks_ =
+        java.util.Collections.emptyList();
+      private void ensureBotChecksIsMutable() {
+        if (!((bitField0_ & 0x00000020) != 0)) {
+          botChecks_ = new java.util.ArrayList<openapiV1.OpenapiV1Class.BotCheck>(botChecks_);
+          bitField0_ |= 0x00000020;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          openapiV1.OpenapiV1Class.BotCheck, openapiV1.OpenapiV1Class.BotCheck.Builder, openapiV1.OpenapiV1Class.BotCheckOrBuilder> botChecksBuilder_;
+
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public java.util.List<openapiV1.OpenapiV1Class.BotCheck> getBotChecksList() {
+        if (botChecksBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(botChecks_);
+        } else {
+          return botChecksBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public int getBotChecksCount() {
+        if (botChecksBuilder_ == null) {
+          return botChecks_.size();
+        } else {
+          return botChecksBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotCheck getBotChecks(int index) {
+        if (botChecksBuilder_ == null) {
+          return botChecks_.get(index);
+        } else {
+          return botChecksBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public Builder setBotChecks(
+          int index, openapiV1.OpenapiV1Class.BotCheck value) {
+        if (botChecksBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureBotChecksIsMutable();
+          botChecks_.set(index, value);
+          onChanged();
+        } else {
+          botChecksBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public Builder setBotChecks(
+          int index, openapiV1.OpenapiV1Class.BotCheck.Builder builderForValue) {
+        if (botChecksBuilder_ == null) {
+          ensureBotChecksIsMutable();
+          botChecks_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          botChecksBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public Builder addBotChecks(openapiV1.OpenapiV1Class.BotCheck value) {
+        if (botChecksBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureBotChecksIsMutable();
+          botChecks_.add(value);
+          onChanged();
+        } else {
+          botChecksBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public Builder addBotChecks(
+          int index, openapiV1.OpenapiV1Class.BotCheck value) {
+        if (botChecksBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureBotChecksIsMutable();
+          botChecks_.add(index, value);
+          onChanged();
+        } else {
+          botChecksBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public Builder addBotChecks(
+          openapiV1.OpenapiV1Class.BotCheck.Builder builderForValue) {
+        if (botChecksBuilder_ == null) {
+          ensureBotChecksIsMutable();
+          botChecks_.add(builderForValue.build());
+          onChanged();
+        } else {
+          botChecksBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public Builder addBotChecks(
+          int index, openapiV1.OpenapiV1Class.BotCheck.Builder builderForValue) {
+        if (botChecksBuilder_ == null) {
+          ensureBotChecksIsMutable();
+          botChecks_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          botChecksBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public Builder addAllBotChecks(
+          java.lang.Iterable<? extends openapiV1.OpenapiV1Class.BotCheck> values) {
+        if (botChecksBuilder_ == null) {
+          ensureBotChecksIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, botChecks_);
+          onChanged();
+        } else {
+          botChecksBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public Builder clearBotChecks() {
+        if (botChecksBuilder_ == null) {
+          botChecks_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000020);
+          onChanged();
+        } else {
+          botChecksBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public Builder removeBotChecks(int index) {
+        if (botChecksBuilder_ == null) {
+          ensureBotChecksIsMutable();
+          botChecks_.remove(index);
+          onChanged();
+        } else {
+          botChecksBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotCheck.Builder getBotChecksBuilder(
+          int index) {
+        return getBotChecksFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotCheckOrBuilder getBotChecksOrBuilder(
+          int index) {
+        if (botChecksBuilder_ == null) {
+          return botChecks_.get(index);  } else {
+          return botChecksBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public java.util.List<? extends openapiV1.OpenapiV1Class.BotCheckOrBuilder> 
+           getBotChecksOrBuilderList() {
+        if (botChecksBuilder_ != null) {
+          return botChecksBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(botChecks_);
+        }
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotCheck.Builder addBotChecksBuilder() {
+        return getBotChecksFieldBuilder().addBuilder(
+            openapiV1.OpenapiV1Class.BotCheck.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotCheck.Builder addBotChecksBuilder(
+          int index) {
+        return getBotChecksFieldBuilder().addBuilder(
+            index, openapiV1.OpenapiV1Class.BotCheck.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 机器人检查信息
+       * </pre>
+       *
+       * <code>repeated .openapi.v1.BotCheck bot_checks = 10;</code>
+       */
+      public java.util.List<openapiV1.OpenapiV1Class.BotCheck.Builder> 
+           getBotChecksBuilderList() {
+        return getBotChecksFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          openapiV1.OpenapiV1Class.BotCheck, openapiV1.OpenapiV1Class.BotCheck.Builder, openapiV1.OpenapiV1Class.BotCheckOrBuilder> 
+          getBotChecksFieldBuilder() {
+        if (botChecksBuilder_ == null) {
+          botChecksBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              openapiV1.OpenapiV1Class.BotCheck, openapiV1.OpenapiV1Class.BotCheck.Builder, openapiV1.OpenapiV1Class.BotCheckOrBuilder>(
+                  botChecks_,
+                  ((bitField0_ & 0x00000020) != 0),
+                  getParentForChildren(),
+                  isClean());
+          botChecks_ = null;
+        }
+        return botChecksBuilder_;
+      }
+
       private java.lang.Object mechanismCode_ = "";
       /**
        * <pre>
@@ -20439,7 +20929,7 @@ public final class OpenapiV1Class {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         mechanismCode_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -20453,7 +20943,7 @@ public final class OpenapiV1Class {
        */
       public Builder clearMechanismCode() {
         mechanismCode_ = getDefaultInstance().getMechanismCode();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -20471,7 +20961,7 @@ public final class OpenapiV1Class {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         mechanismCode_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -20531,7 +21021,7 @@ public final class OpenapiV1Class {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         mechanismName_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -20545,7 +21035,7 @@ public final class OpenapiV1Class {
        */
       public Builder clearMechanismName() {
         mechanismName_ = getDefaultInstance().getMechanismName();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -20563,7 +21053,7 @@ public final class OpenapiV1Class {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         mechanismName_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -20623,7 +21113,7 @@ public final class OpenapiV1Class {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         deptId_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -20637,7 +21127,7 @@ public final class OpenapiV1Class {
        */
       public Builder clearDeptId() {
         deptId_ = getDefaultInstance().getDeptId();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -20655,7 +21145,7 @@ public final class OpenapiV1Class {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         deptId_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -20715,7 +21205,7 @@ public final class OpenapiV1Class {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         deptName_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -20729,7 +21219,7 @@ public final class OpenapiV1Class {
        */
       public Builder clearDeptName() {
         deptName_ = getDefaultInstance().getDeptName();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -20747,7 +21237,7 @@ public final class OpenapiV1Class {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         deptName_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -20810,6 +21300,778 @@ public final class OpenapiV1Class {
 
     @java.lang.Override
     public openapiV1.OpenapiV1Class.OpenConsultationRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface BotCheckOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.BotCheck)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    java.lang.String getCheckId();
+    /**
+     * <pre>
+     * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    com.google.protobuf.ByteString
+        getCheckIdBytes();
+
+    /**
+     * <pre>
+     * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+     * </pre>
+     *
+     * <code>string algo_version = 2;</code>
+     * @return The algoVersion.
+     */
+    java.lang.String getAlgoVersion();
+    /**
+     * <pre>
+     * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+     * </pre>
+     *
+     * <code>string algo_version = 2;</code>
+     * @return The bytes for algoVersion.
+     */
+    com.google.protobuf.ByteString
+        getAlgoVersionBytes();
+  }
+  /**
+   * Protobuf type {@code openapi.v1.BotCheck}
+   */
+  public static final class BotCheck extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.BotCheck)
+      BotCheckOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use BotCheck.newBuilder() to construct.
+    private BotCheck(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private BotCheck() {
+      checkId_ = "";
+      algoVersion_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new BotCheck();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotCheck_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotCheck_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.BotCheck.class, openapiV1.OpenapiV1Class.BotCheck.Builder.class);
+    }
+
+    public static final int CHECK_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkId_ = "";
+    /**
+     * <pre>
+     * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckId() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckIdBytes() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ALGO_VERSION_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object algoVersion_ = "";
+    /**
+     * <pre>
+     * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+     * </pre>
+     *
+     * <code>string algo_version = 2;</code>
+     * @return The algoVersion.
+     */
+    @java.lang.Override
+    public java.lang.String getAlgoVersion() {
+      java.lang.Object ref = algoVersion_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        algoVersion_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+     * </pre>
+     *
+     * <code>string algo_version = 2;</code>
+     * @return The bytes for algoVersion.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAlgoVersionBytes() {
+      java.lang.Object ref = algoVersion_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        algoVersion_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(algoVersion_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, algoVersion_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(algoVersion_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, algoVersion_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.BotCheck)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.BotCheck other = (openapiV1.OpenapiV1Class.BotCheck) obj;
+
+      if (!getCheckId()
+          .equals(other.getCheckId())) return false;
+      if (!getAlgoVersion()
+          .equals(other.getAlgoVersion())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckId().hashCode();
+      hash = (37 * hash) + ALGO_VERSION_FIELD_NUMBER;
+      hash = (53 * hash) + getAlgoVersion().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotCheck parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotCheck parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotCheck parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.BotCheck prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.BotCheck}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.BotCheck)
+        openapiV1.OpenapiV1Class.BotCheckOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotCheck_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotCheck_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.BotCheck.class, openapiV1.OpenapiV1Class.BotCheck.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.BotCheck.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        checkId_ = "";
+        algoVersion_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotCheck_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotCheck getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.BotCheck.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotCheck build() {
+        openapiV1.OpenapiV1Class.BotCheck result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotCheck buildPartial() {
+        openapiV1.OpenapiV1Class.BotCheck result = new openapiV1.OpenapiV1Class.BotCheck(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.BotCheck result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.checkId_ = checkId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.algoVersion_ = algoVersion_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.BotCheck) {
+          return mergeFrom((openapiV1.OpenapiV1Class.BotCheck)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.BotCheck other) {
+        if (other == openapiV1.OpenapiV1Class.BotCheck.getDefaultInstance()) return this;
+        if (!other.getCheckId().isEmpty()) {
+          checkId_ = other.checkId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getAlgoVersion().isEmpty()) {
+          algoVersion_ = other.algoVersion_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                checkId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                algoVersion_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object checkId_ = "";
+      /**
+       * <pre>
+       * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return The checkId.
+       */
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return The bytes for checkId.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @param value The checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckId() {
+        checkId_ = getDefaultInstance().getCheckId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @param value The bytes for checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object algoVersion_ = "";
+      /**
+       * <pre>
+       * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+       * </pre>
+       *
+       * <code>string algo_version = 2;</code>
+       * @return The algoVersion.
+       */
+      public java.lang.String getAlgoVersion() {
+        java.lang.Object ref = algoVersion_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          algoVersion_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+       * </pre>
+       *
+       * <code>string algo_version = 2;</code>
+       * @return The bytes for algoVersion.
+       */
+      public com.google.protobuf.ByteString
+          getAlgoVersionBytes() {
+        java.lang.Object ref = algoVersion_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          algoVersion_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+       * </pre>
+       *
+       * <code>string algo_version = 2;</code>
+       * @param value The algoVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAlgoVersion(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        algoVersion_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+       * </pre>
+       *
+       * <code>string algo_version = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAlgoVersion() {
+        algoVersion_ = getDefaultInstance().getAlgoVersion();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+       * </pre>
+       *
+       * <code>string algo_version = 2;</code>
+       * @param value The bytes for algoVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAlgoVersionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        algoVersion_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.BotCheck)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.BotCheck)
+    private static final openapiV1.OpenapiV1Class.BotCheck DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.BotCheck();
+    }
+
+    public static openapiV1.OpenapiV1Class.BotCheck getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<BotCheck>
+        PARSER = new com.google.protobuf.AbstractParser<BotCheck>() {
+      @java.lang.Override
+      public BotCheck parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<BotCheck> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<BotCheck> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotCheck getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -30511,6 +31773,7576 @@ public final class OpenapiV1Class {
 
   }
 
+  public interface BotFaceAlgoResultOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.BotFaceAlgoResult)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *算法数据
+     * </pre>
+     *
+     * <code>.openapi.v1.BotFaceData data = 1;</code>
+     * @return Whether the data field is set.
+     */
+    boolean hasData();
+    /**
+     * <pre>
+     *算法数据
+     * </pre>
+     *
+     * <code>.openapi.v1.BotFaceData data = 1;</code>
+     * @return The data.
+     */
+    openapiV1.OpenapiV1Class.BotFaceData getData();
+    /**
+     * <pre>
+     *算法数据
+     * </pre>
+     *
+     * <code>.openapi.v1.BotFaceData data = 1;</code>
+     */
+    openapiV1.OpenapiV1Class.BotFaceDataOrBuilder getDataOrBuilder();
+  }
+  /**
+   * <pre>
+   *机器人头面
+   * </pre>
+   *
+   * Protobuf type {@code openapi.v1.BotFaceAlgoResult}
+   */
+  public static final class BotFaceAlgoResult extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.BotFaceAlgoResult)
+      BotFaceAlgoResultOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use BotFaceAlgoResult.newBuilder() to construct.
+    private BotFaceAlgoResult(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private BotFaceAlgoResult() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new BotFaceAlgoResult();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceAlgoResult_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceAlgoResult_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.BotFaceAlgoResult.class, openapiV1.OpenapiV1Class.BotFaceAlgoResult.Builder.class);
+    }
+
+    public static final int DATA_FIELD_NUMBER = 1;
+    private openapiV1.OpenapiV1Class.BotFaceData data_;
+    /**
+     * <pre>
+     *算法数据
+     * </pre>
+     *
+     * <code>.openapi.v1.BotFaceData data = 1;</code>
+     * @return Whether the data field is set.
+     */
+    @java.lang.Override
+    public boolean hasData() {
+      return data_ != null;
+    }
+    /**
+     * <pre>
+     *算法数据
+     * </pre>
+     *
+     * <code>.openapi.v1.BotFaceData data = 1;</code>
+     * @return The data.
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotFaceData getData() {
+      return data_ == null ? openapiV1.OpenapiV1Class.BotFaceData.getDefaultInstance() : data_;
+    }
+    /**
+     * <pre>
+     *算法数据
+     * </pre>
+     *
+     * <code>.openapi.v1.BotFaceData data = 1;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotFaceDataOrBuilder getDataOrBuilder() {
+      return data_ == null ? openapiV1.OpenapiV1Class.BotFaceData.getDefaultInstance() : data_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (data_ != null) {
+        output.writeMessage(1, getData());
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (data_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getData());
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.BotFaceAlgoResult)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.BotFaceAlgoResult other = (openapiV1.OpenapiV1Class.BotFaceAlgoResult) obj;
+
+      if (hasData() != other.hasData()) return false;
+      if (hasData()) {
+        if (!getData()
+            .equals(other.getData())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasData()) {
+        hash = (37 * hash) + DATA_FIELD_NUMBER;
+        hash = (53 * hash) + getData().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceAlgoResult parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceAlgoResult parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceAlgoResult parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceAlgoResult parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceAlgoResult parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceAlgoResult parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceAlgoResult parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceAlgoResult parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceAlgoResult parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceAlgoResult parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceAlgoResult parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceAlgoResult parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.BotFaceAlgoResult prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     *机器人头面
+     * </pre>
+     *
+     * Protobuf type {@code openapi.v1.BotFaceAlgoResult}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.BotFaceAlgoResult)
+        openapiV1.OpenapiV1Class.BotFaceAlgoResultOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceAlgoResult_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceAlgoResult_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.BotFaceAlgoResult.class, openapiV1.OpenapiV1Class.BotFaceAlgoResult.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.BotFaceAlgoResult.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        data_ = null;
+        if (dataBuilder_ != null) {
+          dataBuilder_.dispose();
+          dataBuilder_ = null;
+        }
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceAlgoResult_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotFaceAlgoResult getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.BotFaceAlgoResult.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotFaceAlgoResult build() {
+        openapiV1.OpenapiV1Class.BotFaceAlgoResult result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotFaceAlgoResult buildPartial() {
+        openapiV1.OpenapiV1Class.BotFaceAlgoResult result = new openapiV1.OpenapiV1Class.BotFaceAlgoResult(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.BotFaceAlgoResult result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.data_ = dataBuilder_ == null
+              ? data_
+              : dataBuilder_.build();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.BotFaceAlgoResult) {
+          return mergeFrom((openapiV1.OpenapiV1Class.BotFaceAlgoResult)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.BotFaceAlgoResult other) {
+        if (other == openapiV1.OpenapiV1Class.BotFaceAlgoResult.getDefaultInstance()) return this;
+        if (other.hasData()) {
+          mergeData(other.getData());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getDataFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private openapiV1.OpenapiV1Class.BotFaceData data_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          openapiV1.OpenapiV1Class.BotFaceData, openapiV1.OpenapiV1Class.BotFaceData.Builder, openapiV1.OpenapiV1Class.BotFaceDataOrBuilder> dataBuilder_;
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BotFaceData data = 1;</code>
+       * @return Whether the data field is set.
+       */
+      public boolean hasData() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BotFaceData data = 1;</code>
+       * @return The data.
+       */
+      public openapiV1.OpenapiV1Class.BotFaceData getData() {
+        if (dataBuilder_ == null) {
+          return data_ == null ? openapiV1.OpenapiV1Class.BotFaceData.getDefaultInstance() : data_;
+        } else {
+          return dataBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BotFaceData data = 1;</code>
+       */
+      public Builder setData(openapiV1.OpenapiV1Class.BotFaceData value) {
+        if (dataBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          data_ = value;
+        } else {
+          dataBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BotFaceData data = 1;</code>
+       */
+      public Builder setData(
+          openapiV1.OpenapiV1Class.BotFaceData.Builder builderForValue) {
+        if (dataBuilder_ == null) {
+          data_ = builderForValue.build();
+        } else {
+          dataBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BotFaceData data = 1;</code>
+       */
+      public Builder mergeData(openapiV1.OpenapiV1Class.BotFaceData value) {
+        if (dataBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            data_ != null &&
+            data_ != openapiV1.OpenapiV1Class.BotFaceData.getDefaultInstance()) {
+            getDataBuilder().mergeFrom(value);
+          } else {
+            data_ = value;
+          }
+        } else {
+          dataBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BotFaceData data = 1;</code>
+       */
+      public Builder clearData() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        data_ = null;
+        if (dataBuilder_ != null) {
+          dataBuilder_.dispose();
+          dataBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BotFaceData data = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotFaceData.Builder getDataBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getDataFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BotFaceData data = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotFaceDataOrBuilder getDataOrBuilder() {
+        if (dataBuilder_ != null) {
+          return dataBuilder_.getMessageOrBuilder();
+        } else {
+          return data_ == null ?
+              openapiV1.OpenapiV1Class.BotFaceData.getDefaultInstance() : data_;
+        }
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BotFaceData data = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          openapiV1.OpenapiV1Class.BotFaceData, openapiV1.OpenapiV1Class.BotFaceData.Builder, openapiV1.OpenapiV1Class.BotFaceDataOrBuilder> 
+          getDataFieldBuilder() {
+        if (dataBuilder_ == null) {
+          dataBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              openapiV1.OpenapiV1Class.BotFaceData, openapiV1.OpenapiV1Class.BotFaceData.Builder, openapiV1.OpenapiV1Class.BotFaceDataOrBuilder>(
+                  getData(),
+                  getParentForChildren(),
+                  isClean());
+          data_ = null;
+        }
+        return dataBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.BotFaceAlgoResult)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.BotFaceAlgoResult)
+    private static final openapiV1.OpenapiV1Class.BotFaceAlgoResult DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.BotFaceAlgoResult();
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceAlgoResult getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<BotFaceAlgoResult>
+        PARSER = new com.google.protobuf.AbstractParser<BotFaceAlgoResult>() {
+      @java.lang.Override
+      public BotFaceAlgoResult parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<BotFaceAlgoResult> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<BotFaceAlgoResult> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotFaceAlgoResult getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface BotFaceDataOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.BotFaceData)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>.openapi.v1.BotFaceResult result = 1;</code>
+     * @return Whether the result field is set.
+     */
+    boolean hasResult();
+    /**
+     * <code>.openapi.v1.BotFaceResult result = 1;</code>
+     * @return The result.
+     */
+    openapiV1.OpenapiV1Class.BotFaceResult getResult();
+    /**
+     * <code>.openapi.v1.BotFaceResult result = 1;</code>
+     */
+    openapiV1.OpenapiV1Class.BotFaceResultOrBuilder getResultOrBuilder();
+  }
+  /**
+   * Protobuf type {@code openapi.v1.BotFaceData}
+   */
+  public static final class BotFaceData extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.BotFaceData)
+      BotFaceDataOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use BotFaceData.newBuilder() to construct.
+    private BotFaceData(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private BotFaceData() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new BotFaceData();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceData_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceData_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.BotFaceData.class, openapiV1.OpenapiV1Class.BotFaceData.Builder.class);
+    }
+
+    public static final int RESULT_FIELD_NUMBER = 1;
+    private openapiV1.OpenapiV1Class.BotFaceResult result_;
+    /**
+     * <code>.openapi.v1.BotFaceResult result = 1;</code>
+     * @return Whether the result field is set.
+     */
+    @java.lang.Override
+    public boolean hasResult() {
+      return result_ != null;
+    }
+    /**
+     * <code>.openapi.v1.BotFaceResult result = 1;</code>
+     * @return The result.
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotFaceResult getResult() {
+      return result_ == null ? openapiV1.OpenapiV1Class.BotFaceResult.getDefaultInstance() : result_;
+    }
+    /**
+     * <code>.openapi.v1.BotFaceResult result = 1;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotFaceResultOrBuilder getResultOrBuilder() {
+      return result_ == null ? openapiV1.OpenapiV1Class.BotFaceResult.getDefaultInstance() : result_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (result_ != null) {
+        output.writeMessage(1, getResult());
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (result_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getResult());
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.BotFaceData)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.BotFaceData other = (openapiV1.OpenapiV1Class.BotFaceData) obj;
+
+      if (hasResult() != other.hasResult()) return false;
+      if (hasResult()) {
+        if (!getResult()
+            .equals(other.getResult())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasResult()) {
+        hash = (37 * hash) + RESULT_FIELD_NUMBER;
+        hash = (53 * hash) + getResult().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceData parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceData parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceData parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceData parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceData parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceData parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceData parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceData parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceData parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceData parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceData parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceData parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.BotFaceData prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.BotFaceData}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.BotFaceData)
+        openapiV1.OpenapiV1Class.BotFaceDataOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceData_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceData_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.BotFaceData.class, openapiV1.OpenapiV1Class.BotFaceData.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.BotFaceData.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        result_ = null;
+        if (resultBuilder_ != null) {
+          resultBuilder_.dispose();
+          resultBuilder_ = null;
+        }
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceData_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotFaceData getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.BotFaceData.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotFaceData build() {
+        openapiV1.OpenapiV1Class.BotFaceData result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotFaceData buildPartial() {
+        openapiV1.OpenapiV1Class.BotFaceData result = new openapiV1.OpenapiV1Class.BotFaceData(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.BotFaceData result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.result_ = resultBuilder_ == null
+              ? result_
+              : resultBuilder_.build();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.BotFaceData) {
+          return mergeFrom((openapiV1.OpenapiV1Class.BotFaceData)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.BotFaceData other) {
+        if (other == openapiV1.OpenapiV1Class.BotFaceData.getDefaultInstance()) return this;
+        if (other.hasResult()) {
+          mergeResult(other.getResult());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getResultFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private openapiV1.OpenapiV1Class.BotFaceResult result_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          openapiV1.OpenapiV1Class.BotFaceResult, openapiV1.OpenapiV1Class.BotFaceResult.Builder, openapiV1.OpenapiV1Class.BotFaceResultOrBuilder> resultBuilder_;
+      /**
+       * <code>.openapi.v1.BotFaceResult result = 1;</code>
+       * @return Whether the result field is set.
+       */
+      public boolean hasResult() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.openapi.v1.BotFaceResult result = 1;</code>
+       * @return The result.
+       */
+      public openapiV1.OpenapiV1Class.BotFaceResult getResult() {
+        if (resultBuilder_ == null) {
+          return result_ == null ? openapiV1.OpenapiV1Class.BotFaceResult.getDefaultInstance() : result_;
+        } else {
+          return resultBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.openapi.v1.BotFaceResult result = 1;</code>
+       */
+      public Builder setResult(openapiV1.OpenapiV1Class.BotFaceResult value) {
+        if (resultBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          result_ = value;
+        } else {
+          resultBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.openapi.v1.BotFaceResult result = 1;</code>
+       */
+      public Builder setResult(
+          openapiV1.OpenapiV1Class.BotFaceResult.Builder builderForValue) {
+        if (resultBuilder_ == null) {
+          result_ = builderForValue.build();
+        } else {
+          resultBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.openapi.v1.BotFaceResult result = 1;</code>
+       */
+      public Builder mergeResult(openapiV1.OpenapiV1Class.BotFaceResult value) {
+        if (resultBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            result_ != null &&
+            result_ != openapiV1.OpenapiV1Class.BotFaceResult.getDefaultInstance()) {
+            getResultBuilder().mergeFrom(value);
+          } else {
+            result_ = value;
+          }
+        } else {
+          resultBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.openapi.v1.BotFaceResult result = 1;</code>
+       */
+      public Builder clearResult() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        result_ = null;
+        if (resultBuilder_ != null) {
+          resultBuilder_.dispose();
+          resultBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.openapi.v1.BotFaceResult result = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotFaceResult.Builder getResultBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getResultFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.openapi.v1.BotFaceResult result = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotFaceResultOrBuilder getResultOrBuilder() {
+        if (resultBuilder_ != null) {
+          return resultBuilder_.getMessageOrBuilder();
+        } else {
+          return result_ == null ?
+              openapiV1.OpenapiV1Class.BotFaceResult.getDefaultInstance() : result_;
+        }
+      }
+      /**
+       * <code>.openapi.v1.BotFaceResult result = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          openapiV1.OpenapiV1Class.BotFaceResult, openapiV1.OpenapiV1Class.BotFaceResult.Builder, openapiV1.OpenapiV1Class.BotFaceResultOrBuilder> 
+          getResultFieldBuilder() {
+        if (resultBuilder_ == null) {
+          resultBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              openapiV1.OpenapiV1Class.BotFaceResult, openapiV1.OpenapiV1Class.BotFaceResult.Builder, openapiV1.OpenapiV1Class.BotFaceResultOrBuilder>(
+                  getResult(),
+                  getParentForChildren(),
+                  isClean());
+          result_ = null;
+        }
+        return resultBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.BotFaceData)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.BotFaceData)
+    private static final openapiV1.OpenapiV1Class.BotFaceData DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.BotFaceData();
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceData getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<BotFaceData>
+        PARSER = new com.google.protobuf.AbstractParser<BotFaceData>() {
+      @java.lang.Override
+      public BotFaceData parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<BotFaceData> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<BotFaceData> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotFaceData getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface BotFaceResultOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.BotFaceResult)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+     */
+    java.util.List<openapiV1.OpenapiV1Class.BotFaceSyndrome> 
+        getSyndromeList();
+    /**
+     * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+     */
+    openapiV1.OpenapiV1Class.BotFaceSyndrome getSyndrome(int index);
+    /**
+     * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+     */
+    int getSyndromeCount();
+    /**
+     * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+     */
+    java.util.List<? extends openapiV1.OpenapiV1Class.BotFaceSyndromeOrBuilder> 
+        getSyndromeOrBuilderList();
+    /**
+     * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+     */
+    openapiV1.OpenapiV1Class.BotFaceSyndromeOrBuilder getSyndromeOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code openapi.v1.BotFaceResult}
+   */
+  public static final class BotFaceResult extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.BotFaceResult)
+      BotFaceResultOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use BotFaceResult.newBuilder() to construct.
+    private BotFaceResult(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private BotFaceResult() {
+      syndrome_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new BotFaceResult();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceResult_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceResult_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.BotFaceResult.class, openapiV1.OpenapiV1Class.BotFaceResult.Builder.class);
+    }
+
+    public static final int SYNDROME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<openapiV1.OpenapiV1Class.BotFaceSyndrome> syndrome_;
+    /**
+     * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<openapiV1.OpenapiV1Class.BotFaceSyndrome> getSyndromeList() {
+      return syndrome_;
+    }
+    /**
+     * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends openapiV1.OpenapiV1Class.BotFaceSyndromeOrBuilder> 
+        getSyndromeOrBuilderList() {
+      return syndrome_;
+    }
+    /**
+     * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+     */
+    @java.lang.Override
+    public int getSyndromeCount() {
+      return syndrome_.size();
+    }
+    /**
+     * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotFaceSyndrome getSyndrome(int index) {
+      return syndrome_.get(index);
+    }
+    /**
+     * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotFaceSyndromeOrBuilder getSyndromeOrBuilder(
+        int index) {
+      return syndrome_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < syndrome_.size(); i++) {
+        output.writeMessage(1, syndrome_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < syndrome_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, syndrome_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.BotFaceResult)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.BotFaceResult other = (openapiV1.OpenapiV1Class.BotFaceResult) obj;
+
+      if (!getSyndromeList()
+          .equals(other.getSyndromeList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getSyndromeCount() > 0) {
+        hash = (37 * hash) + SYNDROME_FIELD_NUMBER;
+        hash = (53 * hash) + getSyndromeList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceResult parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceResult parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceResult parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceResult parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceResult parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceResult parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceResult parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceResult parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceResult parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceResult parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceResult parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceResult parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.BotFaceResult prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.BotFaceResult}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.BotFaceResult)
+        openapiV1.OpenapiV1Class.BotFaceResultOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceResult_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceResult_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.BotFaceResult.class, openapiV1.OpenapiV1Class.BotFaceResult.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.BotFaceResult.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (syndromeBuilder_ == null) {
+          syndrome_ = java.util.Collections.emptyList();
+        } else {
+          syndrome_ = null;
+          syndromeBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceResult_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotFaceResult getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.BotFaceResult.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotFaceResult build() {
+        openapiV1.OpenapiV1Class.BotFaceResult result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotFaceResult buildPartial() {
+        openapiV1.OpenapiV1Class.BotFaceResult result = new openapiV1.OpenapiV1Class.BotFaceResult(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(openapiV1.OpenapiV1Class.BotFaceResult result) {
+        if (syndromeBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            syndrome_ = java.util.Collections.unmodifiableList(syndrome_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.syndrome_ = syndrome_;
+        } else {
+          result.syndrome_ = syndromeBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.BotFaceResult result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.BotFaceResult) {
+          return mergeFrom((openapiV1.OpenapiV1Class.BotFaceResult)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.BotFaceResult other) {
+        if (other == openapiV1.OpenapiV1Class.BotFaceResult.getDefaultInstance()) return this;
+        if (syndromeBuilder_ == null) {
+          if (!other.syndrome_.isEmpty()) {
+            if (syndrome_.isEmpty()) {
+              syndrome_ = other.syndrome_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureSyndromeIsMutable();
+              syndrome_.addAll(other.syndrome_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.syndrome_.isEmpty()) {
+            if (syndromeBuilder_.isEmpty()) {
+              syndromeBuilder_.dispose();
+              syndromeBuilder_ = null;
+              syndrome_ = other.syndrome_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              syndromeBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getSyndromeFieldBuilder() : null;
+            } else {
+              syndromeBuilder_.addAllMessages(other.syndrome_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                openapiV1.OpenapiV1Class.BotFaceSyndrome m =
+                    input.readMessage(
+                        openapiV1.OpenapiV1Class.BotFaceSyndrome.parser(),
+                        extensionRegistry);
+                if (syndromeBuilder_ == null) {
+                  ensureSyndromeIsMutable();
+                  syndrome_.add(m);
+                } else {
+                  syndromeBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<openapiV1.OpenapiV1Class.BotFaceSyndrome> syndrome_ =
+        java.util.Collections.emptyList();
+      private void ensureSyndromeIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          syndrome_ = new java.util.ArrayList<openapiV1.OpenapiV1Class.BotFaceSyndrome>(syndrome_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          openapiV1.OpenapiV1Class.BotFaceSyndrome, openapiV1.OpenapiV1Class.BotFaceSyndrome.Builder, openapiV1.OpenapiV1Class.BotFaceSyndromeOrBuilder> syndromeBuilder_;
+
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public java.util.List<openapiV1.OpenapiV1Class.BotFaceSyndrome> getSyndromeList() {
+        if (syndromeBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(syndrome_);
+        } else {
+          return syndromeBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public int getSyndromeCount() {
+        if (syndromeBuilder_ == null) {
+          return syndrome_.size();
+        } else {
+          return syndromeBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotFaceSyndrome getSyndrome(int index) {
+        if (syndromeBuilder_ == null) {
+          return syndrome_.get(index);
+        } else {
+          return syndromeBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public Builder setSyndrome(
+          int index, openapiV1.OpenapiV1Class.BotFaceSyndrome value) {
+        if (syndromeBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSyndromeIsMutable();
+          syndrome_.set(index, value);
+          onChanged();
+        } else {
+          syndromeBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public Builder setSyndrome(
+          int index, openapiV1.OpenapiV1Class.BotFaceSyndrome.Builder builderForValue) {
+        if (syndromeBuilder_ == null) {
+          ensureSyndromeIsMutable();
+          syndrome_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          syndromeBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public Builder addSyndrome(openapiV1.OpenapiV1Class.BotFaceSyndrome value) {
+        if (syndromeBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSyndromeIsMutable();
+          syndrome_.add(value);
+          onChanged();
+        } else {
+          syndromeBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public Builder addSyndrome(
+          int index, openapiV1.OpenapiV1Class.BotFaceSyndrome value) {
+        if (syndromeBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSyndromeIsMutable();
+          syndrome_.add(index, value);
+          onChanged();
+        } else {
+          syndromeBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public Builder addSyndrome(
+          openapiV1.OpenapiV1Class.BotFaceSyndrome.Builder builderForValue) {
+        if (syndromeBuilder_ == null) {
+          ensureSyndromeIsMutable();
+          syndrome_.add(builderForValue.build());
+          onChanged();
+        } else {
+          syndromeBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public Builder addSyndrome(
+          int index, openapiV1.OpenapiV1Class.BotFaceSyndrome.Builder builderForValue) {
+        if (syndromeBuilder_ == null) {
+          ensureSyndromeIsMutable();
+          syndrome_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          syndromeBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public Builder addAllSyndrome(
+          java.lang.Iterable<? extends openapiV1.OpenapiV1Class.BotFaceSyndrome> values) {
+        if (syndromeBuilder_ == null) {
+          ensureSyndromeIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, syndrome_);
+          onChanged();
+        } else {
+          syndromeBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public Builder clearSyndrome() {
+        if (syndromeBuilder_ == null) {
+          syndrome_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          syndromeBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public Builder removeSyndrome(int index) {
+        if (syndromeBuilder_ == null) {
+          ensureSyndromeIsMutable();
+          syndrome_.remove(index);
+          onChanged();
+        } else {
+          syndromeBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotFaceSyndrome.Builder getSyndromeBuilder(
+          int index) {
+        return getSyndromeFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotFaceSyndromeOrBuilder getSyndromeOrBuilder(
+          int index) {
+        if (syndromeBuilder_ == null) {
+          return syndrome_.get(index);  } else {
+          return syndromeBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public java.util.List<? extends openapiV1.OpenapiV1Class.BotFaceSyndromeOrBuilder> 
+           getSyndromeOrBuilderList() {
+        if (syndromeBuilder_ != null) {
+          return syndromeBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(syndrome_);
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotFaceSyndrome.Builder addSyndromeBuilder() {
+        return getSyndromeFieldBuilder().addBuilder(
+            openapiV1.OpenapiV1Class.BotFaceSyndrome.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotFaceSyndrome.Builder addSyndromeBuilder(
+          int index) {
+        return getSyndromeFieldBuilder().addBuilder(
+            index, openapiV1.OpenapiV1Class.BotFaceSyndrome.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .openapi.v1.BotFaceSyndrome syndrome = 1;</code>
+       */
+      public java.util.List<openapiV1.OpenapiV1Class.BotFaceSyndrome.Builder> 
+           getSyndromeBuilderList() {
+        return getSyndromeFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          openapiV1.OpenapiV1Class.BotFaceSyndrome, openapiV1.OpenapiV1Class.BotFaceSyndrome.Builder, openapiV1.OpenapiV1Class.BotFaceSyndromeOrBuilder> 
+          getSyndromeFieldBuilder() {
+        if (syndromeBuilder_ == null) {
+          syndromeBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              openapiV1.OpenapiV1Class.BotFaceSyndrome, openapiV1.OpenapiV1Class.BotFaceSyndrome.Builder, openapiV1.OpenapiV1Class.BotFaceSyndromeOrBuilder>(
+                  syndrome_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          syndrome_ = null;
+        }
+        return syndromeBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.BotFaceResult)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.BotFaceResult)
+    private static final openapiV1.OpenapiV1Class.BotFaceResult DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.BotFaceResult();
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceResult getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<BotFaceResult>
+        PARSER = new com.google.protobuf.AbstractParser<BotFaceResult>() {
+      @java.lang.Override
+      public BotFaceResult parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<BotFaceResult> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<BotFaceResult> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotFaceResult getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface BotFaceSyndromeOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.BotFaceSyndrome)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>float score = 1;</code>
+     * @return The score.
+     */
+    float getScore();
+
+    /**
+     * <code>string GB_code = 2;</code>
+     * @return The gBCode.
+     */
+    java.lang.String getGBCode();
+    /**
+     * <code>string GB_code = 2;</code>
+     * @return The bytes for gBCode.
+     */
+    com.google.protobuf.ByteString
+        getGBCodeBytes();
+
+    /**
+     * <code>string name = 3;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <code>string name = 3;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+  }
+  /**
+   * Protobuf type {@code openapi.v1.BotFaceSyndrome}
+   */
+  public static final class BotFaceSyndrome extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.BotFaceSyndrome)
+      BotFaceSyndromeOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use BotFaceSyndrome.newBuilder() to construct.
+    private BotFaceSyndrome(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private BotFaceSyndrome() {
+      gBCode_ = "";
+      name_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new BotFaceSyndrome();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceSyndrome_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceSyndrome_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.BotFaceSyndrome.class, openapiV1.OpenapiV1Class.BotFaceSyndrome.Builder.class);
+    }
+
+    public static final int SCORE_FIELD_NUMBER = 1;
+    private float score_ = 0F;
+    /**
+     * <code>float score = 1;</code>
+     * @return The score.
+     */
+    @java.lang.Override
+    public float getScore() {
+      return score_;
+    }
+
+    public static final int GB_CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object gBCode_ = "";
+    /**
+     * <code>string GB_code = 2;</code>
+     * @return The gBCode.
+     */
+    @java.lang.Override
+    public java.lang.String getGBCode() {
+      java.lang.Object ref = gBCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        gBCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string GB_code = 2;</code>
+     * @return The bytes for gBCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGBCodeBytes() {
+      java.lang.Object ref = gBCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        gBCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NAME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <code>string name = 3;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string name = 3;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (java.lang.Float.floatToRawIntBits(score_) != 0) {
+        output.writeFloat(1, score_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gBCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, gBCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (java.lang.Float.floatToRawIntBits(score_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(1, score_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gBCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, gBCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.BotFaceSyndrome)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.BotFaceSyndrome other = (openapiV1.OpenapiV1Class.BotFaceSyndrome) obj;
+
+      if (java.lang.Float.floatToIntBits(getScore())
+          != java.lang.Float.floatToIntBits(
+              other.getScore())) return false;
+      if (!getGBCode()
+          .equals(other.getGBCode())) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getScore());
+      hash = (37 * hash) + GB_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getGBCode().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceSyndrome parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceSyndrome parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceSyndrome parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceSyndrome parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceSyndrome parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceSyndrome parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceSyndrome parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceSyndrome parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceSyndrome parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceSyndrome parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceSyndrome parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotFaceSyndrome parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.BotFaceSyndrome prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.BotFaceSyndrome}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.BotFaceSyndrome)
+        openapiV1.OpenapiV1Class.BotFaceSyndromeOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceSyndrome_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceSyndrome_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.BotFaceSyndrome.class, openapiV1.OpenapiV1Class.BotFaceSyndrome.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.BotFaceSyndrome.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        score_ = 0F;
+        gBCode_ = "";
+        name_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotFaceSyndrome_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotFaceSyndrome getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.BotFaceSyndrome.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotFaceSyndrome build() {
+        openapiV1.OpenapiV1Class.BotFaceSyndrome result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotFaceSyndrome buildPartial() {
+        openapiV1.OpenapiV1Class.BotFaceSyndrome result = new openapiV1.OpenapiV1Class.BotFaceSyndrome(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.BotFaceSyndrome result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.score_ = score_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.gBCode_ = gBCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.name_ = name_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.BotFaceSyndrome) {
+          return mergeFrom((openapiV1.OpenapiV1Class.BotFaceSyndrome)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.BotFaceSyndrome other) {
+        if (other == openapiV1.OpenapiV1Class.BotFaceSyndrome.getDefaultInstance()) return this;
+        if (other.getScore() != 0F) {
+          setScore(other.getScore());
+        }
+        if (!other.getGBCode().isEmpty()) {
+          gBCode_ = other.gBCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 13: {
+                score_ = input.readFloat();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 13
+              case 18: {
+                gBCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private float score_ ;
+      /**
+       * <code>float score = 1;</code>
+       * @return The score.
+       */
+      @java.lang.Override
+      public float getScore() {
+        return score_;
+      }
+      /**
+       * <code>float score = 1;</code>
+       * @param value The score to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScore(float value) {
+
+        score_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float score = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScore() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        score_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object gBCode_ = "";
+      /**
+       * <code>string GB_code = 2;</code>
+       * @return The gBCode.
+       */
+      public java.lang.String getGBCode() {
+        java.lang.Object ref = gBCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          gBCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string GB_code = 2;</code>
+       * @return The bytes for gBCode.
+       */
+      public com.google.protobuf.ByteString
+          getGBCodeBytes() {
+        java.lang.Object ref = gBCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          gBCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string GB_code = 2;</code>
+       * @param value The gBCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGBCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        gBCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string GB_code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGBCode() {
+        gBCode_ = getDefaultInstance().getGBCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string GB_code = 2;</code>
+       * @param value The bytes for gBCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGBCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        gBCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <code>string name = 3;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string name = 3;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string name = 3;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 3;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.BotFaceSyndrome)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.BotFaceSyndrome)
+    private static final openapiV1.OpenapiV1Class.BotFaceSyndrome DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.BotFaceSyndrome();
+    }
+
+    public static openapiV1.OpenapiV1Class.BotFaceSyndrome getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<BotFaceSyndrome>
+        PARSER = new com.google.protobuf.AbstractParser<BotFaceSyndrome>() {
+      @java.lang.Override
+      public BotFaceSyndrome parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<BotFaceSyndrome> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<BotFaceSyndrome> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotFaceSyndrome getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface BotTongueAlgoResultOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.BotTongueAlgoResult)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *算法数据
+     * </pre>
+     *
+     * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+     * @return Whether the bigFieldRecord field is set.
+     */
+    boolean hasBigFieldRecord();
+    /**
+     * <pre>
+     *算法数据
+     * </pre>
+     *
+     * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+     * @return The bigFieldRecord.
+     */
+    openapiV1.OpenapiV1Class.BigFieldRecord getBigFieldRecord();
+    /**
+     * <pre>
+     *算法数据
+     * </pre>
+     *
+     * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+     */
+    openapiV1.OpenapiV1Class.BigFieldRecordOrBuilder getBigFieldRecordOrBuilder();
+  }
+  /**
+   * <pre>
+   *机器人舌诊
+   * </pre>
+   *
+   * Protobuf type {@code openapi.v1.BotTongueAlgoResult}
+   */
+  public static final class BotTongueAlgoResult extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.BotTongueAlgoResult)
+      BotTongueAlgoResultOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use BotTongueAlgoResult.newBuilder() to construct.
+    private BotTongueAlgoResult(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private BotTongueAlgoResult() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new BotTongueAlgoResult();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotTongueAlgoResult_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotTongueAlgoResult_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.BotTongueAlgoResult.class, openapiV1.OpenapiV1Class.BotTongueAlgoResult.Builder.class);
+    }
+
+    public static final int BIGFIELDRECORD_FIELD_NUMBER = 1;
+    private openapiV1.OpenapiV1Class.BigFieldRecord bigFieldRecord_;
+    /**
+     * <pre>
+     *算法数据
+     * </pre>
+     *
+     * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+     * @return Whether the bigFieldRecord field is set.
+     */
+    @java.lang.Override
+    public boolean hasBigFieldRecord() {
+      return bigFieldRecord_ != null;
+    }
+    /**
+     * <pre>
+     *算法数据
+     * </pre>
+     *
+     * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+     * @return The bigFieldRecord.
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BigFieldRecord getBigFieldRecord() {
+      return bigFieldRecord_ == null ? openapiV1.OpenapiV1Class.BigFieldRecord.getDefaultInstance() : bigFieldRecord_;
+    }
+    /**
+     * <pre>
+     *算法数据
+     * </pre>
+     *
+     * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BigFieldRecordOrBuilder getBigFieldRecordOrBuilder() {
+      return bigFieldRecord_ == null ? openapiV1.OpenapiV1Class.BigFieldRecord.getDefaultInstance() : bigFieldRecord_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (bigFieldRecord_ != null) {
+        output.writeMessage(1, getBigFieldRecord());
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (bigFieldRecord_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getBigFieldRecord());
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.BotTongueAlgoResult)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.BotTongueAlgoResult other = (openapiV1.OpenapiV1Class.BotTongueAlgoResult) obj;
+
+      if (hasBigFieldRecord() != other.hasBigFieldRecord()) return false;
+      if (hasBigFieldRecord()) {
+        if (!getBigFieldRecord()
+            .equals(other.getBigFieldRecord())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasBigFieldRecord()) {
+        hash = (37 * hash) + BIGFIELDRECORD_FIELD_NUMBER;
+        hash = (53 * hash) + getBigFieldRecord().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.BotTongueAlgoResult parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueAlgoResult parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueAlgoResult parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueAlgoResult parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueAlgoResult parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueAlgoResult parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueAlgoResult parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueAlgoResult parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotTongueAlgoResult parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotTongueAlgoResult parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueAlgoResult parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueAlgoResult parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.BotTongueAlgoResult prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     *机器人舌诊
+     * </pre>
+     *
+     * Protobuf type {@code openapi.v1.BotTongueAlgoResult}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.BotTongueAlgoResult)
+        openapiV1.OpenapiV1Class.BotTongueAlgoResultOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotTongueAlgoResult_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotTongueAlgoResult_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.BotTongueAlgoResult.class, openapiV1.OpenapiV1Class.BotTongueAlgoResult.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.BotTongueAlgoResult.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        bigFieldRecord_ = null;
+        if (bigFieldRecordBuilder_ != null) {
+          bigFieldRecordBuilder_.dispose();
+          bigFieldRecordBuilder_ = null;
+        }
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotTongueAlgoResult_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotTongueAlgoResult getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.BotTongueAlgoResult.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotTongueAlgoResult build() {
+        openapiV1.OpenapiV1Class.BotTongueAlgoResult result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotTongueAlgoResult buildPartial() {
+        openapiV1.OpenapiV1Class.BotTongueAlgoResult result = new openapiV1.OpenapiV1Class.BotTongueAlgoResult(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.BotTongueAlgoResult result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.bigFieldRecord_ = bigFieldRecordBuilder_ == null
+              ? bigFieldRecord_
+              : bigFieldRecordBuilder_.build();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.BotTongueAlgoResult) {
+          return mergeFrom((openapiV1.OpenapiV1Class.BotTongueAlgoResult)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.BotTongueAlgoResult other) {
+        if (other == openapiV1.OpenapiV1Class.BotTongueAlgoResult.getDefaultInstance()) return this;
+        if (other.hasBigFieldRecord()) {
+          mergeBigFieldRecord(other.getBigFieldRecord());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getBigFieldRecordFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private openapiV1.OpenapiV1Class.BigFieldRecord bigFieldRecord_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          openapiV1.OpenapiV1Class.BigFieldRecord, openapiV1.OpenapiV1Class.BigFieldRecord.Builder, openapiV1.OpenapiV1Class.BigFieldRecordOrBuilder> bigFieldRecordBuilder_;
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+       * @return Whether the bigFieldRecord field is set.
+       */
+      public boolean hasBigFieldRecord() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+       * @return The bigFieldRecord.
+       */
+      public openapiV1.OpenapiV1Class.BigFieldRecord getBigFieldRecord() {
+        if (bigFieldRecordBuilder_ == null) {
+          return bigFieldRecord_ == null ? openapiV1.OpenapiV1Class.BigFieldRecord.getDefaultInstance() : bigFieldRecord_;
+        } else {
+          return bigFieldRecordBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+       */
+      public Builder setBigFieldRecord(openapiV1.OpenapiV1Class.BigFieldRecord value) {
+        if (bigFieldRecordBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          bigFieldRecord_ = value;
+        } else {
+          bigFieldRecordBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+       */
+      public Builder setBigFieldRecord(
+          openapiV1.OpenapiV1Class.BigFieldRecord.Builder builderForValue) {
+        if (bigFieldRecordBuilder_ == null) {
+          bigFieldRecord_ = builderForValue.build();
+        } else {
+          bigFieldRecordBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+       */
+      public Builder mergeBigFieldRecord(openapiV1.OpenapiV1Class.BigFieldRecord value) {
+        if (bigFieldRecordBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            bigFieldRecord_ != null &&
+            bigFieldRecord_ != openapiV1.OpenapiV1Class.BigFieldRecord.getDefaultInstance()) {
+            getBigFieldRecordBuilder().mergeFrom(value);
+          } else {
+            bigFieldRecord_ = value;
+          }
+        } else {
+          bigFieldRecordBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+       */
+      public Builder clearBigFieldRecord() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        bigFieldRecord_ = null;
+        if (bigFieldRecordBuilder_ != null) {
+          bigFieldRecordBuilder_.dispose();
+          bigFieldRecordBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BigFieldRecord.Builder getBigFieldRecordBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getBigFieldRecordFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BigFieldRecordOrBuilder getBigFieldRecordOrBuilder() {
+        if (bigFieldRecordBuilder_ != null) {
+          return bigFieldRecordBuilder_.getMessageOrBuilder();
+        } else {
+          return bigFieldRecord_ == null ?
+              openapiV1.OpenapiV1Class.BigFieldRecord.getDefaultInstance() : bigFieldRecord_;
+        }
+      }
+      /**
+       * <pre>
+       *算法数据
+       * </pre>
+       *
+       * <code>.openapi.v1.BigFieldRecord bigFieldRecord = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          openapiV1.OpenapiV1Class.BigFieldRecord, openapiV1.OpenapiV1Class.BigFieldRecord.Builder, openapiV1.OpenapiV1Class.BigFieldRecordOrBuilder> 
+          getBigFieldRecordFieldBuilder() {
+        if (bigFieldRecordBuilder_ == null) {
+          bigFieldRecordBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              openapiV1.OpenapiV1Class.BigFieldRecord, openapiV1.OpenapiV1Class.BigFieldRecord.Builder, openapiV1.OpenapiV1Class.BigFieldRecordOrBuilder>(
+                  getBigFieldRecord(),
+                  getParentForChildren(),
+                  isClean());
+          bigFieldRecord_ = null;
+        }
+        return bigFieldRecordBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.BotTongueAlgoResult)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.BotTongueAlgoResult)
+    private static final openapiV1.OpenapiV1Class.BotTongueAlgoResult DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.BotTongueAlgoResult();
+    }
+
+    public static openapiV1.OpenapiV1Class.BotTongueAlgoResult getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<BotTongueAlgoResult>
+        PARSER = new com.google.protobuf.AbstractParser<BotTongueAlgoResult>() {
+      @java.lang.Override
+      public BotTongueAlgoResult parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<BotTongueAlgoResult> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<BotTongueAlgoResult> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotTongueAlgoResult getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface BigFieldRecordOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.BigFieldRecord)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     */
+    java.util.List<openapiV1.OpenapiV1Class.BotTongueSyndromes> 
+        getSyndromesList();
+    /**
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     */
+    openapiV1.OpenapiV1Class.BotTongueSyndromes getSyndromes(int index);
+    /**
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     */
+    int getSyndromesCount();
+    /**
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     */
+    java.util.List<? extends openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder> 
+        getSyndromesOrBuilderList();
+    /**
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     */
+    openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder getSyndromesOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code openapi.v1.BigFieldRecord}
+   */
+  public static final class BigFieldRecord extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.BigFieldRecord)
+      BigFieldRecordOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use BigFieldRecord.newBuilder() to construct.
+    private BigFieldRecord(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private BigFieldRecord() {
+      syndromes_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new BigFieldRecord();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BigFieldRecord_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BigFieldRecord_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.BigFieldRecord.class, openapiV1.OpenapiV1Class.BigFieldRecord.Builder.class);
+    }
+
+    public static final int SYNDROMES_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<openapiV1.OpenapiV1Class.BotTongueSyndromes> syndromes_;
+    /**
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<openapiV1.OpenapiV1Class.BotTongueSyndromes> getSyndromesList() {
+      return syndromes_;
+    }
+    /**
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder> 
+        getSyndromesOrBuilderList() {
+      return syndromes_;
+    }
+    /**
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     */
+    @java.lang.Override
+    public int getSyndromesCount() {
+      return syndromes_.size();
+    }
+    /**
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotTongueSyndromes getSyndromes(int index) {
+      return syndromes_.get(index);
+    }
+    /**
+     * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder getSyndromesOrBuilder(
+        int index) {
+      return syndromes_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < syndromes_.size(); i++) {
+        output.writeMessage(1, syndromes_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < syndromes_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, syndromes_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.BigFieldRecord)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.BigFieldRecord other = (openapiV1.OpenapiV1Class.BigFieldRecord) obj;
+
+      if (!getSyndromesList()
+          .equals(other.getSyndromesList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getSyndromesCount() > 0) {
+        hash = (37 * hash) + SYNDROMES_FIELD_NUMBER;
+        hash = (53 * hash) + getSyndromesList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.BigFieldRecord parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BigFieldRecord parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BigFieldRecord parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BigFieldRecord parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BigFieldRecord parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BigFieldRecord parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BigFieldRecord parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BigFieldRecord parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.BigFieldRecord parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.BigFieldRecord parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BigFieldRecord parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BigFieldRecord parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.BigFieldRecord prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.BigFieldRecord}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.BigFieldRecord)
+        openapiV1.OpenapiV1Class.BigFieldRecordOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BigFieldRecord_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BigFieldRecord_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.BigFieldRecord.class, openapiV1.OpenapiV1Class.BigFieldRecord.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.BigFieldRecord.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (syndromesBuilder_ == null) {
+          syndromes_ = java.util.Collections.emptyList();
+        } else {
+          syndromes_ = null;
+          syndromesBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BigFieldRecord_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BigFieldRecord getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.BigFieldRecord.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BigFieldRecord build() {
+        openapiV1.OpenapiV1Class.BigFieldRecord result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BigFieldRecord buildPartial() {
+        openapiV1.OpenapiV1Class.BigFieldRecord result = new openapiV1.OpenapiV1Class.BigFieldRecord(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(openapiV1.OpenapiV1Class.BigFieldRecord result) {
+        if (syndromesBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            syndromes_ = java.util.Collections.unmodifiableList(syndromes_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.syndromes_ = syndromes_;
+        } else {
+          result.syndromes_ = syndromesBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.BigFieldRecord result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.BigFieldRecord) {
+          return mergeFrom((openapiV1.OpenapiV1Class.BigFieldRecord)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.BigFieldRecord other) {
+        if (other == openapiV1.OpenapiV1Class.BigFieldRecord.getDefaultInstance()) return this;
+        if (syndromesBuilder_ == null) {
+          if (!other.syndromes_.isEmpty()) {
+            if (syndromes_.isEmpty()) {
+              syndromes_ = other.syndromes_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureSyndromesIsMutable();
+              syndromes_.addAll(other.syndromes_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.syndromes_.isEmpty()) {
+            if (syndromesBuilder_.isEmpty()) {
+              syndromesBuilder_.dispose();
+              syndromesBuilder_ = null;
+              syndromes_ = other.syndromes_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              syndromesBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getSyndromesFieldBuilder() : null;
+            } else {
+              syndromesBuilder_.addAllMessages(other.syndromes_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                openapiV1.OpenapiV1Class.BotTongueSyndromes m =
+                    input.readMessage(
+                        openapiV1.OpenapiV1Class.BotTongueSyndromes.parser(),
+                        extensionRegistry);
+                if (syndromesBuilder_ == null) {
+                  ensureSyndromesIsMutable();
+                  syndromes_.add(m);
+                } else {
+                  syndromesBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<openapiV1.OpenapiV1Class.BotTongueSyndromes> syndromes_ =
+        java.util.Collections.emptyList();
+      private void ensureSyndromesIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          syndromes_ = new java.util.ArrayList<openapiV1.OpenapiV1Class.BotTongueSyndromes>(syndromes_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          openapiV1.OpenapiV1Class.BotTongueSyndromes, openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder, openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder> syndromesBuilder_;
+
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public java.util.List<openapiV1.OpenapiV1Class.BotTongueSyndromes> getSyndromesList() {
+        if (syndromesBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(syndromes_);
+        } else {
+          return syndromesBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public int getSyndromesCount() {
+        if (syndromesBuilder_ == null) {
+          return syndromes_.size();
+        } else {
+          return syndromesBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotTongueSyndromes getSyndromes(int index) {
+        if (syndromesBuilder_ == null) {
+          return syndromes_.get(index);
+        } else {
+          return syndromesBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public Builder setSyndromes(
+          int index, openapiV1.OpenapiV1Class.BotTongueSyndromes value) {
+        if (syndromesBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSyndromesIsMutable();
+          syndromes_.set(index, value);
+          onChanged();
+        } else {
+          syndromesBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public Builder setSyndromes(
+          int index, openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder builderForValue) {
+        if (syndromesBuilder_ == null) {
+          ensureSyndromesIsMutable();
+          syndromes_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          syndromesBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public Builder addSyndromes(openapiV1.OpenapiV1Class.BotTongueSyndromes value) {
+        if (syndromesBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSyndromesIsMutable();
+          syndromes_.add(value);
+          onChanged();
+        } else {
+          syndromesBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public Builder addSyndromes(
+          int index, openapiV1.OpenapiV1Class.BotTongueSyndromes value) {
+        if (syndromesBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSyndromesIsMutable();
+          syndromes_.add(index, value);
+          onChanged();
+        } else {
+          syndromesBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public Builder addSyndromes(
+          openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder builderForValue) {
+        if (syndromesBuilder_ == null) {
+          ensureSyndromesIsMutable();
+          syndromes_.add(builderForValue.build());
+          onChanged();
+        } else {
+          syndromesBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public Builder addSyndromes(
+          int index, openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder builderForValue) {
+        if (syndromesBuilder_ == null) {
+          ensureSyndromesIsMutable();
+          syndromes_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          syndromesBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public Builder addAllSyndromes(
+          java.lang.Iterable<? extends openapiV1.OpenapiV1Class.BotTongueSyndromes> values) {
+        if (syndromesBuilder_ == null) {
+          ensureSyndromesIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, syndromes_);
+          onChanged();
+        } else {
+          syndromesBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public Builder clearSyndromes() {
+        if (syndromesBuilder_ == null) {
+          syndromes_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          syndromesBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public Builder removeSyndromes(int index) {
+        if (syndromesBuilder_ == null) {
+          ensureSyndromesIsMutable();
+          syndromes_.remove(index);
+          onChanged();
+        } else {
+          syndromesBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder getSyndromesBuilder(
+          int index) {
+        return getSyndromesFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder getSyndromesOrBuilder(
+          int index) {
+        if (syndromesBuilder_ == null) {
+          return syndromes_.get(index);  } else {
+          return syndromesBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public java.util.List<? extends openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder> 
+           getSyndromesOrBuilderList() {
+        if (syndromesBuilder_ != null) {
+          return syndromesBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(syndromes_);
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder addSyndromesBuilder() {
+        return getSyndromesFieldBuilder().addBuilder(
+            openapiV1.OpenapiV1Class.BotTongueSyndromes.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder addSyndromesBuilder(
+          int index) {
+        return getSyndromesFieldBuilder().addBuilder(
+            index, openapiV1.OpenapiV1Class.BotTongueSyndromes.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .openapi.v1.BotTongueSyndromes syndromes = 1;</code>
+       */
+      public java.util.List<openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder> 
+           getSyndromesBuilderList() {
+        return getSyndromesFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          openapiV1.OpenapiV1Class.BotTongueSyndromes, openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder, openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder> 
+          getSyndromesFieldBuilder() {
+        if (syndromesBuilder_ == null) {
+          syndromesBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              openapiV1.OpenapiV1Class.BotTongueSyndromes, openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder, openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder>(
+                  syndromes_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          syndromes_ = null;
+        }
+        return syndromesBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.BigFieldRecord)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.BigFieldRecord)
+    private static final openapiV1.OpenapiV1Class.BigFieldRecord DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.BigFieldRecord();
+    }
+
+    public static openapiV1.OpenapiV1Class.BigFieldRecord getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<BigFieldRecord>
+        PARSER = new com.google.protobuf.AbstractParser<BigFieldRecord>() {
+      @java.lang.Override
+      public BigFieldRecord parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<BigFieldRecord> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<BigFieldRecord> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BigFieldRecord getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface BotTongueSyndromesOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.BotTongueSyndromes)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+     */
+    java.util.List<openapiV1.OpenapiV1Class.Diseaselist> 
+        getDiseaseListList();
+    /**
+     * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+     */
+    openapiV1.OpenapiV1Class.Diseaselist getDiseaseList(int index);
+    /**
+     * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+     */
+    int getDiseaseListCount();
+    /**
+     * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+     */
+    java.util.List<? extends openapiV1.OpenapiV1Class.DiseaselistOrBuilder> 
+        getDiseaseListOrBuilderList();
+    /**
+     * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+     */
+    openapiV1.OpenapiV1Class.DiseaselistOrBuilder getDiseaseListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+     */
+    java.util.List<openapiV1.OpenapiV1Class.Symptomlist> 
+        getSymptomListList();
+    /**
+     * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+     */
+    openapiV1.OpenapiV1Class.Symptomlist getSymptomList(int index);
+    /**
+     * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+     */
+    int getSymptomListCount();
+    /**
+     * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+     */
+    java.util.List<? extends openapiV1.OpenapiV1Class.SymptomlistOrBuilder> 
+        getSymptomListOrBuilderList();
+    /**
+     * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+     */
+    openapiV1.OpenapiV1Class.SymptomlistOrBuilder getSymptomListOrBuilder(
+        int index);
+
+    /**
+     * <code>string desc = 5;</code>
+     * @return The desc.
+     */
+    java.lang.String getDesc();
+    /**
+     * <code>string desc = 5;</code>
+     * @return The bytes for desc.
+     */
+    com.google.protobuf.ByteString
+        getDescBytes();
+
+    /**
+     * <code>string simplifyDesc = 6;</code>
+     * @return The simplifyDesc.
+     */
+    java.lang.String getSimplifyDesc();
+    /**
+     * <code>string simplifyDesc = 6;</code>
+     * @return The bytes for simplifyDesc.
+     */
+    com.google.protobuf.ByteString
+        getSimplifyDescBytes();
+  }
+  /**
+   * Protobuf type {@code openapi.v1.BotTongueSyndromes}
+   */
+  public static final class BotTongueSyndromes extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.BotTongueSyndromes)
+      BotTongueSyndromesOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use BotTongueSyndromes.newBuilder() to construct.
+    private BotTongueSyndromes(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private BotTongueSyndromes() {
+      code_ = "";
+      name_ = "";
+      diseaseList_ = java.util.Collections.emptyList();
+      symptomList_ = java.util.Collections.emptyList();
+      desc_ = "";
+      simplifyDesc_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new BotTongueSyndromes();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotTongueSyndromes_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotTongueSyndromes_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.BotTongueSyndromes.class, openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder.class);
+    }
+
+    public static final int CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DISEASELIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<openapiV1.OpenapiV1Class.Diseaselist> diseaseList_;
+    /**
+     * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<openapiV1.OpenapiV1Class.Diseaselist> getDiseaseListList() {
+      return diseaseList_;
+    }
+    /**
+     * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends openapiV1.OpenapiV1Class.DiseaselistOrBuilder> 
+        getDiseaseListOrBuilderList() {
+      return diseaseList_;
+    }
+    /**
+     * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+     */
+    @java.lang.Override
+    public int getDiseaseListCount() {
+      return diseaseList_.size();
+    }
+    /**
+     * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.Diseaselist getDiseaseList(int index) {
+      return diseaseList_.get(index);
+    }
+    /**
+     * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.DiseaselistOrBuilder getDiseaseListOrBuilder(
+        int index) {
+      return diseaseList_.get(index);
+    }
+
+    public static final int SYMPTOMLIST_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<openapiV1.OpenapiV1Class.Symptomlist> symptomList_;
+    /**
+     * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<openapiV1.OpenapiV1Class.Symptomlist> getSymptomListList() {
+      return symptomList_;
+    }
+    /**
+     * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends openapiV1.OpenapiV1Class.SymptomlistOrBuilder> 
+        getSymptomListOrBuilderList() {
+      return symptomList_;
+    }
+    /**
+     * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+     */
+    @java.lang.Override
+    public int getSymptomListCount() {
+      return symptomList_.size();
+    }
+    /**
+     * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.Symptomlist getSymptomList(int index) {
+      return symptomList_.get(index);
+    }
+    /**
+     * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+     */
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.SymptomlistOrBuilder getSymptomListOrBuilder(
+        int index) {
+      return symptomList_.get(index);
+    }
+
+    public static final int DESC_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object desc_ = "";
+    /**
+     * <code>string desc = 5;</code>
+     * @return The desc.
+     */
+    @java.lang.Override
+    public java.lang.String getDesc() {
+      java.lang.Object ref = desc_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        desc_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string desc = 5;</code>
+     * @return The bytes for desc.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDescBytes() {
+      java.lang.Object ref = desc_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        desc_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SIMPLIFYDESC_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object simplifyDesc_ = "";
+    /**
+     * <code>string simplifyDesc = 6;</code>
+     * @return The simplifyDesc.
+     */
+    @java.lang.Override
+    public java.lang.String getSimplifyDesc() {
+      java.lang.Object ref = simplifyDesc_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        simplifyDesc_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string simplifyDesc = 6;</code>
+     * @return The bytes for simplifyDesc.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSimplifyDescBytes() {
+      java.lang.Object ref = simplifyDesc_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        simplifyDesc_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+      }
+      for (int i = 0; i < diseaseList_.size(); i++) {
+        output.writeMessage(3, diseaseList_.get(i));
+      }
+      for (int i = 0; i < symptomList_.size(); i++) {
+        output.writeMessage(4, symptomList_.get(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, desc_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(simplifyDesc_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, simplifyDesc_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+      }
+      for (int i = 0; i < diseaseList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, diseaseList_.get(i));
+      }
+      for (int i = 0; i < symptomList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, symptomList_.get(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, desc_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(simplifyDesc_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, simplifyDesc_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.BotTongueSyndromes)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.BotTongueSyndromes other = (openapiV1.OpenapiV1Class.BotTongueSyndromes) obj;
+
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getDiseaseListList()
+          .equals(other.getDiseaseListList())) return false;
+      if (!getSymptomListList()
+          .equals(other.getSymptomListList())) return false;
+      if (!getDesc()
+          .equals(other.getDesc())) return false;
+      if (!getSimplifyDesc()
+          .equals(other.getSimplifyDesc())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      if (getDiseaseListCount() > 0) {
+        hash = (37 * hash) + DISEASELIST_FIELD_NUMBER;
+        hash = (53 * hash) + getDiseaseListList().hashCode();
+      }
+      if (getSymptomListCount() > 0) {
+        hash = (37 * hash) + SYMPTOMLIST_FIELD_NUMBER;
+        hash = (53 * hash) + getSymptomListList().hashCode();
+      }
+      hash = (37 * hash) + DESC_FIELD_NUMBER;
+      hash = (53 * hash) + getDesc().hashCode();
+      hash = (37 * hash) + SIMPLIFYDESC_FIELD_NUMBER;
+      hash = (53 * hash) + getSimplifyDesc().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.BotTongueSyndromes parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueSyndromes parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueSyndromes parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueSyndromes parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueSyndromes parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueSyndromes parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueSyndromes parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueSyndromes parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotTongueSyndromes parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.BotTongueSyndromes parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueSyndromes parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.BotTongueSyndromes parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.BotTongueSyndromes prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.BotTongueSyndromes}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.BotTongueSyndromes)
+        openapiV1.OpenapiV1Class.BotTongueSyndromesOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotTongueSyndromes_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotTongueSyndromes_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.BotTongueSyndromes.class, openapiV1.OpenapiV1Class.BotTongueSyndromes.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.BotTongueSyndromes.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        code_ = "";
+        name_ = "";
+        if (diseaseListBuilder_ == null) {
+          diseaseList_ = java.util.Collections.emptyList();
+        } else {
+          diseaseList_ = null;
+          diseaseListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000004);
+        if (symptomListBuilder_ == null) {
+          symptomList_ = java.util.Collections.emptyList();
+        } else {
+          symptomList_ = null;
+          symptomListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
+        desc_ = "";
+        simplifyDesc_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_BotTongueSyndromes_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotTongueSyndromes getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.BotTongueSyndromes.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotTongueSyndromes build() {
+        openapiV1.OpenapiV1Class.BotTongueSyndromes result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.BotTongueSyndromes buildPartial() {
+        openapiV1.OpenapiV1Class.BotTongueSyndromes result = new openapiV1.OpenapiV1Class.BotTongueSyndromes(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(openapiV1.OpenapiV1Class.BotTongueSyndromes result) {
+        if (diseaseListBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            diseaseList_ = java.util.Collections.unmodifiableList(diseaseList_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.diseaseList_ = diseaseList_;
+        } else {
+          result.diseaseList_ = diseaseListBuilder_.build();
+        }
+        if (symptomListBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            symptomList_ = java.util.Collections.unmodifiableList(symptomList_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.symptomList_ = symptomList_;
+        } else {
+          result.symptomList_ = symptomListBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.BotTongueSyndromes result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.desc_ = desc_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.simplifyDesc_ = simplifyDesc_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.BotTongueSyndromes) {
+          return mergeFrom((openapiV1.OpenapiV1Class.BotTongueSyndromes)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.BotTongueSyndromes other) {
+        if (other == openapiV1.OpenapiV1Class.BotTongueSyndromes.getDefaultInstance()) return this;
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (diseaseListBuilder_ == null) {
+          if (!other.diseaseList_.isEmpty()) {
+            if (diseaseList_.isEmpty()) {
+              diseaseList_ = other.diseaseList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureDiseaseListIsMutable();
+              diseaseList_.addAll(other.diseaseList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.diseaseList_.isEmpty()) {
+            if (diseaseListBuilder_.isEmpty()) {
+              diseaseListBuilder_.dispose();
+              diseaseListBuilder_ = null;
+              diseaseList_ = other.diseaseList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              diseaseListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getDiseaseListFieldBuilder() : null;
+            } else {
+              diseaseListBuilder_.addAllMessages(other.diseaseList_);
+            }
+          }
+        }
+        if (symptomListBuilder_ == null) {
+          if (!other.symptomList_.isEmpty()) {
+            if (symptomList_.isEmpty()) {
+              symptomList_ = other.symptomList_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureSymptomListIsMutable();
+              symptomList_.addAll(other.symptomList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.symptomList_.isEmpty()) {
+            if (symptomListBuilder_.isEmpty()) {
+              symptomListBuilder_.dispose();
+              symptomListBuilder_ = null;
+              symptomList_ = other.symptomList_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              symptomListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getSymptomListFieldBuilder() : null;
+            } else {
+              symptomListBuilder_.addAllMessages(other.symptomList_);
+            }
+          }
+        }
+        if (!other.getDesc().isEmpty()) {
+          desc_ = other.desc_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getSimplifyDesc().isEmpty()) {
+          simplifyDesc_ = other.simplifyDesc_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                openapiV1.OpenapiV1Class.Diseaselist m =
+                    input.readMessage(
+                        openapiV1.OpenapiV1Class.Diseaselist.parser(),
+                        extensionRegistry);
+                if (diseaseListBuilder_ == null) {
+                  ensureDiseaseListIsMutable();
+                  diseaseList_.add(m);
+                } else {
+                  diseaseListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 26
+              case 34: {
+                openapiV1.OpenapiV1Class.Symptomlist m =
+                    input.readMessage(
+                        openapiV1.OpenapiV1Class.Symptomlist.parser(),
+                        extensionRegistry);
+                if (symptomListBuilder_ == null) {
+                  ensureSymptomListIsMutable();
+                  symptomList_.add(m);
+                } else {
+                  symptomListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 34
+              case 42: {
+                desc_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
+                simplifyDesc_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object code_ = "";
+      /**
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<openapiV1.OpenapiV1Class.Diseaselist> diseaseList_ =
+        java.util.Collections.emptyList();
+      private void ensureDiseaseListIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          diseaseList_ = new java.util.ArrayList<openapiV1.OpenapiV1Class.Diseaselist>(diseaseList_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          openapiV1.OpenapiV1Class.Diseaselist, openapiV1.OpenapiV1Class.Diseaselist.Builder, openapiV1.OpenapiV1Class.DiseaselistOrBuilder> diseaseListBuilder_;
+
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public java.util.List<openapiV1.OpenapiV1Class.Diseaselist> getDiseaseListList() {
+        if (diseaseListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(diseaseList_);
+        } else {
+          return diseaseListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public int getDiseaseListCount() {
+        if (diseaseListBuilder_ == null) {
+          return diseaseList_.size();
+        } else {
+          return diseaseListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public openapiV1.OpenapiV1Class.Diseaselist getDiseaseList(int index) {
+        if (diseaseListBuilder_ == null) {
+          return diseaseList_.get(index);
+        } else {
+          return diseaseListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public Builder setDiseaseList(
+          int index, openapiV1.OpenapiV1Class.Diseaselist value) {
+        if (diseaseListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDiseaseListIsMutable();
+          diseaseList_.set(index, value);
+          onChanged();
+        } else {
+          diseaseListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public Builder setDiseaseList(
+          int index, openapiV1.OpenapiV1Class.Diseaselist.Builder builderForValue) {
+        if (diseaseListBuilder_ == null) {
+          ensureDiseaseListIsMutable();
+          diseaseList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          diseaseListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public Builder addDiseaseList(openapiV1.OpenapiV1Class.Diseaselist value) {
+        if (diseaseListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDiseaseListIsMutable();
+          diseaseList_.add(value);
+          onChanged();
+        } else {
+          diseaseListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public Builder addDiseaseList(
+          int index, openapiV1.OpenapiV1Class.Diseaselist value) {
+        if (diseaseListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDiseaseListIsMutable();
+          diseaseList_.add(index, value);
+          onChanged();
+        } else {
+          diseaseListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public Builder addDiseaseList(
+          openapiV1.OpenapiV1Class.Diseaselist.Builder builderForValue) {
+        if (diseaseListBuilder_ == null) {
+          ensureDiseaseListIsMutable();
+          diseaseList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          diseaseListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public Builder addDiseaseList(
+          int index, openapiV1.OpenapiV1Class.Diseaselist.Builder builderForValue) {
+        if (diseaseListBuilder_ == null) {
+          ensureDiseaseListIsMutable();
+          diseaseList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          diseaseListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public Builder addAllDiseaseList(
+          java.lang.Iterable<? extends openapiV1.OpenapiV1Class.Diseaselist> values) {
+        if (diseaseListBuilder_ == null) {
+          ensureDiseaseListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, diseaseList_);
+          onChanged();
+        } else {
+          diseaseListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public Builder clearDiseaseList() {
+        if (diseaseListBuilder_ == null) {
+          diseaseList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          diseaseListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public Builder removeDiseaseList(int index) {
+        if (diseaseListBuilder_ == null) {
+          ensureDiseaseListIsMutable();
+          diseaseList_.remove(index);
+          onChanged();
+        } else {
+          diseaseListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public openapiV1.OpenapiV1Class.Diseaselist.Builder getDiseaseListBuilder(
+          int index) {
+        return getDiseaseListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public openapiV1.OpenapiV1Class.DiseaselistOrBuilder getDiseaseListOrBuilder(
+          int index) {
+        if (diseaseListBuilder_ == null) {
+          return diseaseList_.get(index);  } else {
+          return diseaseListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public java.util.List<? extends openapiV1.OpenapiV1Class.DiseaselistOrBuilder> 
+           getDiseaseListOrBuilderList() {
+        if (diseaseListBuilder_ != null) {
+          return diseaseListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(diseaseList_);
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public openapiV1.OpenapiV1Class.Diseaselist.Builder addDiseaseListBuilder() {
+        return getDiseaseListFieldBuilder().addBuilder(
+            openapiV1.OpenapiV1Class.Diseaselist.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public openapiV1.OpenapiV1Class.Diseaselist.Builder addDiseaseListBuilder(
+          int index) {
+        return getDiseaseListFieldBuilder().addBuilder(
+            index, openapiV1.OpenapiV1Class.Diseaselist.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .openapi.v1.Diseaselist diseaseList = 3;</code>
+       */
+      public java.util.List<openapiV1.OpenapiV1Class.Diseaselist.Builder> 
+           getDiseaseListBuilderList() {
+        return getDiseaseListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          openapiV1.OpenapiV1Class.Diseaselist, openapiV1.OpenapiV1Class.Diseaselist.Builder, openapiV1.OpenapiV1Class.DiseaselistOrBuilder> 
+          getDiseaseListFieldBuilder() {
+        if (diseaseListBuilder_ == null) {
+          diseaseListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              openapiV1.OpenapiV1Class.Diseaselist, openapiV1.OpenapiV1Class.Diseaselist.Builder, openapiV1.OpenapiV1Class.DiseaselistOrBuilder>(
+                  diseaseList_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          diseaseList_ = null;
+        }
+        return diseaseListBuilder_;
+      }
+
+      private java.util.List<openapiV1.OpenapiV1Class.Symptomlist> symptomList_ =
+        java.util.Collections.emptyList();
+      private void ensureSymptomListIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          symptomList_ = new java.util.ArrayList<openapiV1.OpenapiV1Class.Symptomlist>(symptomList_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          openapiV1.OpenapiV1Class.Symptomlist, openapiV1.OpenapiV1Class.Symptomlist.Builder, openapiV1.OpenapiV1Class.SymptomlistOrBuilder> symptomListBuilder_;
+
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public java.util.List<openapiV1.OpenapiV1Class.Symptomlist> getSymptomListList() {
+        if (symptomListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(symptomList_);
+        } else {
+          return symptomListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public int getSymptomListCount() {
+        if (symptomListBuilder_ == null) {
+          return symptomList_.size();
+        } else {
+          return symptomListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public openapiV1.OpenapiV1Class.Symptomlist getSymptomList(int index) {
+        if (symptomListBuilder_ == null) {
+          return symptomList_.get(index);
+        } else {
+          return symptomListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public Builder setSymptomList(
+          int index, openapiV1.OpenapiV1Class.Symptomlist value) {
+        if (symptomListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSymptomListIsMutable();
+          symptomList_.set(index, value);
+          onChanged();
+        } else {
+          symptomListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public Builder setSymptomList(
+          int index, openapiV1.OpenapiV1Class.Symptomlist.Builder builderForValue) {
+        if (symptomListBuilder_ == null) {
+          ensureSymptomListIsMutable();
+          symptomList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          symptomListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public Builder addSymptomList(openapiV1.OpenapiV1Class.Symptomlist value) {
+        if (symptomListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSymptomListIsMutable();
+          symptomList_.add(value);
+          onChanged();
+        } else {
+          symptomListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public Builder addSymptomList(
+          int index, openapiV1.OpenapiV1Class.Symptomlist value) {
+        if (symptomListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSymptomListIsMutable();
+          symptomList_.add(index, value);
+          onChanged();
+        } else {
+          symptomListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public Builder addSymptomList(
+          openapiV1.OpenapiV1Class.Symptomlist.Builder builderForValue) {
+        if (symptomListBuilder_ == null) {
+          ensureSymptomListIsMutable();
+          symptomList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          symptomListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public Builder addSymptomList(
+          int index, openapiV1.OpenapiV1Class.Symptomlist.Builder builderForValue) {
+        if (symptomListBuilder_ == null) {
+          ensureSymptomListIsMutable();
+          symptomList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          symptomListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public Builder addAllSymptomList(
+          java.lang.Iterable<? extends openapiV1.OpenapiV1Class.Symptomlist> values) {
+        if (symptomListBuilder_ == null) {
+          ensureSymptomListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, symptomList_);
+          onChanged();
+        } else {
+          symptomListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public Builder clearSymptomList() {
+        if (symptomListBuilder_ == null) {
+          symptomList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          symptomListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public Builder removeSymptomList(int index) {
+        if (symptomListBuilder_ == null) {
+          ensureSymptomListIsMutable();
+          symptomList_.remove(index);
+          onChanged();
+        } else {
+          symptomListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public openapiV1.OpenapiV1Class.Symptomlist.Builder getSymptomListBuilder(
+          int index) {
+        return getSymptomListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public openapiV1.OpenapiV1Class.SymptomlistOrBuilder getSymptomListOrBuilder(
+          int index) {
+        if (symptomListBuilder_ == null) {
+          return symptomList_.get(index);  } else {
+          return symptomListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public java.util.List<? extends openapiV1.OpenapiV1Class.SymptomlistOrBuilder> 
+           getSymptomListOrBuilderList() {
+        if (symptomListBuilder_ != null) {
+          return symptomListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(symptomList_);
+        }
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public openapiV1.OpenapiV1Class.Symptomlist.Builder addSymptomListBuilder() {
+        return getSymptomListFieldBuilder().addBuilder(
+            openapiV1.OpenapiV1Class.Symptomlist.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public openapiV1.OpenapiV1Class.Symptomlist.Builder addSymptomListBuilder(
+          int index) {
+        return getSymptomListFieldBuilder().addBuilder(
+            index, openapiV1.OpenapiV1Class.Symptomlist.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .openapi.v1.Symptomlist symptomList = 4;</code>
+       */
+      public java.util.List<openapiV1.OpenapiV1Class.Symptomlist.Builder> 
+           getSymptomListBuilderList() {
+        return getSymptomListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          openapiV1.OpenapiV1Class.Symptomlist, openapiV1.OpenapiV1Class.Symptomlist.Builder, openapiV1.OpenapiV1Class.SymptomlistOrBuilder> 
+          getSymptomListFieldBuilder() {
+        if (symptomListBuilder_ == null) {
+          symptomListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              openapiV1.OpenapiV1Class.Symptomlist, openapiV1.OpenapiV1Class.Symptomlist.Builder, openapiV1.OpenapiV1Class.SymptomlistOrBuilder>(
+                  symptomList_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          symptomList_ = null;
+        }
+        return symptomListBuilder_;
+      }
+
+      private java.lang.Object desc_ = "";
+      /**
+       * <code>string desc = 5;</code>
+       * @return The desc.
+       */
+      public java.lang.String getDesc() {
+        java.lang.Object ref = desc_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          desc_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string desc = 5;</code>
+       * @return The bytes for desc.
+       */
+      public com.google.protobuf.ByteString
+          getDescBytes() {
+        java.lang.Object ref = desc_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          desc_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string desc = 5;</code>
+       * @param value The desc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDesc(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        desc_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string desc = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDesc() {
+        desc_ = getDefaultInstance().getDesc();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string desc = 5;</code>
+       * @param value The bytes for desc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDescBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        desc_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object simplifyDesc_ = "";
+      /**
+       * <code>string simplifyDesc = 6;</code>
+       * @return The simplifyDesc.
+       */
+      public java.lang.String getSimplifyDesc() {
+        java.lang.Object ref = simplifyDesc_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          simplifyDesc_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string simplifyDesc = 6;</code>
+       * @return The bytes for simplifyDesc.
+       */
+      public com.google.protobuf.ByteString
+          getSimplifyDescBytes() {
+        java.lang.Object ref = simplifyDesc_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          simplifyDesc_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string simplifyDesc = 6;</code>
+       * @param value The simplifyDesc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSimplifyDesc(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        simplifyDesc_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string simplifyDesc = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSimplifyDesc() {
+        simplifyDesc_ = getDefaultInstance().getSimplifyDesc();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string simplifyDesc = 6;</code>
+       * @param value The bytes for simplifyDesc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSimplifyDescBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        simplifyDesc_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.BotTongueSyndromes)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.BotTongueSyndromes)
+    private static final openapiV1.OpenapiV1Class.BotTongueSyndromes DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.BotTongueSyndromes();
+    }
+
+    public static openapiV1.OpenapiV1Class.BotTongueSyndromes getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<BotTongueSyndromes>
+        PARSER = new com.google.protobuf.AbstractParser<BotTongueSyndromes>() {
+      @java.lang.Override
+      public BotTongueSyndromes parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<BotTongueSyndromes> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<BotTongueSyndromes> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.BotTongueSyndromes getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface DiseaselistOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.Diseaselist)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string diseaseName = 1;</code>
+     * @return The diseaseName.
+     */
+    java.lang.String getDiseaseName();
+    /**
+     * <code>string diseaseName = 1;</code>
+     * @return The bytes for diseaseName.
+     */
+    com.google.protobuf.ByteString
+        getDiseaseNameBytes();
+
+    /**
+     * <code>string diseaseExplain = 2;</code>
+     * @return The diseaseExplain.
+     */
+    java.lang.String getDiseaseExplain();
+    /**
+     * <code>string diseaseExplain = 2;</code>
+     * @return The bytes for diseaseExplain.
+     */
+    com.google.protobuf.ByteString
+        getDiseaseExplainBytes();
+
+    /**
+     * <code>string diseaseCode = 3;</code>
+     * @return The diseaseCode.
+     */
+    java.lang.String getDiseaseCode();
+    /**
+     * <code>string diseaseCode = 3;</code>
+     * @return The bytes for diseaseCode.
+     */
+    com.google.protobuf.ByteString
+        getDiseaseCodeBytes();
+  }
+  /**
+   * Protobuf type {@code openapi.v1.Diseaselist}
+   */
+  public static final class Diseaselist extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.Diseaselist)
+      DiseaselistOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use Diseaselist.newBuilder() to construct.
+    private Diseaselist(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private Diseaselist() {
+      diseaseName_ = "";
+      diseaseExplain_ = "";
+      diseaseCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new Diseaselist();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_Diseaselist_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_Diseaselist_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.Diseaselist.class, openapiV1.OpenapiV1Class.Diseaselist.Builder.class);
+    }
+
+    public static final int DISEASENAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object diseaseName_ = "";
+    /**
+     * <code>string diseaseName = 1;</code>
+     * @return The diseaseName.
+     */
+    @java.lang.Override
+    public java.lang.String getDiseaseName() {
+      java.lang.Object ref = diseaseName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        diseaseName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string diseaseName = 1;</code>
+     * @return The bytes for diseaseName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiseaseNameBytes() {
+      java.lang.Object ref = diseaseName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        diseaseName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DISEASEEXPLAIN_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object diseaseExplain_ = "";
+    /**
+     * <code>string diseaseExplain = 2;</code>
+     * @return The diseaseExplain.
+     */
+    @java.lang.Override
+    public java.lang.String getDiseaseExplain() {
+      java.lang.Object ref = diseaseExplain_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        diseaseExplain_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string diseaseExplain = 2;</code>
+     * @return The bytes for diseaseExplain.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiseaseExplainBytes() {
+      java.lang.Object ref = diseaseExplain_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        diseaseExplain_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DISEASECODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object diseaseCode_ = "";
+    /**
+     * <code>string diseaseCode = 3;</code>
+     * @return The diseaseCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDiseaseCode() {
+      java.lang.Object ref = diseaseCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        diseaseCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string diseaseCode = 3;</code>
+     * @return The bytes for diseaseCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDiseaseCodeBytes() {
+      java.lang.Object ref = diseaseCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        diseaseCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, diseaseName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseExplain_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, diseaseExplain_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, diseaseCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, diseaseName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseExplain_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, diseaseExplain_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, diseaseCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.Diseaselist)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.Diseaselist other = (openapiV1.OpenapiV1Class.Diseaselist) obj;
+
+      if (!getDiseaseName()
+          .equals(other.getDiseaseName())) return false;
+      if (!getDiseaseExplain()
+          .equals(other.getDiseaseExplain())) return false;
+      if (!getDiseaseCode()
+          .equals(other.getDiseaseCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DISEASENAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDiseaseName().hashCode();
+      hash = (37 * hash) + DISEASEEXPLAIN_FIELD_NUMBER;
+      hash = (53 * hash) + getDiseaseExplain().hashCode();
+      hash = (37 * hash) + DISEASECODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDiseaseCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.Diseaselist parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.Diseaselist parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.Diseaselist parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.Diseaselist parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.Diseaselist parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.Diseaselist parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.Diseaselist parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.Diseaselist parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.Diseaselist parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.Diseaselist parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.Diseaselist parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.Diseaselist parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.Diseaselist prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.Diseaselist}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.Diseaselist)
+        openapiV1.OpenapiV1Class.DiseaselistOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_Diseaselist_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_Diseaselist_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.Diseaselist.class, openapiV1.OpenapiV1Class.Diseaselist.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.Diseaselist.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        diseaseName_ = "";
+        diseaseExplain_ = "";
+        diseaseCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_Diseaselist_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.Diseaselist getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.Diseaselist.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.Diseaselist build() {
+        openapiV1.OpenapiV1Class.Diseaselist result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.Diseaselist buildPartial() {
+        openapiV1.OpenapiV1Class.Diseaselist result = new openapiV1.OpenapiV1Class.Diseaselist(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.Diseaselist result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.diseaseName_ = diseaseName_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.diseaseExplain_ = diseaseExplain_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.diseaseCode_ = diseaseCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.Diseaselist) {
+          return mergeFrom((openapiV1.OpenapiV1Class.Diseaselist)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.Diseaselist other) {
+        if (other == openapiV1.OpenapiV1Class.Diseaselist.getDefaultInstance()) return this;
+        if (!other.getDiseaseName().isEmpty()) {
+          diseaseName_ = other.diseaseName_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getDiseaseExplain().isEmpty()) {
+          diseaseExplain_ = other.diseaseExplain_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getDiseaseCode().isEmpty()) {
+          diseaseCode_ = other.diseaseCode_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                diseaseName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                diseaseExplain_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                diseaseCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object diseaseName_ = "";
+      /**
+       * <code>string diseaseName = 1;</code>
+       * @return The diseaseName.
+       */
+      public java.lang.String getDiseaseName() {
+        java.lang.Object ref = diseaseName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          diseaseName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string diseaseName = 1;</code>
+       * @return The bytes for diseaseName.
+       */
+      public com.google.protobuf.ByteString
+          getDiseaseNameBytes() {
+        java.lang.Object ref = diseaseName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          diseaseName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string diseaseName = 1;</code>
+       * @param value The diseaseName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        diseaseName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string diseaseName = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiseaseName() {
+        diseaseName_ = getDefaultInstance().getDiseaseName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string diseaseName = 1;</code>
+       * @param value The bytes for diseaseName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        diseaseName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object diseaseExplain_ = "";
+      /**
+       * <code>string diseaseExplain = 2;</code>
+       * @return The diseaseExplain.
+       */
+      public java.lang.String getDiseaseExplain() {
+        java.lang.Object ref = diseaseExplain_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          diseaseExplain_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string diseaseExplain = 2;</code>
+       * @return The bytes for diseaseExplain.
+       */
+      public com.google.protobuf.ByteString
+          getDiseaseExplainBytes() {
+        java.lang.Object ref = diseaseExplain_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          diseaseExplain_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string diseaseExplain = 2;</code>
+       * @param value The diseaseExplain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseExplain(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        diseaseExplain_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string diseaseExplain = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiseaseExplain() {
+        diseaseExplain_ = getDefaultInstance().getDiseaseExplain();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string diseaseExplain = 2;</code>
+       * @param value The bytes for diseaseExplain to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseExplainBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        diseaseExplain_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object diseaseCode_ = "";
+      /**
+       * <code>string diseaseCode = 3;</code>
+       * @return The diseaseCode.
+       */
+      public java.lang.String getDiseaseCode() {
+        java.lang.Object ref = diseaseCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          diseaseCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string diseaseCode = 3;</code>
+       * @return The bytes for diseaseCode.
+       */
+      public com.google.protobuf.ByteString
+          getDiseaseCodeBytes() {
+        java.lang.Object ref = diseaseCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          diseaseCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string diseaseCode = 3;</code>
+       * @param value The diseaseCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        diseaseCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string diseaseCode = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiseaseCode() {
+        diseaseCode_ = getDefaultInstance().getDiseaseCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string diseaseCode = 3;</code>
+       * @param value The bytes for diseaseCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiseaseCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        diseaseCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.Diseaselist)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.Diseaselist)
+    private static final openapiV1.OpenapiV1Class.Diseaselist DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.Diseaselist();
+    }
+
+    public static openapiV1.OpenapiV1Class.Diseaselist getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<Diseaselist>
+        PARSER = new com.google.protobuf.AbstractParser<Diseaselist>() {
+      @java.lang.Override
+      public Diseaselist parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<Diseaselist> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<Diseaselist> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.Diseaselist getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface SymptomlistOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.Symptomlist)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string symptomCode = 1;</code>
+     * @return The symptomCode.
+     */
+    java.lang.String getSymptomCode();
+    /**
+     * <code>string symptomCode = 1;</code>
+     * @return The bytes for symptomCode.
+     */
+    com.google.protobuf.ByteString
+        getSymptomCodeBytes();
+
+    /**
+     * <code>string symptomName = 2;</code>
+     * @return The symptomName.
+     */
+    java.lang.String getSymptomName();
+    /**
+     * <code>string symptomName = 2;</code>
+     * @return The bytes for symptomName.
+     */
+    com.google.protobuf.ByteString
+        getSymptomNameBytes();
+  }
+  /**
+   * Protobuf type {@code openapi.v1.Symptomlist}
+   */
+  public static final class Symptomlist extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.Symptomlist)
+      SymptomlistOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use Symptomlist.newBuilder() to construct.
+    private Symptomlist(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private Symptomlist() {
+      symptomCode_ = "";
+      symptomName_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new Symptomlist();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_Symptomlist_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_Symptomlist_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.Symptomlist.class, openapiV1.OpenapiV1Class.Symptomlist.Builder.class);
+    }
+
+    public static final int SYMPTOMCODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object symptomCode_ = "";
+    /**
+     * <code>string symptomCode = 1;</code>
+     * @return The symptomCode.
+     */
+    @java.lang.Override
+    public java.lang.String getSymptomCode() {
+      java.lang.Object ref = symptomCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        symptomCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string symptomCode = 1;</code>
+     * @return The bytes for symptomCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSymptomCodeBytes() {
+      java.lang.Object ref = symptomCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        symptomCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SYMPTOMNAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object symptomName_ = "";
+    /**
+     * <code>string symptomName = 2;</code>
+     * @return The symptomName.
+     */
+    @java.lang.Override
+    public java.lang.String getSymptomName() {
+      java.lang.Object ref = symptomName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        symptomName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string symptomName = 2;</code>
+     * @return The bytes for symptomName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSymptomNameBytes() {
+      java.lang.Object ref = symptomName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        symptomName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(symptomCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, symptomCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(symptomName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, symptomName_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(symptomCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, symptomCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(symptomName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, symptomName_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.Symptomlist)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.Symptomlist other = (openapiV1.OpenapiV1Class.Symptomlist) obj;
+
+      if (!getSymptomCode()
+          .equals(other.getSymptomCode())) return false;
+      if (!getSymptomName()
+          .equals(other.getSymptomName())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SYMPTOMCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getSymptomCode().hashCode();
+      hash = (37 * hash) + SYMPTOMNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getSymptomName().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.Symptomlist parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.Symptomlist parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.Symptomlist parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.Symptomlist parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.Symptomlist parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.Symptomlist parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.Symptomlist parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.Symptomlist parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.Symptomlist parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.Symptomlist parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.Symptomlist parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.Symptomlist parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.Symptomlist prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.Symptomlist}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.Symptomlist)
+        openapiV1.OpenapiV1Class.SymptomlistOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_Symptomlist_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_Symptomlist_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.Symptomlist.class, openapiV1.OpenapiV1Class.Symptomlist.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.Symptomlist.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        symptomCode_ = "";
+        symptomName_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_Symptomlist_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.Symptomlist getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.Symptomlist.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.Symptomlist build() {
+        openapiV1.OpenapiV1Class.Symptomlist result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.Symptomlist buildPartial() {
+        openapiV1.OpenapiV1Class.Symptomlist result = new openapiV1.OpenapiV1Class.Symptomlist(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.Symptomlist result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.symptomCode_ = symptomCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.symptomName_ = symptomName_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.Symptomlist) {
+          return mergeFrom((openapiV1.OpenapiV1Class.Symptomlist)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.Symptomlist other) {
+        if (other == openapiV1.OpenapiV1Class.Symptomlist.getDefaultInstance()) return this;
+        if (!other.getSymptomCode().isEmpty()) {
+          symptomCode_ = other.symptomCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getSymptomName().isEmpty()) {
+          symptomName_ = other.symptomName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                symptomCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                symptomName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object symptomCode_ = "";
+      /**
+       * <code>string symptomCode = 1;</code>
+       * @return The symptomCode.
+       */
+      public java.lang.String getSymptomCode() {
+        java.lang.Object ref = symptomCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          symptomCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string symptomCode = 1;</code>
+       * @return The bytes for symptomCode.
+       */
+      public com.google.protobuf.ByteString
+          getSymptomCodeBytes() {
+        java.lang.Object ref = symptomCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          symptomCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string symptomCode = 1;</code>
+       * @param value The symptomCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSymptomCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        symptomCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string symptomCode = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSymptomCode() {
+        symptomCode_ = getDefaultInstance().getSymptomCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string symptomCode = 1;</code>
+       * @param value The bytes for symptomCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSymptomCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        symptomCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object symptomName_ = "";
+      /**
+       * <code>string symptomName = 2;</code>
+       * @return The symptomName.
+       */
+      public java.lang.String getSymptomName() {
+        java.lang.Object ref = symptomName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          symptomName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string symptomName = 2;</code>
+       * @return The bytes for symptomName.
+       */
+      public com.google.protobuf.ByteString
+          getSymptomNameBytes() {
+        java.lang.Object ref = symptomName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          symptomName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string symptomName = 2;</code>
+       * @param value The symptomName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSymptomName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        symptomName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string symptomName = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSymptomName() {
+        symptomName_ = getDefaultInstance().getSymptomName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string symptomName = 2;</code>
+       * @param value The bytes for symptomName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSymptomNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        symptomName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.Symptomlist)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.Symptomlist)
+    private static final openapiV1.OpenapiV1Class.Symptomlist DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.Symptomlist();
+    }
+
+    public static openapiV1.OpenapiV1Class.Symptomlist getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<Symptomlist>
+        PARSER = new com.google.protobuf.AbstractParser<Symptomlist>() {
+      @java.lang.Override
+      public Symptomlist parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<Symptomlist> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<Symptomlist> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.Symptomlist getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_openapi_v1_AuthRequest_descriptor;
   private static final 
@@ -30602,6 +39434,11 @@ public final class OpenapiV1Class {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_openapi_v1_OpenConsultationRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_BotCheck_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_BotCheck_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_openapi_v1_GetSuWenAndHisReportRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -30631,6 +39468,51 @@ public final class OpenapiV1Class {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_openapi_v1_ReportAndBaseInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_BotFaceAlgoResult_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_BotFaceAlgoResult_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_BotFaceData_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_BotFaceData_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_BotFaceResult_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_BotFaceResult_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_BotFaceSyndrome_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_BotFaceSyndrome_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_BotTongueAlgoResult_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_BotTongueAlgoResult_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_BigFieldRecord_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_BigFieldRecord_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_BotTongueSyndromes_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_BotTongueSyndromes_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_Diseaselist_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_Diseaselist_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_Symptomlist_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_Symptomlist_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -30671,304 +39553,329 @@ public final class OpenapiV1Class {
       "\034thallo/openapi/openApi.proto\032\026thallo/pl" +
       "an/plan.proto\0322thallo/external_authorize" +
       "/external_authorize.proto\032\036thallo/planty" +
-      "pe/plantype.proto\032/thallo/medicaladvice/" +
-      "MedicalAdviceService.proto\032\037thallo/order" +
-      "/OrderService.proto\032\033gaea/medicament_sto" +
-      "re.proto\032\020gaea/third.proto\"%\n\013AuthReques" +
-      "t\022\n\n\002ak\030\001 \001(\t\022\n\n\002sk\030\002 \001(\t\"3\n\014AuthRespons" +
-      "e\022\r\n\005token\030\001 \001(\t\022\024\n\014expired_time\030\002 \001(\002\"H" +
-      "\n\025CreateOrganizationReq\022\014\n\004code\030\001 \001(\t\022\014\n" +
-      "\004name\030\002 \001(\t\022\023\n\013parent_code\030\003 \001(\t\"7\n\031Upda" +
-      "teOrganizationNameReq\022\014\n\004code\030\001 \001(\t\022\014\n\004n" +
-      "ame\030\002 \001(\t\"P\n\037InfraredDetectionReportList" +
-      "Resp\022-\n\006report\030\001 \003(\0132\035.openapi.v1.Infrar" +
-      "edDetection\"\223\001\n\021InfraredDetection\022\020\n\010che" +
-      "ck_id\030\001 \001(\t\0227\n\ncheck_info\030\002 \001(\0132#.data.m" +
-      "edical.TMedicalRecordInspect\0223\n\013report_l" +
-      "ist\030\003 \003(\0132\036.data.medical.ReportSimpleInf" +
-      "o\"4\n InfraredMedicalReportPdfResponse\022\020\n" +
-      "\010pdf_data\030\001 \001(\t\"*\n\013Temperature\022\014\n\004type\030\001" +
-      " \001(\t\022\r\n\005Value\030\002 \001(\t\"*\n\026GetTAlgoRecordDat" +
-      "aResp\022\020\n\010algoData\030\001 \001(\t\"5\n\027MedicalReport" +
-      "DetailResp\022\032\n\022report_detail_data\030\001 \001(\t\"\340" +
-      "\002\n AddDeviceAndBindMechanismRequest\022\n\n\002s" +
-      "n\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t\022\022\n\005model\030\003 \001" +
-      "(\tH\000\210\001\001\022\021\n\004type\030\004 \001(\005H\001\210\001\001\022\031\n\014production" +
-      "No\030\005 \001(\tH\002\210\001\001\022\034\n\017softwareVersion\030\006 \001(\tH\003" +
-      "\210\001\001\022\034\n\017hardwareVersion\030\007 \001(\tH\004\210\001\001\022\026\n\tmod" +
-      "elCode\030\010 \001(\tH\005\210\001\001\022\025\n\rmechanismCode\030\r \001(\t" +
-      "\022\025\n\rmechanismName\030\016 \001(\tB\010\n\006_modelB\007\n\005_ty" +
-      "peB\017\n\r_productionNoB\022\n\020_softwareVersionB" +
-      "\022\n\020_hardwareVersionB\014\n\n_modelCode\"1\n!Add" +
-      "DeviceAndBindMechanismResponse\022\014\n\004flag\030\001" +
-      " \001(\010\"\265\002\n\031CreatePrescriptionRequest\022\037\n\027me" +
-      "dicalOrganizationCode\030\001 \001(\t\022\030\n\020outpatien" +
-      "tNumber\030\002 \001(\t\022\021\n\tpatientId\030\003 \001(\t\022\034\n\024west" +
-      "ernDiseaseCoding\030\004 \001(\t\022\026\n\016tmcDiseaseCode" +
-      "\030\005 \001(\t\022\027\n\017tmcSymptomsCode\030\006 \001(\t\022\016\n\006metho" +
-      "d\030\007 \001(\t\022\024\n\014outpatientNo\030\010 \001(\t\022U\n\005items\030\t" +
-      " \003(\0132F.data.medical.CreateTMedicalRecord" +
-      "OutpatientChinesePrescriptionRequest\".\n\033" +
-      "GenAuthorizationCodeRequest\022\017\n\007account\030\001" +
-      " \001(\t\"B\n\034GenAuthorizationCodeResponse\022\014\n\004" +
-      "code\030\001 \001(\t\022\024\n\014redirect_uri\030\002 \001(\t\"\332\001\n\034Ext" +
-      "ernalTreatmentChargeParam\022\024\n\014outpatientN" +
-      "o\030\001 \001(\t\022\037\n\027medicalOrganizationCode\030\002 \001(\t" +
-      "\022\037\n\027medicalOrganizationName\030\003 \001(\t\022\030\n\020out" +
-      "patientNumber\030\004 \001(\t\022\021\n\tpatientId\030\005 \001(\t\0225" +
-      "\n\004list\030\006 \003(\0132\'.openapi.v1.ExternalTreatm" +
-      "entChargeList\"\340\002\n\033ExternalTreatmentCharg" +
-      "eList\022\030\n\020electronicNumber\030\001 \001(\t\022\035\n\025medic" +
-      "alDepartmentName\030\002 \001(\t\022\033\n\023medicalDepartm" +
-      "entId\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\022\025\n\rpaymentSt" +
-      "atus\030\006 \001(\005\022\024\n\014retailAmount\030\007 \001(\002\022\030\n\020rece" +
-      "ivableAmount\030\010 \001(\002\022\026\n\016discountAmount\030\t \001" +
-      "(\002\022\023\n\013paymentDate\030\n \001(\t\022\022\n\ndoctorCode\030\013 " +
-      "\001(\t\022\022\n\ndoctorName\030\014 \001(\t\022\023\n\013cashierCode\030\r" +
-      " \001(\t\022\023\n\013cashierName\030\016 \001(\t\022\025\n\rpaymentSour" +
-      "ce\030\017 \001(\005\"\365\001\n\027OpenConsultationRequest\022\016\n\006" +
-      "action\030\001 \001(\t\022\025\n\routpatient_no\030\002 \001(\t\022\022\n\np" +
-      "atient_id\030\003 \001(\t\022\027\n\017conversation_id\030\004 \001(\t" +
-      "\0222\n\007content\030\005 \001(\0132!.apollo.open_consulta" +
-      "tion.Content\022\026\n\016mechanism_code\030\006 \001(\t\022\026\n\016" +
-      "mechanism_name\030\007 \001(\t\022\017\n\007dept_id\030\010 \001(\t\022\021\n" +
-      "\tdept_name\030\t \001(\t\"[\n\033GetSuWenAndHisReport" +
-      "Request\022\014\n\004uuid\030\001 \001(\t\022\r\n\005phone\030\002 \001(\t\022\014\n\004" +
-      "page\030\003 \001(\003\022\021\n\tpage_size\030\004 \001(\003\"V\n\034GetSuWe" +
-      "nAndHisReportResponse\022\r\n\005total\030\001 \001(\003\022\'\n\007" +
-      "reports\030\002 \003(\0132\026.openapi.v1.ReportInfo\"\274\001" +
-      "\n\nReportInfo\022\021\n\treport_id\030\001 \001(\t\022\020\n\010check" +
-      "_id\030\002 \001(\t\022\022\n\npatient_id\030\014 \001(\t\022\017\n\007pdf_url" +
-      "\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022\022\n\ncheck_type\030\005 \001" +
-      "(\003\022\023\n\013report_time\030\007 \001(\t\022\026\n\016report_versio" +
-      "n\030\n \001(\t\022\023\n\013report_name\030\013 \001(\t\"\341\001\n\030GetRepo" +
-      "rtsByPhoneRequest\022\r\n\005phone\030\001 \001(\t\022\023\n\013clin" +
-      "ic_code\030\002 \001(\t\022\036\n\021inspect_type_code\030\003 \001(\t" +
-      "H\000\210\001\001\022\027\n\nstart_time\030\004 \001(\tH\001\210\001\001\022\025\n\010end_ti" +
-      "me\030\005 \001(\tH\002\210\001\001\022\014\n\004page\030\006 \001(\003\022\021\n\tpage_size" +
-      "\030\007 \001(\003B\024\n\022_inspect_type_codeB\r\n\013_start_t" +
-      "imeB\013\n\t_end_time\"Z\n\031GetReportsByPhoneRes" +
-      "ponse\022\r\n\005total\030\001 \001(\003\022.\n\007reports\030\002 \003(\0132\035." +
-      "openapi.v1.ReportAndBaseInfo\"\367\002\n\021ReportA" +
-      "ndBaseInfo\022\022\n\npatient_id\030\001 \001(\t\022\014\n\004name\030\002" +
-      " \001(\t\022\013\n\003age\030\003 \001(\003\022\013\n\003sex\030\004 \001(\003\022\021\n\treport" +
-      "_id\030\005 \001(\t\022\020\n\010check_id\030\006 \001(\t\022\030\n\020applicati" +
-      "on_time\030\021 \001(\t\022\023\n\013report_time\030\007 \001(\t\022\023\n\013do" +
-      "ctor_name\030\010 \001(\t\022\030\n\020last_update_time\030\t \001(" +
-      "\t\022\017\n\007pdf_url\030\n \001(\t\022\016\n\006status\030\013 \001(\003\022\031\n\021in" +
-      "spect_type_code\030\014 \001(\t\022\034\n\024inspect_project" +
-      "_code\030\r \001(\t\022\034\n\024inspect_project_name\030\016 \001(" +
-      "\t\022\026\n\016report_version\030\017 \001(\t\022\023\n\013report_name" +
-      "\030\020 \001(\t2\356@\n\007Openapi\022V\n\004Auth\022\027.openapi.v1." +
-      "AuthRequest\032\030.openapi.v1.AuthResponse\"\033\202" +
-      "\323\344\223\002\025\"\020/openapi/v1/auth:\001*\022\202\001\n\013GetAuthCo" +
-      "de\022\'.openapi.v1.GenAuthorizationCodeRequ" +
-      "est\032(.openapi.v1.GenAuthorizationCodeRes" +
-      "ponse\" \202\323\344\223\002\032\"\025/openapi/v1/oidc/code:\001*\022" +
-      "t\n\022CreateOrganization\022!.openapi.v1.Creat" +
-      "eOrganizationReq\032\026.google.protobuf.Empty" +
-      "\"#\202\323\344\223\002\035\"\030/openapi/v1/organization:\001*\022|\n" +
-      "\026UpdateOrganizationName\022%.openapi.v1.Upd" +
-      "ateOrganizationNameReq\032\026.google.protobuf" +
-      ".Empty\"#\202\323\344\223\002\035\032\030/openapi/v1/organization" +
-      ":\001*\022\226\001\n\rPatientCreate\0221.data.medical.Cre" +
-      "ateTMedicalRecordUserInfoRequest\0322.data." +
-      "medical.CreateTMedicalRecordUserInfoResp" +
-      "onse\"\036\202\323\344\223\002\030\"\023/openapi/v1/patient:\001*\022\242\001\n" +
-      "\rPatientUpdate\0221.data.medical.UpdateTMed" +
-      "icalRecordUserInfoRequest\0322.data.medical" +
-      ".UpdateTMedicalRecordUserInfoResponse\"*\202" +
-      "\323\344\223\002$\032\037/openapi/v1/patient/{patientId}:\001" +
-      "*\022\213\001\n\nPatientGet\022..data.medical.GetTMedi" +
-      "calRecordUserInfoRequest\032$.data.medical." +
-      "TMedicalRecordUserInfo\"\'\202\323\344\223\002!\022\037/openapi" +
-      "/v1/patient/{patientId}\022\215\001\n\013PatientList\022" +
-      "0.data.medical.QueryTMedicalRecordUserIn" +
-      "foRequest\032/.data.medical.ListMedicalReco" +
-      "rdUserInfoResponse\"\033\202\323\344\223\002\025\022\023/openapi/v1/" +
-      "patient\022\266\001\n\032PatientMedicalRecordCreate\0223" +
-      ".data.medical.CreateTMedicalRecordOutpat" +
-      "ientRequest\0324.data.medical.CreateTMedica" +
-      "lRecordOutpatientResponse\"-\202\323\344\223\002\'\"\"/open" +
-      "api/v1/patient/medical/record:\001*\022\305\001\n\032Pat" +
-      "ientMedicalRecordUpdate\0223.data.medical.U" +
-      "pdateTMedicalRecordOutpatientRequest\0324.d" +
-      "ata.medical.UpdateTMedicalRecordOutpatie" +
-      "ntResponse\"<\202\323\344\223\0026\0321/openapi/v1/patient/" +
-      "medical/record/{outpatientId}:\001*\022\256\001\n\027Pat" +
-      "ientMedicalRecordGet\0220.data.medical.GetT" +
-      "MedicalRecordOutpatientRequest\032&.data.me" +
-      "dical.TMedicalRecordOutpatient\"9\202\323\344\223\0023\0221" +
-      "/openapi/v1/patient/medical/record/{outp" +
-      "atientId}\022\255\001\n\030PatientMedicalRecordList\0222" +
-      ".data.medical.QueryTMedicalRecordOutpati" +
-      "entRequest\0321.data.medical.ListMedicalRec" +
-      "ordOutpatientResponse\"*\202\323\344\223\002$\022\"/openapi/" +
-      "v1/patient/medical/record\022\220\001\n\021MedicalRec" +
-      "ordFile\022/.zeus.medical_record.UpdateMedi" +
-      "calRecordRequest\032\026.google.protobuf.Empty" +
-      "\"2\202\323\344\223\002,\"\'/openapi/v1/patient/medical/re" +
-      "cord/file:\001*\022z\n\023UpdateMedicalRecord\022$.ap" +
-      "ollo.medical_record.MedicalRecord\032\026.goog" +
-      "le.protobuf.Empty\"%\202\323\344\223\002\037\032\032/openapi/v1/m" +
-      "edical_record:\001*\022\250\001\n\026CheckTypeFromMechan" +
-      "ism\0223.apollo.mechanism_config.MechanismC" +
-      "onfigListRequest\0324.apollo.mechanism_conf" +
-      "ig.MechanismConfigListResponse\"#\202\323\344\223\002\035\022\033" +
-      "/openapi/v1/check/mechanism\022\205\001\n\030CheckRep" +
-      "ortFromMechanism\022 .apollo.report.Mechani" +
-      "smCheckReq\032\033.apollo.report.ListResponse\"" +
-      "*\202\323\344\223\002$\022\"/openapi/v1/check/mechanism/rep" +
-      "ort\022\227\001\n\022CreatePatientCheck\0220.data.medica" +
-      "l.CreateTMedicalRecordInspectRequest\0321.d" +
-      "ata.medical.CreateTMedicalRecordInspectR" +
-      "esponse\"\034\202\323\344\223\002\026\"\021/openapi/v1/check:\001*\022s\n" +
-      "\022CancelPatientCheck\022\034.device.CheckIdStat" +
-      "usRequest\032\035.device.CheckIdStatusResponse" +
-      "\" \202\323\344\223\002\032\022\030/openapi/v1/check/cancel\022Z\n\tCh" +
-      "eckInfo\022\026.device.CheckIdRequest\032\025.device" +
-      ".CheckRecordVo\"\036\202\323\344\223\002\030\022\026/openapi/v1/chec" +
-      "k/info\022u\n\tCheckList\022\".device.ClinicCheck" +
-      "QueryDtoRequest\032#.device.CheckInfoListVo" +
-      "PageResponse\"\037\202\323\344\223\002\031\022\027/openapi/v1/check/" +
-      "query\022\225\001\n\034QueryEnableDeviceModelByType\022%" +
-      ".device.QueryDeviceModelByTypeRequest\032&." +
-      "device.QueryDeviceModelByTypeResponse\"&\202" +
-      "\323\344\223\002 \022\036/openapi/v1/device/enable_list\022\203\001" +
-      "\n\007GetList\022\034.data.medical.GetListRequest\032" +
-      "\035.data.medical.GetListResponse\";\202\323\344\223\0025\0223" +
-      "/openapi/v1/infrared/medical/report/list" +
-      "/{check_id}\022\216\001\n\rInfraredImage\022&.data.med" +
-      "ical.GetTInfraredCheckRequest\032\'.data.med" +
-      "ical.ListInfraredCheckResponse\",\202\323\344\223\002&\022$" +
-      "/openapi/v1/infrared/check/{checkId}\022\200\001\n" +
-      "\rTPatientImage\022%.data.medical.GetTPatien" +
-      "tImageRequest\032\033.data.medical.TPatientIma" +
-      "ge\"+\202\323\344\223\002%\022#/openapi/v1/patient/image/{c" +
-      "heckId}\022q\n\016GetTAlgoRecord\022#.data.medical" +
-      ".GetTAlgoRecordRequest\032\031.data.medical.TA" +
-      "lgoRecord\"\037\202\323\344\223\002\031\022\027/openapi/v1/algo/reco" +
-      "rd\022\307\001\n(GetInfraredDetectionReportByOutpa" +
-      "tientNo\022/.apollo.medical_record.GetByOut" +
-      "patientNoRequest\032+.openapi.v1.InfraredDe" +
-      "tectionReportListResp\"=\202\323\344\223\0027\0225/openapi/" +
-      "v1/infrared/detection/report/{outpatient" +
-      "_no}\022\220\001\n\022GetTAlgoRecordData\022#.data.medic" +
-      "al.GetTAlgoRecordRequest\032\".openapi.v1.Ge" +
-      "tTAlgoRecordDataResp\"1\202\323\344\223\002+\022)/openapi/v" +
-      "1/algorithm/prescription/record\022\217\001\n\034Exte" +
-      "rnalTreatmentPlanTypeGet\022\026.google.protob" +
-      "uf.Empty\032%.thallo.ExternalTreatmentPlanT" +
-      "ypeResp\"0\202\323\344\223\002*\022(/openapi/v1/external_tr" +
-      "eatment_plan/type\022\216\001\n\036ExternalTreatmentP" +
-      "lanMechanism\022\031.thallo.SearchPlanRequest\032" +
-      "\032.thallo.SearchPlanResponse\"5\202\323\344\223\002/\022-/op" +
-      "enapi/v1/external_treatment_plan/mechani" +
-      "sm\022\200\001\n\031ExternalTreatmentPlanList\022\027.thall" +
-      "o.ListPlanRequest\032\030.thallo.ListPlanRespo" +
-      "nse\"0\202\323\344\223\002*\022(/openapi/v1/external_treatm" +
-      "ent_plan/list\022\215\001\n\031ExternalTreatmentPlanI" +
-      "nfo\022$.thallo.ExternalTreatmentPlanInfoRe" +
-      "q\032\030.thallo.ListPlanResponse\"0\202\323\344\223\002*\022(/op" +
-      "enapi/v1/external_treatment_plan/info\022\213\001" +
-      "\n\033ExternalTreatmentPlanCreate\022\035.thallo.E" +
-      "xternalTreatmentPlan\032\035.thallo.ExternalTr" +
-      "eatmentPlan\".\202\323\344\223\002(\"#/openapi/v1/externa" +
-      "l_treatment_plan:\001*\022\230\001\n\033ExternalTreatmen" +
-      "tPlanCancel\022&.thallo.ExternalTreatmentPl" +
-      "anCancelReq\032\026.google.protobuf.Empty\"9\202\323\344" +
-      "\223\0023\0321/openapi/v1/external_treatment_plan" +
-      "/cancel/{code}\022\206\001\n\030ExternalTreatmentEmpo" +
-      "wer\022\027.thallo.AuthorizeCreate\032\026.google.pr" +
-      "otobuf.Empty\"9\202\323\344\223\0023\"./openapi/v1/extern" +
-      "al_treatment_plan_allocation:\001*\022\232\001\n\037Exte" +
-      "rnalTreatmentExecPlanCancel\022\026.thallo.Inv" +
-      "alidRequest\032\026.google.protobuf.Empty\"G\202\323\344" +
-      "\223\002A\"</openapi/v1/external_treatment_exec" +
-      "ution_plan/record/invalid:\001*\022\274\001\n\037Externa" +
-      "lTreatmentPlanListByType\022..thallo.Extern" +
-      "alTreatmentPlanListByTypeRequest\032/.thall" +
-      "o.ExternalTreatmentPlanListByTypeRespons" +
-      "e\"8\202\323\344\223\0022\0220/openapi/v1/external_treatmen" +
-      "t_plan/list_by_type\022\211\001\n\023MedicalReportDet" +
-      "ail\022\036.data.medical.GetDetailRequest\032#.op" +
-      "enapi.v1.MedicalReportDetailResp\"-\202\323\344\223\002\'" +
-      "\022%/openapi/v1/report/detail/{report_id}\022" +
-      "\224\001\n\030InfraredMedicalReportPdf\022\036.data.medi" +
-      "cal.GetDetailRequest\032,.openapi.v1.Infrar" +
-      "edMedicalReportPdfResponse\"*\202\323\344\223\002$\022\"/ope" +
-      "napi/v1/report/pdf/{report_id}\022\202\001\n\025Infra" +
-      "redMedicalReport\022\037.apollo.report.GetByRe" +
-      "portIdReq\032 .apollo.report.GetByReportIdR" +
-      "esp\"&\202\323\344\223\002 \022\036/openapi/v1/report/{report_" +
-      "id}\022\243\001\n\031AddDeviceAndBindMechanism\022,.open" +
-      "api.v1.AddDeviceAndBindMechanismRequest\032" +
-      "-.openapi.v1.AddDeviceAndBindMechanismRe" +
-      "sponse\")\202\323\344\223\002#\"\036/openapi/v1/device/creat" +
-      "e_bind:\001*\022c\n\014UnbindDevice\022\025.device.UnBin" +
-      "dRequest\032\026.device.UnBindResponse\"$\202\323\344\223\002\036" +
-      "\"\031/openapi/v1/device/unbind:\001*\022o\n\014Update" +
-      "Device\022\033.device.UpdateDeviceRequest\032\034.de" +
-      "vice.UpdateDeviceResponse\"$\202\323\344\223\002\036\"\031/open" +
-      "api/v1/device/update:\001*\022\221\001\n\020GetMechanism" +
-      "Info\022/.apollo.mechanism_info.QueryMechan" +
-      "ismInfoParams\032(.apollo.mechanism_info.Me" +
-      "chanismInfoItem\"\"\202\323\344\223\002\034\022\032/openapi/v1/mec" +
-      "hanism/info\022u\n\016CreateOrUpdate\022\'.gaea.Med" +
-      "icamentStoreFromOutsideRequest\032\026.google." +
-      "protobuf.Empty\"\"\202\323\344\223\002\034\"\027/openapi/v1/drug" +
-      "/update:\001*\022x\n\022CreatePrescription\022%.opena" +
-      "pi.v1.CreatePrescriptionRequest\032\026.google" +
-      ".protobuf.Empty\"#\202\323\344\223\002\035\"\030/openapi/v1/pre" +
-      "scription:\001*\022\216\001\n\023MedicalAdviceUpdate\022,.t" +
-      "hallo.ExternalTreatmentMedicalAdviceDeta" +
-      "il\032\034.thallo.CreateUpdateResponse\"+\202\323\344\223\002%" +
-      "\" /openapi/v1/medicalAdvice/update:\001*\022t\n" +
-      "\016SyndromeSearch\022\036.apollo.syndrome.Search" +
-      "Request\032\035.apollo.syndrome.ListResponse\"#" +
-      "\202\323\344\223\002\035\022\033/openapi/v1/syndrome/search\022\233\001\n\027" +
-      "MedicineDiagnosisSearch\022(.apollo.medicin" +
-      "e_diagnosis.SearchRequest\032\'.apollo.medic" +
-      "ine_diagnosis.ListResponse\"-\202\323\344\223\002\'\022%/ope" +
-      "napi/v1/medicine_diagnosis/search\022i\n\023Cha" +
-      "rgeCreateTCharge\022\025.data.medical.TCharge\032" +
-      "\034.data.medical.ChargeResponse\"\035\202\323\344\223\002\027\"\022/" +
-      "openapi/v1/charge:\001*\022\220\001\n\033SyncExternalTre" +
-      "atmentCharge\022(.openapi.v1.ExternalTreatm" +
-      "entChargeParam\032\026.google.protobuf.Empty\"/" +
-      "\202\323\344\223\002)\"$/openapi/v1/externalTreatment/ch" +
-      "arge:\001*\022x\n\024GetTChargeByThirdIds\022\032.data.m" +
-      "edical.ThirdRequest\032\037.data.medical.ListC" +
-      "hargeRequest\"#\202\323\344\223\002\035\"\030/openapi/v1/charge" +
-      "/third:\001*\022p\n\016RefundsTCharge\022\034.data.medic" +
-      "al.RefundsRequest\032\034.data.medical.ChargeR" +
-      "esponse\"\"\202\323\344\223\002\034\022\032/openapi/v1/charge/refu" +
-      "nds\022v\n\016PaymentTCharge\022\037.data.medical.Lis" +
-      "tChargeRequest\032\034.data.medical.ChargeResp" +
-      "onse\"%\202\323\344\223\002\037\032\032/openapi/v1/charge/payment" +
-      ":\001*\022z\n\020DepartmentCreate\022\'.apollo.departm" +
-      "ent.DepartmentAddRequest\032\026.google.protob" +
-      "uf.Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/department" +
-      "/add:\001*\022\213\001\n\021SaveWebhookConfig\0227.apollo.m" +
-      "echanism_model_config.SaveWebhookConfigR" +
+      "pe/plantype.proto\032\"thallo/consumable/con" +
+      "sumable.proto\032/thallo/medicaladvice/Medi" +
+      "calAdviceService.proto\032\037thallo/order/Ord" +
+      "erService.proto\032\033gaea/medicament_store.p" +
+      "roto\032\020gaea/third.proto\"%\n\013AuthRequest\022\n\n" +
+      "\002ak\030\001 \001(\t\022\n\n\002sk\030\002 \001(\t\"3\n\014AuthResponse\022\r\n" +
+      "\005token\030\001 \001(\t\022\024\n\014expired_time\030\002 \001(\002\"H\n\025Cr" +
+      "eateOrganizationReq\022\014\n\004code\030\001 \001(\t\022\014\n\004nam" +
+      "e\030\002 \001(\t\022\023\n\013parent_code\030\003 \001(\t\"7\n\031UpdateOr" +
+      "ganizationNameReq\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030" +
+      "\002 \001(\t\"P\n\037InfraredDetectionReportListResp" +
+      "\022-\n\006report\030\001 \003(\0132\035.openapi.v1.InfraredDe" +
+      "tection\"\223\001\n\021InfraredDetection\022\020\n\010check_i" +
+      "d\030\001 \001(\t\0227\n\ncheck_info\030\002 \001(\0132#.data.medic" +
+      "al.TMedicalRecordInspect\0223\n\013report_list\030" +
+      "\003 \003(\0132\036.data.medical.ReportSimpleInfo\"4\n" +
+      " InfraredMedicalReportPdfResponse\022\020\n\010pdf" +
+      "_data\030\001 \001(\t\"*\n\013Temperature\022\014\n\004type\030\001 \001(\t" +
+      "\022\r\n\005Value\030\002 \001(\t\"*\n\026GetTAlgoRecordDataRes" +
+      "p\022\020\n\010algoData\030\001 \001(\t\"5\n\027MedicalReportDeta" +
+      "ilResp\022\032\n\022report_detail_data\030\001 \001(\t\"\340\002\n A" +
+      "ddDeviceAndBindMechanismRequest\022\n\n\002sn\030\001 " +
+      "\001(\t\022\022\n\ndeviceName\030\002 \001(\t\022\022\n\005model\030\003 \001(\tH\000" +
+      "\210\001\001\022\021\n\004type\030\004 \001(\005H\001\210\001\001\022\031\n\014productionNo\030\005" +
+      " \001(\tH\002\210\001\001\022\034\n\017softwareVersion\030\006 \001(\tH\003\210\001\001\022" +
+      "\034\n\017hardwareVersion\030\007 \001(\tH\004\210\001\001\022\026\n\tmodelCo" +
+      "de\030\010 \001(\tH\005\210\001\001\022\025\n\rmechanismCode\030\r \001(\t\022\025\n\r" +
+      "mechanismName\030\016 \001(\tB\010\n\006_modelB\007\n\005_typeB\017" +
+      "\n\r_productionNoB\022\n\020_softwareVersionB\022\n\020_" +
+      "hardwareVersionB\014\n\n_modelCode\"1\n!AddDevi" +
+      "ceAndBindMechanismResponse\022\014\n\004flag\030\001 \001(\010" +
+      "\"\265\002\n\031CreatePrescriptionRequest\022\037\n\027medica" +
+      "lOrganizationCode\030\001 \001(\t\022\030\n\020outpatientNum" +
+      "ber\030\002 \001(\t\022\021\n\tpatientId\030\003 \001(\t\022\034\n\024westernD" +
+      "iseaseCoding\030\004 \001(\t\022\026\n\016tmcDiseaseCode\030\005 \001" +
+      "(\t\022\027\n\017tmcSymptomsCode\030\006 \001(\t\022\016\n\006method\030\007 " +
+      "\001(\t\022\024\n\014outpatientNo\030\010 \001(\t\022U\n\005items\030\t \003(\013" +
+      "2F.data.medical.CreateTMedicalRecordOutp" +
+      "atientChinesePrescriptionRequest\".\n\033GenA" +
+      "uthorizationCodeRequest\022\017\n\007account\030\001 \001(\t" +
+      "\"B\n\034GenAuthorizationCodeResponse\022\014\n\004code" +
+      "\030\001 \001(\t\022\024\n\014redirect_uri\030\002 \001(\t\"\332\001\n\034Externa" +
+      "lTreatmentChargeParam\022\024\n\014outpatientNo\030\001 " +
+      "\001(\t\022\037\n\027medicalOrganizationCode\030\002 \001(\t\022\037\n\027" +
+      "medicalOrganizationName\030\003 \001(\t\022\030\n\020outpati" +
+      "entNumber\030\004 \001(\t\022\021\n\tpatientId\030\005 \001(\t\0225\n\004li" +
+      "st\030\006 \003(\0132\'.openapi.v1.ExternalTreatmentC" +
+      "hargeList\"\340\002\n\033ExternalTreatmentChargeLis" +
+      "t\022\030\n\020electronicNumber\030\001 \001(\t\022\035\n\025medicalDe" +
+      "partmentName\030\002 \001(\t\022\033\n\023medicalDepartmentI" +
+      "d\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\022\025\n\rpaymentStatus" +
+      "\030\006 \001(\005\022\024\n\014retailAmount\030\007 \001(\002\022\030\n\020receivab" +
+      "leAmount\030\010 \001(\002\022\026\n\016discountAmount\030\t \001(\002\022\023" +
+      "\n\013paymentDate\030\n \001(\t\022\022\n\ndoctorCode\030\013 \001(\t\022" +
+      "\022\n\ndoctorName\030\014 \001(\t\022\023\n\013cashierCode\030\r \001(\t" +
+      "\022\023\n\013cashierName\030\016 \001(\t\022\025\n\rpaymentSource\030\017" +
+      " \001(\005\"\237\002\n\027OpenConsultationRequest\022\016\n\006acti" +
+      "on\030\001 \001(\t\022\025\n\routpatient_no\030\002 \001(\t\022\022\n\npatie" +
+      "nt_id\030\003 \001(\t\022\027\n\017conversation_id\030\004 \001(\t\0222\n\007" +
+      "content\030\005 \001(\0132!.apollo.open_consultation" +
+      ".Content\022(\n\nbot_checks\030\n \003(\0132\024.openapi.v" +
+      "1.BotCheck\022\026\n\016mechanism_code\030\006 \001(\t\022\026\n\016me" +
+      "chanism_name\030\007 \001(\t\022\017\n\007dept_id\030\010 \001(\t\022\021\n\td" +
+      "ept_name\030\t \001(\t\"2\n\010BotCheck\022\020\n\010check_id\030\001" +
+      " \001(\t\022\024\n\014algo_version\030\002 \001(\t\"[\n\033GetSuWenAn" +
+      "dHisReportRequest\022\014\n\004uuid\030\001 \001(\t\022\r\n\005phone" +
+      "\030\002 \001(\t\022\014\n\004page\030\003 \001(\003\022\021\n\tpage_size\030\004 \001(\003\"" +
+      "V\n\034GetSuWenAndHisReportResponse\022\r\n\005total" +
+      "\030\001 \001(\003\022\'\n\007reports\030\002 \003(\0132\026.openapi.v1.Rep" +
+      "ortInfo\"\274\001\n\nReportInfo\022\021\n\treport_id\030\001 \001(" +
+      "\t\022\020\n\010check_id\030\002 \001(\t\022\022\n\npatient_id\030\014 \001(\t\022" +
+      "\017\n\007pdf_url\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022\022\n\nchec" +
+      "k_type\030\005 \001(\003\022\023\n\013report_time\030\007 \001(\t\022\026\n\016rep" +
+      "ort_version\030\n \001(\t\022\023\n\013report_name\030\013 \001(\t\"\341" +
+      "\001\n\030GetReportsByPhoneRequest\022\r\n\005phone\030\001 \001" +
+      "(\t\022\023\n\013clinic_code\030\002 \001(\t\022\036\n\021inspect_type_" +
+      "code\030\003 \001(\tH\000\210\001\001\022\027\n\nstart_time\030\004 \001(\tH\001\210\001\001" +
+      "\022\025\n\010end_time\030\005 \001(\tH\002\210\001\001\022\014\n\004page\030\006 \001(\003\022\021\n" +
+      "\tpage_size\030\007 \001(\003B\024\n\022_inspect_type_codeB\r" +
+      "\n\013_start_timeB\013\n\t_end_time\"Z\n\031GetReports" +
+      "ByPhoneResponse\022\r\n\005total\030\001 \001(\003\022.\n\007report" +
+      "s\030\002 \003(\0132\035.openapi.v1.ReportAndBaseInfo\"\367" +
+      "\002\n\021ReportAndBaseInfo\022\022\n\npatient_id\030\001 \001(\t" +
+      "\022\014\n\004name\030\002 \001(\t\022\013\n\003age\030\003 \001(\003\022\013\n\003sex\030\004 \001(\003" +
+      "\022\021\n\treport_id\030\005 \001(\t\022\020\n\010check_id\030\006 \001(\t\022\030\n" +
+      "\020application_time\030\021 \001(\t\022\023\n\013report_time\030\007" +
+      " \001(\t\022\023\n\013doctor_name\030\010 \001(\t\022\030\n\020last_update" +
+      "_time\030\t \001(\t\022\017\n\007pdf_url\030\n \001(\t\022\016\n\006status\030\013" +
+      " \001(\003\022\031\n\021inspect_type_code\030\014 \001(\t\022\034\n\024inspe" +
+      "ct_project_code\030\r \001(\t\022\034\n\024inspect_project" +
+      "_name\030\016 \001(\t\022\026\n\016report_version\030\017 \001(\t\022\023\n\013r" +
+      "eport_name\030\020 \001(\t\":\n\021BotFaceAlgoResult\022%\n" +
+      "\004data\030\001 \001(\0132\027.openapi.v1.BotFaceData\"8\n\013" +
+      "BotFaceData\022)\n\006result\030\001 \001(\0132\031.openapi.v1" +
+      ".BotFaceResult\">\n\rBotFaceResult\022-\n\010syndr" +
+      "ome\030\001 \003(\0132\033.openapi.v1.BotFaceSyndrome\"?" +
+      "\n\017BotFaceSyndrome\022\r\n\005score\030\001 \001(\002\022\017\n\007GB_c" +
+      "ode\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"I\n\023BotTongueAlgo" +
+      "Result\0222\n\016bigFieldRecord\030\001 \001(\0132\032.openapi" +
+      ".v1.BigFieldRecord\"C\n\016BigFieldRecord\0221\n\t" +
+      "syndromes\030\001 \003(\0132\036.openapi.v1.BotTongueSy" +
+      "ndromes\"\260\001\n\022BotTongueSyndromes\022\014\n\004code\030\001" +
+      " \001(\t\022\014\n\004name\030\002 \001(\t\022,\n\013diseaseList\030\003 \003(\0132" +
+      "\027.openapi.v1.Diseaselist\022,\n\013symptomList\030" +
+      "\004 \003(\0132\027.openapi.v1.Symptomlist\022\014\n\004desc\030\005" +
+      " \001(\t\022\024\n\014simplifyDesc\030\006 \001(\t\"O\n\013Diseaselis" +
+      "t\022\023\n\013diseaseName\030\001 \001(\t\022\026\n\016diseaseExplain" +
+      "\030\002 \001(\t\022\023\n\013diseaseCode\030\003 \001(\t\"7\n\013Symptomli" +
+      "st\022\023\n\013symptomCode\030\001 \001(\t\022\023\n\013symptomName\030\002" +
+      " \001(\t2\376A\n\007Openapi\022V\n\004Auth\022\027.openapi.v1.Au" +
+      "thRequest\032\030.openapi.v1.AuthResponse\"\033\202\323\344" +
+      "\223\002\025\"\020/openapi/v1/auth:\001*\022\202\001\n\013GetAuthCode" +
+      "\022\'.openapi.v1.GenAuthorizationCodeReques" +
+      "t\032(.openapi.v1.GenAuthorizationCodeRespo" +
+      "nse\" \202\323\344\223\002\032\"\025/openapi/v1/oidc/code:\001*\022t\n" +
+      "\022CreateOrganization\022!.openapi.v1.CreateO" +
+      "rganizationReq\032\026.google.protobuf.Empty\"#" +
+      "\202\323\344\223\002\035\"\030/openapi/v1/organization:\001*\022|\n\026U" +
+      "pdateOrganizationName\022%.openapi.v1.Updat" +
+      "eOrganizationNameReq\032\026.google.protobuf.E" +
+      "mpty\"#\202\323\344\223\002\035\032\030/openapi/v1/organization:\001" +
+      "*\022\226\001\n\rPatientCreate\0221.data.medical.Creat" +
+      "eTMedicalRecordUserInfoRequest\0322.data.me" +
+      "dical.CreateTMedicalRecordUserInfoRespon" +
+      "se\"\036\202\323\344\223\002\030\"\023/openapi/v1/patient:\001*\022\242\001\n\rP" +
+      "atientUpdate\0221.data.medical.UpdateTMedic" +
+      "alRecordUserInfoRequest\0322.data.medical.U" +
+      "pdateTMedicalRecordUserInfoResponse\"*\202\323\344" +
+      "\223\002$\032\037/openapi/v1/patient/{patientId}:\001*\022" +
+      "\213\001\n\nPatientGet\022..data.medical.GetTMedica" +
+      "lRecordUserInfoRequest\032$.data.medical.TM" +
+      "edicalRecordUserInfo\"\'\202\323\344\223\002!\022\037/openapi/v" +
+      "1/patient/{patientId}\022\215\001\n\013PatientList\0220." +
+      "data.medical.QueryTMedicalRecordUserInfo" +
+      "Request\032/.data.medical.ListMedicalRecord" +
+      "UserInfoResponse\"\033\202\323\344\223\002\025\022\023/openapi/v1/pa" +
+      "tient\022\266\001\n\032PatientMedicalRecordCreate\0223.d" +
+      "ata.medical.CreateTMedicalRecordOutpatie" +
+      "ntRequest\0324.data.medical.CreateTMedicalR" +
+      "ecordOutpatientResponse\"-\202\323\344\223\002\'\"\"/openap" +
+      "i/v1/patient/medical/record:\001*\022\305\001\n\032Patie" +
+      "ntMedicalRecordUpdate\0223.data.medical.Upd" +
+      "ateTMedicalRecordOutpatientRequest\0324.dat" +
+      "a.medical.UpdateTMedicalRecordOutpatient" +
+      "Response\"<\202\323\344\223\0026\0321/openapi/v1/patient/me" +
+      "dical/record/{outpatientId}:\001*\022\256\001\n\027Patie" +
+      "ntMedicalRecordGet\0220.data.medical.GetTMe" +
+      "dicalRecordOutpatientRequest\032&.data.medi" +
+      "cal.TMedicalRecordOutpatient\"9\202\323\344\223\0023\0221/o" +
+      "penapi/v1/patient/medical/record/{outpat" +
+      "ientId}\022\255\001\n\030PatientMedicalRecordList\0222.d" +
+      "ata.medical.QueryTMedicalRecordOutpatien" +
+      "tRequest\0321.data.medical.ListMedicalRecor" +
+      "dOutpatientResponse\"*\202\323\344\223\002$\022\"/openapi/v1" +
+      "/patient/medical/record\022\220\001\n\021MedicalRecor" +
+      "dFile\022/.zeus.medical_record.UpdateMedica" +
+      "lRecordRequest\032\026.google.protobuf.Empty\"2" +
+      "\202\323\344\223\002,\"\'/openapi/v1/patient/medical/reco" +
+      "rd/file:\001*\022z\n\023UpdateMedicalRecord\022$.apol" +
+      "lo.medical_record.MedicalRecord\032\026.google" +
+      ".protobuf.Empty\"%\202\323\344\223\002\037\032\032/openapi/v1/med" +
+      "ical_record:\001*\022\250\001\n\026CheckTypeFromMechanis" +
+      "m\0223.apollo.mechanism_config.MechanismCon" +
+      "figListRequest\0324.apollo.mechanism_config" +
+      ".MechanismConfigListResponse\"#\202\323\344\223\002\035\022\033/o" +
+      "penapi/v1/check/mechanism\022\205\001\n\030CheckRepor" +
+      "tFromMechanism\022 .apollo.report.Mechanism" +
+      "CheckReq\032\033.apollo.report.ListResponse\"*\202" +
+      "\323\344\223\002$\022\"/openapi/v1/check/mechanism/repor" +
+      "t\022\227\001\n\022CreatePatientCheck\0220.data.medical." +
+      "CreateTMedicalRecordInspectRequest\0321.dat" +
+      "a.medical.CreateTMedicalRecordInspectRes" +
+      "ponse\"\034\202\323\344\223\002\026\"\021/openapi/v1/check:\001*\022s\n\022C" +
+      "ancelPatientCheck\022\034.device.CheckIdStatus" +
+      "Request\032\035.device.CheckIdStatusResponse\" " +
+      "\202\323\344\223\002\032\022\030/openapi/v1/check/cancel\022Z\n\tChec" +
+      "kInfo\022\026.device.CheckIdRequest\032\025.device.C" +
+      "heckRecordVo\"\036\202\323\344\223\002\030\022\026/openapi/v1/check/" +
+      "info\022u\n\tCheckList\022\".device.ClinicCheckQu" +
+      "eryDtoRequest\032#.device.CheckInfoListVoPa" +
+      "geResponse\"\037\202\323\344\223\002\031\022\027/openapi/v1/check/qu" +
+      "ery\022\225\001\n\034QueryEnableDeviceModelByType\022%.d" +
+      "evice.QueryDeviceModelByTypeRequest\032&.de" +
+      "vice.QueryDeviceModelByTypeResponse\"&\202\323\344" +
+      "\223\002 \022\036/openapi/v1/device/enable_list\022\203\001\n\007" +
+      "GetList\022\034.data.medical.GetListRequest\032\035." +
+      "data.medical.GetListResponse\";\202\323\344\223\0025\0223/o" +
+      "penapi/v1/infrared/medical/report/list/{" +
+      "check_id}\022\216\001\n\rInfraredImage\022&.data.medic" +
+      "al.GetTInfraredCheckRequest\032\'.data.medic" +
+      "al.ListInfraredCheckResponse\",\202\323\344\223\002&\022$/o" +
+      "penapi/v1/infrared/check/{checkId}\022\200\001\n\rT" +
+      "PatientImage\022%.data.medical.GetTPatientI" +
+      "mageRequest\032\033.data.medical.TPatientImage" +
+      "\"+\202\323\344\223\002%\022#/openapi/v1/patient/image/{che" +
+      "ckId}\022q\n\016GetTAlgoRecord\022#.data.medical.G" +
+      "etTAlgoRecordRequest\032\031.data.medical.TAlg" +
+      "oRecord\"\037\202\323\344\223\002\031\022\027/openapi/v1/algo/record" +
+      "\022\307\001\n(GetInfraredDetectionReportByOutpati" +
+      "entNo\022/.apollo.medical_record.GetByOutpa" +
+      "tientNoRequest\032+.openapi.v1.InfraredDete" +
+      "ctionReportListResp\"=\202\323\344\223\0027\0225/openapi/v1" +
+      "/infrared/detection/report/{outpatient_n" +
+      "o}\022\220\001\n\022GetTAlgoRecordData\022#.data.medical" +
+      ".GetTAlgoRecordRequest\032\".openapi.v1.GetT" +
+      "AlgoRecordDataResp\"1\202\323\344\223\002+\022)/openapi/v1/" +
+      "algorithm/prescription/record\022\217\001\n\034Extern" +
+      "alTreatmentPlanTypeGet\022\026.google.protobuf" +
+      ".Empty\032%.thallo.ExternalTreatmentPlanTyp" +
+      "eResp\"0\202\323\344\223\002*\022(/openapi/v1/external_trea" +
+      "tment_plan/type\022\216\001\n\036ExternalTreatmentPla" +
+      "nMechanism\022\031.thallo.SearchPlanRequest\032\032." +
+      "thallo.SearchPlanResponse\"5\202\323\344\223\002/\022-/open" +
+      "api/v1/external_treatment_plan/mechanism" +
+      "\022\200\001\n\031ExternalTreatmentPlanList\022\027.thallo." +
+      "ListPlanRequest\032\030.thallo.ListPlanRespons" +
+      "e\"0\202\323\344\223\002*\022(/openapi/v1/external_treatmen" +
+      "t_plan/list\022\215\001\n\031ExternalTreatmentPlanInf" +
+      "o\022$.thallo.ExternalTreatmentPlanInfoReq\032" +
+      "\030.thallo.ListPlanResponse\"0\202\323\344\223\002*\022(/open" +
+      "api/v1/external_treatment_plan/info\022\213\001\n\033" +
+      "ExternalTreatmentPlanCreate\022\035.thallo.Ext" +
+      "ernalTreatmentPlan\032\035.thallo.ExternalTrea" +
+      "tmentPlan\".\202\323\344\223\002(\"#/openapi/v1/external_" +
+      "treatment_plan:\001*\022\230\001\n\033ExternalTreatmentP" +
+      "lanCancel\022&.thallo.ExternalTreatmentPlan" +
+      "CancelReq\032\026.google.protobuf.Empty\"9\202\323\344\223\002" +
+      "3\0321/openapi/v1/external_treatment_plan/c" +
+      "ancel/{code}\022\206\001\n\030ExternalTreatmentEmpowe" +
+      "r\022\027.thallo.AuthorizeCreate\032\026.google.prot" +
+      "obuf.Empty\"9\202\323\344\223\0023\"./openapi/v1/external" +
+      "_treatment_plan_allocation:\001*\022\215\001\n\037Extern" +
+      "alTreatmentConsumableList\022\032.thallo.GetAu" +
+      "thListRequest\032\033.thallo.GetAuthListRespon" +
+      "se\"1\202\323\344\223\002+\022)/openapi/v1/external_consuma" +
+      "ble/auth/list\022\232\001\n\037ExternalTreatmentExecP" +
+      "lanCancel\022\026.thallo.InvalidRequest\032\026.goog" +
+      "le.protobuf.Empty\"G\202\323\344\223\002A\"</openapi/v1/e" +
+      "xternal_treatment_execution_plan/record/" +
+      "invalid:\001*\022\274\001\n\037ExternalTreatmentPlanList" +
+      "ByType\022..thallo.ExternalTreatmentPlanLis" +
+      "tByTypeRequest\032/.thallo.ExternalTreatmen" +
+      "tPlanListByTypeResponse\"8\202\323\344\223\0022\0220/openap" +
+      "i/v1/external_treatment_plan/list_by_typ" +
+      "e\022\211\001\n\023MedicalReportDetail\022\036.data.medical" +
+      ".GetDetailRequest\032#.openapi.v1.MedicalRe" +
+      "portDetailResp\"-\202\323\344\223\002\'\022%/openapi/v1/repo" +
+      "rt/detail/{report_id}\022\224\001\n\030InfraredMedica" +
+      "lReportPdf\022\036.data.medical.GetDetailReque" +
+      "st\032,.openapi.v1.InfraredMedicalReportPdf" +
+      "Response\"*\202\323\344\223\002$\022\"/openapi/v1/report/pdf" +
+      "/{report_id}\022\202\001\n\025InfraredMedicalReport\022\037" +
+      ".apollo.report.GetByReportIdReq\032 .apollo" +
+      ".report.GetByReportIdResp\"&\202\323\344\223\002 \022\036/open" +
+      "api/v1/report/{report_id}\022\243\001\n\031AddDeviceA" +
+      "ndBindMechanism\022,.openapi.v1.AddDeviceAn" +
+      "dBindMechanismRequest\032-.openapi.v1.AddDe" +
+      "viceAndBindMechanismResponse\")\202\323\344\223\002#\"\036/o" +
+      "penapi/v1/device/create_bind:\001*\022c\n\014Unbin" +
+      "dDevice\022\025.device.UnBindRequest\032\026.device." +
+      "UnBindResponse\"$\202\323\344\223\002\036\"\031/openapi/v1/devi" +
+      "ce/unbind:\001*\022o\n\014UpdateDevice\022\033.device.Up" +
+      "dateDeviceRequest\032\034.device.UpdateDeviceR" +
+      "esponse\"$\202\323\344\223\002\036\"\031/openapi/v1/device/upda" +
+      "te:\001*\022\221\001\n\020GetMechanismInfo\022/.apollo.mech" +
+      "anism_info.QueryMechanismInfoParams\032(.ap" +
+      "ollo.mechanism_info.MechanismInfoItem\"\"\202" +
+      "\323\344\223\002\034\022\032/openapi/v1/mechanism/info\022u\n\016Cre" +
+      "ateOrUpdate\022\'.gaea.MedicamentStoreFromOu" +
+      "tsideRequest\032\026.google.protobuf.Empty\"\"\202\323" +
+      "\344\223\002\034\"\027/openapi/v1/drug/update:\001*\022x\n\022Crea" +
+      "tePrescription\022%.openapi.v1.CreatePrescr" +
+      "iptionRequest\032\026.google.protobuf.Empty\"#\202" +
+      "\323\344\223\002\035\"\030/openapi/v1/prescription:\001*\022\216\001\n\023M" +
+      "edicalAdviceUpdate\022,.thallo.ExternalTrea" +
+      "tmentMedicalAdviceDetail\032\034.thallo.Create" +
+      "UpdateResponse\"+\202\323\344\223\002%\" /openapi/v1/medi" +
+      "calAdvice/update:\001*\022t\n\016SyndromeSearch\022\036." +
+      "apollo.syndrome.SearchRequest\032\035.apollo.s" +
+      "yndrome.ListResponse\"#\202\323\344\223\002\035\022\033/openapi/v" +
+      "1/syndrome/search\022\233\001\n\027MedicineDiagnosisS" +
+      "earch\022(.apollo.medicine_diagnosis.Search" +
+      "Request\032\'.apollo.medicine_diagnosis.List" +
+      "Response\"-\202\323\344\223\002\'\022%/openapi/v1/medicine_d" +
+      "iagnosis/search\022i\n\023ChargeCreateTCharge\022\025" +
+      ".data.medical.TCharge\032\034.data.medical.Cha" +
+      "rgeResponse\"\035\202\323\344\223\002\027\"\022/openapi/v1/charge:" +
+      "\001*\022\220\001\n\033SyncExternalTreatmentCharge\022(.ope" +
+      "napi.v1.ExternalTreatmentChargeParam\032\026.g" +
+      "oogle.protobuf.Empty\"/\202\323\344\223\002)\"$/openapi/v" +
+      "1/externalTreatment/charge:\001*\022x\n\024GetTCha" +
+      "rgeByThirdIds\022\032.data.medical.ThirdReques" +
+      "t\032\037.data.medical.ListChargeRequest\"#\202\323\344\223" +
+      "\002\035\"\030/openapi/v1/charge/third:\001*\022p\n\016Refun" +
+      "dsTCharge\022\034.data.medical.RefundsRequest\032" +
+      "\034.data.medical.ChargeResponse\"\"\202\323\344\223\002\034\022\032/" +
+      "openapi/v1/charge/refunds\022v\n\016PaymentTCha" +
+      "rge\022\037.data.medical.ListChargeRequest\032\034.d" +
+      "ata.medical.ChargeResponse\"%\202\323\344\223\002\037\032\032/ope" +
+      "napi/v1/charge/payment:\001*\022z\n\020DepartmentC" +
+      "reate\022\'.apollo.department.DepartmentAddR" +
       "equest\032\026.google.protobuf.Empty\"%\202\323\344\223\002\037\"\032" +
-      "/openapi/v1/webhook_config:\001*\022\202\001\n\021SaveMe" +
-      "chanismInfo\022..apollo.mechanism_info.Save" +
-      "MechanismInfoParams\032\026.google.protobuf.Em" +
-      "pty\"%\202\323\344\223\002\037\"\032/openapi/v1/mechanism_info:" +
-      "\001*\022\211\001\n\020OpenConsultation\022#.openapi.v1.Ope" +
-      "nConsultationRequest\032&.apollo.open_consu" +
-      "ltation.Conversation\"(\202\323\344\223\002\"\"\035/openapi/v" +
-      "1/open_consultation:\001*\022\225\001\n\024GetSuWenAndHi" +
-      "sReport\022\'.openapi.v1.GetSuWenAndHisRepor" +
-      "tRequest\032(.openapi.v1.GetSuWenAndHisRepo" +
-      "rtResponse\"*\202\323\344\223\002$\"\037/openapi/v1/report/s" +
-      "ummary_list:\001*\022\206\001\n\020GetReportByPhone\022$.op" +
-      "enapi.v1.GetReportsByPhoneRequest\032%.open" +
-      "api.v1.GetReportsByPhoneResponse\"%\202\323\344\223\002\037" +
-      "\"\032/openapi/v1/report/wc/list:\001*BI\n\topena" +
-      "piV1B\016OpenapiV1ClassZ,gitlab.yzygs.com/p" +
-      "hysician/idl/go/openapi/v1b\006proto3"
+      "/openapi/v1/department/add:\001*\022\213\001\n\021SaveWe" +
+      "bhookConfig\0227.apollo.mechanism_model_con" +
+      "fig.SaveWebhookConfigRequest\032\026.google.pr" +
+      "otobuf.Empty\"%\202\323\344\223\002\037\"\032/openapi/v1/webhoo" +
+      "k_config:\001*\022\202\001\n\021SaveMechanismInfo\022..apol" +
+      "lo.mechanism_info.SaveMechanismInfoParam" +
+      "s\032\026.google.protobuf.Empty\"%\202\323\344\223\002\037\"\032/open" +
+      "api/v1/mechanism_info:\001*\022\211\001\n\020OpenConsult" +
+      "ation\022#.openapi.v1.OpenConsultationReque" +
+      "st\032&.apollo.open_consultation.Conversati" +
+      "on\"(\202\323\344\223\002\"\"\035/openapi/v1/open_consultatio" +
+      "n:\001*\022\225\001\n\024GetSuWenAndHisReport\022\'.openapi." +
+      "v1.GetSuWenAndHisReportRequest\032(.openapi" +
+      ".v1.GetSuWenAndHisReportResponse\"*\202\323\344\223\002$" +
+      "\"\037/openapi/v1/report/summary_list:\001*\022\206\001\n" +
+      "\020GetReportByPhone\022$.openapi.v1.GetReport" +
+      "sByPhoneRequest\032%.openapi.v1.GetReportsB" +
+      "yPhoneResponse\"%\202\323\344\223\002\037\"\032/openapi/v1/repo" +
+      "rt/wc/list:\001*BI\n\topenapiV1B\016OpenapiV1Cla" +
+      "ssZ,gitlab.yzygs.com/physician/idl/go/op" +
+      "enapi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -31004,6 +39911,7 @@ public final class OpenapiV1Class {
           thallo.ThalloExternalTreatmentPlan.getDescriptor(),
           thallo.ThalloMechanismExternalAuthorize.getDescriptor(),
           thallo.ThalloExternalTreatmentPlanType.getDescriptor(),
+          thallo.ThalloExternalConsumable.getDescriptor(),
           thallo.ThalloMedicalAdvice.getDescriptor(),
           thallo.ThalloOrderService.getDescriptor(),
           gaea.MedicamentStore.getDescriptor(),
@@ -31116,43 +40024,103 @@ public final class OpenapiV1Class {
     internal_static_openapi_v1_OpenConsultationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_OpenConsultationRequest_descriptor,
-        new java.lang.String[] { "Action", "OutpatientNo", "PatientId", "ConversationId", "Content", "MechanismCode", "MechanismName", "DeptId", "DeptName", });
-    internal_static_openapi_v1_GetSuWenAndHisReportRequest_descriptor =
+        new java.lang.String[] { "Action", "OutpatientNo", "PatientId", "ConversationId", "Content", "BotChecks", "MechanismCode", "MechanismName", "DeptId", "DeptName", });
+    internal_static_openapi_v1_BotCheck_descriptor =
       getDescriptor().getMessageTypes().get(18);
+    internal_static_openapi_v1_BotCheck_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_BotCheck_descriptor,
+        new java.lang.String[] { "CheckId", "AlgoVersion", });
+    internal_static_openapi_v1_GetSuWenAndHisReportRequest_descriptor =
+      getDescriptor().getMessageTypes().get(19);
     internal_static_openapi_v1_GetSuWenAndHisReportRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_GetSuWenAndHisReportRequest_descriptor,
         new java.lang.String[] { "Uuid", "Phone", "Page", "PageSize", });
     internal_static_openapi_v1_GetSuWenAndHisReportResponse_descriptor =
-      getDescriptor().getMessageTypes().get(19);
+      getDescriptor().getMessageTypes().get(20);
     internal_static_openapi_v1_GetSuWenAndHisReportResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_GetSuWenAndHisReportResponse_descriptor,
         new java.lang.String[] { "Total", "Reports", });
     internal_static_openapi_v1_ReportInfo_descriptor =
-      getDescriptor().getMessageTypes().get(20);
+      getDescriptor().getMessageTypes().get(21);
     internal_static_openapi_v1_ReportInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_ReportInfo_descriptor,
         new java.lang.String[] { "ReportId", "CheckId", "PatientId", "PdfUrl", "Status", "CheckType", "ReportTime", "ReportVersion", "ReportName", });
     internal_static_openapi_v1_GetReportsByPhoneRequest_descriptor =
-      getDescriptor().getMessageTypes().get(21);
+      getDescriptor().getMessageTypes().get(22);
     internal_static_openapi_v1_GetReportsByPhoneRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_GetReportsByPhoneRequest_descriptor,
         new java.lang.String[] { "Phone", "ClinicCode", "InspectTypeCode", "StartTime", "EndTime", "Page", "PageSize", "InspectTypeCode", "StartTime", "EndTime", });
     internal_static_openapi_v1_GetReportsByPhoneResponse_descriptor =
-      getDescriptor().getMessageTypes().get(22);
+      getDescriptor().getMessageTypes().get(23);
     internal_static_openapi_v1_GetReportsByPhoneResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_GetReportsByPhoneResponse_descriptor,
         new java.lang.String[] { "Total", "Reports", });
     internal_static_openapi_v1_ReportAndBaseInfo_descriptor =
-      getDescriptor().getMessageTypes().get(23);
+      getDescriptor().getMessageTypes().get(24);
     internal_static_openapi_v1_ReportAndBaseInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_ReportAndBaseInfo_descriptor,
         new java.lang.String[] { "PatientId", "Name", "Age", "Sex", "ReportId", "CheckId", "ApplicationTime", "ReportTime", "DoctorName", "LastUpdateTime", "PdfUrl", "Status", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "ReportVersion", "ReportName", });
+    internal_static_openapi_v1_BotFaceAlgoResult_descriptor =
+      getDescriptor().getMessageTypes().get(25);
+    internal_static_openapi_v1_BotFaceAlgoResult_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_BotFaceAlgoResult_descriptor,
+        new java.lang.String[] { "Data", });
+    internal_static_openapi_v1_BotFaceData_descriptor =
+      getDescriptor().getMessageTypes().get(26);
+    internal_static_openapi_v1_BotFaceData_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_BotFaceData_descriptor,
+        new java.lang.String[] { "Result", });
+    internal_static_openapi_v1_BotFaceResult_descriptor =
+      getDescriptor().getMessageTypes().get(27);
+    internal_static_openapi_v1_BotFaceResult_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_BotFaceResult_descriptor,
+        new java.lang.String[] { "Syndrome", });
+    internal_static_openapi_v1_BotFaceSyndrome_descriptor =
+      getDescriptor().getMessageTypes().get(28);
+    internal_static_openapi_v1_BotFaceSyndrome_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_BotFaceSyndrome_descriptor,
+        new java.lang.String[] { "Score", "GBCode", "Name", });
+    internal_static_openapi_v1_BotTongueAlgoResult_descriptor =
+      getDescriptor().getMessageTypes().get(29);
+    internal_static_openapi_v1_BotTongueAlgoResult_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_BotTongueAlgoResult_descriptor,
+        new java.lang.String[] { "BigFieldRecord", });
+    internal_static_openapi_v1_BigFieldRecord_descriptor =
+      getDescriptor().getMessageTypes().get(30);
+    internal_static_openapi_v1_BigFieldRecord_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_BigFieldRecord_descriptor,
+        new java.lang.String[] { "Syndromes", });
+    internal_static_openapi_v1_BotTongueSyndromes_descriptor =
+      getDescriptor().getMessageTypes().get(31);
+    internal_static_openapi_v1_BotTongueSyndromes_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_BotTongueSyndromes_descriptor,
+        new java.lang.String[] { "Code", "Name", "DiseaseList", "SymptomList", "Desc", "SimplifyDesc", });
+    internal_static_openapi_v1_Diseaselist_descriptor =
+      getDescriptor().getMessageTypes().get(32);
+    internal_static_openapi_v1_Diseaselist_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_Diseaselist_descriptor,
+        new java.lang.String[] { "DiseaseName", "DiseaseExplain", "DiseaseCode", });
+    internal_static_openapi_v1_Symptomlist_descriptor =
+      getDescriptor().getMessageTypes().get(33);
+    internal_static_openapi_v1_Symptomlist_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_Symptomlist_descriptor,
+        new java.lang.String[] { "SymptomCode", "SymptomName", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
@@ -31189,6 +40157,7 @@ public final class OpenapiV1Class {
     thallo.ThalloExternalTreatmentPlan.getDescriptor();
     thallo.ThalloMechanismExternalAuthorize.getDescriptor();
     thallo.ThalloExternalTreatmentPlanType.getDescriptor();
+    thallo.ThalloExternalConsumable.getDescriptor();
     thallo.ThalloMedicalAdvice.getDescriptor();
     thallo.ThalloOrderService.getDescriptor();
     gaea.MedicamentStore.getDescriptor();

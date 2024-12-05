@@ -19640,7 +19640,7 @@ public final class MedicalRecordOuterClass {
       "\0305 \001(\t\022\022\n\ndepartment\0307 \001(\t\022\037\n\027chief_comp" +
       "laint_keyword\0308 \001(\t\022\026\n\016four_diagnosis\0309 " +
       "\001(\t\"7\n\nFieldLabel\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030" +
-      "\002 \001(\t\022\r\n\005label\030\003 \001(\t2\267\006\n\024MedicalRecordSe" +
+      "\002 \001(\t\022\r\n\005label\030\003 \001(\t2\214\007\n\024MedicalRecordSe" +
       "rvice\022p\n\023CreateMedicalRecord\0221.apollo.me" +
       "dical_record.CreateMedicalRecordRequest\032" +
       "$.apollo.medical_record.MedicalRecord\"\000\022" +
@@ -19649,22 +19649,24 @@ public final class MedicalRecordOuterClass {
       "pollo.medical_record.GetMedicalRecordLis" +
       "tResponse\"\000\022c\n\023UpdateMedicalRecord\022$.apo" +
       "llo.medical_record.MedicalRecord\032$.apoll" +
-      "o.medical_record.MedicalRecord\"\000\022\201\001\n\023Del" +
-      "eteMedicalRecord\0221.apollo.medical_record" +
-      ".DeleteMedicalRecordRequest\032\026.google.pro" +
-      "tobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/medical_record/" +
-      "{id}\022j\n\020GetMedicalRecord\022..apollo.medica" +
-      "l_record.GetMedicalRecordRequest\032$.apoll" +
-      "o.medical_record.MedicalRecord\"\000\022l\n\021GetB" +
-      "yOutpatientNo\022/.apollo.medical_record.Ge" +
-      "tByOutpatientNoRequest\032$.apollo.medical_" +
-      "record.MedicalRecord\"\000\022f\n\016GetByPatientId" +
-      "\022,.apollo.medical_record.GetByPatientIdR" +
-      "equest\032$.apollo.medical_record.MedicalRe" +
-      "cord\"\000Bi\n\025apollo.medical_recordB\027Medical" +
-      "RecordOuterClassZ7gitlab.yzygs.com/physi" +
-      "cian/idl/go/apollo/medical_recordb\006proto" +
-      "3"
+      "o.medical_record.MedicalRecord\"\000\022S\n\021Dail" +
+      "yUpdateStatus\022$.apollo.medical_record.Me" +
+      "dicalRecord\032\026.google.protobuf.Empty\"\000\022\201\001" +
+      "\n\023DeleteMedicalRecord\0221.apollo.medical_r" +
+      "ecord.DeleteMedicalRecordRequest\032\026.googl" +
+      "e.protobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/medical_re" +
+      "cord/{id}\022j\n\020GetMedicalRecord\022..apollo.m" +
+      "edical_record.GetMedicalRecordRequest\032$." +
+      "apollo.medical_record.MedicalRecord\"\000\022l\n" +
+      "\021GetByOutpatientNo\022/.apollo.medical_reco" +
+      "rd.GetByOutpatientNoRequest\032$.apollo.med" +
+      "ical_record.MedicalRecord\"\000\022f\n\016GetByPati" +
+      "entId\022,.apollo.medical_record.GetByPatie" +
+      "ntIdRequest\032$.apollo.medical_record.Medi" +
+      "calRecord\"\000Bi\n\025apollo.medical_recordB\027Me" +
+      "dicalRecordOuterClassZ7gitlab.yzygs.com/" +
+      "physician/idl/go/apollo/medical_recordb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
