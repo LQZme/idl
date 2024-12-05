@@ -136,6 +136,7 @@ message TreatmentRecommendResponse {
   repeated Recommend similar_medical_recommend = 2;
   repeated string summary = 3;
   repeated Recommend teaching_material = 4;
+  repeated Recommend initial_diagnosis = 5; //初诊结果
 }
 
 message Recommend {
