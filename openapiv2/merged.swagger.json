@@ -56144,6 +56144,14 @@
 					},
 					"type": "array"
 				},
+				"initial_diagnosis": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationRecommend",
+						"type": "object"
+					},
+					"title": "初诊结果",
+					"type": "array"
+				},
 				"similar_medical_recommend": {
 					"items": {
 						"$ref": "#/definitions/qibo_consultationRecommend",

@@ -11698,6 +11698,50 @@ public final class QiboConsultationClass {
      */
     apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder getTeachingMaterialOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     *初诊结果
+     * </pre>
+     *
+     * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+     */
+    java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> 
+        getInitialDiagnosisList();
+    /**
+     * <pre>
+     *初诊结果
+     * </pre>
+     *
+     * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+     */
+    apollo.qibo_consultation.QiboConsultationClass.Recommend getInitialDiagnosis(int index);
+    /**
+     * <pre>
+     *初诊结果
+     * </pre>
+     *
+     * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+     */
+    int getInitialDiagnosisCount();
+    /**
+     * <pre>
+     *初诊结果
+     * </pre>
+     *
+     * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+     */
+    java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
+        getInitialDiagnosisOrBuilderList();
+    /**
+     * <pre>
+     *初诊结果
+     * </pre>
+     *
+     * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+     */
+    apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder getInitialDiagnosisOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code apollo.qibo_consultation.TreatmentRecommendResponse}
@@ -11717,6 +11761,7 @@ public final class QiboConsultationClass {
       summary_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       teachingMaterial_ = java.util.Collections.emptyList();
+      initialDiagnosis_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -11899,6 +11944,67 @@ public final class QiboConsultationClass {
       return teachingMaterial_.get(index);
     }
 
+    public static final int INITIAL_DIAGNOSIS_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> initialDiagnosis_;
+    /**
+     * <pre>
+     *初诊结果
+     * </pre>
+     *
+     * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> getInitialDiagnosisList() {
+      return initialDiagnosis_;
+    }
+    /**
+     * <pre>
+     *初诊结果
+     * </pre>
+     *
+     * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
+        getInitialDiagnosisOrBuilderList() {
+      return initialDiagnosis_;
+    }
+    /**
+     * <pre>
+     *初诊结果
+     * </pre>
+     *
+     * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+     */
+    @java.lang.Override
+    public int getInitialDiagnosisCount() {
+      return initialDiagnosis_.size();
+    }
+    /**
+     * <pre>
+     *初诊结果
+     * </pre>
+     *
+     * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+     */
+    @java.lang.Override
+    public apollo.qibo_consultation.QiboConsultationClass.Recommend getInitialDiagnosis(int index) {
+      return initialDiagnosis_.get(index);
+    }
+    /**
+     * <pre>
+     *初诊结果
+     * </pre>
+     *
+     * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+     */
+    @java.lang.Override
+    public apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder getInitialDiagnosisOrBuilder(
+        int index) {
+      return initialDiagnosis_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -11924,6 +12030,9 @@ public final class QiboConsultationClass {
       }
       for (int i = 0; i < teachingMaterial_.size(); i++) {
         output.writeMessage(4, teachingMaterial_.get(i));
+      }
+      for (int i = 0; i < initialDiagnosis_.size(); i++) {
+        output.writeMessage(5, initialDiagnosis_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -11954,6 +12063,10 @@ public final class QiboConsultationClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, teachingMaterial_.get(i));
       }
+      for (int i = 0; i < initialDiagnosis_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(5, initialDiagnosis_.get(i));
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -11977,6 +12090,8 @@ public final class QiboConsultationClass {
           .equals(other.getSummaryList())) return false;
       if (!getTeachingMaterialList()
           .equals(other.getTeachingMaterialList())) return false;
+      if (!getInitialDiagnosisList()
+          .equals(other.getInitialDiagnosisList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12003,6 +12118,10 @@ public final class QiboConsultationClass {
       if (getTeachingMaterialCount() > 0) {
         hash = (37 * hash) + TEACHING_MATERIAL_FIELD_NUMBER;
         hash = (53 * hash) + getTeachingMaterialList().hashCode();
+      }
+      if (getInitialDiagnosisCount() > 0) {
+        hash = (37 * hash) + INITIAL_DIAGNOSIS_FIELD_NUMBER;
+        hash = (53 * hash) + getInitialDiagnosisList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -12158,6 +12277,13 @@ public final class QiboConsultationClass {
           teachingMaterialBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000008);
+        if (initialDiagnosisBuilder_ == null) {
+          initialDiagnosis_ = java.util.Collections.emptyList();
+        } else {
+          initialDiagnosis_ = null;
+          initialDiagnosisBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000010);
         return this;
       }
 
@@ -12217,6 +12343,15 @@ public final class QiboConsultationClass {
           result.teachingMaterial_ = teachingMaterial_;
         } else {
           result.teachingMaterial_ = teachingMaterialBuilder_.build();
+        }
+        if (initialDiagnosisBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0)) {
+            initialDiagnosis_ = java.util.Collections.unmodifiableList(initialDiagnosis_);
+            bitField0_ = (bitField0_ & ~0x00000010);
+          }
+          result.initialDiagnosis_ = initialDiagnosis_;
+        } else {
+          result.initialDiagnosis_ = initialDiagnosisBuilder_.build();
         }
       }
 
@@ -12360,6 +12495,32 @@ public final class QiboConsultationClass {
             }
           }
         }
+        if (initialDiagnosisBuilder_ == null) {
+          if (!other.initialDiagnosis_.isEmpty()) {
+            if (initialDiagnosis_.isEmpty()) {
+              initialDiagnosis_ = other.initialDiagnosis_;
+              bitField0_ = (bitField0_ & ~0x00000010);
+            } else {
+              ensureInitialDiagnosisIsMutable();
+              initialDiagnosis_.addAll(other.initialDiagnosis_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.initialDiagnosis_.isEmpty()) {
+            if (initialDiagnosisBuilder_.isEmpty()) {
+              initialDiagnosisBuilder_.dispose();
+              initialDiagnosisBuilder_ = null;
+              initialDiagnosis_ = other.initialDiagnosis_;
+              bitField0_ = (bitField0_ & ~0x00000010);
+              initialDiagnosisBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getInitialDiagnosisFieldBuilder() : null;
+            } else {
+              initialDiagnosisBuilder_.addAllMessages(other.initialDiagnosis_);
+            }
+          }
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -12431,6 +12592,19 @@ public final class QiboConsultationClass {
                 }
                 break;
               } // case 34
+              case 42: {
+                apollo.qibo_consultation.QiboConsultationClass.Recommend m =
+                    input.readMessage(
+                        apollo.qibo_consultation.QiboConsultationClass.Recommend.parser(),
+                        extensionRegistry);
+                if (initialDiagnosisBuilder_ == null) {
+                  ensureInitialDiagnosisIsMutable();
+                  initialDiagnosis_.add(m);
+                } else {
+                  initialDiagnosisBuilder_.addMessage(m);
+                }
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13277,6 +13451,318 @@ public final class QiboConsultationClass {
           teachingMaterial_ = null;
         }
         return teachingMaterialBuilder_;
+      }
+
+      private java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> initialDiagnosis_ =
+        java.util.Collections.emptyList();
+      private void ensureInitialDiagnosisIsMutable() {
+        if (!((bitField0_ & 0x00000010) != 0)) {
+          initialDiagnosis_ = new java.util.ArrayList<apollo.qibo_consultation.QiboConsultationClass.Recommend>(initialDiagnosis_);
+          bitField0_ |= 0x00000010;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.qibo_consultation.QiboConsultationClass.Recommend, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder, apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> initialDiagnosisBuilder_;
+
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend> getInitialDiagnosisList() {
+        if (initialDiagnosisBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(initialDiagnosis_);
+        } else {
+          return initialDiagnosisBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public int getInitialDiagnosisCount() {
+        if (initialDiagnosisBuilder_ == null) {
+          return initialDiagnosis_.size();
+        } else {
+          return initialDiagnosisBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Recommend getInitialDiagnosis(int index) {
+        if (initialDiagnosisBuilder_ == null) {
+          return initialDiagnosis_.get(index);
+        } else {
+          return initialDiagnosisBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public Builder setInitialDiagnosis(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Recommend value) {
+        if (initialDiagnosisBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureInitialDiagnosisIsMutable();
+          initialDiagnosis_.set(index, value);
+          onChanged();
+        } else {
+          initialDiagnosisBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public Builder setInitialDiagnosis(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder builderForValue) {
+        if (initialDiagnosisBuilder_ == null) {
+          ensureInitialDiagnosisIsMutable();
+          initialDiagnosis_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          initialDiagnosisBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public Builder addInitialDiagnosis(apollo.qibo_consultation.QiboConsultationClass.Recommend value) {
+        if (initialDiagnosisBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureInitialDiagnosisIsMutable();
+          initialDiagnosis_.add(value);
+          onChanged();
+        } else {
+          initialDiagnosisBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public Builder addInitialDiagnosis(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Recommend value) {
+        if (initialDiagnosisBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureInitialDiagnosisIsMutable();
+          initialDiagnosis_.add(index, value);
+          onChanged();
+        } else {
+          initialDiagnosisBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public Builder addInitialDiagnosis(
+          apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder builderForValue) {
+        if (initialDiagnosisBuilder_ == null) {
+          ensureInitialDiagnosisIsMutable();
+          initialDiagnosis_.add(builderForValue.build());
+          onChanged();
+        } else {
+          initialDiagnosisBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public Builder addInitialDiagnosis(
+          int index, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder builderForValue) {
+        if (initialDiagnosisBuilder_ == null) {
+          ensureInitialDiagnosisIsMutable();
+          initialDiagnosis_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          initialDiagnosisBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public Builder addAllInitialDiagnosis(
+          java.lang.Iterable<? extends apollo.qibo_consultation.QiboConsultationClass.Recommend> values) {
+        if (initialDiagnosisBuilder_ == null) {
+          ensureInitialDiagnosisIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, initialDiagnosis_);
+          onChanged();
+        } else {
+          initialDiagnosisBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public Builder clearInitialDiagnosis() {
+        if (initialDiagnosisBuilder_ == null) {
+          initialDiagnosis_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000010);
+          onChanged();
+        } else {
+          initialDiagnosisBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public Builder removeInitialDiagnosis(int index) {
+        if (initialDiagnosisBuilder_ == null) {
+          ensureInitialDiagnosisIsMutable();
+          initialDiagnosis_.remove(index);
+          onChanged();
+        } else {
+          initialDiagnosisBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder getInitialDiagnosisBuilder(
+          int index) {
+        return getInitialDiagnosisFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder getInitialDiagnosisOrBuilder(
+          int index) {
+        if (initialDiagnosisBuilder_ == null) {
+          return initialDiagnosis_.get(index);  } else {
+          return initialDiagnosisBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public java.util.List<? extends apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
+           getInitialDiagnosisOrBuilderList() {
+        if (initialDiagnosisBuilder_ != null) {
+          return initialDiagnosisBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(initialDiagnosis_);
+        }
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder addInitialDiagnosisBuilder() {
+        return getInitialDiagnosisFieldBuilder().addBuilder(
+            apollo.qibo_consultation.QiboConsultationClass.Recommend.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder addInitialDiagnosisBuilder(
+          int index) {
+        return getInitialDiagnosisFieldBuilder().addBuilder(
+            index, apollo.qibo_consultation.QiboConsultationClass.Recommend.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *初诊结果
+       * </pre>
+       *
+       * <code>repeated .apollo.qibo_consultation.Recommend initial_diagnosis = 5;</code>
+       */
+      public java.util.List<apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder> 
+           getInitialDiagnosisBuilderList() {
+        return getInitialDiagnosisFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.qibo_consultation.QiboConsultationClass.Recommend, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder, apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder> 
+          getInitialDiagnosisFieldBuilder() {
+        if (initialDiagnosisBuilder_ == null) {
+          initialDiagnosisBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.qibo_consultation.QiboConsultationClass.Recommend, apollo.qibo_consultation.QiboConsultationClass.Recommend.Builder, apollo.qibo_consultation.QiboConsultationClass.RecommendOrBuilder>(
+                  initialDiagnosis_,
+                  ((bitField0_ & 0x00000010) != 0),
+                  getParentForChildren(),
+                  isClean());
+          initialDiagnosis_ = null;
+        }
+        return initialDiagnosisBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -36102,109 +36588,110 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "2\036.apollo.qibo_consultation.item\022/\n\007cont" +
       "ent\030\007 \003(\0132\036.apollo.qibo_consultation.ite" +
       "m\022\016\n\006source\030\010 \001(\003\022\013\n\003sex\030\t \001(\t\022\016\n\006single" +
-      "\030\n \001(\t\"\360\001\n\032TreatmentRecommendResponse\0229\n" +
+      "\030\n \001(\t\"\260\002\n\032TreatmentRecommendResponse\0229\n" +
       "\014ai_recommend\030\001 \003(\0132#.apollo.qibo_consul" +
       "tation.Recommend\022F\n\031similar_medical_reco" +
       "mmend\030\002 \003(\0132#.apollo.qibo_consultation.R" +
       "ecommend\022\017\n\007summary\030\003 \003(\t\022>\n\021teaching_ma" +
       "terial\030\004 \003(\0132#.apollo.qibo_consultation." +
-      "Recommend\"\273\006\n\tRecommend\022\027\n\017medical_recor" +
-      "ds\030\001 \001(\t\0228\n\007symptom\030\002 \003(\0132\'.apollo.qibo_" +
-      "consultation.DiagnosisItem\022E\n\024chinese_di" +
-      "sease_name\030\003 \003(\0132\'.apollo.qibo_consultat" +
-      "ion.DiagnosisItem\022E\n\024western_disease_nam" +
-      "e\030\004 \003(\0132\'.apollo.qibo_consultation.Diagn" +
-      "osisItem\022\021\n\ttreatment\030\005 \003(\t\022\016\n\006report\030\006 " +
-      "\003(\t\022\022\n\nprovenance\030\007 \003(\t\022\025\n\rdoctor_advice" +
-      "\030\010 \003(\t\022\037\n\027chinese_patent_medicine\030\t \003(\t\022" +
-      "G\n\022external_treatment\030\n \001(\0132+.apollo.qib" +
-      "o_consultation.ExternalTreatment\022\024\n\014diet" +
-      "_therapy\030\013 \003(\t\022B\n\021prescription_info\030\014 \003(" +
-      "\0132\'.apollo.qibo_consultation.DiagnosisIt" +
-      "em\022T\n\031display_prescription_info\030\026 \003(\01321." +
-      "apollo.qibo_consultation.DisplayPrescrip" +
-      "tionInfo\022\r\n\005score\030\r \001(\002\022\021\n\tmain_suit\030\016 \003" +
-      "(\t\022\027\n\017disease_symptom\030\017 \003(\t\022\025\n\rcoated_to" +
-      "ngue\030\020 \003(\t\022\026\n\016tongue_quality\030\021 \003(\t\022\025\n\rpu" +
-      "lse_pattern\030\022 \003(\t\022\016\n\006coding\030\024 \003(\003\0226\n\017ext" +
-      "ernal_treats\030\023 \003(\0132\035.thallo.ExternalTrea" +
-      "tmentPlan\022\034\n\024symptom_presentation\030\025 \001(\t\"" +
-      "\200\002\n\021ExternalTreatment\022\014\n\004name\030\001 \001(\t\022\017\n\007d" +
-      "isease\030\002 \001(\t\022\030\n\020recommend_action\030\003 \001(\t\022\030" +
-      "\n\020recommend_course\030\004 \001(\t\022\016\n\006remark\030\005 \001(\t" +
-      "\022\016\n\006source\030\006 \001(\t\0229\n\rmain_acupoint\030\007 \003(\0132" +
-      "\".apollo.qibo_consultation.Acupoint\022=\n\021m" +
-      "atching_acupoint\030\010 \003(\0132\".apollo.qibo_con" +
-      "sultation.Acupoint\"&\n\010Acupoint\022\014\n\004name\030\001" +
-      " \001(\t\022\014\n\004code\030\002 \001(\t\"5\n\027DisplayPrescriptio" +
-      "nInfo\022\014\n\004name\030\001 \001(\t\022\014\n\004data\030\002 \001(\t\"\320\001\n\rDi" +
-      "agnosisItem\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n" +
-      "\005value\030\003 \001(\002\022\r\n\005units\030\004 \001(\t\022\r\n\005usage\030\005 \003" +
-      "(\t\0225\n\004data\030\006 \003(\0132\'.apollo.qibo_consultat" +
-      "ion.DiagnosisItem\022A\n\020decocting_method\030\007 " +
-      "\003(\0132\'.apollo.qibo_consultation.Diagnosis" +
-      "Item\"\211\002\n\022QiboFeedbackRecord\022\n\n\002id\030\001 \001(\003\022" +
-      "\017\n\007content\030\002 \001(\t\022\033\n\023medical_record_info\030" +
-      "\003 \001(\t\022\016\n\006status\030\010 \001(\003\022\020\n\010username\030\004 \001(\t\022" +
-      "\026\n\016mechanism_code\030\005 \001(\t\022\026\n\016mechanism_nam" +
-      "e\030\006 \001(\t\022\023\n\013create_time\030\007 \001(\t\022\023\n\013update_t" +
-      "ime\030\t \001(\t\022\022\n\npatient_id\030\n \001(\t\022\024\n\014patient" +
-      "_name\030\013 \001(\t\022\023\n\013patient_age\030\014 \001(\003\"G\n\032GetL" +
-      "astChecksStatusRequest\022\022\n\npatient_id\030\001 \001" +
-      "(\t\022\025\n\routpatient_no\030\002 \001(\t\"Q\n\033GetLastChec" +
-      "ksStatusResponse\0222\n\005items\030\001 \003(\0132#.apollo" +
-      ".qibo_consultation.CheckInfo\"f\n\tCheckInf" +
-      "o\022\020\n\010check_id\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\022\031\n\021i" +
-      "nspect_type_code\030\003 \001(\t\022\034\n\024inspect_projec" +
-      "t_code\030\004 \001(\t\"5\n\021ParticipleRequest\022\020\n\010con" +
-      "tents\030\001 \003(\t\022\016\n\006source\030\002 \001(\003\"\271\001\n\022Particip" +
-      "leResponse\022H\n\006result\030\001 \003(\01328.apollo.qibo" +
-      "_consultation.ParticipleResponse.ResultE" +
-      "ntry\032Y\n\013ResultEntry\022\013\n\003key\030\001 \001(\t\0229\n\005valu" +
-      "e\030\002 \001(\0132*.apollo.qibo_consultation.MainS" +
-      "uitResponse:\0028\001\"N\n\036ChiefComplaintSplitWo" +
-      "rdRequest\022,\n\004word\030\001 \003(\0132\036.apollo.qibo_co" +
-      "nsultation.word\"V\n\037ChiefComplaintSplitWo" +
-      "rdResponse\0223\n\006result\030\001 \003(\0132#.apollo.qibo" +
-      "_consultation.SplitWord\"U\n\tSplitWord\022\014\n\004" +
-      "name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022,\n\004word\030\003 \003(\0132\036" +
-      ".apollo.qibo_consultation.word\"\"\n\004word\022\014" +
-      "\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t2\353\t\n\027QiboConsu" +
-      "ltationService\022\217\001\n\014Consultation\022-.apollo" +
-      ".qibo_consultation.ConsultationRequest\032." +
-      ".apollo.qibo_consultation.ConsultationRe" +
-      "sponse\" \202\323\344\223\002\032\"\025/v1/qibo/consultation:\001*" +
-      "\022\212\001\n\010MainSuit\022).apollo.qibo_consultation" +
-      ".MainSuitRequest\032*.apollo.qibo_consultat" +
-      "ion.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v1/qibo/c" +
-      "onsultation/main_suit\022\237\001\n\tDiagnosis\022-.ap" +
-      "ollo.qibo_consultation.ConsultationReque" +
-      "st\032D.apollo.assisted_consultation.GetDis" +
-      "easeInfoAndTreatmentPlanResponse\"\035\202\323\344\223\002\027" +
-      "\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022TreatmentRec" +
-      "ommend\022-.apollo.qibo_consultation.Consul" +
-      "tationRequest\0324.apollo.qibo_consultation" +
-      ".TreatmentRecommendResponse\"\'\202\323\344\223\002!\"\034/v1" +
-      "/qibo/treatment_recommend:\001*\022\204\001\n\010Feedbac" +
-      "k\022,.apollo.qibo_consultation.QiboFeedbac" +
-      "kRecord\032,.apollo.qibo_consultation.QiboF" +
-      "eedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/feedback" +
-      ":\001*\022\232\001\n\rGetLastChecks\0224.apollo.qibo_cons" +
-      "ultation.GetLastChecksStatusRequest\0325.ap" +
-      "ollo.qibo_consultation.GetLastChecksStat" +
-      "usResponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/last_checks" +
-      "\022\204\001\n\nParticiple\022+.apollo.qibo_consultati" +
-      "on.ParticipleRequest\032,.apollo.qibo_consu" +
-      "ltation.ParticipleResponse\"\033\202\323\344\223\002\025\022\023/v1/" +
-      "qibo/participle\022\276\001\n\027ChiefComplaintSplitW" +
-      "ord\0228.apollo.qibo_consultation.ChiefComp" +
-      "laintSplitWordRequest\0329.apollo.qibo_cons" +
-      "ultation.ChiefComplaintSplitWordResponse" +
-      "\".\202\323\344\223\002(\"#/v1/qibo/chief_complaint/split" +
-      "_word:\001*Bm\n\030apollo.qibo_consultationB\025Qi" +
-      "boConsultationClassZ:gitlab.yzygs.com/ph" +
-      "ysician/idl/go/apollo/qibo_consultationb" +
-      "\006proto3"
+      "Recommend\022>\n\021initial_diagnosis\030\005 \003(\0132#.a" +
+      "pollo.qibo_consultation.Recommend\"\273\006\n\tRe" +
+      "commend\022\027\n\017medical_records\030\001 \001(\t\0228\n\007symp" +
+      "tom\030\002 \003(\0132\'.apollo.qibo_consultation.Dia" +
+      "gnosisItem\022E\n\024chinese_disease_name\030\003 \003(\013" +
+      "2\'.apollo.qibo_consultation.DiagnosisIte" +
+      "m\022E\n\024western_disease_name\030\004 \003(\0132\'.apollo" +
+      ".qibo_consultation.DiagnosisItem\022\021\n\ttrea" +
+      "tment\030\005 \003(\t\022\016\n\006report\030\006 \003(\t\022\022\n\nprovenanc" +
+      "e\030\007 \003(\t\022\025\n\rdoctor_advice\030\010 \003(\t\022\037\n\027chines" +
+      "e_patent_medicine\030\t \003(\t\022G\n\022external_trea" +
+      "tment\030\n \001(\0132+.apollo.qibo_consultation.E" +
+      "xternalTreatment\022\024\n\014diet_therapy\030\013 \003(\t\022B" +
+      "\n\021prescription_info\030\014 \003(\0132\'.apollo.qibo_" +
+      "consultation.DiagnosisItem\022T\n\031display_pr" +
+      "escription_info\030\026 \003(\01321.apollo.qibo_cons" +
+      "ultation.DisplayPrescriptionInfo\022\r\n\005scor" +
+      "e\030\r \001(\002\022\021\n\tmain_suit\030\016 \003(\t\022\027\n\017disease_sy" +
+      "mptom\030\017 \003(\t\022\025\n\rcoated_tongue\030\020 \003(\t\022\026\n\016to" +
+      "ngue_quality\030\021 \003(\t\022\025\n\rpulse_pattern\030\022 \003(" +
+      "\t\022\016\n\006coding\030\024 \003(\003\0226\n\017external_treats\030\023 \003" +
+      "(\0132\035.thallo.ExternalTreatmentPlan\022\034\n\024sym" +
+      "ptom_presentation\030\025 \001(\t\"\200\002\n\021ExternalTrea" +
+      "tment\022\014\n\004name\030\001 \001(\t\022\017\n\007disease\030\002 \001(\t\022\030\n\020" +
+      "recommend_action\030\003 \001(\t\022\030\n\020recommend_cour" +
+      "se\030\004 \001(\t\022\016\n\006remark\030\005 \001(\t\022\016\n\006source\030\006 \001(\t" +
+      "\0229\n\rmain_acupoint\030\007 \003(\0132\".apollo.qibo_co" +
+      "nsultation.Acupoint\022=\n\021matching_acupoint" +
+      "\030\010 \003(\0132\".apollo.qibo_consultation.Acupoi" +
+      "nt\"&\n\010Acupoint\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001" +
+      "(\t\"5\n\027DisplayPrescriptionInfo\022\014\n\004name\030\001 " +
+      "\001(\t\022\014\n\004data\030\002 \001(\t\"\320\001\n\rDiagnosisItem\022\n\n\002i" +
+      "d\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005value\030\003 \001(\002\022\r\n\005" +
+      "units\030\004 \001(\t\022\r\n\005usage\030\005 \003(\t\0225\n\004data\030\006 \003(\013" +
+      "2\'.apollo.qibo_consultation.DiagnosisIte" +
+      "m\022A\n\020decocting_method\030\007 \003(\0132\'.apollo.qib" +
+      "o_consultation.DiagnosisItem\"\211\002\n\022QiboFee" +
+      "dbackRecord\022\n\n\002id\030\001 \001(\003\022\017\n\007content\030\002 \001(\t" +
+      "\022\033\n\023medical_record_info\030\003 \001(\t\022\016\n\006status\030" +
+      "\010 \001(\003\022\020\n\010username\030\004 \001(\t\022\026\n\016mechanism_cod" +
+      "e\030\005 \001(\t\022\026\n\016mechanism_name\030\006 \001(\t\022\023\n\013creat" +
+      "e_time\030\007 \001(\t\022\023\n\013update_time\030\t \001(\t\022\022\n\npat" +
+      "ient_id\030\n \001(\t\022\024\n\014patient_name\030\013 \001(\t\022\023\n\013p" +
+      "atient_age\030\014 \001(\003\"G\n\032GetLastChecksStatusR" +
+      "equest\022\022\n\npatient_id\030\001 \001(\t\022\025\n\routpatient" +
+      "_no\030\002 \001(\t\"Q\n\033GetLastChecksStatusResponse" +
+      "\0222\n\005items\030\001 \003(\0132#.apollo.qibo_consultati" +
+      "on.CheckInfo\"f\n\tCheckInfo\022\020\n\010check_id\030\001 " +
+      "\001(\t\022\016\n\006status\030\002 \001(\003\022\031\n\021inspect_type_code" +
+      "\030\003 \001(\t\022\034\n\024inspect_project_code\030\004 \001(\t\"5\n\021" +
+      "ParticipleRequest\022\020\n\010contents\030\001 \003(\t\022\016\n\006s" +
+      "ource\030\002 \001(\003\"\271\001\n\022ParticipleResponse\022H\n\006re" +
+      "sult\030\001 \003(\01328.apollo.qibo_consultation.Pa" +
+      "rticipleResponse.ResultEntry\032Y\n\013ResultEn" +
+      "try\022\013\n\003key\030\001 \001(\t\0229\n\005value\030\002 \001(\0132*.apollo" +
+      ".qibo_consultation.MainSuitResponse:\0028\001\"" +
+      "N\n\036ChiefComplaintSplitWordRequest\022,\n\004wor" +
+      "d\030\001 \003(\0132\036.apollo.qibo_consultation.word\"" +
+      "V\n\037ChiefComplaintSplitWordResponse\0223\n\006re" +
+      "sult\030\001 \003(\0132#.apollo.qibo_consultation.Sp" +
+      "litWord\"U\n\tSplitWord\022\014\n\004name\030\001 \001(\t\022\014\n\004co" +
+      "de\030\002 \001(\t\022,\n\004word\030\003 \003(\0132\036.apollo.qibo_con" +
+      "sultation.word\"\"\n\004word\022\014\n\004name\030\001 \001(\t\022\014\n\004" +
+      "code\030\002 \001(\t2\353\t\n\027QiboConsultationService\022\217" +
+      "\001\n\014Consultation\022-.apollo.qibo_consultati" +
+      "on.ConsultationRequest\032..apollo.qibo_con" +
+      "sultation.ConsultationResponse\" \202\323\344\223\002\032\"\025" +
+      "/v1/qibo/consultation:\001*\022\212\001\n\010MainSuit\022)." +
+      "apollo.qibo_consultation.MainSuitRequest" +
+      "\032*.apollo.qibo_consultation.MainSuitResp" +
+      "onse\"\'\202\323\344\223\002!\022\037/v1/qibo/consultation/main" +
+      "_suit\022\237\001\n\tDiagnosis\022-.apollo.qibo_consul" +
+      "tation.ConsultationRequest\032D.apollo.assi" +
+      "sted_consultation.GetDiseaseInfoAndTreat" +
+      "mentPlanResponse\"\035\202\323\344\223\002\027\"\022/v1/qibo/diagn" +
+      "osis:\001*\022\242\001\n\022TreatmentRecommend\022-.apollo." +
+      "qibo_consultation.ConsultationRequest\0324." +
+      "apollo.qibo_consultation.TreatmentRecomm" +
+      "endResponse\"\'\202\323\344\223\002!\"\034/v1/qibo/treatment_" +
+      "recommend:\001*\022\204\001\n\010Feedback\022,.apollo.qibo_" +
+      "consultation.QiboFeedbackRecord\032,.apollo" +
+      ".qibo_consultation.QiboFeedbackRecord\"\034\202" +
+      "\323\344\223\002\026\"\021/v1/qibo/feedback:\001*\022\232\001\n\rGetLastC" +
+      "hecks\0224.apollo.qibo_consultation.GetLast" +
+      "ChecksStatusRequest\0325.apollo.qibo_consul" +
+      "tation.GetLastChecksStatusResponse\"\034\202\323\344\223" +
+      "\002\026\022\024/v1/qibo/last_checks\022\204\001\n\nParticiple\022" +
+      "+.apollo.qibo_consultation.ParticipleReq" +
+      "uest\032,.apollo.qibo_consultation.Particip" +
+      "leResponse\"\033\202\323\344\223\002\025\022\023/v1/qibo/participle\022" +
+      "\276\001\n\027ChiefComplaintSplitWord\0228.apollo.qib" +
+      "o_consultation.ChiefComplaintSplitWordRe" +
+      "quest\0329.apollo.qibo_consultation.ChiefCo" +
+      "mplaintSplitWordResponse\".\202\323\344\223\002(\"#/v1/qi" +
+      "bo/chief_complaint/split_word:\001*Bm\n\030apol" +
+      "lo.qibo_consultationB\025QiboConsultationCl" +
+      "assZ:gitlab.yzygs.com/physician/idl/go/a" +
+      "pollo/qibo_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -36267,7 +36754,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
     internal_static_apollo_qibo_consultation_TreatmentRecommendResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_TreatmentRecommendResponse_descriptor,
-        new java.lang.String[] { "AiRecommend", "SimilarMedicalRecommend", "Summary", "TeachingMaterial", });
+        new java.lang.String[] { "AiRecommend", "SimilarMedicalRecommend", "Summary", "TeachingMaterial", "InitialDiagnosis", });
     internal_static_apollo_qibo_consultation_Recommend_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_qibo_consultation_Recommend_fieldAccessorTable = new

@@ -1116,6 +1116,14 @@
             "type": "object",
             "$ref": "#/definitions/qibo_consultationRecommend"
           }
+        },
+        "initial_diagnosis": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationRecommend"
+          },
+          "title": "初诊结果"
         }
       }
     },
