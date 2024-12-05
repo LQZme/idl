@@ -95,6 +95,7 @@ message ConsultationRequest{
    repeated string present_history_input_keyword = 12;
    repeated ChineseDiseaseName chinese_disease_name = 13; //中医病名
    repeated  Symptom symptom = 14; //证型
+   string mechanism_code = 15; // 机构code
 }
 
 message ChineseDiseaseName{
