@@ -164,7 +164,7 @@ message Recommend {
   repeated int64 coding = 20;
   repeated thallo.ExternalTreatmentPlan external_treats = 19; // 外治方案列表
   string symptom_presentation = 21; // 教科医案-症状表现
-  repeated gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 22; // 协定方信息
+  repeated gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23; // 协定方信息
 }
 
 message  ExternalTreatment {
