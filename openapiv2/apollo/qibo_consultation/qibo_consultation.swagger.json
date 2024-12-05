@@ -686,6 +686,10 @@
             "$ref": "#/definitions/qibo_consultationSymptom"
           },
           "title": "证型"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
         }
       }
     },

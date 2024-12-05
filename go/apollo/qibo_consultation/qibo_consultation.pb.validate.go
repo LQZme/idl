@@ -572,6 +572,8 @@ func (m *ConsultationRequest) validate(all bool) error {
 
 	}
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return ConsultationRequestMultiError(errors)
 	}
