@@ -55269,6 +55269,14 @@
 					"title": "处方信息",
 					"type": "array"
 				},
+				"protocol_prescription_info": {
+					"items": {
+						"$ref": "#/definitions/gaeaProtocolPrescriptionVOResponse",
+						"type": "object"
+					},
+					"title": "协定方信息",
+					"type": "array"
+				},
 				"provenance": {
 					"items": {
 						"type": "string"

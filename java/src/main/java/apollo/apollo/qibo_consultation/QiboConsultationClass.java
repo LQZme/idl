@@ -14804,6 +14804,50 @@ public final class QiboConsultationClass {
      */
     com.google.protobuf.ByteString
         getSymptomPresentationBytes();
+
+    /**
+     * <pre>
+     * 协定方信息
+     * </pre>
+     *
+     * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+     */
+    java.util.List<gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse> 
+        getProtocolPrescriptionInfoList();
+    /**
+     * <pre>
+     * 协定方信息
+     * </pre>
+     *
+     * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+     */
+    gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse getProtocolPrescriptionInfo(int index);
+    /**
+     * <pre>
+     * 协定方信息
+     * </pre>
+     *
+     * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+     */
+    int getProtocolPrescriptionInfoCount();
+    /**
+     * <pre>
+     * 协定方信息
+     * </pre>
+     *
+     * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+     */
+    java.util.List<? extends gaea.ProtocolPrescription.ProtocolPrescriptionVOResponseOrBuilder> 
+        getProtocolPrescriptionInfoOrBuilderList();
+    /**
+     * <pre>
+     * 协定方信息
+     * </pre>
+     *
+     * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+     */
+    gaea.ProtocolPrescription.ProtocolPrescriptionVOResponseOrBuilder getProtocolPrescriptionInfoOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code apollo.qibo_consultation.Recommend}
@@ -14849,6 +14893,7 @@ public final class QiboConsultationClass {
       coding_ = emptyLongList();
       externalTreats_ = java.util.Collections.emptyList();
       symptomPresentation_ = "";
+      protocolPrescriptionInfo_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -15976,6 +16021,67 @@ public final class QiboConsultationClass {
       }
     }
 
+    public static final int PROTOCOL_PRESCRIPTION_INFO_FIELD_NUMBER = 23;
+    @SuppressWarnings("serial")
+    private java.util.List<gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse> protocolPrescriptionInfo_;
+    /**
+     * <pre>
+     * 协定方信息
+     * </pre>
+     *
+     * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+     */
+    @java.lang.Override
+    public java.util.List<gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse> getProtocolPrescriptionInfoList() {
+      return protocolPrescriptionInfo_;
+    }
+    /**
+     * <pre>
+     * 协定方信息
+     * </pre>
+     *
+     * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends gaea.ProtocolPrescription.ProtocolPrescriptionVOResponseOrBuilder> 
+        getProtocolPrescriptionInfoOrBuilderList() {
+      return protocolPrescriptionInfo_;
+    }
+    /**
+     * <pre>
+     * 协定方信息
+     * </pre>
+     *
+     * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+     */
+    @java.lang.Override
+    public int getProtocolPrescriptionInfoCount() {
+      return protocolPrescriptionInfo_.size();
+    }
+    /**
+     * <pre>
+     * 协定方信息
+     * </pre>
+     *
+     * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+     */
+    @java.lang.Override
+    public gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse getProtocolPrescriptionInfo(int index) {
+      return protocolPrescriptionInfo_.get(index);
+    }
+    /**
+     * <pre>
+     * 协定方信息
+     * </pre>
+     *
+     * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+     */
+    @java.lang.Override
+    public gaea.ProtocolPrescription.ProtocolPrescriptionVOResponseOrBuilder getProtocolPrescriptionInfoOrBuilder(
+        int index) {
+      return protocolPrescriptionInfo_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -16060,6 +16166,9 @@ public final class QiboConsultationClass {
       }
       for (int i = 0; i < displayPrescriptionInfo_.size(); i++) {
         output.writeMessage(22, displayPrescriptionInfo_.get(i));
+      }
+      for (int i = 0; i < protocolPrescriptionInfo_.size(); i++) {
+        output.writeMessage(23, protocolPrescriptionInfo_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -16210,6 +16319,10 @@ public final class QiboConsultationClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(22, displayPrescriptionInfo_.get(i));
       }
+      for (int i = 0; i < protocolPrescriptionInfo_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(23, protocolPrescriptionInfo_.get(i));
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -16273,6 +16386,8 @@ public final class QiboConsultationClass {
           .equals(other.getExternalTreatsList())) return false;
       if (!getSymptomPresentation()
           .equals(other.getSymptomPresentation())) return false;
+      if (!getProtocolPrescriptionInfoList()
+          .equals(other.getProtocolPrescriptionInfoList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -16367,6 +16482,10 @@ public final class QiboConsultationClass {
       }
       hash = (37 * hash) + SYMPTOM_PRESENTATION_FIELD_NUMBER;
       hash = (53 * hash) + getSymptomPresentation().hashCode();
+      if (getProtocolPrescriptionInfoCount() > 0) {
+        hash = (37 * hash) + PROTOCOL_PRESCRIPTION_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getProtocolPrescriptionInfoList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -16571,6 +16690,13 @@ public final class QiboConsultationClass {
         }
         bitField0_ = (bitField0_ & ~0x00100000);
         symptomPresentation_ = "";
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          protocolPrescriptionInfo_ = java.util.Collections.emptyList();
+        } else {
+          protocolPrescriptionInfo_ = null;
+          protocolPrescriptionInfoBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00400000);
         return this;
       }
 
@@ -16662,6 +16788,15 @@ public final class QiboConsultationClass {
           result.externalTreats_ = externalTreats_;
         } else {
           result.externalTreats_ = externalTreatsBuilder_.build();
+        }
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00400000) != 0)) {
+            protocolPrescriptionInfo_ = java.util.Collections.unmodifiableList(protocolPrescriptionInfo_);
+            bitField0_ = (bitField0_ & ~0x00400000);
+          }
+          result.protocolPrescriptionInfo_ = protocolPrescriptionInfo_;
+        } else {
+          result.protocolPrescriptionInfo_ = protocolPrescriptionInfoBuilder_.build();
         }
       }
 
@@ -17063,6 +17198,32 @@ public final class QiboConsultationClass {
           bitField0_ |= 0x00200000;
           onChanged();
         }
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          if (!other.protocolPrescriptionInfo_.isEmpty()) {
+            if (protocolPrescriptionInfo_.isEmpty()) {
+              protocolPrescriptionInfo_ = other.protocolPrescriptionInfo_;
+              bitField0_ = (bitField0_ & ~0x00400000);
+            } else {
+              ensureProtocolPrescriptionInfoIsMutable();
+              protocolPrescriptionInfo_.addAll(other.protocolPrescriptionInfo_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.protocolPrescriptionInfo_.isEmpty()) {
+            if (protocolPrescriptionInfoBuilder_.isEmpty()) {
+              protocolPrescriptionInfoBuilder_.dispose();
+              protocolPrescriptionInfoBuilder_ = null;
+              protocolPrescriptionInfo_ = other.protocolPrescriptionInfo_;
+              bitField0_ = (bitField0_ & ~0x00400000);
+              protocolPrescriptionInfoBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getProtocolPrescriptionInfoFieldBuilder() : null;
+            } else {
+              protocolPrescriptionInfoBuilder_.addAllMessages(other.protocolPrescriptionInfo_);
+            }
+          }
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -17271,6 +17432,19 @@ public final class QiboConsultationClass {
                 }
                 break;
               } // case 178
+              case 186: {
+                gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse m =
+                    input.readMessage(
+                        gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse.parser(),
+                        extensionRegistry);
+                if (protocolPrescriptionInfoBuilder_ == null) {
+                  ensureProtocolPrescriptionInfoIsMutable();
+                  protocolPrescriptionInfo_.add(m);
+                } else {
+                  protocolPrescriptionInfoBuilder_.addMessage(m);
+                }
+                break;
+              } // case 186
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -21167,6 +21341,318 @@ public final class QiboConsultationClass {
         bitField0_ |= 0x00200000;
         onChanged();
         return this;
+      }
+
+      private java.util.List<gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse> protocolPrescriptionInfo_ =
+        java.util.Collections.emptyList();
+      private void ensureProtocolPrescriptionInfoIsMutable() {
+        if (!((bitField0_ & 0x00400000) != 0)) {
+          protocolPrescriptionInfo_ = new java.util.ArrayList<gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse>(protocolPrescriptionInfo_);
+          bitField0_ |= 0x00400000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse, gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse.Builder, gaea.ProtocolPrescription.ProtocolPrescriptionVOResponseOrBuilder> protocolPrescriptionInfoBuilder_;
+
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public java.util.List<gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse> getProtocolPrescriptionInfoList() {
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(protocolPrescriptionInfo_);
+        } else {
+          return protocolPrescriptionInfoBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public int getProtocolPrescriptionInfoCount() {
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          return protocolPrescriptionInfo_.size();
+        } else {
+          return protocolPrescriptionInfoBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse getProtocolPrescriptionInfo(int index) {
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          return protocolPrescriptionInfo_.get(index);
+        } else {
+          return protocolPrescriptionInfoBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public Builder setProtocolPrescriptionInfo(
+          int index, gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse value) {
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureProtocolPrescriptionInfoIsMutable();
+          protocolPrescriptionInfo_.set(index, value);
+          onChanged();
+        } else {
+          protocolPrescriptionInfoBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public Builder setProtocolPrescriptionInfo(
+          int index, gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse.Builder builderForValue) {
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          ensureProtocolPrescriptionInfoIsMutable();
+          protocolPrescriptionInfo_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          protocolPrescriptionInfoBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public Builder addProtocolPrescriptionInfo(gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse value) {
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureProtocolPrescriptionInfoIsMutable();
+          protocolPrescriptionInfo_.add(value);
+          onChanged();
+        } else {
+          protocolPrescriptionInfoBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public Builder addProtocolPrescriptionInfo(
+          int index, gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse value) {
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureProtocolPrescriptionInfoIsMutable();
+          protocolPrescriptionInfo_.add(index, value);
+          onChanged();
+        } else {
+          protocolPrescriptionInfoBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public Builder addProtocolPrescriptionInfo(
+          gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse.Builder builderForValue) {
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          ensureProtocolPrescriptionInfoIsMutable();
+          protocolPrescriptionInfo_.add(builderForValue.build());
+          onChanged();
+        } else {
+          protocolPrescriptionInfoBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public Builder addProtocolPrescriptionInfo(
+          int index, gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse.Builder builderForValue) {
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          ensureProtocolPrescriptionInfoIsMutable();
+          protocolPrescriptionInfo_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          protocolPrescriptionInfoBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public Builder addAllProtocolPrescriptionInfo(
+          java.lang.Iterable<? extends gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse> values) {
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          ensureProtocolPrescriptionInfoIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, protocolPrescriptionInfo_);
+          onChanged();
+        } else {
+          protocolPrescriptionInfoBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public Builder clearProtocolPrescriptionInfo() {
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          protocolPrescriptionInfo_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00400000);
+          onChanged();
+        } else {
+          protocolPrescriptionInfoBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public Builder removeProtocolPrescriptionInfo(int index) {
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          ensureProtocolPrescriptionInfoIsMutable();
+          protocolPrescriptionInfo_.remove(index);
+          onChanged();
+        } else {
+          protocolPrescriptionInfoBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse.Builder getProtocolPrescriptionInfoBuilder(
+          int index) {
+        return getProtocolPrescriptionInfoFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public gaea.ProtocolPrescription.ProtocolPrescriptionVOResponseOrBuilder getProtocolPrescriptionInfoOrBuilder(
+          int index) {
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          return protocolPrescriptionInfo_.get(index);  } else {
+          return protocolPrescriptionInfoBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public java.util.List<? extends gaea.ProtocolPrescription.ProtocolPrescriptionVOResponseOrBuilder> 
+           getProtocolPrescriptionInfoOrBuilderList() {
+        if (protocolPrescriptionInfoBuilder_ != null) {
+          return protocolPrescriptionInfoBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(protocolPrescriptionInfo_);
+        }
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse.Builder addProtocolPrescriptionInfoBuilder() {
+        return getProtocolPrescriptionInfoFieldBuilder().addBuilder(
+            gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse.Builder addProtocolPrescriptionInfoBuilder(
+          int index) {
+        return getProtocolPrescriptionInfoFieldBuilder().addBuilder(
+            index, gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 协定方信息
+       * </pre>
+       *
+       * <code>repeated .gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 23;</code>
+       */
+      public java.util.List<gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse.Builder> 
+           getProtocolPrescriptionInfoBuilderList() {
+        return getProtocolPrescriptionInfoFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse, gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse.Builder, gaea.ProtocolPrescription.ProtocolPrescriptionVOResponseOrBuilder> 
+          getProtocolPrescriptionInfoFieldBuilder() {
+        if (protocolPrescriptionInfoBuilder_ == null) {
+          protocolPrescriptionInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse, gaea.ProtocolPrescription.ProtocolPrescriptionVOResponse.Builder, gaea.ProtocolPrescription.ProtocolPrescriptionVOResponseOrBuilder>(
+                  protocolPrescriptionInfo_,
+                  ((bitField0_ & 0x00400000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          protocolPrescriptionInfo_ = null;
+        }
+        return protocolPrescriptionInfoBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -36744,139 +37230,142 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "ted_consultation/assisted_consultation.p" +
       "roto\032<apollo/external_treatment_plan/ext" +
       "ernal_treatment_plan.proto\032\026thallo/plan/" +
-      "plan.proto\"\"\n\017MainSuitRequest\022\017\n\007keyword" +
-      "\030\001 \001(\t\"I\n\020MainSuitResponse\0225\n\005items\030\001 \003(" +
-      "\0132&.apollo.qibo_consultation.MainSuitIte" +
-      "m\"*\n\014MainSuitItem\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030" +
-      "\002 \001(\t\"\230\004\n\023ConsultationRequest\0221\n\tmain_su" +
-      "it\030\001 \003(\0132\036.apollo.qibo_consultation.item" +
-      "\022.\n\006status\030\002 \003(\0132\036.apollo.qibo_consultat" +
-      "ion.item\0228\n\020operation_status\030\003 \003(\0132\036.apo" +
-      "llo.qibo_consultation.item\022\013\n\003sex\030\004 \001(\003\022" +
-      "\013\n\003age\030\005 \001(\003\022\017\n\007content\030\006 \003(\t\022\016\n\006tongue\030" +
-      "\007 \003(\t\022\r\n\005pulse\030\010 \003(\t\022\024\n\014ai_recommend\030\t \001" +
-      "(\010\022$\n\034main_suit_free_input_content\030\n \003(\t" +
-      "\022\037\n\027main_suit_input_keyword\030\013 \003(\t\022%\n\035pre" +
-      "sent_history_input_keyword\030\014 \003(\t\022J\n\024chin" +
-      "ese_disease_name\030\r \003(\0132,.apollo.qibo_con" +
-      "sultation.ChineseDiseaseName\0222\n\007symptom\030" +
-      "\016 \003(\0132!.apollo.qibo_consultation.Symptom" +
-      "\022\026\n\016mechanism_code\030\017 \001(\t\".\n\022ChineseDisea" +
-      "seName\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\"#\n\007Symp" +
-      "tom\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\"S\n\024Consult" +
-      "ationResponse\022-\n\005items\030\001 \003(\0132\036.apollo.qi" +
-      "bo_consultation.item\022\014\n\004mark\030\002 \001(\t\"\221\002\n\004i" +
-      "tem\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\0228\n\020attribu" +
-      "te_select\030\003 \003(\0132\036.apollo.qibo_consultati" +
-      "on.item\022\020\n\010position\030\004 \001(\003\022\021\n\toperation\030\005" +
-      " \001(\003\0222\n\nsubject_to\030\006 \003(\0132\036.apollo.qibo_c" +
-      "onsultation.item\022/\n\007content\030\007 \003(\0132\036.apol" +
-      "lo.qibo_consultation.item\022\016\n\006source\030\010 \001(" +
-      "\003\022\013\n\003sex\030\t \001(\t\022\016\n\006single\030\n \001(\t\"\260\002\n\032Treat" +
-      "mentRecommendResponse\0229\n\014ai_recommend\030\001 " +
-      "\003(\0132#.apollo.qibo_consultation.Recommend" +
-      "\022F\n\031similar_medical_recommend\030\002 \003(\0132#.ap" +
-      "ollo.qibo_consultation.Recommend\022\017\n\007summ" +
-      "ary\030\003 \003(\t\022>\n\021teaching_material\030\004 \003(\0132#.a" +
-      "pollo.qibo_consultation.Recommend\022>\n\021ini" +
-      "tial_diagnosis\030\005 \003(\0132#.apollo.qibo_consu" +
-      "ltation.Recommend\"\273\006\n\tRecommend\022\027\n\017medic" +
-      "al_records\030\001 \001(\t\0228\n\007symptom\030\002 \003(\0132\'.apol" +
-      "lo.qibo_consultation.DiagnosisItem\022E\n\024ch" +
-      "inese_disease_name\030\003 \003(\0132\'.apollo.qibo_c" +
-      "onsultation.DiagnosisItem\022E\n\024western_dis" +
-      "ease_name\030\004 \003(\0132\'.apollo.qibo_consultati" +
-      "on.DiagnosisItem\022\021\n\ttreatment\030\005 \003(\t\022\016\n\006r" +
-      "eport\030\006 \003(\t\022\022\n\nprovenance\030\007 \003(\t\022\025\n\rdocto" +
-      "r_advice\030\010 \003(\t\022\037\n\027chinese_patent_medicin" +
-      "e\030\t \003(\t\022G\n\022external_treatment\030\n \001(\0132+.ap" +
-      "ollo.qibo_consultation.ExternalTreatment" +
-      "\022\024\n\014diet_therapy\030\013 \003(\t\022B\n\021prescription_i" +
-      "nfo\030\014 \003(\0132\'.apollo.qibo_consultation.Dia" +
-      "gnosisItem\022T\n\031display_prescription_info\030" +
-      "\026 \003(\01321.apollo.qibo_consultation.Display" +
-      "PrescriptionInfo\022\r\n\005score\030\r \001(\002\022\021\n\tmain_" +
-      "suit\030\016 \003(\t\022\027\n\017disease_symptom\030\017 \003(\t\022\025\n\rc" +
-      "oated_tongue\030\020 \003(\t\022\026\n\016tongue_quality\030\021 \003" +
-      "(\t\022\025\n\rpulse_pattern\030\022 \003(\t\022\016\n\006coding\030\024 \003(" +
-      "\003\0226\n\017external_treats\030\023 \003(\0132\035.thallo.Exte" +
-      "rnalTreatmentPlan\022\034\n\024symptom_presentatio" +
-      "n\030\025 \001(\t\"\200\002\n\021ExternalTreatment\022\014\n\004name\030\001 " +
-      "\001(\t\022\017\n\007disease\030\002 \001(\t\022\030\n\020recommend_action" +
-      "\030\003 \001(\t\022\030\n\020recommend_course\030\004 \001(\t\022\016\n\006rema" +
-      "rk\030\005 \001(\t\022\016\n\006source\030\006 \001(\t\0229\n\rmain_acupoin" +
-      "t\030\007 \003(\0132\".apollo.qibo_consultation.Acupo" +
-      "int\022=\n\021matching_acupoint\030\010 \003(\0132\".apollo." +
-      "qibo_consultation.Acupoint\"&\n\010Acupoint\022\014" +
-      "\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\"5\n\027DisplayPre" +
-      "scriptionInfo\022\014\n\004name\030\001 \001(\t\022\014\n\004data\030\002 \001(" +
-      "\t\"\320\001\n\rDiagnosisItem\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030" +
-      "\002 \001(\t\022\r\n\005value\030\003 \001(\002\022\r\n\005units\030\004 \001(\t\022\r\n\005u" +
-      "sage\030\005 \003(\t\0225\n\004data\030\006 \003(\0132\'.apollo.qibo_c" +
-      "onsultation.DiagnosisItem\022A\n\020decocting_m" +
-      "ethod\030\007 \003(\0132\'.apollo.qibo_consultation.D" +
-      "iagnosisItem\"\211\002\n\022QiboFeedbackRecord\022\n\n\002i" +
-      "d\030\001 \001(\003\022\017\n\007content\030\002 \001(\t\022\033\n\023medical_reco" +
-      "rd_info\030\003 \001(\t\022\016\n\006status\030\010 \001(\003\022\020\n\010usernam" +
-      "e\030\004 \001(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\026\n\016mecha" +
-      "nism_name\030\006 \001(\t\022\023\n\013create_time\030\007 \001(\t\022\023\n\013" +
-      "update_time\030\t \001(\t\022\022\n\npatient_id\030\n \001(\t\022\024\n" +
-      "\014patient_name\030\013 \001(\t\022\023\n\013patient_age\030\014 \001(\003" +
-      "\"G\n\032GetLastChecksStatusRequest\022\022\n\npatien" +
-      "t_id\030\001 \001(\t\022\025\n\routpatient_no\030\002 \001(\t\"Q\n\033Get" +
-      "LastChecksStatusResponse\0222\n\005items\030\001 \003(\0132" +
-      "#.apollo.qibo_consultation.CheckInfo\"f\n\t" +
-      "CheckInfo\022\020\n\010check_id\030\001 \001(\t\022\016\n\006status\030\002 " +
-      "\001(\003\022\031\n\021inspect_type_code\030\003 \001(\t\022\034\n\024inspec" +
-      "t_project_code\030\004 \001(\t\"5\n\021ParticipleReques" +
-      "t\022\020\n\010contents\030\001 \003(\t\022\016\n\006source\030\002 \001(\003\"\271\001\n\022" +
-      "ParticipleResponse\022H\n\006result\030\001 \003(\01328.apo" +
-      "llo.qibo_consultation.ParticipleResponse" +
-      ".ResultEntry\032Y\n\013ResultEntry\022\013\n\003key\030\001 \001(\t" +
-      "\0229\n\005value\030\002 \001(\0132*.apollo.qibo_consultati" +
-      "on.MainSuitResponse:\0028\001\"N\n\036ChiefComplain" +
-      "tSplitWordRequest\022,\n\004word\030\001 \003(\0132\036.apollo" +
-      ".qibo_consultation.word\"V\n\037ChiefComplain" +
-      "tSplitWordResponse\0223\n\006result\030\001 \003(\0132#.apo" +
-      "llo.qibo_consultation.SplitWord\"U\n\tSplit" +
-      "Word\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022,\n\004word" +
-      "\030\003 \003(\0132\036.apollo.qibo_consultation.word\"\"" +
-      "\n\004word\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t2\353\t\n\027Q" +
-      "iboConsultationService\022\217\001\n\014Consultation\022" +
-      "-.apollo.qibo_consultation.ConsultationR" +
-      "equest\032..apollo.qibo_consultation.Consul" +
-      "tationResponse\" \202\323\344\223\002\032\"\025/v1/qibo/consult" +
-      "ation:\001*\022\212\001\n\010MainSuit\022).apollo.qibo_cons" +
-      "ultation.MainSuitRequest\032*.apollo.qibo_c" +
-      "onsultation.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v" +
-      "1/qibo/consultation/main_suit\022\237\001\n\tDiagno" +
-      "sis\022-.apollo.qibo_consultation.Consultat" +
-      "ionRequest\032D.apollo.assisted_consultatio" +
-      "n.GetDiseaseInfoAndTreatmentPlanResponse" +
-      "\"\035\202\323\344\223\002\027\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022Trea" +
-      "tmentRecommend\022-.apollo.qibo_consultatio" +
-      "n.ConsultationRequest\0324.apollo.qibo_cons" +
-      "ultation.TreatmentRecommendResponse\"\'\202\323\344" +
-      "\223\002!\"\034/v1/qibo/treatment_recommend:\001*\022\204\001\n" +
-      "\010Feedback\022,.apollo.qibo_consultation.Qib" +
-      "oFeedbackRecord\032,.apollo.qibo_consultati" +
-      "on.QiboFeedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/" +
-      "feedback:\001*\022\232\001\n\rGetLastChecks\0224.apollo.q" +
-      "ibo_consultation.GetLastChecksStatusRequ" +
-      "est\0325.apollo.qibo_consultation.GetLastCh" +
-      "ecksStatusResponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/las" +
-      "t_checks\022\204\001\n\nParticiple\022+.apollo.qibo_co" +
-      "nsultation.ParticipleRequest\032,.apollo.qi" +
-      "bo_consultation.ParticipleResponse\"\033\202\323\344\223" +
-      "\002\025\022\023/v1/qibo/participle\022\276\001\n\027ChiefComplai" +
-      "ntSplitWord\0228.apollo.qibo_consultation.C" +
-      "hiefComplaintSplitWordRequest\0329.apollo.q" +
-      "ibo_consultation.ChiefComplaintSplitWord" +
-      "Response\".\202\323\344\223\002(\"#/v1/qibo/chief_complai" +
-      "nt/split_word:\001*Bm\n\030apollo.qibo_consulta" +
-      "tionB\025QiboConsultationClassZ:gitlab.yzyg" +
-      "s.com/physician/idl/go/apollo/qibo_consu" +
-      "ltationb\006proto3"
+      "plan.proto\032 gaea/protocol_prescription.p" +
+      "roto\"\"\n\017MainSuitRequest\022\017\n\007keyword\030\001 \001(\t" +
+      "\"I\n\020MainSuitResponse\0225\n\005items\030\001 \003(\0132&.ap" +
+      "ollo.qibo_consultation.MainSuitItem\"*\n\014M" +
+      "ainSuitItem\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\"" +
+      "\230\004\n\023ConsultationRequest\0221\n\tmain_suit\030\001 \003" +
+      "(\0132\036.apollo.qibo_consultation.item\022.\n\006st" +
+      "atus\030\002 \003(\0132\036.apollo.qibo_consultation.it" +
+      "em\0228\n\020operation_status\030\003 \003(\0132\036.apollo.qi" +
+      "bo_consultation.item\022\013\n\003sex\030\004 \001(\003\022\013\n\003age" +
+      "\030\005 \001(\003\022\017\n\007content\030\006 \003(\t\022\016\n\006tongue\030\007 \003(\t\022" +
+      "\r\n\005pulse\030\010 \003(\t\022\024\n\014ai_recommend\030\t \001(\010\022$\n\034" +
+      "main_suit_free_input_content\030\n \003(\t\022\037\n\027ma" +
+      "in_suit_input_keyword\030\013 \003(\t\022%\n\035present_h" +
+      "istory_input_keyword\030\014 \003(\t\022J\n\024chinese_di" +
+      "sease_name\030\r \003(\0132,.apollo.qibo_consultat" +
+      "ion.ChineseDiseaseName\0222\n\007symptom\030\016 \003(\0132" +
+      "!.apollo.qibo_consultation.Symptom\022\026\n\016me" +
+      "chanism_code\030\017 \001(\t\".\n\022ChineseDiseaseName" +
+      "\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\"#\n\007Symptom\022\n\n" +
+      "\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\"S\n\024ConsultationR" +
+      "esponse\022-\n\005items\030\001 \003(\0132\036.apollo.qibo_con" +
+      "sultation.item\022\014\n\004mark\030\002 \001(\t\"\221\002\n\004item\022\n\n" +
+      "\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\0228\n\020attribute_sel" +
+      "ect\030\003 \003(\0132\036.apollo.qibo_consultation.ite" +
+      "m\022\020\n\010position\030\004 \001(\003\022\021\n\toperation\030\005 \001(\003\0222" +
+      "\n\nsubject_to\030\006 \003(\0132\036.apollo.qibo_consult" +
+      "ation.item\022/\n\007content\030\007 \003(\0132\036.apollo.qib" +
+      "o_consultation.item\022\016\n\006source\030\010 \001(\003\022\013\n\003s" +
+      "ex\030\t \001(\t\022\016\n\006single\030\n \001(\t\"\260\002\n\032TreatmentRe" +
+      "commendResponse\0229\n\014ai_recommend\030\001 \003(\0132#." +
+      "apollo.qibo_consultation.Recommend\022F\n\031si" +
+      "milar_medical_recommend\030\002 \003(\0132#.apollo.q" +
+      "ibo_consultation.Recommend\022\017\n\007summary\030\003 " +
+      "\003(\t\022>\n\021teaching_material\030\004 \003(\0132#.apollo." +
+      "qibo_consultation.Recommend\022>\n\021initial_d" +
+      "iagnosis\030\005 \003(\0132#.apollo.qibo_consultatio" +
+      "n.Recommend\"\205\007\n\tRecommend\022\027\n\017medical_rec" +
+      "ords\030\001 \001(\t\0228\n\007symptom\030\002 \003(\0132\'.apollo.qib" +
+      "o_consultation.DiagnosisItem\022E\n\024chinese_" +
+      "disease_name\030\003 \003(\0132\'.apollo.qibo_consult" +
+      "ation.DiagnosisItem\022E\n\024western_disease_n" +
+      "ame\030\004 \003(\0132\'.apollo.qibo_consultation.Dia" +
+      "gnosisItem\022\021\n\ttreatment\030\005 \003(\t\022\016\n\006report\030" +
+      "\006 \003(\t\022\022\n\nprovenance\030\007 \003(\t\022\025\n\rdoctor_advi" +
+      "ce\030\010 \003(\t\022\037\n\027chinese_patent_medicine\030\t \003(" +
+      "\t\022G\n\022external_treatment\030\n \001(\0132+.apollo.q" +
+      "ibo_consultation.ExternalTreatment\022\024\n\014di" +
+      "et_therapy\030\013 \003(\t\022B\n\021prescription_info\030\014 " +
+      "\003(\0132\'.apollo.qibo_consultation.Diagnosis" +
+      "Item\022T\n\031display_prescription_info\030\026 \003(\0132" +
+      "1.apollo.qibo_consultation.DisplayPrescr" +
+      "iptionInfo\022\r\n\005score\030\r \001(\002\022\021\n\tmain_suit\030\016" +
+      " \003(\t\022\027\n\017disease_symptom\030\017 \003(\t\022\025\n\rcoated_" +
+      "tongue\030\020 \003(\t\022\026\n\016tongue_quality\030\021 \003(\t\022\025\n\r" +
+      "pulse_pattern\030\022 \003(\t\022\016\n\006coding\030\024 \003(\003\0226\n\017e" +
+      "xternal_treats\030\023 \003(\0132\035.thallo.ExternalTr" +
+      "eatmentPlan\022\034\n\024symptom_presentation\030\025 \001(" +
+      "\t\022H\n\032protocol_prescription_info\030\027 \003(\0132$." +
+      "gaea.ProtocolPrescriptionVOResponse\"\200\002\n\021" +
+      "ExternalTreatment\022\014\n\004name\030\001 \001(\t\022\017\n\007disea" +
+      "se\030\002 \001(\t\022\030\n\020recommend_action\030\003 \001(\t\022\030\n\020re" +
+      "commend_course\030\004 \001(\t\022\016\n\006remark\030\005 \001(\t\022\016\n\006" +
+      "source\030\006 \001(\t\0229\n\rmain_acupoint\030\007 \003(\0132\".ap" +
+      "ollo.qibo_consultation.Acupoint\022=\n\021match" +
+      "ing_acupoint\030\010 \003(\0132\".apollo.qibo_consult" +
+      "ation.Acupoint\"&\n\010Acupoint\022\014\n\004name\030\001 \001(\t" +
+      "\022\014\n\004code\030\002 \001(\t\"5\n\027DisplayPrescriptionInf" +
+      "o\022\014\n\004name\030\001 \001(\t\022\014\n\004data\030\002 \001(\t\"\320\001\n\rDiagno" +
+      "sisItem\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005val" +
+      "ue\030\003 \001(\002\022\r\n\005units\030\004 \001(\t\022\r\n\005usage\030\005 \003(\t\0225" +
+      "\n\004data\030\006 \003(\0132\'.apollo.qibo_consultation." +
+      "DiagnosisItem\022A\n\020decocting_method\030\007 \003(\0132" +
+      "\'.apollo.qibo_consultation.DiagnosisItem" +
+      "\"\211\002\n\022QiboFeedbackRecord\022\n\n\002id\030\001 \001(\003\022\017\n\007c" +
+      "ontent\030\002 \001(\t\022\033\n\023medical_record_info\030\003 \001(" +
+      "\t\022\016\n\006status\030\010 \001(\003\022\020\n\010username\030\004 \001(\t\022\026\n\016m" +
+      "echanism_code\030\005 \001(\t\022\026\n\016mechanism_name\030\006 " +
+      "\001(\t\022\023\n\013create_time\030\007 \001(\t\022\023\n\013update_time\030" +
+      "\t \001(\t\022\022\n\npatient_id\030\n \001(\t\022\024\n\014patient_nam" +
+      "e\030\013 \001(\t\022\023\n\013patient_age\030\014 \001(\003\"G\n\032GetLastC" +
+      "hecksStatusRequest\022\022\n\npatient_id\030\001 \001(\t\022\025" +
+      "\n\routpatient_no\030\002 \001(\t\"Q\n\033GetLastChecksSt" +
+      "atusResponse\0222\n\005items\030\001 \003(\0132#.apollo.qib" +
+      "o_consultation.CheckInfo\"f\n\tCheckInfo\022\020\n" +
+      "\010check_id\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\022\031\n\021inspe" +
+      "ct_type_code\030\003 \001(\t\022\034\n\024inspect_project_co" +
+      "de\030\004 \001(\t\"5\n\021ParticipleRequest\022\020\n\010content" +
+      "s\030\001 \003(\t\022\016\n\006source\030\002 \001(\003\"\271\001\n\022ParticipleRe" +
+      "sponse\022H\n\006result\030\001 \003(\01328.apollo.qibo_con" +
+      "sultation.ParticipleResponse.ResultEntry" +
+      "\032Y\n\013ResultEntry\022\013\n\003key\030\001 \001(\t\0229\n\005value\030\002 " +
+      "\001(\0132*.apollo.qibo_consultation.MainSuitR" +
+      "esponse:\0028\001\"N\n\036ChiefComplaintSplitWordRe" +
+      "quest\022,\n\004word\030\001 \003(\0132\036.apollo.qibo_consul" +
+      "tation.word\"V\n\037ChiefComplaintSplitWordRe" +
+      "sponse\0223\n\006result\030\001 \003(\0132#.apollo.qibo_con" +
+      "sultation.SplitWord\"U\n\tSplitWord\022\014\n\004name" +
+      "\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022,\n\004word\030\003 \003(\0132\036.apo" +
+      "llo.qibo_consultation.word\"\"\n\004word\022\014\n\004na" +
+      "me\030\001 \001(\t\022\014\n\004code\030\002 \001(\t2\353\t\n\027QiboConsultat" +
+      "ionService\022\217\001\n\014Consultation\022-.apollo.qib" +
+      "o_consultation.ConsultationRequest\032..apo" +
+      "llo.qibo_consultation.ConsultationRespon" +
+      "se\" \202\323\344\223\002\032\"\025/v1/qibo/consultation:\001*\022\212\001\n" +
+      "\010MainSuit\022).apollo.qibo_consultation.Mai" +
+      "nSuitRequest\032*.apollo.qibo_consultation." +
+      "MainSuitResponse\"\'\202\323\344\223\002!\022\037/v1/qibo/consu" +
+      "ltation/main_suit\022\237\001\n\tDiagnosis\022-.apollo" +
+      ".qibo_consultation.ConsultationRequest\032D" +
+      ".apollo.assisted_consultation.GetDisease" +
+      "InfoAndTreatmentPlanResponse\"\035\202\323\344\223\002\027\"\022/v" +
+      "1/qibo/diagnosis:\001*\022\242\001\n\022TreatmentRecomme" +
+      "nd\022-.apollo.qibo_consultation.Consultati" +
+      "onRequest\0324.apollo.qibo_consultation.Tre" +
+      "atmentRecommendResponse\"\'\202\323\344\223\002!\"\034/v1/qib" +
+      "o/treatment_recommend:\001*\022\204\001\n\010Feedback\022,." +
+      "apollo.qibo_consultation.QiboFeedbackRec" +
+      "ord\032,.apollo.qibo_consultation.QiboFeedb" +
+      "ackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/feedback:\001*\022" +
+      "\232\001\n\rGetLastChecks\0224.apollo.qibo_consulta" +
+      "tion.GetLastChecksStatusRequest\0325.apollo" +
+      ".qibo_consultation.GetLastChecksStatusRe" +
+      "sponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/last_checks\022\204\001\n" +
+      "\nParticiple\022+.apollo.qibo_consultation.P" +
+      "articipleRequest\032,.apollo.qibo_consultat" +
+      "ion.ParticipleResponse\"\033\202\323\344\223\002\025\022\023/v1/qibo" +
+      "/participle\022\276\001\n\027ChiefComplaintSplitWord\022" +
+      "8.apollo.qibo_consultation.ChiefComplain" +
+      "tSplitWordRequest\0329.apollo.qibo_consulta" +
+      "tion.ChiefComplaintSplitWordResponse\".\202\323" +
+      "\344\223\002(\"#/v1/qibo/chief_complaint/split_wor" +
+      "d:\001*Bm\n\030apollo.qibo_consultationB\025QiboCo" +
+      "nsultationClassZ:gitlab.yzygs.com/physic" +
+      "ian/idl/go/apollo/qibo_consultationb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -36885,6 +37374,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
           apollo.assisted_consultation.AssistedConsultationOuterClass.getDescriptor(),
           apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor(),
           thallo.ThalloExternalTreatmentPlan.getDescriptor(),
+          gaea.ProtocolPrescription.getDescriptor(),
         });
     internal_static_apollo_qibo_consultation_MainSuitRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -36945,7 +37435,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
     internal_static_apollo_qibo_consultation_Recommend_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_Recommend_descriptor,
-        new java.lang.String[] { "MedicalRecords", "Symptom", "ChineseDiseaseName", "WesternDiseaseName", "Treatment", "Report", "Provenance", "DoctorAdvice", "ChinesePatentMedicine", "ExternalTreatment", "DietTherapy", "PrescriptionInfo", "DisplayPrescriptionInfo", "Score", "MainSuit", "DiseaseSymptom", "CoatedTongue", "TongueQuality", "PulsePattern", "Coding", "ExternalTreats", "SymptomPresentation", });
+        new java.lang.String[] { "MedicalRecords", "Symptom", "ChineseDiseaseName", "WesternDiseaseName", "Treatment", "Report", "Provenance", "DoctorAdvice", "ChinesePatentMedicine", "ExternalTreatment", "DietTherapy", "PrescriptionInfo", "DisplayPrescriptionInfo", "Score", "MainSuit", "DiseaseSymptom", "CoatedTongue", "TongueQuality", "PulsePattern", "Coding", "ExternalTreats", "SymptomPresentation", "ProtocolPrescriptionInfo", });
     internal_static_apollo_qibo_consultation_ExternalTreatment_descriptor =
       getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_qibo_consultation_ExternalTreatment_fieldAccessorTable = new
@@ -37045,6 +37535,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
     apollo.assisted_consultation.AssistedConsultationOuterClass.getDescriptor();
     apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor();
     thallo.ThalloExternalTreatmentPlan.getDescriptor();
+    gaea.ProtocolPrescription.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)
