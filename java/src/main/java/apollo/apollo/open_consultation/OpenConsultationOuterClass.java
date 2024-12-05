@@ -5447,7 +5447,7 @@ java.lang.String defaultValue) {
      * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
      * </pre>
      *
-     * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+     * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
      * @return Whether the diagnosisResult field is set.
      */
     boolean hasDiagnosisResult();
@@ -5456,18 +5456,18 @@ java.lang.String defaultValue) {
      * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
      * </pre>
      *
-     * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+     * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
      * @return The diagnosisResult.
      */
-    apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult getDiagnosisResult();
+    apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse getDiagnosisResult();
     /**
      * <pre>
      * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
      * </pre>
      *
-     * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+     * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
      */
-    apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResultOrBuilder getDiagnosisResultOrBuilder();
+    apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponseOrBuilder getDiagnosisResultOrBuilder();
 
     /**
      * <pre>
@@ -5845,13 +5845,13 @@ java.lang.String defaultValue) {
     }
 
     public static final int DIAGNOSIS_RESULT_FIELD_NUMBER = 8;
-    private apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult diagnosisResult_;
+    private apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse diagnosisResult_;
     /**
      * <pre>
      * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
      * </pre>
      *
-     * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+     * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
      * @return Whether the diagnosisResult field is set.
      */
     @java.lang.Override
@@ -5863,23 +5863,23 @@ java.lang.String defaultValue) {
      * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
      * </pre>
      *
-     * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+     * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
      * @return The diagnosisResult.
      */
     @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult getDiagnosisResult() {
-      return diagnosisResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult.getDefaultInstance() : diagnosisResult_;
+    public apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse getDiagnosisResult() {
+      return diagnosisResult_ == null ? apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse.getDefaultInstance() : diagnosisResult_;
     }
     /**
      * <pre>
      * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
      * </pre>
      *
-     * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+     * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
      */
     @java.lang.Override
-    public apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResultOrBuilder getDiagnosisResultOrBuilder() {
-      return diagnosisResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult.getDefaultInstance() : diagnosisResult_;
+    public apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponseOrBuilder getDiagnosisResultOrBuilder() {
+      return diagnosisResult_ == null ? apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse.getDefaultInstance() : diagnosisResult_;
     }
 
     public static final int UPDATE_TIME_FIELD_NUMBER = 9;
@@ -7150,15 +7150,15 @@ java.lang.String defaultValue) {
         return aiMedicalRecordBuilder_;
       }
 
-      private apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult diagnosisResult_;
+      private apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse diagnosisResult_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult, apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult.Builder, apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResultOrBuilder> diagnosisResultBuilder_;
+          apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse, apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse.Builder, apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponseOrBuilder> diagnosisResultBuilder_;
       /**
        * <pre>
        * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
-       * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+       * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
        * @return Whether the diagnosisResult field is set.
        */
       public boolean hasDiagnosisResult() {
@@ -7169,12 +7169,12 @@ java.lang.String defaultValue) {
        * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
-       * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+       * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
        * @return The diagnosisResult.
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult getDiagnosisResult() {
+      public apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse getDiagnosisResult() {
         if (diagnosisResultBuilder_ == null) {
-          return diagnosisResult_ == null ? apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult.getDefaultInstance() : diagnosisResult_;
+          return diagnosisResult_ == null ? apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse.getDefaultInstance() : diagnosisResult_;
         } else {
           return diagnosisResultBuilder_.getMessage();
         }
@@ -7184,9 +7184,9 @@ java.lang.String defaultValue) {
        * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
-       * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+       * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
        */
-      public Builder setDiagnosisResult(apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult value) {
+      public Builder setDiagnosisResult(apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse value) {
         if (diagnosisResultBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7204,10 +7204,10 @@ java.lang.String defaultValue) {
        * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
-       * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+       * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
        */
       public Builder setDiagnosisResult(
-          apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult.Builder builderForValue) {
+          apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse.Builder builderForValue) {
         if (diagnosisResultBuilder_ == null) {
           diagnosisResult_ = builderForValue.build();
         } else {
@@ -7222,13 +7222,13 @@ java.lang.String defaultValue) {
        * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
-       * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+       * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
        */
-      public Builder mergeDiagnosisResult(apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult value) {
+      public Builder mergeDiagnosisResult(apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse value) {
         if (diagnosisResultBuilder_ == null) {
           if (((bitField0_ & 0x00000080) != 0) &&
             diagnosisResult_ != null &&
-            diagnosisResult_ != apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult.getDefaultInstance()) {
+            diagnosisResult_ != apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse.getDefaultInstance()) {
             getDiagnosisResultBuilder().mergeFrom(value);
           } else {
             diagnosisResult_ = value;
@@ -7245,7 +7245,7 @@ java.lang.String defaultValue) {
        * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
-       * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+       * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
        */
       public Builder clearDiagnosisResult() {
         bitField0_ = (bitField0_ & ~0x00000080);
@@ -7262,9 +7262,9 @@ java.lang.String defaultValue) {
        * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
-       * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+       * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult.Builder getDiagnosisResultBuilder() {
+      public apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse.Builder getDiagnosisResultBuilder() {
         bitField0_ |= 0x00000080;
         onChanged();
         return getDiagnosisResultFieldBuilder().getBuilder();
@@ -7274,14 +7274,14 @@ java.lang.String defaultValue) {
        * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
-       * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+       * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
        */
-      public apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResultOrBuilder getDiagnosisResultOrBuilder() {
+      public apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponseOrBuilder getDiagnosisResultOrBuilder() {
         if (diagnosisResultBuilder_ != null) {
           return diagnosisResultBuilder_.getMessageOrBuilder();
         } else {
           return diagnosisResult_ == null ?
-              apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult.getDefaultInstance() : diagnosisResult_;
+              apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse.getDefaultInstance() : diagnosisResult_;
         }
       }
       /**
@@ -7289,14 +7289,14 @@ java.lang.String defaultValue) {
        * 诊断结果（只有诊断时会给前端返回，前端无须赋值）
        * </pre>
        *
-       * <code>.apollo.open_consultation.DiagnosisResult diagnosis_result = 8;</code>
+       * <code>.apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult, apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult.Builder, apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResultOrBuilder> 
+          apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse, apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse.Builder, apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponseOrBuilder> 
           getDiagnosisResultFieldBuilder() {
         if (diagnosisResultBuilder_ == null) {
           diagnosisResultBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult, apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResult.Builder, apollo.open_consultation.OpenConsultationOuterClass.DiagnosisResultOrBuilder>(
+              apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse, apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse.Builder, apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponseOrBuilder>(
                   getDiagnosisResult(),
                   getParentForChildren(),
                   isClean());
@@ -68444,203 +68444,206 @@ java.lang.String defaultValue) {
       "\n0apollo/open_consultation/open_consulta" +
       "tion.proto\022\030apollo.open_consultation\032\033go" +
       "ogle/protobuf/empty.proto\032\034google/api/an" +
-      "notations.proto\"\204\003\n\014Conversation\022\016\n\006acti" +
-      "on\030\001 \001(\t\0223\n\010messages\030\002 \003(\0132!.apollo.open" +
-      "_consultation.Message\022\r\n\005model\030\003 \001(\t\0222\n\007" +
-      "context\030\004 \001(\0132!.apollo.open_consultation" +
-      ".Context\022\023\n\013suggestions\030\005 \003(\t\022E\n\021convers" +
-      "ation_mode\030\006 \001(\0132*.apollo.open_consultat" +
-      "ion.ConversationMode\022\033\n\023conversation_ori" +
-      "gin\030\007 \001(\t\022\r\n\005error\030\010 \001(\t\022\026\n\016mechanism_co" +
-      "de\030\t \001(\t\022\026\n\016mechanism_name\030\n \001(\t\022\017\n\007dept" +
-      "_id\030\013 \001(\t\022\021\n\tdept_name\030\014 \001(\t\022\020\n\010operator" +
-      "\030\r \001(\t\"\221\002\n\007Message\022\027\n\017conversation_id\030\001 " +
-      "\001(\t\0222\n\007content\030\002 \003(\0132!.apollo.open_consu" +
-      "ltation.Content\022A\n\010metadata\030\003 \003(\0132/.apol" +
-      "lo.open_consultation.Message.MetadataEnt" +
-      "ry\022\016\n\006status\030\004 \001(\t\022\020\n\010end_turn\030\005 \001(\010\022\016\n\006" +
-      "weight\030\006 \001(\005\022\023\n\013is_complete\030\007 \001(\010\032/\n\rMet" +
-      "adataEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\002" +
-      "8\001\"\234\002\n\007Content\022\024\n\014content_type\030\001 \001(\t\022\022\n\n" +
-      "message_id\030\002 \001(\t\022\031\n\021parent_message_id\030\003 " +
-      "\001(\t\022\020\n\010question\030\004 \001(\t\022\014\n\004flag\030\005 \001(\t\022\014\n\004r" +
-      "ole\030\006 \001(\t\022D\n\021ai_medical_record\030\007 \001(\0132).a" +
-      "pollo.open_consultation.AiMedicalRecord\022" +
-      "C\n\020diagnosis_result\030\010 \001(\0132).apollo.open_" +
-      "consultation.DiagnosisResult\022\023\n\013update_t" +
-      "ime\030\t \001(\003\"J\n\014LabelContent\022\014\n\004code\030\001 \001(\t\022" +
-      "\014\n\004name\030\002 \001(\t\022\016\n\006origin\030\003 \001(\005\022\016\n\006status\030" +
-      "\004 \001(\005\"\343\003\n\017AiMedicalRecord\0229\n\tmain_suit\030\001" +
-      " \003(\0132&.apollo.open_consultation.LabelCon" +
-      "tent\022?\n\017disease_history\030\002 \003(\0132&.apollo.o" +
-      "pen_consultation.LabelContent\022@\n\020previou" +
-      "s_history\030\003 \003(\0132&.apollo.open_consultati" +
-      "on.LabelContent\0226\n\006tongue\030\004 \003(\0132&.apollo" +
-      ".open_consultation.LabelContent\0225\n\005pulse" +
-      "\030\005 \003(\0132&.apollo.open_consultation.LabelC" +
-      "ontent\022\027\n\017four_diagnostic\030\006 \001(\t\022D\n\024physi" +
-      "cal_examination\030\007 \003(\0132&.apollo.open_cons" +
-      "ultation.LabelContent\022D\n\024auxiliary_inspe" +
-      "ction\030\010 \003(\0132&.apollo.open_consultation.L" +
-      "abelContent\"\215\002\n\017DiagnosisResult\022T\n\031simil" +
-      "ar_medical_recommend\030\001 \003(\01321.apollo.open" +
-      "_consultation.SimilarMedicalRecommend\022;\n" +
-      "\014ai_recommend\030\002 \003(\0132%.apollo.open_consul" +
-      "tation.AiRecommend\022E\n\021teaching_material\030" +
-      "\003 \003(\0132*.apollo.open_consultation.Teachin" +
-      "gMaterial\022\017\n\007summary\030\004 \003(\t\022\017\n\007version\030\005 " +
-      "\001(\t\"\213\006\n\027SimilarMedicalRecommend\022\016\n\006codin" +
-      "g\030\001 \003(\005\022\027\n\017medical_records\030\002 \001(\t\0222\n\007symp" +
-      "tom\030\003 \003(\0132!.apollo.open_consultation.Sym" +
-      "ptom\022J\n\024western_disease_name\030\004 \003(\0132,.apo" +
-      "llo.open_consultation.WesternDiseaseName" +
-      "\022J\n\024chinese_disease_name\030\005 \003(\0132,.apollo." +
-      "open_consultation.ChineseDiseaseName\022\021\n\t" +
-      "treatment\030\006 \003(\t\022\022\n\nprovenance\030\007 \003(\t\022\025\n\rd" +
-      "octor_advice\030\010 \003(\t\022E\n\021prescription_info\030" +
-      "\t \003(\0132*.apollo.open_consultation.Prescri" +
-      "ptionInfo\022T\n\031display_prescription_info\030\n" +
-      " \003(\01321.apollo.open_consultation.DisplayP" +
-      "rescriptionInfo\022\016\n\006report\030\013 \003(\t\022\037\n\027chine" +
-      "se_patent_medicine\030\014 \003(\t\022\032\n\022external_tre" +
-      "atment\030\r \003(\t\022\024\n\014diet_therapy\030\016 \003(\t\022\r\n\005sc" +
-      "ore\030\017 \001(\001\022\021\n\tmain_suit\030\020 \003(\t\022\027\n\017disease_" +
-      "symptom\030\021 \003(\t\022\025\n\rcoated_tongue\030\022 \003(\t\022\026\n\016" +
-      "tongue_quality\030\023 \003(\t\022\025\n\rpulse_pattern\030\024 " +
-      "\003(\t\022\026\n\016main_suit_text\030\025 \003(\t\022$\n\034present_i" +
-      "llness_history_text\030\026 \003(\t\"#\n\007Symptom\022\014\n\004" +
-      "name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022WesternDisease" +
-      "Name\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022Chines" +
-      "eDiseaseName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"\242" +
-      "\001\n\020PrescriptionInfo\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030" +
-      "\002 \001(\t\022\022\n\nprovenance\030\005 \001(\t\022\020\n\010efficacy\030\006 " +
-      "\001(\t\022\021\n\tfunctions\030\007 \001(\t\022,\n\004data\030\003 \003(\0132\036.a" +
-      "pollo.open_consultation.Data\022\r\n\005usage\030\004 " +
-      "\003(\t\"L\n\004Data\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\r\n" +
-      "\005value\030\003 \001(\001\022\r\n\005units\030\004 \001(\t\022\014\n\004mark\030\005 \001(" +
-      "\003\"5\n\027DisplayPrescriptionInfo\022\014\n\004name\030\001 \001" +
-      "(\t\022\014\n\004data\030\002 \001(\t\"\357\006\n\013AiRecommend\0222\n\007symp" +
-      "tom\030\001 \003(\0132!.apollo.open_consultation.Sym" +
-      "ptom\022J\n\024chinese_disease_name\030\002 \003(\0132,.apo" +
-      "llo.open_consultation.ChineseDiseaseName" +
-      "\022J\n\024western_disease_name\030\003 \003(\0132,.apollo." +
-      "open_consultation.WesternDiseaseName\022\021\n\t" +
-      "treatment\030\004 \003(\t\022\022\n\nprovenance\030\005 \003(\t\022E\n\021p" +
-      "rescription_info\030\006 \003(\0132*.apollo.open_con" +
-      "sultation.PrescriptionInfo\022T\n\031display_pr" +
-      "escription_info\030\007 \003(\01321.apollo.open_cons" +
-      "ultation.DisplayPrescriptionInfo\022\016\n\006codi" +
-      "ng\030\010 \003(\005\022\034\n\024psychological_advice\030\t \001(\t\022\033" +
-      "\n\023exercise_suggestion\030\n \001(\t\022G\n\022recommend" +
-      "ed_recipe\030\013 \003(\0132+.apollo.open_consultati" +
-      "on.RecommendedRecipe\022P\n\027chinese_patent_m" +
-      "edicine\030\014 \003(\0132/.apollo.open_consultation" +
-      ".ChinesePatentMedicine\0220\n\006teabag\030\r \003(\0132 " +
-      ".apollo.open_consultation.Teabag\022A\n\016acup" +
-      "ointmassag\030\016 \003(\0132).apollo.open_consultat" +
-      "ion.AcupointMassage\022,\n\004diet\030\017 \003(\0132\036.apol" +
-      "lo.open_consultation.Diet\022G\n\022recommend_e" +
-      "xercise\030\020 \003(\0132+.apollo.open_consultation" +
-      ".RecommendExercise\"r\n\021RecommendedRecipe\022" +
-      "\014\n\004name\030\001 \001(\t\022\022\n\ningredient\030\002 \003(\t\022\020\n\010ima" +
-      "ge_id\030\003 \001(\t\022\020\n\010efficacy\030\004 \003(\t\022\027\n\017creatio" +
-      "n_method\030\005 \001(\t\"C\n\025ChinesePatentMedicine\022" +
-      "\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\020\n\010image_id\030\003 " +
-      "\001(\t\"p\n\006Teabag\022\014\n\004name\030\001 \001(\t\022\033\n\023applicabl" +
-      "e_symptome\030\002 \001(\t\022\020\n\010efficacy\030\003 \001(\t\022\027\n\017cr" +
-      "eation_method\030\004 \001(\t\022\020\n\010image_id\030\005 \001(\t\"\230\001" +
-      "\n\017AcupointMassage\022\014\n\004name\030\001 \001(\t\022\033\n\023appli" +
-      "cable_symptome\030\002 \001(\t\022\020\n\010image_id\030\003 \001(\t\022\020" +
-      "\n\010efficacy\030\004 \001(\t\022\020\n\010position\030\005 \001(\t\022\026\n\016ma" +
-      "ssage_method\030\006 \001(\t\022\014\n\004time\030\007 \001(\t\"\211\001\n\004Die" +
-      "t\022\026\n\016dietary_advice\030\001 \001(\t\0229\n\013proper_food" +
-      "\030\002 \003(\0132$.apollo.open_consultation.Proper" +
-      "Food\022.\n\005avoid\030\003 \003(\0132\037.apollo.open_consul" +
-      "tation.Avoid\"W\n\021RecommendExercise\022\020\n\010cat" +
-      "egory\030\001 \001(\t\0220\n\006detail\030\002 \003(\0132 .apollo.ope" +
-      "n_consultation.Detail\"J\n\006Detail\022\017\n\007subje" +
-      "ct\030\001 \001(\t\022\020\n\010duration\030\002 \001(\t\022\021\n\tfrequency\030" +
-      "\003 \001(\t\022\n\n\002id\030\004 \001(\t\"\232\004\n\020TeachingMaterial\022\016" +
-      "\n\006coding\030\001 \003(\005\022\034\n\024symptom_presentation\030\002" +
-      " \001(\t\0222\n\007symptom\030\003 \003(\0132!.apollo.open_cons" +
-      "ultation.Symptom\022J\n\024western_disease_name" +
-      "\030\004 \003(\0132,.apollo.open_consultation.Wester" +
-      "nDiseaseName\022J\n\024chinese_disease_name\030\005 \003" +
-      "(\0132,.apollo.open_consultation.ChineseDis" +
-      "easeName\0227\n\nother_name\030\006 \003(\0132#.apollo.op" +
-      "en_consultation.OtherName\022\021\n\ttreatment\030\007" +
-      " \003(\t\022\022\n\nprovenance\030\010 \003(\t\022E\n\021prescription" +
-      "_info\030\t \003(\0132*.apollo.open_consultation.P" +
-      "rescriptionInfo\022T\n\031display_prescription_" +
-      "info\030\n \003(\01321.apollo.open_consultation.Di" +
-      "splayPrescriptionInfo\022\017\n\007add_sub\030\013 \003(\t\"%" +
-      "\n\tOtherName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"L\n" +
-      "\nProperFood\022\020\n\010category\030\001 \001(\t\022,\n\004food\030\002 " +
-      "\003(\0132\036.apollo.open_consultation.Food\"G\n\005A" +
-      "void\022\020\n\010category\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036.a" +
-      "pollo.open_consultation.Food\"&\n\004Food\022\014\n\004" +
-      "name\030\001 \001(\t\022\020\n\010image_id\030\002 \001(\t\"\263\002\n\007Context" +
-      "\0227\n\004base\030\001 \001(\0132).apollo.open_consultatio" +
-      "n.BaseInformation\022A\n\017medical_history\030\002 \003" +
-      "(\0132(.apollo.open_consultation.MedicalHis" +
-      "tory\0222\n\007inspect\030\003 \003(\0132!.apollo.open_cons" +
-      "ultation.Inspect\022?\n\016blood_pressure\030\004 \001(\013" +
-      "2\'.apollo.open_consultation.BloodPressur" +
-      "e\0227\n\nheart_rate\030\005 \001(\0132#.apollo.open_cons" +
-      "ultation.HeartRate\"g\n\017BaseInformation\022\022\n" +
-      "\npatient_id\030\001 \001(\t\022\016\n\006height\030\002 \001(\001\022\016\n\006wei" +
-      "ght\030\003 \001(\001\022\020\n\010birthday\030\004 \001(\t\022\016\n\006gender\030\005 " +
-      "\001(\005\"\305\006\n\016MedicalHistory\022\031\n\021medical_record" +
-      "_id\030\001 \001(\003\022\025\n\routpatient_no\030\002 \001(\t\022\022\n\nvisi" +
-      "t_time\030\003 \001(\003\0229\n\tmain_suit\030\004 \003(\0132&.apollo" +
-      ".open_consultation.LabelContent\022G\n\027curre" +
-      "nt_medical_history\030\005 \003(\0132&.apollo.open_c" +
-      "onsultation.LabelContent\022<\n\014past_history" +
-      "\030\006 \003(\0132&.apollo.open_consultation.LabelC" +
-      "ontent\022D\n\024chinese_disease_name\030\007 \003(\0132&.a" +
-      "pollo.open_consultation.LabelContent\022@\n\020" +
-      "chinese_syndrome\030\010 \003(\0132&.apollo.open_con" +
-      "sultation.LabelContent\022D\n\024western_diseas" +
-      "e_name\030\t \003(\0132&.apollo.open_consultation." +
-      "LabelContent\022D\n\024physical_examination\030\n \003" +
+      "notations.proto\0320apollo/qibo_consultatio" +
+      "n/qibo_consultation.proto\"\204\003\n\014Conversati" +
+      "on\022\016\n\006action\030\001 \001(\t\0223\n\010messages\030\002 \003(\0132!.a" +
+      "pollo.open_consultation.Message\022\r\n\005model" +
+      "\030\003 \001(\t\0222\n\007context\030\004 \001(\0132!.apollo.open_co" +
+      "nsultation.Context\022\023\n\013suggestions\030\005 \003(\t\022" +
+      "E\n\021conversation_mode\030\006 \001(\0132*.apollo.open" +
+      "_consultation.ConversationMode\022\033\n\023conver" +
+      "sation_origin\030\007 \001(\t\022\r\n\005error\030\010 \001(\t\022\026\n\016me" +
+      "chanism_code\030\t \001(\t\022\026\n\016mechanism_name\030\n \001" +
+      "(\t\022\017\n\007dept_id\030\013 \001(\t\022\021\n\tdept_name\030\014 \001(\t\022\020" +
+      "\n\010operator\030\r \001(\t\"\221\002\n\007Message\022\027\n\017conversa" +
+      "tion_id\030\001 \001(\t\0222\n\007content\030\002 \003(\0132!.apollo." +
+      "open_consultation.Content\022A\n\010metadata\030\003 " +
+      "\003(\0132/.apollo.open_consultation.Message.M" +
+      "etadataEntry\022\016\n\006status\030\004 \001(\t\022\020\n\010end_turn" +
+      "\030\005 \001(\010\022\016\n\006weight\030\006 \001(\005\022\023\n\013is_complete\030\007 " +
+      "\001(\010\032/\n\rMetadataEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005val" +
+      "ue\030\002 \001(\t:\0028\001\"\247\002\n\007Content\022\024\n\014content_type" +
+      "\030\001 \001(\t\022\022\n\nmessage_id\030\002 \001(\t\022\031\n\021parent_mes" +
+      "sage_id\030\003 \001(\t\022\020\n\010question\030\004 \001(\t\022\014\n\004flag\030" +
+      "\005 \001(\t\022\014\n\004role\030\006 \001(\t\022D\n\021ai_medical_record" +
+      "\030\007 \001(\0132).apollo.open_consultation.AiMedi" +
+      "calRecord\022N\n\020diagnosis_result\030\010 \001(\01324.ap" +
+      "ollo.qibo_consultation.TreatmentRecommen" +
+      "dResponse\022\023\n\013update_time\030\t \001(\003\"J\n\014LabelC" +
+      "ontent\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\016\n\006or" +
+      "igin\030\003 \001(\005\022\016\n\006status\030\004 \001(\005\"\343\003\n\017AiMedical" +
+      "Record\0229\n\tmain_suit\030\001 \003(\0132&.apollo.open_" +
+      "consultation.LabelContent\022?\n\017disease_his" +
+      "tory\030\002 \003(\0132&.apollo.open_consultation.La" +
+      "belContent\022@\n\020previous_history\030\003 \003(\0132&.a" +
+      "pollo.open_consultation.LabelContent\0226\n\006" +
+      "tongue\030\004 \003(\0132&.apollo.open_consultation." +
+      "LabelContent\0225\n\005pulse\030\005 \003(\0132&.apollo.ope" +
+      "n_consultation.LabelContent\022\027\n\017four_diag" +
+      "nostic\030\006 \001(\t\022D\n\024physical_examination\030\007 \003" +
       "(\0132&.apollo.open_consultation.LabelConte" +
-      "nt\022D\n\024auxiliary_inspection\030\013 \003(\0132&.apoll" +
-      "o.open_consultation.LabelContent\022\027\n\017four" +
-      "_diagnostic\030\014 \001(\t\0229\n\ttreatment\030\r \003(\0132&.a" +
-      "pollo.open_consultation.LabelContent\022<\n\014" +
-      "tongue_image\030\016 \003(\0132&.apollo.open_consult" +
-      "ation.LabelContent\022?\n\017pulse_condition\030\017 " +
+      "nt\022D\n\024auxiliary_inspection\030\010 \003(\0132&.apoll" +
+      "o.open_consultation.LabelContent\"\215\002\n\017Dia" +
+      "gnosisResult\022T\n\031similar_medical_recommen" +
+      "d\030\001 \003(\01321.apollo.open_consultation.Simil" +
+      "arMedicalRecommend\022;\n\014ai_recommend\030\002 \003(\013" +
+      "2%.apollo.open_consultation.AiRecommend\022" +
+      "E\n\021teaching_material\030\003 \003(\0132*.apollo.open" +
+      "_consultation.TeachingMaterial\022\017\n\007summar" +
+      "y\030\004 \003(\t\022\017\n\007version\030\005 \001(\t\"\213\006\n\027SimilarMedi" +
+      "calRecommend\022\016\n\006coding\030\001 \003(\005\022\027\n\017medical_" +
+      "records\030\002 \001(\t\0222\n\007symptom\030\003 \003(\0132!.apollo." +
+      "open_consultation.Symptom\022J\n\024western_dis" +
+      "ease_name\030\004 \003(\0132,.apollo.open_consultati" +
+      "on.WesternDiseaseName\022J\n\024chinese_disease" +
+      "_name\030\005 \003(\0132,.apollo.open_consultation.C" +
+      "hineseDiseaseName\022\021\n\ttreatment\030\006 \003(\t\022\022\n\n" +
+      "provenance\030\007 \003(\t\022\025\n\rdoctor_advice\030\010 \003(\t\022" +
+      "E\n\021prescription_info\030\t \003(\0132*.apollo.open" +
+      "_consultation.PrescriptionInfo\022T\n\031displa" +
+      "y_prescription_info\030\n \003(\01321.apollo.open_" +
+      "consultation.DisplayPrescriptionInfo\022\016\n\006" +
+      "report\030\013 \003(\t\022\037\n\027chinese_patent_medicine\030" +
+      "\014 \003(\t\022\032\n\022external_treatment\030\r \003(\t\022\024\n\014die" +
+      "t_therapy\030\016 \003(\t\022\r\n\005score\030\017 \001(\001\022\021\n\tmain_s" +
+      "uit\030\020 \003(\t\022\027\n\017disease_symptom\030\021 \003(\t\022\025\n\rco" +
+      "ated_tongue\030\022 \003(\t\022\026\n\016tongue_quality\030\023 \003(" +
+      "\t\022\025\n\rpulse_pattern\030\024 \003(\t\022\026\n\016main_suit_te" +
+      "xt\030\025 \003(\t\022$\n\034present_illness_history_text" +
+      "\030\026 \003(\t\"#\n\007Symptom\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 " +
+      "\001(\t\".\n\022WesternDiseaseName\022\014\n\004name\030\001 \001(\t\022" +
+      "\n\n\002id\030\002 \001(\t\".\n\022ChineseDiseaseName\022\014\n\004nam" +
+      "e\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"\242\001\n\020PrescriptionInfo" +
+      "\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\022\n\nprovenance" +
+      "\030\005 \001(\t\022\020\n\010efficacy\030\006 \001(\t\022\021\n\tfunctions\030\007 " +
+      "\001(\t\022,\n\004data\030\003 \003(\0132\036.apollo.open_consulta" +
+      "tion.Data\022\r\n\005usage\030\004 \003(\t\"L\n\004Data\022\014\n\004name" +
+      "\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\r\n\005value\030\003 \001(\001\022\r\n\005uni" +
+      "ts\030\004 \001(\t\022\014\n\004mark\030\005 \001(\003\"5\n\027DisplayPrescri" +
+      "ptionInfo\022\014\n\004name\030\001 \001(\t\022\014\n\004data\030\002 \001(\t\"\357\006" +
+      "\n\013AiRecommend\0222\n\007symptom\030\001 \003(\0132!.apollo." +
+      "open_consultation.Symptom\022J\n\024chinese_dis" +
+      "ease_name\030\002 \003(\0132,.apollo.open_consultati" +
+      "on.ChineseDiseaseName\022J\n\024western_disease" +
+      "_name\030\003 \003(\0132,.apollo.open_consultation.W" +
+      "esternDiseaseName\022\021\n\ttreatment\030\004 \003(\t\022\022\n\n" +
+      "provenance\030\005 \003(\t\022E\n\021prescription_info\030\006 " +
+      "\003(\0132*.apollo.open_consultation.Prescript" +
+      "ionInfo\022T\n\031display_prescription_info\030\007 \003" +
+      "(\01321.apollo.open_consultation.DisplayPre" +
+      "scriptionInfo\022\016\n\006coding\030\010 \003(\005\022\034\n\024psychol" +
+      "ogical_advice\030\t \001(\t\022\033\n\023exercise_suggesti" +
+      "on\030\n \001(\t\022G\n\022recommended_recipe\030\013 \003(\0132+.a" +
+      "pollo.open_consultation.RecommendedRecip" +
+      "e\022P\n\027chinese_patent_medicine\030\014 \003(\0132/.apo" +
+      "llo.open_consultation.ChinesePatentMedic" +
+      "ine\0220\n\006teabag\030\r \003(\0132 .apollo.open_consul" +
+      "tation.Teabag\022A\n\016acupointmassag\030\016 \003(\0132)." +
+      "apollo.open_consultation.AcupointMassage" +
+      "\022,\n\004diet\030\017 \003(\0132\036.apollo.open_consultatio" +
+      "n.Diet\022G\n\022recommend_exercise\030\020 \003(\0132+.apo" +
+      "llo.open_consultation.RecommendExercise\"" +
+      "r\n\021RecommendedRecipe\022\014\n\004name\030\001 \001(\t\022\022\n\nin" +
+      "gredient\030\002 \003(\t\022\020\n\010image_id\030\003 \001(\t\022\020\n\010effi" +
+      "cacy\030\004 \003(\t\022\027\n\017creation_method\030\005 \001(\t\"C\n\025C" +
+      "hinesePatentMedicine\022\014\n\004name\030\001 \001(\t\022\n\n\002id" +
+      "\030\002 \001(\t\022\020\n\010image_id\030\003 \001(\t\"p\n\006Teabag\022\014\n\004na" +
+      "me\030\001 \001(\t\022\033\n\023applicable_symptome\030\002 \001(\t\022\020\n" +
+      "\010efficacy\030\003 \001(\t\022\027\n\017creation_method\030\004 \001(\t" +
+      "\022\020\n\010image_id\030\005 \001(\t\"\230\001\n\017AcupointMassage\022\014" +
+      "\n\004name\030\001 \001(\t\022\033\n\023applicable_symptome\030\002 \001(" +
+      "\t\022\020\n\010image_id\030\003 \001(\t\022\020\n\010efficacy\030\004 \001(\t\022\020\n" +
+      "\010position\030\005 \001(\t\022\026\n\016massage_method\030\006 \001(\t\022" +
+      "\014\n\004time\030\007 \001(\t\"\211\001\n\004Diet\022\026\n\016dietary_advice" +
+      "\030\001 \001(\t\0229\n\013proper_food\030\002 \003(\0132$.apollo.ope" +
+      "n_consultation.ProperFood\022.\n\005avoid\030\003 \003(\013" +
+      "2\037.apollo.open_consultation.Avoid\"W\n\021Rec" +
+      "ommendExercise\022\020\n\010category\030\001 \001(\t\0220\n\006deta" +
+      "il\030\002 \003(\0132 .apollo.open_consultation.Deta" +
+      "il\"J\n\006Detail\022\017\n\007subject\030\001 \001(\t\022\020\n\010duratio" +
+      "n\030\002 \001(\t\022\021\n\tfrequency\030\003 \001(\t\022\n\n\002id\030\004 \001(\t\"\232" +
+      "\004\n\020TeachingMaterial\022\016\n\006coding\030\001 \003(\005\022\034\n\024s" +
+      "ymptom_presentation\030\002 \001(\t\0222\n\007symptom\030\003 \003" +
+      "(\0132!.apollo.open_consultation.Symptom\022J\n" +
+      "\024western_disease_name\030\004 \003(\0132,.apollo.ope" +
+      "n_consultation.WesternDiseaseName\022J\n\024chi" +
+      "nese_disease_name\030\005 \003(\0132,.apollo.open_co" +
+      "nsultation.ChineseDiseaseName\0227\n\nother_n" +
+      "ame\030\006 \003(\0132#.apollo.open_consultation.Oth" +
+      "erName\022\021\n\ttreatment\030\007 \003(\t\022\022\n\nprovenance\030" +
+      "\010 \003(\t\022E\n\021prescription_info\030\t \003(\0132*.apoll" +
+      "o.open_consultation.PrescriptionInfo\022T\n\031" +
+      "display_prescription_info\030\n \003(\01321.apollo" +
+      ".open_consultation.DisplayPrescriptionIn" +
+      "fo\022\017\n\007add_sub\030\013 \003(\t\"%\n\tOtherName\022\014\n\004name" +
+      "\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"L\n\nProperFood\022\020\n\010cate" +
+      "gory\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036.apollo.open_c" +
+      "onsultation.Food\"G\n\005Avoid\022\020\n\010category\030\001 " +
+      "\001(\t\022,\n\004food\030\002 \003(\0132\036.apollo.open_consulta" +
+      "tion.Food\"&\n\004Food\022\014\n\004name\030\001 \001(\t\022\020\n\010image" +
+      "_id\030\002 \001(\t\"\263\002\n\007Context\0227\n\004base\030\001 \001(\0132).ap" +
+      "ollo.open_consultation.BaseInformation\022A" +
+      "\n\017medical_history\030\002 \003(\0132(.apollo.open_co" +
+      "nsultation.MedicalHistory\0222\n\007inspect\030\003 \003" +
+      "(\0132!.apollo.open_consultation.Inspect\022?\n" +
+      "\016blood_pressure\030\004 \001(\0132\'.apollo.open_cons" +
+      "ultation.BloodPressure\0227\n\nheart_rate\030\005 \001" +
+      "(\0132#.apollo.open_consultation.HeartRate\"" +
+      "g\n\017BaseInformation\022\022\n\npatient_id\030\001 \001(\t\022\016" +
+      "\n\006height\030\002 \001(\001\022\016\n\006weight\030\003 \001(\001\022\020\n\010birthd" +
+      "ay\030\004 \001(\t\022\016\n\006gender\030\005 \001(\005\"\305\006\n\016MedicalHist" +
+      "ory\022\031\n\021medical_record_id\030\001 \001(\003\022\025\n\routpat" +
+      "ient_no\030\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003\0229\n\tmai" +
+      "n_suit\030\004 \003(\0132&.apollo.open_consultation." +
+      "LabelContent\022G\n\027current_medical_history\030" +
+      "\005 \003(\0132&.apollo.open_consultation.LabelCo" +
+      "ntent\022<\n\014past_history\030\006 \003(\0132&.apollo.ope" +
+      "n_consultation.LabelContent\022D\n\024chinese_d" +
+      "isease_name\030\007 \003(\0132&.apollo.open_consulta" +
+      "tion.LabelContent\022@\n\020chinese_syndrome\030\010 " +
       "\003(\0132&.apollo.open_consultation.LabelCont" +
-      "ent\"\247\001\n\007Inspect\022\025\n\routpatient_no\030\001 \001(\t\022\020" +
-      "\n\010check_id\030\002 \001(\t\022\022\n\ncheck_time\030\003 \001(\003\022\022\n\n" +
-      "check_type\030\004 \001(\t\022\022\n\ncheck_sign\030\005 \001(\t\0227\n\013" +
-      "algo_result\030\010 \001(\0132\".apollo.open_consulta" +
-      "tion.AlgoData\"\032\n\010AlgoData\022\016\n\006result\030\001 \001(" +
-      "\t\"F\n\rBloodPressure\022\031\n\021systolic_pressure\030" +
-      "\001 \001(\003\022\032\n\022diastolic_pressure\030\002 \001(\003\"\037\n\tHea" +
-      "rtRate\022\022\n\nheart_rate\030\001 \001(\003\" \n\020Conversati" +
-      "onMode\022\014\n\004kind\030\001 \001(\t\"\271\002\n\020OpenConsultatio" +
-      "n\022\n\n\002id\030\001 \001(\003\022\022\n\nmessage_id\030\002 \001(\t\022\031\n\021par" +
-      "ent_message_id\030\003 \001(\t\022\027\n\017conversation_id\030" +
-      "\004 \001(\t\022\014\n\004role\030\005 \001(\t\022\026\n\016mechanism_code\030\006 " +
-      "\001(\t\022\026\n\016mechanism_name\030\007 \001(\t\022\025\n\routpatien" +
-      "t_no\030\010 \001(\t\022\017\n\007dept_id\030\t \001(\t\022\021\n\tdept_name" +
-      "\030\n \001(\t\022\017\n\007creator\030\013 \001(\t\022\023\n\013create_time\030\014" +
-      " \001(\t\022\017\n\007updater\030\r \001(\t\022\023\n\013update_time\030\016 \001" +
-      "(\t\022\014\n\004part\030\017 \001(\t2\250\001\n\027OpenConsultationSer" +
-      "vice\022\214\001\n\020ConversationCall\022&.apollo.open_" +
-      "consultation.Conversation\032&.apollo.open_" +
-      "consultation.Conversation\"(\202\323\344\223\002\"\"\035/v1/o" +
-      "pen_consultation/process:\001*Br\n\030apollo.op" +
-      "en_consultationB\032OpenConsultationOuterCl" +
-      "assZ:gitlab.yzygs.com/physician/idl/go/a" +
-      "pollo/open_consultationb\006proto3"
+      "ent\022D\n\024western_disease_name\030\t \003(\0132&.apol" +
+      "lo.open_consultation.LabelContent\022D\n\024phy" +
+      "sical_examination\030\n \003(\0132&.apollo.open_co" +
+      "nsultation.LabelContent\022D\n\024auxiliary_ins" +
+      "pection\030\013 \003(\0132&.apollo.open_consultation" +
+      ".LabelContent\022\027\n\017four_diagnostic\030\014 \001(\t\0229" +
+      "\n\ttreatment\030\r \003(\0132&.apollo.open_consulta" +
+      "tion.LabelContent\022<\n\014tongue_image\030\016 \003(\0132" +
+      "&.apollo.open_consultation.LabelContent\022" +
+      "?\n\017pulse_condition\030\017 \003(\0132&.apollo.open_c" +
+      "onsultation.LabelContent\"\247\001\n\007Inspect\022\025\n\r" +
+      "outpatient_no\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n" +
+      "\ncheck_time\030\003 \001(\003\022\022\n\ncheck_type\030\004 \001(\t\022\022\n" +
+      "\ncheck_sign\030\005 \001(\t\0227\n\013algo_result\030\010 \001(\0132\"" +
+      ".apollo.open_consultation.AlgoData\"\032\n\010Al" +
+      "goData\022\016\n\006result\030\001 \001(\t\"F\n\rBloodPressure\022" +
+      "\031\n\021systolic_pressure\030\001 \001(\003\022\032\n\022diastolic_" +
+      "pressure\030\002 \001(\003\"\037\n\tHeartRate\022\022\n\nheart_rat" +
+      "e\030\001 \001(\003\" \n\020ConversationMode\022\014\n\004kind\030\001 \001(" +
+      "\t\"\271\002\n\020OpenConsultation\022\n\n\002id\030\001 \001(\003\022\022\n\nme" +
+      "ssage_id\030\002 \001(\t\022\031\n\021parent_message_id\030\003 \001(" +
+      "\t\022\027\n\017conversation_id\030\004 \001(\t\022\014\n\004role\030\005 \001(\t" +
+      "\022\026\n\016mechanism_code\030\006 \001(\t\022\026\n\016mechanism_na" +
+      "me\030\007 \001(\t\022\025\n\routpatient_no\030\010 \001(\t\022\017\n\007dept_" +
+      "id\030\t \001(\t\022\021\n\tdept_name\030\n \001(\t\022\017\n\007creator\030\013" +
+      " \001(\t\022\023\n\013create_time\030\014 \001(\t\022\017\n\007updater\030\r \001" +
+      "(\t\022\023\n\013update_time\030\016 \001(\t\022\014\n\004part\030\017 \001(\t2\250\001" +
+      "\n\027OpenConsultationService\022\214\001\n\020Conversati" +
+      "onCall\022&.apollo.open_consultation.Conver" +
+      "sation\032&.apollo.open_consultation.Conver" +
+      "sation\"(\202\323\344\223\002\"\"\035/v1/open_consultation/pr" +
+      "ocess:\001*Br\n\030apollo.open_consultationB\032Op" +
+      "enConsultationOuterClassZ:gitlab.yzygs.c" +
+      "om/physician/idl/go/apollo/open_consulta" +
+      "tionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
+          apollo.qibo_consultation.QiboConsultationClass.getDescriptor(),
         });
     internal_static_apollo_open_consultation_Conversation_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -68865,6 +68868,7 @@ java.lang.String defaultValue) {
         .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
+    apollo.qibo_consultation.QiboConsultationClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)
