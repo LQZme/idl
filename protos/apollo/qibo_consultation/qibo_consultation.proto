@@ -9,6 +9,7 @@ import "google/api/annotations.proto";
 import "apollo/assisted_consultation/assisted_consultation.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
 import "thallo/plan/plan.proto";
+import "gaea/protocol_prescription.proto";
 
 
 // 岐伯问诊服务
@@ -163,6 +164,7 @@ message Recommend {
   repeated int64 coding = 20;
   repeated thallo.ExternalTreatmentPlan external_treats = 19; // 外治方案列表
   string symptom_presentation = 21; // 教科医案-症状表现
+  repeated gaea.ProtocolPrescriptionVOResponse protocol_prescription_info = 22; // 协定方信息
 }
 
 message  ExternalTreatment {
