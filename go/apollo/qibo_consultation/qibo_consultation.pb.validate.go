@@ -1578,33 +1578,38 @@ func (m *Recommend) validate(all bool) error {
 
 	}
 
-	if all {
-		switch v := interface{}(m.GetExternalTreatment()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, RecommendValidationError{
-					field:  "ExternalTreatment",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
+	for idx, item := range m.GetExternalTreatment() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, RecommendValidationError{
+						field:  fmt.Sprintf("ExternalTreatment[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, RecommendValidationError{
+						field:  fmt.Sprintf("ExternalTreatment[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
 			}
-		case interface{ Validate() error }:
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				errors = append(errors, RecommendValidationError{
-					field:  "ExternalTreatment",
+				return RecommendValidationError{
+					field:  fmt.Sprintf("ExternalTreatment[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
-				})
+				}
 			}
 		}
-	} else if v, ok := interface{}(m.GetExternalTreatment()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return RecommendValidationError{
-				field:  "ExternalTreatment",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
+
 	}
 
 	for idx, item := range m.GetPrescriptionInfo() {

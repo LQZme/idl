@@ -919,7 +919,11 @@
           "title": "中成药"
         },
         "external_treatment": {
-          "$ref": "#/definitions/qibo_consultationExternalTreatment",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationExternalTreatment"
+          },
           "title": "外治方案"
         },
         "diet_therapy": {

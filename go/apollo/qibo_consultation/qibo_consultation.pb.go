@@ -717,7 +717,7 @@ type Recommend struct {
 	Provenance               []string                               `protobuf:"bytes,7,rep,name=provenance,proto3" json:"provenance,omitempty"`                                                      // 医案出处
 	DoctorAdvice             []string                               `protobuf:"bytes,8,rep,name=doctor_advice,json=doctorAdvice,proto3" json:"doctor_advice,omitempty"`                              // 医嘱
 	ChinesePatentMedicine    []string                               `protobuf:"bytes,9,rep,name=chinese_patent_medicine,json=chinesePatentMedicine,proto3" json:"chinese_patent_medicine,omitempty"` // 中成药
-	ExternalTreatment        *ExternalTreatment                     `protobuf:"bytes,10,opt,name=external_treatment,json=externalTreatment,proto3" json:"external_treatment,omitempty"`              // 外治方案
+	ExternalTreatment        []*ExternalTreatment                   `protobuf:"bytes,10,rep,name=external_treatment,json=externalTreatment,proto3" json:"external_treatment,omitempty"`              // 外治方案
 	DietTherapy              []string                               `protobuf:"bytes,11,rep,name=diet_therapy,json=dietTherapy,proto3" json:"diet_therapy,omitempty"`                                // 食疗方案
 	PrescriptionInfo         []*DiagnosisItem                       `protobuf:"bytes,12,rep,name=prescription_info,json=prescriptionInfo,proto3" json:"prescription_info,omitempty"`                 // 处方信息
 	DisplayPrescriptionInfo  []*DisplayPrescriptionInfo             `protobuf:"bytes,22,rep,name=display_prescription_info,json=displayPrescriptionInfo,proto3" json:"display_prescription_info,omitempty"`
@@ -828,7 +828,7 @@ func (x *Recommend) GetChinesePatentMedicine() []string {
 	return nil
 }
 
-func (x *Recommend) GetExternalTreatment() *ExternalTreatment {
+func (x *Recommend) GetExternalTreatment() []*ExternalTreatment {
 	if x != nil {
 		return x.ExternalTreatment
 	}
@@ -2027,7 +2027,7 @@ var file_apollo_qibo_consultation_qibo_consultation_proto_rawDesc = []byte{
 	0x28, 0x09, 0x52, 0x15, 0x63, 0x68, 0x69, 0x6e, 0x65, 0x73, 0x65, 0x50, 0x61, 0x74, 0x65, 0x6e,
 	0x74, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x69, 0x6e, 0x65, 0x12, 0x5a, 0x0a, 0x12, 0x65, 0x78, 0x74,
 	0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x18,
-	0x0a, 0x20, 0x01, 0x28, 0x0b, 0x32, 0x2b, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x71,
+	0x0a, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x2b, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x71,
 	0x69, 0x62, 0x6f, 0x5f, 0x63, 0x6f, 0x6e, 0x73, 0x75, 0x6c, 0x74, 0x61, 0x74, 0x69, 0x6f, 0x6e,
 	0x2e, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65,
 	0x6e, 0x74, 0x52, 0x11, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61,

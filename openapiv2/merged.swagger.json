@@ -55394,8 +55394,12 @@
 					"type": "array"
 				},
 				"external_treatment": {
-					"$ref": "#/definitions/qibo_consultationExternalTreatment",
-					"title": "外治方案"
+					"items": {
+						"$ref": "#/definitions/qibo_consultationExternalTreatment",
+						"type": "object"
+					},
+					"title": "外治方案",
+					"type": "array"
 				},
 				"external_treats": {
 					"items": {
