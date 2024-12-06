@@ -7,6 +7,7 @@ option java_package = "gaea";
 option java_outer_classname = "MedicamentStock";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
+import "gaea/prescription.proto";
 
 service MedicamentStockService {
 
@@ -132,6 +133,17 @@ message CheckStockItem {
   int32 availableQuantity = 3;
   // 错误提示语
   string errorMessage = 4;
+  // 药品替换信息
+  repeated MedicamentReplace replaces = 5;
+}
+
+message MedicamentReplace {
+  // 替换类型
+  string replaceType = 1;
+  // 替换名称
+  string replaceName = 2;
+  // 药品列表
+  repeated DrugInfo drugs = 3;
 }
 
 message OccupyStockRequest {
