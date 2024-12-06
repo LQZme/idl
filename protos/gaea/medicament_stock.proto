@@ -114,8 +114,10 @@ message CheckStockRequest {
 message MedicamentInfo{
   // 药品编码
   string medicamentCode = 1;
+  // 药品名称
+  string medicamentName = 2;
   // 占用数量
-  int32 occupyQuantity = 2;
+  int32 occupyQuantity = 3;
 }
 
 message CheckStockResponse{
