@@ -35001,17 +35001,13 @@
 		},
 		"gaeaMedicamentReplace": {
 			"properties": {
-				"drugs": {
+				"replaceItems": {
 					"items": {
-						"$ref": "#/definitions/gaeaDrugInfo",
+						"$ref": "#/definitions/gaeaReplaceItem",
 						"type": "object"
 					},
-					"title": "药品列表",
+					"title": "类型列表",
 					"type": "array"
-				},
-				"replaceName": {
-					"title": "替换名称",
-					"type": "string"
 				},
 				"replaceType": {
 					"title": "替换类型",
@@ -36839,6 +36835,23 @@
 				"flag": {
 					"title": "释放是否成功",
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaReplaceItem": {
+			"properties": {
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaMedicamentInfo",
+						"type": "object"
+					},
+					"title": "药品列表",
+					"type": "array"
+				},
+				"name": {
+					"title": "替换药品显示名字",
+					"type": "string"
 				}
 			},
 			"type": "object"

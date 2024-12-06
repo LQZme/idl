@@ -830,9 +830,7 @@ func (m *MedicamentReplace) validate(all bool) error {
 
 	// no validation rules for ReplaceType
 
-	// no validation rules for ReplaceName
-
-	for idx, item := range m.GetDrugs() {
+	for idx, item := range m.GetReplaceItems() {
 		_, _ = idx, item
 
 		if all {
@@ -840,7 +838,7 @@ func (m *MedicamentReplace) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, MedicamentReplaceValidationError{
-						field:  fmt.Sprintf("Drugs[%v]", idx),
+						field:  fmt.Sprintf("ReplaceItems[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -848,7 +846,7 @@ func (m *MedicamentReplace) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, MedicamentReplaceValidationError{
-						field:  fmt.Sprintf("Drugs[%v]", idx),
+						field:  fmt.Sprintf("ReplaceItems[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -857,7 +855,7 @@ func (m *MedicamentReplace) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return MedicamentReplaceValidationError{
-					field:  fmt.Sprintf("Drugs[%v]", idx),
+					field:  fmt.Sprintf("ReplaceItems[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -945,6 +943,275 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MedicamentReplaceValidationError{}
+
+// Validate checks the field values on ReplaceItem with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *ReplaceItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ReplaceItem with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in ReplaceItemMultiError, or
+// nil if none found.
+func (m *ReplaceItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ReplaceItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	for idx, item := range m.GetDrugs() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ReplaceItemValidationError{
+						field:  fmt.Sprintf("Drugs[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ReplaceItemValidationError{
+						field:  fmt.Sprintf("Drugs[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ReplaceItemValidationError{
+					field:  fmt.Sprintf("Drugs[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ReplaceItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// ReplaceItemMultiError is an error wrapping multiple validation errors
+// returned by ReplaceItem.ValidateAll() if the designated constraints aren't met.
+type ReplaceItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ReplaceItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ReplaceItemMultiError) AllErrors() []error { return m }
+
+// ReplaceItemValidationError is the validation error returned by
+// ReplaceItem.Validate if the designated constraints aren't met.
+type ReplaceItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ReplaceItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ReplaceItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ReplaceItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ReplaceItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ReplaceItemValidationError) ErrorName() string { return "ReplaceItemValidationError" }
+
+// Error satisfies the builtin error interface
+func (e ReplaceItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sReplaceItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ReplaceItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ReplaceItemValidationError{}
+
+// Validate checks the field values on MedicinalMaterial with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *MedicinalMaterial) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MedicinalMaterial with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MedicinalMaterialMultiError, or nil if none found.
+func (m *MedicinalMaterial) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MedicinalMaterial) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for MedicinalMaterialId
+
+	// no validation rules for Code
+
+	// no validation rules for ShorthandCode
+
+	// no validation rules for Name
+
+	// no validation rules for Type
+
+	// no validation rules for Alias
+
+	// no validation rules for Specification
+
+	// no validation rules for Manufacturer
+
+	// no validation rules for Unit
+
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
+	// no validation rules for PinyinMf
+
+	// no validation rules for Pinyin
+
+	// no validation rules for MaxLimitQuantity
+
+	// no validation rules for Toxicity
+
+	if len(errors) > 0 {
+		return MedicinalMaterialMultiError(errors)
+	}
+
+	return nil
+}
+
+// MedicinalMaterialMultiError is an error wrapping multiple validation errors
+// returned by MedicinalMaterial.ValidateAll() if the designated constraints
+// aren't met.
+type MedicinalMaterialMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MedicinalMaterialMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MedicinalMaterialMultiError) AllErrors() []error { return m }
+
+// MedicinalMaterialValidationError is the validation error returned by
+// MedicinalMaterial.Validate if the designated constraints aren't met.
+type MedicinalMaterialValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MedicinalMaterialValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MedicinalMaterialValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MedicinalMaterialValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MedicinalMaterialValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MedicinalMaterialValidationError) ErrorName() string {
+	return "MedicinalMaterialValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MedicinalMaterialValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMedicinalMaterial.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MedicinalMaterialValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MedicinalMaterialValidationError{}
 
 // Validate checks the field values on OccupyStockRequest with the rules
 // defined in the proto definition for this message. If any rules are
