@@ -169,6 +169,7 @@ message MedicinalMaterial {
   string pinyin = 14; //拼音全拼
   int64 max_limit_quantity = 15; // 最高限制数量
   int64 toxicity = 16; // 毒性 0无 1无毒 2小毒 3大毒 4有毒
+  int64 mapping_type = 17; // 药品制剂类型
 }
 
 message OccupyStockRequest {
