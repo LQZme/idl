@@ -448,6 +448,8 @@ func (m *MedicamentInfo) validate(all bool) error {
 
 	// no validation rules for MedicamentCode
 
+	// no validation rules for MedicamentName
+
 	// no validation rules for OccupyQuantity
 
 	if len(errors) > 0 {

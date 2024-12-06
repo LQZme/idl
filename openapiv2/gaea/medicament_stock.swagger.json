@@ -719,6 +719,10 @@
           "type": "string",
           "title": "药品编码"
         },
+        "medicamentName": {
+          "type": "string",
+          "title": "药品名称"
+        },
         "occupyQuantity": {
           "type": "integer",
           "format": "int32",
