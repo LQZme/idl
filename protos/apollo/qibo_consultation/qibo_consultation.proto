@@ -151,7 +151,7 @@ message Recommend {
   repeated string provenance = 7; // 医案出处
   repeated string doctor_advice = 8; // 医嘱
   repeated string chinese_patent_medicine = 9; // 中成药
-  ExternalTreatment external_treatment = 10; // 外治方案
+  repeated ExternalTreatment external_treatment = 10; // 外治方案
   repeated string diet_therapy = 11; // 食疗方案
   repeated DiagnosisItem prescription_info = 12; // 处方信息
   repeated DisplayPrescriptionInfo display_prescription_info = 22;
