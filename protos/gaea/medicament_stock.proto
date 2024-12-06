@@ -7,7 +7,6 @@ option java_package = "gaea";
 option java_outer_classname = "MedicamentStock";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
-import "gaea/prescription.proto";
 
 service MedicamentStockService {
 
@@ -140,10 +139,34 @@ message CheckStockItem {
 message MedicamentReplace {
   // 替换类型
   string replaceType = 1;
-  // 替换名称
-  string replaceName = 2;
+  // 类型列表
+  repeated ReplaceItem replaceItems = 2;
+}
+
+message ReplaceItem {
+  // 替换药品显示名字
+  string name = 1;
   // 药品列表
-  repeated DrugInfo drugs = 3;
+  repeated MedicamentInfo drugs = 2;
+}
+
+message MedicinalMaterial {
+  int64 id = 1;
+  string medicinal_material_id = 9; // 药材ID
+  string code = 2; // 编码
+  string shorthand_code = 3; // 速记码
+  string name = 4; // 名称
+  int64 type = 5; // 类型 	药品类型说明：1：草药 2：中成药 3：西药
+  string alias = 6; // 别名
+  string specification = 7; // 规格
+  string manufacturer = 8; // 厂商
+  string unit = 10; // 单位
+  string create_time = 11; // 创建时间
+  string update_time = 12; // 更新时间
+  string pinyin_mf = 13; //拼音声目
+  string pinyin = 14; //拼音全拼
+  int64 max_limit_quantity = 15; // 最高限制数量
+  int64 toxicity = 16; // 毒性 0无 1无毒 2小毒 3大毒 4有毒
 }
 
 message OccupyStockRequest {
