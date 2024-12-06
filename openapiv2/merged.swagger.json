@@ -34142,6 +34142,14 @@
 				"medicamentName": {
 					"title": "药品名称",
 					"type": "string"
+				},
+				"replaces": {
+					"items": {
+						"$ref": "#/definitions/gaeaMedicamentReplace",
+						"type": "object"
+					},
+					"title": "药品替换信息",
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -34987,6 +34995,27 @@
 					"format": "int32",
 					"title": "每页条数\n@gotags: binding:\"required\"",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentReplace": {
+			"properties": {
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaDrugInfo",
+						"type": "object"
+					},
+					"title": "药品列表",
+					"type": "array"
+				},
+				"replaceName": {
+					"title": "替换名称",
+					"type": "string"
+				},
+				"replaceType": {
+					"title": "替换类型",
+					"type": "string"
 				}
 			},
 			"type": "object"

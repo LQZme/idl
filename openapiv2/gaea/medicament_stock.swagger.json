@@ -403,6 +403,14 @@
         "errorMessage": {
           "type": "string",
           "title": "错误提示语"
+        },
+        "replaces": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaMedicamentReplace"
+          },
+          "title": "药品替换信息"
         }
       }
     },
@@ -459,6 +467,59 @@
           "type": "integer",
           "format": "int32",
           "title": "总条数"
+        }
+      }
+    },
+    "gaeaDrugInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "prescription_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "处方id"
+        },
+        "center_drug_id": {
+          "type": "string",
+          "title": "药材id(算法中台)"
+        },
+        "center_drug_name": {
+          "type": "string",
+          "title": "药材名称(算法中台)"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "数量"
+        },
+        "machining_type": {
+          "type": "string",
+          "title": "加工类型, 中药材煎法id"
+        },
+        "max_limit_quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "最高限制数量"
+        },
+        "toxicity": {
+          "type": "string",
+          "format": "int64",
+          "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
+        },
+        "his_drug_id": {
+          "type": "string",
+          "title": "药材id(his)"
+        },
+        "his_drug_name": {
+          "type": "string",
+          "title": "药材名称(his)"
         }
       }
     },
@@ -715,6 +776,27 @@
           "type": "integer",
           "format": "int32",
           "title": "占用数量"
+        }
+      }
+    },
+    "gaeaMedicamentReplace": {
+      "type": "object",
+      "properties": {
+        "replaceType": {
+          "type": "string",
+          "title": "替换类型"
+        },
+        "replaceName": {
+          "type": "string",
+          "title": "替换名称"
+        },
+        "drugs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaDrugInfo"
+          },
+          "title": "药品列表"
         }
       }
     },
