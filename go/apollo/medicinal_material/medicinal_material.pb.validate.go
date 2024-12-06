@@ -89,6 +89,8 @@ func (m *MedicinalMaterial) validate(all bool) error {
 
 	// no validation rules for Toxicity
 
+	// no validation rules for MappingType
+
 	if len(errors) > 0 {
 		return MedicinalMaterialMultiError(errors)
 	}
