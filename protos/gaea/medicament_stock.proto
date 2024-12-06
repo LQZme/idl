@@ -149,7 +149,7 @@ message ReplaceItem {
   // 替换药品显示名字
   string name = 1;
   // 药品列表
-  repeated MedicamentInfo drugs = 2;
+  repeated MedicinalMaterial drugs = 2;
 }
 
 message MedicinalMaterial {
