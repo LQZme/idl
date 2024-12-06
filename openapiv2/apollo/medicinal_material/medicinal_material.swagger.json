@@ -248,11 +248,6 @@
           "type": "string",
           "format": "int64",
           "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
-        },
-        "mapping_type": {
-          "type": "string",
-          "format": "int64",
-          "title": "药品制剂类型"
         }
       },
       "title": "药材字典表"

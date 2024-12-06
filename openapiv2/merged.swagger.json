@@ -35631,6 +35631,11 @@
 					"title": "厂商",
 					"type": "string"
 				},
+				"mapping_type": {
+					"format": "int64",
+					"title": "药品制剂类型",
+					"type": "string"
+				},
 				"max_limit_quantity": {
 					"format": "int64",
 					"title": "最高限制数量",
@@ -50919,11 +50924,6 @@
 				},
 				"manufacturer": {
 					"title": "厂商",
-					"type": "string"
-				},
-				"mapping_type": {
-					"format": "int64",
-					"title": "药品制剂类型",
 					"type": "string"
 				},
 				"max_limit_quantity": {
