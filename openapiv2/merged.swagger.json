@@ -35609,6 +35609,78 @@
 			},
 			"type": "object"
 		},
+		"gaeaMedicinalMaterial": {
+			"properties": {
+				"alias": {
+					"title": "别名",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"manufacturer": {
+					"title": "厂商",
+					"type": "string"
+				},
+				"max_limit_quantity": {
+					"format": "int64",
+					"title": "最高限制数量",
+					"type": "string"
+				},
+				"medicinal_material_id": {
+					"title": "药材ID",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"pinyin": {
+					"title": "拼音全拼",
+					"type": "string"
+				},
+				"pinyin_mf": {
+					"title": "拼音声目",
+					"type": "string"
+				},
+				"shorthand_code": {
+					"title": "速记码",
+					"type": "string"
+				},
+				"specification": {
+					"title": "规格",
+					"type": "string"
+				},
+				"toxicity": {
+					"format": "int64",
+					"title": "毒性 0无 1无毒 2小毒 3大毒 4有毒",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "类型 \t药品类型说明：1：草药 2：中成药 3：西药",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaOccupyStockRequest": {
 			"properties": {
 				"departmentCode": {
@@ -36847,7 +36919,7 @@
 			"properties": {
 				"drugs": {
 					"items": {
-						"$ref": "#/definitions/gaeaMedicamentInfo",
+						"$ref": "#/definitions/gaeaMedicinalMaterial",
 						"type": "object"
 					},
 					"title": "药品列表",

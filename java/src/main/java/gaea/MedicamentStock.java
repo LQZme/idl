@@ -7713,24 +7713,24 @@ public final class MedicamentStock {
      * 药品列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+     * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
      */
-    java.util.List<gaea.MedicamentStock.MedicamentInfo> 
+    java.util.List<gaea.MedicamentStock.MedicinalMaterial> 
         getDrugsList();
     /**
      * <pre>
      * 药品列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+     * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
      */
-    gaea.MedicamentStock.MedicamentInfo getDrugs(int index);
+    gaea.MedicamentStock.MedicinalMaterial getDrugs(int index);
     /**
      * <pre>
      * 药品列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+     * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
      */
     int getDrugsCount();
     /**
@@ -7738,18 +7738,18 @@ public final class MedicamentStock {
      * 药品列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+     * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
      */
-    java.util.List<? extends gaea.MedicamentStock.MedicamentInfoOrBuilder> 
+    java.util.List<? extends gaea.MedicamentStock.MedicinalMaterialOrBuilder> 
         getDrugsOrBuilderList();
     /**
      * <pre>
      * 药品列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+     * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
      */
-    gaea.MedicamentStock.MedicamentInfoOrBuilder getDrugsOrBuilder(
+    gaea.MedicamentStock.MedicinalMaterialOrBuilder getDrugsOrBuilder(
         int index);
   }
   /**
@@ -7838,16 +7838,16 @@ public final class MedicamentStock {
 
     public static final int DRUGS_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<gaea.MedicamentStock.MedicamentInfo> drugs_;
+    private java.util.List<gaea.MedicamentStock.MedicinalMaterial> drugs_;
     /**
      * <pre>
      * 药品列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+     * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<gaea.MedicamentStock.MedicamentInfo> getDrugsList() {
+    public java.util.List<gaea.MedicamentStock.MedicinalMaterial> getDrugsList() {
       return drugs_;
     }
     /**
@@ -7855,10 +7855,10 @@ public final class MedicamentStock {
      * 药品列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+     * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends gaea.MedicamentStock.MedicamentInfoOrBuilder> 
+    public java.util.List<? extends gaea.MedicamentStock.MedicinalMaterialOrBuilder> 
         getDrugsOrBuilderList() {
       return drugs_;
     }
@@ -7867,7 +7867,7 @@ public final class MedicamentStock {
      * 药品列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+     * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
      */
     @java.lang.Override
     public int getDrugsCount() {
@@ -7878,10 +7878,10 @@ public final class MedicamentStock {
      * 药品列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+     * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
      */
     @java.lang.Override
-    public gaea.MedicamentStock.MedicamentInfo getDrugs(int index) {
+    public gaea.MedicamentStock.MedicinalMaterial getDrugs(int index) {
       return drugs_.get(index);
     }
     /**
@@ -7889,10 +7889,10 @@ public final class MedicamentStock {
      * 药品列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+     * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
      */
     @java.lang.Override
-    public gaea.MedicamentStock.MedicamentInfoOrBuilder getDrugsOrBuilder(
+    public gaea.MedicamentStock.MedicinalMaterialOrBuilder getDrugsOrBuilder(
         int index) {
       return drugs_.get(index);
     }
@@ -8266,9 +8266,9 @@ public final class MedicamentStock {
                 break;
               } // case 10
               case 18: {
-                gaea.MedicamentStock.MedicamentInfo m =
+                gaea.MedicamentStock.MedicinalMaterial m =
                     input.readMessage(
-                        gaea.MedicamentStock.MedicamentInfo.parser(),
+                        gaea.MedicamentStock.MedicinalMaterial.parser(),
                         extensionRegistry);
                 if (drugsBuilder_ == null) {
                   ensureDrugsIsMutable();
@@ -8387,26 +8387,26 @@ public final class MedicamentStock {
         return this;
       }
 
-      private java.util.List<gaea.MedicamentStock.MedicamentInfo> drugs_ =
+      private java.util.List<gaea.MedicamentStock.MedicinalMaterial> drugs_ =
         java.util.Collections.emptyList();
       private void ensureDrugsIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          drugs_ = new java.util.ArrayList<gaea.MedicamentStock.MedicamentInfo>(drugs_);
+          drugs_ = new java.util.ArrayList<gaea.MedicamentStock.MedicinalMaterial>(drugs_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          gaea.MedicamentStock.MedicamentInfo, gaea.MedicamentStock.MedicamentInfo.Builder, gaea.MedicamentStock.MedicamentInfoOrBuilder> drugsBuilder_;
+          gaea.MedicamentStock.MedicinalMaterial, gaea.MedicamentStock.MedicinalMaterial.Builder, gaea.MedicamentStock.MedicinalMaterialOrBuilder> drugsBuilder_;
 
       /**
        * <pre>
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
-      public java.util.List<gaea.MedicamentStock.MedicamentInfo> getDrugsList() {
+      public java.util.List<gaea.MedicamentStock.MedicinalMaterial> getDrugsList() {
         if (drugsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(drugs_);
         } else {
@@ -8418,7 +8418,7 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
       public int getDrugsCount() {
         if (drugsBuilder_ == null) {
@@ -8432,9 +8432,9 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
-      public gaea.MedicamentStock.MedicamentInfo getDrugs(int index) {
+      public gaea.MedicamentStock.MedicinalMaterial getDrugs(int index) {
         if (drugsBuilder_ == null) {
           return drugs_.get(index);
         } else {
@@ -8446,10 +8446,10 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
       public Builder setDrugs(
-          int index, gaea.MedicamentStock.MedicamentInfo value) {
+          int index, gaea.MedicamentStock.MedicinalMaterial value) {
         if (drugsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -8467,10 +8467,10 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
       public Builder setDrugs(
-          int index, gaea.MedicamentStock.MedicamentInfo.Builder builderForValue) {
+          int index, gaea.MedicamentStock.MedicinalMaterial.Builder builderForValue) {
         if (drugsBuilder_ == null) {
           ensureDrugsIsMutable();
           drugs_.set(index, builderForValue.build());
@@ -8485,9 +8485,9 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
-      public Builder addDrugs(gaea.MedicamentStock.MedicamentInfo value) {
+      public Builder addDrugs(gaea.MedicamentStock.MedicinalMaterial value) {
         if (drugsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -8505,10 +8505,10 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
       public Builder addDrugs(
-          int index, gaea.MedicamentStock.MedicamentInfo value) {
+          int index, gaea.MedicamentStock.MedicinalMaterial value) {
         if (drugsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -8526,10 +8526,10 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
       public Builder addDrugs(
-          gaea.MedicamentStock.MedicamentInfo.Builder builderForValue) {
+          gaea.MedicamentStock.MedicinalMaterial.Builder builderForValue) {
         if (drugsBuilder_ == null) {
           ensureDrugsIsMutable();
           drugs_.add(builderForValue.build());
@@ -8544,10 +8544,10 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
       public Builder addDrugs(
-          int index, gaea.MedicamentStock.MedicamentInfo.Builder builderForValue) {
+          int index, gaea.MedicamentStock.MedicinalMaterial.Builder builderForValue) {
         if (drugsBuilder_ == null) {
           ensureDrugsIsMutable();
           drugs_.add(index, builderForValue.build());
@@ -8562,10 +8562,10 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
       public Builder addAllDrugs(
-          java.lang.Iterable<? extends gaea.MedicamentStock.MedicamentInfo> values) {
+          java.lang.Iterable<? extends gaea.MedicamentStock.MedicinalMaterial> values) {
         if (drugsBuilder_ == null) {
           ensureDrugsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -8581,7 +8581,7 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
       public Builder clearDrugs() {
         if (drugsBuilder_ == null) {
@@ -8598,7 +8598,7 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
       public Builder removeDrugs(int index) {
         if (drugsBuilder_ == null) {
@@ -8615,9 +8615,9 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
-      public gaea.MedicamentStock.MedicamentInfo.Builder getDrugsBuilder(
+      public gaea.MedicamentStock.MedicinalMaterial.Builder getDrugsBuilder(
           int index) {
         return getDrugsFieldBuilder().getBuilder(index);
       }
@@ -8626,9 +8626,9 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
-      public gaea.MedicamentStock.MedicamentInfoOrBuilder getDrugsOrBuilder(
+      public gaea.MedicamentStock.MedicinalMaterialOrBuilder getDrugsOrBuilder(
           int index) {
         if (drugsBuilder_ == null) {
           return drugs_.get(index);  } else {
@@ -8640,9 +8640,9 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
-      public java.util.List<? extends gaea.MedicamentStock.MedicamentInfoOrBuilder> 
+      public java.util.List<? extends gaea.MedicamentStock.MedicinalMaterialOrBuilder> 
            getDrugsOrBuilderList() {
         if (drugsBuilder_ != null) {
           return drugsBuilder_.getMessageOrBuilderList();
@@ -8655,41 +8655,41 @@ public final class MedicamentStock {
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
-      public gaea.MedicamentStock.MedicamentInfo.Builder addDrugsBuilder() {
+      public gaea.MedicamentStock.MedicinalMaterial.Builder addDrugsBuilder() {
         return getDrugsFieldBuilder().addBuilder(
-            gaea.MedicamentStock.MedicamentInfo.getDefaultInstance());
+            gaea.MedicamentStock.MedicinalMaterial.getDefaultInstance());
       }
       /**
        * <pre>
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
-      public gaea.MedicamentStock.MedicamentInfo.Builder addDrugsBuilder(
+      public gaea.MedicamentStock.MedicinalMaterial.Builder addDrugsBuilder(
           int index) {
         return getDrugsFieldBuilder().addBuilder(
-            index, gaea.MedicamentStock.MedicamentInfo.getDefaultInstance());
+            index, gaea.MedicamentStock.MedicinalMaterial.getDefaultInstance());
       }
       /**
        * <pre>
        * 药品列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentInfo drugs = 2;</code>
+       * <code>repeated .gaea.MedicinalMaterial drugs = 2;</code>
        */
-      public java.util.List<gaea.MedicamentStock.MedicamentInfo.Builder> 
+      public java.util.List<gaea.MedicamentStock.MedicinalMaterial.Builder> 
            getDrugsBuilderList() {
         return getDrugsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          gaea.MedicamentStock.MedicamentInfo, gaea.MedicamentStock.MedicamentInfo.Builder, gaea.MedicamentStock.MedicamentInfoOrBuilder> 
+          gaea.MedicamentStock.MedicinalMaterial, gaea.MedicamentStock.MedicinalMaterial.Builder, gaea.MedicamentStock.MedicinalMaterialOrBuilder> 
           getDrugsFieldBuilder() {
         if (drugsBuilder_ == null) {
           drugsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              gaea.MedicamentStock.MedicamentInfo, gaea.MedicamentStock.MedicamentInfo.Builder, gaea.MedicamentStock.MedicamentInfoOrBuilder>(
+              gaea.MedicamentStock.MedicinalMaterial, gaea.MedicamentStock.MedicinalMaterial.Builder, gaea.MedicamentStock.MedicinalMaterialOrBuilder>(
                   drugs_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
@@ -34839,102 +34839,102 @@ public final class MedicamentStock {
       "ge\030\004 \001(\t\022)\n\010replaces\030\005 \003(\0132\027.gaea.Medica" +
       "mentReplace\"Q\n\021MedicamentReplace\022\023\n\013repl" +
       "aceType\030\001 \001(\t\022\'\n\014replaceItems\030\002 \003(\0132\021.ga" +
-      "ea.ReplaceItem\"@\n\013ReplaceItem\022\014\n\004name\030\001 " +
-      "\001(\t\022#\n\005drugs\030\002 \003(\0132\024.gaea.MedicamentInfo" +
-      "\"\305\002\n\021MedicinalMaterial\022\n\n\002id\030\001 \001(\003\022\035\n\025me" +
-      "dicinal_material_id\030\t \001(\t\022\014\n\004code\030\002 \001(\t\022" +
-      "\026\n\016shorthand_code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n" +
-      "\004type\030\005 \001(\003\022\r\n\005alias\030\006 \001(\t\022\025\n\rspecificat" +
-      "ion\030\007 \001(\t\022\024\n\014manufacturer\030\010 \001(\t\022\014\n\004unit\030" +
-      "\n \001(\t\022\023\n\013create_time\030\013 \001(\t\022\023\n\013update_tim" +
-      "e\030\014 \001(\t\022\021\n\tpinyin_mf\030\r \001(\t\022\016\n\006pinyin\030\016 \001" +
-      "(\t\022\032\n\022max_limit_quantity\030\017 \001(\003\022\020\n\010toxici" +
-      "ty\030\020 \001(\003\"\212\001\n\022OccupyStockRequest\022\026\n\016depar" +
-      "tmentCode\030\001 \001(\t\022\025\n\rmechanismCode\030\002 \001(\t\022\026" +
-      "\n\016prescriptionNo\030\003 \001(\t\022-\n\017medicamentInfo" +
-      "s\030\004 \003(\0132\024.gaea.MedicamentInfo\"#\n\023OccupyS" +
-      "tockResponse\022\014\n\004flag\030\001 \001(\010\"\\\n\023ReleaseSto" +
-      "ckRequest\022\026\n\016departmentCode\030\001 \001(\t\022\025\n\rmec" +
-      "hanismCode\030\002 \001(\t\022\026\n\016prescriptionNo\030\003 \001(\t" +
-      "\"$\n\024ReleaseStockResponse\022\014\n\004flag\030\001 \001(\010\"v" +
-      "\n\rDetailRequest\022\026\n\016medicamentCode\030\001 \001(\t\022" +
-      "\025\n\rmechanismCode\030\002 \001(\t\022\026\n\016departmentCode" +
-      "\030\003 \001(\t\022\014\n\004page\030\004 \001(\005\022\020\n\010pageSize\030\005 \001(\005\"\253" +
-      "\001\n\026MedicamentStockRequest\022\014\n\004page\030\001 \001(\005\022" +
-      "\020\n\010pageSize\030\002 \001(\005\022\026\n\016departmentCode\030\003 \001(" +
-      "\t\022\022\n\ncutOffDate\030\004 \001(\t\022\026\n\016medicamentName\030" +
-      "\005 \001(\t\022\026\n\016medicamentType\030\006 \001(\t\022\025\n\rmechani" +
-      "smCode\030\007 \001(\t\"\302\002\n\rInventoryItem\022\024\n\014storeB" +
-      "atchNo\030\001 \001(\t\022\017\n\007batchNo\030\002 \001(\t\022\020\n\010produce" +
-      "r\030\003 \001(\t\022\023\n\013originPlace\030\004 \001(\t\022\025\n\rtotalQua" +
-      "ntity\030\005 \001(\005\022\026\n\016departmentName\030\006 \001(\t\022\027\n\017u" +
-      "nitBuyingPrice\030\007 \001(\t\022\014\n\004unit\030\010 \001(\t\022\026\n\016ex" +
-      "pirationDate\030\t \001(\t\022\022\n\ncreateTime\030\n \001(\t\022\026" +
-      "\n\016medicamentName\030\013 \001(\t\022\026\n\016medicamentCode" +
-      "\030\014 \001(\t\022\031\n\021medicamentTypeStr\030\r \001(\t\022\026\n\016med" +
-      "icamentType\030\016 \001(\t\"H\n\023InboundListResponse" +
-      "\022\r\n\005total\030\001 \001(\005\022\"\n\005items\030\002 \003(\0132\023.gaea.In" +
-      "ventoryItem\"\365\001\n\tSalesItem\022\025\n\rtotalQuanti" +
-      "ty\030\001 \001(\t\022\026\n\016departmentName\030\002 \001(\t\022\014\n\004unit" +
-      "\030\003 \001(\t\022\022\n\ncreateTime\030\004 \001(\t\022\014\n\004type\030\005 \001(\t" +
-      "\022\017\n\007typeStr\030\006 \001(\t\022\025\n\runitSalePrice\030\007 \001(\t" +
-      "\022\026\n\016medicamentCode\030\010 \001(\t\022\026\n\016medicamentNa" +
-      "me\030\t \001(\t\022\031\n\021medicamentTypeStr\030\n \001(\t\022\026\n\016m" +
-      "edicamentType\030\013 \001(\t\"E\n\024OutboundListRespo" +
-      "nse\022\r\n\005total\030\001 \001(\005\022\036\n\005items\030\002 \003(\0132\017.gaea" +
-      ".SalesItem\"\203\002\n\013ExpiredItem\022\026\n\016department" +
-      "Name\030\001 \001(\t\022\014\n\004unit\030\002 \001(\t\022\026\n\016expirationDa" +
-      "te\030\003 \001(\t\022\017\n\007batchNo\030\004 \001(\t\022\033\n\023expireTotal" +
-      "Quantity\030\005 \001(\005\022\020\n\010producer\030\006 \001(\t\022\023\n\013orig" +
-      "inPlace\030\007 \001(\t\022\026\n\016medicamentName\030\010 \001(\t\022\026\n" +
-      "\016medicamentCode\030\t \001(\t\022\031\n\021medicamentTypeS" +
-      "tr\030\n \001(\t\022\026\n\016medicamentType\030\013 \001(\t\"F\n\023Inva" +
-      "lidListResponse\022\r\n\005total\030\001 \001(\005\022 \n\005items\030" +
-      "\002 \003(\0132\021.gaea.ExpiredItem\"\243\002\n\024InventorySu" +
-      "mmaryItem\022\026\n\016departmentName\030\001 \001(\t\022\014\n\004uni" +
-      "t\030\002 \001(\t\022\032\n\022inputTotalQuantity\030\003 \001(\005\022\033\n\023o" +
-      "utPutTotalQuantity\030\004 \001(\005\022\033\n\023expireTotalQ" +
-      "uantity\030\005 \001(\005\022\024\n\014residueStock\030\006 \001(\005\022\026\n\016m" +
-      "edicamentCode\030\007 \001(\t\022\026\n\016medicamentName\030\010 " +
-      "\001(\t\022\031\n\021medicamentTypeStr\030\t \001(\t\022\026\n\016medica" +
-      "mentType\030\n \001(\t\022\026\n\016departmentCode\030\013 \001(\t\"R" +
-      "\n\026StatisticsListResponse\022\r\n\005total\030\001 \001(\005\022" +
-      ")\n\005items\030\002 \003(\0132\032.gaea.InventorySummaryIt" +
-      "em\"`\n\016DetailResponse\022\024\n\014residueStock\030\001 \001" +
-      "(\t\022)\n\005infos\030\002 \003(\0132\032.gaea.MedicamentDetai" +
-      "lInfo\022\r\n\005total\030\003 \001(\005\"\313\001\n\024MedicamentDetai" +
-      "lInfo\022\025\n\rflowActionStr\030\001 \001(\t\022\020\n\010quantity" +
-      "\030\002 \001(\t\022\026\n\016departmentName\030\003 \001(\t\022\022\n\ncreate" +
-      "Time\030\004 \001(\t\022\017\n\007batchNo\030\005 \001(\t\022\022\n\nbusinessN" +
-      "o\030\006 \001(\t\022\022\n\nstorePrice\030\007 \001(\t\022\021\n\tsalePrice" +
-      "\030\010 \001(\t\022\022\n\nflowAction\030\t \001(\t2\363\007\n\026Medicamen" +
-      "tStockService\022l\n\016GetInboundList\022\034.gaea.M" +
-      "edicamentStockRequest\032\031.gaea.InboundList" +
-      "Response\"!\202\323\344\223\002\033\"\026/medicamentStock/inPut" +
-      ":\001*\022o\n\017GetOutboundList\022\034.gaea.Medicament" +
-      "StockRequest\032\032.gaea.OutboundListResponse" +
-      "\"\"\202\323\344\223\002\034\"\027/medicamentStock/outPut:\001*\022m\n\016" +
-      "GetInvalidList\022\034.gaea.MedicamentStockReq" +
-      "uest\032\031.gaea.InvalidListResponse\"\"\202\323\344\223\002\034\"" +
-      "\027/medicamentStock/expire:\001*\022w\n\021GetStatis" +
-      "ticsList\022\034.gaea.MedicamentStockRequest\032\034" +
-      ".gaea.StatisticsListResponse\"&\202\323\344\223\002 \"\033/m" +
-      "edicamentStock/statistics:\001*\022U\n\tGetDetai" +
-      "l\022\023.gaea.DetailRequest\032\024.gaea.DetailResp" +
-      "onse\"\035\202\323\344\223\002\027\022\025/medicamentStock/info\022b\n\nC" +
-      "heckStock\022\027.gaea.CheckStockRequest\032\030.gae" +
-      "a.CheckStockResponse\"!\202\323\344\223\002\033\"\026/medicamen" +
-      "tStock/check:\001*\022f\n\013OccupyStock\022\030.gaea.Oc" +
-      "cupyStockRequest\032\031.gaea.OccupyStockRespo" +
-      "nse\"\"\202\323\344\223\002\034\"\027/medicamentStock/occupy:\001*\022" +
-      "j\n\014ReleaseStock\022\031.gaea.ReleaseStockReque" +
-      "st\032\032.gaea.ReleaseStockResponse\"#\202\323\344\223\002\035\"\030" +
-      "/medicamentStock/release:\001*\022\202\001\n\023Calculat" +
-      "eTotalPrice\022 .gaea.CalculateTotalPriceRe" +
-      "quest\032!.gaea.CalculateTotalPriceResponse" +
-      "\"&\202\323\344\223\002 \"\033/medicamentStock/totalPrice:\001*" +
-      "B?\n\004gaeaB\017MedicamentStockZ&gitlab.yzygs." +
-      "com/physician/idl/go/gaeab\006proto3"
+      "ea.ReplaceItem\"C\n\013ReplaceItem\022\014\n\004name\030\001 " +
+      "\001(\t\022&\n\005drugs\030\002 \003(\0132\027.gaea.MedicinalMater" +
+      "ial\"\305\002\n\021MedicinalMaterial\022\n\n\002id\030\001 \001(\003\022\035\n" +
+      "\025medicinal_material_id\030\t \001(\t\022\014\n\004code\030\002 \001" +
+      "(\t\022\026\n\016shorthand_code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t" +
+      "\022\014\n\004type\030\005 \001(\003\022\r\n\005alias\030\006 \001(\t\022\025\n\rspecifi" +
+      "cation\030\007 \001(\t\022\024\n\014manufacturer\030\010 \001(\t\022\014\n\004un" +
+      "it\030\n \001(\t\022\023\n\013create_time\030\013 \001(\t\022\023\n\013update_" +
+      "time\030\014 \001(\t\022\021\n\tpinyin_mf\030\r \001(\t\022\016\n\006pinyin\030" +
+      "\016 \001(\t\022\032\n\022max_limit_quantity\030\017 \001(\003\022\020\n\010tox" +
+      "icity\030\020 \001(\003\"\212\001\n\022OccupyStockRequest\022\026\n\016de" +
+      "partmentCode\030\001 \001(\t\022\025\n\rmechanismCode\030\002 \001(" +
+      "\t\022\026\n\016prescriptionNo\030\003 \001(\t\022-\n\017medicamentI" +
+      "nfos\030\004 \003(\0132\024.gaea.MedicamentInfo\"#\n\023Occu" +
+      "pyStockResponse\022\014\n\004flag\030\001 \001(\010\"\\\n\023Release" +
+      "StockRequest\022\026\n\016departmentCode\030\001 \001(\t\022\025\n\r" +
+      "mechanismCode\030\002 \001(\t\022\026\n\016prescriptionNo\030\003 " +
+      "\001(\t\"$\n\024ReleaseStockResponse\022\014\n\004flag\030\001 \001(" +
+      "\010\"v\n\rDetailRequest\022\026\n\016medicamentCode\030\001 \001" +
+      "(\t\022\025\n\rmechanismCode\030\002 \001(\t\022\026\n\016departmentC" +
+      "ode\030\003 \001(\t\022\014\n\004page\030\004 \001(\005\022\020\n\010pageSize\030\005 \001(" +
+      "\005\"\253\001\n\026MedicamentStockRequest\022\014\n\004page\030\001 \001" +
+      "(\005\022\020\n\010pageSize\030\002 \001(\005\022\026\n\016departmentCode\030\003" +
+      " \001(\t\022\022\n\ncutOffDate\030\004 \001(\t\022\026\n\016medicamentNa" +
+      "me\030\005 \001(\t\022\026\n\016medicamentType\030\006 \001(\t\022\025\n\rmech" +
+      "anismCode\030\007 \001(\t\"\302\002\n\rInventoryItem\022\024\n\014sto" +
+      "reBatchNo\030\001 \001(\t\022\017\n\007batchNo\030\002 \001(\t\022\020\n\010prod" +
+      "ucer\030\003 \001(\t\022\023\n\013originPlace\030\004 \001(\t\022\025\n\rtotal" +
+      "Quantity\030\005 \001(\005\022\026\n\016departmentName\030\006 \001(\t\022\027" +
+      "\n\017unitBuyingPrice\030\007 \001(\t\022\014\n\004unit\030\010 \001(\t\022\026\n" +
+      "\016expirationDate\030\t \001(\t\022\022\n\ncreateTime\030\n \001(" +
+      "\t\022\026\n\016medicamentName\030\013 \001(\t\022\026\n\016medicamentC" +
+      "ode\030\014 \001(\t\022\031\n\021medicamentTypeStr\030\r \001(\t\022\026\n\016" +
+      "medicamentType\030\016 \001(\t\"H\n\023InboundListRespo" +
+      "nse\022\r\n\005total\030\001 \001(\005\022\"\n\005items\030\002 \003(\0132\023.gaea" +
+      ".InventoryItem\"\365\001\n\tSalesItem\022\025\n\rtotalQua" +
+      "ntity\030\001 \001(\t\022\026\n\016departmentName\030\002 \001(\t\022\014\n\004u" +
+      "nit\030\003 \001(\t\022\022\n\ncreateTime\030\004 \001(\t\022\014\n\004type\030\005 " +
+      "\001(\t\022\017\n\007typeStr\030\006 \001(\t\022\025\n\runitSalePrice\030\007 " +
+      "\001(\t\022\026\n\016medicamentCode\030\010 \001(\t\022\026\n\016medicamen" +
+      "tName\030\t \001(\t\022\031\n\021medicamentTypeStr\030\n \001(\t\022\026" +
+      "\n\016medicamentType\030\013 \001(\t\"E\n\024OutboundListRe" +
+      "sponse\022\r\n\005total\030\001 \001(\005\022\036\n\005items\030\002 \003(\0132\017.g" +
+      "aea.SalesItem\"\203\002\n\013ExpiredItem\022\026\n\016departm" +
+      "entName\030\001 \001(\t\022\014\n\004unit\030\002 \001(\t\022\026\n\016expiratio" +
+      "nDate\030\003 \001(\t\022\017\n\007batchNo\030\004 \001(\t\022\033\n\023expireTo" +
+      "talQuantity\030\005 \001(\005\022\020\n\010producer\030\006 \001(\t\022\023\n\013o" +
+      "riginPlace\030\007 \001(\t\022\026\n\016medicamentName\030\010 \001(\t" +
+      "\022\026\n\016medicamentCode\030\t \001(\t\022\031\n\021medicamentTy" +
+      "peStr\030\n \001(\t\022\026\n\016medicamentType\030\013 \001(\t\"F\n\023I" +
+      "nvalidListResponse\022\r\n\005total\030\001 \001(\005\022 \n\005ite" +
+      "ms\030\002 \003(\0132\021.gaea.ExpiredItem\"\243\002\n\024Inventor" +
+      "ySummaryItem\022\026\n\016departmentName\030\001 \001(\t\022\014\n\004" +
+      "unit\030\002 \001(\t\022\032\n\022inputTotalQuantity\030\003 \001(\005\022\033" +
+      "\n\023outPutTotalQuantity\030\004 \001(\005\022\033\n\023expireTot" +
+      "alQuantity\030\005 \001(\005\022\024\n\014residueStock\030\006 \001(\005\022\026" +
+      "\n\016medicamentCode\030\007 \001(\t\022\026\n\016medicamentName" +
+      "\030\010 \001(\t\022\031\n\021medicamentTypeStr\030\t \001(\t\022\026\n\016med" +
+      "icamentType\030\n \001(\t\022\026\n\016departmentCode\030\013 \001(" +
+      "\t\"R\n\026StatisticsListResponse\022\r\n\005total\030\001 \001" +
+      "(\005\022)\n\005items\030\002 \003(\0132\032.gaea.InventorySummar" +
+      "yItem\"`\n\016DetailResponse\022\024\n\014residueStock\030" +
+      "\001 \001(\t\022)\n\005infos\030\002 \003(\0132\032.gaea.MedicamentDe" +
+      "tailInfo\022\r\n\005total\030\003 \001(\005\"\313\001\n\024MedicamentDe" +
+      "tailInfo\022\025\n\rflowActionStr\030\001 \001(\t\022\020\n\010quant" +
+      "ity\030\002 \001(\t\022\026\n\016departmentName\030\003 \001(\t\022\022\n\ncre" +
+      "ateTime\030\004 \001(\t\022\017\n\007batchNo\030\005 \001(\t\022\022\n\nbusine" +
+      "ssNo\030\006 \001(\t\022\022\n\nstorePrice\030\007 \001(\t\022\021\n\tsalePr" +
+      "ice\030\010 \001(\t\022\022\n\nflowAction\030\t \001(\t2\363\007\n\026Medica" +
+      "mentStockService\022l\n\016GetInboundList\022\034.gae" +
+      "a.MedicamentStockRequest\032\031.gaea.InboundL" +
+      "istResponse\"!\202\323\344\223\002\033\"\026/medicamentStock/in" +
+      "Put:\001*\022o\n\017GetOutboundList\022\034.gaea.Medicam" +
+      "entStockRequest\032\032.gaea.OutboundListRespo" +
+      "nse\"\"\202\323\344\223\002\034\"\027/medicamentStock/outPut:\001*\022" +
+      "m\n\016GetInvalidList\022\034.gaea.MedicamentStock" +
+      "Request\032\031.gaea.InvalidListResponse\"\"\202\323\344\223" +
+      "\002\034\"\027/medicamentStock/expire:\001*\022w\n\021GetSta" +
+      "tisticsList\022\034.gaea.MedicamentStockReques" +
+      "t\032\034.gaea.StatisticsListResponse\"&\202\323\344\223\002 \"" +
+      "\033/medicamentStock/statistics:\001*\022U\n\tGetDe" +
+      "tail\022\023.gaea.DetailRequest\032\024.gaea.DetailR" +
+      "esponse\"\035\202\323\344\223\002\027\022\025/medicamentStock/info\022b" +
+      "\n\nCheckStock\022\027.gaea.CheckStockRequest\032\030." +
+      "gaea.CheckStockResponse\"!\202\323\344\223\002\033\"\026/medica" +
+      "mentStock/check:\001*\022f\n\013OccupyStock\022\030.gaea" +
+      ".OccupyStockRequest\032\031.gaea.OccupyStockRe" +
+      "sponse\"\"\202\323\344\223\002\034\"\027/medicamentStock/occupy:" +
+      "\001*\022j\n\014ReleaseStock\022\031.gaea.ReleaseStockRe" +
+      "quest\032\032.gaea.ReleaseStockResponse\"#\202\323\344\223\002" +
+      "\035\"\030/medicamentStock/release:\001*\022\202\001\n\023Calcu" +
+      "lateTotalPrice\022 .gaea.CalculateTotalPric" +
+      "eRequest\032!.gaea.CalculateTotalPriceRespo" +
+      "nse\"&\202\323\344\223\002 \"\033/medicamentStock/totalPrice" +
+      ":\001*B?\n\004gaeaB\017MedicamentStockZ&gitlab.yzy" +
+      "gs.com/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
