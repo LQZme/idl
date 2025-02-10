@@ -7,6 +7,7 @@ option java_package = "apollo.open_consultation";
 option java_outer_classname = "OpenConsultationOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
+import "apollo/qibo_consultation/qibo_consultation.proto";
 
 // 开放式问诊
 service OpenConsultationService {
@@ -56,7 +57,7 @@ message Content {
   string flag = 5; // 标记用户的输入是否是有效信息，默认传入空字符串
   string role = 6;  // 作者的角色（如 "user" 或 "ai"）
   AiMedicalRecord ai_medical_record = 7; // 电子病历信息（主动诊断时前端须传入数据）
-  DiagnosisResult diagnosis_result = 8; // 诊断结果（只有诊断时会给前端返回，前端无须赋值）
+  apollo.qibo_consultation.TreatmentRecommendResponse diagnosis_result = 8; // 诊断结果（只有诊断时会给前端返回，前端无须赋值）
   int64 update_time = 9; // 消息的更新时间，通常为 null（时间戳）
 }
 

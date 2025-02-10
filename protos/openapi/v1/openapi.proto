@@ -37,6 +37,7 @@ import "thallo/openapi/openApi.proto";
 import "thallo/plan/plan.proto";
 import "thallo/external_authorize/external_authorize.proto";
 import "thallo/plantype/plantype.proto";
+import "thallo/consumable/consumable.proto";
 import "thallo/medicaladvice/MedicalAdviceService.proto";
 import "thallo/order/OrderService.proto";
 import "gaea/medicament_store.proto";
@@ -283,6 +284,12 @@ service Openapi{
     option (google.api.http) = {
       post: "/openapi/v1/external_treatment_plan_allocation"
       body: "*"
+    };
+  };
+  // 获取机构下授权耗材列表
+  rpc ExternalTreatmentConsumableList(thallo.GetAuthListRequest) returns(thallo.GetAuthListResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/external_consumable/auth/list"
     };
   };
 
@@ -602,12 +609,17 @@ message OpenConsultationRequest {
   string patient_id = 3; // 患者id
   string conversation_id = 4; // 会话id
   apollo.open_consultation.Content content = 5; // 消息内容
+  repeated BotCheck bot_checks = 10; // 机器人检查信息
   string mechanism_code = 6; // 机构code
   string mechanism_name = 7; // 机构名称
   string dept_id = 8; // 科室id
   string dept_name = 9; // 科室名称
 }
 
+message BotCheck {
+  string check_id = 1; // 检查号 舌面诊断 传 requestId；机器人头面 传 checkId
+  string algo_version = 2; // 算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE
+}
 
 message GetSuWenAndHisReportRequest{
   string uuid = 1; //素问患者id
@@ -668,4 +680,53 @@ message ReportAndBaseInfo {
   string inspect_project_name = 14;  //检查项目名称  【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
   string report_version = 15;//报告版本
   string report_name = 16;//报告名称
+}
+
+//机器人头面
+message BotFaceAlgoResult{
+  BotFaceData data = 1;//算法数据
+}
+
+message BotFaceData  {
+  BotFaceResult result = 1;
+}
+
+message BotFaceResult {
+  repeated BotFaceSyndrome syndrome = 1;
+}
+
+message BotFaceSyndrome {
+  float score = 1;
+  string GB_code = 2;
+  string name = 3;
+}
+
+//机器人舌诊
+message BotTongueAlgoResult{
+  BigFieldRecord bigFieldRecord = 1;//算法数据
+}
+
+message BigFieldRecord {
+  repeated BotTongueSyndromes syndromes = 1;
+}
+
+message BotTongueSyndromes {
+  string code = 1;
+  string name = 2;
+  repeated Diseaselist diseaseList = 3;
+  repeated Symptomlist symptomList = 4;
+  string desc = 5;
+  string simplifyDesc = 6;
+}
+
+
+message Diseaselist {
+  string diseaseName = 1;
+  string diseaseExplain = 2;
+  string diseaseCode = 3;
+}
+
+message Symptomlist {
+  string symptomCode = 1;
+  string symptomName = 2;
 }

@@ -29,6 +29,8 @@ type MedicalRecordServiceClient interface {
 	GetMedicalRecordList(ctx context.Context, in *GetMedicalRecordListRequest, opts ...grpc.CallOption) (*GetMedicalRecordListResponse, error)
 	// 更新病历
 	UpdateMedicalRecord(ctx context.Context, in *MedicalRecord, opts ...grpc.CallOption) (*MedicalRecord, error)
+	// 每天更新病例状态
+	DailyUpdateStatus(ctx context.Context, in *MedicalRecord, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 删除病历
 	DeleteMedicalRecord(ctx context.Context, in *DeleteMedicalRecordRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取病历详情
@@ -68,6 +70,15 @@ func (c *medicalRecordServiceClient) GetMedicalRecordList(ctx context.Context, i
 func (c *medicalRecordServiceClient) UpdateMedicalRecord(ctx context.Context, in *MedicalRecord, opts ...grpc.CallOption) (*MedicalRecord, error) {
 	out := new(MedicalRecord)
 	err := c.cc.Invoke(ctx, "/apollo.medical_record.MedicalRecordService/UpdateMedicalRecord", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *medicalRecordServiceClient) DailyUpdateStatus(ctx context.Context, in *MedicalRecord, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.medical_record.MedicalRecordService/DailyUpdateStatus", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -120,6 +131,8 @@ type MedicalRecordServiceServer interface {
 	GetMedicalRecordList(context.Context, *GetMedicalRecordListRequest) (*GetMedicalRecordListResponse, error)
 	// 更新病历
 	UpdateMedicalRecord(context.Context, *MedicalRecord) (*MedicalRecord, error)
+	// 每天更新病例状态
+	DailyUpdateStatus(context.Context, *MedicalRecord) (*emptypb.Empty, error)
 	// 删除病历
 	DeleteMedicalRecord(context.Context, *DeleteMedicalRecordRequest) (*emptypb.Empty, error)
 	// 获取病历详情
@@ -143,6 +156,9 @@ func (UnimplementedMedicalRecordServiceServer) GetMedicalRecordList(context.Cont
 }
 func (UnimplementedMedicalRecordServiceServer) UpdateMedicalRecord(context.Context, *MedicalRecord) (*MedicalRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateMedicalRecord not implemented")
+}
+func (UnimplementedMedicalRecordServiceServer) DailyUpdateStatus(context.Context, *MedicalRecord) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method DailyUpdateStatus not implemented")
 }
 func (UnimplementedMedicalRecordServiceServer) DeleteMedicalRecord(context.Context, *DeleteMedicalRecordRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DeleteMedicalRecord not implemented")
@@ -219,6 +235,24 @@ func _MedicalRecordService_UpdateMedicalRecord_Handler(srv interface{}, ctx cont
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MedicalRecordServiceServer).UpdateMedicalRecord(ctx, req.(*MedicalRecord))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MedicalRecordService_DailyUpdateStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MedicalRecord)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalRecordServiceServer).DailyUpdateStatus(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.medical_record.MedicalRecordService/DailyUpdateStatus",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalRecordServiceServer).DailyUpdateStatus(ctx, req.(*MedicalRecord))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -313,6 +347,10 @@ var MedicalRecordService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "UpdateMedicalRecord",
 			Handler:    _MedicalRecordService_UpdateMedicalRecord_Handler,
+		},
+		{
+			MethodName: "DailyUpdateStatus",
+			Handler:    _MedicalRecordService_DailyUpdateStatus_Handler,
 		},
 		{
 			MethodName: "DeleteMedicalRecord",

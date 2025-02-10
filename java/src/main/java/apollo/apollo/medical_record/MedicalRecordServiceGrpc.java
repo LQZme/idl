@@ -108,6 +108,37 @@ public final class MedicalRecordServiceGrpc {
     return getUpdateMedicalRecordMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord,
+      com.google.protobuf.Empty> getDailyUpdateStatusMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "DailyUpdateStatus",
+      requestType = apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord,
+      com.google.protobuf.Empty> getDailyUpdateStatusMethod() {
+    io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord, com.google.protobuf.Empty> getDailyUpdateStatusMethod;
+    if ((getDailyUpdateStatusMethod = MedicalRecordServiceGrpc.getDailyUpdateStatusMethod) == null) {
+      synchronized (MedicalRecordServiceGrpc.class) {
+        if ((getDailyUpdateStatusMethod = MedicalRecordServiceGrpc.getDailyUpdateStatusMethod) == null) {
+          MedicalRecordServiceGrpc.getDailyUpdateStatusMethod = getDailyUpdateStatusMethod =
+              io.grpc.MethodDescriptor.<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DailyUpdateStatus"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicalRecordServiceMethodDescriptorSupplier("DailyUpdateStatus"))
+              .build();
+        }
+      }
+    }
+    return getDailyUpdateStatusMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.DeleteMedicalRecordRequest,
       com.google.protobuf.Empty> getDeleteMedicalRecordMethod;
 
@@ -312,6 +343,16 @@ public final class MedicalRecordServiceGrpc {
 
     /**
      * <pre>
+     * 每天更新病例状态
+     * </pre>
+     */
+    public void dailyUpdateStatus(apollo.medical_record.MedicalRecordOuterClass.MedicalRecord request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDailyUpdateStatusMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 删除病历
      * </pre>
      */
@@ -373,6 +414,13 @@ public final class MedicalRecordServiceGrpc {
                 apollo.medical_record.MedicalRecordOuterClass.MedicalRecord,
                 apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>(
                   this, METHODID_UPDATE_MEDICAL_RECORD)))
+          .addMethod(
+            getDailyUpdateStatusMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.medical_record.MedicalRecordOuterClass.MedicalRecord,
+                com.google.protobuf.Empty>(
+                  this, METHODID_DAILY_UPDATE_STATUS)))
           .addMethod(
             getDeleteMedicalRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -450,6 +498,17 @@ public final class MedicalRecordServiceGrpc {
         io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdateMedicalRecordMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 每天更新病例状态
+     * </pre>
+     */
+    public void dailyUpdateStatus(apollo.medical_record.MedicalRecordOuterClass.MedicalRecord request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getDailyUpdateStatusMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -543,6 +602,16 @@ public final class MedicalRecordServiceGrpc {
 
     /**
      * <pre>
+     * 每天更新病例状态
+     * </pre>
+     */
+    public com.google.protobuf.Empty dailyUpdateStatus(apollo.medical_record.MedicalRecordOuterClass.MedicalRecord request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getDailyUpdateStatusMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 删除病历
      * </pre>
      */
@@ -631,6 +700,17 @@ public final class MedicalRecordServiceGrpc {
 
     /**
      * <pre>
+     * 每天更新病例状态
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> dailyUpdateStatus(
+        apollo.medical_record.MedicalRecordOuterClass.MedicalRecord request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getDailyUpdateStatusMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 删除病历
      * </pre>
      */
@@ -677,10 +757,11 @@ public final class MedicalRecordServiceGrpc {
   private static final int METHODID_CREATE_MEDICAL_RECORD = 0;
   private static final int METHODID_GET_MEDICAL_RECORD_LIST = 1;
   private static final int METHODID_UPDATE_MEDICAL_RECORD = 2;
-  private static final int METHODID_DELETE_MEDICAL_RECORD = 3;
-  private static final int METHODID_GET_MEDICAL_RECORD = 4;
-  private static final int METHODID_GET_BY_OUTPATIENT_NO = 5;
-  private static final int METHODID_GET_BY_PATIENT_ID = 6;
+  private static final int METHODID_DAILY_UPDATE_STATUS = 3;
+  private static final int METHODID_DELETE_MEDICAL_RECORD = 4;
+  private static final int METHODID_GET_MEDICAL_RECORD = 5;
+  private static final int METHODID_GET_BY_OUTPATIENT_NO = 6;
+  private static final int METHODID_GET_BY_PATIENT_ID = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -710,6 +791,10 @@ public final class MedicalRecordServiceGrpc {
         case METHODID_UPDATE_MEDICAL_RECORD:
           serviceImpl.updateMedicalRecord((apollo.medical_record.MedicalRecordOuterClass.MedicalRecord) request,
               (io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>) responseObserver);
+          break;
+        case METHODID_DAILY_UPDATE_STATUS:
+          serviceImpl.dailyUpdateStatus((apollo.medical_record.MedicalRecordOuterClass.MedicalRecord) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_DELETE_MEDICAL_RECORD:
           serviceImpl.deleteMedicalRecord((apollo.medical_record.MedicalRecordOuterClass.DeleteMedicalRecordRequest) request,
@@ -791,6 +876,7 @@ public final class MedicalRecordServiceGrpc {
               .addMethod(getCreateMedicalRecordMethod())
               .addMethod(getGetMedicalRecordListMethod())
               .addMethod(getUpdateMedicalRecordMethod())
+              .addMethod(getDailyUpdateStatusMethod())
               .addMethod(getDeleteMedicalRecordMethod())
               .addMethod(getGetMedicalRecordMethod())
               .addMethod(getGetByOutpatientNoMethod())
