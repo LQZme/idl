@@ -805,6 +805,38 @@
         ]
       }
     },
+    "/openapi/v1/external_consumable/auth/list": {
+      "get": {
+        "summary": "获取机构下授权耗材列表",
+        "operationId": "Openapi_ExternalTreatmentConsumableList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloGetAuthListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/external_treatment_execution_plan/record/invalid": {
       "post": {
         "summary": "作废外治外治执行记录",
@@ -2354,6 +2386,14 @@
                 "manualObservations": {
                   "type": "string",
                   "title": "手工输入 中医\"四诊\"观察结果"
+                },
+                "pulseCondition": {
+                  "type": "string",
+                  "title": "脉象 (多个脉象使用，分割)"
+                },
+                "tongueImage": {
+                  "type": "string",
+                  "title": "舌象 (多个舌象使用，分割)"
                 }
               }
             }
@@ -2926,6 +2966,27 @@
     }
   },
   "definitions": {
+    "GetAuthListResponseGetAuthListItem": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "code(唯一)"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "类型"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        }
+      }
+    },
     "apollomechanism_configConfigItems": {
       "type": "object",
       "properties": {
@@ -5280,6 +5341,14 @@
         "manualObservations": {
           "type": "string",
           "title": "手工输入 中医\"四诊\"观察结果"
+        },
+        "pulseCondition": {
+          "type": "string",
+          "title": "脉象 (多个脉象使用，分割)"
+        },
+        "tongueImage": {
+          "type": "string",
+          "title": "舌象 (多个舌象使用，分割)"
         }
       }
     },
@@ -6775,6 +6844,14 @@
         "manualObservations": {
           "type": "string",
           "title": "手工输入 中医\"四诊\"观察结果"
+        },
+        "pulseCondition": {
+          "type": "string",
+          "title": "脉象 (多个脉象使用，分割)"
+        },
+        "tongueImage": {
+          "type": "string",
+          "title": "舌象 (多个舌象使用，分割)"
         }
       }
     },
@@ -9415,6 +9492,18 @@
       },
       "title": "生命能量5s疗法和九象5S特色调理"
     },
+    "thalloGetAuthListResponse": {
+      "type": "object",
+      "properties": {
+        "itemList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/GetAuthListResponseGetAuthListItem"
+          }
+        }
+      }
+    },
     "thalloInvalidRequest": {
       "type": "object",
       "properties": {
@@ -9878,6 +9967,19 @@
       },
       "title": "认证结果"
     },
+    "v1BotCheck": {
+      "type": "object",
+      "properties": {
+        "check_id": {
+          "type": "string",
+          "title": "检查号 舌面诊断 传 requestId；机器人头面 传 checkId"
+        },
+        "algo_version": {
+          "type": "string",
+          "title": "算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE"
+        }
+      }
+    },
     "v1CreateOrganizationReq": {
       "type": "object",
       "properties": {
@@ -10234,6 +10336,14 @@
         "content": {
           "$ref": "#/definitions/open_consultationContent",
           "title": "消息内容"
+        },
+        "bot_checks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/v1BotCheck"
+          },
+          "title": "机器人检查信息"
         },
         "mechanism_code": {
           "type": "string",

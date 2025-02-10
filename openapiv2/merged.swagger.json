@@ -3140,6 +3140,38 @@
 				]
 			}
 		},
+		"/openapi/v1/external_consumable/auth/list": {
+			"get": {
+				"operationId": "Openapi_ExternalTreatmentConsumableList",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloGetAuthListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构下授权耗材列表",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/external_treatment_execution_plan": {
 			"post": {
 				"operationId": "OpenApiService_ExternalTreatmentExecPlanCreate",
@@ -4713,6 +4745,10 @@
 									"title": "医嘱备注信息",
 									"type": "string"
 								},
+								"pulseCondition": {
+									"title": "脉象 (多个脉象使用，分割)",
+									"type": "string"
+								},
 								"receptionDoctorId": {
 									"title": "接诊医生id",
 									"type": "string"
@@ -4748,6 +4784,10 @@
 									"format": "double",
 									"title": "体温",
 									"type": "number"
+								},
+								"tongueImage": {
+									"title": "舌象 (多个舌象使用，分割)",
+									"type": "string"
 								},
 								"weight": {
 									"format": "double",
@@ -20555,6 +20595,195 @@
 				]
 			}
 		},
+		"/v1/protocol_prescription/getFrequencyList": {
+			"get": {
+				"operationId": "ProtocolPrescriptionService_GetFrequencyList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaFrequencyListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "频次查询接口",
+				"tags": [
+					"ProtocolPrescriptionService"
+				]
+			}
+		},
+		"/v1/protocol_prescription/getSingle": {
+			"get": {
+				"operationId": "ProtocolPrescriptionService_GetSingle",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaProtocolPrescriptionVOResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取单个记录",
+				"tags": [
+					"ProtocolPrescriptionService"
+				]
+			}
+		},
+		"/v1/protocol_prescription/queryPage": {
+			"post": {
+				"operationId": "ProtocolPrescriptionService_QueryPage",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaProtocolPrescriptionPageRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaProtocolPrescriptionPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "出库列表单分页查询接口",
+				"tags": [
+					"ProtocolPrescriptionService"
+				]
+			}
+		},
+		"/v1/protocol_prescription/saveData": {
+			"post": {
+				"operationId": "ProtocolPrescriptionService_SaveData",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaProtocolPrescriptionAddRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "添加协定方",
+				"tags": [
+					"ProtocolPrescriptionService"
+				]
+			}
+		},
+		"/v1/protocol_prescription/updateData": {
+			"put": {
+				"operationId": "ProtocolPrescriptionService_UpdateData",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaProtocolPrescriptionModifyRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新协定方",
+				"tags": [
+					"ProtocolPrescriptionService"
+				]
+			}
+		},
+		"/v1/protocol_prescription/{id}": {
+			"delete": {
+				"operationId": "ProtocolPrescriptionService_DeleteProtocolPrescription",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除协定方",
+				"tags": [
+					"ProtocolPrescriptionService"
+				]
+			}
+		},
 		"/v1/qibo/chief_complaint/split_word": {
 			"post": {
 				"operationId": "QiboConsultationService_ChiefComplaintSplitWord",
@@ -33715,6 +33944,36 @@
 			},
 			"type": "object"
 		},
+		"gaeaFrequencyListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaFrequencyVOResponse",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaFrequencyVOResponse": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaGetCollectedPrescriptionResponse": {
 			"properties": {
 				"items": {
@@ -35452,6 +35711,534 @@
 		"gaeaPrescriptionUpdateStateResponse": {
 			"properties": {
 				"err_msg": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaProtocolDepartmentAddDtO": {
+			"properties": {
+				"code": {
+					"title": "科室编码",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"name": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"protocolPrescriptionId": {
+					"format": "int32",
+					"title": "协定处方id",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaProtocolDepartmentVO": {
+			"properties": {
+				"code": {
+					"title": "科室编码",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"name": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"protocolPrescriptionId": {
+					"format": "int32",
+					"title": "协定处方id",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaProtocolDrugAddDtO": {
+			"properties": {
+				"code": {
+					"title": "药材编码",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"machiningType": {
+					"title": "加工类型",
+					"type": "string"
+				},
+				"name": {
+					"title": "药材名称",
+					"type": "string"
+				},
+				"protocolPrescriptionId": {
+					"format": "int32",
+					"title": "协定处方id",
+					"type": "integer"
+				},
+				"quantity": {
+					"title": "药材数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaProtocolDrugVO": {
+			"properties": {
+				"code": {
+					"title": "药材编码",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"machiningType": {
+					"title": "加工类型",
+					"type": "string"
+				},
+				"name": {
+					"title": "药材名称",
+					"type": "string"
+				},
+				"protocolPrescriptionId": {
+					"format": "int32",
+					"title": "协定处方id",
+					"type": "integer"
+				},
+				"quantity": {
+					"title": "药材数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaProtocolPrescriptionAddRequest": {
+			"properties": {
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"departmentList": {
+					"items": {
+						"$ref": "#/definitions/gaeaProtocolDepartmentAddDtO",
+						"type": "object"
+					},
+					"title": "部门数据集合",
+					"type": "array"
+				},
+				"diseaseList": {
+					"items": {
+						"$ref": "#/definitions/gaeaProtocolTmcDiseaseAddDtO",
+						"type": "object"
+					},
+					"title": "中医诊断和证型集合",
+					"type": "array"
+				},
+				"dosage": {
+					"title": "用量",
+					"type": "string"
+				},
+				"drugList": {
+					"items": {
+						"$ref": "#/definitions/gaeaProtocolDrugAddDtO",
+						"type": "object"
+					},
+					"title": "药品集合",
+					"type": "array"
+				},
+				"evidence": {
+					"title": "相关症状",
+					"type": "string"
+				},
+				"frequencyCode": {
+					"title": "频次编码",
+					"type": "string"
+				},
+				"mechanismCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanismName": {
+					"title": "机构name",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"remake": {
+					"title": "注意事项",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态， 1启用  -1停用",
+					"type": "integer"
+				},
+				"type": {
+					"title": "处方类型code",
+					"type": "string"
+				},
+				"updateTime": {
+					"title": "修改时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
+					"type": "string"
+				},
+				"usageMethod": {
+					"title": "用法",
+					"type": "string"
+				},
+				"westDiseaseCode": {
+					"title": "西医诊断编码",
+					"type": "string"
+				},
+				"westDiseaseName": {
+					"title": "西医诊断名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaProtocolPrescriptionModifyRequest": {
+			"properties": {
+				"departmentList": {
+					"items": {
+						"$ref": "#/definitions/gaeaProtocolDepartmentAddDtO",
+						"type": "object"
+					},
+					"title": "部门数据集合",
+					"type": "array"
+				},
+				"diseaseList": {
+					"items": {
+						"$ref": "#/definitions/gaeaProtocolTmcDiseaseAddDtO",
+						"type": "object"
+					},
+					"title": "中医诊断和证型集合",
+					"type": "array"
+				},
+				"dosage": {
+					"title": "用量",
+					"type": "string"
+				},
+				"drugList": {
+					"items": {
+						"$ref": "#/definitions/gaeaProtocolDrugAddDtO",
+						"type": "object"
+					},
+					"title": "药品集合",
+					"type": "array"
+				},
+				"evidence": {
+					"title": "相关症状",
+					"type": "string"
+				},
+				"frequencyCode": {
+					"title": "频次编码",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"mechanismCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"remake": {
+					"title": "注意事项",
+					"type": "string"
+				},
+				"type": {
+					"title": "处方类型code",
+					"type": "string"
+				},
+				"updateTime": {
+					"title": "修改时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
+					"type": "string"
+				},
+				"usageMethod": {
+					"title": "用法",
+					"type": "string"
+				},
+				"westDiseaseCode": {
+					"title": "西医诊断编码",
+					"type": "string"
+				},
+				"westDiseaseName": {
+					"title": "西医诊断名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaProtocolPrescriptionPageRequest": {
+			"properties": {
+				"departmentCodeList": {
+					"items": {
+						"type": "string"
+					},
+					"title": "科室code集合",
+					"type": "array"
+				},
+				"mechanismCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"page": {
+					"format": "int32",
+					"title": "分页参数",
+					"type": "integer"
+				},
+				"page_size": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"symptomCodeList": {
+					"items": {
+						"type": "string"
+					},
+					"title": "证型code集合",
+					"type": "array"
+				},
+				"tcmDiseaseCodeList": {
+					"items": {
+						"type": "string"
+					},
+					"title": "中医诊断code集合",
+					"type": "array"
+				},
+				"updateEndTime": {
+					"title": "结束查询时间",
+					"type": "string"
+				},
+				"updateStartTime": {
+					"title": "开始查询时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaProtocolPrescriptionPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaProtocolPrescriptionVOResponse",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaProtocolPrescriptionVOResponse": {
+			"properties": {
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"departmentList": {
+					"items": {
+						"$ref": "#/definitions/gaeaProtocolDepartmentVO",
+						"type": "object"
+					},
+					"title": "部门数据集合",
+					"type": "array"
+				},
+				"diseaseList": {
+					"items": {
+						"$ref": "#/definitions/gaeaProtocolTmcDiseaseVO",
+						"type": "object"
+					},
+					"title": "中医诊断和证型集合",
+					"type": "array"
+				},
+				"dosage": {
+					"title": "用量",
+					"type": "string"
+				},
+				"drugList": {
+					"items": {
+						"$ref": "#/definitions/gaeaProtocolDrugVO",
+						"type": "object"
+					},
+					"title": "药品集合",
+					"type": "array"
+				},
+				"evidence": {
+					"title": "相关症状",
+					"type": "string"
+				},
+				"frequencyCode": {
+					"title": "频次编码",
+					"type": "string"
+				},
+				"frequencyName": {
+					"title": "频次名称",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"mechanismCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanismName": {
+					"title": "机构name",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"remake": {
+					"title": "注意事项",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态， 1启用  -1停用",
+					"type": "integer"
+				},
+				"type": {
+					"title": "处方类型code",
+					"type": "string"
+				},
+				"typeName": {
+					"title": "处方类型名称",
+					"type": "string"
+				},
+				"updateTime": {
+					"title": "修改时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
+					"type": "string"
+				},
+				"usageMethod": {
+					"title": "用法",
+					"type": "string"
+				},
+				"westDiseaseCode": {
+					"title": "西医诊断编码",
+					"type": "string"
+				},
+				"westDiseaseName": {
+					"title": "西医诊断名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaProtocolTmcDiseaseAddDtO": {
+			"properties": {
+				"diseaseCode": {
+					"title": "中医诊断code",
+					"type": "string"
+				},
+				"diseaseName": {
+					"title": "中医诊断name",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"orderNum": {
+					"format": "int32",
+					"title": "诊断展示顺序",
+					"type": "integer"
+				},
+				"protocolPrescriptionId": {
+					"format": "int32",
+					"title": "协定处方id",
+					"type": "integer"
+				},
+				"symptomCode": {
+					"title": "证型code",
+					"type": "string"
+				},
+				"symptomName": {
+					"title": "证型name",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaProtocolTmcDiseaseVO": {
+			"properties": {
+				"diseaseCode": {
+					"title": "中医诊断code",
+					"type": "string"
+				},
+				"diseaseName": {
+					"title": "中医诊断name",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"orderNum": {
+					"format": "int32",
+					"title": "诊断展示顺序",
+					"type": "integer"
+				},
+				"protocolPrescriptionId": {
+					"format": "int32",
+					"title": "协定处方id",
+					"type": "integer"
+				},
+				"symptomCode": {
+					"title": "证型code",
+					"type": "string"
+				},
+				"symptomName": {
+					"title": "证型name",
 					"type": "string"
 				}
 			},
@@ -39158,6 +39945,10 @@
 					"title": "医嘱备注信息",
 					"type": "string"
 				},
+				"pulseCondition": {
+					"title": "脉象 (多个脉象使用，分割)",
+					"type": "string"
+				},
 				"receptionDoctorId": {
 					"title": "接诊医生id",
 					"type": "string"
@@ -39193,6 +39984,10 @@
 					"format": "double",
 					"title": "体温",
 					"type": "number"
+				},
+				"tongueImage": {
+					"title": "舌象 (多个舌象使用，分割)",
+					"type": "string"
 				},
 				"weight": {
 					"format": "double",
@@ -43404,6 +44199,10 @@
 					"title": "医嘱备注信息",
 					"type": "string"
 				},
+				"pulseCondition": {
+					"title": "脉象 (多个脉象使用，分割)",
+					"type": "string"
+				},
 				"receptionDoctorId": {
 					"title": "接诊医生id",
 					"type": "string"
@@ -43439,6 +44238,10 @@
 					"format": "double",
 					"title": "体温",
 					"type": "number"
+				},
+				"tongueImage": {
+					"title": "舌象 (多个舌象使用，分割)",
+					"type": "string"
 				},
 				"updateTime": {
 					"title": "更新时间",
@@ -47350,6 +48153,10 @@
 					"title": "医嘱备注信息",
 					"type": "string"
 				},
+				"pulseCondition": {
+					"title": "脉象 (多个脉象使用，分割)",
+					"type": "string"
+				},
 				"receptionDoctorId": {
 					"title": "接诊医生id",
 					"type": "string"
@@ -47385,6 +48192,10 @@
 					"format": "double",
 					"title": "体温",
 					"type": "number"
+				},
+				"tongueImage": {
+					"title": "舌象 (多个舌象使用，分割)",
+					"type": "string"
 				},
 				"weight": {
 					"format": "double",
@@ -54129,6 +54940,17 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationAcupoint": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationCheckInfo": {
 			"properties": {
 				"check_id": {
@@ -54175,6 +54997,19 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationChineseDiseaseName": {
+			"properties": {
+				"id": {
+					"title": "id",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationConsultationRequest": {
 			"properties": {
 				"age": {
@@ -54183,6 +55018,14 @@
 				},
 				"ai_recommend": {
 					"type": "boolean"
+				},
+				"chinese_disease_name": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationChineseDiseaseName",
+						"type": "object"
+					},
+					"title": "中医病名",
+					"type": "array"
 				},
 				"content": {
 					"items": {
@@ -54209,6 +55052,10 @@
 						"type": "string"
 					},
 					"type": "array"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
 				},
 				"operation_status": {
 					"items": {
@@ -54241,6 +55088,14 @@
 						"type": "object"
 					},
 					"title": "首次发送时为空数组",
+					"type": "array"
+				},
+				"symptom": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationSymptom",
+						"type": "object"
+					},
+					"title": "证型",
 					"type": "array"
 				},
 				"tongue": {
@@ -54318,6 +55173,45 @@
 				},
 				"name": {
 					"title": "名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationExternalTreatment": {
+			"properties": {
+				"disease": {
+					"title": "病名",
+					"type": "string"
+				},
+				"main_acupoint": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationAcupoint",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"matching_acupoint": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationAcupoint",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"recommend_action": {
+					"type": "string"
+				},
+				"recommend_course": {
+					"type": "string"
+				},
+				"remark": {
+					"type": "string"
+				},
+				"source": {
 					"type": "string"
 				}
 			},
@@ -54488,7 +55382,8 @@
 				},
 				"external_treatment": {
 					"items": {
-						"type": "string"
+						"$ref": "#/definitions/qibo_consultationExternalTreatment",
+						"type": "object"
 					},
 					"title": "外治方案",
 					"type": "array"
@@ -54518,6 +55413,14 @@
 						"type": "object"
 					},
 					"title": "处方信息",
+					"type": "array"
+				},
+				"protocol_prescription_info": {
+					"items": {
+						"$ref": "#/definitions/gaeaProtocolPrescriptionVOResponse",
+						"type": "object"
+					},
+					"title": "协定方信息",
 					"type": "array"
 				},
 				"provenance": {
@@ -54601,6 +55504,19 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationSymptom": {
+			"properties": {
+				"id": {
+					"title": "id",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationTreatmentRecommendResponse": {
 			"properties": {
 				"ai_recommend": {
@@ -54608,6 +55524,14 @@
 						"$ref": "#/definitions/qibo_consultationRecommend",
 						"type": "object"
 					},
+					"type": "array"
+				},
+				"initial_diagnosis": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationRecommend",
+						"type": "object"
+					},
+					"title": "初诊结果",
 					"type": "array"
 				},
 				"similar_medical_recommend": {
@@ -59052,6 +59976,19 @@
 			"title": "认证结果",
 			"type": "object"
 		},
+		"v1BotCheck": {
+			"properties": {
+				"algo_version": {
+					"title": "算法版本号 舌诊基础版本：ROBOT_TONGUE_BASIC，舌诊专业版：ROBOT_TONGUE_PROFESSIONAL，机器人头面：ROBOT_FACE",
+					"type": "string"
+				},
+				"check_id": {
+					"title": "检查号 舌面诊断 传 requestId；机器人头面 传 checkId",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"v1CreateOrganizationReq": {
 			"properties": {
 				"code": {
@@ -59391,6 +60328,14 @@
 				"action": {
 					"title": "业务标识：list获取对话信息列表 next对话 submit生成电子病历 diagnosis诊断 reset删除对话记录 end结束对话",
 					"type": "string"
+				},
+				"bot_checks": {
+					"items": {
+						"$ref": "#/definitions/v1BotCheck",
+						"type": "object"
+					},
+					"title": "机器人检查信息",
+					"type": "array"
 				},
 				"content": {
 					"$ref": "#/definitions/open_consultationContent",
