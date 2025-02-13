@@ -2656,6 +2656,13 @@
 						"name": "checkSource",
 						"required": false,
 						"type": "integer"
+					},
+					{
+						"description": "触发重新生成业务方 web",
+						"in": "query",
+						"name": "resetSource",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -29975,6 +29982,10 @@
 				"checkStatus": {
 					"format": "int64",
 					"title": "检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+					"type": "string"
+				},
+				"resetSource": {
+					"title": "触发重新生成业务方 web",
 					"type": "string"
 				}
 			},
