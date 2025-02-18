@@ -60,9 +60,12 @@
     "multiple_diagnostic_mergingCheckInfo": {
       "type": "object",
       "properties": {
-        "check_id": {
-          "type": "string",
-          "title": "检查号"
+        "check_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "检查号列表"
         },
         "status": {
           "type": "string",

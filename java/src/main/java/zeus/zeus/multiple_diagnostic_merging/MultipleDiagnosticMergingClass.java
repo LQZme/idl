@@ -1770,23 +1770,44 @@ public final class MultipleDiagnosticMergingClass {
 
     /**
      * <pre>
-     * 检查号
+     * 检查号列表
      * </pre>
      *
-     * <code>string check_id = 1;</code>
-     * @return The checkId.
+     * <code>repeated string check_ids = 1;</code>
+     * @return A list containing the checkIds.
      */
-    java.lang.String getCheckId();
+    java.util.List<java.lang.String>
+        getCheckIdsList();
     /**
      * <pre>
-     * 检查号
+     * 检查号列表
      * </pre>
      *
-     * <code>string check_id = 1;</code>
-     * @return The bytes for checkId.
+     * <code>repeated string check_ids = 1;</code>
+     * @return The count of checkIds.
+     */
+    int getCheckIdsCount();
+    /**
+     * <pre>
+     * 检查号列表
+     * </pre>
+     *
+     * <code>repeated string check_ids = 1;</code>
+     * @param index The index of the element to return.
+     * @return The checkIds at the given index.
+     */
+    java.lang.String getCheckIds(int index);
+    /**
+     * <pre>
+     * 检查号列表
+     * </pre>
+     *
+     * <code>repeated string check_ids = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the checkIds at the given index.
      */
     com.google.protobuf.ByteString
-        getCheckIdBytes();
+        getCheckIdsBytes(int index);
 
     /**
      * <pre>
@@ -1851,7 +1872,8 @@ public final class MultipleDiagnosticMergingClass {
       super(builder);
     }
     private CheckInfo() {
-      checkId_ = "";
+      checkIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       inspectTypeCode_ = "";
       inspectProjectCode_ = "";
     }
@@ -1876,51 +1898,57 @@ public final class MultipleDiagnosticMergingClass {
               zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CheckInfo.class, zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CheckInfo.Builder.class);
     }
 
-    public static final int CHECK_ID_FIELD_NUMBER = 1;
+    public static final int CHECK_IDS_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object checkId_ = "";
+    private com.google.protobuf.LazyStringArrayList checkIds_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
-     * 检查号
+     * 检查号列表
      * </pre>
      *
-     * <code>string check_id = 1;</code>
-     * @return The checkId.
+     * <code>repeated string check_ids = 1;</code>
+     * @return A list containing the checkIds.
      */
-    @java.lang.Override
-    public java.lang.String getCheckId() {
-      java.lang.Object ref = checkId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        checkId_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getCheckIdsList() {
+      return checkIds_;
     }
     /**
      * <pre>
-     * 检查号
+     * 检查号列表
      * </pre>
      *
-     * <code>string check_id = 1;</code>
-     * @return The bytes for checkId.
+     * <code>repeated string check_ids = 1;</code>
+     * @return The count of checkIds.
      */
-    @java.lang.Override
+    public int getCheckIdsCount() {
+      return checkIds_.size();
+    }
+    /**
+     * <pre>
+     * 检查号列表
+     * </pre>
+     *
+     * <code>repeated string check_ids = 1;</code>
+     * @param index The index of the element to return.
+     * @return The checkIds at the given index.
+     */
+    public java.lang.String getCheckIds(int index) {
+      return checkIds_.get(index);
+    }
+    /**
+     * <pre>
+     * 检查号列表
+     * </pre>
+     *
+     * <code>repeated string check_ids = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the checkIds at the given index.
+     */
     public com.google.protobuf.ByteString
-        getCheckIdBytes() {
-      java.lang.Object ref = checkId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        checkId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getCheckIdsBytes(int index) {
+      return checkIds_.getByteString(index);
     }
 
     public static final int STATUS_FIELD_NUMBER = 2;
@@ -2046,8 +2074,8 @@ public final class MultipleDiagnosticMergingClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
+      for (int i = 0; i < checkIds_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkIds_.getRaw(i));
       }
       if (status_ != 0L) {
         output.writeInt64(2, status_);
@@ -2067,8 +2095,13 @@ public final class MultipleDiagnosticMergingClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < checkIds_.size(); i++) {
+          dataSize += computeStringSizeNoTag(checkIds_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getCheckIdsList().size();
       }
       if (status_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -2095,8 +2128,8 @@ public final class MultipleDiagnosticMergingClass {
       }
       zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CheckInfo other = (zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CheckInfo) obj;
 
-      if (!getCheckId()
-          .equals(other.getCheckId())) return false;
+      if (!getCheckIdsList()
+          .equals(other.getCheckIdsList())) return false;
       if (getStatus()
           != other.getStatus()) return false;
       if (!getInspectTypeCode()
@@ -2114,8 +2147,10 @@ public final class MultipleDiagnosticMergingClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCheckId().hashCode();
+      if (getCheckIdsCount() > 0) {
+        hash = (37 * hash) + CHECK_IDS_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckIdsList().hashCode();
+      }
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getStatus());
@@ -2254,7 +2289,8 @@ public final class MultipleDiagnosticMergingClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        checkId_ = "";
+        checkIds_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         status_ = 0L;
         inspectTypeCode_ = "";
         inspectProjectCode_ = "";
@@ -2292,7 +2328,8 @@ public final class MultipleDiagnosticMergingClass {
       private void buildPartial0(zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CheckInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.checkId_ = checkId_;
+          checkIds_.makeImmutable();
+          result.checkIds_ = checkIds_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.status_ = status_;
@@ -2349,9 +2386,14 @@ public final class MultipleDiagnosticMergingClass {
 
       public Builder mergeFrom(zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CheckInfo other) {
         if (other == zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CheckInfo.getDefaultInstance()) return this;
-        if (!other.getCheckId().isEmpty()) {
-          checkId_ = other.checkId_;
-          bitField0_ |= 0x00000001;
+        if (!other.checkIds_.isEmpty()) {
+          if (checkIds_.isEmpty()) {
+            checkIds_ = other.checkIds_;
+            bitField0_ |= 0x00000001;
+          } else {
+            ensureCheckIdsIsMutable();
+            checkIds_.addAll(other.checkIds_);
+          }
           onChanged();
         }
         if (other.getStatus() != 0L) {
@@ -2394,8 +2436,9 @@ public final class MultipleDiagnosticMergingClass {
                 done = true;
                 break;
               case 10: {
-                checkId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureCheckIdsIsMutable();
+                checkIds_.add(s);
                 break;
               } // case 10
               case 16: {
@@ -2430,93 +2473,148 @@ public final class MultipleDiagnosticMergingClass {
       }
       private int bitField0_;
 
-      private java.lang.Object checkId_ = "";
-      /**
-       * <pre>
-       * 检查号
-       * </pre>
-       *
-       * <code>string check_id = 1;</code>
-       * @return The checkId.
-       */
-      public java.lang.String getCheckId() {
-        java.lang.Object ref = checkId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          checkId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList checkIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureCheckIdsIsMutable() {
+        if (!checkIds_.isModifiable()) {
+          checkIds_ = new com.google.protobuf.LazyStringArrayList(checkIds_);
         }
+        bitField0_ |= 0x00000001;
       }
       /**
        * <pre>
-       * 检查号
+       * 检查号列表
        * </pre>
        *
-       * <code>string check_id = 1;</code>
-       * @return The bytes for checkId.
+       * <code>repeated string check_ids = 1;</code>
+       * @return A list containing the checkIds.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getCheckIdsList() {
+        checkIds_.makeImmutable();
+        return checkIds_;
+      }
+      /**
+       * <pre>
+       * 检查号列表
+       * </pre>
+       *
+       * <code>repeated string check_ids = 1;</code>
+       * @return The count of checkIds.
+       */
+      public int getCheckIdsCount() {
+        return checkIds_.size();
+      }
+      /**
+       * <pre>
+       * 检查号列表
+       * </pre>
+       *
+       * <code>repeated string check_ids = 1;</code>
+       * @param index The index of the element to return.
+       * @return The checkIds at the given index.
+       */
+      public java.lang.String getCheckIds(int index) {
+        return checkIds_.get(index);
+      }
+      /**
+       * <pre>
+       * 检查号列表
+       * </pre>
+       *
+       * <code>repeated string check_ids = 1;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the checkIds at the given index.
        */
       public com.google.protobuf.ByteString
-          getCheckIdBytes() {
-        java.lang.Object ref = checkId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          checkId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getCheckIdsBytes(int index) {
+        return checkIds_.getByteString(index);
       }
       /**
        * <pre>
-       * 检查号
+       * 检查号列表
        * </pre>
        *
-       * <code>string check_id = 1;</code>
-       * @param value The checkId to set.
+       * <code>repeated string check_ids = 1;</code>
+       * @param index The index to set the value at.
+       * @param value The checkIds to set.
        * @return This builder for chaining.
        */
-      public Builder setCheckId(
-          java.lang.String value) {
+      public Builder setCheckIds(
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        checkId_ = value;
+        ensureCheckIdsIsMutable();
+        checkIds_.set(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 检查号
+       * 检查号列表
        * </pre>
        *
-       * <code>string check_id = 1;</code>
+       * <code>repeated string check_ids = 1;</code>
+       * @param value The checkIds to add.
        * @return This builder for chaining.
        */
-      public Builder clearCheckId() {
-        checkId_ = getDefaultInstance().getCheckId();
-        bitField0_ = (bitField0_ & ~0x00000001);
+      public Builder addCheckIds(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureCheckIdsIsMutable();
+        checkIds_.add(value);
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 检查号
+       * 检查号列表
        * </pre>
        *
-       * <code>string check_id = 1;</code>
-       * @param value The bytes for checkId to set.
+       * <code>repeated string check_ids = 1;</code>
+       * @param values The checkIds to add.
        * @return This builder for chaining.
        */
-      public Builder setCheckIdBytes(
+      public Builder addAllCheckIds(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureCheckIdsIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, checkIds_);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查号列表
+       * </pre>
+       *
+       * <code>repeated string check_ids = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckIds() {
+        checkIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000001);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查号列表
+       * </pre>
+       *
+       * <code>repeated string check_ids = 1;</code>
+       * @param value The bytes of the checkIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addCheckIdsBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        checkId_ = value;
+        ensureCheckIdsIsMutable();
+        checkIds_.add(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -3534,21 +3632,21 @@ public final class MultipleDiagnosticMergingClass {
       "\005items\030\001 \003(\0132+.zeus.multiple_diagnostic_" +
       "merging.CheckInfo\022?\n\006record\030\002 \001(\0132/.zeus" +
       ".multiple_diagnostic_merging.MedicalReco" +
-      "rd\"f\n\tCheckInfo\022\020\n\010check_id\030\001 \001(\t\022\016\n\006sta" +
-      "tus\030\002 \001(\003\022\031\n\021inspect_type_code\030\003 \001(\t\022\034\n\024" +
-      "inspect_project_code\030\004 \001(\t\"Z\n\rMedicalRec" +
-      "ord\022\031\n\021systolic_pressure\030\001 \001(\003\022\032\n\022diasto" +
-      "lic_pressure\030\002 \001(\003\022\022\n\nheart_rate\030\003 \001(\0032\336" +
-      "\001\n MultipleDiagnosticMergingService\022\271\001\n\r" +
-      "GetLastChecks\022<.zeus.multiple_diagnostic" +
-      "_merging.GetLastChecksStatusRequest\032=.ze" +
-      "us.multiple_diagnostic_merging.GetLastCh" +
-      "ecksStatusResponse\"+\202\323\344\223\002%\022#/v1/multiple" +
-      "_diagnostic/last_checksB\206\001\n zeus.multipl" +
-      "e_diagnostic_mergingB\036MultipleDiagnostic" +
-      "MergingClassZBgitlab.yzygs.com/physician" +
-      "/idl/go/zeus/multiple_diagnostic_merging" +
-      "b\006proto3"
+      "rd\"g\n\tCheckInfo\022\021\n\tcheck_ids\030\001 \003(\t\022\016\n\006st" +
+      "atus\030\002 \001(\003\022\031\n\021inspect_type_code\030\003 \001(\t\022\034\n" +
+      "\024inspect_project_code\030\004 \001(\t\"Z\n\rMedicalRe" +
+      "cord\022\031\n\021systolic_pressure\030\001 \001(\003\022\032\n\022diast" +
+      "olic_pressure\030\002 \001(\003\022\022\n\nheart_rate\030\003 \001(\0032" +
+      "\336\001\n MultipleDiagnosticMergingService\022\271\001\n" +
+      "\rGetLastChecks\022<.zeus.multiple_diagnosti" +
+      "c_merging.GetLastChecksStatusRequest\032=.z" +
+      "eus.multiple_diagnostic_merging.GetLastC" +
+      "hecksStatusResponse\"+\202\323\344\223\002%\022#/v1/multipl" +
+      "e_diagnostic/last_checksB\206\001\n zeus.multip" +
+      "le_diagnostic_mergingB\036MultipleDiagnosti" +
+      "cMergingClassZBgitlab.yzygs.com/physicia" +
+      "n/idl/go/zeus/multiple_diagnostic_mergin" +
+      "gb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3572,7 +3670,7 @@ public final class MultipleDiagnosticMergingClass {
     internal_static_zeus_multiple_diagnostic_merging_CheckInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_multiple_diagnostic_merging_CheckInfo_descriptor,
-        new java.lang.String[] { "CheckId", "Status", "InspectTypeCode", "InspectProjectCode", });
+        new java.lang.String[] { "CheckIds", "Status", "InspectTypeCode", "InspectProjectCode", });
     internal_static_zeus_multiple_diagnostic_merging_MedicalRecord_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_zeus_multiple_diagnostic_merging_MedicalRecord_fieldAccessorTable = new

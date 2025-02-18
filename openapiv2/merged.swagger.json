@@ -51679,9 +51679,12 @@
 		},
 		"multiple_diagnostic_mergingCheckInfo": {
 			"properties": {
-				"check_id": {
-					"title": "检查号",
-					"type": "string"
+				"check_ids": {
+					"items": {
+						"type": "string"
+					},
+					"title": "检查号列表",
+					"type": "array"
 				},
 				"inspect_project_code": {
 					"title": "检查项目编码",

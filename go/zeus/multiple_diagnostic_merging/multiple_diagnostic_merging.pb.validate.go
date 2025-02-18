@@ -329,8 +329,6 @@ func (m *CheckInfo) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for CheckId
-
 	// no validation rules for Status
 
 	// no validation rules for InspectTypeCode
