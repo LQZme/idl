@@ -445,6 +445,8 @@ func (m *PatientArchives) validate(all bool) error {
 
 	// no validation rules for Age
 
+	// no validation rules for HuiyiStatus
+
 	if len(errors) > 0 {
 		return PatientArchivesMultiError(errors)
 	}

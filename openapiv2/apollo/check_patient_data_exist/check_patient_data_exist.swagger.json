@@ -301,6 +301,11 @@
           "type": "string",
           "format": "int64",
           "title": "年龄"
+        },
+        "huiyi_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是"
         }
       }
     },

@@ -53291,6 +53291,11 @@
 					"title": "户籍地址（补充）",
 					"type": "string"
 				},
+				"huiyi_status": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是",
+					"type": "string"
+				},
 				"id_card_code": {
 					"title": "身份证号",
 					"type": "string"
