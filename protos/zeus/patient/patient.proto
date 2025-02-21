@@ -158,6 +158,7 @@ message PatientArchives {
   //-----------------
   string visit_record = 44; // 就诊记录
   int64 age = 45; // 年龄
+  int64  huiyi_status = 58; //惠医保标识 -1为否 1为是
 }
 
 
