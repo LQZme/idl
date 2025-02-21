@@ -13667,6 +13667,58 @@
 				]
 			}
 		},
+		"/v1/hmb/insured_status": {
+			"get": {
+				"operationId": "HmbService_GetInsuredStatus",
+				"parameters": [
+					{
+						"description": "投保年度",
+						"in": "query",
+						"name": "insured_date",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "投保人姓名",
+						"in": "query",
+						"name": "insured_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "投保人身份证类型编码",
+						"in": "query",
+						"name": "insurance_id_type_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "投保人身份证",
+						"in": "query",
+						"name": "insurance_id_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/hmbResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"HmbService"
+				]
+			}
+		},
 		"/v1/hospital_dock/prescription_and_pdf": {
 			"get": {
 				"operationId": "HospitalDockService_GetPrescriptionAndPdf",
@@ -37291,6 +37343,16 @@
 			],
 			"title": "- NONE: 无类型，筛选时用到，表示type不加where条件\n - INTERNAL: 站内信\n - SMS: 短信",
 			"type": "string"
+		},
+		"hmbResponse": {
+			"properties": {
+				"is_insured": {
+					"format": "int64",
+					"title": "投保状态 -1-未投保 1-已投保",
+					"type": "string"
+				}
+			},
+			"type": "object"
 		},
 		"hospital_dockGetPrescriptionAndPdfResponse": {
 			"properties": {
