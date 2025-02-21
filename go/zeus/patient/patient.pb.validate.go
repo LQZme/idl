@@ -1066,6 +1066,8 @@ func (m *Patient) validate(all bool) error {
 
 	// no validation rules for PermanentResidence
 
+	// no validation rules for HuiyiStatus
+
 	if len(errors) > 0 {
 		return PatientMultiError(errors)
 	}

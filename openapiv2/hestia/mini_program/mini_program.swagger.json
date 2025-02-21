@@ -958,6 +958,11 @@
         "money": {
           "type": "string",
           "title": "缴费金额"
+        },
+        "huiyiStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是"
         }
       },
       "title": "检查记录信息"

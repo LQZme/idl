@@ -5025,6 +5025,11 @@
 									"title": "门牌号",
 									"type": "string"
 								},
+								"huiyiStatus": {
+									"format": "int64",
+									"title": "惠医保标识 -1为否 1为是",
+									"type": "string"
+								},
 								"id": {
 									"format": "int64",
 									"title": "主键",
@@ -27415,6 +27420,11 @@
 					"title": "性别：1男 2女",
 					"type": "string"
 				},
+				"huiyi_status": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"
@@ -30291,6 +30301,11 @@
 				},
 				"hospitalAreaName": {
 					"title": "病区名称",
+					"type": "string"
+				},
+				"huiyiStatus": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是",
 					"type": "string"
 				},
 				"id": {
@@ -41219,6 +41234,11 @@
 					"title": "门牌号",
 					"type": "string"
 				},
+				"huiyiStatus": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是",
+					"type": "string"
+				},
 				"idCardCode": {
 					"title": "身份证号",
 					"type": "string"
@@ -45948,6 +45968,11 @@
 					"title": "门牌号",
 					"type": "string"
 				},
+				"huiyiStatus": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键",
@@ -49442,6 +49467,11 @@
 					"title": "门牌号",
 					"type": "string"
 				},
+				"huiyiStatus": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键",
@@ -50686,6 +50716,11 @@
 				},
 				"hospital_bed": {
 					"title": "病床号",
+					"type": "string"
+				},
+				"huiyi_status": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是",
 					"type": "string"
 				},
 				"id": {
@@ -53080,6 +53115,11 @@
 					"title": "性别, 1男 2女",
 					"type": "string"
 				},
+				"huiyi_status": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"
@@ -53613,6 +53653,11 @@
 				},
 				"health_card": {
 					"title": "医保卡号",
+					"type": "string"
+				},
+				"huiyi_status": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是",
 					"type": "string"
 				},
 				"id_card": {
