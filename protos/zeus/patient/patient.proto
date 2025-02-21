@@ -208,6 +208,7 @@ message patient {
   string phone = 8;//患者手机号
   string employment = 9; //患者职业编码
   string Permanent_residence = 10; //常住地
+  int64 huiyi_status = 11;  //惠医保标识 -1为否 1为是
 }
 
 message OutpatientMedicalRecordListRequest {

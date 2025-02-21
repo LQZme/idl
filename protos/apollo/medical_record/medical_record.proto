@@ -147,6 +147,7 @@ message MedicalRecord {
   string department = 55; //科室
   string chief_complaint_keyword = 56;
   string four_diagnosis = 57; // 中医四诊
+  int64  huiyi_status = 58; //惠医保标识 -1为否 1为是
 }
 
 message FieldLabel {

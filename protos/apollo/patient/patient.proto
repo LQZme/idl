@@ -122,6 +122,7 @@ message Patient {
   string id_card_type = 25; // 证件号类型
   string updater = 26; // 修改人
   string update_time = 27; // 更新时间
+  int64  huiyi_status = 29; //惠医保标识 -1为否 1为是
 }
 
 //患者关系表

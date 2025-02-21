@@ -219,6 +219,8 @@ message TMedicalRecordUserInfo {
   string domicileCityId = 57;
   //县(区) id
   string domicileCountyId = 58;
+  //惠医保标识 -1为否 1为是
+  int64 huiyiStatus = 59;
 }
 
 
@@ -346,6 +348,8 @@ message CreateTMedicalRecordUserInfoRequest {
   string domicileCityId = 54;
   //县(区) id
   string domicileCountyId = 55;
+  //惠医保标识 -1为否 1为是
+  optional int64 huiyiStatus = 56;
 }
 
 message CreateTMedicalRecordUserInfoResponse {
@@ -467,6 +471,8 @@ message UpdateTMedicalRecordUserInfoRequest {
   string domicileCityId = 55;
   //户籍县(区) id
   string domicileCountyId = 56;
+  //惠医保标识 -1为否 1为是
+  optional int64 huiyiStatus = 57;
 }
 
 message UpdateTMedicalRecordUserInfoResponse {

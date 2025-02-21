@@ -149,6 +149,7 @@ message AppointmentCheckIn {
   string register_phone = 33; // 挂号人手机号
   string classes_name = 34; // 班次
   int64 diagnosis_treatment_sign = 36; // 诊疗标识 1初诊 2复诊
+  int64  huiyi_status = 37; //惠医保标识 -1为否 1为是
 }
 
 message CreateRequest {
