@@ -17195,16 +17195,7 @@ public final class MedicalRecordUserInfo {
      *惠医保标识 -1为否 1为是
      * </pre>
      *
-     * <code>optional int64 huiyiStatus = 56;</code>
-     * @return Whether the huiyiStatus field is set.
-     */
-    boolean hasHuiyiStatus();
-    /**
-     * <pre>
-     *惠医保标识 -1为否 1为是
-     * </pre>
-     *
-     * <code>optional int64 huiyiStatus = 56;</code>
+     * <code>int64 huiyiStatus = 56;</code>
      * @return The huiyiStatus.
      */
     long getHuiyiStatus();
@@ -17299,7 +17290,6 @@ public final class MedicalRecordUserInfo {
               data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest.class, data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest.Builder.class);
     }
 
-    private int bitField0_;
     public static final int PATIENTID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object patientId_ = "";
@@ -19892,19 +19882,7 @@ public final class MedicalRecordUserInfo {
      *惠医保标识 -1为否 1为是
      * </pre>
      *
-     * <code>optional int64 huiyiStatus = 56;</code>
-     * @return Whether the huiyiStatus field is set.
-     */
-    @java.lang.Override
-    public boolean hasHuiyiStatus() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <pre>
-     *惠医保标识 -1为否 1为是
-     * </pre>
-     *
-     * <code>optional int64 huiyiStatus = 56;</code>
+     * <code>int64 huiyiStatus = 56;</code>
      * @return The huiyiStatus.
      */
     @java.lang.Override
@@ -20091,7 +20069,7 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCountyId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 55, domicileCountyId_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (huiyiStatus_ != 0L) {
         output.writeInt64(56, huiyiStatus_);
       }
       getUnknownFields().writeTo(output);
@@ -20268,7 +20246,7 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCountyId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(55, domicileCountyId_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (huiyiStatus_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(56, huiyiStatus_);
       }
@@ -20397,11 +20375,8 @@ public final class MedicalRecordUserInfo {
           .equals(other.getDomicileCityId())) return false;
       if (!getDomicileCountyId()
           .equals(other.getDomicileCountyId())) return false;
-      if (hasHuiyiStatus() != other.hasHuiyiStatus()) return false;
-      if (hasHuiyiStatus()) {
-        if (getHuiyiStatus()
-            != other.getHuiyiStatus()) return false;
-      }
+      if (getHuiyiStatus()
+          != other.getHuiyiStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -20523,11 +20498,9 @@ public final class MedicalRecordUserInfo {
       hash = (53 * hash) + getDomicileCityId().hashCode();
       hash = (37 * hash) + DOMICILECOUNTYID_FIELD_NUMBER;
       hash = (53 * hash) + getDomicileCountyId().hashCode();
-      if (hasHuiyiStatus()) {
-        hash = (37 * hash) + HUIYISTATUS_FIELD_NUMBER;
-        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-            getHuiyiStatus());
-      }
+      hash = (37 * hash) + HUIYISTATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getHuiyiStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -20919,12 +20892,9 @@ public final class MedicalRecordUserInfo {
         if (((from_bitField1_ & 0x00400000) != 0)) {
           result.domicileCountyId_ = domicileCountyId_;
         }
-        int to_bitField0_ = 0;
         if (((from_bitField1_ & 0x00800000) != 0)) {
           result.huiyiStatus_ = huiyiStatus_;
-          to_bitField0_ |= 0x00000001;
         }
-        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -21246,7 +21216,7 @@ public final class MedicalRecordUserInfo {
           bitField1_ |= 0x00400000;
           onChanged();
         }
-        if (other.hasHuiyiStatus()) {
+        if (other.getHuiyiStatus() != 0L) {
           setHuiyiStatus(other.getHuiyiStatus());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -26639,19 +26609,7 @@ public final class MedicalRecordUserInfo {
        *惠医保标识 -1为否 1为是
        * </pre>
        *
-       * <code>optional int64 huiyiStatus = 56;</code>
-       * @return Whether the huiyiStatus field is set.
-       */
-      @java.lang.Override
-      public boolean hasHuiyiStatus() {
-        return ((bitField1_ & 0x00800000) != 0);
-      }
-      /**
-       * <pre>
-       *惠医保标识 -1为否 1为是
-       * </pre>
-       *
-       * <code>optional int64 huiyiStatus = 56;</code>
+       * <code>int64 huiyiStatus = 56;</code>
        * @return The huiyiStatus.
        */
       @java.lang.Override
@@ -26663,7 +26621,7 @@ public final class MedicalRecordUserInfo {
        *惠医保标识 -1为否 1为是
        * </pre>
        *
-       * <code>optional int64 huiyiStatus = 56;</code>
+       * <code>int64 huiyiStatus = 56;</code>
        * @param value The huiyiStatus to set.
        * @return This builder for chaining.
        */
@@ -26679,7 +26637,7 @@ public final class MedicalRecordUserInfo {
        *惠医保标识 -1为否 1为是
        * </pre>
        *
-       * <code>optional int64 huiyiStatus = 56;</code>
+       * <code>int64 huiyiStatus = 56;</code>
        * @return This builder for chaining.
        */
       public Builder clearHuiyiStatus() {
@@ -28367,16 +28325,7 @@ public final class MedicalRecordUserInfo {
      *惠医保标识 -1为否 1为是
      * </pre>
      *
-     * <code>optional int64 huiyiStatus = 57;</code>
-     * @return Whether the huiyiStatus field is set.
-     */
-    boolean hasHuiyiStatus();
-    /**
-     * <pre>
-     *惠医保标识 -1为否 1为是
-     * </pre>
-     *
-     * <code>optional int64 huiyiStatus = 57;</code>
+     * <code>int64 huiyiStatus = 57;</code>
      * @return The huiyiStatus.
      */
     long getHuiyiStatus();
@@ -28471,7 +28420,6 @@ public final class MedicalRecordUserInfo {
               data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest.class, data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest.Builder.class);
     }
 
-    private int bitField0_;
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
@@ -31079,19 +31027,7 @@ public final class MedicalRecordUserInfo {
      *惠医保标识 -1为否 1为是
      * </pre>
      *
-     * <code>optional int64 huiyiStatus = 57;</code>
-     * @return Whether the huiyiStatus field is set.
-     */
-    @java.lang.Override
-    public boolean hasHuiyiStatus() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <pre>
-     *惠医保标识 -1为否 1为是
-     * </pre>
-     *
-     * <code>optional int64 huiyiStatus = 57;</code>
+     * <code>int64 huiyiStatus = 57;</code>
      * @return The huiyiStatus.
      */
     @java.lang.Override
@@ -31281,7 +31217,7 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCountyId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 56, domicileCountyId_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (huiyiStatus_ != 0L) {
         output.writeInt64(57, huiyiStatus_);
       }
       getUnknownFields().writeTo(output);
@@ -31462,7 +31398,7 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCountyId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(56, domicileCountyId_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (huiyiStatus_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(57, huiyiStatus_);
       }
@@ -31593,11 +31529,8 @@ public final class MedicalRecordUserInfo {
           .equals(other.getDomicileCityId())) return false;
       if (!getDomicileCountyId()
           .equals(other.getDomicileCountyId())) return false;
-      if (hasHuiyiStatus() != other.hasHuiyiStatus()) return false;
-      if (hasHuiyiStatus()) {
-        if (getHuiyiStatus()
-            != other.getHuiyiStatus()) return false;
-      }
+      if (getHuiyiStatus()
+          != other.getHuiyiStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -31722,11 +31655,9 @@ public final class MedicalRecordUserInfo {
       hash = (53 * hash) + getDomicileCityId().hashCode();
       hash = (37 * hash) + DOMICILECOUNTYID_FIELD_NUMBER;
       hash = (53 * hash) + getDomicileCountyId().hashCode();
-      if (hasHuiyiStatus()) {
-        hash = (37 * hash) + HUIYISTATUS_FIELD_NUMBER;
-        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-            getHuiyiStatus());
-      }
+      hash = (37 * hash) + HUIYISTATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getHuiyiStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -32122,12 +32053,9 @@ public final class MedicalRecordUserInfo {
         if (((from_bitField1_ & 0x00800000) != 0)) {
           result.domicileCountyId_ = domicileCountyId_;
         }
-        int to_bitField0_ = 0;
         if (((from_bitField1_ & 0x01000000) != 0)) {
           result.huiyiStatus_ = huiyiStatus_;
-          to_bitField0_ |= 0x00000001;
         }
-        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -32452,7 +32380,7 @@ public final class MedicalRecordUserInfo {
           bitField1_ |= 0x00800000;
           onChanged();
         }
-        if (other.hasHuiyiStatus()) {
+        if (other.getHuiyiStatus() != 0L) {
           setHuiyiStatus(other.getHuiyiStatus());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -37894,19 +37822,7 @@ public final class MedicalRecordUserInfo {
        *惠医保标识 -1为否 1为是
        * </pre>
        *
-       * <code>optional int64 huiyiStatus = 57;</code>
-       * @return Whether the huiyiStatus field is set.
-       */
-      @java.lang.Override
-      public boolean hasHuiyiStatus() {
-        return ((bitField1_ & 0x01000000) != 0);
-      }
-      /**
-       * <pre>
-       *惠医保标识 -1为否 1为是
-       * </pre>
-       *
-       * <code>optional int64 huiyiStatus = 57;</code>
+       * <code>int64 huiyiStatus = 57;</code>
        * @return The huiyiStatus.
        */
       @java.lang.Override
@@ -37918,7 +37834,7 @@ public final class MedicalRecordUserInfo {
        *惠医保标识 -1为否 1为是
        * </pre>
        *
-       * <code>optional int64 huiyiStatus = 57;</code>
+       * <code>int64 huiyiStatus = 57;</code>
        * @param value The huiyiStatus to set.
        * @return This builder for chaining.
        */
@@ -37934,7 +37850,7 @@ public final class MedicalRecordUserInfo {
        *惠医保标识 -1为否 1为是
        * </pre>
        *
-       * <code>optional int64 huiyiStatus = 57;</code>
+       * <code>int64 huiyiStatus = 57;</code>
        * @return This builder for chaining.
        */
       public Builder clearHuiyiStatus() {
@@ -41533,7 +41449,7 @@ public final class MedicalRecordUserInfo {
       " \001(\003\022\021\n\tpatientId\030\002 \001(\t\"%\n\022UserInfoSubRe" +
       "quest\022\017\n\007thirdId\030\001 \001(\t\"=\n\034RelationshipPa" +
       "tientIdRequest\022\035\n\025relationshipPatientId\030" +
-      "\001 \001(\t\"\357\t\n#CreateTMedicalRecordUserInfoRe" +
+      "\001 \001(\t\"\332\t\n#CreateTMedicalRecordUserInfoRe" +
       "quest\022\021\n\tpatientId\030\001 \001(\t\022\022\n\nhealthCode\030\002" +
       " \001(\t\022\022\n\nidCardCode\030\003 \001(\t\022\022\n\nidCardType\030\004" +
       " \001(\t\022\030\n\020healthCardNumber\030\005 \001(\t\022\022\n\ninsure" +
@@ -41563,91 +41479,90 @@ public final class MedicalRecordUserInfo {
       "ipPatientId\0301 \001(\t\022\022\n\nprovinceId\0302 \001(\t\022\016\n" +
       "\006cityId\0303 \001(\t\022\020\n\010countyId\0304 \001(\t\022\032\n\022domic" +
       "ileProvinceId\0305 \001(\t\022\026\n\016domicileCityId\0306 " +
-      "\001(\t\022\030\n\020domicileCountyId\0307 \001(\t\022\030\n\013huiyiSt" +
-      "atus\0308 \001(\003H\000\210\001\001B\016\n\014_huiyiStatus\"6\n$Creat" +
-      "eTMedicalRecordUserInfoResponse\022\016\n\006resul" +
-      "t\030\001 \001(\005\"\373\t\n#UpdateTMedicalRecordUserInfo" +
-      "Request\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\022" +
-      "\n\nhealthCode\030\003 \001(\t\022\022\n\nidCardCode\030\004 \001(\t\022\022" +
-      "\n\nidCardType\030\005 \001(\t\022\030\n\020healthCardNumber\030\006" +
-      " \001(\t\022\022\n\ninsureType\030\007 \001(\t\022\014\n\004name\030\010 \001(\t\022\020" +
-      "\n\010birthday\030\t \001(\t\022\013\n\003sex\030\n \001(\t\022\025\n\rmarital" +
-      "Status\030\013 \001(\t\022\016\n\006nation\030\014 \001(\t\022\022\n\nemployme" +
-      "nt\030\r \001(\t\022\023\n\013companyName\030\016 \001(\t\022\024\n\014company" +
-      "Phone\030\017 \001(\t\022\023\n\013addressType\030\020 \001(\t\022\020\n\010prov" +
-      "ince\030\021 \001(\t\022\014\n\004city\030\022 \001(\t\022\016\n\006county\030\023 \001(\t" +
-      "\022\017\n\007village\030\024 \001(\t\022\016\n\006hamlet\030\025 \001(\t\022\023\n\013hou" +
-      "seNumber\030\026 \001(\t\022\022\n\npostalCode\030\027 \001(\t\022\r\n\005ph" +
-      "one\030\030 \001(\t\022\024\n\014contactsName\030\031 \001(\t\022\025\n\rconta" +
-      "ctsPhone\030\032 \001(\t\022\024\n\014archivesDate\030\033 \001(\t\022\037\n\027" +
-      "medicalOrganizationCode\030\034 \001(\t\022\030\n\020archive" +
-      "sUserName\030\035 \001(\t\022\030\n\020outpatientNumber\030\036 \001(" +
-      "\t\022\027\n\017inpatientNumber\030\037 \001(\t\022\017\n\007address\030  " +
-      "\001(\t\022\021\n\teducation\030! \001(\t\022\022\n\nbirthPlace\030\" \001" +
-      "(\t\022\020\n\010hometown\030# \001(\t\022\026\n\016currentAddress\030$" +
-      " \001(\t\022\031\n\021currentAddressAdd\030% \001(\t\022\027\n\017homet" +
-      "ownAddress\030& \001(\t\022\032\n\022hometownAddressAdd\030\'" +
-      " \001(\t\022\023\n\013nationality\030( \001(\t\022\r\n\005email\030) \001(\t" +
-      "\022\024\n\014relationship\030* \001(\t\022\030\n\020domicileProvin" +
-      "ce\030+ \001(\t\022\024\n\014domicileCity\030, \001(\t\022\026\n\016domici" +
-      "leCounty\030- \001(\t\022\027\n\017domicileVillage\030. \001(\t\022" +
-      "\026\n\016domicileHamlet\030/ \001(\t\022\033\n\023domicileHouse" +
-      "Number\0300 \001(\t\022\032\n\022domicilePostalCode\0301 \001(\t" +
-      "\022\035\n\025relationshipPatientId\0302 \001(\t\022\022\n\nprovi" +
-      "nceId\0303 \001(\t\022\016\n\006cityId\0304 \001(\t\022\020\n\010countyId\030" +
-      "5 \001(\t\022\032\n\022domicileProvinceId\0306 \001(\t\022\026\n\016dom" +
-      "icileCityId\0307 \001(\t\022\030\n\020domicileCountyId\0308 " +
-      "\001(\t\022\030\n\013huiyiStatus\0309 \001(\003H\000\210\001\001B\016\n\014_huiyiS" +
-      "tatus\"6\n$UpdateTMedicalRecordUserInfoRes" +
-      "ponse\022\016\n\006result\030\001 \001(\005\"\317\001\n\"QueryTMedicalR" +
-      "ecordUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpati" +
-      "entId\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTim" +
-      "e\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001" +
-      "(\005\022\022\n\nidCardCode\030\007 \001(\t\022\014\n\004name\030\010 \001(\t\022\r\n\005" +
-      "phone\030\t \001(\t\022\022\n\nsearchBody\030\n \001(\t\"g\n!ListM" +
-      "edicalRecordUserInfoResponse\0223\n\005items\030\001 " +
-      "\003(\0132$.data.medical.TMedicalRecordUserInf" +
-      "o\022\r\n\005count\030\002 \001(\0032\340\013\n\034MedicalRecordUserIn" +
-      "foService\022\234\001\n\031GetTMedicalRecordUserInfo\022" +
-      "..data.medical.GetTMedicalRecordUserInfo" +
-      "Request\032$.data.medical.TMedicalRecordUse" +
-      "rInfo\")\202\323\344\223\002#\022!/v1/medical/record/user/i" +
-      "nfo/{id}\022\270\001\n$GetTMedicalRecordUserInfoBy" +
-      "PatientId\022..data.medical.GetTMedicalReco" +
-      "rdUserInfoRequest\032$.data.medical.TMedica" +
-      "lRecordUserInfo\":\202\323\344\223\0024\0222/v1/medical/rec" +
-      "ord/user/info/patientId/{patientId}\022\303\001\n\036" +
-      "GetTMedicalRecordUserInfoByPid\022*.data.me" +
-      "dical.RelationshipPatientIdRequest\032/.dat" +
-      "a.medical.ListMedicalRecordUserInfoRespo" +
-      "nse\"D\202\323\344\223\002>\022</v1/medical/record/user/rel" +
-      "ationship/{relationshipPatientId}\022\256\001\n\034Cr" +
-      "eateTMedicalRecordUserInfo\0221.data.medica" +
-      "l.CreateTMedicalRecordUserInfoRequest\0322." +
-      "data.medical.CreateTMedicalRecordUserInf" +
-      "oResponse\"\'\202\323\344\223\002!\"\034/v1/medical/record/us" +
-      "er/info:\001*\022\256\001\n\034UpdateTMedicalRecordUserI" +
-      "nfo\0221.data.medical.UpdateTMedicalRecordU" +
-      "serInfoRequest\0322.data.medical.UpdateTMed" +
-      "icalRecordUserInfoResponse\"\'\202\323\344\223\002!\032\034/v1/" +
-      "medical/record/user/info:\001*\022\251\001\n\033QueryTMe" +
-      "dicalRecordUserInfo\0220.data.medical.Query" +
-      "TMedicalRecordUserInfoRequest\032/.data.med" +
-      "ical.ListMedicalRecordUserInfoResponse\"\'" +
-      "\202\323\344\223\002!\"\034/v1/medical/record/user/list:\001*\022" +
-      "\221\001\n\020ArchivesRelation\022%.data.medical.Arch" +
-      "ivesRelationRequest\032&.data.medical.Archi" +
-      "vesRelationResponse\".\202\323\344\223\002(\"#/v1/medical" +
-      "/record/archivesRelation:\001*\022\245\001\n\025QueryArc" +
-      "hivesRelation\022*.data.medical.QueryArchiv" +
-      "esRelationRequest\032+.data.medical.QueryAr" +
-      "chivesRelationResponse\"3\202\323\344\223\002-\"(/v1/medi" +
-      "cal/record/queryArchivesRelation:\001*\022V\n\013s" +
-      "ubUserInfo\022 .data.medical.UserInfoSubReq" +
-      "uest\032!.data.medical.UserInfoSubResponse\"" +
-      "\0000\001BM\n\014data.medicalB\025MedicalRecordUserIn" +
-      "foZ&gitlab.yzygs.com/physician/idl/go/da" +
-      "tab\006proto3"
+      "\001(\t\022\030\n\020domicileCountyId\0307 \001(\t\022\023\n\013huiyiSt" +
+      "atus\0308 \001(\003\"6\n$CreateTMedicalRecordUserIn" +
+      "foResponse\022\016\n\006result\030\001 \001(\005\"\346\t\n#UpdateTMe" +
+      "dicalRecordUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021" +
+      "\n\tpatientId\030\002 \001(\t\022\022\n\nhealthCode\030\003 \001(\t\022\022\n" +
+      "\nidCardCode\030\004 \001(\t\022\022\n\nidCardType\030\005 \001(\t\022\030\n" +
+      "\020healthCardNumber\030\006 \001(\t\022\022\n\ninsureType\030\007 " +
+      "\001(\t\022\014\n\004name\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\013\n\003s" +
+      "ex\030\n \001(\t\022\025\n\rmaritalStatus\030\013 \001(\t\022\016\n\006natio" +
+      "n\030\014 \001(\t\022\022\n\nemployment\030\r \001(\t\022\023\n\013companyNa" +
+      "me\030\016 \001(\t\022\024\n\014companyPhone\030\017 \001(\t\022\023\n\013addres" +
+      "sType\030\020 \001(\t\022\020\n\010province\030\021 \001(\t\022\014\n\004city\030\022 " +
+      "\001(\t\022\016\n\006county\030\023 \001(\t\022\017\n\007village\030\024 \001(\t\022\016\n\006" +
+      "hamlet\030\025 \001(\t\022\023\n\013houseNumber\030\026 \001(\t\022\022\n\npos" +
+      "talCode\030\027 \001(\t\022\r\n\005phone\030\030 \001(\t\022\024\n\014contacts" +
+      "Name\030\031 \001(\t\022\025\n\rcontactsPhone\030\032 \001(\t\022\024\n\014arc" +
+      "hivesDate\030\033 \001(\t\022\037\n\027medicalOrganizationCo" +
+      "de\030\034 \001(\t\022\030\n\020archivesUserName\030\035 \001(\t\022\030\n\020ou" +
+      "tpatientNumber\030\036 \001(\t\022\027\n\017inpatientNumber\030" +
+      "\037 \001(\t\022\017\n\007address\030  \001(\t\022\021\n\teducation\030! \001(" +
+      "\t\022\022\n\nbirthPlace\030\" \001(\t\022\020\n\010hometown\030# \001(\t\022" +
+      "\026\n\016currentAddress\030$ \001(\t\022\031\n\021currentAddres" +
+      "sAdd\030% \001(\t\022\027\n\017hometownAddress\030& \001(\t\022\032\n\022h" +
+      "ometownAddressAdd\030\' \001(\t\022\023\n\013nationality\030(" +
+      " \001(\t\022\r\n\005email\030) \001(\t\022\024\n\014relationship\030* \001(" +
+      "\t\022\030\n\020domicileProvince\030+ \001(\t\022\024\n\014domicileC" +
+      "ity\030, \001(\t\022\026\n\016domicileCounty\030- \001(\t\022\027\n\017dom" +
+      "icileVillage\030. \001(\t\022\026\n\016domicileHamlet\030/ \001" +
+      "(\t\022\033\n\023domicileHouseNumber\0300 \001(\t\022\032\n\022domic" +
+      "ilePostalCode\0301 \001(\t\022\035\n\025relationshipPatie" +
+      "ntId\0302 \001(\t\022\022\n\nprovinceId\0303 \001(\t\022\016\n\006cityId" +
+      "\0304 \001(\t\022\020\n\010countyId\0305 \001(\t\022\032\n\022domicileProv" +
+      "inceId\0306 \001(\t\022\026\n\016domicileCityId\0307 \001(\t\022\030\n\020" +
+      "domicileCountyId\0308 \001(\t\022\023\n\013huiyiStatus\0309 " +
+      "\001(\003\"6\n$UpdateTMedicalRecordUserInfoRespo" +
+      "nse\022\016\n\006result\030\001 \001(\005\"\317\001\n\"QueryTMedicalRec" +
+      "ordUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatien" +
+      "tId\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030" +
+      "\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005" +
+      "\022\022\n\nidCardCode\030\007 \001(\t\022\014\n\004name\030\010 \001(\t\022\r\n\005ph" +
+      "one\030\t \001(\t\022\022\n\nsearchBody\030\n \001(\t\"g\n!ListMed" +
+      "icalRecordUserInfoResponse\0223\n\005items\030\001 \003(" +
+      "\0132$.data.medical.TMedicalRecordUserInfo\022" +
+      "\r\n\005count\030\002 \001(\0032\340\013\n\034MedicalRecordUserInfo" +
+      "Service\022\234\001\n\031GetTMedicalRecordUserInfo\022.." +
+      "data.medical.GetTMedicalRecordUserInfoRe" +
+      "quest\032$.data.medical.TMedicalRecordUserI" +
+      "nfo\")\202\323\344\223\002#\022!/v1/medical/record/user/inf" +
+      "o/{id}\022\270\001\n$GetTMedicalRecordUserInfoByPa" +
+      "tientId\022..data.medical.GetTMedicalRecord" +
+      "UserInfoRequest\032$.data.medical.TMedicalR" +
+      "ecordUserInfo\":\202\323\344\223\0024\0222/v1/medical/recor" +
+      "d/user/info/patientId/{patientId}\022\303\001\n\036Ge" +
+      "tTMedicalRecordUserInfoByPid\022*.data.medi" +
+      "cal.RelationshipPatientIdRequest\032/.data." +
+      "medical.ListMedicalRecordUserInfoRespons" +
+      "e\"D\202\323\344\223\002>\022</v1/medical/record/user/relat" +
+      "ionship/{relationshipPatientId}\022\256\001\n\034Crea" +
+      "teTMedicalRecordUserInfo\0221.data.medical." +
+      "CreateTMedicalRecordUserInfoRequest\0322.da" +
+      "ta.medical.CreateTMedicalRecordUserInfoR" +
+      "esponse\"\'\202\323\344\223\002!\"\034/v1/medical/record/user" +
+      "/info:\001*\022\256\001\n\034UpdateTMedicalRecordUserInf" +
+      "o\0221.data.medical.UpdateTMedicalRecordUse" +
+      "rInfoRequest\0322.data.medical.UpdateTMedic" +
+      "alRecordUserInfoResponse\"\'\202\323\344\223\002!\032\034/v1/me" +
+      "dical/record/user/info:\001*\022\251\001\n\033QueryTMedi" +
+      "calRecordUserInfo\0220.data.medical.QueryTM" +
+      "edicalRecordUserInfoRequest\032/.data.medic" +
+      "al.ListMedicalRecordUserInfoResponse\"\'\202\323" +
+      "\344\223\002!\"\034/v1/medical/record/user/list:\001*\022\221\001" +
+      "\n\020ArchivesRelation\022%.data.medical.Archiv" +
+      "esRelationRequest\032&.data.medical.Archive" +
+      "sRelationResponse\".\202\323\344\223\002(\"#/v1/medical/r" +
+      "ecord/archivesRelation:\001*\022\245\001\n\025QueryArchi" +
+      "vesRelation\022*.data.medical.QueryArchives" +
+      "RelationRequest\032+.data.medical.QueryArch" +
+      "ivesRelationResponse\"3\202\323\344\223\002-\"(/v1/medica" +
+      "l/record/queryArchivesRelation:\001*\022V\n\013sub" +
+      "UserInfo\022 .data.medical.UserInfoSubReque" +
+      "st\032!.data.medical.UserInfoSubResponse\"\0000" +
+      "\001BM\n\014data.medicalB\025MedicalRecordUserInfo" +
+      "Z&gitlab.yzygs.com/physician/idl/go/data" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -41713,7 +41628,7 @@ public final class MedicalRecordUserInfo {
     internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_descriptor,
-        new java.lang.String[] { "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddress", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "DomicileVillage", "DomicileHamlet", "DomicileHouseNumber", "DomicilePostalCode", "RelationshipPatientId", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", "HuiyiStatus", "HuiyiStatus", });
+        new java.lang.String[] { "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddress", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "DomicileVillage", "DomicileHamlet", "DomicileHouseNumber", "DomicilePostalCode", "RelationshipPatientId", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", "HuiyiStatus", });
     internal_static_data_medical_CreateTMedicalRecordUserInfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(10);
     internal_static_data_medical_CreateTMedicalRecordUserInfoResponse_fieldAccessorTable = new
@@ -41725,7 +41640,7 @@ public final class MedicalRecordUserInfo {
     internal_static_data_medical_UpdateTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordUserInfoRequest_descriptor,
-        new java.lang.String[] { "Id", "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddress", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "DomicileVillage", "DomicileHamlet", "DomicileHouseNumber", "DomicilePostalCode", "RelationshipPatientId", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", "HuiyiStatus", "HuiyiStatus", });
+        new java.lang.String[] { "Id", "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddress", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "DomicileVillage", "DomicileHamlet", "DomicileHouseNumber", "DomicilePostalCode", "RelationshipPatientId", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", "HuiyiStatus", });
     internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(12);
     internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_fieldAccessorTable = new

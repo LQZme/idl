@@ -1257,9 +1257,7 @@ func (m *CreateTMedicalRecordUserInfoRequest) validate(all bool) error {
 
 	// no validation rules for DomicileCountyId
 
-	if m.HuiyiStatus != nil {
-		// no validation rules for HuiyiStatus
-	}
+	// no validation rules for HuiyiStatus
 
 	if len(errors) > 0 {
 		return CreateTMedicalRecordUserInfoRequestMultiError(errors)
@@ -1585,9 +1583,7 @@ func (m *UpdateTMedicalRecordUserInfoRequest) validate(all bool) error {
 
 	// no validation rules for DomicileCountyId
 
-	if m.HuiyiStatus != nil {
-		// no validation rules for HuiyiStatus
-	}
+	// no validation rules for HuiyiStatus
 
 	if len(errors) > 0 {
 		return UpdateTMedicalRecordUserInfoRequestMultiError(errors)
