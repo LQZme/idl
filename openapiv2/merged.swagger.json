@@ -51989,6 +51989,10 @@
 					"title": "辅助检查",
 					"type": "array"
 				},
+				"auxiliary_inspection_str": {
+					"title": "辅助检查str",
+					"type": "string"
+				},
 				"disease_history": {
 					"items": {
 						"$ref": "#/definitions/open_consultationLabelContent",
@@ -52016,6 +52020,10 @@
 					},
 					"title": "体格检查",
 					"type": "array"
+				},
+				"physical_examination_str": {
+					"title": "体格检查str",
+					"type": "string"
 				},
 				"previous_history": {
 					"items": {
@@ -52309,6 +52317,10 @@
 					"title": "辅助检查",
 					"type": "array"
 				},
+				"auxiliary_inspection_str": {
+					"title": "辅助检查str",
+					"type": "string"
+				},
 				"chinese_disease_name": {
 					"items": {
 						"$ref": "#/definitions/open_consultationLabelContent",
@@ -52369,6 +52381,10 @@
 					},
 					"title": "体格检查",
 					"type": "array"
+				},
+				"physical_examination_str": {
+					"title": "体格检查str",
+					"type": "string"
 				},
 				"pulse_condition": {
 					"items": {

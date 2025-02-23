@@ -7763,6 +7763,14 @@
             "$ref": "#/definitions/open_consultationLabelContent"
           },
           "title": "辅助检查"
+        },
+        "physical_examination_str": {
+          "type": "string",
+          "title": "体格检查str"
+        },
+        "auxiliary_inspection_str": {
+          "type": "string",
+          "title": "辅助检查str"
         }
       },
       "title": "电子病历"
@@ -8101,6 +8109,14 @@
             "$ref": "#/definitions/open_consultationLabelContent"
           },
           "title": "辅助检查"
+        },
+        "physical_examination_str": {
+          "type": "string",
+          "title": "体格检查str"
+        },
+        "auxiliary_inspection_str": {
+          "type": "string",
+          "title": "辅助检查str"
         },
         "four_diagnostic": {
           "type": "string",
