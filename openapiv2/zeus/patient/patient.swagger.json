@@ -1156,6 +1156,11 @@
         "patient_id": {
           "type": "string",
           "title": "患者id"
+        },
+        "huiyi_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是"
         }
       }
     },

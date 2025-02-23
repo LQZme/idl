@@ -144,6 +144,8 @@ func (m *CreateUpdatePatientArchivesRequest) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for HuiyiStatus
+
 	if len(errors) > 0 {
 		return CreateUpdatePatientArchivesRequestMultiError(errors)
 	}
