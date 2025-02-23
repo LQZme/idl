@@ -231,7 +231,7 @@ message CreateUpdatePatientArchivesRequest {
   string patient_id = 43; //患者id
   string source = 44; //
   string operator = 45;//操作人 pc
-  int64  huiyi_status = 29; //惠医保标识 -1为否 1为是
+  int64  huiyi_status = 46; //惠医保标识 -1为否 1为是
 }
 
 message CreateRelationshipRequest {
