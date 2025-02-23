@@ -505,6 +505,8 @@ message CreateTMedicalRecordInspectRequest {
   int32 positionStatus = 80;
   //舌面检查来源
   int32 tongueSource = 81;
+  //惠医保标识 -1为否 1为是
+  int64 huiyiStatus = 82;
 }
 
 message CreateTMedicalRecordInspectResponse {
@@ -685,7 +687,7 @@ message UpdateTMedicalRecordInspectRequest {
 
   //检查来源 1  快速问诊 2 病历开诊
   int32 inspectSource = 80;
-
+  
 }
 
 message UpdateTMedicalRecordInspectResponse {
