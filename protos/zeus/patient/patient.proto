@@ -105,6 +105,7 @@ message CreateUpdatePatientArchivesRequest {
   string domicile_city_id = 41;  //市(地区,州) id
   string domicile_county_id = 42;  //县(区) id
   string patient_id = 43; //患者id
+  int64  huiyi_status = 29; //惠医保标识 -1为否 1为是
 }
 
 message CreateUpdatePatientArchivesResponse{
