@@ -239,6 +239,16 @@ public final class MedicalRecordOuterClass {
      */
     com.google.protobuf.ByteString
         getDepartmentBytes();
+
+    /**
+     * <pre>
+     *惠医保标识 -1为否 1为是
+     * </pre>
+     *
+     * <code>int64 huiyi_status = 14;</code>
+     * @return The huiyiStatus.
+     */
+    long getHuiyiStatus();
   }
   /**
    * Protobuf type {@code zeus.medical_record.CreateMedicalRecordRequest}
@@ -810,6 +820,21 @@ public final class MedicalRecordOuterClass {
       }
     }
 
+    public static final int HUIYI_STATUS_FIELD_NUMBER = 14;
+    private long huiyiStatus_ = 0L;
+    /**
+     * <pre>
+     *惠医保标识 -1为否 1为是
+     * </pre>
+     *
+     * <code>int64 huiyi_status = 14;</code>
+     * @return The huiyiStatus.
+     */
+    @java.lang.Override
+    public long getHuiyiStatus() {
+      return huiyiStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -860,6 +885,9 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(department_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, department_);
       }
+      if (huiyiStatus_ != 0L) {
+        output.writeInt64(14, huiyiStatus_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -906,6 +934,10 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(department_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, department_);
       }
+      if (huiyiStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(14, huiyiStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -945,6 +977,8 @@ public final class MedicalRecordOuterClass {
           .equals(other.getHospitalBed())) return false;
       if (!getDepartment()
           .equals(other.getDepartment())) return false;
+      if (getHuiyiStatus()
+          != other.getHuiyiStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -981,6 +1015,9 @@ public final class MedicalRecordOuterClass {
       hash = (53 * hash) + getHospitalBed().hashCode();
       hash = (37 * hash) + DEPARTMENT_FIELD_NUMBER;
       hash = (53 * hash) + getDepartment().hashCode();
+      hash = (37 * hash) + HUIYI_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getHuiyiStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1124,6 +1161,7 @@ public final class MedicalRecordOuterClass {
         ward_ = "";
         hospitalBed_ = "";
         department_ = "";
+        huiyiStatus_ = 0L;
         return this;
       }
 
@@ -1192,6 +1230,9 @@ public final class MedicalRecordOuterClass {
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
           result.department_ = department_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.huiyiStatus_ = huiyiStatus_;
         }
       }
 
@@ -1297,6 +1338,9 @@ public final class MedicalRecordOuterClass {
           bitField0_ |= 0x00000800;
           onChanged();
         }
+        if (other.getHuiyiStatus() != 0L) {
+          setHuiyiStatus(other.getHuiyiStatus());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1383,6 +1427,11 @@ public final class MedicalRecordOuterClass {
                 bitField0_ |= 0x00000800;
                 break;
               } // case 106
+              case 112: {
+                huiyiStatus_ = input.readInt64();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2432,6 +2481,50 @@ public final class MedicalRecordOuterClass {
         checkByteStringIsUtf8(value);
         department_ = value;
         bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private long huiyiStatus_ ;
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 14;</code>
+       * @return The huiyiStatus.
+       */
+      @java.lang.Override
+      public long getHuiyiStatus() {
+        return huiyiStatus_;
+      }
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 14;</code>
+       * @param value The huiyiStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHuiyiStatus(long value) {
+
+        huiyiStatus_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHuiyiStatus() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        huiyiStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -14518,84 +14611,84 @@ public final class MedicalRecordOuterClass {
       "ice/examination_medical_advice.proto\032\034ap" +
       "ollo/patient/patient.proto\032/thallo/medic" +
       "aladvice/MedicalAdviceService.proto\032\027gae" +
-      "a/prescription.proto\"\365\001\n\032CreateMedicalRe" +
+      "a/prescription.proto\"\213\002\n\032CreateMedicalRe" +
       "cordRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 \001(" +
       "\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006do" +
       "ctor\030\005 \001(\t\022\022\n\npatient_id\030\006 \001(\t\022\025\n\routpat" +
       "ient_id\030\007 \001(\t\022\024\n\014inpatient_id\030\010 \001(\t\022\017\n\007i" +
       "d_card\030\t \001(\t\022\014\n\004ward\030\013 \001(\t\022\024\n\014hospital_b" +
-      "ed\030\014 \001(\t\022\022\n\ndepartment\030\r \001(\t\"\320\002\n\030GetMedi" +
-      "calRecordResponse\022<\n\016medical_record\030\001 \001(" +
-      "\0132$.apollo.medical_record.MedicalRecord\022" +
-      "-\n\rprescriptions\030\002 \003(\0132\026.gaea.Prescripti" +
-      "onInfo\022W\n!external_treatment_medical_adv" +
-      "ice\030\003 \001(\0132,.thallo.ExternalTreatmentMedi" +
-      "calAdviceDetail\022(\n\007patient\030\004 \001(\0132\027.apoll" +
-      "o.patient.Patient\022D\n\014examinations\030\005 \001(\0132" +
-      "..apollo.examination_medical_advice.GetR" +
-      "esponse\"\247\002\n\032UpdateMedicalRecordRequest\022\n" +
-      "\n\002id\030\003 \001(\003\022<\n\016medical_record\030\001 \001(\0132$.apo" +
-      "llo.medical_record.MedicalRecord\022<\n\rpres" +
-      "criptions\030\002 \003(\0132%.gaea.PrescriptionCreat" +
-      "eUpdateRequest\022W\n!external_treatment_med" +
-      "ical_advice\030\004 \001(\0132,.thallo.ExternalTreat" +
-      "mentMedicalAdviceDetail\022(\n\007patient\030\005 \001(\013" +
-      "2\027.apollo.patient.Patient\"\215\002\n\033UpdateMedi" +
-      "calRecordResponse\022<\n\016medical_record\030\001 \001(" +
-      "\0132$.apollo.medical_record.MedicalRecord\022" +
-      "=\n\rprescriptions\030\002 \003(\0132&.gaea.Prescripti" +
-      "onCreateUpdateResponse\022G\n!external_treat" +
-      "ment_medical_advice\030\003 \001(\0132\034.thallo.Creat" +
-      "eUpdateResponse\022(\n\007patient\030\004 \001(\0132\027.apoll" +
-      "o.patient.Patient\"\377\003\n\025ExternalTreatmentI" +
-      "nfo\022\024\n\014outpatientNo\030\001 \001(\t\022\037\n\027medicalOrga" +
-      "nizationCode\030\002 \001(\t\022\037\n\027medicalOrganizatio" +
-      "nName\030\003 \001(\t\022\030\n\020outpatientNumber\030\004 \001(\t\022\021\n" +
-      "\tpatientId\030\005 \001(\t\022\034\n\024westernDiseaseCoding" +
-      "\030\020 \001(\t\022\026\n\016tmcDiseaseCode\030\006 \001(\t\022\027\n\017tmcSym" +
-      "ptomsCode\030\007 \001(\t\022+\n#traditionalChineseMed" +
-      "icineDiagnosis\030\010 \001(\t\022\016\n\006method\030\t \001(\t\022\031\n\021" +
-      "clinicalDiagnosis\030\n \001(\t\022\025\n\rdiseaseCoding" +
-      "\030\013 \001(\t\022\025\n\rdiagnosisDate\030\014 \001(\t\022\'\n\037medical" +
-      "AdviceIssuingPhysicianId\030\r \001(\t\022)\n!medica" +
-      "lAdviceIssuingPhysicianName\030\016 \001(\t\0228\n\004lis" +
-      "t\030\017 \003(\0132*.zeus.medical_record.ExternalTr" +
-      "eatmentItem\"\374\002\n\025ExternalTreatmentItem\022\030\n" +
-      "\020electronicNumber\030\001 \001(\t\022\035\n\025medicalDepart" +
-      "mentName\030\002 \001(\t\022\033\n\023medicalDepartmentId\030\003 " +
-      "\001(\t\022\033\n\023dosageFrequencyCode\030\004 \001(\t\022\023\n\013dosa" +
-      "geCount\030\005 \001(\t\022\022\n\ndosageUnit\030\006 \001(\t\022\023\n\013dos" +
-      "ageTotal\030\007 \001(\t\022\016\n\006remark\030\010 \001(\t\022\032\n\022servic" +
-      "eSubjectCode\030\t \001(\t\022\032\n\022serviceSubjectName" +
-      "\030\n \001(\t\022\030\n\020serviceGroupCode\030\013 \001(\t\022\030\n\020serv" +
-      "iceGroupName\030\014 \001(\t\022\032\n\022serviceProjectCode" +
-      "\030\r \001(\t\022\032\n\022serviceProjectName\030\016 \001(\t2\202\007\n\024M" +
-      "edicalRecordService\022\215\001\n\023CreateMedicalRec" +
-      "ord\0221.apollo.medical_record.CreateMedica" +
-      "lRecordRequest\032$.apollo.medical_record.M" +
-      "edicalRecord\"\035\202\323\344\223\002\027\"\022/v1/medical_record" +
-      ":\001*\022\234\001\n\023UpdateMedicalRecord\022/.zeus.medic" +
-      "al_record.UpdateMedicalRecordRequest\0320.z" +
-      "eus.medical_record.UpdateMedicalRecordRe" +
-      "sponse\"\"\202\323\344\223\002\034\032\027/v1/medical_record/{id}:" +
-      "\001*\022\222\001\n\020GetMedicalRecord\022..apollo.medical" +
-      "_record.GetMedicalRecordRequest\032-.zeus.m" +
-      "edical_record.GetMedicalRecordResponse\"\037" +
-      "\202\323\344\223\002\031\022\027/v1/medical_record/{id}\022\237\001\n\021GetB" +
-      "yOutpatientNo\022/.apollo.medical_record.Ge" +
-      "tByOutpatientNoRequest\032-.zeus.medical_re" +
-      "cord.GetMedicalRecordResponse\"*\202\323\344\223\002$\022\"/" +
-      "v1/medical_record/{outpatient_no}\022\233\001\n\024Ge" +
-      "tMedicalRecordList\0222.apollo.medical_reco" +
-      "rd.GetMedicalRecordListRequest\0323.apollo." +
-      "medical_record.GetMedicalRecordListRespo" +
-      "nse\"\032\202\323\344\223\002\024\022\022/v1/medical_record\022f\n\016GetBy" +
-      "PatientId\022,.apollo.medical_record.GetByP" +
-      "atientIdRequest\032$.apollo.medical_record." +
-      "MedicalRecord\"\000Be\n\023zeus.medical_recordB\027" +
-      "MedicalRecordOuterClassZ5gitlab.yzygs.co" +
-      "m/physician/idl/go/zeus/medical_recordb\006" +
-      "proto3"
+      "ed\030\014 \001(\t\022\022\n\ndepartment\030\r \001(\t\022\024\n\014huiyi_st" +
+      "atus\030\016 \001(\003\"\320\002\n\030GetMedicalRecordResponse\022" +
+      "<\n\016medical_record\030\001 \001(\0132$.apollo.medical" +
+      "_record.MedicalRecord\022-\n\rprescriptions\030\002" +
+      " \003(\0132\026.gaea.PrescriptionInfo\022W\n!external" +
+      "_treatment_medical_advice\030\003 \001(\0132,.thallo" +
+      ".ExternalTreatmentMedicalAdviceDetail\022(\n" +
+      "\007patient\030\004 \001(\0132\027.apollo.patient.Patient\022" +
+      "D\n\014examinations\030\005 \001(\0132..apollo.examinati" +
+      "on_medical_advice.GetResponse\"\247\002\n\032Update" +
+      "MedicalRecordRequest\022\n\n\002id\030\003 \001(\003\022<\n\016medi" +
+      "cal_record\030\001 \001(\0132$.apollo.medical_record" +
+      ".MedicalRecord\022<\n\rprescriptions\030\002 \003(\0132%." +
+      "gaea.PrescriptionCreateUpdateRequest\022W\n!" +
+      "external_treatment_medical_advice\030\004 \001(\0132" +
+      ",.thallo.ExternalTreatmentMedicalAdviceD" +
+      "etail\022(\n\007patient\030\005 \001(\0132\027.apollo.patient." +
+      "Patient\"\215\002\n\033UpdateMedicalRecordResponse\022" +
+      "<\n\016medical_record\030\001 \001(\0132$.apollo.medical" +
+      "_record.MedicalRecord\022=\n\rprescriptions\030\002" +
+      " \003(\0132&.gaea.PrescriptionCreateUpdateResp" +
+      "onse\022G\n!external_treatment_medical_advic" +
+      "e\030\003 \001(\0132\034.thallo.CreateUpdateResponse\022(\n" +
+      "\007patient\030\004 \001(\0132\027.apollo.patient.Patient\"" +
+      "\377\003\n\025ExternalTreatmentInfo\022\024\n\014outpatientN" +
+      "o\030\001 \001(\t\022\037\n\027medicalOrganizationCode\030\002 \001(\t" +
+      "\022\037\n\027medicalOrganizationName\030\003 \001(\t\022\030\n\020out" +
+      "patientNumber\030\004 \001(\t\022\021\n\tpatientId\030\005 \001(\t\022\034" +
+      "\n\024westernDiseaseCoding\030\020 \001(\t\022\026\n\016tmcDisea" +
+      "seCode\030\006 \001(\t\022\027\n\017tmcSymptomsCode\030\007 \001(\t\022+\n" +
+      "#traditionalChineseMedicineDiagnosis\030\010 \001" +
+      "(\t\022\016\n\006method\030\t \001(\t\022\031\n\021clinicalDiagnosis\030" +
+      "\n \001(\t\022\025\n\rdiseaseCoding\030\013 \001(\t\022\025\n\rdiagnosi" +
+      "sDate\030\014 \001(\t\022\'\n\037medicalAdviceIssuingPhysi" +
+      "cianId\030\r \001(\t\022)\n!medicalAdviceIssuingPhys" +
+      "icianName\030\016 \001(\t\0228\n\004list\030\017 \003(\0132*.zeus.med" +
+      "ical_record.ExternalTreatmentItem\"\374\002\n\025Ex" +
+      "ternalTreatmentItem\022\030\n\020electronicNumber\030" +
+      "\001 \001(\t\022\035\n\025medicalDepartmentName\030\002 \001(\t\022\033\n\023" +
+      "medicalDepartmentId\030\003 \001(\t\022\033\n\023dosageFrequ" +
+      "encyCode\030\004 \001(\t\022\023\n\013dosageCount\030\005 \001(\t\022\022\n\nd" +
+      "osageUnit\030\006 \001(\t\022\023\n\013dosageTotal\030\007 \001(\t\022\016\n\006" +
+      "remark\030\010 \001(\t\022\032\n\022serviceSubjectCode\030\t \001(\t" +
+      "\022\032\n\022serviceSubjectName\030\n \001(\t\022\030\n\020serviceG" +
+      "roupCode\030\013 \001(\t\022\030\n\020serviceGroupName\030\014 \001(\t" +
+      "\022\032\n\022serviceProjectCode\030\r \001(\t\022\032\n\022serviceP" +
+      "rojectName\030\016 \001(\t2\202\007\n\024MedicalRecordServic" +
+      "e\022\215\001\n\023CreateMedicalRecord\0221.apollo.medic" +
+      "al_record.CreateMedicalRecordRequest\032$.a" +
+      "pollo.medical_record.MedicalRecord\"\035\202\323\344\223" +
+      "\002\027\"\022/v1/medical_record:\001*\022\234\001\n\023UpdateMedi" +
+      "calRecord\022/.zeus.medical_record.UpdateMe" +
+      "dicalRecordRequest\0320.zeus.medical_record" +
+      ".UpdateMedicalRecordResponse\"\"\202\323\344\223\002\034\032\027/v" +
+      "1/medical_record/{id}:\001*\022\222\001\n\020GetMedicalR" +
+      "ecord\022..apollo.medical_record.GetMedical" +
+      "RecordRequest\032-.zeus.medical_record.GetM" +
+      "edicalRecordResponse\"\037\202\323\344\223\002\031\022\027/v1/medica" +
+      "l_record/{id}\022\237\001\n\021GetByOutpatientNo\022/.ap" +
+      "ollo.medical_record.GetByOutpatientNoReq" +
+      "uest\032-.zeus.medical_record.GetMedicalRec" +
+      "ordResponse\"*\202\323\344\223\002$\022\"/v1/medical_record/" +
+      "{outpatient_no}\022\233\001\n\024GetMedicalRecordList" +
+      "\0222.apollo.medical_record.GetMedicalRecor" +
+      "dListRequest\0323.apollo.medical_record.Get" +
+      "MedicalRecordListResponse\"\032\202\323\344\223\002\024\022\022/v1/m" +
+      "edical_record\022f\n\016GetByPatientId\022,.apollo" +
+      ".medical_record.GetByPatientIdRequest\032$." +
+      "apollo.medical_record.MedicalRecord\"\000Be\n" +
+      "\023zeus.medical_recordB\027MedicalRecordOuter" +
+      "ClassZ5gitlab.yzygs.com/physician/idl/go" +
+      "/zeus/medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -14615,7 +14708,7 @@ public final class MedicalRecordOuterClass {
     internal_static_zeus_medical_record_CreateMedicalRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_medical_record_CreateMedicalRecordRequest_descriptor,
-        new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "Doctor", "PatientId", "OutpatientId", "InpatientId", "IdCard", "Ward", "HospitalBed", "Department", });
+        new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "Doctor", "PatientId", "OutpatientId", "InpatientId", "IdCard", "Ward", "HospitalBed", "Department", "HuiyiStatus", });
     internal_static_zeus_medical_record_GetMedicalRecordResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_zeus_medical_record_GetMedicalRecordResponse_fieldAccessorTable = new

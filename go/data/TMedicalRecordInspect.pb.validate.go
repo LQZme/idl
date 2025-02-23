@@ -1558,6 +1558,8 @@ func (m *CreateTMedicalRecordInspectRequest) validate(all bool) error {
 
 	// no validation rules for TongueSource
 
+	// no validation rules for HuiyiStatus
+
 	if len(errors) > 0 {
 		return CreateTMedicalRecordInspectRequestMultiError(errors)
 	}
