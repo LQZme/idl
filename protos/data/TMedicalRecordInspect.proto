@@ -321,6 +321,8 @@ message TMedicalRecordInspect {
   int32 positionStatus = 82;
   //舌面检查来源
   int32 tongueSource = 83;
+  //惠医保标识
+  int64 huiyiStatus = 84;
 }
 
 
@@ -655,7 +657,7 @@ message UpdateTMedicalRecordInspectRequest {
   //门诊流水号
   string outpatientNo = 69;
 
-  string medicalOrganizationName= 70;
+  string medicalOrganizationName = 70;
 
   //检查申请医生
   string inspectMedicalDoctorName = 71;
@@ -687,7 +689,7 @@ message UpdateTMedicalRecordInspectRequest {
 
   //检查来源 1  快速问诊 2 病历开诊
   int32 inspectSource = 80;
-  
+
 }
 
 message UpdateTMedicalRecordInspectResponse {
@@ -707,16 +709,16 @@ message QueryTMedicalRecordInspectRequest {
   //页数
   int32 pageNum = 5;
   //条数
-  int32 pageSize =6;
+  int32 pageSize = 6;
   //门诊流水号
   string outpatientNo = 7;
 }
 
 message ListMedicalRecordInspectResponse {
   //list
- repeated TMedicalRecordInspect items = 1 ;
+  repeated TMedicalRecordInspect items = 1 ;
 
- int64 count = 2;
+  int64 count = 2;
 }
 
 message inspectReportResponse {
