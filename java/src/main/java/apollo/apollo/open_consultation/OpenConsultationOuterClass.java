@@ -8671,46 +8671,6 @@ java.lang.String defaultValue) {
      */
     apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder getAuxiliaryInspectionOrBuilder(
         int index);
-
-    /**
-     * <pre>
-     * 体格检查str
-     * </pre>
-     *
-     * <code>string physical_examination_str = 9;</code>
-     * @return The physicalExaminationStr.
-     */
-    java.lang.String getPhysicalExaminationStr();
-    /**
-     * <pre>
-     * 体格检查str
-     * </pre>
-     *
-     * <code>string physical_examination_str = 9;</code>
-     * @return The bytes for physicalExaminationStr.
-     */
-    com.google.protobuf.ByteString
-        getPhysicalExaminationStrBytes();
-
-    /**
-     * <pre>
-     * 辅助检查str
-     * </pre>
-     *
-     * <code>string auxiliary_inspection_str = 10;</code>
-     * @return The auxiliaryInspectionStr.
-     */
-    java.lang.String getAuxiliaryInspectionStr();
-    /**
-     * <pre>
-     * 辅助检查str
-     * </pre>
-     *
-     * <code>string auxiliary_inspection_str = 10;</code>
-     * @return The bytes for auxiliaryInspectionStr.
-     */
-    com.google.protobuf.ByteString
-        getAuxiliaryInspectionStrBytes();
   }
   /**
    * <pre>
@@ -8737,8 +8697,6 @@ java.lang.String defaultValue) {
       fourDiagnostic_ = "";
       physicalExamination_ = java.util.Collections.emptyList();
       auxiliaryInspection_ = java.util.Collections.emptyList();
-      physicalExaminationStr_ = "";
-      auxiliaryInspectionStr_ = "";
     }
 
     @java.lang.Override
@@ -9235,100 +9193,6 @@ java.lang.String defaultValue) {
       return auxiliaryInspection_.get(index);
     }
 
-    public static final int PHYSICAL_EXAMINATION_STR_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object physicalExaminationStr_ = "";
-    /**
-     * <pre>
-     * 体格检查str
-     * </pre>
-     *
-     * <code>string physical_examination_str = 9;</code>
-     * @return The physicalExaminationStr.
-     */
-    @java.lang.Override
-    public java.lang.String getPhysicalExaminationStr() {
-      java.lang.Object ref = physicalExaminationStr_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        physicalExaminationStr_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 体格检查str
-     * </pre>
-     *
-     * <code>string physical_examination_str = 9;</code>
-     * @return The bytes for physicalExaminationStr.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPhysicalExaminationStrBytes() {
-      java.lang.Object ref = physicalExaminationStr_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        physicalExaminationStr_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int AUXILIARY_INSPECTION_STR_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object auxiliaryInspectionStr_ = "";
-    /**
-     * <pre>
-     * 辅助检查str
-     * </pre>
-     *
-     * <code>string auxiliary_inspection_str = 10;</code>
-     * @return The auxiliaryInspectionStr.
-     */
-    @java.lang.Override
-    public java.lang.String getAuxiliaryInspectionStr() {
-      java.lang.Object ref = auxiliaryInspectionStr_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        auxiliaryInspectionStr_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 辅助检查str
-     * </pre>
-     *
-     * <code>string auxiliary_inspection_str = 10;</code>
-     * @return The bytes for auxiliaryInspectionStr.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getAuxiliaryInspectionStrBytes() {
-      java.lang.Object ref = auxiliaryInspectionStr_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        auxiliaryInspectionStr_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -9366,12 +9230,6 @@ java.lang.String defaultValue) {
       }
       for (int i = 0; i < auxiliaryInspection_.size(); i++) {
         output.writeMessage(8, auxiliaryInspection_.get(i));
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physicalExaminationStr_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, physicalExaminationStr_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auxiliaryInspectionStr_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, auxiliaryInspectionStr_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -9413,12 +9271,6 @@ java.lang.String defaultValue) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(8, auxiliaryInspection_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physicalExaminationStr_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, physicalExaminationStr_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auxiliaryInspectionStr_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, auxiliaryInspectionStr_);
-      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -9450,10 +9302,6 @@ java.lang.String defaultValue) {
           .equals(other.getPhysicalExaminationList())) return false;
       if (!getAuxiliaryInspectionList()
           .equals(other.getAuxiliaryInspectionList())) return false;
-      if (!getPhysicalExaminationStr()
-          .equals(other.getPhysicalExaminationStr())) return false;
-      if (!getAuxiliaryInspectionStr()
-          .equals(other.getAuxiliaryInspectionStr())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -9495,10 +9343,6 @@ java.lang.String defaultValue) {
         hash = (37 * hash) + AUXILIARY_INSPECTION_FIELD_NUMBER;
         hash = (53 * hash) + getAuxiliaryInspectionList().hashCode();
       }
-      hash = (37 * hash) + PHYSICAL_EXAMINATION_STR_FIELD_NUMBER;
-      hash = (53 * hash) + getPhysicalExaminationStr().hashCode();
-      hash = (37 * hash) + AUXILIARY_INSPECTION_STR_FIELD_NUMBER;
-      hash = (53 * hash) + getAuxiliaryInspectionStr().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -9684,8 +9528,6 @@ java.lang.String defaultValue) {
           auxiliaryInspectionBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000080);
-        physicalExaminationStr_ = "";
-        auxiliaryInspectionStr_ = "";
         return this;
       }
 
@@ -9788,12 +9630,6 @@ java.lang.String defaultValue) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.fourDiagnostic_ = fourDiagnostic_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.physicalExaminationStr_ = physicalExaminationStr_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.auxiliaryInspectionStr_ = auxiliaryInspectionStr_;
         }
       }
 
@@ -10028,16 +9864,6 @@ java.lang.String defaultValue) {
             }
           }
         }
-        if (!other.getPhysicalExaminationStr().isEmpty()) {
-          physicalExaminationStr_ = other.physicalExaminationStr_;
-          bitField0_ |= 0x00000100;
-          onChanged();
-        }
-        if (!other.getAuxiliaryInspectionStr().isEmpty()) {
-          auxiliaryInspectionStr_ = other.auxiliaryInspectionStr_;
-          bitField0_ |= 0x00000200;
-          onChanged();
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -10160,16 +9986,6 @@ java.lang.String defaultValue) {
                 }
                 break;
               } // case 66
-              case 74: {
-                physicalExaminationStr_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 74
-              case 82: {
-                auxiliaryInspectionStr_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -12461,190 +12277,6 @@ java.lang.String defaultValue) {
           auxiliaryInspection_ = null;
         }
         return auxiliaryInspectionBuilder_;
-      }
-
-      private java.lang.Object physicalExaminationStr_ = "";
-      /**
-       * <pre>
-       * 体格检查str
-       * </pre>
-       *
-       * <code>string physical_examination_str = 9;</code>
-       * @return The physicalExaminationStr.
-       */
-      public java.lang.String getPhysicalExaminationStr() {
-        java.lang.Object ref = physicalExaminationStr_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          physicalExaminationStr_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 体格检查str
-       * </pre>
-       *
-       * <code>string physical_examination_str = 9;</code>
-       * @return The bytes for physicalExaminationStr.
-       */
-      public com.google.protobuf.ByteString
-          getPhysicalExaminationStrBytes() {
-        java.lang.Object ref = physicalExaminationStr_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          physicalExaminationStr_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 体格检查str
-       * </pre>
-       *
-       * <code>string physical_examination_str = 9;</code>
-       * @param value The physicalExaminationStr to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPhysicalExaminationStr(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        physicalExaminationStr_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 体格检查str
-       * </pre>
-       *
-       * <code>string physical_examination_str = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPhysicalExaminationStr() {
-        physicalExaminationStr_ = getDefaultInstance().getPhysicalExaminationStr();
-        bitField0_ = (bitField0_ & ~0x00000100);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 体格检查str
-       * </pre>
-       *
-       * <code>string physical_examination_str = 9;</code>
-       * @param value The bytes for physicalExaminationStr to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPhysicalExaminationStrBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        physicalExaminationStr_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object auxiliaryInspectionStr_ = "";
-      /**
-       * <pre>
-       * 辅助检查str
-       * </pre>
-       *
-       * <code>string auxiliary_inspection_str = 10;</code>
-       * @return The auxiliaryInspectionStr.
-       */
-      public java.lang.String getAuxiliaryInspectionStr() {
-        java.lang.Object ref = auxiliaryInspectionStr_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          auxiliaryInspectionStr_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 辅助检查str
-       * </pre>
-       *
-       * <code>string auxiliary_inspection_str = 10;</code>
-       * @return The bytes for auxiliaryInspectionStr.
-       */
-      public com.google.protobuf.ByteString
-          getAuxiliaryInspectionStrBytes() {
-        java.lang.Object ref = auxiliaryInspectionStr_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          auxiliaryInspectionStr_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 辅助检查str
-       * </pre>
-       *
-       * <code>string auxiliary_inspection_str = 10;</code>
-       * @param value The auxiliaryInspectionStr to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAuxiliaryInspectionStr(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        auxiliaryInspectionStr_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 辅助检查str
-       * </pre>
-       *
-       * <code>string auxiliary_inspection_str = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAuxiliaryInspectionStr() {
-        auxiliaryInspectionStr_ = getDefaultInstance().getAuxiliaryInspectionStr();
-        bitField0_ = (bitField0_ & ~0x00000200);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 辅助检查str
-       * </pre>
-       *
-       * <code>string auxiliary_inspection_str = 10;</code>
-       * @param value The bytes for auxiliaryInspectionStr to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAuxiliaryInspectionStrBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        auxiliaryInspectionStr_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -55865,46 +55497,6 @@ java.lang.String defaultValue) {
 
     /**
      * <pre>
-     * 体格检查str
-     * </pre>
-     *
-     * <code>string physical_examination_str = 16;</code>
-     * @return The physicalExaminationStr.
-     */
-    java.lang.String getPhysicalExaminationStr();
-    /**
-     * <pre>
-     * 体格检查str
-     * </pre>
-     *
-     * <code>string physical_examination_str = 16;</code>
-     * @return The bytes for physicalExaminationStr.
-     */
-    com.google.protobuf.ByteString
-        getPhysicalExaminationStrBytes();
-
-    /**
-     * <pre>
-     * 辅助检查str
-     * </pre>
-     *
-     * <code>string auxiliary_inspection_str = 17;</code>
-     * @return The auxiliaryInspectionStr.
-     */
-    java.lang.String getAuxiliaryInspectionStr();
-    /**
-     * <pre>
-     * 辅助检查str
-     * </pre>
-     *
-     * <code>string auxiliary_inspection_str = 17;</code>
-     * @return The bytes for auxiliaryInspectionStr.
-     */
-    com.google.protobuf.ByteString
-        getAuxiliaryInspectionStrBytes();
-
-    /**
-     * <pre>
      * 中医四诊
      * </pre>
      *
@@ -56081,8 +55673,6 @@ java.lang.String defaultValue) {
       westernDiseaseName_ = java.util.Collections.emptyList();
       physicalExamination_ = java.util.Collections.emptyList();
       auxiliaryInspection_ = java.util.Collections.emptyList();
-      physicalExaminationStr_ = "";
-      auxiliaryInspectionStr_ = "";
       fourDiagnostic_ = "";
       treatment_ = java.util.Collections.emptyList();
       tongueImage_ = java.util.Collections.emptyList();
@@ -56674,100 +56264,6 @@ java.lang.String defaultValue) {
       return auxiliaryInspection_.get(index);
     }
 
-    public static final int PHYSICAL_EXAMINATION_STR_FIELD_NUMBER = 16;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object physicalExaminationStr_ = "";
-    /**
-     * <pre>
-     * 体格检查str
-     * </pre>
-     *
-     * <code>string physical_examination_str = 16;</code>
-     * @return The physicalExaminationStr.
-     */
-    @java.lang.Override
-    public java.lang.String getPhysicalExaminationStr() {
-      java.lang.Object ref = physicalExaminationStr_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        physicalExaminationStr_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 体格检查str
-     * </pre>
-     *
-     * <code>string physical_examination_str = 16;</code>
-     * @return The bytes for physicalExaminationStr.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPhysicalExaminationStrBytes() {
-      java.lang.Object ref = physicalExaminationStr_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        physicalExaminationStr_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int AUXILIARY_INSPECTION_STR_FIELD_NUMBER = 17;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object auxiliaryInspectionStr_ = "";
-    /**
-     * <pre>
-     * 辅助检查str
-     * </pre>
-     *
-     * <code>string auxiliary_inspection_str = 17;</code>
-     * @return The auxiliaryInspectionStr.
-     */
-    @java.lang.Override
-    public java.lang.String getAuxiliaryInspectionStr() {
-      java.lang.Object ref = auxiliaryInspectionStr_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        auxiliaryInspectionStr_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 辅助检查str
-     * </pre>
-     *
-     * <code>string auxiliary_inspection_str = 17;</code>
-     * @return The bytes for auxiliaryInspectionStr.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getAuxiliaryInspectionStrBytes() {
-      java.lang.Object ref = auxiliaryInspectionStr_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        auxiliaryInspectionStr_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
     public static final int FOUR_DIAGNOSTIC_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private volatile java.lang.Object fourDiagnostic_ = "";
@@ -57057,12 +56553,6 @@ java.lang.String defaultValue) {
       for (int i = 0; i < pulseCondition_.size(); i++) {
         output.writeMessage(15, pulseCondition_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physicalExaminationStr_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, physicalExaminationStr_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auxiliaryInspectionStr_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 17, auxiliaryInspectionStr_);
-      }
       getUnknownFields().writeTo(output);
     }
 
@@ -57130,12 +56620,6 @@ java.lang.String defaultValue) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(15, pulseCondition_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physicalExaminationStr_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, physicalExaminationStr_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auxiliaryInspectionStr_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, auxiliaryInspectionStr_);
-      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -57173,10 +56657,6 @@ java.lang.String defaultValue) {
           .equals(other.getPhysicalExaminationList())) return false;
       if (!getAuxiliaryInspectionList()
           .equals(other.getAuxiliaryInspectionList())) return false;
-      if (!getPhysicalExaminationStr()
-          .equals(other.getPhysicalExaminationStr())) return false;
-      if (!getAuxiliaryInspectionStr()
-          .equals(other.getAuxiliaryInspectionStr())) return false;
       if (!getFourDiagnostic()
           .equals(other.getFourDiagnostic())) return false;
       if (!getTreatmentList()
@@ -57236,10 +56716,6 @@ java.lang.String defaultValue) {
         hash = (37 * hash) + AUXILIARY_INSPECTION_FIELD_NUMBER;
         hash = (53 * hash) + getAuxiliaryInspectionList().hashCode();
       }
-      hash = (37 * hash) + PHYSICAL_EXAMINATION_STR_FIELD_NUMBER;
-      hash = (53 * hash) + getPhysicalExaminationStr().hashCode();
-      hash = (37 * hash) + AUXILIARY_INSPECTION_STR_FIELD_NUMBER;
-      hash = (53 * hash) + getAuxiliaryInspectionStr().hashCode();
       hash = (37 * hash) + FOUR_DIAGNOSTIC_FIELD_NUMBER;
       hash = (53 * hash) + getFourDiagnostic().hashCode();
       if (getTreatmentCount() > 0) {
@@ -57448,8 +56924,6 @@ java.lang.String defaultValue) {
           auxiliaryInspectionBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000400);
-        physicalExaminationStr_ = "";
-        auxiliaryInspectionStr_ = "";
         fourDiagnostic_ = "";
         if (treatmentBuilder_ == null) {
           treatment_ = java.util.Collections.emptyList();
@@ -57457,21 +56931,21 @@ java.lang.String defaultValue) {
           treatment_ = null;
           treatmentBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00001000);
         if (tongueImageBuilder_ == null) {
           tongueImage_ = java.util.Collections.emptyList();
         } else {
           tongueImage_ = null;
           tongueImageBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         if (pulseConditionBuilder_ == null) {
           pulseCondition_ = java.util.Collections.emptyList();
         } else {
           pulseCondition_ = null;
           pulseConditionBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00010000);
+        bitField0_ = (bitField0_ & ~0x00004000);
         return this;
       }
 
@@ -57578,27 +57052,27 @@ java.lang.String defaultValue) {
           result.auxiliaryInspection_ = auxiliaryInspectionBuilder_.build();
         }
         if (treatmentBuilder_ == null) {
-          if (((bitField0_ & 0x00004000) != 0)) {
+          if (((bitField0_ & 0x00001000) != 0)) {
             treatment_ = java.util.Collections.unmodifiableList(treatment_);
-            bitField0_ = (bitField0_ & ~0x00004000);
+            bitField0_ = (bitField0_ & ~0x00001000);
           }
           result.treatment_ = treatment_;
         } else {
           result.treatment_ = treatmentBuilder_.build();
         }
         if (tongueImageBuilder_ == null) {
-          if (((bitField0_ & 0x00008000) != 0)) {
+          if (((bitField0_ & 0x00002000) != 0)) {
             tongueImage_ = java.util.Collections.unmodifiableList(tongueImage_);
-            bitField0_ = (bitField0_ & ~0x00008000);
+            bitField0_ = (bitField0_ & ~0x00002000);
           }
           result.tongueImage_ = tongueImage_;
         } else {
           result.tongueImage_ = tongueImageBuilder_.build();
         }
         if (pulseConditionBuilder_ == null) {
-          if (((bitField0_ & 0x00010000) != 0)) {
+          if (((bitField0_ & 0x00004000) != 0)) {
             pulseCondition_ = java.util.Collections.unmodifiableList(pulseCondition_);
-            bitField0_ = (bitField0_ & ~0x00010000);
+            bitField0_ = (bitField0_ & ~0x00004000);
           }
           result.pulseCondition_ = pulseCondition_;
         } else {
@@ -57618,12 +57092,6 @@ java.lang.String defaultValue) {
           result.visitTime_ = visitTime_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.physicalExaminationStr_ = physicalExaminationStr_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.auxiliaryInspectionStr_ = auxiliaryInspectionStr_;
-        }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
           result.fourDiagnostic_ = fourDiagnostic_;
         }
       }
@@ -57891,26 +57359,16 @@ java.lang.String defaultValue) {
             }
           }
         }
-        if (!other.getPhysicalExaminationStr().isEmpty()) {
-          physicalExaminationStr_ = other.physicalExaminationStr_;
-          bitField0_ |= 0x00000800;
-          onChanged();
-        }
-        if (!other.getAuxiliaryInspectionStr().isEmpty()) {
-          auxiliaryInspectionStr_ = other.auxiliaryInspectionStr_;
-          bitField0_ |= 0x00001000;
-          onChanged();
-        }
         if (!other.getFourDiagnostic().isEmpty()) {
           fourDiagnostic_ = other.fourDiagnostic_;
-          bitField0_ |= 0x00002000;
+          bitField0_ |= 0x00000800;
           onChanged();
         }
         if (treatmentBuilder_ == null) {
           if (!other.treatment_.isEmpty()) {
             if (treatment_.isEmpty()) {
               treatment_ = other.treatment_;
-              bitField0_ = (bitField0_ & ~0x00004000);
+              bitField0_ = (bitField0_ & ~0x00001000);
             } else {
               ensureTreatmentIsMutable();
               treatment_.addAll(other.treatment_);
@@ -57923,7 +57381,7 @@ java.lang.String defaultValue) {
               treatmentBuilder_.dispose();
               treatmentBuilder_ = null;
               treatment_ = other.treatment_;
-              bitField0_ = (bitField0_ & ~0x00004000);
+              bitField0_ = (bitField0_ & ~0x00001000);
               treatmentBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getTreatmentFieldBuilder() : null;
@@ -57936,7 +57394,7 @@ java.lang.String defaultValue) {
           if (!other.tongueImage_.isEmpty()) {
             if (tongueImage_.isEmpty()) {
               tongueImage_ = other.tongueImage_;
-              bitField0_ = (bitField0_ & ~0x00008000);
+              bitField0_ = (bitField0_ & ~0x00002000);
             } else {
               ensureTongueImageIsMutable();
               tongueImage_.addAll(other.tongueImage_);
@@ -57949,7 +57407,7 @@ java.lang.String defaultValue) {
               tongueImageBuilder_.dispose();
               tongueImageBuilder_ = null;
               tongueImage_ = other.tongueImage_;
-              bitField0_ = (bitField0_ & ~0x00008000);
+              bitField0_ = (bitField0_ & ~0x00002000);
               tongueImageBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getTongueImageFieldBuilder() : null;
@@ -57962,7 +57420,7 @@ java.lang.String defaultValue) {
           if (!other.pulseCondition_.isEmpty()) {
             if (pulseCondition_.isEmpty()) {
               pulseCondition_ = other.pulseCondition_;
-              bitField0_ = (bitField0_ & ~0x00010000);
+              bitField0_ = (bitField0_ & ~0x00004000);
             } else {
               ensurePulseConditionIsMutable();
               pulseCondition_.addAll(other.pulseCondition_);
@@ -57975,7 +57433,7 @@ java.lang.String defaultValue) {
               pulseConditionBuilder_.dispose();
               pulseConditionBuilder_ = null;
               pulseCondition_ = other.pulseCondition_;
-              bitField0_ = (bitField0_ & ~0x00010000);
+              bitField0_ = (bitField0_ & ~0x00004000);
               pulseConditionBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getPulseConditionFieldBuilder() : null;
@@ -58131,7 +57589,7 @@ java.lang.String defaultValue) {
               } // case 90
               case 98: {
                 fourDiagnostic_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 98
               case 106: {
@@ -58173,16 +57631,6 @@ java.lang.String defaultValue) {
                 }
                 break;
               } // case 122
-              case 130: {
-                physicalExaminationStr_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 130
-              case 138: {
-                auxiliaryInspectionStr_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
-                break;
-              } // case 138
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -60876,190 +60324,6 @@ java.lang.String defaultValue) {
         return auxiliaryInspectionBuilder_;
       }
 
-      private java.lang.Object physicalExaminationStr_ = "";
-      /**
-       * <pre>
-       * 体格检查str
-       * </pre>
-       *
-       * <code>string physical_examination_str = 16;</code>
-       * @return The physicalExaminationStr.
-       */
-      public java.lang.String getPhysicalExaminationStr() {
-        java.lang.Object ref = physicalExaminationStr_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          physicalExaminationStr_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 体格检查str
-       * </pre>
-       *
-       * <code>string physical_examination_str = 16;</code>
-       * @return The bytes for physicalExaminationStr.
-       */
-      public com.google.protobuf.ByteString
-          getPhysicalExaminationStrBytes() {
-        java.lang.Object ref = physicalExaminationStr_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          physicalExaminationStr_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 体格检查str
-       * </pre>
-       *
-       * <code>string physical_examination_str = 16;</code>
-       * @param value The physicalExaminationStr to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPhysicalExaminationStr(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        physicalExaminationStr_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 体格检查str
-       * </pre>
-       *
-       * <code>string physical_examination_str = 16;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPhysicalExaminationStr() {
-        physicalExaminationStr_ = getDefaultInstance().getPhysicalExaminationStr();
-        bitField0_ = (bitField0_ & ~0x00000800);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 体格检查str
-       * </pre>
-       *
-       * <code>string physical_examination_str = 16;</code>
-       * @param value The bytes for physicalExaminationStr to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPhysicalExaminationStrBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        physicalExaminationStr_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object auxiliaryInspectionStr_ = "";
-      /**
-       * <pre>
-       * 辅助检查str
-       * </pre>
-       *
-       * <code>string auxiliary_inspection_str = 17;</code>
-       * @return The auxiliaryInspectionStr.
-       */
-      public java.lang.String getAuxiliaryInspectionStr() {
-        java.lang.Object ref = auxiliaryInspectionStr_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          auxiliaryInspectionStr_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 辅助检查str
-       * </pre>
-       *
-       * <code>string auxiliary_inspection_str = 17;</code>
-       * @return The bytes for auxiliaryInspectionStr.
-       */
-      public com.google.protobuf.ByteString
-          getAuxiliaryInspectionStrBytes() {
-        java.lang.Object ref = auxiliaryInspectionStr_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          auxiliaryInspectionStr_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 辅助检查str
-       * </pre>
-       *
-       * <code>string auxiliary_inspection_str = 17;</code>
-       * @param value The auxiliaryInspectionStr to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAuxiliaryInspectionStr(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        auxiliaryInspectionStr_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 辅助检查str
-       * </pre>
-       *
-       * <code>string auxiliary_inspection_str = 17;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAuxiliaryInspectionStr() {
-        auxiliaryInspectionStr_ = getDefaultInstance().getAuxiliaryInspectionStr();
-        bitField0_ = (bitField0_ & ~0x00001000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 辅助检查str
-       * </pre>
-       *
-       * <code>string auxiliary_inspection_str = 17;</code>
-       * @param value The bytes for auxiliaryInspectionStr to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAuxiliaryInspectionStrBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        auxiliaryInspectionStr_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object fourDiagnostic_ = "";
       /**
        * <pre>
@@ -61115,7 +60379,7 @@ java.lang.String defaultValue) {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         fourDiagnostic_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -61129,7 +60393,7 @@ java.lang.String defaultValue) {
        */
       public Builder clearFourDiagnostic() {
         fourDiagnostic_ = getDefaultInstance().getFourDiagnostic();
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;
       }
@@ -61147,7 +60411,7 @@ java.lang.String defaultValue) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         fourDiagnostic_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -61155,9 +60419,9 @@ java.lang.String defaultValue) {
       private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> treatment_ =
         java.util.Collections.emptyList();
       private void ensureTreatmentIsMutable() {
-        if (!((bitField0_ & 0x00004000) != 0)) {
+        if (!((bitField0_ & 0x00001000) != 0)) {
           treatment_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(treatment_);
-          bitField0_ |= 0x00004000;
+          bitField0_ |= 0x00001000;
          }
       }
 
@@ -61351,7 +60615,7 @@ java.lang.String defaultValue) {
       public Builder clearTreatment() {
         if (treatmentBuilder_ == null) {
           treatment_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00004000);
+          bitField0_ = (bitField0_ & ~0x00001000);
           onChanged();
         } else {
           treatmentBuilder_.clear();
@@ -61456,7 +60720,7 @@ java.lang.String defaultValue) {
           treatmentBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
                   treatment_,
-                  ((bitField0_ & 0x00004000) != 0),
+                  ((bitField0_ & 0x00001000) != 0),
                   getParentForChildren(),
                   isClean());
           treatment_ = null;
@@ -61467,9 +60731,9 @@ java.lang.String defaultValue) {
       private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> tongueImage_ =
         java.util.Collections.emptyList();
       private void ensureTongueImageIsMutable() {
-        if (!((bitField0_ & 0x00008000) != 0)) {
+        if (!((bitField0_ & 0x00002000) != 0)) {
           tongueImage_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(tongueImage_);
-          bitField0_ |= 0x00008000;
+          bitField0_ |= 0x00002000;
          }
       }
 
@@ -61663,7 +60927,7 @@ java.lang.String defaultValue) {
       public Builder clearTongueImage() {
         if (tongueImageBuilder_ == null) {
           tongueImage_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00008000);
+          bitField0_ = (bitField0_ & ~0x00002000);
           onChanged();
         } else {
           tongueImageBuilder_.clear();
@@ -61768,7 +61032,7 @@ java.lang.String defaultValue) {
           tongueImageBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
                   tongueImage_,
-                  ((bitField0_ & 0x00008000) != 0),
+                  ((bitField0_ & 0x00002000) != 0),
                   getParentForChildren(),
                   isClean());
           tongueImage_ = null;
@@ -61779,9 +61043,9 @@ java.lang.String defaultValue) {
       private java.util.List<apollo.open_consultation.OpenConsultationOuterClass.LabelContent> pulseCondition_ =
         java.util.Collections.emptyList();
       private void ensurePulseConditionIsMutable() {
-        if (!((bitField0_ & 0x00010000) != 0)) {
+        if (!((bitField0_ & 0x00004000) != 0)) {
           pulseCondition_ = new java.util.ArrayList<apollo.open_consultation.OpenConsultationOuterClass.LabelContent>(pulseCondition_);
-          bitField0_ |= 0x00010000;
+          bitField0_ |= 0x00004000;
          }
       }
 
@@ -61975,7 +61239,7 @@ java.lang.String defaultValue) {
       public Builder clearPulseCondition() {
         if (pulseConditionBuilder_ == null) {
           pulseCondition_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00010000);
+          bitField0_ = (bitField0_ & ~0x00004000);
           onChanged();
         } else {
           pulseConditionBuilder_.clear();
@@ -62080,7 +61344,7 @@ java.lang.String defaultValue) {
           pulseConditionBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.open_consultation.OpenConsultationOuterClass.LabelContent, apollo.open_consultation.OpenConsultationOuterClass.LabelContent.Builder, apollo.open_consultation.OpenConsultationOuterClass.LabelContentOrBuilder>(
                   pulseCondition_,
-                  ((bitField0_ & 0x00010000) != 0),
+                  ((bitField0_ & 0x00004000) != 0),
                   getParentForChildren(),
                   isClean());
           pulseCondition_ = null;
@@ -69207,7 +68471,7 @@ java.lang.String defaultValue) {
       "ollo.qibo_consultation.TreatmentRecommen" +
       "dResponse\022\023\n\013update_time\030\t \001(\003\"J\n\014LabelC" +
       "ontent\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\016\n\006or" +
-      "igin\030\003 \001(\005\022\016\n\006status\030\004 \001(\005\"\247\004\n\017AiMedical" +
+      "igin\030\003 \001(\005\022\016\n\006status\030\004 \001(\005\"\343\003\n\017AiMedical" +
       "Record\0229\n\tmain_suit\030\001 \003(\0132&.apollo.open_" +
       "consultation.LabelContent\022?\n\017disease_his" +
       "tory\030\002 \003(\0132&.apollo.open_consultation.La" +
@@ -69219,163 +68483,160 @@ java.lang.String defaultValue) {
       "nostic\030\006 \001(\t\022D\n\024physical_examination\030\007 \003" +
       "(\0132&.apollo.open_consultation.LabelConte" +
       "nt\022D\n\024auxiliary_inspection\030\010 \003(\0132&.apoll" +
-      "o.open_consultation.LabelContent\022 \n\030phys" +
-      "ical_examination_str\030\t \001(\t\022 \n\030auxiliary_" +
-      "inspection_str\030\n \001(\t\"\215\002\n\017DiagnosisResult" +
-      "\022T\n\031similar_medical_recommend\030\001 \003(\01321.ap" +
-      "ollo.open_consultation.SimilarMedicalRec" +
-      "ommend\022;\n\014ai_recommend\030\002 \003(\0132%.apollo.op" +
-      "en_consultation.AiRecommend\022E\n\021teaching_" +
-      "material\030\003 \003(\0132*.apollo.open_consultatio" +
-      "n.TeachingMaterial\022\017\n\007summary\030\004 \003(\t\022\017\n\007v" +
-      "ersion\030\005 \001(\t\"\213\006\n\027SimilarMedicalRecommend" +
-      "\022\016\n\006coding\030\001 \003(\005\022\027\n\017medical_records\030\002 \001(" +
-      "\t\0222\n\007symptom\030\003 \003(\0132!.apollo.open_consult" +
-      "ation.Symptom\022J\n\024western_disease_name\030\004 " +
-      "\003(\0132,.apollo.open_consultation.WesternDi" +
-      "seaseName\022J\n\024chinese_disease_name\030\005 \003(\0132" +
-      ",.apollo.open_consultation.ChineseDiseas" +
-      "eName\022\021\n\ttreatment\030\006 \003(\t\022\022\n\nprovenance\030\007" +
-      " \003(\t\022\025\n\rdoctor_advice\030\010 \003(\t\022E\n\021prescript" +
-      "ion_info\030\t \003(\0132*.apollo.open_consultatio" +
-      "n.PrescriptionInfo\022T\n\031display_prescripti" +
-      "on_info\030\n \003(\01321.apollo.open_consultation" +
-      ".DisplayPrescriptionInfo\022\016\n\006report\030\013 \003(\t" +
-      "\022\037\n\027chinese_patent_medicine\030\014 \003(\t\022\032\n\022ext" +
-      "ernal_treatment\030\r \003(\t\022\024\n\014diet_therapy\030\016 " +
-      "\003(\t\022\r\n\005score\030\017 \001(\001\022\021\n\tmain_suit\030\020 \003(\t\022\027\n" +
-      "\017disease_symptom\030\021 \003(\t\022\025\n\rcoated_tongue\030" +
-      "\022 \003(\t\022\026\n\016tongue_quality\030\023 \003(\t\022\025\n\rpulse_p" +
-      "attern\030\024 \003(\t\022\026\n\016main_suit_text\030\025 \003(\t\022$\n\034" +
-      "present_illness_history_text\030\026 \003(\t\"#\n\007Sy" +
-      "mptom\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\".\n\022Weste" +
-      "rnDiseaseName\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"" +
-      ".\n\022ChineseDiseaseName\022\014\n\004name\030\001 \001(\t\022\n\n\002i" +
-      "d\030\002 \001(\t\"\242\001\n\020PrescriptionInfo\022\014\n\004name\030\001 \001" +
-      "(\t\022\n\n\002id\030\002 \001(\t\022\022\n\nprovenance\030\005 \001(\t\022\020\n\010ef" +
-      "ficacy\030\006 \001(\t\022\021\n\tfunctions\030\007 \001(\t\022,\n\004data\030" +
-      "\003 \003(\0132\036.apollo.open_consultation.Data\022\r\n" +
-      "\005usage\030\004 \003(\t\"L\n\004Data\022\014\n\004name\030\001 \001(\t\022\n\n\002id" +
-      "\030\002 \001(\t\022\r\n\005value\030\003 \001(\001\022\r\n\005units\030\004 \001(\t\022\014\n\004" +
-      "mark\030\005 \001(\003\"5\n\027DisplayPrescriptionInfo\022\014\n" +
-      "\004name\030\001 \001(\t\022\014\n\004data\030\002 \001(\t\"\357\006\n\013AiRecommen" +
-      "d\0222\n\007symptom\030\001 \003(\0132!.apollo.open_consult" +
-      "ation.Symptom\022J\n\024chinese_disease_name\030\002 " +
-      "\003(\0132,.apollo.open_consultation.ChineseDi" +
-      "seaseName\022J\n\024western_disease_name\030\003 \003(\0132" +
-      ",.apollo.open_consultation.WesternDiseas" +
-      "eName\022\021\n\ttreatment\030\004 \003(\t\022\022\n\nprovenance\030\005" +
-      " \003(\t\022E\n\021prescription_info\030\006 \003(\0132*.apollo" +
-      ".open_consultation.PrescriptionInfo\022T\n\031d" +
-      "isplay_prescription_info\030\007 \003(\01321.apollo." +
-      "open_consultation.DisplayPrescriptionInf" +
-      "o\022\016\n\006coding\030\010 \003(\005\022\034\n\024psychological_advic" +
-      "e\030\t \001(\t\022\033\n\023exercise_suggestion\030\n \001(\t\022G\n\022" +
-      "recommended_recipe\030\013 \003(\0132+.apollo.open_c" +
-      "onsultation.RecommendedRecipe\022P\n\027chinese" +
-      "_patent_medicine\030\014 \003(\0132/.apollo.open_con" +
-      "sultation.ChinesePatentMedicine\0220\n\006teaba" +
-      "g\030\r \003(\0132 .apollo.open_consultation.Teaba" +
-      "g\022A\n\016acupointmassag\030\016 \003(\0132).apollo.open_" +
-      "consultation.AcupointMassage\022,\n\004diet\030\017 \003" +
-      "(\0132\036.apollo.open_consultation.Diet\022G\n\022re" +
-      "commend_exercise\030\020 \003(\0132+.apollo.open_con" +
-      "sultation.RecommendExercise\"r\n\021Recommend" +
-      "edRecipe\022\014\n\004name\030\001 \001(\t\022\022\n\ningredient\030\002 \003" +
-      "(\t\022\020\n\010image_id\030\003 \001(\t\022\020\n\010efficacy\030\004 \003(\t\022\027" +
-      "\n\017creation_method\030\005 \001(\t\"C\n\025ChinesePatent" +
-      "Medicine\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\020\n\010im" +
-      "age_id\030\003 \001(\t\"p\n\006Teabag\022\014\n\004name\030\001 \001(\t\022\033\n\023" +
-      "applicable_symptome\030\002 \001(\t\022\020\n\010efficacy\030\003 " +
-      "\001(\t\022\027\n\017creation_method\030\004 \001(\t\022\020\n\010image_id" +
-      "\030\005 \001(\t\"\230\001\n\017AcupointMassage\022\014\n\004name\030\001 \001(\t" +
-      "\022\033\n\023applicable_symptome\030\002 \001(\t\022\020\n\010image_i" +
-      "d\030\003 \001(\t\022\020\n\010efficacy\030\004 \001(\t\022\020\n\010position\030\005 " +
-      "\001(\t\022\026\n\016massage_method\030\006 \001(\t\022\014\n\004time\030\007 \001(" +
-      "\t\"\211\001\n\004Diet\022\026\n\016dietary_advice\030\001 \001(\t\0229\n\013pr" +
-      "oper_food\030\002 \003(\0132$.apollo.open_consultati" +
-      "on.ProperFood\022.\n\005avoid\030\003 \003(\0132\037.apollo.op" +
-      "en_consultation.Avoid\"W\n\021RecommendExerci" +
-      "se\022\020\n\010category\030\001 \001(\t\0220\n\006detail\030\002 \003(\0132 .a" +
-      "pollo.open_consultation.Detail\"J\n\006Detail" +
-      "\022\017\n\007subject\030\001 \001(\t\022\020\n\010duration\030\002 \001(\t\022\021\n\tf" +
-      "requency\030\003 \001(\t\022\n\n\002id\030\004 \001(\t\"\232\004\n\020TeachingM" +
-      "aterial\022\016\n\006coding\030\001 \003(\005\022\034\n\024symptom_prese" +
-      "ntation\030\002 \001(\t\0222\n\007symptom\030\003 \003(\0132!.apollo." +
+      "o.open_consultation.LabelContent\"\215\002\n\017Dia" +
+      "gnosisResult\022T\n\031similar_medical_recommen" +
+      "d\030\001 \003(\01321.apollo.open_consultation.Simil" +
+      "arMedicalRecommend\022;\n\014ai_recommend\030\002 \003(\013" +
+      "2%.apollo.open_consultation.AiRecommend\022" +
+      "E\n\021teaching_material\030\003 \003(\0132*.apollo.open" +
+      "_consultation.TeachingMaterial\022\017\n\007summar" +
+      "y\030\004 \003(\t\022\017\n\007version\030\005 \001(\t\"\213\006\n\027SimilarMedi" +
+      "calRecommend\022\016\n\006coding\030\001 \003(\005\022\027\n\017medical_" +
+      "records\030\002 \001(\t\0222\n\007symptom\030\003 \003(\0132!.apollo." +
       "open_consultation.Symptom\022J\n\024western_dis" +
       "ease_name\030\004 \003(\0132,.apollo.open_consultati" +
       "on.WesternDiseaseName\022J\n\024chinese_disease" +
       "_name\030\005 \003(\0132,.apollo.open_consultation.C" +
-      "hineseDiseaseName\0227\n\nother_name\030\006 \003(\0132#." +
-      "apollo.open_consultation.OtherName\022\021\n\ttr" +
-      "eatment\030\007 \003(\t\022\022\n\nprovenance\030\010 \003(\t\022E\n\021pre" +
-      "scription_info\030\t \003(\0132*.apollo.open_consu" +
-      "ltation.PrescriptionInfo\022T\n\031display_pres" +
-      "cription_info\030\n \003(\01321.apollo.open_consul" +
-      "tation.DisplayPrescriptionInfo\022\017\n\007add_su" +
-      "b\030\013 \003(\t\"%\n\tOtherName\022\014\n\004name\030\001 \001(\t\022\n\n\002id" +
-      "\030\002 \001(\t\"L\n\nProperFood\022\020\n\010category\030\001 \001(\t\022," +
-      "\n\004food\030\002 \003(\0132\036.apollo.open_consultation." +
-      "Food\"G\n\005Avoid\022\020\n\010category\030\001 \001(\t\022,\n\004food\030" +
-      "\002 \003(\0132\036.apollo.open_consultation.Food\"&\n" +
-      "\004Food\022\014\n\004name\030\001 \001(\t\022\020\n\010image_id\030\002 \001(\t\"\263\002" +
-      "\n\007Context\0227\n\004base\030\001 \001(\0132).apollo.open_co" +
-      "nsultation.BaseInformation\022A\n\017medical_hi" +
-      "story\030\002 \003(\0132(.apollo.open_consultation.M" +
-      "edicalHistory\0222\n\007inspect\030\003 \003(\0132!.apollo." +
-      "open_consultation.Inspect\022?\n\016blood_press" +
-      "ure\030\004 \001(\0132\'.apollo.open_consultation.Blo" +
-      "odPressure\0227\n\nheart_rate\030\005 \001(\0132#.apollo." +
-      "open_consultation.HeartRate\"g\n\017BaseInfor" +
-      "mation\022\022\n\npatient_id\030\001 \001(\t\022\016\n\006height\030\002 \001" +
-      "(\001\022\016\n\006weight\030\003 \001(\001\022\020\n\010birthday\030\004 \001(\t\022\016\n\006" +
-      "gender\030\005 \001(\005\"\211\007\n\016MedicalHistory\022\031\n\021medic" +
-      "al_record_id\030\001 \001(\003\022\025\n\routpatient_no\030\002 \001(" +
-      "\t\022\022\n\nvisit_time\030\003 \001(\003\0229\n\tmain_suit\030\004 \003(\013" +
-      "2&.apollo.open_consultation.LabelContent" +
-      "\022G\n\027current_medical_history\030\005 \003(\0132&.apol" +
-      "lo.open_consultation.LabelContent\022<\n\014pas" +
-      "t_history\030\006 \003(\0132&.apollo.open_consultati" +
-      "on.LabelContent\022D\n\024chinese_disease_name\030" +
-      "\007 \003(\0132&.apollo.open_consultation.LabelCo" +
-      "ntent\022@\n\020chinese_syndrome\030\010 \003(\0132&.apollo" +
-      ".open_consultation.LabelContent\022D\n\024weste" +
-      "rn_disease_name\030\t \003(\0132&.apollo.open_cons" +
-      "ultation.LabelContent\022D\n\024physical_examin" +
-      "ation\030\n \003(\0132&.apollo.open_consultation.L" +
-      "abelContent\022D\n\024auxiliary_inspection\030\013 \003(" +
-      "\0132&.apollo.open_consultation.LabelConten" +
-      "t\022 \n\030physical_examination_str\030\020 \001(\t\022 \n\030a" +
-      "uxiliary_inspection_str\030\021 \001(\t\022\027\n\017four_di" +
-      "agnostic\030\014 \001(\t\0229\n\ttreatment\030\r \003(\0132&.apol" +
-      "lo.open_consultation.LabelContent\022<\n\014ton" +
-      "gue_image\030\016 \003(\0132&.apollo.open_consultati" +
-      "on.LabelContent\022?\n\017pulse_condition\030\017 \003(\013" +
-      "2&.apollo.open_consultation.LabelContent" +
-      "\"\247\001\n\007Inspect\022\025\n\routpatient_no\030\001 \001(\t\022\020\n\010c" +
-      "heck_id\030\002 \001(\t\022\022\n\ncheck_time\030\003 \001(\003\022\022\n\nche" +
-      "ck_type\030\004 \001(\t\022\022\n\ncheck_sign\030\005 \001(\t\0227\n\013alg" +
-      "o_result\030\010 \001(\0132\".apollo.open_consultatio" +
-      "n.AlgoData\"\032\n\010AlgoData\022\016\n\006result\030\001 \001(\t\"F" +
-      "\n\rBloodPressure\022\031\n\021systolic_pressure\030\001 \001" +
-      "(\003\022\032\n\022diastolic_pressure\030\002 \001(\003\"\037\n\tHeartR" +
-      "ate\022\022\n\nheart_rate\030\001 \001(\003\" \n\020ConversationM" +
-      "ode\022\014\n\004kind\030\001 \001(\t\"\271\002\n\020OpenConsultation\022\n" +
-      "\n\002id\030\001 \001(\003\022\022\n\nmessage_id\030\002 \001(\t\022\031\n\021parent" +
-      "_message_id\030\003 \001(\t\022\027\n\017conversation_id\030\004 \001" +
-      "(\t\022\014\n\004role\030\005 \001(\t\022\026\n\016mechanism_code\030\006 \001(\t" +
-      "\022\026\n\016mechanism_name\030\007 \001(\t\022\025\n\routpatient_n" +
-      "o\030\010 \001(\t\022\017\n\007dept_id\030\t \001(\t\022\021\n\tdept_name\030\n " +
-      "\001(\t\022\017\n\007creator\030\013 \001(\t\022\023\n\013create_time\030\014 \001(" +
-      "\t\022\017\n\007updater\030\r \001(\t\022\023\n\013update_time\030\016 \001(\t\022" +
-      "\014\n\004part\030\017 \001(\t2\250\001\n\027OpenConsultationServic" +
-      "e\022\214\001\n\020ConversationCall\022&.apollo.open_con" +
-      "sultation.Conversation\032&.apollo.open_con" +
-      "sultation.Conversation\"(\202\323\344\223\002\"\"\035/v1/open" +
-      "_consultation/process:\001*Br\n\030apollo.open_" +
-      "consultationB\032OpenConsultationOuterClass" +
-      "Z:gitlab.yzygs.com/physician/idl/go/apol" +
-      "lo/open_consultationb\006proto3"
+      "hineseDiseaseName\022\021\n\ttreatment\030\006 \003(\t\022\022\n\n" +
+      "provenance\030\007 \003(\t\022\025\n\rdoctor_advice\030\010 \003(\t\022" +
+      "E\n\021prescription_info\030\t \003(\0132*.apollo.open" +
+      "_consultation.PrescriptionInfo\022T\n\031displa" +
+      "y_prescription_info\030\n \003(\01321.apollo.open_" +
+      "consultation.DisplayPrescriptionInfo\022\016\n\006" +
+      "report\030\013 \003(\t\022\037\n\027chinese_patent_medicine\030" +
+      "\014 \003(\t\022\032\n\022external_treatment\030\r \003(\t\022\024\n\014die" +
+      "t_therapy\030\016 \003(\t\022\r\n\005score\030\017 \001(\001\022\021\n\tmain_s" +
+      "uit\030\020 \003(\t\022\027\n\017disease_symptom\030\021 \003(\t\022\025\n\rco" +
+      "ated_tongue\030\022 \003(\t\022\026\n\016tongue_quality\030\023 \003(" +
+      "\t\022\025\n\rpulse_pattern\030\024 \003(\t\022\026\n\016main_suit_te" +
+      "xt\030\025 \003(\t\022$\n\034present_illness_history_text" +
+      "\030\026 \003(\t\"#\n\007Symptom\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 " +
+      "\001(\t\".\n\022WesternDiseaseName\022\014\n\004name\030\001 \001(\t\022" +
+      "\n\n\002id\030\002 \001(\t\".\n\022ChineseDiseaseName\022\014\n\004nam" +
+      "e\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"\242\001\n\020PrescriptionInfo" +
+      "\022\014\n\004name\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\022\n\nprovenance" +
+      "\030\005 \001(\t\022\020\n\010efficacy\030\006 \001(\t\022\021\n\tfunctions\030\007 " +
+      "\001(\t\022,\n\004data\030\003 \003(\0132\036.apollo.open_consulta" +
+      "tion.Data\022\r\n\005usage\030\004 \003(\t\"L\n\004Data\022\014\n\004name" +
+      "\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\022\r\n\005value\030\003 \001(\001\022\r\n\005uni" +
+      "ts\030\004 \001(\t\022\014\n\004mark\030\005 \001(\003\"5\n\027DisplayPrescri" +
+      "ptionInfo\022\014\n\004name\030\001 \001(\t\022\014\n\004data\030\002 \001(\t\"\357\006" +
+      "\n\013AiRecommend\0222\n\007symptom\030\001 \003(\0132!.apollo." +
+      "open_consultation.Symptom\022J\n\024chinese_dis" +
+      "ease_name\030\002 \003(\0132,.apollo.open_consultati" +
+      "on.ChineseDiseaseName\022J\n\024western_disease" +
+      "_name\030\003 \003(\0132,.apollo.open_consultation.W" +
+      "esternDiseaseName\022\021\n\ttreatment\030\004 \003(\t\022\022\n\n" +
+      "provenance\030\005 \003(\t\022E\n\021prescription_info\030\006 " +
+      "\003(\0132*.apollo.open_consultation.Prescript" +
+      "ionInfo\022T\n\031display_prescription_info\030\007 \003" +
+      "(\01321.apollo.open_consultation.DisplayPre" +
+      "scriptionInfo\022\016\n\006coding\030\010 \003(\005\022\034\n\024psychol" +
+      "ogical_advice\030\t \001(\t\022\033\n\023exercise_suggesti" +
+      "on\030\n \001(\t\022G\n\022recommended_recipe\030\013 \003(\0132+.a" +
+      "pollo.open_consultation.RecommendedRecip" +
+      "e\022P\n\027chinese_patent_medicine\030\014 \003(\0132/.apo" +
+      "llo.open_consultation.ChinesePatentMedic" +
+      "ine\0220\n\006teabag\030\r \003(\0132 .apollo.open_consul" +
+      "tation.Teabag\022A\n\016acupointmassag\030\016 \003(\0132)." +
+      "apollo.open_consultation.AcupointMassage" +
+      "\022,\n\004diet\030\017 \003(\0132\036.apollo.open_consultatio" +
+      "n.Diet\022G\n\022recommend_exercise\030\020 \003(\0132+.apo" +
+      "llo.open_consultation.RecommendExercise\"" +
+      "r\n\021RecommendedRecipe\022\014\n\004name\030\001 \001(\t\022\022\n\nin" +
+      "gredient\030\002 \003(\t\022\020\n\010image_id\030\003 \001(\t\022\020\n\010effi" +
+      "cacy\030\004 \003(\t\022\027\n\017creation_method\030\005 \001(\t\"C\n\025C" +
+      "hinesePatentMedicine\022\014\n\004name\030\001 \001(\t\022\n\n\002id" +
+      "\030\002 \001(\t\022\020\n\010image_id\030\003 \001(\t\"p\n\006Teabag\022\014\n\004na" +
+      "me\030\001 \001(\t\022\033\n\023applicable_symptome\030\002 \001(\t\022\020\n" +
+      "\010efficacy\030\003 \001(\t\022\027\n\017creation_method\030\004 \001(\t" +
+      "\022\020\n\010image_id\030\005 \001(\t\"\230\001\n\017AcupointMassage\022\014" +
+      "\n\004name\030\001 \001(\t\022\033\n\023applicable_symptome\030\002 \001(" +
+      "\t\022\020\n\010image_id\030\003 \001(\t\022\020\n\010efficacy\030\004 \001(\t\022\020\n" +
+      "\010position\030\005 \001(\t\022\026\n\016massage_method\030\006 \001(\t\022" +
+      "\014\n\004time\030\007 \001(\t\"\211\001\n\004Diet\022\026\n\016dietary_advice" +
+      "\030\001 \001(\t\0229\n\013proper_food\030\002 \003(\0132$.apollo.ope" +
+      "n_consultation.ProperFood\022.\n\005avoid\030\003 \003(\013" +
+      "2\037.apollo.open_consultation.Avoid\"W\n\021Rec" +
+      "ommendExercise\022\020\n\010category\030\001 \001(\t\0220\n\006deta" +
+      "il\030\002 \003(\0132 .apollo.open_consultation.Deta" +
+      "il\"J\n\006Detail\022\017\n\007subject\030\001 \001(\t\022\020\n\010duratio" +
+      "n\030\002 \001(\t\022\021\n\tfrequency\030\003 \001(\t\022\n\n\002id\030\004 \001(\t\"\232" +
+      "\004\n\020TeachingMaterial\022\016\n\006coding\030\001 \003(\005\022\034\n\024s" +
+      "ymptom_presentation\030\002 \001(\t\0222\n\007symptom\030\003 \003" +
+      "(\0132!.apollo.open_consultation.Symptom\022J\n" +
+      "\024western_disease_name\030\004 \003(\0132,.apollo.ope" +
+      "n_consultation.WesternDiseaseName\022J\n\024chi" +
+      "nese_disease_name\030\005 \003(\0132,.apollo.open_co" +
+      "nsultation.ChineseDiseaseName\0227\n\nother_n" +
+      "ame\030\006 \003(\0132#.apollo.open_consultation.Oth" +
+      "erName\022\021\n\ttreatment\030\007 \003(\t\022\022\n\nprovenance\030" +
+      "\010 \003(\t\022E\n\021prescription_info\030\t \003(\0132*.apoll" +
+      "o.open_consultation.PrescriptionInfo\022T\n\031" +
+      "display_prescription_info\030\n \003(\01321.apollo" +
+      ".open_consultation.DisplayPrescriptionIn" +
+      "fo\022\017\n\007add_sub\030\013 \003(\t\"%\n\tOtherName\022\014\n\004name" +
+      "\030\001 \001(\t\022\n\n\002id\030\002 \001(\t\"L\n\nProperFood\022\020\n\010cate" +
+      "gory\030\001 \001(\t\022,\n\004food\030\002 \003(\0132\036.apollo.open_c" +
+      "onsultation.Food\"G\n\005Avoid\022\020\n\010category\030\001 " +
+      "\001(\t\022,\n\004food\030\002 \003(\0132\036.apollo.open_consulta" +
+      "tion.Food\"&\n\004Food\022\014\n\004name\030\001 \001(\t\022\020\n\010image" +
+      "_id\030\002 \001(\t\"\263\002\n\007Context\0227\n\004base\030\001 \001(\0132).ap" +
+      "ollo.open_consultation.BaseInformation\022A" +
+      "\n\017medical_history\030\002 \003(\0132(.apollo.open_co" +
+      "nsultation.MedicalHistory\0222\n\007inspect\030\003 \003" +
+      "(\0132!.apollo.open_consultation.Inspect\022?\n" +
+      "\016blood_pressure\030\004 \001(\0132\'.apollo.open_cons" +
+      "ultation.BloodPressure\0227\n\nheart_rate\030\005 \001" +
+      "(\0132#.apollo.open_consultation.HeartRate\"" +
+      "g\n\017BaseInformation\022\022\n\npatient_id\030\001 \001(\t\022\016" +
+      "\n\006height\030\002 \001(\001\022\016\n\006weight\030\003 \001(\001\022\020\n\010birthd" +
+      "ay\030\004 \001(\t\022\016\n\006gender\030\005 \001(\005\"\305\006\n\016MedicalHist" +
+      "ory\022\031\n\021medical_record_id\030\001 \001(\003\022\025\n\routpat" +
+      "ient_no\030\002 \001(\t\022\022\n\nvisit_time\030\003 \001(\003\0229\n\tmai" +
+      "n_suit\030\004 \003(\0132&.apollo.open_consultation." +
+      "LabelContent\022G\n\027current_medical_history\030" +
+      "\005 \003(\0132&.apollo.open_consultation.LabelCo" +
+      "ntent\022<\n\014past_history\030\006 \003(\0132&.apollo.ope" +
+      "n_consultation.LabelContent\022D\n\024chinese_d" +
+      "isease_name\030\007 \003(\0132&.apollo.open_consulta" +
+      "tion.LabelContent\022@\n\020chinese_syndrome\030\010 " +
+      "\003(\0132&.apollo.open_consultation.LabelCont" +
+      "ent\022D\n\024western_disease_name\030\t \003(\0132&.apol" +
+      "lo.open_consultation.LabelContent\022D\n\024phy" +
+      "sical_examination\030\n \003(\0132&.apollo.open_co" +
+      "nsultation.LabelContent\022D\n\024auxiliary_ins" +
+      "pection\030\013 \003(\0132&.apollo.open_consultation" +
+      ".LabelContent\022\027\n\017four_diagnostic\030\014 \001(\t\0229" +
+      "\n\ttreatment\030\r \003(\0132&.apollo.open_consulta" +
+      "tion.LabelContent\022<\n\014tongue_image\030\016 \003(\0132" +
+      "&.apollo.open_consultation.LabelContent\022" +
+      "?\n\017pulse_condition\030\017 \003(\0132&.apollo.open_c" +
+      "onsultation.LabelContent\"\247\001\n\007Inspect\022\025\n\r" +
+      "outpatient_no\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\022\n" +
+      "\ncheck_time\030\003 \001(\003\022\022\n\ncheck_type\030\004 \001(\t\022\022\n" +
+      "\ncheck_sign\030\005 \001(\t\0227\n\013algo_result\030\010 \001(\0132\"" +
+      ".apollo.open_consultation.AlgoData\"\032\n\010Al" +
+      "goData\022\016\n\006result\030\001 \001(\t\"F\n\rBloodPressure\022" +
+      "\031\n\021systolic_pressure\030\001 \001(\003\022\032\n\022diastolic_" +
+      "pressure\030\002 \001(\003\"\037\n\tHeartRate\022\022\n\nheart_rat" +
+      "e\030\001 \001(\003\" \n\020ConversationMode\022\014\n\004kind\030\001 \001(" +
+      "\t\"\271\002\n\020OpenConsultation\022\n\n\002id\030\001 \001(\003\022\022\n\nme" +
+      "ssage_id\030\002 \001(\t\022\031\n\021parent_message_id\030\003 \001(" +
+      "\t\022\027\n\017conversation_id\030\004 \001(\t\022\014\n\004role\030\005 \001(\t" +
+      "\022\026\n\016mechanism_code\030\006 \001(\t\022\026\n\016mechanism_na" +
+      "me\030\007 \001(\t\022\025\n\routpatient_no\030\010 \001(\t\022\017\n\007dept_" +
+      "id\030\t \001(\t\022\021\n\tdept_name\030\n \001(\t\022\017\n\007creator\030\013" +
+      " \001(\t\022\023\n\013create_time\030\014 \001(\t\022\017\n\007updater\030\r \001" +
+      "(\t\022\023\n\013update_time\030\016 \001(\t\022\014\n\004part\030\017 \001(\t2\250\001" +
+      "\n\027OpenConsultationService\022\214\001\n\020Conversati" +
+      "onCall\022&.apollo.open_consultation.Conver" +
+      "sation\032&.apollo.open_consultation.Conver" +
+      "sation\"(\202\323\344\223\002\"\"\035/v1/open_consultation/pr" +
+      "ocess:\001*Br\n\030apollo.open_consultationB\032Op" +
+      "enConsultationOuterClassZ:gitlab.yzygs.c" +
+      "om/physician/idl/go/apollo/open_consulta" +
+      "tionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -69419,7 +68680,7 @@ java.lang.String defaultValue) {
     internal_static_apollo_open_consultation_AiMedicalRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_AiMedicalRecord_descriptor,
-        new java.lang.String[] { "MainSuit", "DiseaseHistory", "PreviousHistory", "Tongue", "Pulse", "FourDiagnostic", "PhysicalExamination", "AuxiliaryInspection", "PhysicalExaminationStr", "AuxiliaryInspectionStr", });
+        new java.lang.String[] { "MainSuit", "DiseaseHistory", "PreviousHistory", "Tongue", "Pulse", "FourDiagnostic", "PhysicalExamination", "AuxiliaryInspection", });
     internal_static_apollo_open_consultation_DiagnosisResult_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_open_consultation_DiagnosisResult_fieldAccessorTable = new
@@ -69563,7 +68824,7 @@ java.lang.String defaultValue) {
     internal_static_apollo_open_consultation_MedicalHistory_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_open_consultation_MedicalHistory_descriptor,
-        new java.lang.String[] { "MedicalRecordId", "OutpatientNo", "VisitTime", "MainSuit", "CurrentMedicalHistory", "PastHistory", "ChineseDiseaseName", "ChineseSyndrome", "WesternDiseaseName", "PhysicalExamination", "AuxiliaryInspection", "PhysicalExaminationStr", "AuxiliaryInspectionStr", "FourDiagnostic", "Treatment", "TongueImage", "PulseCondition", });
+        new java.lang.String[] { "MedicalRecordId", "OutpatientNo", "VisitTime", "MainSuit", "CurrentMedicalHistory", "PastHistory", "ChineseDiseaseName", "ChineseSyndrome", "WesternDiseaseName", "PhysicalExamination", "AuxiliaryInspection", "FourDiagnostic", "Treatment", "TongueImage", "PulseCondition", });
     internal_static_apollo_open_consultation_Inspect_descriptor =
       getDescriptor().getMessageTypes().get(29);
     internal_static_apollo_open_consultation_Inspect_fieldAccessorTable = new
