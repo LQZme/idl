@@ -1080,6 +1080,8 @@ func (m *TMedicalRecordInspect) validate(all bool) error {
 
 	// no validation rules for TongueSource
 
+	// no validation rules for HuiyiStatus
+
 	if len(errors) > 0 {
 		return TMedicalRecordInspectMultiError(errors)
 	}

@@ -44453,6 +44453,11 @@
 					"title": "病区名称",
 					"type": "string"
 				},
+				"huiyiStatus": {
+					"format": "int64",
+					"title": "惠医保标识",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键id",
