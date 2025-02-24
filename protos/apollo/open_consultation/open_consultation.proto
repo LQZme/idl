@@ -1,9 +1,9 @@
 syntax = "proto3";
 
-package apollo.open_consultation;
+package zeus.open_consultation;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/open_consultation";
-option java_package = "apollo.open_consultation";
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/open_consultation";
+option java_package = "zeus.open_consultation";
 option java_outer_classname = "OpenConsultationOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
