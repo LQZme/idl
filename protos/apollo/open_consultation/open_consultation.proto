@@ -1,9 +1,9 @@
 syntax = "proto3";
 
-package apollo.open_consultation;
+package zeus.open_consultation;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/open_consultation";
-option java_package = "apollo.open_consultation";
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/open_consultation";
+option java_package = "zeus.open_consultation";
 option java_outer_classname = "OpenConsultationOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
@@ -12,12 +12,7 @@ import "apollo/qibo_consultation/qibo_consultation.proto";
 // 开放式问诊
 service OpenConsultationService {
   // 对话
-  rpc ConversationCall(Conversation) returns(Conversation) {
-    option (google.api.http) = {
-      post: "/v1/open_consultation/process"
-      body: "*"
-    };
-  };
+  rpc ConversationCall(Conversation) returns(Conversation) {};
 }
 
 // 问答消息体
@@ -79,8 +74,6 @@ message AiMedicalRecord {
   string four_diagnostic = 6; // 中医四诊
   repeated LabelContent physical_examination = 7; // 体格检查
   repeated LabelContent auxiliary_inspection = 8; // 辅助检查
-  string physical_examination_str = 9; // 体格检查str
-  string  auxiliary_inspection_str = 10; // 辅助检查str
 }
 
 // 诊断结果
@@ -289,8 +282,6 @@ message MedicalHistory {
   repeated LabelContent western_disease_name = 9; // 西医诊断 western_disease_name
   repeated LabelContent physical_examination = 10; // 体格检查
   repeated LabelContent auxiliary_inspection = 11; // 辅助检查
-  string physical_examination_str = 16; // 体格检查str
-  string  auxiliary_inspection_str = 17; // 辅助检查str
   string four_diagnostic = 12; // 中医四诊
   repeated LabelContent treatment = 13; // 治法治则
   repeated LabelContent tongue_image = 14; // 舌 tongue
