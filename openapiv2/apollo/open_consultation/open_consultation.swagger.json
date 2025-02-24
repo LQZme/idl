@@ -15,7 +15,41 @@
   "produces": [
     "application/json"
   ],
-  "paths": {},
+  "paths": {
+    "/v1/open_consultation/process": {
+      "post": {
+        "summary": "对话",
+        "operationId": "OpenConsultationService_ConversationCall",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/open_consultationConversation"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/open_consultationConversation"
+            }
+          }
+        ],
+        "tags": [
+          "OpenConsultationService"
+        ]
+      }
+    }
+  },
   "definitions": {
     "apolloopen_consultationBloodPressure": {
       "type": "object",
@@ -305,6 +339,14 @@
             "$ref": "#/definitions/open_consultationLabelContent"
           },
           "title": "辅助检查"
+        },
+        "physical_examination_str": {
+          "type": "string",
+          "title": "体格检查str"
+        },
+        "auxiliary_inspection_str": {
+          "type": "string",
+          "title": "辅助检查str"
         }
       },
       "title": "电子病历"
@@ -643,6 +685,14 @@
             "$ref": "#/definitions/open_consultationLabelContent"
           },
           "title": "辅助检查"
+        },
+        "physical_examination_str": {
+          "type": "string",
+          "title": "体格检查str"
+        },
+        "auxiliary_inspection_str": {
+          "type": "string",
+          "title": "辅助检查str"
         },
         "four_diagnostic": {
           "type": "string",

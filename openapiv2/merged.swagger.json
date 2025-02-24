@@ -51885,7 +51885,15 @@
 		"open_consultationAiMedicalRecord": {
 			"properties": {
 				"auxiliary_inspection": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "辅助检查",
+					"type": "array"
+				},
+				"auxiliary_inspection_str": {
+					"title": "辅助检查str",
 					"type": "string"
 				},
 				"disease_history": {
@@ -51909,7 +51917,15 @@
 					"type": "array"
 				},
 				"physical_examination": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "体格检查",
+					"type": "array"
+				},
+				"physical_examination_str": {
+					"title": "体格检查str",
 					"type": "string"
 				},
 				"previous_history": {
@@ -52028,7 +52044,7 @@
 					"title": "基础信息包"
 				},
 				"blood_pressure": {
-					"$ref": "#/definitions/zeusopen_consultationBloodPressure",
+					"$ref": "#/definitions/apolloopen_consultationBloodPressure",
 					"title": "血压"
 				},
 				"heart_rate": {
@@ -52197,7 +52213,15 @@
 		"open_consultationMedicalHistory": {
 			"properties": {
 				"auxiliary_inspection": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "辅助检查",
+					"type": "array"
+				},
+				"auxiliary_inspection_str": {
+					"title": "辅助检查str",
 					"type": "string"
 				},
 				"chinese_disease_name": {
@@ -52254,7 +52278,15 @@
 					"type": "array"
 				},
 				"physical_examination": {
+					"items": {
+						"$ref": "#/definitions/open_consultationLabelContent",
+						"type": "object"
+					},
 					"title": "体格检查",
+					"type": "array"
+				},
+				"physical_examination_str": {
+					"title": "体格检查str",
 					"type": "string"
 				},
 				"pulse_condition": {
@@ -55197,14 +55229,14 @@
 				},
 				"main_acupoint": {
 					"items": {
-						"$ref": "#/definitions/qibo_consultationAcupoint",
+						"$ref": "#/definitions/apolloqibo_consultationAcupoint",
 						"type": "object"
 					},
 					"type": "array"
 				},
 				"matching_acupoint": {
 					"items": {
-						"$ref": "#/definitions/qibo_consultationAcupoint",
+						"$ref": "#/definitions/apolloqibo_consultationAcupoint",
 						"type": "object"
 					},
 					"type": "array"
@@ -60765,22 +60797,6 @@
 					"type": "array"
 				}
 			},
-			"type": "object"
-		},
-		"zeusopen_consultationBloodPressure": {
-			"properties": {
-				"diastolic_pressure": {
-					"format": "int64",
-					"title": "舒张压(mmHg)",
-					"type": "string"
-				},
-				"systolic_pressure": {
-					"format": "int64",
-					"title": "收缩压(mmHg)",
-					"type": "string"
-				}
-			},
-			"title": "血压",
 			"type": "object"
 		}
 	}

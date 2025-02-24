@@ -79,7 +79,7 @@ func RegisterOpenConsultationServiceHandlerServer(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.open_consultation.OpenConsultationService/ConversationCall", runtime.WithHTTPPathPattern("/apollo.open_consultation.OpenConsultationService/ConversationCall"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.open_consultation.OpenConsultationService/ConversationCall", runtime.WithHTTPPathPattern("/v1/open_consultation/process"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -143,7 +143,7 @@ func RegisterOpenConsultationServiceHandlerClient(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.open_consultation.OpenConsultationService/ConversationCall", runtime.WithHTTPPathPattern("/apollo.open_consultation.OpenConsultationService/ConversationCall"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.open_consultation.OpenConsultationService/ConversationCall", runtime.WithHTTPPathPattern("/v1/open_consultation/process"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -163,7 +163,7 @@ func RegisterOpenConsultationServiceHandlerClient(ctx context.Context, mux *runt
 }
 
 var (
-	pattern_OpenConsultationService_ConversationCall_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.open_consultation.OpenConsultationService", "ConversationCall"}, ""))
+	pattern_OpenConsultationService_ConversationCall_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "open_consultation", "process"}, ""))
 )
 
 var (
