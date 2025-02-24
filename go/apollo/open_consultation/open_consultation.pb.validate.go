@@ -927,10 +927,6 @@ func (m *AiMedicalRecord) validate(all bool) error {
 
 	}
 
-	// no validation rules for PhysicalExaminationStr
-
-	// no validation rules for AuxiliaryInspectionStr
-
 	if len(errors) > 0 {
 		return AiMedicalRecordMultiError(errors)
 	}
@@ -4930,10 +4926,6 @@ func (m *MedicalHistory) validate(all bool) error {
 		}
 
 	}
-
-	// no validation rules for PhysicalExaminationStr
-
-	// no validation rules for AuxiliaryInspectionStr
 
 	// no validation rules for FourDiagnostic
 
