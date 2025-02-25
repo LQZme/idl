@@ -125,6 +125,7 @@ message ConfigItems {
   string  operator = 12; //操作人
   string  operation_time = 13; //操作时间
   int64 auto_publish = 14; //是否自动发布
+  int64 auto_generate = 15; //是否自动生成报告
 }
 
 message GetSystemConfigResponse {

@@ -858,6 +858,10 @@
           "type": "integer",
           "format": "int32",
           "title": "舌面检查 传检查完成来源  1汇医必达  2自研设备"
+        },
+        "resetSource": {
+          "type": "string",
+          "title": "触发重新生成业务方 web"
         }
       }
     },

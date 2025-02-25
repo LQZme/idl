@@ -114,8 +114,10 @@ message CheckStockRequest {
 message MedicamentInfo{
   // 药品编码
   string medicamentCode = 1;
+  // 药品名称
+  string medicamentName = 2;
   // 占用数量
-  int32 occupyQuantity = 2;
+  int32 occupyQuantity = 3;
 }
 
 message CheckStockResponse{
@@ -132,6 +134,42 @@ message CheckStockItem {
   int32 availableQuantity = 3;
   // 错误提示语
   string errorMessage = 4;
+  // 药品替换信息
+  repeated MedicamentReplace replaces = 5;
+}
+
+message MedicamentReplace {
+  // 替换类型
+  string replaceType = 1;
+  // 类型列表
+  repeated ReplaceItem replaceItems = 2;
+}
+
+message ReplaceItem {
+  // 替换药品显示名字
+  string name = 1;
+  // 药品列表
+  repeated MedicinalMaterial drugs = 2;
+}
+
+message MedicinalMaterial {
+  int64 id = 1;
+  string medicinal_material_id = 9; // 药材ID
+  string code = 2; // 编码
+  string shorthand_code = 3; // 速记码
+  string name = 4; // 名称
+  int64 type = 5; // 类型 	药品类型说明：1：草药 2：中成药 3：西药
+  string alias = 6; // 别名
+  string specification = 7; // 规格
+  string manufacturer = 8; // 厂商
+  string unit = 10; // 单位
+  string create_time = 11; // 创建时间
+  string update_time = 12; // 更新时间
+  string pinyin_mf = 13; //拼音声目
+  string pinyin = 14; //拼音全拼
+  int64 max_limit_quantity = 15; // 最高限制数量
+  int64 toxicity = 16; // 毒性 0无 1无毒 2小毒 3大毒 4有毒
+  int64 mapping_type = 17; // 药品制剂类型
 }
 
 message OccupyStockRequest {

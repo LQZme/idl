@@ -20,6 +20,7 @@ service QuestionnaireService{
   rpc SubmitQuestionnaire(SubmitQuestionnaireReq) returns(SubmitQuestionnaireResponse) {
     option (google.api.http) = {
       post: "/v1/questionnaire/submit"
+      body: "*"
     };
   };
   //获取检查下问卷填写详情
@@ -63,8 +64,8 @@ message GetQuestionnaireResultListResponse{
     string description = 4;
     //阶段
     int32  stageNumber = 5;
-    //模块编码
-    string moduleCode = 6;
+    //子项分组
+    string subGroup = 6;
   }
 }
 
@@ -78,8 +79,10 @@ message QuestionnaireListReq{
 message QuestionnaireListResponse{
   //子项分组
   string sub_group = 1;
+  //问卷编码名称
+  string questionnaire_name = 2;
   //问题列表
-  repeated questionList question_list = 2;
+  repeated questionList question_list = 3;
 }
 
 message SubmitQuestionnaireReq{
@@ -121,20 +124,26 @@ message SubmitQuestionnaireResponse{
     //描述
     string description = 6;
   }
+  //下一阶段分组名称
+  string next_sub_group = 6;
   //下一阶段问题列表
-  repeated questionList next_questionList = 6;
+  repeated questionList next_questionList = 7;
   //剩余待填写的问卷
-  repeated remainCheckList remain_check_list = 7;
+  repeated remainCheckList remain_check_list = 8;
 
   message remainCheckList{
     //检查id
     string check_id = 1;
     //患者id
     string patient_id = 2;
+    //患者id
+    string phone = 3;
     //问卷类型编码
-    string questionnaire_code = 3;
+    string questionnaire_code = 4;
     //问卷类型名称
-    string questionnaire_name = 4;
+    string questionnaire_name = 5;
+    //问卷类型
+    string question_type = 6;
   }
 }
 

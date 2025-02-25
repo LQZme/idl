@@ -8967,6 +8967,16 @@ public final class MechanismModelConfigClass {
      * @return The autoPublish.
      */
     long getAutoPublish();
+
+    /**
+     * <pre>
+     *是否自动生成报告
+     * </pre>
+     *
+     * <code>int64 auto_generate = 15;</code>
+     * @return The autoGenerate.
+     */
+    long getAutoGenerate();
   }
   /**
    * Protobuf type {@code apollo.mechanism_model_config.ConfigItems}
@@ -9479,6 +9489,21 @@ public final class MechanismModelConfigClass {
       return autoPublish_;
     }
 
+    public static final int AUTO_GENERATE_FIELD_NUMBER = 15;
+    private long autoGenerate_ = 0L;
+    /**
+     * <pre>
+     *是否自动生成报告
+     * </pre>
+     *
+     * <code>int64 auto_generate = 15;</code>
+     * @return The autoGenerate.
+     */
+    @java.lang.Override
+    public long getAutoGenerate() {
+      return autoGenerate_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -9526,6 +9551,9 @@ public final class MechanismModelConfigClass {
       if (autoPublish_ != 0L) {
         output.writeInt64(14, autoPublish_);
       }
+      if (autoGenerate_ != 0L) {
+        output.writeInt64(15, autoGenerate_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -9571,6 +9599,10 @@ public final class MechanismModelConfigClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(14, autoPublish_);
       }
+      if (autoGenerate_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(15, autoGenerate_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -9608,6 +9640,8 @@ public final class MechanismModelConfigClass {
           .equals(other.getOperationTime())) return false;
       if (getAutoPublish()
           != other.getAutoPublish()) return false;
+      if (getAutoGenerate()
+          != other.getAutoGenerate()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -9645,6 +9679,9 @@ public final class MechanismModelConfigClass {
       hash = (37 * hash) + AUTO_PUBLISH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAutoPublish());
+      hash = (37 * hash) + AUTO_GENERATE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAutoGenerate());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -9793,6 +9830,7 @@ public final class MechanismModelConfigClass {
         operator_ = "";
         operationTime_ = "";
         autoPublish_ = 0L;
+        autoGenerate_ = 0L;
         return this;
       }
 
@@ -9868,6 +9906,9 @@ public final class MechanismModelConfigClass {
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
           result.autoPublish_ = autoPublish_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.autoGenerate_ = autoGenerate_;
         }
       }
 
@@ -9987,6 +10028,9 @@ public final class MechanismModelConfigClass {
         if (other.getAutoPublish() != 0L) {
           setAutoPublish(other.getAutoPublish());
         }
+        if (other.getAutoGenerate() != 0L) {
+          setAutoGenerate(other.getAutoGenerate());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -10076,6 +10120,11 @@ public final class MechanismModelConfigClass {
                 bitField0_ |= 0x00000400;
                 break;
               } // case 112
+              case 120: {
+                autoGenerate_ = input.readInt64();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11225,6 +11274,50 @@ public final class MechanismModelConfigClass {
       public Builder clearAutoPublish() {
         bitField0_ = (bitField0_ & ~0x00000400);
         autoPublish_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long autoGenerate_ ;
+      /**
+       * <pre>
+       *是否自动生成报告
+       * </pre>
+       *
+       * <code>int64 auto_generate = 15;</code>
+       * @return The autoGenerate.
+       */
+      @java.lang.Override
+      public long getAutoGenerate() {
+        return autoGenerate_;
+      }
+      /**
+       * <pre>
+       *是否自动生成报告
+       * </pre>
+       *
+       * <code>int64 auto_generate = 15;</code>
+       * @param value The autoGenerate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAutoGenerate(long value) {
+
+        autoGenerate_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *是否自动生成报告
+       * </pre>
+       *
+       * <code>int64 auto_generate = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAutoGenerate() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        autoGenerate_ = 0L;
         onChanged();
         return this;
       }
@@ -12743,42 +12836,42 @@ public final class MechanismModelConfigClass {
       "\030\002 \001(\t\022\030\n\020default_position\030\003 \001(\003\"W\n\rRepo" +
       "rtVersion\022\031\n\021report_version_id\030\001 \001(\003\022\026\n\016" +
       "report_version\030\002 \001(\t\022\023\n\013report_name\030\003 \001(" +
-      "\t\"\233\002\n\013ConfigItems\022\023\n\013config_code\030\001 \001(\t\022\023" +
+      "\t\"\262\002\n\013ConfigItems\022\023\n\013config_code\030\001 \001(\t\022\023" +
       "\n\013config_type\030\002 \001(\t\022\023\n\013config_name\030\003 \001(\t" +
       "\022\024\n\014config_value\030\004 \001(\t\022\021\n\tdict_type\030\t \001(" +
       "\t\022\021\n\tdict_name\030\n \001(\t\022E\n\017report_versions\030" +
       "\005 \003(\0132,.apollo.mechanism_model_config.Re" +
       "portVersion\022\n\n\002id\030\007 \001(\003\022\020\n\010operator\030\014 \001(" +
       "\t\022\026\n\016operation_time\030\r \001(\t\022\024\n\014auto_publis" +
-      "h\030\016 \001(\003\"A\n\027GetSystemConfigResponse\022\016\n\006co" +
-      "nfig\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t\"\'\n\rDe" +
-      "leteRequest\022\026\n\016mechanism_code\030\001 \001(\t2\351\006\n\033" +
-      "MechanismModelConfigService\022r\n\nSaveConfi" +
-      "g\0220.apollo.mechanism_model_config.SaveCo" +
-      "nfigRequest\032\026.google.protobuf.Empty\"\032\202\323\344" +
-      "\223\002\024\"\017/v1/save_config:\001*\022\203\001\n\021SaveWebhookC" +
-      "onfig\0227.apollo.mechanism_model_config.Sa" +
-      "veWebhookConfigRequest\032\026.google.protobuf" +
-      ".Empty\"\035\202\323\344\223\002\027\"\022/v1/webhook_config:\001*\022\211\001" +
-      "\n\tGetConfig\022/.apollo.mechanism_model_con" +
-      "fig.GetConfigRequest\0323.apollo.mechanism_" +
-      "model_config.MechanismModelConfig\"\026\202\323\344\223\002" +
-      "\020\022\016/v1/get_config\022\226\001\n\016GetCheckConfig\022/.a" +
-      "pollo.mechanism_model_config.GetConfigRe" +
-      "quest\0325.apollo.mechanism_model_config.Ge" +
-      "tCheckConfigResponse\"\034\202\323\344\223\002\026\022\024/v1/get_ch" +
-      "eck_config\022\231\001\n\017GetSystemConfig\022/.apollo." +
-      "mechanism_model_config.GetConfigRequest\032" +
-      "6.apollo.mechanism_model_config.GetSyste" +
-      "mConfigResponse\"\035\202\323\344\223\002\027\022\025/v1/get_system_" +
-      "config\022\216\001\n\032DeleteMechanismModelConfig\022,." +
-      "apollo.mechanism_model_config.DeleteRequ" +
-      "est\032\026.google.protobuf.Empty\"*\202\323\344\223\002$*\"/v1" +
-      "/system_config/{mechanism_code}B{\n\035apoll" +
-      "o.mechanism_model_configB\031MechanismModel" +
-      "ConfigClassZ?gitlab.yzygs.com/physician/" +
-      "idl/go/apollo/mechanism_model_configb\006pr" +
-      "oto3"
+      "h\030\016 \001(\003\022\025\n\rauto_generate\030\017 \001(\003\"A\n\027GetSys" +
+      "temConfigResponse\022\016\n\006config\030\001 \001(\t\022\026\n\016mec" +
+      "hanism_code\030\002 \001(\t\"\'\n\rDeleteRequest\022\026\n\016me" +
+      "chanism_code\030\001 \001(\t2\351\006\n\033MechanismModelCon" +
+      "figService\022r\n\nSaveConfig\0220.apollo.mechan" +
+      "ism_model_config.SaveConfigRequest\032\026.goo" +
+      "gle.protobuf.Empty\"\032\202\323\344\223\002\024\"\017/v1/save_con" +
+      "fig:\001*\022\203\001\n\021SaveWebhookConfig\0227.apollo.me" +
+      "chanism_model_config.SaveWebhookConfigRe" +
+      "quest\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027\"\022/" +
+      "v1/webhook_config:\001*\022\211\001\n\tGetConfig\022/.apo" +
+      "llo.mechanism_model_config.GetConfigRequ" +
+      "est\0323.apollo.mechanism_model_config.Mech" +
+      "anismModelConfig\"\026\202\323\344\223\002\020\022\016/v1/get_config" +
+      "\022\226\001\n\016GetCheckConfig\022/.apollo.mechanism_m" +
+      "odel_config.GetConfigRequest\0325.apollo.me" +
+      "chanism_model_config.GetCheckConfigRespo" +
+      "nse\"\034\202\323\344\223\002\026\022\024/v1/get_check_config\022\231\001\n\017Ge" +
+      "tSystemConfig\022/.apollo.mechanism_model_c" +
+      "onfig.GetConfigRequest\0326.apollo.mechanis" +
+      "m_model_config.GetSystemConfigResponse\"\035" +
+      "\202\323\344\223\002\027\022\025/v1/get_system_config\022\216\001\n\032Delete" +
+      "MechanismModelConfig\022,.apollo.mechanism_" +
+      "model_config.DeleteRequest\032\026.google.prot" +
+      "obuf.Empty\"*\202\323\344\223\002$*\"/v1/system_config/{m" +
+      "echanism_code}B{\n\035apollo.mechanism_model" +
+      "_configB\031MechanismModelConfigClassZ?gitl" +
+      "ab.yzygs.com/physician/idl/go/apollo/mec" +
+      "hanism_model_configb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12841,7 +12934,7 @@ public final class MechanismModelConfigClass {
     internal_static_apollo_mechanism_model_config_ConfigItems_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_model_config_ConfigItems_descriptor,
-        new java.lang.String[] { "ConfigCode", "ConfigType", "ConfigName", "ConfigValue", "DictType", "DictName", "ReportVersions", "Id", "Operator", "OperationTime", "AutoPublish", });
+        new java.lang.String[] { "ConfigCode", "ConfigType", "ConfigName", "ConfigValue", "DictType", "DictName", "ReportVersions", "Id", "Operator", "OperationTime", "AutoPublish", "AutoGenerate", });
     internal_static_apollo_mechanism_model_config_GetSystemConfigResponse_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_mechanism_model_config_GetSystemConfigResponse_fieldAccessorTable = new

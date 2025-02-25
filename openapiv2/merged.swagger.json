@@ -2656,6 +2656,13 @@
 						"name": "checkSource",
 						"required": false,
 						"type": "integer"
+					},
+					{
+						"description": "触发重新生成业务方 web",
+						"in": "query",
+						"name": "resetSource",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -7677,6 +7684,137 @@
 				"summary": "检查患者的ID、身份证号、门诊号、住院ID是否存在",
 				"tags": [
 					"CheckPatientDataExistService"
+				]
+			}
+		},
+		"/v1/common_diseases/diseases_recommend": {
+			"post": {
+				"operationId": "CommonDiseasesService_DiseasesRecommend",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/common_diseasesDiseasesRecommendRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/common_diseasesDiseasesRecommendResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据症状推荐疾病",
+				"tags": [
+					"CommonDiseasesService"
+				]
+			}
+		},
+		"/v1/common_diseases/diseases_symptom": {
+			"get": {
+				"operationId": "CommonDiseasesService_DiseasesSymptomList",
+				"parameters": [
+					{
+						"description": "数据类型，中医疾病:disease;常见症状:symptom",
+						"in": "query",
+						"name": "data_type",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/common_diseasesDiseasesSymptomListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "中医疾病和症状列表",
+				"tags": [
+					"CommonDiseasesService"
+				]
+			}
+		},
+		"/v1/common_diseases/prescription_recommend": {
+			"post": {
+				"operationId": "CommonDiseasesService_PrescriptionRecommend",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/common_diseasesPrescriptionRecommendRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/common_diseasesPrescriptionRecommendResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据证型推荐处方",
+				"tags": [
+					"CommonDiseasesService"
+				]
+			}
+		},
+		"/v1/common_diseases/symptom_recommend": {
+			"post": {
+				"operationId": "CommonDiseasesService_SymptomRecommend",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/common_diseasesSymptomRecommendRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/common_diseasesSymptomRecommendResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据疾病推荐症候",
+				"tags": [
+					"CommonDiseasesService"
 				]
 			}
 		},
@@ -18940,6 +19078,45 @@
 				]
 			}
 		},
+		"/v1/multiple_diagnostic/last_checks": {
+			"get": {
+				"operationId": "MultipleDiagnosticMergingService_GetLastChecks",
+				"parameters": [
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "门诊流水号",
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/multiple_diagnostic_mergingGetLastChecksStatusResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取最近一次各检查结果",
+				"tags": [
+					"MultipleDiagnosticMergingService"
+				]
+			}
+		},
 		"/v1/occupation": {
 			"get": {
 				"operationId": "OccupationService_List",
@@ -21139,32 +21316,12 @@
 				"operationId": "QuestionnaireService_SubmitQuestionnaire",
 				"parameters": [
 					{
-						"description": "检查id",
-						"in": "query",
-						"name": "check_id",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "患者id",
-						"in": "query",
-						"name": "patient_id",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "问卷类型",
-						"in": "query",
-						"name": "question_type",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "子项分组",
-						"in": "query",
-						"name": "sub_group",
-						"required": false,
-						"type": "string"
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusSubmitQuestionnaireReq"
+						}
 					}
 				],
 				"responses": {
@@ -24385,6 +24542,39 @@
 				]
 			}
 		},
+		"/v1/tongue_pulse/get_mutex": {
+			"post": {
+				"operationId": "TonguePulseService_GetMutex",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/tongue_pulseGetMutexRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/tongue_pulseGetMutexResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据多个舌、脉象code获取相斥的code",
+				"tags": [
+					"TonguePulseService"
+				]
+			}
+		},
 		"/v1/tongue_pulse/{id}": {
 			"delete": {
 				"operationId": "TonguePulseService_Delete",
@@ -24844,10 +25034,6 @@
 					"title": "风险编码",
 					"type": "string"
 				},
-				"moduleCode": {
-					"title": "模块编码",
-					"type": "string"
-				},
 				"score": {
 					"format": "int32",
 					"title": "分值",
@@ -24857,6 +25043,10 @@
 					"format": "int32",
 					"title": "阶段",
 					"type": "integer"
+				},
+				"subGroup": {
+					"title": "子项分组",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -25359,6 +25549,14 @@
 				},
 				"patient_id": {
 					"title": "患者id",
+					"type": "string"
+				},
+				"phone": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"question_type": {
+					"title": "问卷类型",
 					"type": "string"
 				},
 				"questionnaire_code": {
@@ -28536,6 +28734,372 @@
 			},
 			"type": "object"
 		},
+		"common_diseasesCertificateItem": {
+			"properties": {
+				"diseases_code": {
+					"title": "疾病编码",
+					"type": "string"
+				},
+				"syndromes_code": {
+					"title": "证型编码",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesDiseasesRecommendRequest": {
+			"properties": {
+				"chief_complaint_list": {
+					"items": {
+						"type": "string"
+					},
+					"title": "主诉",
+					"type": "array"
+				},
+				"chief_complaint_splitting_list": {
+					"items": {
+						"type": "string"
+					},
+					"title": "主诉拆词",
+					"type": "array"
+				},
+				"gender": {
+					"title": "性别 F：女性，M：男性",
+					"type": "string"
+				},
+				"present_illness_list": {
+					"items": {
+						"type": "string"
+					},
+					"title": "现病史",
+					"type": "array"
+				},
+				"present_illness_splitting_list": {
+					"items": {
+						"type": "string"
+					},
+					"title": "现病史拆词",
+					"type": "array"
+				},
+				"symptom_code_list": {
+					"items": {
+						"type": "string"
+					},
+					"title": "症状编码集合",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesDiseasesRecommendResponse": {
+			"properties": {
+				"recommended_diseases_list": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesDiseasesSymptomItem",
+						"type": "object"
+					},
+					"title": "疾病数据集",
+					"type": "array"
+				},
+				"related_symptom_list": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesItem",
+						"type": "object"
+					},
+					"title": "关联症状数据集",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesDiseasesSymptomItem": {
+			"properties": {
+				"classification": {
+					"format": "int64",
+					"title": "症状分类；1：主症；2：兼证；3：舌象；4：脉象",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"gender": {
+					"title": "性别范围（F：女性，M：男性，N：通用）",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"position": {
+					"title": "回显位置",
+					"type": "string"
+				},
+				"score": {
+					"format": "float",
+					"title": "权重得分；权重得分取值1-6",
+					"type": "number"
+				},
+				"sequence": {
+					"format": "int64",
+					"title": "序列",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesDiseasesSymptomListItem": {
+			"properties": {
+				"child": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesDiseasesSymptomNode",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"node": {
+					"$ref": "#/definitions/common_diseasesItem"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesDiseasesSymptomListResponse": {
+			"properties": {
+				"tree": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesDiseasesSymptomListItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesDiseasesSymptomNode": {
+			"properties": {
+				"node": {
+					"$ref": "#/definitions/common_diseasesItem"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesDrug": {
+			"properties": {
+				"code": {
+					"title": "药材编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "药材名称",
+					"type": "string"
+				},
+				"number": {
+					"format": "int64",
+					"title": "药材数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "药材单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesItem": {
+			"properties": {
+				"classification": {
+					"format": "int64",
+					"title": "症状分类；1：主症；2：兼证；3：舌象；4：脉象",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"gender": {
+					"title": "性别范围（F：女性，M：男性，N：通用）",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"position": {
+					"title": "回显位置",
+					"type": "string"
+				},
+				"score": {
+					"format": "int64",
+					"title": "权重得分；权重得分取值1-6",
+					"type": "string"
+				},
+				"sequence": {
+					"format": "int64",
+					"title": "序列",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesPrescription": {
+			"properties": {
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesDrug",
+						"type": "object"
+					},
+					"title": "药方数据集",
+					"type": "array"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"percentage": {
+					"title": "处方推荐百分比",
+					"type": "string"
+				},
+				"source": {
+					"title": "药材出处",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesPrescriptionInfo": {
+			"properties": {
+				"prescription": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesPrescription",
+						"type": "object"
+					},
+					"title": "处方信息集",
+					"type": "array"
+				},
+				"syndrome_code": {
+					"title": "证型编码",
+					"type": "string"
+				},
+				"syndrome_name": {
+					"title": "证型名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesPrescriptionItem": {
+			"properties": {
+				"disease_info": {
+					"$ref": "#/definitions/common_diseasesItem",
+					"title": "中医诊断信息集"
+				},
+				"prescription_info": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesPrescriptionInfo",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesPrescriptionRecommendRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesCertificateItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesPrescriptionRecommendResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesPrescriptionItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesSymptomRecommendRequest": {
+			"properties": {
+				"disease_code_list": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疾病编码集合",
+					"type": "array"
+				},
+				"face2_symptom_gb_codes": {
+					"items": {
+						"type": "string"
+					},
+					"title": "头面证候编码",
+					"type": "array"
+				},
+				"heart_rate": {
+					"format": "int64",
+					"title": "心率",
+					"type": "string"
+				},
+				"infrared_symptom_gb_codes": {
+					"items": {
+						"type": "string"
+					},
+					"title": "红外证候编码",
+					"type": "array"
+				},
+				"psychology": {
+					"items": {
+						"type": "string"
+					},
+					"title": "心理症状",
+					"type": "array"
+				},
+				"symptom_code_list": {
+					"items": {
+						"type": "string"
+					},
+					"title": "症状编码集合",
+					"type": "array"
+				},
+				"tongue_diagnosis_codes": {
+					"items": {
+						"type": "string"
+					},
+					"title": "舌诊编码",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"common_diseasesSymptomRecommendResponse": {
+			"properties": {
+				"recommended_syndrome_list": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesDiseasesSymptomItem",
+						"type": "object"
+					},
+					"title": "推荐证型集合",
+					"type": "array"
+				},
+				"related_symptom_list": {
+					"items": {
+						"$ref": "#/definitions/common_diseasesItem",
+						"type": "object"
+					},
+					"title": "关联症状数据集",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"config_switchCreateUpdateRequest": {
 			"properties": {
 				"items": {
@@ -29418,6 +29982,10 @@
 				"checkStatus": {
 					"format": "int64",
 					"title": "检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+					"type": "string"
+				},
+				"resetSource": {
+					"title": "触发重新生成业务方 web",
 					"type": "string"
 				}
 			},
@@ -33585,6 +34153,14 @@
 				"medicamentName": {
 					"title": "药品名称",
 					"type": "string"
+				},
+				"replaces": {
+					"items": {
+						"$ref": "#/definitions/gaeaMedicamentReplace",
+						"type": "object"
+					},
+					"title": "药品替换信息",
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -33668,6 +34244,11 @@
 					"format": "int32",
 					"title": "处方类型",
 					"type": "integer"
+				},
+				"type": {
+					"format": "int32",
+					"title": "处方类型",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -33718,6 +34299,11 @@
 					"type": "string"
 				},
 				"prescription_type": {
+					"format": "int32",
+					"title": "处方类型",
+					"type": "integer"
+				},
+				"type": {
 					"format": "int32",
 					"title": "处方类型",
 					"type": "integer"
@@ -34352,6 +34938,10 @@
 					"title": "药品编码",
 					"type": "string"
 				},
+				"medicamentName": {
+					"title": "药品名称",
+					"type": "string"
+				},
 				"occupyQuantity": {
 					"format": "int32",
 					"title": "占用数量",
@@ -34420,6 +35010,23 @@
 					"format": "int32",
 					"title": "每页条数\n@gotags: binding:\"required\"",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentReplace": {
+			"properties": {
+				"replaceItems": {
+					"items": {
+						"$ref": "#/definitions/gaeaReplaceItem",
+						"type": "object"
+					},
+					"title": "类型列表",
+					"type": "array"
+				},
+				"replaceType": {
+					"title": "替换类型",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -35008,6 +35615,83 @@
 				},
 				"type": {
 					"title": "入库类型",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicinalMaterial": {
+			"properties": {
+				"alias": {
+					"title": "别名",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"manufacturer": {
+					"title": "厂商",
+					"type": "string"
+				},
+				"mapping_type": {
+					"format": "int64",
+					"title": "药品制剂类型",
+					"type": "string"
+				},
+				"max_limit_quantity": {
+					"format": "int64",
+					"title": "最高限制数量",
+					"type": "string"
+				},
+				"medicinal_material_id": {
+					"title": "药材ID",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"pinyin": {
+					"title": "拼音全拼",
+					"type": "string"
+				},
+				"pinyin_mf": {
+					"title": "拼音声目",
+					"type": "string"
+				},
+				"shorthand_code": {
+					"title": "速记码",
+					"type": "string"
+				},
+				"specification": {
+					"title": "规格",
+					"type": "string"
+				},
+				"toxicity": {
+					"format": "int64",
+					"title": "毒性 0无 1无毒 2小毒 3大毒 4有毒",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "类型 \t药品类型说明：1：草药 2：中成药 3：西药",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
 					"type": "string"
 				}
 			},
@@ -36243,6 +36927,23 @@
 				"flag": {
 					"title": "释放是否成功",
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaReplaceItem": {
+			"properties": {
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaMedicinalMaterial",
+						"type": "object"
+					},
+					"title": "药品列表",
+					"type": "array"
+				},
+				"name": {
+					"title": "替换药品显示名字",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -37955,6 +38656,11 @@
 		},
 		"mechanism_model_configConfigItems": {
 			"properties": {
+				"auto_generate": {
+					"format": "int64",
+					"title": "是否自动生成报告",
+					"type": "string"
+				},
 				"auto_publish": {
 					"format": "int64",
 					"title": "是否自动发布",
@@ -50971,6 +51677,66 @@
 			},
 			"type": "object"
 		},
+		"multiple_diagnostic_mergingCheckInfo": {
+			"properties": {
+				"check_ids": {
+					"items": {
+						"type": "string"
+					},
+					"title": "检查号列表",
+					"type": "array"
+				},
+				"inspect_project_code": {
+					"title": "检查项目编码",
+					"type": "string"
+				},
+				"inspect_type_code": {
+					"title": "检查类型编码",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 -1未做检查，60报告已发布",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"multiple_diagnostic_mergingGetLastChecksStatusResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/multiple_diagnostic_mergingCheckInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"record": {
+					"$ref": "#/definitions/multiple_diagnostic_mergingMedicalRecord"
+				}
+			},
+			"type": "object"
+		},
+		"multiple_diagnostic_mergingMedicalRecord": {
+			"properties": {
+				"diastolic_pressure": {
+					"format": "int64",
+					"title": "舒张压",
+					"type": "string"
+				},
+				"heart_rate": {
+					"format": "int64",
+					"title": "心率(次/分)",
+					"type": "string"
+				},
+				"systolic_pressure": {
+					"format": "int64",
+					"title": "收缩压",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"multiple_symptomsDiseaseNode": {
 			"properties": {
 				"code": {
@@ -53338,6 +54104,10 @@
 					"title": "问题列表",
 					"type": "array"
 				},
+				"questionnaire_name": {
+					"title": "问卷编码名称",
+					"type": "string"
+				},
 				"sub_group": {
 					"title": "子项分组",
 					"type": "string"
@@ -53650,6 +54420,35 @@
 			},
 			"type": "object"
 		},
+		"perseusSubmitQuestionnaireReq": {
+			"properties": {
+				"answer_list": {
+					"items": {
+						"$ref": "#/definitions/perseusanswerList",
+						"type": "object"
+					},
+					"title": "答案列表",
+					"type": "array"
+				},
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"question_type": {
+					"title": "问卷类型",
+					"type": "string"
+				},
+				"sub_group": {
+					"title": "子项分组",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"perseusSubmitQuestionnaireResponse": {
 			"properties": {
 				"continueFlag": {
@@ -53684,6 +54483,10 @@
 					},
 					"title": "下一阶段问题列表",
 					"type": "array"
+				},
+				"next_sub_group": {
+					"title": "下一阶段分组名称",
+					"type": "string"
 				},
 				"remain_check_list": {
 					"items": {
@@ -59006,6 +59809,32 @@
 					"items": {
 						"$ref": "#/definitions/tongue_pulseTonguePulse",
 						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"tongue_pulseGetMutexRequest": {
+			"properties": {
+				"codes": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
+				},
+				"type": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"tongue_pulseGetMutexResponse": {
+			"properties": {
+				"codes": {
+					"items": {
+						"type": "string"
 					},
 					"type": "array"
 				}

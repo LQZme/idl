@@ -652,6 +652,8 @@ func (m *QuestionnaireListResponse) validate(all bool) error {
 
 	// no validation rules for SubGroup
 
+	// no validation rules for QuestionnaireName
+
 	for idx, item := range m.GetQuestionList() {
 		_, _ = idx, item
 
@@ -973,6 +975,8 @@ func (m *SubmitQuestionnaireResponse) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for NextSubGroup
 
 	for idx, item := range m.GetNextQuestionList() {
 		_, _ = idx, item
@@ -1511,7 +1515,7 @@ func (m *GetQuestionnaireResultListResponseQuestionnaireResultList) validate(all
 
 	// no validation rules for StageNumber
 
-	// no validation rules for ModuleCode
+	// no validation rules for SubGroup
 
 	if len(errors) > 0 {
 		return GetQuestionnaireResultListResponseQuestionnaireResultListMultiError(errors)
@@ -1751,9 +1755,13 @@ func (m *SubmitQuestionnaireResponseRemainCheckList) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for Phone
+
 	// no validation rules for QuestionnaireCode
 
 	// no validation rules for QuestionnaireName
+
+	// no validation rules for QuestionType
 
 	if len(errors) > 0 {
 		return SubmitQuestionnaireResponseRemainCheckListMultiError(errors)

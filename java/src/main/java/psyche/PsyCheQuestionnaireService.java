@@ -2135,23 +2135,23 @@ public final class PsyCheQuestionnaireService {
 
       /**
        * <pre>
-       *模块编码
+       *子项分组
        * </pre>
        *
-       * <code>string moduleCode = 6;</code>
-       * @return The moduleCode.
+       * <code>string subGroup = 6;</code>
+       * @return The subGroup.
        */
-      java.lang.String getModuleCode();
+      java.lang.String getSubGroup();
       /**
        * <pre>
-       *模块编码
+       *子项分组
        * </pre>
        *
-       * <code>string moduleCode = 6;</code>
-       * @return The bytes for moduleCode.
+       * <code>string subGroup = 6;</code>
+       * @return The bytes for subGroup.
        */
       com.google.protobuf.ByteString
-          getModuleCodeBytes();
+          getSubGroupBytes();
     }
     /**
      * Protobuf type {@code perseus.GetQuestionnaireResultListResponse.questionnaireResultList}
@@ -2169,7 +2169,7 @@ public final class PsyCheQuestionnaireService {
         levelCode_ = "";
         level_ = "";
         description_ = "";
-        moduleCode_ = "";
+        subGroup_ = "";
       }
 
       @java.lang.Override
@@ -2363,47 +2363,47 @@ public final class PsyCheQuestionnaireService {
         return stageNumber_;
       }
 
-      public static final int MODULECODE_FIELD_NUMBER = 6;
+      public static final int SUBGROUP_FIELD_NUMBER = 6;
       @SuppressWarnings("serial")
-      private volatile java.lang.Object moduleCode_ = "";
+      private volatile java.lang.Object subGroup_ = "";
       /**
        * <pre>
-       *模块编码
+       *子项分组
        * </pre>
        *
-       * <code>string moduleCode = 6;</code>
-       * @return The moduleCode.
+       * <code>string subGroup = 6;</code>
+       * @return The subGroup.
        */
       @java.lang.Override
-      public java.lang.String getModuleCode() {
-        java.lang.Object ref = moduleCode_;
+      public java.lang.String getSubGroup() {
+        java.lang.Object ref = subGroup_;
         if (ref instanceof java.lang.String) {
           return (java.lang.String) ref;
         } else {
           com.google.protobuf.ByteString bs = 
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          moduleCode_ = s;
+          subGroup_ = s;
           return s;
         }
       }
       /**
        * <pre>
-       *模块编码
+       *子项分组
        * </pre>
        *
-       * <code>string moduleCode = 6;</code>
-       * @return The bytes for moduleCode.
+       * <code>string subGroup = 6;</code>
+       * @return The bytes for subGroup.
        */
       @java.lang.Override
       public com.google.protobuf.ByteString
-          getModuleCodeBytes() {
-        java.lang.Object ref = moduleCode_;
+          getSubGroupBytes() {
+        java.lang.Object ref = subGroup_;
         if (ref instanceof java.lang.String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          moduleCode_ = b;
+          subGroup_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -2439,8 +2439,8 @@ public final class PsyCheQuestionnaireService {
         if (stageNumber_ != 0) {
           output.writeInt32(5, stageNumber_);
         }
-        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(moduleCode_)) {
-          com.google.protobuf.GeneratedMessageV3.writeString(output, 6, moduleCode_);
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(subGroup_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 6, subGroup_);
         }
         getUnknownFields().writeTo(output);
       }
@@ -2468,8 +2468,8 @@ public final class PsyCheQuestionnaireService {
           size += com.google.protobuf.CodedOutputStream
             .computeInt32Size(5, stageNumber_);
         }
-        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(moduleCode_)) {
-          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, moduleCode_);
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(subGroup_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, subGroup_);
         }
         size += getUnknownFields().getSerializedSize();
         memoizedSize = size;
@@ -2496,8 +2496,8 @@ public final class PsyCheQuestionnaireService {
             .equals(other.getDescription())) return false;
         if (getStageNumber()
             != other.getStageNumber()) return false;
-        if (!getModuleCode()
-            .equals(other.getModuleCode())) return false;
+        if (!getSubGroup()
+            .equals(other.getSubGroup())) return false;
         if (!getUnknownFields().equals(other.getUnknownFields())) return false;
         return true;
       }
@@ -2519,8 +2519,8 @@ public final class PsyCheQuestionnaireService {
         hash = (53 * hash) + getDescription().hashCode();
         hash = (37 * hash) + STAGENUMBER_FIELD_NUMBER;
         hash = (53 * hash) + getStageNumber();
-        hash = (37 * hash) + MODULECODE_FIELD_NUMBER;
-        hash = (53 * hash) + getModuleCode().hashCode();
+        hash = (37 * hash) + SUBGROUP_FIELD_NUMBER;
+        hash = (53 * hash) + getSubGroup().hashCode();
         hash = (29 * hash) + getUnknownFields().hashCode();
         memoizedHashCode = hash;
         return hash;
@@ -2657,7 +2657,7 @@ public final class PsyCheQuestionnaireService {
           level_ = "";
           description_ = "";
           stageNumber_ = 0;
-          moduleCode_ = "";
+          subGroup_ = "";
           return this;
         }
 
@@ -2707,7 +2707,7 @@ public final class PsyCheQuestionnaireService {
             result.stageNumber_ = stageNumber_;
           }
           if (((from_bitField0_ & 0x00000020) != 0)) {
-            result.moduleCode_ = moduleCode_;
+            result.subGroup_ = subGroup_;
           }
         }
 
@@ -2776,8 +2776,8 @@ public final class PsyCheQuestionnaireService {
           if (other.getStageNumber() != 0) {
             setStageNumber(other.getStageNumber());
           }
-          if (!other.getModuleCode().isEmpty()) {
-            moduleCode_ = other.moduleCode_;
+          if (!other.getSubGroup().isEmpty()) {
+            subGroup_ = other.subGroup_;
             bitField0_ |= 0x00000020;
             onChanged();
           }
@@ -2833,7 +2833,7 @@ public final class PsyCheQuestionnaireService {
                   break;
                 } // case 40
                 case 50: {
-                  moduleCode_ = input.readStringRequireUtf8();
+                  subGroup_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000020;
                   break;
                 } // case 50
@@ -3218,22 +3218,22 @@ public final class PsyCheQuestionnaireService {
           return this;
         }
 
-        private java.lang.Object moduleCode_ = "";
+        private java.lang.Object subGroup_ = "";
         /**
          * <pre>
-         *模块编码
+         *子项分组
          * </pre>
          *
-         * <code>string moduleCode = 6;</code>
-         * @return The moduleCode.
+         * <code>string subGroup = 6;</code>
+         * @return The subGroup.
          */
-        public java.lang.String getModuleCode() {
-          java.lang.Object ref = moduleCode_;
+        public java.lang.String getSubGroup() {
+          java.lang.Object ref = subGroup_;
           if (!(ref instanceof java.lang.String)) {
             com.google.protobuf.ByteString bs =
                 (com.google.protobuf.ByteString) ref;
             java.lang.String s = bs.toStringUtf8();
-            moduleCode_ = s;
+            subGroup_ = s;
             return s;
           } else {
             return (java.lang.String) ref;
@@ -3241,20 +3241,20 @@ public final class PsyCheQuestionnaireService {
         }
         /**
          * <pre>
-         *模块编码
+         *子项分组
          * </pre>
          *
-         * <code>string moduleCode = 6;</code>
-         * @return The bytes for moduleCode.
+         * <code>string subGroup = 6;</code>
+         * @return The bytes for subGroup.
          */
         public com.google.protobuf.ByteString
-            getModuleCodeBytes() {
-          java.lang.Object ref = moduleCode_;
+            getSubGroupBytes() {
+          java.lang.Object ref = subGroup_;
           if (ref instanceof String) {
             com.google.protobuf.ByteString b = 
                 com.google.protobuf.ByteString.copyFromUtf8(
                     (java.lang.String) ref);
-            moduleCode_ = b;
+            subGroup_ = b;
             return b;
           } else {
             return (com.google.protobuf.ByteString) ref;
@@ -3262,49 +3262,49 @@ public final class PsyCheQuestionnaireService {
         }
         /**
          * <pre>
-         *模块编码
+         *子项分组
          * </pre>
          *
-         * <code>string moduleCode = 6;</code>
-         * @param value The moduleCode to set.
+         * <code>string subGroup = 6;</code>
+         * @param value The subGroup to set.
          * @return This builder for chaining.
          */
-        public Builder setModuleCode(
+        public Builder setSubGroup(
             java.lang.String value) {
           if (value == null) { throw new NullPointerException(); }
-          moduleCode_ = value;
+          subGroup_ = value;
           bitField0_ |= 0x00000020;
           onChanged();
           return this;
         }
         /**
          * <pre>
-         *模块编码
+         *子项分组
          * </pre>
          *
-         * <code>string moduleCode = 6;</code>
+         * <code>string subGroup = 6;</code>
          * @return This builder for chaining.
          */
-        public Builder clearModuleCode() {
-          moduleCode_ = getDefaultInstance().getModuleCode();
+        public Builder clearSubGroup() {
+          subGroup_ = getDefaultInstance().getSubGroup();
           bitField0_ = (bitField0_ & ~0x00000020);
           onChanged();
           return this;
         }
         /**
          * <pre>
-         *模块编码
+         *子项分组
          * </pre>
          *
-         * <code>string moduleCode = 6;</code>
-         * @param value The bytes for moduleCode to set.
+         * <code>string subGroup = 6;</code>
+         * @param value The bytes for subGroup to set.
          * @return This builder for chaining.
          */
-        public Builder setModuleCodeBytes(
+        public Builder setSubGroupBytes(
             com.google.protobuf.ByteString value) {
           if (value == null) { throw new NullPointerException(); }
           checkByteStringIsUtf8(value);
-          moduleCode_ = value;
+          subGroup_ = value;
           bitField0_ |= 0x00000020;
           onChanged();
           return this;
@@ -5024,10 +5024,30 @@ public final class PsyCheQuestionnaireService {
 
     /**
      * <pre>
+     *问卷编码名称
+     * </pre>
+     *
+     * <code>string questionnaire_name = 2;</code>
+     * @return The questionnaireName.
+     */
+    java.lang.String getQuestionnaireName();
+    /**
+     * <pre>
+     *问卷编码名称
+     * </pre>
+     *
+     * <code>string questionnaire_name = 2;</code>
+     * @return The bytes for questionnaireName.
+     */
+    com.google.protobuf.ByteString
+        getQuestionnaireNameBytes();
+
+    /**
+     * <pre>
      *问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList question_list = 2;</code>
+     * <code>repeated .perseus.questionList question_list = 3;</code>
      */
     java.util.List<psyche.PsyCheQuestionnaireService.questionList> 
         getQuestionListList();
@@ -5036,7 +5056,7 @@ public final class PsyCheQuestionnaireService {
      *问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList question_list = 2;</code>
+     * <code>repeated .perseus.questionList question_list = 3;</code>
      */
     psyche.PsyCheQuestionnaireService.questionList getQuestionList(int index);
     /**
@@ -5044,7 +5064,7 @@ public final class PsyCheQuestionnaireService {
      *问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList question_list = 2;</code>
+     * <code>repeated .perseus.questionList question_list = 3;</code>
      */
     int getQuestionListCount();
     /**
@@ -5052,7 +5072,7 @@ public final class PsyCheQuestionnaireService {
      *问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList question_list = 2;</code>
+     * <code>repeated .perseus.questionList question_list = 3;</code>
      */
     java.util.List<? extends psyche.PsyCheQuestionnaireService.questionListOrBuilder> 
         getQuestionListOrBuilderList();
@@ -5061,7 +5081,7 @@ public final class PsyCheQuestionnaireService {
      *问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList question_list = 2;</code>
+     * <code>repeated .perseus.questionList question_list = 3;</code>
      */
     psyche.PsyCheQuestionnaireService.questionListOrBuilder getQuestionListOrBuilder(
         int index);
@@ -5080,6 +5100,7 @@ public final class PsyCheQuestionnaireService {
     }
     private QuestionnaireListResponse() {
       subGroup_ = "";
+      questionnaireName_ = "";
       questionList_ = java.util.Collections.emptyList();
     }
 
@@ -5150,7 +5171,54 @@ public final class PsyCheQuestionnaireService {
       }
     }
 
-    public static final int QUESTION_LIST_FIELD_NUMBER = 2;
+    public static final int QUESTIONNAIRE_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object questionnaireName_ = "";
+    /**
+     * <pre>
+     *问卷编码名称
+     * </pre>
+     *
+     * <code>string questionnaire_name = 2;</code>
+     * @return The questionnaireName.
+     */
+    @java.lang.Override
+    public java.lang.String getQuestionnaireName() {
+      java.lang.Object ref = questionnaireName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        questionnaireName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *问卷编码名称
+     * </pre>
+     *
+     * <code>string questionnaire_name = 2;</code>
+     * @return The bytes for questionnaireName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getQuestionnaireNameBytes() {
+      java.lang.Object ref = questionnaireName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        questionnaireName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int QUESTION_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<psyche.PsyCheQuestionnaireService.questionList> questionList_;
     /**
@@ -5158,7 +5226,7 @@ public final class PsyCheQuestionnaireService {
      *问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList question_list = 2;</code>
+     * <code>repeated .perseus.questionList question_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<psyche.PsyCheQuestionnaireService.questionList> getQuestionListList() {
@@ -5169,7 +5237,7 @@ public final class PsyCheQuestionnaireService {
      *问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList question_list = 2;</code>
+     * <code>repeated .perseus.questionList question_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends psyche.PsyCheQuestionnaireService.questionListOrBuilder> 
@@ -5181,7 +5249,7 @@ public final class PsyCheQuestionnaireService {
      *问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList question_list = 2;</code>
+     * <code>repeated .perseus.questionList question_list = 3;</code>
      */
     @java.lang.Override
     public int getQuestionListCount() {
@@ -5192,7 +5260,7 @@ public final class PsyCheQuestionnaireService {
      *问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList question_list = 2;</code>
+     * <code>repeated .perseus.questionList question_list = 3;</code>
      */
     @java.lang.Override
     public psyche.PsyCheQuestionnaireService.questionList getQuestionList(int index) {
@@ -5203,7 +5271,7 @@ public final class PsyCheQuestionnaireService {
      *问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList question_list = 2;</code>
+     * <code>repeated .perseus.questionList question_list = 3;</code>
      */
     @java.lang.Override
     public psyche.PsyCheQuestionnaireService.questionListOrBuilder getQuestionListOrBuilder(
@@ -5228,8 +5296,11 @@ public final class PsyCheQuestionnaireService {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(subGroup_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, subGroup_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionnaireName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, questionnaireName_);
+      }
       for (int i = 0; i < questionList_.size(); i++) {
-        output.writeMessage(2, questionList_.get(i));
+        output.writeMessage(3, questionList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -5243,9 +5314,12 @@ public final class PsyCheQuestionnaireService {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(subGroup_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, subGroup_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionnaireName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, questionnaireName_);
+      }
       for (int i = 0; i < questionList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, questionList_.get(i));
+          .computeMessageSize(3, questionList_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5264,6 +5338,8 @@ public final class PsyCheQuestionnaireService {
 
       if (!getSubGroup()
           .equals(other.getSubGroup())) return false;
+      if (!getQuestionnaireName()
+          .equals(other.getQuestionnaireName())) return false;
       if (!getQuestionListList()
           .equals(other.getQuestionListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -5279,6 +5355,8 @@ public final class PsyCheQuestionnaireService {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SUB_GROUP_FIELD_NUMBER;
       hash = (53 * hash) + getSubGroup().hashCode();
+      hash = (37 * hash) + QUESTIONNAIRE_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getQuestionnaireName().hashCode();
       if (getQuestionListCount() > 0) {
         hash = (37 * hash) + QUESTION_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getQuestionListList().hashCode();
@@ -5415,13 +5493,14 @@ public final class PsyCheQuestionnaireService {
         super.clear();
         bitField0_ = 0;
         subGroup_ = "";
+        questionnaireName_ = "";
         if (questionListBuilder_ == null) {
           questionList_ = java.util.Collections.emptyList();
         } else {
           questionList_ = null;
           questionListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         return this;
       }
 
@@ -5456,9 +5535,9 @@ public final class PsyCheQuestionnaireService {
 
       private void buildPartialRepeatedFields(psyche.PsyCheQuestionnaireService.QuestionnaireListResponse result) {
         if (questionListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             questionList_ = java.util.Collections.unmodifiableList(questionList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.questionList_ = questionList_;
         } else {
@@ -5470,6 +5549,9 @@ public final class PsyCheQuestionnaireService {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.subGroup_ = subGroup_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.questionnaireName_ = questionnaireName_;
         }
       }
 
@@ -5522,11 +5604,16 @@ public final class PsyCheQuestionnaireService {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (!other.getQuestionnaireName().isEmpty()) {
+          questionnaireName_ = other.questionnaireName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         if (questionListBuilder_ == null) {
           if (!other.questionList_.isEmpty()) {
             if (questionList_.isEmpty()) {
               questionList_ = other.questionList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureQuestionListIsMutable();
               questionList_.addAll(other.questionList_);
@@ -5539,7 +5626,7 @@ public final class PsyCheQuestionnaireService {
               questionListBuilder_.dispose();
               questionListBuilder_ = null;
               questionList_ = other.questionList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
               questionListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getQuestionListFieldBuilder() : null;
@@ -5580,6 +5667,11 @@ public final class PsyCheQuestionnaireService {
                 break;
               } // case 10
               case 18: {
+                questionnaireName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
                 psyche.PsyCheQuestionnaireService.questionList m =
                     input.readMessage(
                         psyche.PsyCheQuestionnaireService.questionList.parser(),
@@ -5591,7 +5683,7 @@ public final class PsyCheQuestionnaireService {
                   questionListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5701,12 +5793,104 @@ public final class PsyCheQuestionnaireService {
         return this;
       }
 
+      private java.lang.Object questionnaireName_ = "";
+      /**
+       * <pre>
+       *问卷编码名称
+       * </pre>
+       *
+       * <code>string questionnaire_name = 2;</code>
+       * @return The questionnaireName.
+       */
+      public java.lang.String getQuestionnaireName() {
+        java.lang.Object ref = questionnaireName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          questionnaireName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *问卷编码名称
+       * </pre>
+       *
+       * <code>string questionnaire_name = 2;</code>
+       * @return The bytes for questionnaireName.
+       */
+      public com.google.protobuf.ByteString
+          getQuestionnaireNameBytes() {
+        java.lang.Object ref = questionnaireName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          questionnaireName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *问卷编码名称
+       * </pre>
+       *
+       * <code>string questionnaire_name = 2;</code>
+       * @param value The questionnaireName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuestionnaireName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        questionnaireName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *问卷编码名称
+       * </pre>
+       *
+       * <code>string questionnaire_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuestionnaireName() {
+        questionnaireName_ = getDefaultInstance().getQuestionnaireName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *问卷编码名称
+       * </pre>
+       *
+       * <code>string questionnaire_name = 2;</code>
+       * @param value The bytes for questionnaireName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuestionnaireNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        questionnaireName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<psyche.PsyCheQuestionnaireService.questionList> questionList_ =
         java.util.Collections.emptyList();
       private void ensureQuestionListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           questionList_ = new java.util.ArrayList<psyche.PsyCheQuestionnaireService.questionList>(questionList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -5718,7 +5902,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public java.util.List<psyche.PsyCheQuestionnaireService.questionList> getQuestionListList() {
         if (questionListBuilder_ == null) {
@@ -5732,7 +5916,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public int getQuestionListCount() {
         if (questionListBuilder_ == null) {
@@ -5746,7 +5930,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public psyche.PsyCheQuestionnaireService.questionList getQuestionList(int index) {
         if (questionListBuilder_ == null) {
@@ -5760,7 +5944,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public Builder setQuestionList(
           int index, psyche.PsyCheQuestionnaireService.questionList value) {
@@ -5781,7 +5965,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public Builder setQuestionList(
           int index, psyche.PsyCheQuestionnaireService.questionList.Builder builderForValue) {
@@ -5799,7 +5983,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public Builder addQuestionList(psyche.PsyCheQuestionnaireService.questionList value) {
         if (questionListBuilder_ == null) {
@@ -5819,7 +6003,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public Builder addQuestionList(
           int index, psyche.PsyCheQuestionnaireService.questionList value) {
@@ -5840,7 +6024,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public Builder addQuestionList(
           psyche.PsyCheQuestionnaireService.questionList.Builder builderForValue) {
@@ -5858,7 +6042,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public Builder addQuestionList(
           int index, psyche.PsyCheQuestionnaireService.questionList.Builder builderForValue) {
@@ -5876,7 +6060,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public Builder addAllQuestionList(
           java.lang.Iterable<? extends psyche.PsyCheQuestionnaireService.questionList> values) {
@@ -5895,12 +6079,12 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public Builder clearQuestionList() {
         if (questionListBuilder_ == null) {
           questionList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           questionListBuilder_.clear();
@@ -5912,7 +6096,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public Builder removeQuestionList(int index) {
         if (questionListBuilder_ == null) {
@@ -5929,7 +6113,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public psyche.PsyCheQuestionnaireService.questionList.Builder getQuestionListBuilder(
           int index) {
@@ -5940,7 +6124,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public psyche.PsyCheQuestionnaireService.questionListOrBuilder getQuestionListOrBuilder(
           int index) {
@@ -5954,7 +6138,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public java.util.List<? extends psyche.PsyCheQuestionnaireService.questionListOrBuilder> 
            getQuestionListOrBuilderList() {
@@ -5969,7 +6153,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public psyche.PsyCheQuestionnaireService.questionList.Builder addQuestionListBuilder() {
         return getQuestionListFieldBuilder().addBuilder(
@@ -5980,7 +6164,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public psyche.PsyCheQuestionnaireService.questionList.Builder addQuestionListBuilder(
           int index) {
@@ -5992,7 +6176,7 @@ public final class PsyCheQuestionnaireService {
        *问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList question_list = 2;</code>
+       * <code>repeated .perseus.questionList question_list = 3;</code>
        */
       public java.util.List<psyche.PsyCheQuestionnaireService.questionList.Builder> 
            getQuestionListBuilderList() {
@@ -6005,7 +6189,7 @@ public final class PsyCheQuestionnaireService {
           questionListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               psyche.PsyCheQuestionnaireService.questionList, psyche.PsyCheQuestionnaireService.questionList.Builder, psyche.PsyCheQuestionnaireService.questionListOrBuilder>(
                   questionList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           questionList_ = null;
@@ -7816,10 +8000,30 @@ public final class PsyCheQuestionnaireService {
 
     /**
      * <pre>
+     *下一阶段分组名称
+     * </pre>
+     *
+     * <code>string next_sub_group = 6;</code>
+     * @return The nextSubGroup.
+     */
+    java.lang.String getNextSubGroup();
+    /**
+     * <pre>
+     *下一阶段分组名称
+     * </pre>
+     *
+     * <code>string next_sub_group = 6;</code>
+     * @return The bytes for nextSubGroup.
+     */
+    com.google.protobuf.ByteString
+        getNextSubGroupBytes();
+
+    /**
+     * <pre>
      *下一阶段问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList next_questionList = 6;</code>
+     * <code>repeated .perseus.questionList next_questionList = 7;</code>
      */
     java.util.List<psyche.PsyCheQuestionnaireService.questionList> 
         getNextQuestionListList();
@@ -7828,7 +8032,7 @@ public final class PsyCheQuestionnaireService {
      *下一阶段问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList next_questionList = 6;</code>
+     * <code>repeated .perseus.questionList next_questionList = 7;</code>
      */
     psyche.PsyCheQuestionnaireService.questionList getNextQuestionList(int index);
     /**
@@ -7836,7 +8040,7 @@ public final class PsyCheQuestionnaireService {
      *下一阶段问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList next_questionList = 6;</code>
+     * <code>repeated .perseus.questionList next_questionList = 7;</code>
      */
     int getNextQuestionListCount();
     /**
@@ -7844,7 +8048,7 @@ public final class PsyCheQuestionnaireService {
      *下一阶段问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList next_questionList = 6;</code>
+     * <code>repeated .perseus.questionList next_questionList = 7;</code>
      */
     java.util.List<? extends psyche.PsyCheQuestionnaireService.questionListOrBuilder> 
         getNextQuestionListOrBuilderList();
@@ -7853,7 +8057,7 @@ public final class PsyCheQuestionnaireService {
      *下一阶段问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList next_questionList = 6;</code>
+     * <code>repeated .perseus.questionList next_questionList = 7;</code>
      */
     psyche.PsyCheQuestionnaireService.questionListOrBuilder getNextQuestionListOrBuilder(
         int index);
@@ -7863,7 +8067,7 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
      */
     java.util.List<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList> 
         getRemainCheckListList();
@@ -7872,7 +8076,7 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
      */
     psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList getRemainCheckList(int index);
     /**
@@ -7880,7 +8084,7 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
      */
     int getRemainCheckListCount();
     /**
@@ -7888,7 +8092,7 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
      */
     java.util.List<? extends psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder> 
         getRemainCheckListOrBuilderList();
@@ -7897,7 +8101,7 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
      */
     psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder getRemainCheckListOrBuilder(
         int index);
@@ -7918,6 +8122,7 @@ public final class PsyCheQuestionnaireService {
       errMsg_ = "";
       firstDescription_ = "";
       infoList_ = java.util.Collections.emptyList();
+      nextSubGroup_ = "";
       nextQuestionList_ = java.util.Collections.emptyList();
       remainCheckList_ = java.util.Collections.emptyList();
     }
@@ -9404,10 +9609,30 @@ public final class PsyCheQuestionnaireService {
 
       /**
        * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return The phone.
+       */
+      java.lang.String getPhone();
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return The bytes for phone.
+       */
+      com.google.protobuf.ByteString
+          getPhoneBytes();
+
+      /**
+       * <pre>
        *问卷类型编码
        * </pre>
        *
-       * <code>string questionnaire_code = 3;</code>
+       * <code>string questionnaire_code = 4;</code>
        * @return The questionnaireCode.
        */
       java.lang.String getQuestionnaireCode();
@@ -9416,7 +9641,7 @@ public final class PsyCheQuestionnaireService {
        *问卷类型编码
        * </pre>
        *
-       * <code>string questionnaire_code = 3;</code>
+       * <code>string questionnaire_code = 4;</code>
        * @return The bytes for questionnaireCode.
        */
       com.google.protobuf.ByteString
@@ -9427,7 +9652,7 @@ public final class PsyCheQuestionnaireService {
        *问卷类型名称
        * </pre>
        *
-       * <code>string questionnaire_name = 4;</code>
+       * <code>string questionnaire_name = 5;</code>
        * @return The questionnaireName.
        */
       java.lang.String getQuestionnaireName();
@@ -9436,11 +9661,31 @@ public final class PsyCheQuestionnaireService {
        *问卷类型名称
        * </pre>
        *
-       * <code>string questionnaire_name = 4;</code>
+       * <code>string questionnaire_name = 5;</code>
        * @return The bytes for questionnaireName.
        */
       com.google.protobuf.ByteString
           getQuestionnaireNameBytes();
+
+      /**
+       * <pre>
+       *问卷类型
+       * </pre>
+       *
+       * <code>string question_type = 6;</code>
+       * @return The questionType.
+       */
+      java.lang.String getQuestionType();
+      /**
+       * <pre>
+       *问卷类型
+       * </pre>
+       *
+       * <code>string question_type = 6;</code>
+       * @return The bytes for questionType.
+       */
+      com.google.protobuf.ByteString
+          getQuestionTypeBytes();
     }
     /**
      * Protobuf type {@code perseus.SubmitQuestionnaireResponse.remainCheckList}
@@ -9457,8 +9702,10 @@ public final class PsyCheQuestionnaireService {
       private remainCheckList() {
         checkId_ = "";
         patientId_ = "";
+        phone_ = "";
         questionnaireCode_ = "";
         questionnaireName_ = "";
+        questionType_ = "";
       }
 
       @java.lang.Override
@@ -9575,7 +9822,54 @@ public final class PsyCheQuestionnaireService {
         }
       }
 
-      public static final int QUESTIONNAIRE_CODE_FIELD_NUMBER = 3;
+      public static final int PHONE_FIELD_NUMBER = 3;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return The phone.
+       */
+      @java.lang.Override
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return The bytes for phone.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int QUESTIONNAIRE_CODE_FIELD_NUMBER = 4;
       @SuppressWarnings("serial")
       private volatile java.lang.Object questionnaireCode_ = "";
       /**
@@ -9583,7 +9877,7 @@ public final class PsyCheQuestionnaireService {
        *问卷类型编码
        * </pre>
        *
-       * <code>string questionnaire_code = 3;</code>
+       * <code>string questionnaire_code = 4;</code>
        * @return The questionnaireCode.
        */
       @java.lang.Override
@@ -9604,7 +9898,7 @@ public final class PsyCheQuestionnaireService {
        *问卷类型编码
        * </pre>
        *
-       * <code>string questionnaire_code = 3;</code>
+       * <code>string questionnaire_code = 4;</code>
        * @return The bytes for questionnaireCode.
        */
       @java.lang.Override
@@ -9622,7 +9916,7 @@ public final class PsyCheQuestionnaireService {
         }
       }
 
-      public static final int QUESTIONNAIRE_NAME_FIELD_NUMBER = 4;
+      public static final int QUESTIONNAIRE_NAME_FIELD_NUMBER = 5;
       @SuppressWarnings("serial")
       private volatile java.lang.Object questionnaireName_ = "";
       /**
@@ -9630,7 +9924,7 @@ public final class PsyCheQuestionnaireService {
        *问卷类型名称
        * </pre>
        *
-       * <code>string questionnaire_name = 4;</code>
+       * <code>string questionnaire_name = 5;</code>
        * @return The questionnaireName.
        */
       @java.lang.Override
@@ -9651,7 +9945,7 @@ public final class PsyCheQuestionnaireService {
        *问卷类型名称
        * </pre>
        *
-       * <code>string questionnaire_name = 4;</code>
+       * <code>string questionnaire_name = 5;</code>
        * @return The bytes for questionnaireName.
        */
       @java.lang.Override
@@ -9663,6 +9957,53 @@ public final class PsyCheQuestionnaireService {
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           questionnaireName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int QUESTION_TYPE_FIELD_NUMBER = 6;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object questionType_ = "";
+      /**
+       * <pre>
+       *问卷类型
+       * </pre>
+       *
+       * <code>string question_type = 6;</code>
+       * @return The questionType.
+       */
+      @java.lang.Override
+      public java.lang.String getQuestionType() {
+        java.lang.Object ref = questionType_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          questionType_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       *问卷类型
+       * </pre>
+       *
+       * <code>string question_type = 6;</code>
+       * @return The bytes for questionType.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getQuestionTypeBytes() {
+        java.lang.Object ref = questionType_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          questionType_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -9689,11 +10030,17 @@ public final class PsyCheQuestionnaireService {
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
           com.google.protobuf.GeneratedMessageV3.writeString(output, 2, patientId_);
         }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 3, phone_);
+        }
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionnaireCode_)) {
-          com.google.protobuf.GeneratedMessageV3.writeString(output, 3, questionnaireCode_);
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 4, questionnaireCode_);
         }
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionnaireName_)) {
-          com.google.protobuf.GeneratedMessageV3.writeString(output, 4, questionnaireName_);
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 5, questionnaireName_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionType_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 6, questionType_);
         }
         getUnknownFields().writeTo(output);
       }
@@ -9710,11 +10057,17 @@ public final class PsyCheQuestionnaireService {
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
           size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, patientId_);
         }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, phone_);
+        }
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionnaireCode_)) {
-          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, questionnaireCode_);
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, questionnaireCode_);
         }
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionnaireName_)) {
-          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, questionnaireName_);
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, questionnaireName_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionType_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, questionType_);
         }
         size += getUnknownFields().getSerializedSize();
         memoizedSize = size;
@@ -9735,10 +10088,14 @@ public final class PsyCheQuestionnaireService {
             .equals(other.getCheckId())) return false;
         if (!getPatientId()
             .equals(other.getPatientId())) return false;
+        if (!getPhone()
+            .equals(other.getPhone())) return false;
         if (!getQuestionnaireCode()
             .equals(other.getQuestionnaireCode())) return false;
         if (!getQuestionnaireName()
             .equals(other.getQuestionnaireName())) return false;
+        if (!getQuestionType()
+            .equals(other.getQuestionType())) return false;
         if (!getUnknownFields().equals(other.getUnknownFields())) return false;
         return true;
       }
@@ -9754,10 +10111,14 @@ public final class PsyCheQuestionnaireService {
         hash = (53 * hash) + getCheckId().hashCode();
         hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
         hash = (53 * hash) + getPatientId().hashCode();
+        hash = (37 * hash) + PHONE_FIELD_NUMBER;
+        hash = (53 * hash) + getPhone().hashCode();
         hash = (37 * hash) + QUESTIONNAIRE_CODE_FIELD_NUMBER;
         hash = (53 * hash) + getQuestionnaireCode().hashCode();
         hash = (37 * hash) + QUESTIONNAIRE_NAME_FIELD_NUMBER;
         hash = (53 * hash) + getQuestionnaireName().hashCode();
+        hash = (37 * hash) + QUESTION_TYPE_FIELD_NUMBER;
+        hash = (53 * hash) + getQuestionType().hashCode();
         hash = (29 * hash) + getUnknownFields().hashCode();
         memoizedHashCode = hash;
         return hash;
@@ -9891,8 +10252,10 @@ public final class PsyCheQuestionnaireService {
           bitField0_ = 0;
           checkId_ = "";
           patientId_ = "";
+          phone_ = "";
           questionnaireCode_ = "";
           questionnaireName_ = "";
+          questionType_ = "";
           return this;
         }
 
@@ -9933,10 +10296,16 @@ public final class PsyCheQuestionnaireService {
             result.patientId_ = patientId_;
           }
           if (((from_bitField0_ & 0x00000004) != 0)) {
-            result.questionnaireCode_ = questionnaireCode_;
+            result.phone_ = phone_;
           }
           if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.questionnaireCode_ = questionnaireCode_;
+          }
+          if (((from_bitField0_ & 0x00000010) != 0)) {
             result.questionnaireName_ = questionnaireName_;
+          }
+          if (((from_bitField0_ & 0x00000020) != 0)) {
+            result.questionType_ = questionType_;
           }
         }
 
@@ -9994,14 +10363,24 @@ public final class PsyCheQuestionnaireService {
             bitField0_ |= 0x00000002;
             onChanged();
           }
+          if (!other.getPhone().isEmpty()) {
+            phone_ = other.phone_;
+            bitField0_ |= 0x00000004;
+            onChanged();
+          }
           if (!other.getQuestionnaireCode().isEmpty()) {
             questionnaireCode_ = other.questionnaireCode_;
-            bitField0_ |= 0x00000004;
+            bitField0_ |= 0x00000008;
             onChanged();
           }
           if (!other.getQuestionnaireName().isEmpty()) {
             questionnaireName_ = other.questionnaireName_;
-            bitField0_ |= 0x00000008;
+            bitField0_ |= 0x00000010;
+            onChanged();
+          }
+          if (!other.getQuestionType().isEmpty()) {
+            questionType_ = other.questionType_;
+            bitField0_ |= 0x00000020;
             onChanged();
           }
           this.mergeUnknownFields(other.getUnknownFields());
@@ -10041,15 +10420,25 @@ public final class PsyCheQuestionnaireService {
                   break;
                 } // case 18
                 case 26: {
-                  questionnaireCode_ = input.readStringRequireUtf8();
+                  phone_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000004;
                   break;
                 } // case 26
                 case 34: {
-                  questionnaireName_ = input.readStringRequireUtf8();
+                  questionnaireCode_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000008;
                   break;
                 } // case 34
+                case 42: {
+                  questionnaireName_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000010;
+                  break;
+                } // case 42
+                case 50: {
+                  questionType_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000020;
+                  break;
+                } // case 50
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -10251,13 +10640,105 @@ public final class PsyCheQuestionnaireService {
           return this;
         }
 
+        private java.lang.Object phone_ = "";
+        /**
+         * <pre>
+         *患者id
+         * </pre>
+         *
+         * <code>string phone = 3;</code>
+         * @return The phone.
+         */
+        public java.lang.String getPhone() {
+          java.lang.Object ref = phone_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            phone_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         *患者id
+         * </pre>
+         *
+         * <code>string phone = 3;</code>
+         * @return The bytes for phone.
+         */
+        public com.google.protobuf.ByteString
+            getPhoneBytes() {
+          java.lang.Object ref = phone_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            phone_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         *患者id
+         * </pre>
+         *
+         * <code>string phone = 3;</code>
+         * @param value The phone to set.
+         * @return This builder for chaining.
+         */
+        public Builder setPhone(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          phone_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *患者id
+         * </pre>
+         *
+         * <code>string phone = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearPhone() {
+          phone_ = getDefaultInstance().getPhone();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *患者id
+         * </pre>
+         *
+         * <code>string phone = 3;</code>
+         * @param value The bytes for phone to set.
+         * @return This builder for chaining.
+         */
+        public Builder setPhoneBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          phone_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+
         private java.lang.Object questionnaireCode_ = "";
         /**
          * <pre>
          *问卷类型编码
          * </pre>
          *
-         * <code>string questionnaire_code = 3;</code>
+         * <code>string questionnaire_code = 4;</code>
          * @return The questionnaireCode.
          */
         public java.lang.String getQuestionnaireCode() {
@@ -10277,7 +10758,7 @@ public final class PsyCheQuestionnaireService {
          *问卷类型编码
          * </pre>
          *
-         * <code>string questionnaire_code = 3;</code>
+         * <code>string questionnaire_code = 4;</code>
          * @return The bytes for questionnaireCode.
          */
         public com.google.protobuf.ByteString
@@ -10298,7 +10779,7 @@ public final class PsyCheQuestionnaireService {
          *问卷类型编码
          * </pre>
          *
-         * <code>string questionnaire_code = 3;</code>
+         * <code>string questionnaire_code = 4;</code>
          * @param value The questionnaireCode to set.
          * @return This builder for chaining.
          */
@@ -10306,7 +10787,7 @@ public final class PsyCheQuestionnaireService {
             java.lang.String value) {
           if (value == null) { throw new NullPointerException(); }
           questionnaireCode_ = value;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
           return this;
         }
@@ -10315,12 +10796,12 @@ public final class PsyCheQuestionnaireService {
          *问卷类型编码
          * </pre>
          *
-         * <code>string questionnaire_code = 3;</code>
+         * <code>string questionnaire_code = 4;</code>
          * @return This builder for chaining.
          */
         public Builder clearQuestionnaireCode() {
           questionnaireCode_ = getDefaultInstance().getQuestionnaireCode();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
           return this;
         }
@@ -10329,7 +10810,7 @@ public final class PsyCheQuestionnaireService {
          *问卷类型编码
          * </pre>
          *
-         * <code>string questionnaire_code = 3;</code>
+         * <code>string questionnaire_code = 4;</code>
          * @param value The bytes for questionnaireCode to set.
          * @return This builder for chaining.
          */
@@ -10338,7 +10819,7 @@ public final class PsyCheQuestionnaireService {
           if (value == null) { throw new NullPointerException(); }
           checkByteStringIsUtf8(value);
           questionnaireCode_ = value;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
           return this;
         }
@@ -10349,7 +10830,7 @@ public final class PsyCheQuestionnaireService {
          *问卷类型名称
          * </pre>
          *
-         * <code>string questionnaire_name = 4;</code>
+         * <code>string questionnaire_name = 5;</code>
          * @return The questionnaireName.
          */
         public java.lang.String getQuestionnaireName() {
@@ -10369,7 +10850,7 @@ public final class PsyCheQuestionnaireService {
          *问卷类型名称
          * </pre>
          *
-         * <code>string questionnaire_name = 4;</code>
+         * <code>string questionnaire_name = 5;</code>
          * @return The bytes for questionnaireName.
          */
         public com.google.protobuf.ByteString
@@ -10390,7 +10871,7 @@ public final class PsyCheQuestionnaireService {
          *问卷类型名称
          * </pre>
          *
-         * <code>string questionnaire_name = 4;</code>
+         * <code>string questionnaire_name = 5;</code>
          * @param value The questionnaireName to set.
          * @return This builder for chaining.
          */
@@ -10398,7 +10879,7 @@ public final class PsyCheQuestionnaireService {
             java.lang.String value) {
           if (value == null) { throw new NullPointerException(); }
           questionnaireName_ = value;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
           onChanged();
           return this;
         }
@@ -10407,12 +10888,12 @@ public final class PsyCheQuestionnaireService {
          *问卷类型名称
          * </pre>
          *
-         * <code>string questionnaire_name = 4;</code>
+         * <code>string questionnaire_name = 5;</code>
          * @return This builder for chaining.
          */
         public Builder clearQuestionnaireName() {
           questionnaireName_ = getDefaultInstance().getQuestionnaireName();
-          bitField0_ = (bitField0_ & ~0x00000008);
+          bitField0_ = (bitField0_ & ~0x00000010);
           onChanged();
           return this;
         }
@@ -10421,7 +10902,7 @@ public final class PsyCheQuestionnaireService {
          *问卷类型名称
          * </pre>
          *
-         * <code>string questionnaire_name = 4;</code>
+         * <code>string questionnaire_name = 5;</code>
          * @param value The bytes for questionnaireName to set.
          * @return This builder for chaining.
          */
@@ -10430,7 +10911,99 @@ public final class PsyCheQuestionnaireService {
           if (value == null) { throw new NullPointerException(); }
           checkByteStringIsUtf8(value);
           questionnaireName_ = value;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object questionType_ = "";
+        /**
+         * <pre>
+         *问卷类型
+         * </pre>
+         *
+         * <code>string question_type = 6;</code>
+         * @return The questionType.
+         */
+        public java.lang.String getQuestionType() {
+          java.lang.Object ref = questionType_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            questionType_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         *问卷类型
+         * </pre>
+         *
+         * <code>string question_type = 6;</code>
+         * @return The bytes for questionType.
+         */
+        public com.google.protobuf.ByteString
+            getQuestionTypeBytes() {
+          java.lang.Object ref = questionType_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            questionType_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         *问卷类型
+         * </pre>
+         *
+         * <code>string question_type = 6;</code>
+         * @param value The questionType to set.
+         * @return This builder for chaining.
+         */
+        public Builder setQuestionType(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          questionType_ = value;
+          bitField0_ |= 0x00000020;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *问卷类型
+         * </pre>
+         *
+         * <code>string question_type = 6;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearQuestionType() {
+          questionType_ = getDefaultInstance().getQuestionType();
+          bitField0_ = (bitField0_ & ~0x00000020);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *问卷类型
+         * </pre>
+         *
+         * <code>string question_type = 6;</code>
+         * @param value The bytes for questionType to set.
+         * @return This builder for chaining.
+         */
+        public Builder setQuestionTypeBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          questionType_ = value;
+          bitField0_ |= 0x00000020;
           onChanged();
           return this;
         }
@@ -10683,7 +11256,54 @@ public final class PsyCheQuestionnaireService {
       return infoList_.get(index);
     }
 
-    public static final int NEXT_QUESTIONLIST_FIELD_NUMBER = 6;
+    public static final int NEXT_SUB_GROUP_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object nextSubGroup_ = "";
+    /**
+     * <pre>
+     *下一阶段分组名称
+     * </pre>
+     *
+     * <code>string next_sub_group = 6;</code>
+     * @return The nextSubGroup.
+     */
+    @java.lang.Override
+    public java.lang.String getNextSubGroup() {
+      java.lang.Object ref = nextSubGroup_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        nextSubGroup_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *下一阶段分组名称
+     * </pre>
+     *
+     * <code>string next_sub_group = 6;</code>
+     * @return The bytes for nextSubGroup.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNextSubGroupBytes() {
+      java.lang.Object ref = nextSubGroup_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        nextSubGroup_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NEXT_QUESTIONLIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<psyche.PsyCheQuestionnaireService.questionList> nextQuestionList_;
     /**
@@ -10691,7 +11311,7 @@ public final class PsyCheQuestionnaireService {
      *下一阶段问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList next_questionList = 6;</code>
+     * <code>repeated .perseus.questionList next_questionList = 7;</code>
      */
     @java.lang.Override
     public java.util.List<psyche.PsyCheQuestionnaireService.questionList> getNextQuestionListList() {
@@ -10702,7 +11322,7 @@ public final class PsyCheQuestionnaireService {
      *下一阶段问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList next_questionList = 6;</code>
+     * <code>repeated .perseus.questionList next_questionList = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends psyche.PsyCheQuestionnaireService.questionListOrBuilder> 
@@ -10714,7 +11334,7 @@ public final class PsyCheQuestionnaireService {
      *下一阶段问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList next_questionList = 6;</code>
+     * <code>repeated .perseus.questionList next_questionList = 7;</code>
      */
     @java.lang.Override
     public int getNextQuestionListCount() {
@@ -10725,7 +11345,7 @@ public final class PsyCheQuestionnaireService {
      *下一阶段问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList next_questionList = 6;</code>
+     * <code>repeated .perseus.questionList next_questionList = 7;</code>
      */
     @java.lang.Override
     public psyche.PsyCheQuestionnaireService.questionList getNextQuestionList(int index) {
@@ -10736,7 +11356,7 @@ public final class PsyCheQuestionnaireService {
      *下一阶段问题列表
      * </pre>
      *
-     * <code>repeated .perseus.questionList next_questionList = 6;</code>
+     * <code>repeated .perseus.questionList next_questionList = 7;</code>
      */
     @java.lang.Override
     public psyche.PsyCheQuestionnaireService.questionListOrBuilder getNextQuestionListOrBuilder(
@@ -10744,7 +11364,7 @@ public final class PsyCheQuestionnaireService {
       return nextQuestionList_.get(index);
     }
 
-    public static final int REMAIN_CHECK_LIST_FIELD_NUMBER = 7;
+    public static final int REMAIN_CHECK_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList> remainCheckList_;
     /**
@@ -10752,7 +11372,7 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList> getRemainCheckListList() {
@@ -10763,7 +11383,7 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder> 
@@ -10775,7 +11395,7 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
      */
     @java.lang.Override
     public int getRemainCheckListCount() {
@@ -10786,7 +11406,7 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
      */
     @java.lang.Override
     public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList getRemainCheckList(int index) {
@@ -10797,7 +11417,7 @@ public final class PsyCheQuestionnaireService {
      *剩余待填写的问卷
      * </pre>
      *
-     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+     * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
      */
     @java.lang.Override
     public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder getRemainCheckListOrBuilder(
@@ -10834,11 +11454,14 @@ public final class PsyCheQuestionnaireService {
       for (int i = 0; i < infoList_.size(); i++) {
         output.writeMessage(5, infoList_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(nextSubGroup_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, nextSubGroup_);
+      }
       for (int i = 0; i < nextQuestionList_.size(); i++) {
-        output.writeMessage(6, nextQuestionList_.get(i));
+        output.writeMessage(7, nextQuestionList_.get(i));
       }
       for (int i = 0; i < remainCheckList_.size(); i++) {
-        output.writeMessage(7, remainCheckList_.get(i));
+        output.writeMessage(8, remainCheckList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -10867,13 +11490,16 @@ public final class PsyCheQuestionnaireService {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(5, infoList_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(nextSubGroup_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, nextSubGroup_);
+      }
       for (int i = 0; i < nextQuestionList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, nextQuestionList_.get(i));
+          .computeMessageSize(7, nextQuestionList_.get(i));
       }
       for (int i = 0; i < remainCheckList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, remainCheckList_.get(i));
+          .computeMessageSize(8, remainCheckList_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -10900,6 +11526,8 @@ public final class PsyCheQuestionnaireService {
           .equals(other.getFirstDescription())) return false;
       if (!getInfoListList()
           .equals(other.getInfoListList())) return false;
+      if (!getNextSubGroup()
+          .equals(other.getNextSubGroup())) return false;
       if (!getNextQuestionListList()
           .equals(other.getNextQuestionListList())) return false;
       if (!getRemainCheckListList()
@@ -10928,6 +11556,8 @@ public final class PsyCheQuestionnaireService {
         hash = (37 * hash) + INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getInfoListList().hashCode();
       }
+      hash = (37 * hash) + NEXT_SUB_GROUP_FIELD_NUMBER;
+      hash = (53 * hash) + getNextSubGroup().hashCode();
       if (getNextQuestionListCount() > 0) {
         hash = (37 * hash) + NEXT_QUESTIONLIST_FIELD_NUMBER;
         hash = (53 * hash) + getNextQuestionListList().hashCode();
@@ -11078,20 +11708,21 @@ public final class PsyCheQuestionnaireService {
           infoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000010);
+        nextSubGroup_ = "";
         if (nextQuestionListBuilder_ == null) {
           nextQuestionList_ = java.util.Collections.emptyList();
         } else {
           nextQuestionList_ = null;
           nextQuestionListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         if (remainCheckListBuilder_ == null) {
           remainCheckList_ = java.util.Collections.emptyList();
         } else {
           remainCheckList_ = null;
           remainCheckListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         return this;
       }
 
@@ -11135,18 +11766,18 @@ public final class PsyCheQuestionnaireService {
           result.infoList_ = infoListBuilder_.build();
         }
         if (nextQuestionListBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0)) {
+          if (((bitField0_ & 0x00000040) != 0)) {
             nextQuestionList_ = java.util.Collections.unmodifiableList(nextQuestionList_);
-            bitField0_ = (bitField0_ & ~0x00000020);
+            bitField0_ = (bitField0_ & ~0x00000040);
           }
           result.nextQuestionList_ = nextQuestionList_;
         } else {
           result.nextQuestionList_ = nextQuestionListBuilder_.build();
         }
         if (remainCheckListBuilder_ == null) {
-          if (((bitField0_ & 0x00000040) != 0)) {
+          if (((bitField0_ & 0x00000080) != 0)) {
             remainCheckList_ = java.util.Collections.unmodifiableList(remainCheckList_);
-            bitField0_ = (bitField0_ & ~0x00000040);
+            bitField0_ = (bitField0_ & ~0x00000080);
           }
           result.remainCheckList_ = remainCheckList_;
         } else {
@@ -11167,6 +11798,9 @@ public final class PsyCheQuestionnaireService {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.firstDescription_ = firstDescription_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.nextSubGroup_ = nextSubGroup_;
         }
       }
 
@@ -11256,11 +11890,16 @@ public final class PsyCheQuestionnaireService {
             }
           }
         }
+        if (!other.getNextSubGroup().isEmpty()) {
+          nextSubGroup_ = other.nextSubGroup_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
         if (nextQuestionListBuilder_ == null) {
           if (!other.nextQuestionList_.isEmpty()) {
             if (nextQuestionList_.isEmpty()) {
               nextQuestionList_ = other.nextQuestionList_;
-              bitField0_ = (bitField0_ & ~0x00000020);
+              bitField0_ = (bitField0_ & ~0x00000040);
             } else {
               ensureNextQuestionListIsMutable();
               nextQuestionList_.addAll(other.nextQuestionList_);
@@ -11273,7 +11912,7 @@ public final class PsyCheQuestionnaireService {
               nextQuestionListBuilder_.dispose();
               nextQuestionListBuilder_ = null;
               nextQuestionList_ = other.nextQuestionList_;
-              bitField0_ = (bitField0_ & ~0x00000020);
+              bitField0_ = (bitField0_ & ~0x00000040);
               nextQuestionListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getNextQuestionListFieldBuilder() : null;
@@ -11286,7 +11925,7 @@ public final class PsyCheQuestionnaireService {
           if (!other.remainCheckList_.isEmpty()) {
             if (remainCheckList_.isEmpty()) {
               remainCheckList_ = other.remainCheckList_;
-              bitField0_ = (bitField0_ & ~0x00000040);
+              bitField0_ = (bitField0_ & ~0x00000080);
             } else {
               ensureRemainCheckListIsMutable();
               remainCheckList_.addAll(other.remainCheckList_);
@@ -11299,7 +11938,7 @@ public final class PsyCheQuestionnaireService {
               remainCheckListBuilder_.dispose();
               remainCheckListBuilder_ = null;
               remainCheckList_ = other.remainCheckList_;
-              bitField0_ = (bitField0_ & ~0x00000040);
+              bitField0_ = (bitField0_ & ~0x00000080);
               remainCheckListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getRemainCheckListFieldBuilder() : null;
@@ -11368,6 +12007,11 @@ public final class PsyCheQuestionnaireService {
                 break;
               } // case 42
               case 50: {
+                nextSubGroup_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
                 psyche.PsyCheQuestionnaireService.questionList m =
                     input.readMessage(
                         psyche.PsyCheQuestionnaireService.questionList.parser(),
@@ -11379,8 +12023,8 @@ public final class PsyCheQuestionnaireService {
                   nextQuestionListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
-              case 58: {
+              } // case 58
+              case 66: {
                 psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList m =
                     input.readMessage(
                         psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.parser(),
@@ -11392,7 +12036,7 @@ public final class PsyCheQuestionnaireService {
                   remainCheckListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11994,12 +12638,104 @@ public final class PsyCheQuestionnaireService {
         return infoListBuilder_;
       }
 
+      private java.lang.Object nextSubGroup_ = "";
+      /**
+       * <pre>
+       *下一阶段分组名称
+       * </pre>
+       *
+       * <code>string next_sub_group = 6;</code>
+       * @return The nextSubGroup.
+       */
+      public java.lang.String getNextSubGroup() {
+        java.lang.Object ref = nextSubGroup_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          nextSubGroup_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *下一阶段分组名称
+       * </pre>
+       *
+       * <code>string next_sub_group = 6;</code>
+       * @return The bytes for nextSubGroup.
+       */
+      public com.google.protobuf.ByteString
+          getNextSubGroupBytes() {
+        java.lang.Object ref = nextSubGroup_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          nextSubGroup_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *下一阶段分组名称
+       * </pre>
+       *
+       * <code>string next_sub_group = 6;</code>
+       * @param value The nextSubGroup to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNextSubGroup(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        nextSubGroup_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *下一阶段分组名称
+       * </pre>
+       *
+       * <code>string next_sub_group = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNextSubGroup() {
+        nextSubGroup_ = getDefaultInstance().getNextSubGroup();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *下一阶段分组名称
+       * </pre>
+       *
+       * <code>string next_sub_group = 6;</code>
+       * @param value The bytes for nextSubGroup to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNextSubGroupBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        nextSubGroup_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<psyche.PsyCheQuestionnaireService.questionList> nextQuestionList_ =
         java.util.Collections.emptyList();
       private void ensureNextQuestionListIsMutable() {
-        if (!((bitField0_ & 0x00000020) != 0)) {
+        if (!((bitField0_ & 0x00000040) != 0)) {
           nextQuestionList_ = new java.util.ArrayList<psyche.PsyCheQuestionnaireService.questionList>(nextQuestionList_);
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
          }
       }
 
@@ -12011,7 +12747,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public java.util.List<psyche.PsyCheQuestionnaireService.questionList> getNextQuestionListList() {
         if (nextQuestionListBuilder_ == null) {
@@ -12025,7 +12761,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public int getNextQuestionListCount() {
         if (nextQuestionListBuilder_ == null) {
@@ -12039,7 +12775,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public psyche.PsyCheQuestionnaireService.questionList getNextQuestionList(int index) {
         if (nextQuestionListBuilder_ == null) {
@@ -12053,7 +12789,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public Builder setNextQuestionList(
           int index, psyche.PsyCheQuestionnaireService.questionList value) {
@@ -12074,7 +12810,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public Builder setNextQuestionList(
           int index, psyche.PsyCheQuestionnaireService.questionList.Builder builderForValue) {
@@ -12092,7 +12828,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public Builder addNextQuestionList(psyche.PsyCheQuestionnaireService.questionList value) {
         if (nextQuestionListBuilder_ == null) {
@@ -12112,7 +12848,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public Builder addNextQuestionList(
           int index, psyche.PsyCheQuestionnaireService.questionList value) {
@@ -12133,7 +12869,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public Builder addNextQuestionList(
           psyche.PsyCheQuestionnaireService.questionList.Builder builderForValue) {
@@ -12151,7 +12887,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public Builder addNextQuestionList(
           int index, psyche.PsyCheQuestionnaireService.questionList.Builder builderForValue) {
@@ -12169,7 +12905,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public Builder addAllNextQuestionList(
           java.lang.Iterable<? extends psyche.PsyCheQuestionnaireService.questionList> values) {
@@ -12188,12 +12924,12 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public Builder clearNextQuestionList() {
         if (nextQuestionListBuilder_ == null) {
           nextQuestionList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000020);
+          bitField0_ = (bitField0_ & ~0x00000040);
           onChanged();
         } else {
           nextQuestionListBuilder_.clear();
@@ -12205,7 +12941,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public Builder removeNextQuestionList(int index) {
         if (nextQuestionListBuilder_ == null) {
@@ -12222,7 +12958,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public psyche.PsyCheQuestionnaireService.questionList.Builder getNextQuestionListBuilder(
           int index) {
@@ -12233,7 +12969,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public psyche.PsyCheQuestionnaireService.questionListOrBuilder getNextQuestionListOrBuilder(
           int index) {
@@ -12247,7 +12983,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public java.util.List<? extends psyche.PsyCheQuestionnaireService.questionListOrBuilder> 
            getNextQuestionListOrBuilderList() {
@@ -12262,7 +12998,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public psyche.PsyCheQuestionnaireService.questionList.Builder addNextQuestionListBuilder() {
         return getNextQuestionListFieldBuilder().addBuilder(
@@ -12273,7 +13009,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public psyche.PsyCheQuestionnaireService.questionList.Builder addNextQuestionListBuilder(
           int index) {
@@ -12285,7 +13021,7 @@ public final class PsyCheQuestionnaireService {
        *下一阶段问题列表
        * </pre>
        *
-       * <code>repeated .perseus.questionList next_questionList = 6;</code>
+       * <code>repeated .perseus.questionList next_questionList = 7;</code>
        */
       public java.util.List<psyche.PsyCheQuestionnaireService.questionList.Builder> 
            getNextQuestionListBuilderList() {
@@ -12298,7 +13034,7 @@ public final class PsyCheQuestionnaireService {
           nextQuestionListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               psyche.PsyCheQuestionnaireService.questionList, psyche.PsyCheQuestionnaireService.questionList.Builder, psyche.PsyCheQuestionnaireService.questionListOrBuilder>(
                   nextQuestionList_,
-                  ((bitField0_ & 0x00000020) != 0),
+                  ((bitField0_ & 0x00000040) != 0),
                   getParentForChildren(),
                   isClean());
           nextQuestionList_ = null;
@@ -12309,9 +13045,9 @@ public final class PsyCheQuestionnaireService {
       private java.util.List<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList> remainCheckList_ =
         java.util.Collections.emptyList();
       private void ensureRemainCheckListIsMutable() {
-        if (!((bitField0_ & 0x00000040) != 0)) {
+        if (!((bitField0_ & 0x00000080) != 0)) {
           remainCheckList_ = new java.util.ArrayList<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList>(remainCheckList_);
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
          }
       }
 
@@ -12323,7 +13059,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public java.util.List<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList> getRemainCheckListList() {
         if (remainCheckListBuilder_ == null) {
@@ -12337,7 +13073,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public int getRemainCheckListCount() {
         if (remainCheckListBuilder_ == null) {
@@ -12351,7 +13087,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList getRemainCheckList(int index) {
         if (remainCheckListBuilder_ == null) {
@@ -12365,7 +13101,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public Builder setRemainCheckList(
           int index, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList value) {
@@ -12386,7 +13122,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public Builder setRemainCheckList(
           int index, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder builderForValue) {
@@ -12404,7 +13140,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public Builder addRemainCheckList(psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList value) {
         if (remainCheckListBuilder_ == null) {
@@ -12424,7 +13160,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public Builder addRemainCheckList(
           int index, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList value) {
@@ -12445,7 +13181,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public Builder addRemainCheckList(
           psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder builderForValue) {
@@ -12463,7 +13199,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public Builder addRemainCheckList(
           int index, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder builderForValue) {
@@ -12481,7 +13217,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public Builder addAllRemainCheckList(
           java.lang.Iterable<? extends psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList> values) {
@@ -12500,12 +13236,12 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public Builder clearRemainCheckList() {
         if (remainCheckListBuilder_ == null) {
           remainCheckList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000040);
+          bitField0_ = (bitField0_ & ~0x00000080);
           onChanged();
         } else {
           remainCheckListBuilder_.clear();
@@ -12517,7 +13253,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public Builder removeRemainCheckList(int index) {
         if (remainCheckListBuilder_ == null) {
@@ -12534,7 +13270,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder getRemainCheckListBuilder(
           int index) {
@@ -12545,7 +13281,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder getRemainCheckListOrBuilder(
           int index) {
@@ -12559,7 +13295,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public java.util.List<? extends psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder> 
            getRemainCheckListOrBuilderList() {
@@ -12574,7 +13310,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder addRemainCheckListBuilder() {
         return getRemainCheckListFieldBuilder().addBuilder(
@@ -12585,7 +13321,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder addRemainCheckListBuilder(
           int index) {
@@ -12597,7 +13333,7 @@ public final class PsyCheQuestionnaireService {
        *剩余待填写的问卷
        * </pre>
        *
-       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 7;</code>
+       * <code>repeated .perseus.SubmitQuestionnaireResponse.remainCheckList remain_check_list = 8;</code>
        */
       public java.util.List<psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder> 
            getRemainCheckListBuilderList() {
@@ -12610,7 +13346,7 @@ public final class PsyCheQuestionnaireService {
           remainCheckListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckList.Builder, psyche.PsyCheQuestionnaireService.SubmitQuestionnaireResponse.remainCheckListOrBuilder>(
                   remainCheckList_,
-                  ((bitField0_ & 0x00000040) != 0),
+                  ((bitField0_ & 0x00000080) != 0),
                   getParentForChildren(),
                   isClean());
           remainCheckList_ = null;
@@ -16034,59 +16770,62 @@ public final class PsyCheQuestionnaireService {
       "nnaireDetailResponse\0227\n\013detail_list\030\001 \003(" +
       "\0132\".perseus.QuestionnaireListResponse\"1\n" +
       "\035GetQuestionnaireResultListReq\022\020\n\010check_" +
-      "id\030\001 \001(\t\"\262\002\n\"GetQuestionnaireResultListR" +
+      "id\030\001 \001(\t\"\260\002\n\"GetQuestionnaireResultListR" +
       "esponse\022\034\n\024psychology_type_code\030\001 \001(\t\022c\n" +
       "\026psychology_report_list\030\002 \003(\0132C.perseus." +
       "GetQuestionnaireResultListResponse.quest" +
-      "ionnaireResultList\032\210\001\n\027questionnaireResu" +
+      "ionnaireResultList\032\206\001\n\027questionnaireResu" +
       "ltList\022\r\n\005score\030\001 \001(\005\022\021\n\tlevelCode\030\002 \001(\t" +
       "\022\r\n\005level\030\003 \001(\t\022\023\n\013description\030\004 \001(\t\022\023\n\013" +
-      "stageNumber\030\005 \001(\005\022\022\n\nmoduleCode\030\006 \001(\t\"?\n" +
-      "\024QuestionnaireListReq\022\025\n\rquestion_type\030\001" +
-      " \001(\t\022\020\n\010check_id\030\002 \001(\t\"\\\n\031QuestionnaireL" +
-      "istResponse\022\021\n\tsub_group\030\001 \001(\t\022,\n\rquesti" +
-      "on_list\030\002 \003(\0132\025.perseus.questionList\"\222\001\n" +
-      "\026SubmitQuestionnaireReq\022\020\n\010check_id\030\001 \001(" +
-      "\t\022\022\n\npatient_id\030\002 \001(\t\022\025\n\rquestion_type\030\003" +
-      " \001(\t\022\021\n\tsub_group\030\004 \001(\t\022(\n\013answer_list\030\005" +
-      " \003(\0132\023.perseus.answerList\"\251\004\n\033SubmitQues" +
-      "tionnaireResponse\022\017\n\007err_msg\030\001 \001(\t\022\024\n\014co" +
-      "ntinueFlag\030\002 \001(\010\022\027\n\017nextStageNumber\030\003 \001(" +
-      "\005\022\031\n\021first_description\030\004 \001(\t\022@\n\tinfo_lis" +
-      "t\030\005 \003(\0132-.perseus.SubmitQuestionnaireRes" +
-      "ponse.infoList\0220\n\021next_questionList\030\006 \003(" +
-      "\0132\025.perseus.questionList\022O\n\021remain_check" +
-      "_list\030\007 \003(\01324.perseus.SubmitQuestionnair" +
-      "eResponse.remainCheckList\032y\n\010infoList\022\024\n" +
-      "\014stage_number\030\001 \001(\t\022\021\n\tsub_group\030\002 \001(\t\022\r" +
-      "\n\005score\030\003 \001(\005\022\021\n\tlevelCode\030\004 \001(\t\022\r\n\005leve" +
-      "l\030\005 \001(\t\022\023\n\013description\030\006 \001(\t\032o\n\017remainCh" +
-      "eckList\022\020\n\010check_id\030\001 \001(\t\022\022\n\npatient_id\030" +
-      "\002 \001(\t\022\032\n\022questionnaire_code\030\003 \001(\t\022\032\n\022que" +
-      "stionnaire_name\030\004 \001(\t\"f\n\nanswerList\022\026\n\016q" +
-      "uestion_order\030\001 \001(\005\022\025\n\rquestion_code\030\002 \001" +
-      "(\t\022\023\n\013option_code\030\003 \001(\t\022\024\n\014stage_number\030" +
-      "\004 \001(\005\"\217\001\n\014questionList\022\024\n\014stage_number\030\001" +
-      " \001(\005\022\026\n\016question_order\030\002 \001(\005\022\020\n\010question" +
-      "\030\003 \001(\t\022\025\n\rquestion_code\030\004 \001(\t\022(\n\013option_" +
-      "list\030\005 \003(\0132\023.perseus.optionList\"G\n\noptio" +
-      "nList\022\023\n\013option_code\030\001 \001(\t\022\023\n\013option_nam" +
-      "e\030\002 \001(\t\022\017\n\007checked\030\003 \001(\0102\215\004\n\024Questionnai" +
-      "reService\022v\n\021QuestionnaireList\022\035.perseus" +
-      ".QuestionnaireListReq\032\".perseus.Question" +
-      "naireListResponse\"\036\202\323\344\223\002\030\022\026/v1/questionn" +
-      "aire/list\022~\n\023SubmitQuestionnaire\022\037.perse" +
-      "us.SubmitQuestionnaireReq\032$.perseus.Subm" +
-      "itQuestionnaireResponse\" \202\323\344\223\002\032\"\030/v1/que" +
-      "stionnaire/submit\022\207\001\n\026GetQuestionnaireDe" +
-      "tail\022\".perseus.GetQuestionnaireDetailReq" +
-      "\032\'.perseus.GetQuestionnaireDetailRespons" +
-      "e\" \202\323\344\223\002\032\022\030/v1/questionnaire/detail\022s\n\032G" +
-      "etQuestionnaireResultList\022&.perseus.GetQ" +
-      "uestionnaireResultListReq\032+.perseus.GetQ" +
-      "uestionnaireResultListResponse\"\000BN\n\006psyc" +
-      "heB\032PsyCheQuestionnaireServiceZ(gitlab.y" +
-      "zygs.com/physician/idl/go/psycheb\006proto3"
+      "stageNumber\030\005 \001(\005\022\020\n\010subGroup\030\006 \001(\t\"?\n\024Q" +
+      "uestionnaireListReq\022\025\n\rquestion_type\030\001 \001" +
+      "(\t\022\020\n\010check_id\030\002 \001(\t\"x\n\031QuestionnaireLis" +
+      "tResponse\022\021\n\tsub_group\030\001 \001(\t\022\032\n\022question" +
+      "naire_name\030\002 \001(\t\022,\n\rquestion_list\030\003 \003(\0132" +
+      "\025.perseus.questionList\"\222\001\n\026SubmitQuestio" +
+      "nnaireReq\022\020\n\010check_id\030\001 \001(\t\022\022\n\npatient_i" +
+      "d\030\002 \001(\t\022\025\n\rquestion_type\030\003 \001(\t\022\021\n\tsub_gr" +
+      "oup\030\004 \001(\t\022(\n\013answer_list\030\005 \003(\0132\023.perseus" +
+      ".answerList\"\350\004\n\033SubmitQuestionnaireRespo" +
+      "nse\022\017\n\007err_msg\030\001 \001(\t\022\024\n\014continueFlag\030\002 \001" +
+      "(\010\022\027\n\017nextStageNumber\030\003 \001(\005\022\031\n\021first_des" +
+      "cription\030\004 \001(\t\022@\n\tinfo_list\030\005 \003(\0132-.pers" +
+      "eus.SubmitQuestionnaireResponse.infoList" +
+      "\022\026\n\016next_sub_group\030\006 \001(\t\0220\n\021next_questio" +
+      "nList\030\007 \003(\0132\025.perseus.questionList\022O\n\021re" +
+      "main_check_list\030\010 \003(\01324.perseus.SubmitQu" +
+      "estionnaireResponse.remainCheckList\032y\n\010i" +
+      "nfoList\022\024\n\014stage_number\030\001 \001(\t\022\021\n\tsub_gro" +
+      "up\030\002 \001(\t\022\r\n\005score\030\003 \001(\005\022\021\n\tlevelCode\030\004 \001" +
+      "(\t\022\r\n\005level\030\005 \001(\t\022\023\n\013description\030\006 \001(\t\032\225" +
+      "\001\n\017remainCheckList\022\020\n\010check_id\030\001 \001(\t\022\022\n\n" +
+      "patient_id\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\032\n\022quest" +
+      "ionnaire_code\030\004 \001(\t\022\032\n\022questionnaire_nam" +
+      "e\030\005 \001(\t\022\025\n\rquestion_type\030\006 \001(\t\"f\n\nanswer" +
+      "List\022\026\n\016question_order\030\001 \001(\005\022\025\n\rquestion" +
+      "_code\030\002 \001(\t\022\023\n\013option_code\030\003 \001(\t\022\024\n\014stag" +
+      "e_number\030\004 \001(\005\"\217\001\n\014questionList\022\024\n\014stage" +
+      "_number\030\001 \001(\005\022\026\n\016question_order\030\002 \001(\005\022\020\n" +
+      "\010question\030\003 \001(\t\022\025\n\rquestion_code\030\004 \001(\t\022(" +
+      "\n\013option_list\030\005 \003(\0132\023.perseus.optionList" +
+      "\"G\n\noptionList\022\023\n\013option_code\030\001 \001(\t\022\023\n\013o" +
+      "ption_name\030\002 \001(\t\022\017\n\007checked\030\003 \001(\0102\221\004\n\024Qu" +
+      "estionnaireService\022v\n\021QuestionnaireList\022" +
+      "\035.perseus.QuestionnaireListReq\032\".perseus" +
+      ".QuestionnaireListResponse\"\036\202\323\344\223\002\030\022\026/v1/" +
+      "questionnaire/list\022\201\001\n\023SubmitQuestionnai" +
+      "re\022\037.perseus.SubmitQuestionnaireReq\032$.pe" +
+      "rseus.SubmitQuestionnaireResponse\"#\202\323\344\223\002" +
+      "\035\"\030/v1/questionnaire/submit:\001*\022\207\001\n\026GetQu" +
+      "estionnaireDetail\022\".perseus.GetQuestionn" +
+      "aireDetailReq\032\'.perseus.GetQuestionnaire" +
+      "DetailResponse\" \202\323\344\223\002\032\022\030/v1/questionnair" +
+      "e/detail\022s\n\032GetQuestionnaireResultList\022&" +
+      ".perseus.GetQuestionnaireResultListReq\032+" +
+      ".perseus.GetQuestionnaireResultListRespo" +
+      "nse\"\000BN\n\006psycheB\032PsyCheQuestionnaireServ" +
+      "iceZ(gitlab.yzygs.com/physician/idl/go/p" +
+      "sycheb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -16123,7 +16862,7 @@ public final class PsyCheQuestionnaireService {
     internal_static_perseus_GetQuestionnaireResultListResponse_questionnaireResultList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_GetQuestionnaireResultListResponse_questionnaireResultList_descriptor,
-        new java.lang.String[] { "Score", "LevelCode", "Level", "Description", "StageNumber", "ModuleCode", });
+        new java.lang.String[] { "Score", "LevelCode", "Level", "Description", "StageNumber", "SubGroup", });
     internal_static_perseus_QuestionnaireListReq_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_perseus_QuestionnaireListReq_fieldAccessorTable = new
@@ -16135,7 +16874,7 @@ public final class PsyCheQuestionnaireService {
     internal_static_perseus_QuestionnaireListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_QuestionnaireListResponse_descriptor,
-        new java.lang.String[] { "SubGroup", "QuestionList", });
+        new java.lang.String[] { "SubGroup", "QuestionnaireName", "QuestionList", });
     internal_static_perseus_SubmitQuestionnaireReq_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_perseus_SubmitQuestionnaireReq_fieldAccessorTable = new
@@ -16147,7 +16886,7 @@ public final class PsyCheQuestionnaireService {
     internal_static_perseus_SubmitQuestionnaireResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_SubmitQuestionnaireResponse_descriptor,
-        new java.lang.String[] { "ErrMsg", "ContinueFlag", "NextStageNumber", "FirstDescription", "InfoList", "NextQuestionList", "RemainCheckList", });
+        new java.lang.String[] { "ErrMsg", "ContinueFlag", "NextStageNumber", "FirstDescription", "InfoList", "NextSubGroup", "NextQuestionList", "RemainCheckList", });
     internal_static_perseus_SubmitQuestionnaireResponse_infoList_descriptor =
       internal_static_perseus_SubmitQuestionnaireResponse_descriptor.getNestedTypes().get(0);
     internal_static_perseus_SubmitQuestionnaireResponse_infoList_fieldAccessorTable = new
@@ -16159,7 +16898,7 @@ public final class PsyCheQuestionnaireService {
     internal_static_perseus_SubmitQuestionnaireResponse_remainCheckList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_SubmitQuestionnaireResponse_remainCheckList_descriptor,
-        new java.lang.String[] { "CheckId", "PatientId", "QuestionnaireCode", "QuestionnaireName", });
+        new java.lang.String[] { "CheckId", "PatientId", "Phone", "QuestionnaireCode", "QuestionnaireName", "QuestionType", });
     internal_static_perseus_answerList_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_perseus_answerList_fieldAccessorTable = new

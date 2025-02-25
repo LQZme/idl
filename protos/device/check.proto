@@ -616,6 +616,8 @@ message CheckIdStatusRequest{
     int64 checkStatus = 2;
     //舌面检查 传检查完成来源  1汇医必达  2自研设备
     optional int32 checkSource = 3;
+    //触发重新生成业务方 web
+    string resetSource = 4;
 }
 
 // 查询最近一次检查参数

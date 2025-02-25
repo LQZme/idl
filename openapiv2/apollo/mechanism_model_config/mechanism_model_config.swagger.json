@@ -288,6 +288,11 @@
           "type": "string",
           "format": "int64",
           "title": "是否自动发布"
+        },
+        "auto_generate": {
+          "type": "string",
+          "format": "int64",
+          "title": "是否自动生成报告"
         }
       }
     },

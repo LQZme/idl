@@ -336,6 +336,13 @@
             "required": false,
             "type": "integer",
             "format": "int32"
+          },
+          {
+            "name": "resetSource",
+            "description": "触发重新生成业务方 web",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [

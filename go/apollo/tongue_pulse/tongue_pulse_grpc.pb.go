@@ -35,6 +35,8 @@ type TonguePulseServiceClient interface {
 	GetAiTongue(ctx context.Context, in *GetAiTongueRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 获取AI舌诊脉诊
 	GetAiTonguePulse(ctx context.Context, in *GetAiTongueRequest, opts ...grpc.CallOption) (*GetAiTonguePulseResponse, error)
+	// 根据多个舌、脉象code获取相斥的code
+	GetMutex(ctx context.Context, in *GetMutexRequest, opts ...grpc.CallOption) (*GetMutexResponse, error)
 }
 
 type tonguePulseServiceClient struct {
@@ -99,6 +101,15 @@ func (c *tonguePulseServiceClient) GetAiTonguePulse(ctx context.Context, in *Get
 	return out, nil
 }
 
+func (c *tonguePulseServiceClient) GetMutex(ctx context.Context, in *GetMutexRequest, opts ...grpc.CallOption) (*GetMutexResponse, error) {
+	out := new(GetMutexResponse)
+	err := c.cc.Invoke(ctx, "/apollo.tongue_pulse.TonguePulseService/GetMutex", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // TonguePulseServiceServer is the server API for TonguePulseService service.
 // All implementations must embed UnimplementedTonguePulseServiceServer
 // for forward compatibility
@@ -115,6 +126,8 @@ type TonguePulseServiceServer interface {
 	GetAiTongue(context.Context, *GetAiTongueRequest) (*ListResponse, error)
 	// 获取AI舌诊脉诊
 	GetAiTonguePulse(context.Context, *GetAiTongueRequest) (*GetAiTonguePulseResponse, error)
+	// 根据多个舌、脉象code获取相斥的code
+	GetMutex(context.Context, *GetMutexRequest) (*GetMutexResponse, error)
 	mustEmbedUnimplementedTonguePulseServiceServer()
 }
 
@@ -139,6 +152,9 @@ func (UnimplementedTonguePulseServiceServer) GetAiTongue(context.Context, *GetAi
 }
 func (UnimplementedTonguePulseServiceServer) GetAiTonguePulse(context.Context, *GetAiTongueRequest) (*GetAiTonguePulseResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetAiTonguePulse not implemented")
+}
+func (UnimplementedTonguePulseServiceServer) GetMutex(context.Context, *GetMutexRequest) (*GetMutexResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetMutex not implemented")
 }
 func (UnimplementedTonguePulseServiceServer) mustEmbedUnimplementedTonguePulseServiceServer() {}
 
@@ -261,6 +277,24 @@ func _TonguePulseService_GetAiTonguePulse_Handler(srv interface{}, ctx context.C
 	return interceptor(ctx, in, info, handler)
 }
 
+func _TonguePulseService_GetMutex_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetMutexRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(TonguePulseServiceServer).GetMutex(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.tongue_pulse.TonguePulseService/GetMutex",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(TonguePulseServiceServer).GetMutex(ctx, req.(*GetMutexRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // TonguePulseService_ServiceDesc is the grpc.ServiceDesc for TonguePulseService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -291,6 +325,10 @@ var TonguePulseService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetAiTonguePulse",
 			Handler:    _TonguePulseService_GetAiTonguePulse_Handler,
+		},
+		{
+			MethodName: "GetMutex",
+			Handler:    _TonguePulseService_GetMutex_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

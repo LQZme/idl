@@ -3084,6 +3084,8 @@ func (m *CheckIdStatusRequest) validate(all bool) error {
 
 	// no validation rules for CheckStatus
 
+	// no validation rules for ResetSource
+
 	if m.CheckSource != nil {
 		// no validation rules for CheckSource
 	}

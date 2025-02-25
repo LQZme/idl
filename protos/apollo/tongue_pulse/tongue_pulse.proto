@@ -48,6 +48,14 @@ service TonguePulseService {
       get: "/v1/tongue_pulse/ai_tongue_pulse"
     };
   }
+
+  // 根据多个舌、脉象code获取相斥的code
+  rpc GetMutex(GetMutexRequest) returns(GetMutexResponse) {
+    option (google.api.http) = {
+      post: "/v1/tongue_pulse/get_mutex"
+      body: "*"
+    };
+  }
 }
 
 // 舌象脉象字典表
@@ -82,4 +90,20 @@ message GetAiTongueRequest {
 message GetAiTonguePulseResponse {
   repeated TonguePulse tongue_items = 1;
   repeated TonguePulse pulse_items = 2;
+}
+
+message TonguePulseMutex {
+  int64 id = 1;
+  string code = 2; // 编码
+  string code_mutex = 3; // 互斥编码
+  int64 type = 4; // 类型 1舌象 2脉象
+}
+
+message GetMutexRequest {
+  int64 type = 1;
+  repeated string codes = 2;
+}
+
+message GetMutexResponse {
+  repeated string codes = 1;
 }

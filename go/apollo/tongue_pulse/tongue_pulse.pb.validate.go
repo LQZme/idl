@@ -761,3 +761,313 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = GetAiTonguePulseResponseValidationError{}
+
+// Validate checks the field values on TonguePulseMutex with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *TonguePulseMutex) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on TonguePulseMutex with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// TonguePulseMutexMultiError, or nil if none found.
+func (m *TonguePulseMutex) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *TonguePulseMutex) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Code
+
+	// no validation rules for CodeMutex
+
+	// no validation rules for Type
+
+	if len(errors) > 0 {
+		return TonguePulseMutexMultiError(errors)
+	}
+
+	return nil
+}
+
+// TonguePulseMutexMultiError is an error wrapping multiple validation errors
+// returned by TonguePulseMutex.ValidateAll() if the designated constraints
+// aren't met.
+type TonguePulseMutexMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m TonguePulseMutexMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m TonguePulseMutexMultiError) AllErrors() []error { return m }
+
+// TonguePulseMutexValidationError is the validation error returned by
+// TonguePulseMutex.Validate if the designated constraints aren't met.
+type TonguePulseMutexValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e TonguePulseMutexValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e TonguePulseMutexValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e TonguePulseMutexValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e TonguePulseMutexValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e TonguePulseMutexValidationError) ErrorName() string { return "TonguePulseMutexValidationError" }
+
+// Error satisfies the builtin error interface
+func (e TonguePulseMutexValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sTonguePulseMutex.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = TonguePulseMutexValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = TonguePulseMutexValidationError{}
+
+// Validate checks the field values on GetMutexRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *GetMutexRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetMutexRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetMutexRequestMultiError, or nil if none found.
+func (m *GetMutexRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetMutexRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Type
+
+	if len(errors) > 0 {
+		return GetMutexRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetMutexRequestMultiError is an error wrapping multiple validation errors
+// returned by GetMutexRequest.ValidateAll() if the designated constraints
+// aren't met.
+type GetMutexRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetMutexRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetMutexRequestMultiError) AllErrors() []error { return m }
+
+// GetMutexRequestValidationError is the validation error returned by
+// GetMutexRequest.Validate if the designated constraints aren't met.
+type GetMutexRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetMutexRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetMutexRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetMutexRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetMutexRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetMutexRequestValidationError) ErrorName() string { return "GetMutexRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e GetMutexRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetMutexRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetMutexRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetMutexRequestValidationError{}
+
+// Validate checks the field values on GetMutexResponse with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *GetMutexResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetMutexResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetMutexResponseMultiError, or nil if none found.
+func (m *GetMutexResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetMutexResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if len(errors) > 0 {
+		return GetMutexResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetMutexResponseMultiError is an error wrapping multiple validation errors
+// returned by GetMutexResponse.ValidateAll() if the designated constraints
+// aren't met.
+type GetMutexResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetMutexResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetMutexResponseMultiError) AllErrors() []error { return m }
+
+// GetMutexResponseValidationError is the validation error returned by
+// GetMutexResponse.Validate if the designated constraints aren't met.
+type GetMutexResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetMutexResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetMutexResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetMutexResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetMutexResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetMutexResponseValidationError) ErrorName() string { return "GetMutexResponseValidationError" }
+
+// Error satisfies the builtin error interface
+func (e GetMutexResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetMutexResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetMutexResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetMutexResponseValidationError{}
