@@ -165,6 +165,8 @@ func (m *Response) validate(all bool) error {
 
 	// no validation rules for IsInsured
 
+	// no validation rules for InsuredName
+
 	if len(errors) > 0 {
 		return ResponseMultiError(errors)
 	}

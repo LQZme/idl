@@ -60,7 +60,7 @@ public final class HmbClass {
 
     /**
      * <pre>
-     * 投保人身份证类型编码
+     * 投保人身份证类型编码 1-身份证 2-居民户口簿 3-护照 4-军官证 5-驾驶证 6-港澳通行证 7-台湾通行证
      * </pre>
      *
      * <code>string insurance_id_type_code = 3;</code>
@@ -69,7 +69,7 @@ public final class HmbClass {
     java.lang.String getInsuranceIdTypeCode();
     /**
      * <pre>
-     * 投保人身份证类型编码
+     * 投保人身份证类型编码 1-身份证 2-居民户口簿 3-护照 4-军官证 5-驾驶证 6-港澳通行证 7-台湾通行证
      * </pre>
      *
      * <code>string insurance_id_type_code = 3;</code>
@@ -236,7 +236,7 @@ public final class HmbClass {
     private volatile java.lang.Object insuranceIdTypeCode_ = "";
     /**
      * <pre>
-     * 投保人身份证类型编码
+     * 投保人身份证类型编码 1-身份证 2-居民户口簿 3-护照 4-军官证 5-驾驶证 6-港澳通行证 7-台湾通行证
      * </pre>
      *
      * <code>string insurance_id_type_code = 3;</code>
@@ -257,7 +257,7 @@ public final class HmbClass {
     }
     /**
      * <pre>
-     * 投保人身份证类型编码
+     * 投保人身份证类型编码 1-身份证 2-居民户口簿 3-护照 4-军官证 5-驾驶证 6-港澳通行证 7-台湾通行证
      * </pre>
      *
      * <code>string insurance_id_type_code = 3;</code>
@@ -910,7 +910,7 @@ public final class HmbClass {
       private java.lang.Object insuranceIdTypeCode_ = "";
       /**
        * <pre>
-       * 投保人身份证类型编码
+       * 投保人身份证类型编码 1-身份证 2-居民户口簿 3-护照 4-军官证 5-驾驶证 6-港澳通行证 7-台湾通行证
        * </pre>
        *
        * <code>string insurance_id_type_code = 3;</code>
@@ -930,7 +930,7 @@ public final class HmbClass {
       }
       /**
        * <pre>
-       * 投保人身份证类型编码
+       * 投保人身份证类型编码 1-身份证 2-居民户口簿 3-护照 4-军官证 5-驾驶证 6-港澳通行证 7-台湾通行证
        * </pre>
        *
        * <code>string insurance_id_type_code = 3;</code>
@@ -951,7 +951,7 @@ public final class HmbClass {
       }
       /**
        * <pre>
-       * 投保人身份证类型编码
+       * 投保人身份证类型编码 1-身份证 2-居民户口簿 3-护照 4-军官证 5-驾驶证 6-港澳通行证 7-台湾通行证
        * </pre>
        *
        * <code>string insurance_id_type_code = 3;</code>
@@ -968,7 +968,7 @@ public final class HmbClass {
       }
       /**
        * <pre>
-       * 投保人身份证类型编码
+       * 投保人身份证类型编码 1-身份证 2-居民户口簿 3-护照 4-军官证 5-驾驶证 6-港澳通行证 7-台湾通行证
        * </pre>
        *
        * <code>string insurance_id_type_code = 3;</code>
@@ -982,7 +982,7 @@ public final class HmbClass {
       }
       /**
        * <pre>
-       * 投保人身份证类型编码
+       * 投保人身份证类型编码 1-身份证 2-居民户口簿 3-护照 4-军官证 5-驾驶证 6-港澳通行证 7-台湾通行证
        * </pre>
        *
        * <code>string insurance_id_type_code = 3;</code>
@@ -1167,6 +1167,26 @@ public final class HmbClass {
      * @return The isInsured.
      */
     long getIsInsured();
+
+    /**
+     * <pre>
+     * 投保人姓名
+     * </pre>
+     *
+     * <code>string insured_name = 2;</code>
+     * @return The insuredName.
+     */
+    java.lang.String getInsuredName();
+    /**
+     * <pre>
+     * 投保人姓名
+     * </pre>
+     *
+     * <code>string insured_name = 2;</code>
+     * @return The bytes for insuredName.
+     */
+    com.google.protobuf.ByteString
+        getInsuredNameBytes();
   }
   /**
    * Protobuf type {@code apollo.hmb.Response}
@@ -1181,6 +1201,7 @@ public final class HmbClass {
       super(builder);
     }
     private Response() {
+      insuredName_ = "";
     }
 
     @java.lang.Override
@@ -1218,6 +1239,53 @@ public final class HmbClass {
       return isInsured_;
     }
 
+    public static final int INSURED_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object insuredName_ = "";
+    /**
+     * <pre>
+     * 投保人姓名
+     * </pre>
+     *
+     * <code>string insured_name = 2;</code>
+     * @return The insuredName.
+     */
+    @java.lang.Override
+    public java.lang.String getInsuredName() {
+      java.lang.Object ref = insuredName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        insuredName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 投保人姓名
+     * </pre>
+     *
+     * <code>string insured_name = 2;</code>
+     * @return The bytes for insuredName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getInsuredNameBytes() {
+      java.lang.Object ref = insuredName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        insuredName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1235,6 +1303,9 @@ public final class HmbClass {
       if (isInsured_ != 0L) {
         output.writeInt64(1, isInsured_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(insuredName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, insuredName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1247,6 +1318,9 @@ public final class HmbClass {
       if (isInsured_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, isInsured_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(insuredName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, insuredName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1265,6 +1339,8 @@ public final class HmbClass {
 
       if (getIsInsured()
           != other.getIsInsured()) return false;
+      if (!getInsuredName()
+          .equals(other.getInsuredName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1279,6 +1355,8 @@ public final class HmbClass {
       hash = (37 * hash) + IS_INSURED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getIsInsured());
+      hash = (37 * hash) + INSURED_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getInsuredName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1411,6 +1489,7 @@ public final class HmbClass {
         super.clear();
         bitField0_ = 0;
         isInsured_ = 0L;
+        insuredName_ = "";
         return this;
       }
 
@@ -1446,6 +1525,9 @@ public final class HmbClass {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.isInsured_ = isInsured_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.insuredName_ = insuredName_;
         }
       }
 
@@ -1496,6 +1578,11 @@ public final class HmbClass {
         if (other.getIsInsured() != 0L) {
           setIsInsured(other.getIsInsured());
         }
+        if (!other.getInsuredName().isEmpty()) {
+          insuredName_ = other.insuredName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1527,6 +1614,11 @@ public final class HmbClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
+              case 18: {
+                insuredName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1584,6 +1676,98 @@ public final class HmbClass {
       public Builder clearIsInsured() {
         bitField0_ = (bitField0_ & ~0x00000001);
         isInsured_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object insuredName_ = "";
+      /**
+       * <pre>
+       * 投保人姓名
+       * </pre>
+       *
+       * <code>string insured_name = 2;</code>
+       * @return The insuredName.
+       */
+      public java.lang.String getInsuredName() {
+        java.lang.Object ref = insuredName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          insuredName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 投保人姓名
+       * </pre>
+       *
+       * <code>string insured_name = 2;</code>
+       * @return The bytes for insuredName.
+       */
+      public com.google.protobuf.ByteString
+          getInsuredNameBytes() {
+        java.lang.Object ref = insuredName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          insuredName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 投保人姓名
+       * </pre>
+       *
+       * <code>string insured_name = 2;</code>
+       * @param value The insuredName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInsuredName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        insuredName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 投保人姓名
+       * </pre>
+       *
+       * <code>string insured_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInsuredName() {
+        insuredName_ = getDefaultInstance().getInsuredName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 投保人姓名
+       * </pre>
+       *
+       * <code>string insured_name = 2;</code>
+       * @param value The bytes for insuredName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInsuredNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        insuredName_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1675,12 +1859,13 @@ public final class HmbClass {
       "f/empty.proto\"n\n\007Request\022\024\n\014insured_date" +
       "\030\001 \001(\t\022\024\n\014insured_name\030\002 \001(\t\022\036\n\026insuranc" +
       "e_id_type_code\030\003 \001(\t\022\027\n\017insurance_id_no\030" +
-      "\004 \001(\t\"\036\n\010Response\022\022\n\nis_insured\030\001 \001(\0032k\n" +
-      "\nHmbService\022]\n\020GetInsuredStatus\022\023.apollo" +
-      ".hmb.Request\032\024.apollo.hmb.Response\"\036\202\323\344\223" +
-      "\002\030\022\026/v1/hmb/insured_statusBD\n\napollo.hmb" +
-      "B\010HmbClassZ,gitlab.yzygs.com/physician/i" +
-      "dl/go/apollo/hmbb\006proto3"
+      "\004 \001(\t\"4\n\010Response\022\022\n\nis_insured\030\001 \001(\003\022\024\n" +
+      "\014insured_name\030\002 \001(\t2k\n\nHmbService\022]\n\020Get" +
+      "InsuredStatus\022\023.apollo.hmb.Request\032\024.apo" +
+      "llo.hmb.Response\"\036\202\323\344\223\002\030\022\026/v1/hmb/insure" +
+      "d_statusBD\n\napollo.hmbB\010HmbClassZ,gitlab" +
+      ".yzygs.com/physician/idl/go/apollo/hmbb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1699,7 +1884,7 @@ public final class HmbClass {
     internal_static_apollo_hmb_Response_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_hmb_Response_descriptor,
-        new java.lang.String[] { "IsInsured", });
+        new java.lang.String[] { "IsInsured", "InsuredName", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

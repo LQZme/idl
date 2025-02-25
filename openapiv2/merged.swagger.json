@@ -13691,7 +13691,7 @@
 						"type": "string"
 					},
 					{
-						"description": "投保人身份证类型编码",
+						"description": "投保人身份证类型编码 1-身份证 2-居民户口簿 3-护照 4-军官证 5-驾驶证 6-港澳通行证 7-台湾通行证",
 						"in": "query",
 						"name": "insurance_id_type_code",
 						"required": false,
@@ -37366,6 +37366,10 @@
 		},
 		"hmbResponse": {
 			"properties": {
+				"insured_name": {
+					"title": "投保人姓名",
+					"type": "string"
+				},
 				"is_insured": {
 					"format": "int64",
 					"title": "投保状态 -1-未投保 1-已投保",
