@@ -98,7 +98,7 @@ type Response struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	IsInsured   int64  `protobuf:"varint,1,opt,name=is_insured,json=isInsured,proto3" json:"is_insured,omitempty"`      // 投保状态 -1-未投保 1-已投保
+	IsInsured   int64  `protobuf:"varint,1,opt,name=is_insured,json=isInsured,proto3" json:"is_insured,omitempty"`      // 投保状态 -1-未投保 1-已投保 2-已投保但姓名不匹配
 	InsuredName string `protobuf:"bytes,2,opt,name=insured_name,json=insuredName,proto3" json:"insured_name,omitempty"` // 投保人姓名
 }
 

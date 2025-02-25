@@ -1160,7 +1160,7 @@ public final class HmbClass {
 
     /**
      * <pre>
-     * 投保状态 -1-未投保 1-已投保
+     * 投保状态 -1-未投保 1-已投保 2-已投保但姓名不匹配
      * </pre>
      *
      * <code>int64 is_insured = 1;</code>
@@ -1228,7 +1228,7 @@ public final class HmbClass {
     private long isInsured_ = 0L;
     /**
      * <pre>
-     * 投保状态 -1-未投保 1-已投保
+     * 投保状态 -1-未投保 1-已投保 2-已投保但姓名不匹配
      * </pre>
      *
      * <code>int64 is_insured = 1;</code>
@@ -1639,7 +1639,7 @@ public final class HmbClass {
       private long isInsured_ ;
       /**
        * <pre>
-       * 投保状态 -1-未投保 1-已投保
+       * 投保状态 -1-未投保 1-已投保 2-已投保但姓名不匹配
        * </pre>
        *
        * <code>int64 is_insured = 1;</code>
@@ -1651,7 +1651,7 @@ public final class HmbClass {
       }
       /**
        * <pre>
-       * 投保状态 -1-未投保 1-已投保
+       * 投保状态 -1-未投保 1-已投保 2-已投保但姓名不匹配
        * </pre>
        *
        * <code>int64 is_insured = 1;</code>
@@ -1667,7 +1667,7 @@ public final class HmbClass {
       }
       /**
        * <pre>
-       * 投保状态 -1-未投保 1-已投保
+       * 投保状态 -1-未投保 1-已投保 2-已投保但姓名不匹配
        * </pre>
        *
        * <code>int64 is_insured = 1;</code>
