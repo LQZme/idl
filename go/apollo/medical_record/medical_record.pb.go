@@ -197,7 +197,7 @@ type CreateMedicalRecordRequest struct {
 	DeptId                   string `protobuf:"bytes,17,opt,name=dept_id,json=deptId,proto3" json:"dept_id,omitempty"`                                                         // 科室id
 	DeptName                 string `protobuf:"bytes,18,opt,name=dept_name,json=deptName,proto3" json:"dept_name,omitempty"`                                                   // 科室名称
 	DiagnosisTreatmentSign   int64  `protobuf:"varint,22,opt,name=diagnosis_treatment_sign,json=diagnosisTreatmentSign,proto3" json:"diagnosis_treatment_sign,omitempty"`      // 诊疗标识 1初诊 2复诊
-	HuiyiStatus              int64  `protobuf:"varint,23,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`                                         //惠医保标识 -1为否 1为是
+	HuiyiStatus              int64  `protobuf:"varint,23,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`                                         //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 }
 
 func (x *CreateMedicalRecordRequest) Reset() {
@@ -661,7 +661,7 @@ type MedicalRecord struct {
 	Department                   string  `protobuf:"bytes,55,opt,name=department,proto3" json:"department,omitempty"`                      //科室
 	ChiefComplaintKeyword        string  `protobuf:"bytes,56,opt,name=chief_complaint_keyword,json=chiefComplaintKeyword,proto3" json:"chief_complaint_keyword,omitempty"`
 	FourDiagnosis                string  `protobuf:"bytes,57,opt,name=four_diagnosis,json=fourDiagnosis,proto3" json:"four_diagnosis,omitempty"` // 中医四诊
-	HuiyiStatus                  int64   `protobuf:"varint,58,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`      //惠医保标识 -1为否 1为是
+	HuiyiStatus                  int64   `protobuf:"varint,58,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`      //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 }
 
 func (x *MedicalRecord) Reset() {

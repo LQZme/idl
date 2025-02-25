@@ -392,7 +392,7 @@ type AppointmentCheckIn struct {
 	RegisterPhone          string  `protobuf:"bytes,33,opt,name=register_phone,json=registerPhone,proto3" json:"register_phone,omitempty"`                               // 挂号人手机号
 	ClassesName            string  `protobuf:"bytes,34,opt,name=classes_name,json=classesName,proto3" json:"classes_name,omitempty"`                                     // 班次
 	DiagnosisTreatmentSign int64   `protobuf:"varint,36,opt,name=diagnosis_treatment_sign,json=diagnosisTreatmentSign,proto3" json:"diagnosis_treatment_sign,omitempty"` // 诊疗标识 1初诊 2复诊
-	HuiyiStatus            int64   `protobuf:"varint,37,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`                                    //惠医保标识 -1为否 1为是
+	HuiyiStatus            int64   `protobuf:"varint,37,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`                                    //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 }
 
 func (x *AppointmentCheckIn) Reset() {

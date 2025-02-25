@@ -5027,7 +5027,7 @@
 								},
 								"huiyiStatus": {
 									"format": "int64",
-									"title": "惠医保标识 -1为否 1为是",
+									"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 									"type": "string"
 								},
 								"id": {
@@ -26897,7 +26897,7 @@
 				},
 				"huiyi_status": {
 					"format": "int64",
-					"title": "惠医保标识 -1为否 1为是",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id_card": {
@@ -27427,7 +27427,7 @@
 				},
 				"huiyi_status": {
 					"format": "int64",
-					"title": "惠医保标识 -1为否 1为是",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id": {
@@ -30310,7 +30310,7 @@
 				},
 				"huiyiStatus": {
 					"format": "int64",
-					"title": "惠医保标识 -1为否 1为是",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id": {
@@ -39721,7 +39721,7 @@
 				},
 				"huiyiStatus": {
 					"format": "int64",
-					"title": "惠医保标识 -1为否 1为是",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"inpatientNumber": {
@@ -41250,7 +41250,7 @@
 				},
 				"huiyiStatus": {
 					"format": "int64",
-					"title": "惠医保标识 -1为否 1为是",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"idCardCode": {
@@ -45989,7 +45989,7 @@
 				},
 				"huiyiStatus": {
 					"format": "int64",
-					"title": "惠医保标识 -1为否 1为是",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id": {
@@ -49488,7 +49488,7 @@
 				},
 				"huiyiStatus": {
 					"format": "int64",
-					"title": "惠医保标识 -1为否 1为是",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id": {
@@ -50739,7 +50739,7 @@
 				},
 				"huiyi_status": {
 					"format": "int64",
-					"title": "惠医保标识 -1为否 1为是",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id": {
@@ -52791,7 +52791,7 @@
 				},
 				"huiyi_status": {
 					"format": "int64",
-					"title": "惠医保标识 -1为否 1为是",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id_card_code": {
@@ -53141,7 +53141,7 @@
 				},
 				"huiyi_status": {
 					"format": "int64",
-					"title": "惠医保标识 -1为否 1为是",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id": {
@@ -53317,7 +53317,7 @@
 				},
 				"huiyi_status": {
 					"format": "int64",
-					"title": "惠医保标识 -1为否 1为是",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id_card_code": {
@@ -53686,7 +53686,7 @@
 				},
 				"huiyi_status": {
 					"format": "int64",
-					"title": "惠医保标识 -1为否 1为是",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id_card": {

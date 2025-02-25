@@ -1704,7 +1704,7 @@ type CheckRecordVo struct {
 	Score *string `protobuf:"bytes,38,opt,name=score,proto3,oneof" json:"score,omitempty"`
 	// 缴费金额
 	Money *string `protobuf:"bytes,39,opt,name=money,proto3,oneof" json:"money,omitempty"`
-	// 惠医保标识 -1为否 1为是
+	// 惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 	HuiyiStatus *int64 `protobuf:"varint,40,opt,name=huiyiStatus,proto3,oneof" json:"huiyiStatus,omitempty"`
 }
 

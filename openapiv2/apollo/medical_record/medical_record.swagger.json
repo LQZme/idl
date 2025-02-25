@@ -309,7 +309,7 @@
         "huiyi_status": {
           "type": "string",
           "format": "int64",
-          "title": "惠医保标识 -1为否 1为是"
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       },
       "title": "病历"

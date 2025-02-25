@@ -25355,7 +25355,7 @@ public final class MedicalRecordInspect {
 
     /**
      * <pre>
-     *惠医保标识 -1为否 1为是
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
      * </pre>
      *
      * <code>int64 huiyiStatus = 82;</code>
@@ -28985,7 +28985,7 @@ public final class MedicalRecordInspect {
     private long huiyiStatus_ = 0L;
     /**
      * <pre>
-     *惠医保标识 -1为否 1为是
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
      * </pre>
      *
      * <code>int64 huiyiStatus = 82;</code>
@@ -38274,7 +38274,7 @@ public final class MedicalRecordInspect {
       private long huiyiStatus_ ;
       /**
        * <pre>
-       *惠医保标识 -1为否 1为是
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
        * </pre>
        *
        * <code>int64 huiyiStatus = 82;</code>
@@ -38286,7 +38286,7 @@ public final class MedicalRecordInspect {
       }
       /**
        * <pre>
-       *惠医保标识 -1为否 1为是
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
        * </pre>
        *
        * <code>int64 huiyiStatus = 82;</code>
@@ -38302,7 +38302,7 @@ public final class MedicalRecordInspect {
       }
       /**
        * <pre>
-       *惠医保标识 -1为否 1为是
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
        * </pre>
        *
        * <code>int64 huiyiStatus = 82;</code>

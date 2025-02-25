@@ -218,7 +218,7 @@ type Patient struct {
 	IdCardType   string `protobuf:"bytes,25,opt,name=id_card_type,json=idCardType,proto3" json:"id_card_type,omitempty"`     // 证件号类型
 	Updater      string `protobuf:"bytes,26,opt,name=updater,proto3" json:"updater,omitempty"`                               // 修改人
 	UpdateTime   string `protobuf:"bytes,27,opt,name=update_time,json=updateTime,proto3" json:"update_time,omitempty"`       // 更新时间
-	HuiyiStatus  int64  `protobuf:"varint,29,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`   //惠医保标识 -1为否 1为是
+	HuiyiStatus  int64  `protobuf:"varint,29,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`   //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 }
 
 func (x *Patient) Reset() {
@@ -1011,7 +1011,7 @@ type CreateUpdatePatientArchivesRequest struct {
 	PatientId               string `protobuf:"bytes,43,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`                                             //患者id
 	Source                  string `protobuf:"bytes,44,opt,name=source,proto3" json:"source,omitempty"`                                                                    //
 	Operator                string `protobuf:"bytes,45,opt,name=operator,proto3" json:"operator,omitempty"`                                                                //操作人 pc
-	HuiyiStatus             int64  `protobuf:"varint,46,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`                                      //惠医保标识 -1为否 1为是
+	HuiyiStatus             int64  `protobuf:"varint,46,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`                                      //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 }
 
 func (x *CreateUpdatePatientArchivesRequest) Reset() {

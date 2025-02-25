@@ -71,7 +71,7 @@ type CreateUpdatePatientArchivesRequest struct {
 	DomicileCityId          string `protobuf:"bytes,41,opt,name=domicile_city_id,json=domicileCityId,proto3" json:"domicile_city_id,omitempty"`                            //市(地区,州) id
 	DomicileCountyId        string `protobuf:"bytes,42,opt,name=domicile_county_id,json=domicileCountyId,proto3" json:"domicile_county_id,omitempty"`                      //县(区) id
 	PatientId               string `protobuf:"bytes,43,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`                                             //患者id
-	HuiyiStatus             int64  `protobuf:"varint,44,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`                                      //惠医保标识 -1为否 1为是
+	HuiyiStatus             int64  `protobuf:"varint,44,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`                                      //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 }
 
 func (x *CreateUpdatePatientArchivesRequest) Reset() {
@@ -512,7 +512,7 @@ type PatientArchives struct {
 	// -----------------
 	VisitRecord string `protobuf:"bytes,44,opt,name=visit_record,json=visitRecord,proto3" json:"visit_record,omitempty"`  // 就诊记录
 	Age         int64  `protobuf:"varint,45,opt,name=age,proto3" json:"age,omitempty"`                                    // 年龄
-	HuiyiStatus int64  `protobuf:"varint,58,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"` //惠医保标识 -1为否 1为是
+	HuiyiStatus int64  `protobuf:"varint,58,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"` //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 }
 
 func (x *PatientArchives) Reset() {
@@ -1166,7 +1166,7 @@ type Patient struct {
 	Phone              string `protobuf:"bytes,8,opt,name=phone,proto3" json:"phone,omitempty"`                                                      //患者手机号
 	Employment         string `protobuf:"bytes,9,opt,name=employment,proto3" json:"employment,omitempty"`                                            //患者职业编码
 	PermanentResidence string `protobuf:"bytes,10,opt,name=Permanent_residence,json=PermanentResidence,proto3" json:"Permanent_residence,omitempty"` //常住地
-	HuiyiStatus        int64  `protobuf:"varint,11,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`                     //惠医保标识 -1为否 1为是
+	HuiyiStatus        int64  `protobuf:"varint,11,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`                     //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 }
 
 func (x *Patient) Reset() {

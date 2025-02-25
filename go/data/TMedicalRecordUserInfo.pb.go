@@ -396,7 +396,7 @@ type TMedicalRecordUserInfo struct {
 	DomicileCityId string `protobuf:"bytes,57,opt,name=domicileCityId,proto3" json:"domicileCityId,omitempty"`
 	// 县(区) id
 	DomicileCountyId string `protobuf:"bytes,58,opt,name=domicileCountyId,proto3" json:"domicileCountyId,omitempty"`
-	// 惠医保标识 -1为否 1为是
+	// 惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 	HuiyiStatus int64 `protobuf:"varint,59,opt,name=huiyiStatus,proto3" json:"huiyiStatus,omitempty"`
 }
 
@@ -1109,7 +1109,7 @@ type CreateTMedicalRecordUserInfoRequest struct {
 	DomicileCityId string `protobuf:"bytes,54,opt,name=domicileCityId,proto3" json:"domicileCityId,omitempty"`
 	// 县(区) id
 	DomicileCountyId string `protobuf:"bytes,55,opt,name=domicileCountyId,proto3" json:"domicileCountyId,omitempty"`
-	// 惠医保标识 -1为否 1为是
+	// 惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 	HuiyiStatus int64 `protobuf:"varint,56,opt,name=huiyiStatus,proto3" json:"huiyiStatus,omitempty"`
 }
 
@@ -1702,7 +1702,7 @@ type UpdateTMedicalRecordUserInfoRequest struct {
 	DomicileCityId string `protobuf:"bytes,55,opt,name=domicileCityId,proto3" json:"domicileCityId,omitempty"`
 	// 户籍县(区) id
 	DomicileCountyId string `protobuf:"bytes,56,opt,name=domicileCountyId,proto3" json:"domicileCountyId,omitempty"`
-	// 惠医保标识 -1为否 1为是
+	// 惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 	HuiyiStatus int64 `protobuf:"varint,57,opt,name=huiyiStatus,proto3" json:"huiyiStatus,omitempty"`
 }
 

@@ -46,7 +46,7 @@ type CreateMedicalRecordRequest struct {
 	Ward         string `protobuf:"bytes,11,opt,name=ward,proto3" json:"ward,omitempty"`                                    //病区
 	HospitalBed  string `protobuf:"bytes,12,opt,name=hospital_bed,json=hospitalBed,proto3" json:"hospital_bed,omitempty"`   //病床号
 	Department   string `protobuf:"bytes,13,opt,name=department,proto3" json:"department,omitempty"`                        //科室
-	HuiyiStatus  int64  `protobuf:"varint,14,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`  //惠医保标识 -1为否 1为是
+	HuiyiStatus  int64  `protobuf:"varint,14,opt,name=huiyi_status,json=huiyiStatus,proto3" json:"huiyi_status,omitempty"`  //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 }
 
 func (x *CreateMedicalRecordRequest) Reset() {

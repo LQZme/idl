@@ -26503,7 +26503,7 @@ public final class Check {
 
     /**
      * <pre>
-     *惠医保标识 -1为否 1为是
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
      * </pre>
      *
      * <code>optional int64 huiyiStatus = 40;</code>
@@ -26512,7 +26512,7 @@ public final class Check {
     boolean hasHuiyiStatus();
     /**
      * <pre>
-     *惠医保标识 -1为否 1为是
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
      * </pre>
      *
      * <code>optional int64 huiyiStatus = 40;</code>
@@ -28707,7 +28707,7 @@ public final class Check {
     private long huiyiStatus_ = 0L;
     /**
      * <pre>
-     *惠医保标识 -1为否 1为是
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
      * </pre>
      *
      * <code>optional int64 huiyiStatus = 40;</code>
@@ -28719,7 +28719,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *惠医保标识 -1为否 1为是
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
      * </pre>
      *
      * <code>optional int64 huiyiStatus = 40;</code>
@@ -33985,7 +33985,7 @@ public final class Check {
       private long huiyiStatus_ ;
       /**
        * <pre>
-       *惠医保标识 -1为否 1为是
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
        * </pre>
        *
        * <code>optional int64 huiyiStatus = 40;</code>
@@ -33997,7 +33997,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *惠医保标识 -1为否 1为是
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
        * </pre>
        *
        * <code>optional int64 huiyiStatus = 40;</code>
@@ -34009,7 +34009,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *惠医保标识 -1为否 1为是
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
        * </pre>
        *
        * <code>optional int64 huiyiStatus = 40;</code>
@@ -34025,7 +34025,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *惠医保标识 -1为否 1为是
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
        * </pre>
        *
        * <code>optional int64 huiyiStatus = 40;</code>

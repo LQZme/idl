@@ -1572,7 +1572,7 @@ type CreateTMedicalRecordInspectRequest struct {
 	PositionStatus int32 `protobuf:"varint,80,opt,name=positionStatus,proto3" json:"positionStatus,omitempty"`
 	// 舌面检查来源
 	TongueSource int32 `protobuf:"varint,81,opt,name=tongueSource,proto3" json:"tongueSource,omitempty"`
-	// 惠医保标识 -1为否 1为是
+	// 惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 	HuiyiStatus int64 `protobuf:"varint,82,opt,name=huiyiStatus,proto3" json:"huiyiStatus,omitempty"`
 }
 
