@@ -19,10 +19,11 @@ service HmbService {
 message Request {
    string insured_date = 1; // 投保年度
    string insured_name = 2; // 投保人姓名
-   string insurance_id_type_code = 3; // 投保人身份证类型编码
+   string insurance_id_type_code = 3; // 投保人身份证类型编码 1-身份证 2-居民户口簿 3-护照 4-军官证 5-驾驶证 6-港澳通行证 7-台湾通行证
    string insurance_id_no = 4; // 投保人身份证
 }
 
 message Response {
    int64 is_insured = 1; // 投保状态 -1-未投保 1-已投保
+   string insured_name = 2; // 投保人姓名
 }
