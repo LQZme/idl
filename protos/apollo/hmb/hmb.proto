@@ -24,6 +24,6 @@ message Request {
 }
 
 message Response {
-   int64 is_insured = 1; // 投保状态 -1-未投保 1-已投保
+   int64 is_insured = 1; // 投保状态 -1-未投保 1-已投保 2-已投保但姓名不匹配
    string insured_name = 2; // 投保人姓名
 }
