@@ -38586,16 +38586,10 @@ public final class MedicalRecordUserInfo {
         getSearchBodyBytes();
 
     /**
-     * <code>string huiyiStatus = 11;</code>
+     * <code>int64 huiyiStatus = 11;</code>
      * @return The huiyiStatus.
      */
-    java.lang.String getHuiyiStatus();
-    /**
-     * <code>string huiyiStatus = 11;</code>
-     * @return The bytes for huiyiStatus.
-     */
-    com.google.protobuf.ByteString
-        getHuiyiStatusBytes();
+    long getHuiyiStatus();
   }
   /**
    * Protobuf type {@code data.medical.QueryTMedicalRecordUserInfoRequest}
@@ -38617,7 +38611,6 @@ public final class MedicalRecordUserInfo {
       name_ = "";
       phone_ = "";
       searchBody_ = "";
-      huiyiStatus_ = "";
     }
 
     @java.lang.Override
@@ -39007,42 +39000,14 @@ public final class MedicalRecordUserInfo {
     }
 
     public static final int HUIYISTATUS_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object huiyiStatus_ = "";
+    private long huiyiStatus_ = 0L;
     /**
-     * <code>string huiyiStatus = 11;</code>
+     * <code>int64 huiyiStatus = 11;</code>
      * @return The huiyiStatus.
      */
     @java.lang.Override
-    public java.lang.String getHuiyiStatus() {
-      java.lang.Object ref = huiyiStatus_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        huiyiStatus_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string huiyiStatus = 11;</code>
-     * @return The bytes for huiyiStatus.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getHuiyiStatusBytes() {
-      java.lang.Object ref = huiyiStatus_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        huiyiStatus_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getHuiyiStatus() {
+      return huiyiStatus_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -39089,8 +39054,8 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, searchBody_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(huiyiStatus_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, huiyiStatus_);
+      if (huiyiStatus_ != 0L) {
+        output.writeInt64(11, huiyiStatus_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -39134,8 +39099,9 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, searchBody_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(huiyiStatus_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, huiyiStatus_);
+      if (huiyiStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(11, huiyiStatus_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -39172,8 +39138,8 @@ public final class MedicalRecordUserInfo {
           .equals(other.getPhone())) return false;
       if (!getSearchBody()
           .equals(other.getSearchBody())) return false;
-      if (!getHuiyiStatus()
-          .equals(other.getHuiyiStatus())) return false;
+      if (getHuiyiStatus()
+          != other.getHuiyiStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -39207,7 +39173,8 @@ public final class MedicalRecordUserInfo {
       hash = (37 * hash) + SEARCHBODY_FIELD_NUMBER;
       hash = (53 * hash) + getSearchBody().hashCode();
       hash = (37 * hash) + HUIYISTATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getHuiyiStatus().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getHuiyiStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -39349,7 +39316,7 @@ public final class MedicalRecordUserInfo {
         name_ = "";
         phone_ = "";
         searchBody_ = "";
-        huiyiStatus_ = "";
+        huiyiStatus_ = 0L;
         return this;
       }
 
@@ -39506,10 +39473,8 @@ public final class MedicalRecordUserInfo {
           bitField0_ |= 0x00000200;
           onChanged();
         }
-        if (!other.getHuiyiStatus().isEmpty()) {
-          huiyiStatus_ = other.huiyiStatus_;
-          bitField0_ |= 0x00000400;
-          onChanged();
+        if (other.getHuiyiStatus() != 0L) {
+          setHuiyiStatus(other.getHuiyiStatus());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -39587,11 +39552,11 @@ public final class MedicalRecordUserInfo {
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
-              case 90: {
-                huiyiStatus_ = input.readStringRequireUtf8();
+              case 88: {
+                huiyiStatus_ = input.readInt64();
                 bitField0_ |= 0x00000400;
                 break;
-              } // case 90
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -40365,74 +40330,34 @@ public final class MedicalRecordUserInfo {
         return this;
       }
 
-      private java.lang.Object huiyiStatus_ = "";
+      private long huiyiStatus_ ;
       /**
-       * <code>string huiyiStatus = 11;</code>
+       * <code>int64 huiyiStatus = 11;</code>
        * @return The huiyiStatus.
        */
-      public java.lang.String getHuiyiStatus() {
-        java.lang.Object ref = huiyiStatus_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          huiyiStatus_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getHuiyiStatus() {
+        return huiyiStatus_;
       }
       /**
-       * <code>string huiyiStatus = 11;</code>
-       * @return The bytes for huiyiStatus.
-       */
-      public com.google.protobuf.ByteString
-          getHuiyiStatusBytes() {
-        java.lang.Object ref = huiyiStatus_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          huiyiStatus_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string huiyiStatus = 11;</code>
+       * <code>int64 huiyiStatus = 11;</code>
        * @param value The huiyiStatus to set.
        * @return This builder for chaining.
        */
-      public Builder setHuiyiStatus(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setHuiyiStatus(long value) {
+
         huiyiStatus_ = value;
         bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
       /**
-       * <code>string huiyiStatus = 11;</code>
+       * <code>int64 huiyiStatus = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearHuiyiStatus() {
-        huiyiStatus_ = getDefaultInstance().getHuiyiStatus();
         bitField0_ = (bitField0_ & ~0x00000400);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string huiyiStatus = 11;</code>
-       * @param value The bytes for huiyiStatus to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHuiyiStatusBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        huiyiStatus_ = value;
-        bitField0_ |= 0x00000400;
+        huiyiStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -41668,7 +41593,7 @@ public final class MedicalRecordUserInfo {
       "\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005" +
       "\022\022\n\nidCardCode\030\007 \001(\t\022\014\n\004name\030\010 \001(\t\022\r\n\005ph" +
       "one\030\t \001(\t\022\022\n\nsearchBody\030\n \001(\t\022\023\n\013huiyiSt" +
-      "atus\030\013 \001(\t\"g\n!ListMedicalRecordUserInfoR" +
+      "atus\030\013 \001(\003\"g\n!ListMedicalRecordUserInfoR" +
       "esponse\0223\n\005items\030\001 \003(\0132$.data.medical.TM" +
       "edicalRecordUserInfo\022\r\n\005count\030\002 \001(\0032\340\013\n\034" +
       "MedicalRecordUserInfoService\022\234\001\n\031GetTMed" +

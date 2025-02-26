@@ -904,7 +904,8 @@
           "type": "string"
         },
         "huiyiStatus": {
-          "type": "string"
+          "type": "string",
+          "format": "int64"
         }
       }
     },

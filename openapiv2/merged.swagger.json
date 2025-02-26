@@ -4174,6 +4174,7 @@
 						"type": "string"
 					},
 					{
+						"format": "int64",
 						"in": "query",
 						"name": "huiyiStatus",
 						"required": false,
@@ -43703,6 +43704,7 @@
 					"type": "string"
 				},
 				"huiyiStatus": {
+					"format": "int64",
 					"type": "string"
 				},
 				"id": {

@@ -1777,7 +1777,8 @@
             "name": "huiyiStatus",
             "in": "query",
             "required": false,
-            "type": "string"
+            "type": "string",
+            "format": "int64"
           }
         ],
         "tags": [
