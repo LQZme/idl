@@ -807,6 +807,8 @@ func (m *PatientListRequest) validate(all bool) error {
 
 	// no validation rules for Name
 
+	// no validation rules for HuiyiStatus
+
 	// no validation rules for Page
 
 	// no validation rules for PageSize

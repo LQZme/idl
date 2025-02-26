@@ -38584,6 +38584,12 @@ public final class MedicalRecordUserInfo {
      */
     com.google.protobuf.ByteString
         getSearchBodyBytes();
+
+    /**
+     * <code>int64 huiyiStatus = 11;</code>
+     * @return The huiyiStatus.
+     */
+    long getHuiyiStatus();
   }
   /**
    * Protobuf type {@code data.medical.QueryTMedicalRecordUserInfoRequest}
@@ -38993,6 +38999,17 @@ public final class MedicalRecordUserInfo {
       }
     }
 
+    public static final int HUIYISTATUS_FIELD_NUMBER = 11;
+    private long huiyiStatus_ = 0L;
+    /**
+     * <code>int64 huiyiStatus = 11;</code>
+     * @return The huiyiStatus.
+     */
+    @java.lang.Override
+    public long getHuiyiStatus() {
+      return huiyiStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -39037,6 +39054,9 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, searchBody_);
       }
+      if (huiyiStatus_ != 0L) {
+        output.writeInt64(11, huiyiStatus_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -39079,6 +39099,10 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, searchBody_);
       }
+      if (huiyiStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(11, huiyiStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -39114,6 +39138,8 @@ public final class MedicalRecordUserInfo {
           .equals(other.getPhone())) return false;
       if (!getSearchBody()
           .equals(other.getSearchBody())) return false;
+      if (getHuiyiStatus()
+          != other.getHuiyiStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -39146,6 +39172,9 @@ public final class MedicalRecordUserInfo {
       hash = (53 * hash) + getPhone().hashCode();
       hash = (37 * hash) + SEARCHBODY_FIELD_NUMBER;
       hash = (53 * hash) + getSearchBody().hashCode();
+      hash = (37 * hash) + HUIYISTATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getHuiyiStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -39287,6 +39316,7 @@ public final class MedicalRecordUserInfo {
         name_ = "";
         phone_ = "";
         searchBody_ = "";
+        huiyiStatus_ = 0L;
         return this;
       }
 
@@ -39349,6 +39379,9 @@ public final class MedicalRecordUserInfo {
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.searchBody_ = searchBody_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.huiyiStatus_ = huiyiStatus_;
         }
       }
 
@@ -39440,6 +39473,9 @@ public final class MedicalRecordUserInfo {
           bitField0_ |= 0x00000200;
           onChanged();
         }
+        if (other.getHuiyiStatus() != 0L) {
+          setHuiyiStatus(other.getHuiyiStatus());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -39516,6 +39552,11 @@ public final class MedicalRecordUserInfo {
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
+              case 88: {
+                huiyiStatus_ = input.readInt64();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -40285,6 +40326,38 @@ public final class MedicalRecordUserInfo {
         checkByteStringIsUtf8(value);
         searchBody_ = value;
         bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private long huiyiStatus_ ;
+      /**
+       * <code>int64 huiyiStatus = 11;</code>
+       * @return The huiyiStatus.
+       */
+      @java.lang.Override
+      public long getHuiyiStatus() {
+        return huiyiStatus_;
+      }
+      /**
+       * <code>int64 huiyiStatus = 11;</code>
+       * @param value The huiyiStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHuiyiStatus(long value) {
+
+        huiyiStatus_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 huiyiStatus = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHuiyiStatus() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        huiyiStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -41514,55 +41587,55 @@ public final class MedicalRecordUserInfo {
       "inceId\0306 \001(\t\022\026\n\016domicileCityId\0307 \001(\t\022\030\n\020" +
       "domicileCountyId\0308 \001(\t\022\023\n\013huiyiStatus\0309 " +
       "\001(\003\"6\n$UpdateTMedicalRecordUserInfoRespo" +
-      "nse\022\016\n\006result\030\001 \001(\005\"\317\001\n\"QueryTMedicalRec" +
+      "nse\022\016\n\006result\030\001 \001(\005\"\344\001\n\"QueryTMedicalRec" +
       "ordUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatien" +
       "tId\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030" +
       "\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005" +
       "\022\022\n\nidCardCode\030\007 \001(\t\022\014\n\004name\030\010 \001(\t\022\r\n\005ph" +
-      "one\030\t \001(\t\022\022\n\nsearchBody\030\n \001(\t\"g\n!ListMed" +
-      "icalRecordUserInfoResponse\0223\n\005items\030\001 \003(" +
-      "\0132$.data.medical.TMedicalRecordUserInfo\022" +
-      "\r\n\005count\030\002 \001(\0032\340\013\n\034MedicalRecordUserInfo" +
-      "Service\022\234\001\n\031GetTMedicalRecordUserInfo\022.." +
-      "data.medical.GetTMedicalRecordUserInfoRe" +
-      "quest\032$.data.medical.TMedicalRecordUserI" +
-      "nfo\")\202\323\344\223\002#\022!/v1/medical/record/user/inf" +
-      "o/{id}\022\270\001\n$GetTMedicalRecordUserInfoByPa" +
-      "tientId\022..data.medical.GetTMedicalRecord" +
-      "UserInfoRequest\032$.data.medical.TMedicalR" +
-      "ecordUserInfo\":\202\323\344\223\0024\0222/v1/medical/recor" +
-      "d/user/info/patientId/{patientId}\022\303\001\n\036Ge" +
-      "tTMedicalRecordUserInfoByPid\022*.data.medi" +
-      "cal.RelationshipPatientIdRequest\032/.data." +
-      "medical.ListMedicalRecordUserInfoRespons" +
-      "e\"D\202\323\344\223\002>\022</v1/medical/record/user/relat" +
-      "ionship/{relationshipPatientId}\022\256\001\n\034Crea" +
-      "teTMedicalRecordUserInfo\0221.data.medical." +
-      "CreateTMedicalRecordUserInfoRequest\0322.da" +
-      "ta.medical.CreateTMedicalRecordUserInfoR" +
-      "esponse\"\'\202\323\344\223\002!\"\034/v1/medical/record/user" +
-      "/info:\001*\022\256\001\n\034UpdateTMedicalRecordUserInf" +
-      "o\0221.data.medical.UpdateTMedicalRecordUse" +
-      "rInfoRequest\0322.data.medical.UpdateTMedic" +
-      "alRecordUserInfoResponse\"\'\202\323\344\223\002!\032\034/v1/me" +
-      "dical/record/user/info:\001*\022\251\001\n\033QueryTMedi" +
-      "calRecordUserInfo\0220.data.medical.QueryTM" +
-      "edicalRecordUserInfoRequest\032/.data.medic" +
-      "al.ListMedicalRecordUserInfoResponse\"\'\202\323" +
-      "\344\223\002!\"\034/v1/medical/record/user/list:\001*\022\221\001" +
-      "\n\020ArchivesRelation\022%.data.medical.Archiv" +
-      "esRelationRequest\032&.data.medical.Archive" +
-      "sRelationResponse\".\202\323\344\223\002(\"#/v1/medical/r" +
-      "ecord/archivesRelation:\001*\022\245\001\n\025QueryArchi" +
-      "vesRelation\022*.data.medical.QueryArchives" +
-      "RelationRequest\032+.data.medical.QueryArch" +
-      "ivesRelationResponse\"3\202\323\344\223\002-\"(/v1/medica" +
-      "l/record/queryArchivesRelation:\001*\022V\n\013sub" +
-      "UserInfo\022 .data.medical.UserInfoSubReque" +
-      "st\032!.data.medical.UserInfoSubResponse\"\0000" +
-      "\001BM\n\014data.medicalB\025MedicalRecordUserInfo" +
-      "Z&gitlab.yzygs.com/physician/idl/go/data" +
-      "b\006proto3"
+      "one\030\t \001(\t\022\022\n\nsearchBody\030\n \001(\t\022\023\n\013huiyiSt" +
+      "atus\030\013 \001(\003\"g\n!ListMedicalRecordUserInfoR" +
+      "esponse\0223\n\005items\030\001 \003(\0132$.data.medical.TM" +
+      "edicalRecordUserInfo\022\r\n\005count\030\002 \001(\0032\340\013\n\034" +
+      "MedicalRecordUserInfoService\022\234\001\n\031GetTMed" +
+      "icalRecordUserInfo\022..data.medical.GetTMe" +
+      "dicalRecordUserInfoRequest\032$.data.medica" +
+      "l.TMedicalRecordUserInfo\")\202\323\344\223\002#\022!/v1/me" +
+      "dical/record/user/info/{id}\022\270\001\n$GetTMedi" +
+      "calRecordUserInfoByPatientId\022..data.medi" +
+      "cal.GetTMedicalRecordUserInfoRequest\032$.d" +
+      "ata.medical.TMedicalRecordUserInfo\":\202\323\344\223" +
+      "\0024\0222/v1/medical/record/user/info/patient" +
+      "Id/{patientId}\022\303\001\n\036GetTMedicalRecordUser" +
+      "InfoByPid\022*.data.medical.RelationshipPat" +
+      "ientIdRequest\032/.data.medical.ListMedical" +
+      "RecordUserInfoResponse\"D\202\323\344\223\002>\022</v1/medi" +
+      "cal/record/user/relationship/{relationsh" +
+      "ipPatientId}\022\256\001\n\034CreateTMedicalRecordUse" +
+      "rInfo\0221.data.medical.CreateTMedicalRecor" +
+      "dUserInfoRequest\0322.data.medical.CreateTM" +
+      "edicalRecordUserInfoResponse\"\'\202\323\344\223\002!\"\034/v" +
+      "1/medical/record/user/info:\001*\022\256\001\n\034Update" +
+      "TMedicalRecordUserInfo\0221.data.medical.Up" +
+      "dateTMedicalRecordUserInfoRequest\0322.data" +
+      ".medical.UpdateTMedicalRecordUserInfoRes" +
+      "ponse\"\'\202\323\344\223\002!\032\034/v1/medical/record/user/i" +
+      "nfo:\001*\022\251\001\n\033QueryTMedicalRecordUserInfo\0220" +
+      ".data.medical.QueryTMedicalRecordUserInf" +
+      "oRequest\032/.data.medical.ListMedicalRecor" +
+      "dUserInfoResponse\"\'\202\323\344\223\002!\"\034/v1/medical/r" +
+      "ecord/user/list:\001*\022\221\001\n\020ArchivesRelation\022" +
+      "%.data.medical.ArchivesRelationRequest\032&" +
+      ".data.medical.ArchivesRelationResponse\"." +
+      "\202\323\344\223\002(\"#/v1/medical/record/archivesRelat" +
+      "ion:\001*\022\245\001\n\025QueryArchivesRelation\022*.data." +
+      "medical.QueryArchivesRelationRequest\032+.d" +
+      "ata.medical.QueryArchivesRelationRespons" +
+      "e\"3\202\323\344\223\002-\"(/v1/medical/record/queryArchi" +
+      "vesRelation:\001*\022V\n\013subUserInfo\022 .data.med" +
+      "ical.UserInfoSubRequest\032!.data.medical.U" +
+      "serInfoSubResponse\"\0000\001BM\n\014data.medicalB\025" +
+      "MedicalRecordUserInfoZ&gitlab.yzygs.com/" +
+      "physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -41652,7 +41725,7 @@ public final class MedicalRecordUserInfo {
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_descriptor,
-        new java.lang.String[] { "Id", "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", "IdCardCode", "Name", "Phone", "SearchBody", });
+        new java.lang.String[] { "Id", "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", "IdCardCode", "Name", "Phone", "SearchBody", "HuiyiStatus", });
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(14);
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_fieldAccessorTable = new

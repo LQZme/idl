@@ -501,6 +501,8 @@ message QueryTMedicalRecordUserInfoRequest {
   string phone = 9;
 
   string searchBody = 10;
+
+  int64 huiyiStatus = 11;
 }
 
 

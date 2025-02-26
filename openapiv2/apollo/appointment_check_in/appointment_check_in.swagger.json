@@ -902,6 +902,10 @@
         },
         "searchBody": {
           "type": "string"
+        },
+        "huiyiStatus": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },

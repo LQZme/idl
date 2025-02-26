@@ -1817,6 +1817,8 @@ func (m *QueryTMedicalRecordUserInfoRequest) validate(all bool) error {
 
 	// no validation rules for SearchBody
 
+	// no validation rules for HuiyiStatus
+
 	if len(errors) > 0 {
 		return QueryTMedicalRecordUserInfoRequestMultiError(errors)
 	}

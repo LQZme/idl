@@ -190,6 +190,7 @@ message PatientListRequest {
   string patient_id = 1;//患者id
   string id_card =2; //身份证号
   string name = 3;//患者名字
+  int64 huiyi_status = 6;// 1是 -1否(包含-1 2) 0全部
   int64 page = 4;
   int64 page_size = 5;
 }

@@ -1772,6 +1772,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "huiyiStatus",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
           }
         ],
         "tags": [
