@@ -502,7 +502,7 @@ message QueryTMedicalRecordUserInfoRequest {
 
   string searchBody = 10;
 
-  string huiyiStatus = 11;
+  int64 huiyiStatus = 11;
 }
 
 
