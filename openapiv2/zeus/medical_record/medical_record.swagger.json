@@ -352,6 +352,11 @@
           "type": "string",
           "format": "int64",
           "title": "诊疗标识 1初诊 2复诊"
+        },
+        "huiyi_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       }
     },
@@ -1093,6 +1098,11 @@
         "four_diagnosis": {
           "type": "string",
           "title": "中医四诊"
+        },
+        "huiyi_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       },
       "title": "病历"
@@ -1214,6 +1224,11 @@
         "update_time": {
           "type": "string",
           "title": "更新时间"
+        },
+        "huiyi_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       },
       "title": "患者表"

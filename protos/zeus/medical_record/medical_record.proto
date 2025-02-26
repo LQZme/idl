@@ -66,6 +66,7 @@ message CreateMedicalRecordRequest {
   string ward = 11; //病区
   string hospital_bed = 12; //病床号
   string department = 13; //科室
+  int64  huiyi_status = 14; //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 }
 
 message GetMedicalRecordResponse {

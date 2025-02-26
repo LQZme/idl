@@ -1,0 +1,116 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/hmb/hmb.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "HmbService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/hmb/insured_status": {
+      "get": {
+        "operationId": "HmbService_GetInsuredStatus",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/hmbResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "insured_date",
+            "description": "投保年度",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "insured_name",
+            "description": "投保人姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "insurance_id_type_code",
+            "description": "投保人身份证类型编码 1-身份证 2-居民户口簿 3-护照 4-军官证 5-驾驶证 6-港澳通行证 7-台湾通行证",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "insurance_id_no",
+            "description": "投保人身份证",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "HmbService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "hmbResponse": {
+      "type": "object",
+      "properties": {
+        "is_insured": {
+          "type": "string",
+          "format": "int64",
+          "title": "投保状态 -1-未投保 1-已投保 2-已投保但姓名不匹配"
+        },
+        "insured_name": {
+          "type": "string",
+          "title": "投保人姓名"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

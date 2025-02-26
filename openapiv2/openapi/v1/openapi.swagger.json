@@ -2702,6 +2702,11 @@
                 "domicileCountyId": {
                   "type": "string",
                   "title": "户籍县(区) id"
+                },
+                "huiyiStatus": {
+                  "type": "string",
+                  "format": "int64",
+                  "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
                 }
               }
             }
@@ -3625,6 +3630,11 @@
         "money": {
           "type": "string",
           "title": "缴费金额"
+        },
+        "huiyiStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       },
       "title": "检查记录信息"
@@ -5037,6 +5047,11 @@
           "type": "integer",
           "format": "int32",
           "title": "舌面检查来源"
+        },
+        "huiyiStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       }
     },
@@ -5765,6 +5780,11 @@
         "domicileCountyId": {
           "type": "string",
           "title": "县(区) id"
+        },
+        "huiyiStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       }
     },
@@ -6731,6 +6751,11 @@
           "type": "integer",
           "format": "int32",
           "title": "舌面检查来源"
+        },
+        "huiyiStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识"
         }
       }
     },
@@ -7271,6 +7296,11 @@
         "domicileCountyId": {
           "type": "string",
           "title": "县(区) id"
+        },
+        "huiyiStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       }
     },
@@ -7584,6 +7614,11 @@
         "four_diagnosis": {
           "type": "string",
           "title": "中医四诊"
+        },
+        "huiyi_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       },
       "title": "病历"
@@ -8241,6 +8276,11 @@
         "update_time": {
           "type": "string",
           "title": "更新时间"
+        },
+        "huiyi_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       },
       "title": "患者表"

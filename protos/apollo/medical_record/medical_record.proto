@@ -66,6 +66,7 @@ message CreateMedicalRecordRequest {
   string dept_id = 17; // 科室id
   string dept_name = 18; // 科室名称
   int64 diagnosis_treatment_sign = 22; // 诊疗标识 1初诊 2复诊
+  int64  huiyi_status = 23; //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 }
 
 message GetMedicalRecordListRequest {
@@ -147,6 +148,7 @@ message MedicalRecord {
   string department = 55; //科室
   string chief_complaint_keyword = 56;
   string four_diagnosis = 57; // 中医四诊
+  int64  huiyi_status = 58; //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
 }
 
 message FieldLabel {

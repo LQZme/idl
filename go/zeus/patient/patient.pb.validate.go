@@ -144,6 +144,8 @@ func (m *CreateUpdatePatientArchivesRequest) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for HuiyiStatus
+
 	if len(errors) > 0 {
 		return CreateUpdatePatientArchivesRequestMultiError(errors)
 	}
@@ -444,6 +446,8 @@ func (m *PatientArchives) validate(all bool) error {
 	// no validation rules for VisitRecord
 
 	// no validation rules for Age
+
+	// no validation rules for HuiyiStatus
 
 	if len(errors) > 0 {
 		return PatientArchivesMultiError(errors)
@@ -1065,6 +1069,8 @@ func (m *Patient) validate(all bool) error {
 	// no validation rules for Employment
 
 	// no validation rules for PermanentResidence
+
+	// no validation rules for HuiyiStatus
 
 	if len(errors) > 0 {
 		return PatientMultiError(errors)

@@ -2254,6 +2254,16 @@ public final class MedicalRecordOuterClass {
      * @return The diagnosisTreatmentSign.
      */
     long getDiagnosisTreatmentSign();
+
+    /**
+     * <pre>
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+     * </pre>
+     *
+     * <code>int64 huiyi_status = 23;</code>
+     * @return The huiyiStatus.
+     */
+    long getHuiyiStatus();
   }
   /**
    * Protobuf type {@code apollo.medical_record.CreateMedicalRecordRequest}
@@ -3232,6 +3242,21 @@ public final class MedicalRecordOuterClass {
       return diagnosisTreatmentSign_;
     }
 
+    public static final int HUIYI_STATUS_FIELD_NUMBER = 23;
+    private long huiyiStatus_ = 0L;
+    /**
+     * <pre>
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+     * </pre>
+     *
+     * <code>int64 huiyi_status = 23;</code>
+     * @return The huiyiStatus.
+     */
+    @java.lang.Override
+    public long getHuiyiStatus() {
+      return huiyiStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3309,6 +3334,9 @@ public final class MedicalRecordOuterClass {
       if (diagnosisTreatmentSign_ != 0L) {
         output.writeInt64(22, diagnosisTreatmentSign_);
       }
+      if (huiyiStatus_ != 0L) {
+        output.writeInt64(23, huiyiStatus_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3383,6 +3411,10 @@ public final class MedicalRecordOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(22, diagnosisTreatmentSign_);
       }
+      if (huiyiStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(23, huiyiStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3440,6 +3472,8 @@ public final class MedicalRecordOuterClass {
           .equals(other.getDeptName())) return false;
       if (getDiagnosisTreatmentSign()
           != other.getDiagnosisTreatmentSign()) return false;
+      if (getHuiyiStatus()
+          != other.getHuiyiStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3495,6 +3529,9 @@ public final class MedicalRecordOuterClass {
       hash = (37 * hash) + DIAGNOSIS_TREATMENT_SIGN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDiagnosisTreatmentSign());
+      hash = (37 * hash) + HUIYI_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getHuiyiStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3647,6 +3684,7 @@ public final class MedicalRecordOuterClass {
         deptId_ = "";
         deptName_ = "";
         diagnosisTreatmentSign_ = 0L;
+        huiyiStatus_ = 0L;
         return this;
       }
 
@@ -3742,6 +3780,9 @@ public final class MedicalRecordOuterClass {
         }
         if (((from_bitField0_ & 0x00100000) != 0)) {
           result.diagnosisTreatmentSign_ = diagnosisTreatmentSign_;
+        }
+        if (((from_bitField0_ & 0x00200000) != 0)) {
+          result.huiyiStatus_ = huiyiStatus_;
         }
       }
 
@@ -3890,6 +3931,9 @@ public final class MedicalRecordOuterClass {
         if (other.getDiagnosisTreatmentSign() != 0L) {
           setDiagnosisTreatmentSign(other.getDiagnosisTreatmentSign());
         }
+        if (other.getHuiyiStatus() != 0L) {
+          setHuiyiStatus(other.getHuiyiStatus());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -4021,6 +4065,11 @@ public final class MedicalRecordOuterClass {
                 bitField0_ |= 0x00100000;
                 break;
               } // case 176
+              case 184: {
+                huiyiStatus_ = input.readInt64();
+                bitField0_ |= 0x00200000;
+                break;
+              } // case 184
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5870,6 +5919,50 @@ public final class MedicalRecordOuterClass {
       public Builder clearDiagnosisTreatmentSign() {
         bitField0_ = (bitField0_ & ~0x00100000);
         diagnosisTreatmentSign_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long huiyiStatus_ ;
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 23;</code>
+       * @return The huiyiStatus.
+       */
+      @java.lang.Override
+      public long getHuiyiStatus() {
+        return huiyiStatus_;
+      }
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 23;</code>
+       * @param value The huiyiStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHuiyiStatus(long value) {
+
+        huiyiStatus_ = value;
+        bitField0_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 23;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHuiyiStatus() {
+        bitField0_ = (bitField0_ & ~0x00200000);
+        huiyiStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -10129,6 +10222,16 @@ public final class MedicalRecordOuterClass {
      */
     com.google.protobuf.ByteString
         getFourDiagnosisBytes();
+
+    /**
+     * <pre>
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+     * </pre>
+     *
+     * <code>int64 huiyi_status = 58;</code>
+     * @return The huiyiStatus.
+     */
+    long getHuiyiStatus();
   }
   /**
    * <pre>
@@ -12396,6 +12499,21 @@ public final class MedicalRecordOuterClass {
       }
     }
 
+    public static final int HUIYI_STATUS_FIELD_NUMBER = 58;
+    private long huiyiStatus_ = 0L;
+    /**
+     * <pre>
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+     * </pre>
+     *
+     * <code>int64 huiyi_status = 58;</code>
+     * @return The huiyiStatus.
+     */
+    @java.lang.Override
+    public long getHuiyiStatus() {
+      return huiyiStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -12577,6 +12695,9 @@ public final class MedicalRecordOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(fourDiagnosis_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 57, fourDiagnosis_);
+      }
+      if (huiyiStatus_ != 0L) {
+        output.writeInt64(58, huiyiStatus_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -12768,6 +12889,10 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(fourDiagnosis_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(57, fourDiagnosis_);
       }
+      if (huiyiStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(58, huiyiStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -12899,6 +13024,8 @@ public final class MedicalRecordOuterClass {
           .equals(other.getChiefComplaintKeyword())) return false;
       if (!getFourDiagnosis()
           .equals(other.getFourDiagnosis())) return false;
+      if (getHuiyiStatus()
+          != other.getHuiyiStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13035,6 +13162,9 @@ public final class MedicalRecordOuterClass {
       hash = (53 * hash) + getChiefComplaintKeyword().hashCode();
       hash = (37 * hash) + FOUR_DIAGNOSIS_FIELD_NUMBER;
       hash = (53 * hash) + getFourDiagnosis().hashCode();
+      hash = (37 * hash) + HUIYI_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getHuiyiStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -13227,6 +13357,7 @@ public final class MedicalRecordOuterClass {
         department_ = "";
         chiefComplaintKeyword_ = "";
         fourDiagnosis_ = "";
+        huiyiStatus_ = 0L;
         return this;
       }
 
@@ -13432,6 +13563,9 @@ public final class MedicalRecordOuterClass {
         }
         if (((from_bitField1_ & 0x00800000) != 0)) {
           result.fourDiagnosis_ = fourDiagnosis_;
+        }
+        if (((from_bitField1_ & 0x01000000) != 0)) {
+          result.huiyiStatus_ = huiyiStatus_;
         }
       }
 
@@ -13732,6 +13866,9 @@ public final class MedicalRecordOuterClass {
           fourDiagnosis_ = other.fourDiagnosis_;
           bitField1_ |= 0x00800000;
           onChanged();
+        }
+        if (other.getHuiyiStatus() != 0L) {
+          setHuiyiStatus(other.getHuiyiStatus());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -14039,6 +14176,11 @@ public final class MedicalRecordOuterClass {
                 bitField1_ |= 0x00800000;
                 break;
               } // case 458
+              case 464: {
+                huiyiStatus_ = input.readInt64();
+                bitField1_ |= 0x01000000;
+                break;
+              } // case 464
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -18504,6 +18646,50 @@ public final class MedicalRecordOuterClass {
         onChanged();
         return this;
       }
+
+      private long huiyiStatus_ ;
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 58;</code>
+       * @return The huiyiStatus.
+       */
+      @java.lang.Override
+      public long getHuiyiStatus() {
+        return huiyiStatus_;
+      }
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 58;</code>
+       * @param value The huiyiStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHuiyiStatus(long value) {
+
+        huiyiStatus_ = value;
+        bitField1_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 58;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHuiyiStatus() {
+        bitField1_ = (bitField1_ & ~0x01000000);
+        huiyiStatus_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -19585,7 +19771,7 @@ public final class MedicalRecordOuterClass {
       "\001 \001(\003\"1\n\030GetByOutpatientNoRequest\022\025\n\rout" +
       "patient_no\030\001 \001(\t\"C\n\025GetByPatientIdReques" +
       "t\022\022\n\npatient_id\030\001 \001(\t\022\026\n\016mechanism_code\030" +
-      "\002 \001(\t\"\336\003\n\032CreateMedicalRecordRequest\022\014\n\004" +
+      "\002 \001(\t\"\364\003\n\032CreateMedicalRecordRequest\022\014\n\004" +
       "name\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003" +
       " \001(\t\022\r\n\005phone\030\004 \001(\t\022\017\n\007id_card\030\024 \001(\t\022\024\n\014" +
       "id_card_type\030\025 \001(\t\022\023\n\013doctor_code\030\023 \001(\t\022" +
@@ -19597,76 +19783,77 @@ public final class MedicalRecordOuterClass {
       "\022\"\n\032chinese_medicine_diagnosis\030\017 \001(\t\022\022\n\n" +
       "department\030\020 \001(\t\022\017\n\007dept_id\030\021 \001(\t\022\021\n\tdep" +
       "t_name\030\022 \001(\t\022 \n\030diagnosis_treatment_sign" +
-      "\030\026 \001(\003\"\301\001\n\033GetMedicalRecordListRequest\022\014" +
-      "\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\016\n\006filte" +
-      "r\030\004 \001(\t\022\016\n\006status\030\007 \001(\003\022\022\n\nstart_time\030\005 " +
-      "\001(\t\022\020\n\010end_time\030\006 \001(\t\022\026\n\016mechanism_code\030" +
-      "\010 \001(\t\022\022\n\npatient_id\030\t \001(\t\022\017\n\007dept_id\030\n \001" +
-      "(\t\"b\n\034GetMedicalRecordListResponse\022\r\n\005to" +
-      "tal\030\001 \001(\003\0223\n\005items\030\002 \003(\0132$.apollo.medica" +
-      "l_record.MedicalRecord\"(\n\032DeleteMedicalR" +
-      "ecordRequest\022\n\n\002id\030\001 \001(\003\"\270\n\n\rMedicalReco" +
-      "rd\022\n\n\002id\030\025 \001(\003\022\025\n\routpatient_id\030\026 \001(\t\022\024\n" +
-      "\014inpatient_id\030\027 \001(\t\022\025\n\routpatient_no\030\030 \001" +
-      "(\t\022\031\n\021medical_record_id\030\031 \001(\t\022\017\n\007dept_id" +
-      "\030\032 \001(\t\022\021\n\tdept_name\0304 \001(\t\022\022\n\npatient_id\030" +
-      "\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006ge" +
-      "nder\030\005 \001(\003\022\020\n\010birthday\030\006 \001(\t\022\016\n\006height\030\033" +
-      " \001(\002\022\016\n\006weight\030\034 \001(\002\022\023\n\013temperature\030\035 \001(" +
-      "\002\022\023\n\013blood_sugar\030\036 \001(\002\022\031\n\021systolic_press" +
-      "ure\030\037 \001(\003\022\032\n\022diastolic_pressure\030  \001(\003\022\016\n" +
-      "\006breath\030! \001(\003\022\026\n\016family_history\030\" \001(\t\022$\n" +
-      "\034marital_reproductive_history\030# \001(\t\022\027\n\017a" +
-      "llergy_history\030$ \001(\t\022 \n\030diagnosis_treatm" +
-      "ent_sign\030% \001(\003\022\030\n\020onset_solar_term\030& \001(\t" +
-      "\022!\n\031treatment_recommendations\030\' \001(\t\022\016\n\006d" +
-      "octor\030\013 \001(\t\022\027\n\017chief_complaint\030\014 \001(\t\022\037\n\027" +
-      "current_medical_history\030\007 \001(\t\022\024\n\014past_hi" +
-      "story\030\010 \001(\t\022\027\n\017pulse_condition\030\t \001(\t\022\024\n\014" +
-      "tongue_image\030\n \001(\t\022\022\n\nheart_rate\030\r \001(\003\022\034" +
-      "\n\024physical_examination\030\016 \001(\t\022\035\n\025auxiliar" +
-      "y_examination\030( \001(\t\022\"\n\032western_medicine_" +
-      "diagnosis\030\017 \001(\t\022\'\n\037western_medicine_main" +
-      "_diagnosis\030) \001(\t\022\"\n\032chinese_medicine_dia" +
-      "gnosis\030\020 \001(\t\022\'\n\037chinese_medicine_main_di" +
-      "agnosis\030* \001(\t\022\025\n\rsyndrome_type\030\021 \001(\t\022\032\n\022" +
-      "therapeutic_method\030\022 \001(\t\022\022\n\nvisit_time\030\023" +
-      " \001(\t\022\016\n\006status\030\024 \001(\003\022\013\n\003age\0302 \001(\003\022\023\n\013cre" +
-      "ate_time\030+ \001(\t\022\026\n\016mechanism_code\030, \001(\t\022\023" +
-      "\n\013update_time\030- \001(\t\022\026\n\016mechanism_name\030. " +
-      "\001(\t\022\023\n\013doctor_code\030/ \001(\t\022\021\n\tmain_suit\0300 " +
-      "\001(\t\022\030\n\020operation_status\0301 \001(\t\022\023\n\013qibo_st" +
-      "atus\0303 \001(\t\022\014\n\004ward\0306 \001(\t\022\024\n\014hospital_bed" +
-      "\0305 \001(\t\022\022\n\ndepartment\0307 \001(\t\022\037\n\027chief_comp" +
-      "laint_keyword\0308 \001(\t\022\026\n\016four_diagnosis\0309 " +
-      "\001(\t\"7\n\nFieldLabel\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030" +
-      "\002 \001(\t\022\r\n\005label\030\003 \001(\t2\214\007\n\024MedicalRecordSe" +
-      "rvice\022p\n\023CreateMedicalRecord\0221.apollo.me" +
-      "dical_record.CreateMedicalRecordRequest\032" +
-      "$.apollo.medical_record.MedicalRecord\"\000\022" +
-      "\201\001\n\024GetMedicalRecordList\0222.apollo.medica" +
-      "l_record.GetMedicalRecordListRequest\0323.a" +
-      "pollo.medical_record.GetMedicalRecordLis" +
-      "tResponse\"\000\022c\n\023UpdateMedicalRecord\022$.apo" +
-      "llo.medical_record.MedicalRecord\032$.apoll" +
-      "o.medical_record.MedicalRecord\"\000\022S\n\021Dail" +
-      "yUpdateStatus\022$.apollo.medical_record.Me" +
-      "dicalRecord\032\026.google.protobuf.Empty\"\000\022\201\001" +
-      "\n\023DeleteMedicalRecord\0221.apollo.medical_r" +
-      "ecord.DeleteMedicalRecordRequest\032\026.googl" +
-      "e.protobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/medical_re" +
-      "cord/{id}\022j\n\020GetMedicalRecord\022..apollo.m" +
-      "edical_record.GetMedicalRecordRequest\032$." +
-      "apollo.medical_record.MedicalRecord\"\000\022l\n" +
-      "\021GetByOutpatientNo\022/.apollo.medical_reco" +
-      "rd.GetByOutpatientNoRequest\032$.apollo.med" +
-      "ical_record.MedicalRecord\"\000\022f\n\016GetByPati" +
-      "entId\022,.apollo.medical_record.GetByPatie" +
-      "ntIdRequest\032$.apollo.medical_record.Medi" +
-      "calRecord\"\000Bi\n\025apollo.medical_recordB\027Me" +
-      "dicalRecordOuterClassZ7gitlab.yzygs.com/" +
-      "physician/idl/go/apollo/medical_recordb\006" +
-      "proto3"
+      "\030\026 \001(\003\022\024\n\014huiyi_status\030\027 \001(\003\"\301\001\n\033GetMedi" +
+      "calRecordListRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpa" +
+      "ge_size\030\002 \001(\003\022\016\n\006filter\030\004 \001(\t\022\016\n\006status\030" +
+      "\007 \001(\003\022\022\n\nstart_time\030\005 \001(\t\022\020\n\010end_time\030\006 " +
+      "\001(\t\022\026\n\016mechanism_code\030\010 \001(\t\022\022\n\npatient_i" +
+      "d\030\t \001(\t\022\017\n\007dept_id\030\n \001(\t\"b\n\034GetMedicalRe" +
+      "cordListResponse\022\r\n\005total\030\001 \001(\003\0223\n\005items" +
+      "\030\002 \003(\0132$.apollo.medical_record.MedicalRe" +
+      "cord\"(\n\032DeleteMedicalRecordRequest\022\n\n\002id" +
+      "\030\001 \001(\003\"\316\n\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022\025\n\r" +
+      "outpatient_id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(" +
+      "\t\022\025\n\routpatient_no\030\030 \001(\t\022\031\n\021medical_reco" +
+      "rd_id\030\031 \001(\t\022\017\n\007dept_id\030\032 \001(\t\022\021\n\tdept_nam" +
+      "e\0304 \001(\t\022\022\n\npatient_id\030\002 \001(\t\022\014\n\004name\030\003 \001(" +
+      "\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006gender\030\005 \001(\003\022\020\n\010birt" +
+      "hday\030\006 \001(\t\022\016\n\006height\030\033 \001(\002\022\016\n\006weight\030\034 \001" +
+      "(\002\022\023\n\013temperature\030\035 \001(\002\022\023\n\013blood_sugar\030\036" +
+      " \001(\002\022\031\n\021systolic_pressure\030\037 \001(\003\022\032\n\022diast" +
+      "olic_pressure\030  \001(\003\022\016\n\006breath\030! \001(\003\022\026\n\016f" +
+      "amily_history\030\" \001(\t\022$\n\034marital_reproduct" +
+      "ive_history\030# \001(\t\022\027\n\017allergy_history\030$ \001" +
+      "(\t\022 \n\030diagnosis_treatment_sign\030% \001(\003\022\030\n\020" +
+      "onset_solar_term\030& \001(\t\022!\n\031treatment_reco" +
+      "mmendations\030\' \001(\t\022\016\n\006doctor\030\013 \001(\t\022\027\n\017chi" +
+      "ef_complaint\030\014 \001(\t\022\037\n\027current_medical_hi" +
+      "story\030\007 \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027\n\017pul" +
+      "se_condition\030\t \001(\t\022\024\n\014tongue_image\030\n \001(\t" +
+      "\022\022\n\nheart_rate\030\r \001(\003\022\034\n\024physical_examina" +
+      "tion\030\016 \001(\t\022\035\n\025auxiliary_examination\030( \001(" +
+      "\t\022\"\n\032western_medicine_diagnosis\030\017 \001(\t\022\'\n" +
+      "\037western_medicine_main_diagnosis\030) \001(\t\022\"" +
+      "\n\032chinese_medicine_diagnosis\030\020 \001(\t\022\'\n\037ch" +
+      "inese_medicine_main_diagnosis\030* \001(\t\022\025\n\rs" +
+      "yndrome_type\030\021 \001(\t\022\032\n\022therapeutic_method" +
+      "\030\022 \001(\t\022\022\n\nvisit_time\030\023 \001(\t\022\016\n\006status\030\024 \001" +
+      "(\003\022\013\n\003age\0302 \001(\003\022\023\n\013create_time\030+ \001(\t\022\026\n\016" +
+      "mechanism_code\030, \001(\t\022\023\n\013update_time\030- \001(" +
+      "\t\022\026\n\016mechanism_name\030. \001(\t\022\023\n\013doctor_code" +
+      "\030/ \001(\t\022\021\n\tmain_suit\0300 \001(\t\022\030\n\020operation_s" +
+      "tatus\0301 \001(\t\022\023\n\013qibo_status\0303 \001(\t\022\014\n\004ward" +
+      "\0306 \001(\t\022\024\n\014hospital_bed\0305 \001(\t\022\022\n\ndepartme" +
+      "nt\0307 \001(\t\022\037\n\027chief_complaint_keyword\0308 \001(" +
+      "\t\022\026\n\016four_diagnosis\0309 \001(\t\022\024\n\014huiyi_statu" +
+      "s\030: \001(\003\"7\n\nFieldLabel\022\014\n\004code\030\001 \001(\t\022\014\n\004n" +
+      "ame\030\002 \001(\t\022\r\n\005label\030\003 \001(\t2\214\007\n\024MedicalReco" +
+      "rdService\022p\n\023CreateMedicalRecord\0221.apoll" +
+      "o.medical_record.CreateMedicalRecordRequ" +
+      "est\032$.apollo.medical_record.MedicalRecor" +
+      "d\"\000\022\201\001\n\024GetMedicalRecordList\0222.apollo.me" +
+      "dical_record.GetMedicalRecordListRequest" +
+      "\0323.apollo.medical_record.GetMedicalRecor" +
+      "dListResponse\"\000\022c\n\023UpdateMedicalRecord\022$" +
+      ".apollo.medical_record.MedicalRecord\032$.a" +
+      "pollo.medical_record.MedicalRecord\"\000\022S\n\021" +
+      "DailyUpdateStatus\022$.apollo.medical_recor" +
+      "d.MedicalRecord\032\026.google.protobuf.Empty\"" +
+      "\000\022\201\001\n\023DeleteMedicalRecord\0221.apollo.medic" +
+      "al_record.DeleteMedicalRecordRequest\032\026.g" +
+      "oogle.protobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/medica" +
+      "l_record/{id}\022j\n\020GetMedicalRecord\022..apol" +
+      "lo.medical_record.GetMedicalRecordReques" +
+      "t\032$.apollo.medical_record.MedicalRecord\"" +
+      "\000\022l\n\021GetByOutpatientNo\022/.apollo.medical_" +
+      "record.GetByOutpatientNoRequest\032$.apollo" +
+      ".medical_record.MedicalRecord\"\000\022f\n\016GetBy" +
+      "PatientId\022,.apollo.medical_record.GetByP" +
+      "atientIdRequest\032$.apollo.medical_record." +
+      "MedicalRecord\"\000Bi\n\025apollo.medical_record" +
+      "B\027MedicalRecordOuterClassZ7gitlab.yzygs." +
+      "com/physician/idl/go/apollo/medical_reco" +
+      "rdb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -19697,7 +19884,7 @@ public final class MedicalRecordOuterClass {
     internal_static_apollo_medical_record_CreateMedicalRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medical_record_CreateMedicalRecordRequest_descriptor,
-        new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "IdCard", "IdCardType", "DoctorCode", "Doctor", "PatientId", "OutpatientId", "InpatientId", "MechanismCode", "MechanismName", "Ward", "HospitalBed", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "Department", "DeptId", "DeptName", "DiagnosisTreatmentSign", });
+        new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "IdCard", "IdCardType", "DoctorCode", "Doctor", "PatientId", "OutpatientId", "InpatientId", "MechanismCode", "MechanismName", "Ward", "HospitalBed", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "Department", "DeptId", "DeptName", "DiagnosisTreatmentSign", "HuiyiStatus", });
     internal_static_apollo_medical_record_GetMedicalRecordListRequest_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_medical_record_GetMedicalRecordListRequest_fieldAccessorTable = new
@@ -19721,7 +19908,7 @@ public final class MedicalRecordOuterClass {
     internal_static_apollo_medical_record_MedicalRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medical_record_MedicalRecord_descriptor,
-        new java.lang.String[] { "Id", "OutpatientId", "InpatientId", "OutpatientNo", "MedicalRecordId", "DeptId", "DeptName", "PatientId", "Name", "Phone", "Gender", "Birthday", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", "CreateTime", "MechanismCode", "UpdateTime", "MechanismName", "DoctorCode", "MainSuit", "OperationStatus", "QiboStatus", "Ward", "HospitalBed", "Department", "ChiefComplaintKeyword", "FourDiagnosis", });
+        new java.lang.String[] { "Id", "OutpatientId", "InpatientId", "OutpatientNo", "MedicalRecordId", "DeptId", "DeptName", "PatientId", "Name", "Phone", "Gender", "Birthday", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", "CreateTime", "MechanismCode", "UpdateTime", "MechanismName", "DoctorCode", "MainSuit", "OperationStatus", "QiboStatus", "Ward", "HospitalBed", "Department", "ChiefComplaintKeyword", "FourDiagnosis", "HuiyiStatus", });
     internal_static_apollo_medical_record_FieldLabel_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_medical_record_FieldLabel_fieldAccessorTable = new

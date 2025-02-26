@@ -524,6 +524,9 @@ message CheckRecordVo {
     optional string score = 38;
     //缴费金额
     optional string money = 39;
+    //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+    optional int64 huiyiStatus = 40;
+
 }
 // 设备检查创建实体
 message CreateCheckRecordInsertDtoRequest {

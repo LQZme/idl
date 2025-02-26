@@ -2224,6 +2224,10 @@ func (m *CheckRecordVo) validate(all bool) error {
 		// no validation rules for Money
 	}
 
+	if m.HuiyiStatus != nil {
+		// no validation rules for HuiyiStatus
+	}
+
 	if len(errors) > 0 {
 		return CheckRecordVoMultiError(errors)
 	}

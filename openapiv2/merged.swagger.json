@@ -5025,6 +5025,11 @@
 									"title": "门牌号",
 									"type": "string"
 								},
+								"huiyiStatus": {
+									"format": "int64",
+									"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
+									"type": "string"
+								},
 								"id": {
 									"format": "int64",
 									"title": "主键",
@@ -13664,6 +13669,58 @@
 				"summary": "热源列表列表",
 				"tags": [
 					"MammaryDictService"
+				]
+			}
+		},
+		"/v1/hmb/insured_status": {
+			"get": {
+				"operationId": "HmbService_GetInsuredStatus",
+				"parameters": [
+					{
+						"description": "投保年度",
+						"in": "query",
+						"name": "insured_date",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "投保人姓名",
+						"in": "query",
+						"name": "insured_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "投保人身份证类型编码 1-身份证 2-居民户口簿 3-护照 4-军官证 5-驾驶证 6-港澳通行证 7-台湾通行证",
+						"in": "query",
+						"name": "insurance_id_type_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "投保人身份证",
+						"in": "query",
+						"name": "insurance_id_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/hmbResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"HmbService"
 				]
 			}
 		},
@@ -26838,6 +26895,11 @@
 					"title": "病床号",
 					"type": "string"
 				},
+				"huiyi_status": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
+					"type": "string"
+				},
 				"id_card": {
 					"title": "身份证号",
 					"type": "string"
@@ -27361,6 +27423,11 @@
 				"gender": {
 					"format": "int64",
 					"title": "性别：1男 2女",
+					"type": "string"
+				},
+				"huiyi_status": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id": {
@@ -30239,6 +30306,11 @@
 				},
 				"hospitalAreaName": {
 					"title": "病区名称",
+					"type": "string"
+				},
+				"huiyiStatus": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id": {
@@ -37292,6 +37364,20 @@
 			"title": "- NONE: 无类型，筛选时用到，表示type不加where条件\n - INTERNAL: 站内信\n - SMS: 短信",
 			"type": "string"
 		},
+		"hmbResponse": {
+			"properties": {
+				"insured_name": {
+					"title": "投保人姓名",
+					"type": "string"
+				},
+				"is_insured": {
+					"format": "int64",
+					"title": "投保状态 -1-未投保 1-已投保 2-已投保但姓名不匹配",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"hospital_dockGetPrescriptionAndPdfResponse": {
 			"properties": {
 				"RequestTime": {
@@ -39633,6 +39719,11 @@
 					"title": "病区名称",
 					"type": "string"
 				},
+				"huiyiStatus": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
+					"type": "string"
+				},
 				"inpatientNumber": {
 					"title": "住院号",
 					"type": "string"
@@ -41155,6 +41246,11 @@
 				},
 				"houseNumber": {
 					"title": "门牌号",
+					"type": "string"
+				},
+				"huiyiStatus": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"idCardCode": {
@@ -44361,6 +44457,11 @@
 					"title": "病区名称",
 					"type": "string"
 				},
+				"huiyiStatus": {
+					"format": "int64",
+					"title": "惠医保标识",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键id",
@@ -45884,6 +45985,11 @@
 				},
 				"houseNumber": {
 					"title": "门牌号",
+					"type": "string"
+				},
+				"huiyiStatus": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id": {
@@ -49380,6 +49486,11 @@
 					"title": "门牌号",
 					"type": "string"
 				},
+				"huiyiStatus": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键",
@@ -50624,6 +50735,11 @@
 				},
 				"hospital_bed": {
 					"title": "病床号",
+					"type": "string"
+				},
+				"huiyi_status": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id": {
@@ -52673,6 +52789,11 @@
 					"title": "户籍地址（补充）",
 					"type": "string"
 				},
+				"huiyi_status": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
+					"type": "string"
+				},
 				"id_card_code": {
 					"title": "身份证号",
 					"type": "string"
@@ -53018,6 +53139,11 @@
 					"title": "性别, 1男 2女",
 					"type": "string"
 				},
+				"huiyi_status": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"
@@ -53187,6 +53313,11 @@
 				},
 				"hometown_address_add": {
 					"title": "户籍地址（补充）",
+					"type": "string"
+				},
+				"huiyi_status": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id_card_code": {
@@ -53551,6 +53682,11 @@
 				},
 				"health_card": {
 					"title": "医保卡号",
+					"type": "string"
+				},
+				"huiyi_status": {
+					"format": "int64",
+					"title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配",
 					"type": "string"
 				},
 				"id_card": {

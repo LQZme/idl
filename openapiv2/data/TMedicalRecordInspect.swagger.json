@@ -664,6 +664,11 @@
           "type": "integer",
           "format": "int32",
           "title": "舌面检查来源"
+        },
+        "huiyiStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       }
     },
@@ -1234,6 +1239,11 @@
           "type": "integer",
           "format": "int32",
           "title": "舌面检查来源"
+        },
+        "huiyiStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识"
         }
       }
     },
@@ -1472,6 +1482,11 @@
         "domicileCountyId": {
           "type": "string",
           "title": "县(区) id"
+        },
+        "huiyiStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       }
     },

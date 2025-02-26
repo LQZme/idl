@@ -877,6 +877,16 @@ public final class PatientOuterClass {
      */
     com.google.protobuf.ByteString
         getPatientIdBytes();
+
+    /**
+     * <pre>
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+     * </pre>
+     *
+     * <code>int64 huiyi_status = 44;</code>
+     * @return The huiyiStatus.
+     */
+    long getHuiyiStatus();
   }
   /**
    * Protobuf type {@code zeus.patient.CreateUpdatePatientArchivesRequest}
@@ -2977,6 +2987,21 @@ public final class PatientOuterClass {
       }
     }
 
+    public static final int HUIYI_STATUS_FIELD_NUMBER = 44;
+    private long huiyiStatus_ = 0L;
+    /**
+     * <pre>
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+     * </pre>
+     *
+     * <code>int64 huiyi_status = 44;</code>
+     * @return The huiyiStatus.
+     */
+    @java.lang.Override
+    public long getHuiyiStatus() {
+      return huiyiStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3120,6 +3145,9 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 43, patientId_);
       }
+      if (huiyiStatus_ != 0L) {
+        output.writeInt64(44, huiyiStatus_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3258,6 +3286,10 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(43, patientId_);
       }
+      if (huiyiStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(44, huiyiStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3359,6 +3391,8 @@ public final class PatientOuterClass {
           .equals(other.getDomicileCountyId())) return false;
       if (!getPatientId()
           .equals(other.getPatientId())) return false;
+      if (getHuiyiStatus()
+          != other.getHuiyiStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3456,6 +3490,9 @@ public final class PatientOuterClass {
       hash = (53 * hash) + getDomicileCountyId().hashCode();
       hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPatientId().hashCode();
+      hash = (37 * hash) + HUIYI_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getHuiyiStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3631,6 +3668,7 @@ public final class PatientOuterClass {
         domicileCityId_ = "";
         domicileCountyId_ = "";
         patientId_ = "";
+        huiyiStatus_ = 0L;
         return this;
       }
 
@@ -3797,6 +3835,9 @@ public final class PatientOuterClass {
         }
         if (((from_bitField1_ & 0x00000400) != 0)) {
           result.patientId_ = patientId_;
+        }
+        if (((from_bitField1_ & 0x00000800) != 0)) {
+          result.huiyiStatus_ = huiyiStatus_;
         }
       }
 
@@ -4059,6 +4100,9 @@ public final class PatientOuterClass {
           bitField1_ |= 0x00000400;
           onChanged();
         }
+        if (other.getHuiyiStatus() != 0L) {
+          setHuiyiStatus(other.getHuiyiStatus());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -4300,6 +4344,11 @@ public final class PatientOuterClass {
                 bitField1_ |= 0x00000400;
                 break;
               } // case 346
+              case 352: {
+                huiyiStatus_ = input.readInt64();
+                bitField1_ |= 0x00000800;
+                break;
+              } // case 352
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8273,6 +8322,50 @@ public final class PatientOuterClass {
         onChanged();
         return this;
       }
+
+      private long huiyiStatus_ ;
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 44;</code>
+       * @return The huiyiStatus.
+       */
+      @java.lang.Override
+      public long getHuiyiStatus() {
+        return huiyiStatus_;
+      }
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 44;</code>
+       * @param value The huiyiStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHuiyiStatus(long value) {
+
+        huiyiStatus_ = value;
+        bitField1_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 44;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHuiyiStatus() {
+        bitField1_ = (bitField1_ & ~0x00000800);
+        huiyiStatus_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -9818,6 +9911,16 @@ public final class PatientOuterClass {
      * @return The age.
      */
     long getAge();
+
+    /**
+     * <pre>
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+     * </pre>
+     *
+     * <code>int64 huiyi_status = 58;</code>
+     * @return The huiyiStatus.
+     */
+    long getHuiyiStatus();
   }
   /**
    * Protobuf type {@code zeus.patient.PatientArchives}
@@ -11981,6 +12084,21 @@ public final class PatientOuterClass {
       return age_;
     }
 
+    public static final int HUIYI_STATUS_FIELD_NUMBER = 58;
+    private long huiyiStatus_ = 0L;
+    /**
+     * <pre>
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+     * </pre>
+     *
+     * <code>int64 huiyi_status = 58;</code>
+     * @return The huiyiStatus.
+     */
+    @java.lang.Override
+    public long getHuiyiStatus() {
+      return huiyiStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -12130,6 +12248,9 @@ public final class PatientOuterClass {
       if (age_ != 0L) {
         output.writeInt64(45, age_);
       }
+      if (huiyiStatus_ != 0L) {
+        output.writeInt64(58, huiyiStatus_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -12275,6 +12396,10 @@ public final class PatientOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(45, age_);
       }
+      if (huiyiStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(58, huiyiStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -12380,6 +12505,8 @@ public final class PatientOuterClass {
           .equals(other.getVisitRecord())) return false;
       if (getAge()
           != other.getAge()) return false;
+      if (getHuiyiStatus()
+          != other.getHuiyiStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12482,6 +12609,9 @@ public final class PatientOuterClass {
       hash = (37 * hash) + AGE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAge());
+      hash = (37 * hash) + HUIYI_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getHuiyiStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12659,6 +12789,7 @@ public final class PatientOuterClass {
         patientId_ = "";
         visitRecord_ = "";
         age_ = 0L;
+        huiyiStatus_ = 0L;
         return this;
       }
 
@@ -12831,6 +12962,9 @@ public final class PatientOuterClass {
         }
         if (((from_bitField1_ & 0x00001000) != 0)) {
           result.age_ = age_;
+        }
+        if (((from_bitField1_ & 0x00002000) != 0)) {
+          result.huiyiStatus_ = huiyiStatus_;
         }
       }
 
@@ -13101,6 +13235,9 @@ public final class PatientOuterClass {
         if (other.getAge() != 0L) {
           setAge(other.getAge());
         }
+        if (other.getHuiyiStatus() != 0L) {
+          setHuiyiStatus(other.getHuiyiStatus());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -13352,6 +13489,11 @@ public final class PatientOuterClass {
                 bitField1_ |= 0x00001000;
                 break;
               } // case 360
+              case 464: {
+                huiyiStatus_ = input.readInt64();
+                bitField1_ |= 0x00002000;
+                break;
+              } // case 464
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -17458,6 +17600,50 @@ public final class PatientOuterClass {
       public Builder clearAge() {
         bitField1_ = (bitField1_ & ~0x00001000);
         age_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long huiyiStatus_ ;
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 58;</code>
+       * @return The huiyiStatus.
+       */
+      @java.lang.Override
+      public long getHuiyiStatus() {
+        return huiyiStatus_;
+      }
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 58;</code>
+       * @param value The huiyiStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHuiyiStatus(long value) {
+
+        huiyiStatus_ = value;
+        bitField1_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 58;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHuiyiStatus() {
+        bitField1_ = (bitField1_ & ~0x00002000);
+        huiyiStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -21966,6 +22152,16 @@ public final class PatientOuterClass {
      */
     com.google.protobuf.ByteString
         getPermanentResidenceBytes();
+
+    /**
+     * <pre>
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+     * </pre>
+     *
+     * <code>int64 huiyi_status = 11;</code>
+     * @return The huiyiStatus.
+     */
+    long getHuiyiStatus();
   }
   /**
    * Protobuf type {@code zeus.patient.patient}
@@ -22449,6 +22645,21 @@ public final class PatientOuterClass {
       }
     }
 
+    public static final int HUIYI_STATUS_FIELD_NUMBER = 11;
+    private long huiyiStatus_ = 0L;
+    /**
+     * <pre>
+     *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+     * </pre>
+     *
+     * <code>int64 huiyi_status = 11;</code>
+     * @return The huiyiStatus.
+     */
+    @java.lang.Override
+    public long getHuiyiStatus() {
+      return huiyiStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -22493,6 +22704,9 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(permanentResidence_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, permanentResidence_);
       }
+      if (huiyiStatus_ != 0L) {
+        output.writeInt64(11, huiyiStatus_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -22533,6 +22747,10 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(permanentResidence_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, permanentResidence_);
       }
+      if (huiyiStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(11, huiyiStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -22568,6 +22786,8 @@ public final class PatientOuterClass {
           .equals(other.getEmployment())) return false;
       if (!getPermanentResidence()
           .equals(other.getPermanentResidence())) return false;
+      if (getHuiyiStatus()
+          != other.getHuiyiStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -22600,6 +22820,9 @@ public final class PatientOuterClass {
       hash = (53 * hash) + getEmployment().hashCode();
       hash = (37 * hash) + PERMANENT_RESIDENCE_FIELD_NUMBER;
       hash = (53 * hash) + getPermanentResidence().hashCode();
+      hash = (37 * hash) + HUIYI_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getHuiyiStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -22741,6 +22964,7 @@ public final class PatientOuterClass {
         phone_ = "";
         employment_ = "";
         permanentResidence_ = "";
+        huiyiStatus_ = 0L;
         return this;
       }
 
@@ -22803,6 +23027,9 @@ public final class PatientOuterClass {
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.permanentResidence_ = permanentResidence_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.huiyiStatus_ = huiyiStatus_;
         }
       }
 
@@ -22898,6 +23125,9 @@ public final class PatientOuterClass {
           bitField0_ |= 0x00000200;
           onChanged();
         }
+        if (other.getHuiyiStatus() != 0L) {
+          setHuiyiStatus(other.getHuiyiStatus());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -22974,6 +23204,11 @@ public final class PatientOuterClass {
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
+              case 88: {
+                huiyiStatus_ = input.readInt64();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -23859,6 +24094,50 @@ public final class PatientOuterClass {
         checkByteStringIsUtf8(value);
         permanentResidence_ = value;
         bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private long huiyiStatus_ ;
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 11;</code>
+       * @return The huiyiStatus.
+       */
+      @java.lang.Override
+      public long getHuiyiStatus() {
+        return huiyiStatus_;
+      }
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 11;</code>
+       * @param value The huiyiStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHuiyiStatus(long value) {
+
+        huiyiStatus_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+       * </pre>
+       *
+       * <code>int64 huiyi_status = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHuiyiStatus() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        huiyiStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -38999,7 +39278,7 @@ public final class PatientOuterClass {
       "Prescription.proto\032 data/TMedicalRecordI" +
       "nspect.proto\032!data/TMedicalRecordUserInf" +
       "o.proto\032\034google/api/annotations.proto\032\033g" +
-      "oogle/protobuf/empty.proto\"\320\007\n\"CreateUpd" +
+      "oogle/protobuf/empty.proto\"\346\007\n\"CreateUpd" +
       "atePatientArchivesRequest\022\024\n\014id_card_cod" +
       "e\030\001 \001(\t\022\024\n\014id_card_type\030\002 \001(\t\022\014\n\004name\030\003 " +
       "\001(\t\022\020\n\010birthday\030\004 \001(\t\022\013\n\003sex\030\005 \001(\t\022\026\n\016ma" +
@@ -39024,126 +39303,128 @@ public final class PatientOuterClass {
       "(\t\022\021\n\tcounty_id\030\' \001(\t\022\034\n\024domicile_provin" +
       "ce_id\030( \001(\t\022\030\n\020domicile_city_id\030) \001(\t\022\032\n" +
       "\022domicile_county_id\030* \001(\t\022\022\n\npatient_id\030" +
-      "+ \001(\t\"9\n#CreateUpdatePatientArchivesResp" +
-      "onse\022\022\n\npatient_id\030\001 \001(\t\"\340\007\n\017PatientArch" +
-      "ives\022\024\n\014id_card_code\030\001 \001(\t\022\024\n\014id_card_ty" +
-      "pe\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\020\n\010birthday\030\004 \001(\t" +
-      "\022\013\n\003sex\030\005 \001(\t\022\026\n\016marital_status\030\006 \001(\t\022\016\n" +
-      "\006nation\030\007 \001(\t\022\022\n\nemployment\030\010 \001(\t\022\024\n\014com" +
-      "pany_name\030\t \001(\t\022\025\n\rcompany_phone\030\n \001(\t\022\024" +
-      "\n\014address_type\030\013 \001(\t\022\020\n\010province\030\014 \001(\t\022\014" +
-      "\n\004city\030\r \001(\t\022\016\n\006county\030\016 \001(\t\022\023\n\013postal_c" +
-      "ode\030\017 \001(\t\022\r\n\005phone\030\020 \001(\t\022\025\n\rcontacts_nam" +
-      "e\030\021 \001(\t\022\026\n\016contacts_phone\030\022 \001(\t\022\025\n\rarchi" +
-      "ves_date\030\023 \001(\t\022!\n\031medical_organization_c" +
-      "ode\030\024 \001(\t\022\032\n\022archives_user_name\030\025 \001(\t\022\031\n" +
-      "\021outpatient_number\030\026 \001(\t\022\030\n\020inpatient_nu" +
-      "mber\030\027 \001(\t\022\017\n\007address\030\030 \001(\t\022\021\n\teducation" +
-      "\030\031 \001(\t\022\023\n\013birth_place\030\032 \001(\t\022\020\n\010hometown\030" +
-      "\033 \001(\t\022\033\n\023current_address_add\030\034 \001(\t\022\030\n\020ho" +
-      "metown_address\030\035 \001(\t\022\034\n\024hometown_address" +
-      "_add\030\036 \001(\t\022\023\n\013nationality\030\037 \001(\t\022\r\n\005email" +
-      "\030  \001(\t\022\024\n\014relationship\030! \001(\t\022\031\n\021domicile" +
-      "_province\030\" \001(\t\022\025\n\rdomicile_city\030# \001(\t\022\027" +
-      "\n\017domicile_county\030$ \001(\t\022\023\n\013province_id\030%" +
-      " \001(\t\022\017\n\007city_id\030& \001(\t\022\021\n\tcounty_id\030\' \001(\t" +
-      "\022\034\n\024domicile_province_id\030( \001(\t\022\030\n\020domici" +
-      "le_city_id\030) \001(\t\022\032\n\022domicile_county_id\030*" +
-      " \001(\t\022\022\n\npatient_id\030+ \001(\t\022\024\n\014visit_record" +
-      "\030, \001(\t\022\013\n\003age\030- \001(\003\"\212\001\n\032ListPatientArchi" +
-      "vesRequest\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartTi" +
-      "me\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001" +
-      "(\005\022\020\n\010pageSize\030\006 \001(\005\022\022\n\nsearchBody\030\n \001(\t" +
-      "\"Y\n\032LisPatientArchivesResponse\022,\n\005items\030" +
-      "\001 \003(\0132\035.zeus.patient.PatientArchives\022\r\n\005" +
-      "count\030\002 \001(\003\"h\n\022PatientListRequest\022\022\n\npat" +
-      "ient_id\030\001 \001(\t\022\017\n\007id_card\030\002 \001(\t\022\014\n\004name\030\003" +
-      " \001(\t\022\014\n\004page\030\004 \001(\003\022\021\n\tpage_size\030\005 \001(\003\"J\n" +
-      "\023PatientListResponse\022$\n\005items\030\001 \003(\0132\025.ze" +
-      "us.patient.patient\022\r\n\005total\030\002 \001(\003\"\275\001\n\007pa" +
-      "tient\022\022\n\npatient_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022" +
-      "\013\n\003sex\030\003 \001(\t\022\013\n\003age\030\004 \001(\003\022\020\n\010birthday\030\005 " +
-      "\001(\t\022\023\n\013health_card\030\006 \001(\t\022\017\n\007id_card\030\007 \001(" +
-      "\t\022\r\n\005phone\030\010 \001(\t\022\022\n\nemployment\030\t \001(\t\022\033\n\023" +
-      "Permanent_residence\030\n \001(\t\"Y\n\"OutpatientM" +
-      "edicalRecordListRequest\022\022\n\npatient_id\030\001 " +
-      "\001(\t\022\014\n\004page\030\002 \001(\003\022\021\n\tpage_size\030\003 \001(\003\"j\n#" +
-      "OutpatientMedicalRecordListResponse\0224\n\005i" +
-      "tems\030\001 \003(\0132%.zeus.patient.OutpatientMedi" +
-      "calRecord\022\r\n\005total\030\002 \001(\003\"S\n\"OutpatientMe" +
-      "dicalRecordInfoRequest\022\022\n\npatient_id\030\001 \001" +
-      "(\t\022\031\n\021medical_record_id\030\002 \001(\003\"\233\006\n\027Outpat" +
-      "ientMedicalRecord\022\031\n\021medical_record_id\030\001" +
-      " \001(\t\022\022\n\npatient_id\030\002 \001(\t\022\025\n\routpatient_i" +
-      "d\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\013\n\003age\030\005 \001(\t\022\013\n\003se" +
-      "x\030\006 \001(\t\022\020\n\010birthday\030\007 \001(\t\022!\n\031visiting_in" +
-      "stitution_name\030\010 \001(\t\022!\n\031visiting_institu" +
-      "tion_code\030\t \001(\t\022 \n\030visiting_department_n" +
-      "ame\030\n \001(\t\022 \n\030visiting_department_code\030\013 " +
-      "\001(\t\022\034\n\024visiting_doctor_name\030\014 \001(\t\022\034\n\024vis" +
-      "iting_doctor_code\030\r \001(\t\022\025\n\rvisiting_time" +
-      "\030\016 \001(\t\022\027\n\017chief_complaint\030\017 \001(\t\022\037\n\027prese" +
-      "nt_illness_history\030\020 \001(\t\022\024\n\014past_history" +
-      "\030\021 \001(\t\022\034\n\024physical_examination\030\022 \001(\t\022\035\n\025" +
-      "auxiliary_examination\030\023 \001(\t\022\026\n\016four_diag" +
-      "nosis\030\024 \001(\t\022\031\n\021chinese_diagnosis\030\025 \001(\t\022\025" +
-      "\n\rsyndrome_type\030\026 \001(\t\022\021\n\ttreatment\030\027 \001(\t" +
-      "\022\031\n\021western_diagnosis\030\030 \001(\t\022\024\n\014outpatien" +
-      "tNo\030\031 \001(\t\022\020\n\010is_first\030\034 \001(\t\022@\n\025chinese_p" +
-      "rescriptions\030\032 \003(\0132!.zeus.patient.Chines" +
-      "ePrescription\0224\n\010inspects\030\033 \003(\0132\".zeus.p" +
-      "atient.MedicalRecordInspect\"\361\006\n\023ChineseP" +
-      "rescription\022\024\n\014outpatientNo\030\001 \001(\t\022!\n\031med" +
-      "ical_organization_code\030\002 \001(\t\022\031\n\021outpatie" +
-      "nt_number\030\003 \001(\t\022\033\n\023prescription_number\030\004" +
-      " \001(\t\022\031\n\021prescription_type\030\005 \001(\t\022 \n\030presc" +
-      "ription_create_date\030\006 \001(\t\022\031\n\021prescriptio" +
-      "n_days\030\007 \001(\005\022$\n\034prescription_department_" +
-      "name\030\010 \001(\t\022\"\n\032prescription_department_id" +
-      "\030\t \001(\t\022\024\n\014patient_name\030\n \001(\t\022\022\n\npatient_" +
-      "id\030\013 \001(\t\022\013\n\003sex\030\014 \001(\t\022\020\n\010age_year\030\r \001(\t\022" +
-      "\027\n\017tmcDisease_code\030\020 \001(\t\022\030\n\020tmcSymptoms_" +
-      "code\030\021 \001(\t\022\033\n\023tmc_decoction_count\030\033 \001(\t\022" +
-      "\034\n\024tmc_decoction_method\030\034 \001(\t\022\026\n\016tmc_use" +
-      "_method\030\035 \001(\t\022\016\n\006method\030\036 \001(\t\022!\n\031prescri" +
-      "ption_drugs_doctor\030\037 \001(\t\022#\n\033prescription" +
-      "_examine_doctor\030  \001(\t\022#\n\033prescription_fo" +
-      "rmula_doctor\030! \001(\t\022!\n\031prescription_check" +
-      "_doctor\030\" \001(\t\022!\n\031prescription_grant_doct" +
-      "or\030# \001(\t\022\031\n\021prescription_note\030$ \001(\t\022H\n\005i" +
-      "tems\030% \003(\01329.data.medical.TMedicalRecord" +
-      "OutpatientChinesePrescription\022!\n\031tmc_dec" +
-      "oction_method_name\030& \001(\t\022\033\n\023tmc_use_meth" +
-      "od_name\030\' \001(\t\022\020\n\010is_agent\030( \001(\005\"a\n\024Medic" +
-      "alRecordInspect\0229\n\014inspect_info\030\001 \001(\0132#." +
-      "data.medical.TMedicalRecordInspect\022\016\n\006st" +
-      "atus\030\002 \001(\0032\316\007\n\016PatientService\022l\n\013Patient" +
-      "List\022 .zeus.patient.PatientListRequest\032!" +
-      ".zeus.patient.PatientListResponse\"\030\202\323\344\223\002" +
-      "\022\022\020/v1/patient/list\022\266\001\n\033OutpatientMedica" +
-      "lRecordList\0220.zeus.patient.OutpatientMed" +
-      "icalRecordListRequest\0321.zeus.patient.Out" +
-      "patientMedicalRecordListResponse\"2\202\323\344\223\002," +
-      "\022*/v1/outpatient/medical_record/{patient" +
-      "_id}\022\276\001\n\033OutpatientMedicalRecordInfo\0220.z" +
-      "eus.patient.OutpatientMedicalRecordInfoR" +
-      "equest\032%.zeus.patient.OutpatientMedicalR" +
-      "ecord\"F\202\323\344\223\002@\022>/v1/outpatient/medical_re" +
-      "cord/{patient_id}/{medical_record_id}\022\260\001" +
-      "\n\033CreateUpdatePatientArchives\0220.zeus.pat" +
-      "ient.CreateUpdatePatientArchivesRequest\032" +
-      "1.zeus.patient.CreateUpdatePatientArchiv" +
-      "esResponse\",\202\323\344\223\002&\"!/v1/patient/archives" +
-      "/creat_update:\001*\022\221\001\n\026GetPatientArchivesI" +
-      "nfo\022..data.medical.GetTMedicalRecordUser" +
-      "InfoRequest\032\035.zeus.patient.PatientArchiv" +
-      "es\"(\202\323\344\223\002\"\022 /v1/patient/archives/{patien" +
-      "tId}\022\214\001\n\023ListPatientArchives\022(.zeus.pati" +
-      "ent.ListPatientArchivesRequest\032(.zeus.pa" +
-      "tient.LisPatientArchivesResponse\"!\202\323\344\223\002\033" +
-      "\022\031/v1/patient/archives/listBQ\n\014zeus.pati" +
-      "entB\021PatientOuterClassZ.gitlab.yzygs.com" +
-      "/physician/idl/go/zeus/patientb\006proto3"
+      "+ \001(\t\022\024\n\014huiyi_status\030, \001(\003\"9\n#CreateUpd" +
+      "atePatientArchivesResponse\022\022\n\npatient_id" +
+      "\030\001 \001(\t\"\366\007\n\017PatientArchives\022\024\n\014id_card_co" +
+      "de\030\001 \001(\t\022\024\n\014id_card_type\030\002 \001(\t\022\014\n\004name\030\003" +
+      " \001(\t\022\020\n\010birthday\030\004 \001(\t\022\013\n\003sex\030\005 \001(\t\022\026\n\016m" +
+      "arital_status\030\006 \001(\t\022\016\n\006nation\030\007 \001(\t\022\022\n\ne" +
+      "mployment\030\010 \001(\t\022\024\n\014company_name\030\t \001(\t\022\025\n" +
+      "\rcompany_phone\030\n \001(\t\022\024\n\014address_type\030\013 \001" +
+      "(\t\022\020\n\010province\030\014 \001(\t\022\014\n\004city\030\r \001(\t\022\016\n\006co" +
+      "unty\030\016 \001(\t\022\023\n\013postal_code\030\017 \001(\t\022\r\n\005phone" +
+      "\030\020 \001(\t\022\025\n\rcontacts_name\030\021 \001(\t\022\026\n\016contact" +
+      "s_phone\030\022 \001(\t\022\025\n\rarchives_date\030\023 \001(\t\022!\n\031" +
+      "medical_organization_code\030\024 \001(\t\022\032\n\022archi" +
+      "ves_user_name\030\025 \001(\t\022\031\n\021outpatient_number" +
+      "\030\026 \001(\t\022\030\n\020inpatient_number\030\027 \001(\t\022\017\n\007addr" +
+      "ess\030\030 \001(\t\022\021\n\teducation\030\031 \001(\t\022\023\n\013birth_pl" +
+      "ace\030\032 \001(\t\022\020\n\010hometown\030\033 \001(\t\022\033\n\023current_a" +
+      "ddress_add\030\034 \001(\t\022\030\n\020hometown_address\030\035 \001" +
+      "(\t\022\034\n\024hometown_address_add\030\036 \001(\t\022\023\n\013nati" +
+      "onality\030\037 \001(\t\022\r\n\005email\030  \001(\t\022\024\n\014relation" +
+      "ship\030! \001(\t\022\031\n\021domicile_province\030\" \001(\t\022\025\n" +
+      "\rdomicile_city\030# \001(\t\022\027\n\017domicile_county\030" +
+      "$ \001(\t\022\023\n\013province_id\030% \001(\t\022\017\n\007city_id\030& " +
+      "\001(\t\022\021\n\tcounty_id\030\' \001(\t\022\034\n\024domicile_provi" +
+      "nce_id\030( \001(\t\022\030\n\020domicile_city_id\030) \001(\t\022\032" +
+      "\n\022domicile_county_id\030* \001(\t\022\022\n\npatient_id" +
+      "\030+ \001(\t\022\024\n\014visit_record\030, \001(\t\022\013\n\003age\030- \001(" +
+      "\003\022\024\n\014huiyi_status\030: \001(\003\"\212\001\n\032ListPatientA" +
+      "rchivesRequest\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tsta" +
+      "rtTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum" +
+      "\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\022\022\n\nsearchBody\030\n" +
+      " \001(\t\"Y\n\032LisPatientArchivesResponse\022,\n\005it" +
+      "ems\030\001 \003(\0132\035.zeus.patient.PatientArchives" +
+      "\022\r\n\005count\030\002 \001(\003\"h\n\022PatientListRequest\022\022\n" +
+      "\npatient_id\030\001 \001(\t\022\017\n\007id_card\030\002 \001(\t\022\014\n\004na" +
+      "me\030\003 \001(\t\022\014\n\004page\030\004 \001(\003\022\021\n\tpage_size\030\005 \001(" +
+      "\003\"J\n\023PatientListResponse\022$\n\005items\030\001 \003(\0132" +
+      "\025.zeus.patient.patient\022\r\n\005total\030\002 \001(\003\"\323\001" +
+      "\n\007patient\022\022\n\npatient_id\030\001 \001(\t\022\014\n\004name\030\002 " +
+      "\001(\t\022\013\n\003sex\030\003 \001(\t\022\013\n\003age\030\004 \001(\003\022\020\n\010birthda" +
+      "y\030\005 \001(\t\022\023\n\013health_card\030\006 \001(\t\022\017\n\007id_card\030" +
+      "\007 \001(\t\022\r\n\005phone\030\010 \001(\t\022\022\n\nemployment\030\t \001(\t" +
+      "\022\033\n\023Permanent_residence\030\n \001(\t\022\024\n\014huiyi_s" +
+      "tatus\030\013 \001(\003\"Y\n\"OutpatientMedicalRecordLi" +
+      "stRequest\022\022\n\npatient_id\030\001 \001(\t\022\014\n\004page\030\002 " +
+      "\001(\003\022\021\n\tpage_size\030\003 \001(\003\"j\n#OutpatientMedi" +
+      "calRecordListResponse\0224\n\005items\030\001 \003(\0132%.z" +
+      "eus.patient.OutpatientMedicalRecord\022\r\n\005t" +
+      "otal\030\002 \001(\003\"S\n\"OutpatientMedicalRecordInf" +
+      "oRequest\022\022\n\npatient_id\030\001 \001(\t\022\031\n\021medical_" +
+      "record_id\030\002 \001(\003\"\233\006\n\027OutpatientMedicalRec" +
+      "ord\022\031\n\021medical_record_id\030\001 \001(\t\022\022\n\npatien" +
+      "t_id\030\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\014\n\004nam" +
+      "e\030\004 \001(\t\022\013\n\003age\030\005 \001(\t\022\013\n\003sex\030\006 \001(\t\022\020\n\010bir" +
+      "thday\030\007 \001(\t\022!\n\031visiting_institution_name" +
+      "\030\010 \001(\t\022!\n\031visiting_institution_code\030\t \001(" +
+      "\t\022 \n\030visiting_department_name\030\n \001(\t\022 \n\030v" +
+      "isiting_department_code\030\013 \001(\t\022\034\n\024visitin" +
+      "g_doctor_name\030\014 \001(\t\022\034\n\024visiting_doctor_c" +
+      "ode\030\r \001(\t\022\025\n\rvisiting_time\030\016 \001(\t\022\027\n\017chie" +
+      "f_complaint\030\017 \001(\t\022\037\n\027present_illness_his" +
+      "tory\030\020 \001(\t\022\024\n\014past_history\030\021 \001(\t\022\034\n\024phys" +
+      "ical_examination\030\022 \001(\t\022\035\n\025auxiliary_exam" +
+      "ination\030\023 \001(\t\022\026\n\016four_diagnosis\030\024 \001(\t\022\031\n" +
+      "\021chinese_diagnosis\030\025 \001(\t\022\025\n\rsyndrome_typ" +
+      "e\030\026 \001(\t\022\021\n\ttreatment\030\027 \001(\t\022\031\n\021western_di" +
+      "agnosis\030\030 \001(\t\022\024\n\014outpatientNo\030\031 \001(\t\022\020\n\010i" +
+      "s_first\030\034 \001(\t\022@\n\025chinese_prescriptions\030\032" +
+      " \003(\0132!.zeus.patient.ChinesePrescription\022" +
+      "4\n\010inspects\030\033 \003(\0132\".zeus.patient.Medical" +
+      "RecordInspect\"\361\006\n\023ChinesePrescription\022\024\n" +
+      "\014outpatientNo\030\001 \001(\t\022!\n\031medical_organizat" +
+      "ion_code\030\002 \001(\t\022\031\n\021outpatient_number\030\003 \001(" +
+      "\t\022\033\n\023prescription_number\030\004 \001(\t\022\031\n\021prescr" +
+      "iption_type\030\005 \001(\t\022 \n\030prescription_create" +
+      "_date\030\006 \001(\t\022\031\n\021prescription_days\030\007 \001(\005\022$" +
+      "\n\034prescription_department_name\030\010 \001(\t\022\"\n\032" +
+      "prescription_department_id\030\t \001(\t\022\024\n\014pati" +
+      "ent_name\030\n \001(\t\022\022\n\npatient_id\030\013 \001(\t\022\013\n\003se" +
+      "x\030\014 \001(\t\022\020\n\010age_year\030\r \001(\t\022\027\n\017tmcDisease_" +
+      "code\030\020 \001(\t\022\030\n\020tmcSymptoms_code\030\021 \001(\t\022\033\n\023" +
+      "tmc_decoction_count\030\033 \001(\t\022\034\n\024tmc_decocti" +
+      "on_method\030\034 \001(\t\022\026\n\016tmc_use_method\030\035 \001(\t\022" +
+      "\016\n\006method\030\036 \001(\t\022!\n\031prescription_drugs_do" +
+      "ctor\030\037 \001(\t\022#\n\033prescription_examine_docto" +
+      "r\030  \001(\t\022#\n\033prescription_formula_doctor\030!" +
+      " \001(\t\022!\n\031prescription_check_doctor\030\" \001(\t\022" +
+      "!\n\031prescription_grant_doctor\030# \001(\t\022\031\n\021pr" +
+      "escription_note\030$ \001(\t\022H\n\005items\030% \003(\01329.d" +
+      "ata.medical.TMedicalRecordOutpatientChin" +
+      "esePrescription\022!\n\031tmc_decoction_method_" +
+      "name\030& \001(\t\022\033\n\023tmc_use_method_name\030\' \001(\t\022" +
+      "\020\n\010is_agent\030( \001(\005\"a\n\024MedicalRecordInspec" +
+      "t\0229\n\014inspect_info\030\001 \001(\0132#.data.medical.T" +
+      "MedicalRecordInspect\022\016\n\006status\030\002 \001(\0032\316\007\n" +
+      "\016PatientService\022l\n\013PatientList\022 .zeus.pa" +
+      "tient.PatientListRequest\032!.zeus.patient." +
+      "PatientListResponse\"\030\202\323\344\223\002\022\022\020/v1/patient" +
+      "/list\022\266\001\n\033OutpatientMedicalRecordList\0220." +
+      "zeus.patient.OutpatientMedicalRecordList" +
+      "Request\0321.zeus.patient.OutpatientMedical" +
+      "RecordListResponse\"2\202\323\344\223\002,\022*/v1/outpatie" +
+      "nt/medical_record/{patient_id}\022\276\001\n\033Outpa" +
+      "tientMedicalRecordInfo\0220.zeus.patient.Ou" +
+      "tpatientMedicalRecordInfoRequest\032%.zeus." +
+      "patient.OutpatientMedicalRecord\"F\202\323\344\223\002@\022" +
+      ">/v1/outpatient/medical_record/{patient_" +
+      "id}/{medical_record_id}\022\260\001\n\033CreateUpdate" +
+      "PatientArchives\0220.zeus.patient.CreateUpd" +
+      "atePatientArchivesRequest\0321.zeus.patient" +
+      ".CreateUpdatePatientArchivesResponse\",\202\323" +
+      "\344\223\002&\"!/v1/patient/archives/creat_update:" +
+      "\001*\022\221\001\n\026GetPatientArchivesInfo\022..data.med" +
+      "ical.GetTMedicalRecordUserInfoRequest\032\035." +
+      "zeus.patient.PatientArchives\"(\202\323\344\223\002\"\022 /v" +
+      "1/patient/archives/{patientId}\022\214\001\n\023ListP" +
+      "atientArchives\022(.zeus.patient.ListPatien" +
+      "tArchivesRequest\032(.zeus.patient.LisPatie" +
+      "ntArchivesResponse\"!\202\323\344\223\002\033\022\031/v1/patient/" +
+      "archives/listBQ\n\014zeus.patientB\021PatientOu" +
+      "terClassZ.gitlab.yzygs.com/physician/idl" +
+      "/go/zeus/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -39159,7 +39440,7 @@ public final class PatientOuterClass {
     internal_static_zeus_patient_CreateUpdatePatientArchivesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_CreateUpdatePatientArchivesRequest_descriptor,
-        new java.lang.String[] { "IdCardCode", "IdCardType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", "PatientId", });
+        new java.lang.String[] { "IdCardCode", "IdCardType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", "PatientId", "HuiyiStatus", });
     internal_static_zeus_patient_CreateUpdatePatientArchivesResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_zeus_patient_CreateUpdatePatientArchivesResponse_fieldAccessorTable = new
@@ -39171,7 +39452,7 @@ public final class PatientOuterClass {
     internal_static_zeus_patient_PatientArchives_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_PatientArchives_descriptor,
-        new java.lang.String[] { "IdCardCode", "IdCardType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", "PatientId", "VisitRecord", "Age", });
+        new java.lang.String[] { "IdCardCode", "IdCardType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", "PatientId", "VisitRecord", "Age", "HuiyiStatus", });
     internal_static_zeus_patient_ListPatientArchivesRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_zeus_patient_ListPatientArchivesRequest_fieldAccessorTable = new
@@ -39201,7 +39482,7 @@ public final class PatientOuterClass {
     internal_static_zeus_patient_patient_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_patient_descriptor,
-        new java.lang.String[] { "PatientId", "Name", "Sex", "Age", "Birthday", "HealthCard", "IdCard", "Phone", "Employment", "PermanentResidence", });
+        new java.lang.String[] { "PatientId", "Name", "Sex", "Age", "Birthday", "HealthCard", "IdCard", "Phone", "Employment", "PermanentResidence", "HuiyiStatus", });
     internal_static_zeus_patient_OutpatientMedicalRecordListRequest_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_zeus_patient_OutpatientMedicalRecordListRequest_fieldAccessorTable = new

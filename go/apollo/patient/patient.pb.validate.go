@@ -234,6 +234,8 @@ func (m *Patient) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for HuiyiStatus
+
 	if len(errors) > 0 {
 		return PatientMultiError(errors)
 	}
@@ -1137,6 +1139,8 @@ func (m *CreateUpdatePatientArchivesRequest) validate(all bool) error {
 	// no validation rules for Source
 
 	// no validation rules for Operator
+
+	// no validation rules for HuiyiStatus
 
 	if len(errors) > 0 {
 		return CreateUpdatePatientArchivesRequestMultiError(errors)

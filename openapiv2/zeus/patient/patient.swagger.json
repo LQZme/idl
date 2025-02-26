@@ -650,6 +650,11 @@
           "type": "integer",
           "format": "int32",
           "title": "舌面检查来源"
+        },
+        "huiyiStatus": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识"
         }
       }
     },
@@ -1156,6 +1161,11 @@
         "patient_id": {
           "type": "string",
           "title": "患者id"
+        },
+        "huiyi_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       }
     },
@@ -1523,6 +1533,11 @@
           "type": "string",
           "format": "int64",
           "title": "年龄"
+        },
+        "huiyi_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       }
     },
@@ -1585,6 +1600,11 @@
         "Permanent_residence": {
           "type": "string",
           "title": "常住地"
+        },
+        "huiyi_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
         }
       }
     },
