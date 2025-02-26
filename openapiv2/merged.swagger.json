@@ -4172,6 +4172,12 @@
 						"name": "searchBody",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "huiyiStatus",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -19969,6 +19975,14 @@
 						"description": "患者名字",
 						"in": "query",
 						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "1是 -1否(包含-1 2) 0全部",
+						"format": "int64",
+						"in": "query",
+						"name": "huiyi_status",
 						"required": false,
 						"type": "string"
 					},
@@ -43686,6 +43700,9 @@
 			"properties": {
 				"endTime": {
 					"title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss",
+					"type": "string"
+				},
+				"huiyiStatus": {
 					"type": "string"
 				},
 				"id": {

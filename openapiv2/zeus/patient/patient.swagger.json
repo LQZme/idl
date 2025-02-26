@@ -285,6 +285,14 @@
             "type": "string"
           },
           {
+            "name": "huiyi_status",
+            "description": "1是 -1否(包含-1 2) 0全部",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
             "name": "page",
             "in": "query",
             "required": false,
