@@ -1,0 +1,54 @@
+syntax = "proto3";
+
+package zeus.robot_report;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/robot_report";
+option java_package = "zeus.robot_report";
+option java_outer_classname = "RobotReportOuterClass";
+import "google/api/annotations.proto";
+
+service RobotReportService {
+  rpc List(ListRequest) returns (ListResponse){
+    option (google.api.http) = {
+      get: "/v1/robot_report"
+    };
+  };
+  rpc Get(GetRequest) returns (GetResponse){
+    option (google.api.http) = {
+      get: "/v1/robot_report/{report_id}/{device_code}"
+    };
+  };
+}
+
+message ListRequest {
+  int64 page_size = 1;
+  int64 page_no = 2;
+  string mobile = 3;
+  string device_code = 4;
+  string start_check_time = 5;
+  string end_check_time = 6;
+}
+
+message ListResponse {
+  repeated Record records = 1;
+  int64 total = 2;
+}
+
+message Record {
+  int64 report_id = 1;
+  string username = 2;
+  int64 gender = 3;
+  string mobile = 4;
+  int64 user_id = 5;
+  string device_code = 6;
+  string check_time = 7;
+}
+
+message GetRequest {
+  int64 report_id = 1;
+  string device_code = 2;
+}
+
+message GetResponse {
+  string url = 1;
+}
