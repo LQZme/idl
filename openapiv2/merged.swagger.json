@@ -22082,6 +22082,105 @@
 				]
 			}
 		},
+		"/v1/robot_report": {
+			"get": {
+				"operationId": "RobotReportService_List",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_no",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "mobile",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "device_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "start_check_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "end_check_time",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/robot_reportListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"RobotReportService"
+				]
+			}
+		},
+		"/v1/robot_report/{report_id}/{device_code}": {
+			"get": {
+				"operationId": "RobotReportService_Get",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "report_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "path",
+						"name": "device_code",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/robot_reportGetResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"RobotReportService"
+				]
+			}
+		},
 		"/v1/sale_batch/getSaleTypeList": {
 			"get": {
 				"operationId": "MedicamentSaleService_GetSaleTypeList",
@@ -55929,6 +56028,59 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"robot_reportGetResponse": {
+			"properties": {
+				"url": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"robot_reportListResponse": {
+			"properties": {
+				"records": {
+					"items": {
+						"$ref": "#/definitions/robot_reportRecord",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"robot_reportRecord": {
+			"properties": {
+				"check_time": {
+					"type": "string"
+				},
+				"device_code": {
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mobile": {
+					"type": "string"
+				},
+				"report_id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"user_id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"username": {
+					"type": "string"
 				}
 			},
 			"type": "object"
