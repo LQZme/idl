@@ -11,6 +11,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -32,6 +33,8 @@ type AlgoRecordServiceClient interface {
 	QueryTAlgoRecordInfo(ctx context.Context, in *QueryTAlgoRecordRequest, opts ...grpc.CallOption) (*ListAlgoRecordResponse, error)
 	// 订阅算法请求完成
 	SubAlgoReceiveFinish(ctx context.Context, in *AlgoReceiveFinishRequest, opts ...grpc.CallOption) (AlgoRecordService_SubAlgoReceiveFinishClient, error)
+	// 请求多诊和参算法
+	CommitDZHC(ctx context.Context, in *CommitDZHCRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type algoRecordServiceClient struct {
@@ -110,6 +113,15 @@ func (x *algoRecordServiceSubAlgoReceiveFinishClient) Recv() (*AlgoReceiveFinish
 	return m, nil
 }
 
+func (c *algoRecordServiceClient) CommitDZHC(ctx context.Context, in *CommitDZHCRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/data.medical.AlgoRecordService/CommitDZHC", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // AlgoRecordServiceServer is the server API for AlgoRecordService service.
 // All implementations must embed UnimplementedAlgoRecordServiceServer
 // for forward compatibility
@@ -124,6 +136,8 @@ type AlgoRecordServiceServer interface {
 	QueryTAlgoRecordInfo(context.Context, *QueryTAlgoRecordRequest) (*ListAlgoRecordResponse, error)
 	// 订阅算法请求完成
 	SubAlgoReceiveFinish(*AlgoReceiveFinishRequest, AlgoRecordService_SubAlgoReceiveFinishServer) error
+	// 请求多诊和参算法
+	CommitDZHC(context.Context, *CommitDZHCRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedAlgoRecordServiceServer()
 }
 
@@ -145,6 +159,9 @@ func (UnimplementedAlgoRecordServiceServer) QueryTAlgoRecordInfo(context.Context
 }
 func (UnimplementedAlgoRecordServiceServer) SubAlgoReceiveFinish(*AlgoReceiveFinishRequest, AlgoRecordService_SubAlgoReceiveFinishServer) error {
 	return status.Errorf(codes.Unimplemented, "method SubAlgoReceiveFinish not implemented")
+}
+func (UnimplementedAlgoRecordServiceServer) CommitDZHC(context.Context, *CommitDZHCRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CommitDZHC not implemented")
 }
 func (UnimplementedAlgoRecordServiceServer) mustEmbedUnimplementedAlgoRecordServiceServer() {}
 
@@ -252,6 +269,24 @@ func (x *algoRecordServiceSubAlgoReceiveFinishServer) Send(m *AlgoReceiveFinishR
 	return x.ServerStream.SendMsg(m)
 }
 
+func _AlgoRecordService_CommitDZHC_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CommitDZHCRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AlgoRecordServiceServer).CommitDZHC(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.AlgoRecordService/CommitDZHC",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AlgoRecordServiceServer).CommitDZHC(ctx, req.(*CommitDZHCRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // AlgoRecordService_ServiceDesc is the grpc.ServiceDesc for AlgoRecordService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -274,6 +309,10 @@ var AlgoRecordService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "QueryTAlgoRecordInfo",
 			Handler:    _AlgoRecordService_QueryTAlgoRecordInfo_Handler,
+		},
+		{
+			MethodName: "CommitDZHC",
+			Handler:    _AlgoRecordService_CommitDZHC_Handler,
 		},
 	},
 	Streams: []grpc.StreamDesc{
