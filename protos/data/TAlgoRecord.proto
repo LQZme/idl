@@ -6,6 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/data";
 option java_package = "data.medical";
 option java_outer_classname = "AlgoRecord";
 import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
 
 // 算法记录
 service AlgoRecordService {
@@ -39,8 +40,12 @@ service AlgoRecordService {
 
   // 订阅算法请求完成
   rpc subAlgoReceiveFinish (AlgoReceiveFinishRequest) returns (stream AlgoReceiveFinishResponse) {};
+  // 请求多诊和参算法
+  rpc CommitDZHC (CommitDZHCRequest) returns (google.protobuf.Empty) {};
 }
-
+message CommitDZHCRequest {
+  string outpatientNo = 1;
+}
 message AlgoReceiveFinishRequest {
   string thirdId = 1;
 }
