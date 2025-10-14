@@ -170,6 +170,37 @@ public final class MedicalAdviceServiceGrpc {
     return getSearchPlanMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.ExternalTreatExecPlanRequest,
+      thallo.ThalloMedicalAdvice.GetExternalTreatExecPlanResponse> getGetExternalTreatExecPlanListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetExternalTreatExecPlanList",
+      requestType = thallo.ThalloMedicalAdvice.ExternalTreatExecPlanRequest.class,
+      responseType = thallo.ThalloMedicalAdvice.GetExternalTreatExecPlanResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.ExternalTreatExecPlanRequest,
+      thallo.ThalloMedicalAdvice.GetExternalTreatExecPlanResponse> getGetExternalTreatExecPlanListMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.ExternalTreatExecPlanRequest, thallo.ThalloMedicalAdvice.GetExternalTreatExecPlanResponse> getGetExternalTreatExecPlanListMethod;
+    if ((getGetExternalTreatExecPlanListMethod = MedicalAdviceServiceGrpc.getGetExternalTreatExecPlanListMethod) == null) {
+      synchronized (MedicalAdviceServiceGrpc.class) {
+        if ((getGetExternalTreatExecPlanListMethod = MedicalAdviceServiceGrpc.getGetExternalTreatExecPlanListMethod) == null) {
+          MedicalAdviceServiceGrpc.getGetExternalTreatExecPlanListMethod = getGetExternalTreatExecPlanListMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloMedicalAdvice.ExternalTreatExecPlanRequest, thallo.ThalloMedicalAdvice.GetExternalTreatExecPlanResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetExternalTreatExecPlanList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloMedicalAdvice.ExternalTreatExecPlanRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloMedicalAdvice.GetExternalTreatExecPlanResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicalAdviceServiceMethodDescriptorSupplier("GetExternalTreatExecPlanList"))
+              .build();
+        }
+      }
+    }
+    return getGetExternalTreatExecPlanListMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.CalculatePriceRequest,
       thallo.ThalloMedicalAdvice.CalculatePriceResponse> getCalculatePriceMethod;
 
@@ -301,6 +332,16 @@ public final class MedicalAdviceServiceGrpc {
 
     /**
      * <pre>
+     * 获取執行方案列表
+     * </pre>
+     */
+    public void getExternalTreatExecPlanList(thallo.ThalloMedicalAdvice.ExternalTreatExecPlanRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.GetExternalTreatExecPlanResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetExternalTreatExecPlanListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *计算价格
      * </pre>
      */
@@ -346,6 +387,13 @@ public final class MedicalAdviceServiceGrpc {
                 thallo.ThalloMedicalAdvice.SearchPlanRequest,
                 thallo.ThalloMedicalAdvice.SearchPlanResponse>(
                   this, METHODID_SEARCH_PLAN)))
+          .addMethod(
+            getGetExternalTreatExecPlanListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloMedicalAdvice.ExternalTreatExecPlanRequest,
+                thallo.ThalloMedicalAdvice.GetExternalTreatExecPlanResponse>(
+                  this, METHODID_GET_EXTERNAL_TREAT_EXEC_PLAN_LIST)))
           .addMethod(
             getCalculatePriceMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -428,6 +476,17 @@ public final class MedicalAdviceServiceGrpc {
 
     /**
      * <pre>
+     * 获取執行方案列表
+     * </pre>
+     */
+    public void getExternalTreatExecPlanList(thallo.ThalloMedicalAdvice.ExternalTreatExecPlanRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.GetExternalTreatExecPlanResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetExternalTreatExecPlanListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      *计算价格
      * </pre>
      */
@@ -500,6 +559,16 @@ public final class MedicalAdviceServiceGrpc {
     public thallo.ThalloMedicalAdvice.SearchPlanResponse searchPlan(thallo.ThalloMedicalAdvice.SearchPlanRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getSearchPlanMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取執行方案列表
+     * </pre>
+     */
+    public thallo.ThalloMedicalAdvice.GetExternalTreatExecPlanResponse getExternalTreatExecPlanList(thallo.ThalloMedicalAdvice.ExternalTreatExecPlanRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetExternalTreatExecPlanListMethod(), getCallOptions(), request);
     }
 
     /**
@@ -584,6 +653,17 @@ public final class MedicalAdviceServiceGrpc {
 
     /**
      * <pre>
+     * 获取執行方案列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloMedicalAdvice.GetExternalTreatExecPlanResponse> getExternalTreatExecPlanList(
+        thallo.ThalloMedicalAdvice.ExternalTreatExecPlanRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetExternalTreatExecPlanListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *计算价格
      * </pre>
      */
@@ -599,7 +679,8 @@ public final class MedicalAdviceServiceGrpc {
   private static final int METHODID_GET = 2;
   private static final int METHODID_GET_PLANS = 3;
   private static final int METHODID_SEARCH_PLAN = 4;
-  private static final int METHODID_CALCULATE_PRICE = 5;
+  private static final int METHODID_GET_EXTERNAL_TREAT_EXEC_PLAN_LIST = 5;
+  private static final int METHODID_CALCULATE_PRICE = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -637,6 +718,10 @@ public final class MedicalAdviceServiceGrpc {
         case METHODID_SEARCH_PLAN:
           serviceImpl.searchPlan((thallo.ThalloMedicalAdvice.SearchPlanRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.SearchPlanResponse>) responseObserver);
+          break;
+        case METHODID_GET_EXTERNAL_TREAT_EXEC_PLAN_LIST:
+          serviceImpl.getExternalTreatExecPlanList((thallo.ThalloMedicalAdvice.ExternalTreatExecPlanRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.GetExternalTreatExecPlanResponse>) responseObserver);
           break;
         case METHODID_CALCULATE_PRICE:
           serviceImpl.calculatePrice((thallo.ThalloMedicalAdvice.CalculatePriceRequest) request,
@@ -708,6 +793,7 @@ public final class MedicalAdviceServiceGrpc {
               .addMethod(getGetMethod())
               .addMethod(getGetPlansMethod())
               .addMethod(getSearchPlanMethod())
+              .addMethod(getGetExternalTreatExecPlanListMethod())
               .addMethod(getCalculatePriceMethod())
               .build();
         }

@@ -166,6 +166,43 @@
         ]
       }
     },
+    "/v1/external_treatment_medical_advice/search_ids": {
+      "get": {
+        "summary": "获取執行方案列表",
+        "operationId": "MedicalAdviceService_GetExternalTreatExecPlanList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloGetExternalTreatExecPlanResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "方案编码",
+            "in": "query",
+            "required": false,
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int32"
+            },
+            "collectionFormat": "multi"
+          }
+        ],
+        "tags": [
+          "MedicalAdviceService"
+        ]
+      }
+    },
     "/v1/external_treatment_medical_advice/{id}": {
       "delete": {
         "summary": "删除外治方案",
@@ -245,6 +282,32 @@
           "type": "integer",
           "format": "int32",
           "title": "数量"
+        }
+      }
+    },
+    "GetExternalTreatExecPlanResponseGetExternalTreatExecPlanListItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "projectId": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "projectName": {
+          "type": "string"
+        },
+        "hisCode": {
+          "type": "string"
+        },
+        "planInfo": {
+          "type": "string"
+        },
+        "callBackUse": {
+          "type": "integer",
+          "format": "int32"
         }
       }
     },
@@ -883,6 +946,18 @@
         }
       },
       "title": "生命能量5s疗法和九象5S特色调理"
+    },
+    "thalloGetExternalTreatExecPlanResponse": {
+      "type": "object",
+      "properties": {
+        "list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/GetExternalTreatExecPlanResponseGetExternalTreatExecPlanListItem"
+          }
+        }
+      }
     },
     "thalloGetPlansResponse": {
       "type": "object",

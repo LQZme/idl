@@ -33,6 +33,8 @@ type MedicalAdviceServiceClient interface {
 	GetPlans(ctx context.Context, in *GetPlansRequest, opts ...grpc.CallOption) (*GetPlansResponse, error)
 	// 搜索外治方案
 	SearchPlan(ctx context.Context, in *SearchPlanRequest, opts ...grpc.CallOption) (*SearchPlanResponse, error)
+	// 获取執行方案列表
+	GetExternalTreatExecPlanList(ctx context.Context, in *ExternalTreatExecPlanRequest, opts ...grpc.CallOption) (*GetExternalTreatExecPlanResponse, error)
 	// 计算价格
 	CalculatePrice(ctx context.Context, in *CalculatePriceRequest, opts ...grpc.CallOption) (*CalculatePriceResponse, error)
 }
@@ -90,6 +92,15 @@ func (c *medicalAdviceServiceClient) SearchPlan(ctx context.Context, in *SearchP
 	return out, nil
 }
 
+func (c *medicalAdviceServiceClient) GetExternalTreatExecPlanList(ctx context.Context, in *ExternalTreatExecPlanRequest, opts ...grpc.CallOption) (*GetExternalTreatExecPlanResponse, error) {
+	out := new(GetExternalTreatExecPlanResponse)
+	err := c.cc.Invoke(ctx, "/thallo.MedicalAdviceService/GetExternalTreatExecPlanList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *medicalAdviceServiceClient) CalculatePrice(ctx context.Context, in *CalculatePriceRequest, opts ...grpc.CallOption) (*CalculatePriceResponse, error) {
 	out := new(CalculatePriceResponse)
 	err := c.cc.Invoke(ctx, "/thallo.MedicalAdviceService/CalculatePrice", in, out, opts...)
@@ -113,6 +124,8 @@ type MedicalAdviceServiceServer interface {
 	GetPlans(context.Context, *GetPlansRequest) (*GetPlansResponse, error)
 	// 搜索外治方案
 	SearchPlan(context.Context, *SearchPlanRequest) (*SearchPlanResponse, error)
+	// 获取執行方案列表
+	GetExternalTreatExecPlanList(context.Context, *ExternalTreatExecPlanRequest) (*GetExternalTreatExecPlanResponse, error)
 	// 计算价格
 	CalculatePrice(context.Context, *CalculatePriceRequest) (*CalculatePriceResponse, error)
 	mustEmbedUnimplementedMedicalAdviceServiceServer()
@@ -136,6 +149,9 @@ func (UnimplementedMedicalAdviceServiceServer) GetPlans(context.Context, *GetPla
 }
 func (UnimplementedMedicalAdviceServiceServer) SearchPlan(context.Context, *SearchPlanRequest) (*SearchPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SearchPlan not implemented")
+}
+func (UnimplementedMedicalAdviceServiceServer) GetExternalTreatExecPlanList(context.Context, *ExternalTreatExecPlanRequest) (*GetExternalTreatExecPlanResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetExternalTreatExecPlanList not implemented")
 }
 func (UnimplementedMedicalAdviceServiceServer) CalculatePrice(context.Context, *CalculatePriceRequest) (*CalculatePriceResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CalculatePrice not implemented")
@@ -243,6 +259,24 @@ func _MedicalAdviceService_SearchPlan_Handler(srv interface{}, ctx context.Conte
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MedicalAdviceService_GetExternalTreatExecPlanList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ExternalTreatExecPlanRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalAdviceServiceServer).GetExternalTreatExecPlanList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.MedicalAdviceService/GetExternalTreatExecPlanList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalAdviceServiceServer).GetExternalTreatExecPlanList(ctx, req.(*ExternalTreatExecPlanRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _MedicalAdviceService_CalculatePrice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(CalculatePriceRequest)
 	if err := dec(in); err != nil {
@@ -287,6 +321,10 @@ var MedicalAdviceService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "SearchPlan",
 			Handler:    _MedicalAdviceService_SearchPlan_Handler,
+		},
+		{
+			MethodName: "GetExternalTreatExecPlanList",
+			Handler:    _MedicalAdviceService_GetExternalTreatExecPlanList_Handler,
 		},
 		{
 			MethodName: "CalculatePrice",
