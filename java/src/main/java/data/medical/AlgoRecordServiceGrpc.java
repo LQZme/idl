@@ -173,6 +173,37 @@ public final class AlgoRecordServiceGrpc {
     return getSubAlgoReceiveFinishMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.AlgoRecord.CommitDZHCRequest,
+      com.google.protobuf.Empty> getCommitDZHCMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CommitDZHC",
+      requestType = data.medical.AlgoRecord.CommitDZHCRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.AlgoRecord.CommitDZHCRequest,
+      com.google.protobuf.Empty> getCommitDZHCMethod() {
+    io.grpc.MethodDescriptor<data.medical.AlgoRecord.CommitDZHCRequest, com.google.protobuf.Empty> getCommitDZHCMethod;
+    if ((getCommitDZHCMethod = AlgoRecordServiceGrpc.getCommitDZHCMethod) == null) {
+      synchronized (AlgoRecordServiceGrpc.class) {
+        if ((getCommitDZHCMethod = AlgoRecordServiceGrpc.getCommitDZHCMethod) == null) {
+          AlgoRecordServiceGrpc.getCommitDZHCMethod = getCommitDZHCMethod =
+              io.grpc.MethodDescriptor.<data.medical.AlgoRecord.CommitDZHCRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CommitDZHC"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.AlgoRecord.CommitDZHCRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new AlgoRecordServiceMethodDescriptorSupplier("CommitDZHC"))
+              .build();
+        }
+      }
+    }
+    return getCommitDZHCMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -274,6 +305,16 @@ public final class AlgoRecordServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSubAlgoReceiveFinishMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 请求多诊和参算法
+     * </pre>
+     */
+    public void commitDZHC(data.medical.AlgoRecord.CommitDZHCRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCommitDZHCMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -311,6 +352,13 @@ public final class AlgoRecordServiceGrpc {
                 data.medical.AlgoRecord.AlgoReceiveFinishRequest,
                 data.medical.AlgoRecord.AlgoReceiveFinishResponse>(
                   this, METHODID_SUB_ALGO_RECEIVE_FINISH)))
+          .addMethod(
+            getCommitDZHCMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.AlgoRecord.CommitDZHCRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_COMMIT_DZHC)))
           .build();
     }
   }
@@ -386,6 +434,17 @@ public final class AlgoRecordServiceGrpc {
       io.grpc.stub.ClientCalls.asyncServerStreamingCall(
           getChannel().newCall(getSubAlgoReceiveFinishMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 请求多诊和参算法
+     * </pre>
+     */
+    public void commitDZHC(data.medical.AlgoRecord.CommitDZHCRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCommitDZHCMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -455,6 +514,16 @@ public final class AlgoRecordServiceGrpc {
       return io.grpc.stub.ClientCalls.blockingServerStreamingCall(
           getChannel(), getSubAlgoReceiveFinishMethod(), getCallOptions(), request);
     }
+
+    /**
+     * <pre>
+     * 请求多诊和参算法
+     * </pre>
+     */
+    public com.google.protobuf.Empty commitDZHC(data.medical.AlgoRecord.CommitDZHCRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCommitDZHCMethod(), getCallOptions(), request);
+    }
   }
 
   /**
@@ -517,6 +586,17 @@ public final class AlgoRecordServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getQueryTAlgoRecordInfoMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 请求多诊和参算法
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> commitDZHC(
+        data.medical.AlgoRecord.CommitDZHCRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCommitDZHCMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_TALGO_RECORD = 0;
@@ -524,6 +604,7 @@ public final class AlgoRecordServiceGrpc {
   private static final int METHODID_UPDATE_TALGO_RECORD = 2;
   private static final int METHODID_QUERY_TALGO_RECORD_INFO = 3;
   private static final int METHODID_SUB_ALGO_RECEIVE_FINISH = 4;
+  private static final int METHODID_COMMIT_DZHC = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -561,6 +642,10 @@ public final class AlgoRecordServiceGrpc {
         case METHODID_SUB_ALGO_RECEIVE_FINISH:
           serviceImpl.subAlgoReceiveFinish((data.medical.AlgoRecord.AlgoReceiveFinishRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.AlgoRecord.AlgoReceiveFinishResponse>) responseObserver);
+          break;
+        case METHODID_COMMIT_DZHC:
+          serviceImpl.commitDZHC((data.medical.AlgoRecord.CommitDZHCRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -628,6 +713,7 @@ public final class AlgoRecordServiceGrpc {
               .addMethod(getUpdateTAlgoRecordMethod())
               .addMethod(getQueryTAlgoRecordInfoMethod())
               .addMethod(getSubAlgoReceiveFinishMethod())
+              .addMethod(getCommitDZHCMethod())
               .build();
         }
       }
