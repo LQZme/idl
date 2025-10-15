@@ -197,6 +197,22 @@
         }
       }
     },
+    "medicalDZHCFinishResponse": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "1.算法分析中 2.算法分析完成 3.算法分析失败 4.报告生成中  5.报告生成完成 6.报告生成完成"
+        },
+        "pdfUrl": {
+          "type": "string"
+        },
+        "outpatientNo": {
+          "type": "string"
+        }
+      }
+    },
     "medicalListAlgoRecordResponse": {
       "type": "object",
       "properties": {
