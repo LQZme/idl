@@ -42,6 +42,8 @@ service AlgoRecordService {
   rpc subAlgoReceiveFinish (AlgoReceiveFinishRequest) returns (stream AlgoReceiveFinishResponse) {};
   // 请求多诊和参算法
   rpc CommitDZHC (CommitDZHCRequest) returns (google.protobuf.Empty) {};
+  //查询多诊和参状态结果
+  rpc CommitDZHC (CommitDZHCRequest) returns (DZHCFinishResponse) {};
 }
 message CommitDZHCRequest {
   string outpatientNo = 1;
@@ -52,6 +54,13 @@ message AlgoReceiveFinishRequest {
 message AlgoReceiveFinishResponse {
   string checkId = 1;
   string algoVersion = 2;
+
+}
+message DZHCFinishResponse {
+   //1.算法分析中 2.算法分析完成 3.算法分析失败 4.报告生成中  5.报告生成完成 6.报告生成完成
+  int32 status = 1;
+  string pdfUrl = 2;
+  string outpatientNo = 2;
 
 }
 message TAlgoRecord {
