@@ -43,7 +43,7 @@ service AlgoRecordService {
   // 请求多诊和参算法
   rpc CommitDZHC (CommitDZHCRequest) returns (google.protobuf.Empty) {};
   //查询多诊和参状态结果
-  rpc CommitDZHC (CommitDZHCRequest) returns (DZHCFinishResponse) {};
+  rpc QueryDZHC (CommitDZHCRequest) returns (DZHCFinishResponse) {};
 }
 message CommitDZHCRequest {
   string outpatientNo = 1;
