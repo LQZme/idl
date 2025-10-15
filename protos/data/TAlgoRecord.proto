@@ -60,7 +60,7 @@ message DZHCFinishResponse {
    //1.算法分析中 2.算法分析完成 3.算法分析失败 4.报告生成中  5.报告生成完成 6.报告生成完成
   int32 status = 1;
   string pdfUrl = 2;
-  string outpatientNo = 2;
+  string outpatientNo = 3;
 
 }
 message TAlgoRecord {
