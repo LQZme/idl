@@ -11350,6 +11350,43 @@
 				]
 			}
 		},
+		"/v1/external_treatment_medical_advice/search_ids": {
+			"get": {
+				"operationId": "MedicalAdviceService_GetExternalTreatExecPlanList",
+				"parameters": [
+					{
+						"collectionFormat": "multi",
+						"description": "方案编码",
+						"in": "query",
+						"items": {
+							"format": "int32",
+							"type": "integer"
+						},
+						"name": "id",
+						"required": false,
+						"type": "array"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloGetExternalTreatExecPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取執行方案列表",
+				"tags": [
+					"MedicalAdviceService"
+				]
+			}
+		},
 		"/v1/external_treatment_medical_advice/{id}": {
 			"delete": {
 				"operationId": "MedicalAdviceService_Delete",
@@ -25187,6 +25224,32 @@
 				},
 				"knowledge": {
 					"$ref": "#/definitions/thalloGetExecRecordResponseknowledge"
+				}
+			},
+			"type": "object"
+		},
+		"GetExternalTreatExecPlanResponseGetExternalTreatExecPlanListItem": {
+			"properties": {
+				"callBackUse": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"hisCode": {
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"planInfo": {
+					"type": "string"
+				},
+				"projectId": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"projectName": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -58856,6 +58919,18 @@
 				"taboo": {
 					"title": "禁忌",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloGetExternalTreatExecPlanResponse": {
+			"properties": {
+				"list": {
+					"items": {
+						"$ref": "#/definitions/GetExternalTreatExecPlanResponseGetExternalTreatExecPlanListItem",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
