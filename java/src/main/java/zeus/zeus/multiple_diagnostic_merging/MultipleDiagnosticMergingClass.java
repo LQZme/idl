@@ -3594,6 +3594,558 @@ public final class MultipleDiagnosticMergingClass {
 
   }
 
+  public interface CreateReportRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.multiple_diagnostic_merging.CreateReportRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string outpatient_no = 1;</code>
+     * @return The outpatientNo.
+     */
+    java.lang.String getOutpatientNo();
+    /**
+     * <code>string outpatient_no = 1;</code>
+     * @return The bytes for outpatientNo.
+     */
+    com.google.protobuf.ByteString
+        getOutpatientNoBytes();
+  }
+  /**
+   * Protobuf type {@code zeus.multiple_diagnostic_merging.CreateReportRequest}
+   */
+  public static final class CreateReportRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.multiple_diagnostic_merging.CreateReportRequest)
+      CreateReportRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CreateReportRequest.newBuilder() to construct.
+    private CreateReportRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CreateReportRequest() {
+      outpatientNo_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CreateReportRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.internal_static_zeus_multiple_diagnostic_merging_CreateReportRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.internal_static_zeus_multiple_diagnostic_merging_CreateReportRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest.class, zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest.Builder.class);
+    }
+
+    public static final int OUTPATIENT_NO_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object outpatientNo_ = "";
+    /**
+     * <code>string outpatient_no = 1;</code>
+     * @return The outpatientNo.
+     */
+    @java.lang.Override
+    public java.lang.String getOutpatientNo() {
+      java.lang.Object ref = outpatientNo_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        outpatientNo_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string outpatient_no = 1;</code>
+     * @return The bytes for outpatientNo.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOutpatientNoBytes() {
+      java.lang.Object ref = outpatientNo_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        outpatientNo_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, outpatientNo_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, outpatientNo_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest)) {
+        return super.equals(obj);
+      }
+      zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest other = (zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest) obj;
+
+      if (!getOutpatientNo()
+          .equals(other.getOutpatientNo())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + OUTPATIENT_NO_FIELD_NUMBER;
+      hash = (53 * hash) + getOutpatientNo().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.multiple_diagnostic_merging.CreateReportRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.multiple_diagnostic_merging.CreateReportRequest)
+        zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.internal_static_zeus_multiple_diagnostic_merging_CreateReportRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.internal_static_zeus_multiple_diagnostic_merging_CreateReportRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest.class, zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest.Builder.class);
+      }
+
+      // Construct using zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        outpatientNo_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.internal_static_zeus_multiple_diagnostic_merging_CreateReportRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest getDefaultInstanceForType() {
+        return zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest build() {
+        zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest buildPartial() {
+        zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest result = new zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.outpatientNo_ = outpatientNo_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest) {
+          return mergeFrom((zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest other) {
+        if (other == zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest.getDefaultInstance()) return this;
+        if (!other.getOutpatientNo().isEmpty()) {
+          outpatientNo_ = other.outpatientNo_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                outpatientNo_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object outpatientNo_ = "";
+      /**
+       * <code>string outpatient_no = 1;</code>
+       * @return The outpatientNo.
+       */
+      public java.lang.String getOutpatientNo() {
+        java.lang.Object ref = outpatientNo_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          outpatientNo_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string outpatient_no = 1;</code>
+       * @return The bytes for outpatientNo.
+       */
+      public com.google.protobuf.ByteString
+          getOutpatientNoBytes() {
+        java.lang.Object ref = outpatientNo_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          outpatientNo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string outpatient_no = 1;</code>
+       * @param value The outpatientNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientNo(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        outpatientNo_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string outpatient_no = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOutpatientNo() {
+        outpatientNo_ = getDefaultInstance().getOutpatientNo();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string outpatient_no = 1;</code>
+       * @param value The bytes for outpatientNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientNoBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        outpatientNo_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.multiple_diagnostic_merging.CreateReportRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.multiple_diagnostic_merging.CreateReportRequest)
+    private static final zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest();
+    }
+
+    public static zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CreateReportRequest>
+        PARSER = new com.google.protobuf.AbstractParser<CreateReportRequest>() {
+      @java.lang.Override
+      public CreateReportRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CreateReportRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CreateReportRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_multiple_diagnostic_merging_GetLastChecksStatusRequest_descriptor;
   private static final 
@@ -3614,6 +4166,11 @@ public final class MultipleDiagnosticMergingClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_zeus_multiple_diagnostic_merging_MedicalRecord_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_multiple_diagnostic_merging_CreateReportRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_multiple_diagnostic_merging_CreateReportRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -3626,32 +4183,38 @@ public final class MultipleDiagnosticMergingClass {
       "\nBzeus/multiple_diagnostic_merging/multi" +
       "ple_diagnostic_merging.proto\022 zeus.multi" +
       "ple_diagnostic_merging\032\034google/api/annot" +
-      "ations.proto\"G\n\032GetLastChecksStatusReque" +
-      "st\022\022\n\npatient_id\030\001 \001(\t\022\025\n\routpatient_no\030" +
-      "\002 \001(\t\"\232\001\n\033GetLastChecksStatusResponse\022:\n" +
-      "\005items\030\001 \003(\0132+.zeus.multiple_diagnostic_" +
-      "merging.CheckInfo\022?\n\006record\030\002 \001(\0132/.zeus" +
-      ".multiple_diagnostic_merging.MedicalReco" +
-      "rd\"g\n\tCheckInfo\022\021\n\tcheck_ids\030\001 \003(\t\022\016\n\006st" +
-      "atus\030\002 \001(\003\022\031\n\021inspect_type_code\030\003 \001(\t\022\034\n" +
-      "\024inspect_project_code\030\004 \001(\t\"Z\n\rMedicalRe" +
-      "cord\022\031\n\021systolic_pressure\030\001 \001(\003\022\032\n\022diast" +
-      "olic_pressure\030\002 \001(\003\022\022\n\nheart_rate\030\003 \001(\0032" +
-      "\336\001\n MultipleDiagnosticMergingService\022\271\001\n" +
-      "\rGetLastChecks\022<.zeus.multiple_diagnosti" +
-      "c_merging.GetLastChecksStatusRequest\032=.z" +
-      "eus.multiple_diagnostic_merging.GetLastC" +
-      "hecksStatusResponse\"+\202\323\344\223\002%\022#/v1/multipl" +
-      "e_diagnostic/last_checksB\206\001\n zeus.multip" +
-      "le_diagnostic_mergingB\036MultipleDiagnosti" +
-      "cMergingClassZBgitlab.yzygs.com/physicia" +
-      "n/idl/go/zeus/multiple_diagnostic_mergin" +
-      "gb\006proto3"
+      "ations.proto\032\033google/protobuf/empty.prot" +
+      "o\"G\n\032GetLastChecksStatusRequest\022\022\n\npatie" +
+      "nt_id\030\001 \001(\t\022\025\n\routpatient_no\030\002 \001(\t\"\232\001\n\033G" +
+      "etLastChecksStatusResponse\022:\n\005items\030\001 \003(" +
+      "\0132+.zeus.multiple_diagnostic_merging.Che" +
+      "ckInfo\022?\n\006record\030\002 \001(\0132/.zeus.multiple_d" +
+      "iagnostic_merging.MedicalRecord\"g\n\tCheck" +
+      "Info\022\021\n\tcheck_ids\030\001 \003(\t\022\016\n\006status\030\002 \001(\003\022" +
+      "\031\n\021inspect_type_code\030\003 \001(\t\022\034\n\024inspect_pr" +
+      "oject_code\030\004 \001(\t\"Z\n\rMedicalRecord\022\031\n\021sys" +
+      "tolic_pressure\030\001 \001(\003\022\032\n\022diastolic_pressu" +
+      "re\030\002 \001(\003\022\022\n\nheart_rate\030\003 \001(\003\",\n\023CreateRe" +
+      "portRequest\022\025\n\routpatient_no\030\001 \001(\t2\346\002\n M" +
+      "ultipleDiagnosticMergingService\022\271\001\n\rGetL" +
+      "astChecks\022<.zeus.multiple_diagnostic_mer" +
+      "ging.GetLastChecksStatusRequest\032=.zeus.m" +
+      "ultiple_diagnostic_merging.GetLastChecks" +
+      "StatusResponse\"+\202\323\344\223\002%\022#/v1/multiple_dia" +
+      "gnostic/last_checks\022\205\001\n\014CreateReport\0225.z" +
+      "eus.multiple_diagnostic_merging.CreateRe" +
+      "portRequest\032\026.google.protobuf.Empty\"&\202\323\344" +
+      "\223\002 \022\036/v1/multiple_diagnostic/reportB\206\001\n " +
+      "zeus.multiple_diagnostic_mergingB\036Multip" +
+      "leDiagnosticMergingClassZBgitlab.yzygs.c" +
+      "om/physician/idl/go/zeus/multiple_diagno" +
+      "stic_mergingb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.api.AnnotationsProto.getDescriptor(),
+          com.google.protobuf.EmptyProto.getDescriptor(),
         });
     internal_static_zeus_multiple_diagnostic_merging_GetLastChecksStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -3677,12 +4240,19 @@ public final class MultipleDiagnosticMergingClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_multiple_diagnostic_merging_MedicalRecord_descriptor,
         new java.lang.String[] { "SystolicPressure", "DiastolicPressure", "HeartRate", });
+    internal_static_zeus_multiple_diagnostic_merging_CreateReportRequest_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_zeus_multiple_diagnostic_merging_CreateReportRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_multiple_diagnostic_merging_CreateReportRequest_descriptor,
+        new java.lang.String[] { "OutpatientNo", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     com.google.api.AnnotationsProto.getDescriptor();
+    com.google.protobuf.EmptyProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

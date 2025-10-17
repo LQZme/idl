@@ -49,6 +49,37 @@ public final class MultipleDiagnosticMergingServiceGrpc {
     return getGetLastChecksMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest,
+      com.google.protobuf.Empty> getCreateReportMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreateReport",
+      requestType = zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest,
+      com.google.protobuf.Empty> getCreateReportMethod() {
+    io.grpc.MethodDescriptor<zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest, com.google.protobuf.Empty> getCreateReportMethod;
+    if ((getCreateReportMethod = MultipleDiagnosticMergingServiceGrpc.getCreateReportMethod) == null) {
+      synchronized (MultipleDiagnosticMergingServiceGrpc.class) {
+        if ((getCreateReportMethod = MultipleDiagnosticMergingServiceGrpc.getCreateReportMethod) == null) {
+          MultipleDiagnosticMergingServiceGrpc.getCreateReportMethod = getCreateReportMethod =
+              io.grpc.MethodDescriptor.<zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateReport"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new MultipleDiagnosticMergingServiceMethodDescriptorSupplier("CreateReport"))
+              .build();
+        }
+      }
+    }
+    return getCreateReportMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -110,6 +141,16 @@ public final class MultipleDiagnosticMergingServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetLastChecksMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 生成多诊合参报告
+     * </pre>
+     */
+    public void createReport(zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateReportMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -119,6 +160,13 @@ public final class MultipleDiagnosticMergingServiceGrpc {
                 zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetLastChecksStatusRequest,
                 zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetLastChecksStatusResponse>(
                   this, METHODID_GET_LAST_CHECKS)))
+          .addMethod(
+            getCreateReportMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_CREATE_REPORT)))
           .build();
     }
   }
@@ -150,6 +198,17 @@ public final class MultipleDiagnosticMergingServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetLastChecksMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 生成多诊合参报告
+     * </pre>
+     */
+    public void createReport(zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreateReportMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -177,6 +236,16 @@ public final class MultipleDiagnosticMergingServiceGrpc {
     public zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetLastChecksStatusResponse getLastChecks(zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetLastChecksStatusRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetLastChecksMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 生成多诊合参报告
+     * </pre>
+     */
+    public com.google.protobuf.Empty createReport(zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreateReportMethod(), getCallOptions(), request);
     }
   }
 
@@ -207,9 +276,21 @@ public final class MultipleDiagnosticMergingServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetLastChecksMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 生成多诊合参报告
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createReport(
+        zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreateReportMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_LAST_CHECKS = 0;
+  private static final int METHODID_CREATE_REPORT = 1;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -231,6 +312,10 @@ public final class MultipleDiagnosticMergingServiceGrpc {
         case METHODID_GET_LAST_CHECKS:
           serviceImpl.getLastChecks((zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetLastChecksStatusRequest) request,
               (io.grpc.stub.StreamObserver<zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetLastChecksStatusResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_REPORT:
+          serviceImpl.createReport((zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -294,6 +379,7 @@ public final class MultipleDiagnosticMergingServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new MultipleDiagnosticMergingServiceFileDescriptorSupplier())
               .addMethod(getGetLastChecksMethod())
+              .addMethod(getCreateReportMethod())
               .build();
         }
       }

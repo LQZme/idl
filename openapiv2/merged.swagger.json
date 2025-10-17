@@ -19218,6 +19218,38 @@
 				]
 			}
 		},
+		"/v1/multiple_diagnostic/report": {
+			"get": {
+				"operationId": "MultipleDiagnosticMergingService_CreateReport",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "生成多诊合参报告",
+				"tags": [
+					"MultipleDiagnosticMergingService"
+				]
+			}
+		},
 		"/v1/occupation": {
 			"get": {
 				"operationId": "OccupationService_List",
