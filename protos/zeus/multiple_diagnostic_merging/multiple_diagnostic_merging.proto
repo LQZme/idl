@@ -6,6 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/multiple_diagnostic_
 option java_package = "zeus.multiple_diagnostic_merging";
 option java_outer_classname = "MultipleDiagnosticMergingClass";
 import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
 
 
 
@@ -15,6 +16,12 @@ service MultipleDiagnosticMergingService {
   rpc GetLastChecks(GetLastChecksStatusRequest) returns(GetLastChecksStatusResponse) {
     option (google.api.http) = {
       get: "/v1/multiple_diagnostic/last_checks"
+    };
+  }
+  // 生成多诊合参报告
+  rpc CreateReport(CreateReportRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/v1/multiple_diagnostic/report"
     };
   }
 }
@@ -40,4 +47,8 @@ message MedicalRecord{
   int64 systolic_pressure = 1;//收缩压
   int64 diastolic_pressure = 2;//舒张压
   int64 heart_rate = 3;//心率(次/分)
+}
+
+message CreateReportRequest {
+  string outpatient_no = 1;
 }
