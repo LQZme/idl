@@ -194,15 +194,18 @@ func request_AlgoRecordService_SubAlgoReceiveFinish_0(ctx context.Context, marsh
 
 }
 
+var (
+	filter_AlgoRecordService_CommitDZHC_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
 func request_AlgoRecordService_CommitDZHC_0(ctx context.Context, marshaler runtime.Marshaler, client AlgoRecordServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq CommitDZHCRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_AlgoRecordService_CommitDZHC_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -215,11 +218,10 @@ func local_request_AlgoRecordService_CommitDZHC_0(ctx context.Context, marshaler
 	var protoReq CommitDZHCRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_AlgoRecordService_CommitDZHC_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -228,15 +230,18 @@ func local_request_AlgoRecordService_CommitDZHC_0(ctx context.Context, marshaler
 
 }
 
+var (
+	filter_AlgoRecordService_QueryDZHC_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
 func request_AlgoRecordService_QueryDZHC_0(ctx context.Context, marshaler runtime.Marshaler, client AlgoRecordServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq CommitDZHCRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_AlgoRecordService_QueryDZHC_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -249,11 +254,10 @@ func local_request_AlgoRecordService_QueryDZHC_0(ctx context.Context, marshaler 
 	var protoReq CommitDZHCRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_AlgoRecordService_QueryDZHC_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -375,7 +379,7 @@ func RegisterAlgoRecordServiceHandlerServer(ctx context.Context, mux *runtime.Se
 		return
 	})
 
-	mux.Handle("POST", pattern_AlgoRecordService_CommitDZHC_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_AlgoRecordService_CommitDZHC_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -383,7 +387,7 @@ func RegisterAlgoRecordServiceHandlerServer(ctx context.Context, mux *runtime.Se
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.AlgoRecordService/CommitDZHC", runtime.WithHTTPPathPattern("/data.medical.AlgoRecordService/CommitDZHC"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.AlgoRecordService/CommitDZHC", runtime.WithHTTPPathPattern("/v1/algo/commitdzhc"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -400,7 +404,7 @@ func RegisterAlgoRecordServiceHandlerServer(ctx context.Context, mux *runtime.Se
 
 	})
 
-	mux.Handle("POST", pattern_AlgoRecordService_QueryDZHC_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_AlgoRecordService_QueryDZHC_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -408,7 +412,7 @@ func RegisterAlgoRecordServiceHandlerServer(ctx context.Context, mux *runtime.Se
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.AlgoRecordService/QueryDZHC", runtime.WithHTTPPathPattern("/data.medical.AlgoRecordService/QueryDZHC"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.AlgoRecordService/QueryDZHC", runtime.WithHTTPPathPattern("/v1/algo/querydzhc"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -576,13 +580,13 @@ func RegisterAlgoRecordServiceHandlerClient(ctx context.Context, mux *runtime.Se
 
 	})
 
-	mux.Handle("POST", pattern_AlgoRecordService_CommitDZHC_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_AlgoRecordService_CommitDZHC_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.AlgoRecordService/CommitDZHC", runtime.WithHTTPPathPattern("/data.medical.AlgoRecordService/CommitDZHC"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.AlgoRecordService/CommitDZHC", runtime.WithHTTPPathPattern("/v1/algo/commitdzhc"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -598,13 +602,13 @@ func RegisterAlgoRecordServiceHandlerClient(ctx context.Context, mux *runtime.Se
 
 	})
 
-	mux.Handle("POST", pattern_AlgoRecordService_QueryDZHC_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_AlgoRecordService_QueryDZHC_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.AlgoRecordService/QueryDZHC", runtime.WithHTTPPathPattern("/data.medical.AlgoRecordService/QueryDZHC"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.AlgoRecordService/QueryDZHC", runtime.WithHTTPPathPattern("/v1/algo/querydzhc"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -634,9 +638,9 @@ var (
 
 	pattern_AlgoRecordService_SubAlgoReceiveFinish_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"data.medical.AlgoRecordService", "subAlgoReceiveFinish"}, ""))
 
-	pattern_AlgoRecordService_CommitDZHC_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"data.medical.AlgoRecordService", "CommitDZHC"}, ""))
+	pattern_AlgoRecordService_CommitDZHC_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "algo", "commitdzhc"}, ""))
 
-	pattern_AlgoRecordService_QueryDZHC_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"data.medical.AlgoRecordService", "QueryDZHC"}, ""))
+	pattern_AlgoRecordService_QueryDZHC_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "algo", "querydzhc"}, ""))
 )
 
 var (
