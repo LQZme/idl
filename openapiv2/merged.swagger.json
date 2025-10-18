@@ -5906,8 +5906,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/medicalCommitDZHCResponse"
 						}
 					},
 					"default": {
@@ -39493,6 +39492,18 @@
 				}
 			},
 			"title": "检查记录信息",
+			"type": "object"
+		},
+		"medicalCommitDZHCResponse": {
+			"properties": {
+				"code": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"message": {
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"medicalCreateTAlgoRecordRequest": {
