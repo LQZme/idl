@@ -41,7 +41,7 @@ service AlgoRecordService {
   // 订阅算法请求完成
   rpc subAlgoReceiveFinish (AlgoReceiveFinishRequest) returns (stream AlgoReceiveFinishResponse) {};
   // 请求多诊和参算法
-  rpc CommitDZHC (CommitDZHCRequest) returns (google.protobuf.Empty) {
+  rpc CommitDZHC (CommitDZHCRequest) returns (CommitDZHCResponse) {
      option (google.api.http) = {
         get: "/v1/algo/commitdzhc"
      };
@@ -55,6 +55,10 @@ service AlgoRecordService {
 }
 message CommitDZHCRequest {
   string outpatientNo = 1;
+}
+message CommitDZHCResponse {
+  int32 code = 1;
+  string message = 2;
 }
 message AlgoReceiveFinishRequest {
   string thirdId = 1;
