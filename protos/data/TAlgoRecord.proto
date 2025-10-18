@@ -41,9 +41,17 @@ service AlgoRecordService {
   // 订阅算法请求完成
   rpc subAlgoReceiveFinish (AlgoReceiveFinishRequest) returns (stream AlgoReceiveFinishResponse) {};
   // 请求多诊和参算法
-  rpc CommitDZHC (CommitDZHCRequest) returns (google.protobuf.Empty) {};
+  rpc CommitDZHC (CommitDZHCRequest) returns (google.protobuf.Empty) {
+     option (google.api.http) = {
+        get: "/v1/algo/commitdzhc"
+     };
+  };
   //查询多诊和参状态结果
-  rpc QueryDZHC (CommitDZHCRequest) returns (DZHCFinishResponse) {};
+  rpc QueryDZHC (CommitDZHCRequest) returns (DZHCFinishResponse) {
+     option (google.api.http) = {
+          get: "/v1/algo/querydzhc"
+     };
+  };
 }
 message CommitDZHCRequest {
   string outpatientNo = 1;
