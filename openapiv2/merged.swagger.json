@@ -5891,6 +5891,69 @@
 				]
 			}
 		},
+		"/v1/algo/commitdzhc": {
+			"get": {
+				"operationId": "AlgoRecordService_CommitDZHC",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "outpatientNo",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "请求多诊和参算法",
+				"tags": [
+					"AlgoRecordService"
+				]
+			}
+		},
+		"/v1/algo/querydzhc": {
+			"get": {
+				"operationId": "AlgoRecordService_QueryDZHC",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "outpatientNo",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalDZHCFinishResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "查询多诊和参状态结果",
+				"tags": [
+					"AlgoRecordService"
+				]
+			}
+		},
 		"/v1/algo/record": {
 			"get": {
 				"operationId": "AlgoRecordService_GetTAlgoRecord",

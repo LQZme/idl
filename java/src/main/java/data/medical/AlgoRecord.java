@@ -10644,7 +10644,7 @@ public final class AlgoRecord {
       "rtTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum" +
       "\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"B\n\026ListAlgoReco" +
       "rdResponse\022(\n\005items\030\001 \003(\0132\031.data.medical" +
-      ".TAlgoRecord2\223\006\n\021AlgoRecordService\022i\n\016Ge" +
+      ".TAlgoRecord2\310\006\n\021AlgoRecordService\022i\n\016Ge" +
       "tTAlgoRecord\022#.data.medical.GetTAlgoReco" +
       "rdRequest\032\031.data.medical.TAlgoRecord\"\027\202\323" +
       "\344\223\002\021\022\017/v1/algo/record\022\200\001\n\021CreateTAlgoRec" +
@@ -10660,12 +10660,14 @@ public final class AlgoRecord {
       "lgo/record/list:\001*\022k\n\024subAlgoReceiveFini" +
       "sh\022&.data.medical.AlgoReceiveFinishReque" +
       "st\032\'.data.medical.AlgoReceiveFinishRespo" +
-      "nse\"\0000\001\022G\n\nCommitDZHC\022\037.data.medical.Com" +
-      "mitDZHCRequest\032\026.google.protobuf.Empty\"\000" +
-      "\022P\n\tQueryDZHC\022\037.data.medical.CommitDZHCR" +
-      "equest\032 .data.medical.DZHCFinishResponse" +
-      "\"\000BB\n\014data.medicalB\nAlgoRecordZ&gitlab.y" +
-      "zygs.com/physician/idl/go/datab\006proto3"
+      "nse\"\0000\001\022b\n\nCommitDZHC\022\037.data.medical.Com" +
+      "mitDZHCRequest\032\026.google.protobuf.Empty\"\033" +
+      "\202\323\344\223\002\025\022\023/v1/algo/commitdzhc\022j\n\tQueryDZHC" +
+      "\022\037.data.medical.CommitDZHCRequest\032 .data" +
+      ".medical.DZHCFinishResponse\"\032\202\323\344\223\002\024\022\022/v1" +
+      "/algo/querydzhcBB\n\014data.medicalB\nAlgoRec" +
+      "ordZ&gitlab.yzygs.com/physician/idl/go/d" +
+      "atab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
