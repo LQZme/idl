@@ -1818,6 +1818,798 @@ public final class AlgoRecord {
 
   }
 
+  public interface DZHCFinishResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.DZHCFinishResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *1.算法分析中 2.算法分析完成 3.算法分析失败 4.报告生成中  5.报告生成完成 6.报告生成完成
+     * </pre>
+     *
+     * <code>int32 status = 1;</code>
+     * @return The status.
+     */
+    int getStatus();
+
+    /**
+     * <code>string pdfUrl = 2;</code>
+     * @return The pdfUrl.
+     */
+    java.lang.String getPdfUrl();
+    /**
+     * <code>string pdfUrl = 2;</code>
+     * @return The bytes for pdfUrl.
+     */
+    com.google.protobuf.ByteString
+        getPdfUrlBytes();
+
+    /**
+     * <code>string outpatientNo = 3;</code>
+     * @return The outpatientNo.
+     */
+    java.lang.String getOutpatientNo();
+    /**
+     * <code>string outpatientNo = 3;</code>
+     * @return The bytes for outpatientNo.
+     */
+    com.google.protobuf.ByteString
+        getOutpatientNoBytes();
+  }
+  /**
+   * Protobuf type {@code data.medical.DZHCFinishResponse}
+   */
+  public static final class DZHCFinishResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.DZHCFinishResponse)
+      DZHCFinishResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use DZHCFinishResponse.newBuilder() to construct.
+    private DZHCFinishResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private DZHCFinishResponse() {
+      pdfUrl_ = "";
+      outpatientNo_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new DZHCFinishResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.AlgoRecord.internal_static_data_medical_DZHCFinishResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.AlgoRecord.internal_static_data_medical_DZHCFinishResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.AlgoRecord.DZHCFinishResponse.class, data.medical.AlgoRecord.DZHCFinishResponse.Builder.class);
+    }
+
+    public static final int STATUS_FIELD_NUMBER = 1;
+    private int status_ = 0;
+    /**
+     * <pre>
+     *1.算法分析中 2.算法分析完成 3.算法分析失败 4.报告生成中  5.报告生成完成 6.报告生成完成
+     * </pre>
+     *
+     * <code>int32 status = 1;</code>
+     * @return The status.
+     */
+    @java.lang.Override
+    public int getStatus() {
+      return status_;
+    }
+
+    public static final int PDFURL_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object pdfUrl_ = "";
+    /**
+     * <code>string pdfUrl = 2;</code>
+     * @return The pdfUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getPdfUrl() {
+      java.lang.Object ref = pdfUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        pdfUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string pdfUrl = 2;</code>
+     * @return The bytes for pdfUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPdfUrlBytes() {
+      java.lang.Object ref = pdfUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        pdfUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OUTPATIENTNO_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object outpatientNo_ = "";
+    /**
+     * <code>string outpatientNo = 3;</code>
+     * @return The outpatientNo.
+     */
+    @java.lang.Override
+    public java.lang.String getOutpatientNo() {
+      java.lang.Object ref = outpatientNo_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        outpatientNo_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string outpatientNo = 3;</code>
+     * @return The bytes for outpatientNo.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOutpatientNoBytes() {
+      java.lang.Object ref = outpatientNo_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        outpatientNo_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (status_ != 0) {
+        output.writeInt32(1, status_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pdfUrl_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, pdfUrl_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, outpatientNo_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (status_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, status_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pdfUrl_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, pdfUrl_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, outpatientNo_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.AlgoRecord.DZHCFinishResponse)) {
+        return super.equals(obj);
+      }
+      data.medical.AlgoRecord.DZHCFinishResponse other = (data.medical.AlgoRecord.DZHCFinishResponse) obj;
+
+      if (getStatus()
+          != other.getStatus()) return false;
+      if (!getPdfUrl()
+          .equals(other.getPdfUrl())) return false;
+      if (!getOutpatientNo()
+          .equals(other.getOutpatientNo())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + getStatus();
+      hash = (37 * hash) + PDFURL_FIELD_NUMBER;
+      hash = (53 * hash) + getPdfUrl().hashCode();
+      hash = (37 * hash) + OUTPATIENTNO_FIELD_NUMBER;
+      hash = (53 * hash) + getOutpatientNo().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.AlgoRecord.DZHCFinishResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.AlgoRecord.DZHCFinishResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.AlgoRecord.DZHCFinishResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.AlgoRecord.DZHCFinishResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.AlgoRecord.DZHCFinishResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.AlgoRecord.DZHCFinishResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.AlgoRecord.DZHCFinishResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.AlgoRecord.DZHCFinishResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.AlgoRecord.DZHCFinishResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.AlgoRecord.DZHCFinishResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.AlgoRecord.DZHCFinishResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.AlgoRecord.DZHCFinishResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.AlgoRecord.DZHCFinishResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.DZHCFinishResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.DZHCFinishResponse)
+        data.medical.AlgoRecord.DZHCFinishResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.AlgoRecord.internal_static_data_medical_DZHCFinishResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.AlgoRecord.internal_static_data_medical_DZHCFinishResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.AlgoRecord.DZHCFinishResponse.class, data.medical.AlgoRecord.DZHCFinishResponse.Builder.class);
+      }
+
+      // Construct using data.medical.AlgoRecord.DZHCFinishResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        status_ = 0;
+        pdfUrl_ = "";
+        outpatientNo_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.AlgoRecord.internal_static_data_medical_DZHCFinishResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.AlgoRecord.DZHCFinishResponse getDefaultInstanceForType() {
+        return data.medical.AlgoRecord.DZHCFinishResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.AlgoRecord.DZHCFinishResponse build() {
+        data.medical.AlgoRecord.DZHCFinishResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.AlgoRecord.DZHCFinishResponse buildPartial() {
+        data.medical.AlgoRecord.DZHCFinishResponse result = new data.medical.AlgoRecord.DZHCFinishResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.AlgoRecord.DZHCFinishResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.pdfUrl_ = pdfUrl_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.outpatientNo_ = outpatientNo_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.AlgoRecord.DZHCFinishResponse) {
+          return mergeFrom((data.medical.AlgoRecord.DZHCFinishResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.AlgoRecord.DZHCFinishResponse other) {
+        if (other == data.medical.AlgoRecord.DZHCFinishResponse.getDefaultInstance()) return this;
+        if (other.getStatus() != 0) {
+          setStatus(other.getStatus());
+        }
+        if (!other.getPdfUrl().isEmpty()) {
+          pdfUrl_ = other.pdfUrl_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getOutpatientNo().isEmpty()) {
+          outpatientNo_ = other.outpatientNo_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                status_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                pdfUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                outpatientNo_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int status_ ;
+      /**
+       * <pre>
+       *1.算法分析中 2.算法分析完成 3.算法分析失败 4.报告生成中  5.报告生成完成 6.报告生成完成
+       * </pre>
+       *
+       * <code>int32 status = 1;</code>
+       * @return The status.
+       */
+      @java.lang.Override
+      public int getStatus() {
+        return status_;
+      }
+      /**
+       * <pre>
+       *1.算法分析中 2.算法分析完成 3.算法分析失败 4.报告生成中  5.报告生成完成 6.报告生成完成
+       * </pre>
+       *
+       * <code>int32 status = 1;</code>
+       * @param value The status to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStatus(int value) {
+
+        status_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *1.算法分析中 2.算法分析完成 3.算法分析失败 4.报告生成中  5.报告生成完成 6.报告生成完成
+       * </pre>
+       *
+       * <code>int32 status = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStatus() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        status_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object pdfUrl_ = "";
+      /**
+       * <code>string pdfUrl = 2;</code>
+       * @return The pdfUrl.
+       */
+      public java.lang.String getPdfUrl() {
+        java.lang.Object ref = pdfUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          pdfUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string pdfUrl = 2;</code>
+       * @return The bytes for pdfUrl.
+       */
+      public com.google.protobuf.ByteString
+          getPdfUrlBytes() {
+        java.lang.Object ref = pdfUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          pdfUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string pdfUrl = 2;</code>
+       * @param value The pdfUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPdfUrl(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        pdfUrl_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string pdfUrl = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPdfUrl() {
+        pdfUrl_ = getDefaultInstance().getPdfUrl();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string pdfUrl = 2;</code>
+       * @param value The bytes for pdfUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPdfUrlBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        pdfUrl_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object outpatientNo_ = "";
+      /**
+       * <code>string outpatientNo = 3;</code>
+       * @return The outpatientNo.
+       */
+      public java.lang.String getOutpatientNo() {
+        java.lang.Object ref = outpatientNo_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          outpatientNo_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string outpatientNo = 3;</code>
+       * @return The bytes for outpatientNo.
+       */
+      public com.google.protobuf.ByteString
+          getOutpatientNoBytes() {
+        java.lang.Object ref = outpatientNo_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          outpatientNo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string outpatientNo = 3;</code>
+       * @param value The outpatientNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientNo(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        outpatientNo_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string outpatientNo = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOutpatientNo() {
+        outpatientNo_ = getDefaultInstance().getOutpatientNo();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string outpatientNo = 3;</code>
+       * @param value The bytes for outpatientNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientNoBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        outpatientNo_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.DZHCFinishResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.DZHCFinishResponse)
+    private static final data.medical.AlgoRecord.DZHCFinishResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.AlgoRecord.DZHCFinishResponse();
+    }
+
+    public static data.medical.AlgoRecord.DZHCFinishResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<DZHCFinishResponse>
+        PARSER = new com.google.protobuf.AbstractParser<DZHCFinishResponse>() {
+      @java.lang.Override
+      public DZHCFinishResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<DZHCFinishResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<DZHCFinishResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.AlgoRecord.DZHCFinishResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface TAlgoRecordOrBuilder extends
       // @@protoc_insertion_point(interface_extends:data.medical.TAlgoRecord)
       com.google.protobuf.MessageOrBuilder {
@@ -9772,6 +10564,11 @@ public final class AlgoRecord {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_AlgoReceiveFinishResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_DZHCFinishResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_DZHCFinishResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_TAlgoRecord_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -9826,45 +10623,49 @@ public final class AlgoRecord {
       "\n\014outpatientNo\030\001 \001(\t\"+\n\030AlgoReceiveFinis" +
       "hRequest\022\017\n\007thirdId\030\001 \001(\t\"A\n\031AlgoReceive" +
       "FinishResponse\022\017\n\007checkId\030\001 \001(\t\022\023\n\013algoV" +
-      "ersion\030\002 \001(\t\"b\n\013TAlgoRecord\022\n\n\002id\030\001 \001(\003\022" +
-      "\017\n\007checkId\030\002 \001(\t\022\025\n\rresponseParam\030\003 \001(\t\022" +
-      "\016\n\006status\030\004 \001(\005\022\017\n\007message\030\005 \001(\t\"=\n\025GetT" +
-      "AlgoRecordRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013al" +
-      "goVersion\030\002 \001(\t\"~\n\030CreateTAlgoRecordRequ" +
-      "est\022\017\n\007algo_id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\023\n" +
-      "\013originParam\030\003 \001(\t\022\024\n\014requestParam\030\004 \001(\t" +
-      "\022\025\n\rresponseParam\030\005 \001(\t\"+\n\031CreateTAlgoRe" +
-      "cordResponse\022\016\n\006result\030\001 \001(\005\"\271\001\n\030UpdateT" +
-      "AlgoRecordRequest\022\017\n\007algo_id\030\002 \001(\003\022\017\n\007ch" +
-      "eckId\030\003 \001(\t\022\023\n\013originParam\030\004 \001(\t\022\024\n\014requ" +
-      "estParam\030\005 \001(\t\022\025\n\rresponseParam\030\006 \001(\t\022\022\n" +
-      "\ncreateTime\030\007 \001(\t\022\022\n\nupdateTime\030\010 \001(\t\022\021\n" +
-      "\trequestId\030\t \001(\t\"+\n\031UpdateTAlgoRecordRes" +
-      "ponse\022\016\n\006result\030\001 \001(\005\"}\n\027QueryTAlgoRecor" +
-      "dRequest\022\n\n\002id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\021\n" +
-      "\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pag" +
-      "eNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"B\n\026ListAlgo" +
-      "RecordResponse\022(\n\005items\030\001 \003(\0132\031.data.med" +
-      "ical.TAlgoRecord2\301\005\n\021AlgoRecordService\022i" +
-      "\n\016GetTAlgoRecord\022#.data.medical.GetTAlgo" +
-      "RecordRequest\032\031.data.medical.TAlgoRecord" +
-      "\"\027\202\323\344\223\002\021\022\017/v1/algo/record\022\200\001\n\021CreateTAlg" +
-      "oRecord\022&.data.medical.CreateTAlgoRecord" +
-      "Request\032\'.data.medical.CreateTAlgoRecord" +
-      "Response\"\032\202\323\344\223\002\024\"\017/v1/algo/record:\001*\022\200\001\n" +
-      "\021UpdateTAlgoRecord\022&.data.medical.Update" +
-      "TAlgoRecordRequest\032\'.data.medical.Update" +
-      "TAlgoRecordResponse\"\032\202\323\344\223\002\024\032\017/v1/algo/re" +
-      "cord:\001*\022\204\001\n\024QueryTAlgoRecordInfo\022%.data." +
-      "medical.QueryTAlgoRecordRequest\032$.data.m" +
-      "edical.ListAlgoRecordResponse\"\037\202\323\344\223\002\031\"\024/" +
-      "v1/algo/record/list:\001*\022k\n\024subAlgoReceive" +
-      "Finish\022&.data.medical.AlgoReceiveFinishR" +
-      "equest\032\'.data.medical.AlgoReceiveFinishR" +
-      "esponse\"\0000\001\022G\n\nCommitDZHC\022\037.data.medical" +
-      ".CommitDZHCRequest\032\026.google.protobuf.Emp" +
-      "ty\"\000BB\n\014data.medicalB\nAlgoRecordZ&gitlab" +
-      ".yzygs.com/physician/idl/go/datab\006proto3"
+      "ersion\030\002 \001(\t\"J\n\022DZHCFinishResponse\022\016\n\006st" +
+      "atus\030\001 \001(\005\022\016\n\006pdfUrl\030\002 \001(\t\022\024\n\014outpatient" +
+      "No\030\003 \001(\t\"b\n\013TAlgoRecord\022\n\n\002id\030\001 \001(\003\022\017\n\007c" +
+      "heckId\030\002 \001(\t\022\025\n\rresponseParam\030\003 \001(\t\022\016\n\006s" +
+      "tatus\030\004 \001(\005\022\017\n\007message\030\005 \001(\t\"=\n\025GetTAlgo" +
+      "RecordRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013algoVe" +
+      "rsion\030\002 \001(\t\"~\n\030CreateTAlgoRecordRequest\022" +
+      "\017\n\007algo_id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\023\n\013ori" +
+      "ginParam\030\003 \001(\t\022\024\n\014requestParam\030\004 \001(\t\022\025\n\r" +
+      "responseParam\030\005 \001(\t\"+\n\031CreateTAlgoRecord" +
+      "Response\022\016\n\006result\030\001 \001(\005\"\271\001\n\030UpdateTAlgo" +
+      "RecordRequest\022\017\n\007algo_id\030\002 \001(\003\022\017\n\007checkI" +
+      "d\030\003 \001(\t\022\023\n\013originParam\030\004 \001(\t\022\024\n\014requestP" +
+      "aram\030\005 \001(\t\022\025\n\rresponseParam\030\006 \001(\t\022\022\n\ncre" +
+      "ateTime\030\007 \001(\t\022\022\n\nupdateTime\030\010 \001(\t\022\021\n\treq" +
+      "uestId\030\t \001(\t\"+\n\031UpdateTAlgoRecordRespons" +
+      "e\022\016\n\006result\030\001 \001(\005\"}\n\027QueryTAlgoRecordReq" +
+      "uest\022\n\n\002id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\021\n\tsta" +
+      "rtTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum" +
+      "\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"B\n\026ListAlgoReco" +
+      "rdResponse\022(\n\005items\030\001 \003(\0132\031.data.medical" +
+      ".TAlgoRecord2\223\006\n\021AlgoRecordService\022i\n\016Ge" +
+      "tTAlgoRecord\022#.data.medical.GetTAlgoReco" +
+      "rdRequest\032\031.data.medical.TAlgoRecord\"\027\202\323" +
+      "\344\223\002\021\022\017/v1/algo/record\022\200\001\n\021CreateTAlgoRec" +
+      "ord\022&.data.medical.CreateTAlgoRecordRequ" +
+      "est\032\'.data.medical.CreateTAlgoRecordResp" +
+      "onse\"\032\202\323\344\223\002\024\"\017/v1/algo/record:\001*\022\200\001\n\021Upd" +
+      "ateTAlgoRecord\022&.data.medical.UpdateTAlg" +
+      "oRecordRequest\032\'.data.medical.UpdateTAlg" +
+      "oRecordResponse\"\032\202\323\344\223\002\024\032\017/v1/algo/record" +
+      ":\001*\022\204\001\n\024QueryTAlgoRecordInfo\022%.data.medi" +
+      "cal.QueryTAlgoRecordRequest\032$.data.medic" +
+      "al.ListAlgoRecordResponse\"\037\202\323\344\223\002\031\"\024/v1/a" +
+      "lgo/record/list:\001*\022k\n\024subAlgoReceiveFini" +
+      "sh\022&.data.medical.AlgoReceiveFinishReque" +
+      "st\032\'.data.medical.AlgoReceiveFinishRespo" +
+      "nse\"\0000\001\022G\n\nCommitDZHC\022\037.data.medical.Com" +
+      "mitDZHCRequest\032\026.google.protobuf.Empty\"\000" +
+      "\022P\n\tQueryDZHC\022\037.data.medical.CommitDZHCR" +
+      "equest\032 .data.medical.DZHCFinishResponse" +
+      "\"\000BB\n\014data.medicalB\nAlgoRecordZ&gitlab.y" +
+      "zygs.com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9890,50 +10691,56 @@ public final class AlgoRecord {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_AlgoReceiveFinishResponse_descriptor,
         new java.lang.String[] { "CheckId", "AlgoVersion", });
-    internal_static_data_medical_TAlgoRecord_descriptor =
+    internal_static_data_medical_DZHCFinishResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
+    internal_static_data_medical_DZHCFinishResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_DZHCFinishResponse_descriptor,
+        new java.lang.String[] { "Status", "PdfUrl", "OutpatientNo", });
+    internal_static_data_medical_TAlgoRecord_descriptor =
+      getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_TAlgoRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TAlgoRecord_descriptor,
         new java.lang.String[] { "Id", "CheckId", "ResponseParam", "Status", "Message", });
     internal_static_data_medical_GetTAlgoRecordRequest_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_data_medical_GetTAlgoRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetTAlgoRecordRequest_descriptor,
         new java.lang.String[] { "CheckId", "AlgoVersion", });
     internal_static_data_medical_CreateTAlgoRecordRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_CreateTAlgoRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTAlgoRecordRequest_descriptor,
         new java.lang.String[] { "AlgoId", "CheckId", "OriginParam", "RequestParam", "ResponseParam", });
     internal_static_data_medical_CreateTAlgoRecordResponse_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_CreateTAlgoRecordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTAlgoRecordResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_data_medical_UpdateTAlgoRecordRequest_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_data_medical_UpdateTAlgoRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTAlgoRecordRequest_descriptor,
         new java.lang.String[] { "AlgoId", "CheckId", "OriginParam", "RequestParam", "ResponseParam", "CreateTime", "UpdateTime", "RequestId", });
     internal_static_data_medical_UpdateTAlgoRecordResponse_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_data_medical_UpdateTAlgoRecordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTAlgoRecordResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_data_medical_QueryTAlgoRecordRequest_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_data_medical_QueryTAlgoRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTAlgoRecordRequest_descriptor,
         new java.lang.String[] { "Id", "CheckId", "StartTime", "EndTime", "PageNum", "PageSize", });
     internal_static_data_medical_ListAlgoRecordResponse_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_data_medical_ListAlgoRecordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListAlgoRecordResponse_descriptor,

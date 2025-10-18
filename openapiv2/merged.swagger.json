@@ -19218,6 +19218,38 @@
 				]
 			}
 		},
+		"/v1/multiple_diagnostic/report": {
+			"get": {
+				"operationId": "MultipleDiagnosticMergingService_CreateReport",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "生成多诊合参报告",
+				"tags": [
+					"MultipleDiagnosticMergingService"
+				]
+			}
+		},
 		"/v1/occupation": {
 			"get": {
 				"operationId": "OccupationService_List",
@@ -42495,6 +42527,22 @@
 				"result": {
 					"format": "int32",
 					"title": "添加结果",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"medicalDZHCFinishResponse": {
+			"properties": {
+				"outpatientNo": {
+					"type": "string"
+				},
+				"pdfUrl": {
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "1.算法分析中 2.算法分析完成 3.算法分析失败 4.报告生成中  5.报告生成完成 6.报告生成完成",
 					"type": "integer"
 				}
 			},
