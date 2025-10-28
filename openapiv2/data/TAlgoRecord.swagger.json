@@ -284,6 +284,9 @@
         },
         "outpatientNo": {
           "type": "string"
+        },
+        "message": {
+          "type": "string"
         }
       }
     },

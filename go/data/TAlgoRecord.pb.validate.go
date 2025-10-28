@@ -483,6 +483,8 @@ func (m *DZHCFinishResponse) validate(all bool) error {
 
 	// no validation rules for OutpatientNo
 
+	// no validation rules for Message
+
 	if len(errors) > 0 {
 		return DZHCFinishResponseMultiError(errors)
 	}

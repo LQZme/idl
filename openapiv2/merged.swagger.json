@@ -42640,6 +42640,9 @@
 		},
 		"medicalDZHCFinishResponse": {
 			"properties": {
+				"message": {
+					"type": "string"
+				},
 				"outpatientNo": {
 					"type": "string"
 				},
