@@ -11,7 +11,6 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -34,7 +33,7 @@ type AlgoRecordServiceClient interface {
 	// 订阅算法请求完成
 	SubAlgoReceiveFinish(ctx context.Context, in *AlgoReceiveFinishRequest, opts ...grpc.CallOption) (AlgoRecordService_SubAlgoReceiveFinishClient, error)
 	// 请求多诊和参算法
-	CommitDZHC(ctx context.Context, in *CommitDZHCRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	CommitDZHC(ctx context.Context, in *CommitDZHCRequest, opts ...grpc.CallOption) (*CommitDZHCResponse, error)
 	// 查询多诊和参状态结果
 	QueryDZHC(ctx context.Context, in *CommitDZHCRequest, opts ...grpc.CallOption) (*DZHCFinishResponse, error)
 }
@@ -115,8 +114,8 @@ func (x *algoRecordServiceSubAlgoReceiveFinishClient) Recv() (*AlgoReceiveFinish
 	return m, nil
 }
 
-func (c *algoRecordServiceClient) CommitDZHC(ctx context.Context, in *CommitDZHCRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
+func (c *algoRecordServiceClient) CommitDZHC(ctx context.Context, in *CommitDZHCRequest, opts ...grpc.CallOption) (*CommitDZHCResponse, error) {
+	out := new(CommitDZHCResponse)
 	err := c.cc.Invoke(ctx, "/data.medical.AlgoRecordService/CommitDZHC", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -148,7 +147,7 @@ type AlgoRecordServiceServer interface {
 	// 订阅算法请求完成
 	SubAlgoReceiveFinish(*AlgoReceiveFinishRequest, AlgoRecordService_SubAlgoReceiveFinishServer) error
 	// 请求多诊和参算法
-	CommitDZHC(context.Context, *CommitDZHCRequest) (*emptypb.Empty, error)
+	CommitDZHC(context.Context, *CommitDZHCRequest) (*CommitDZHCResponse, error)
 	// 查询多诊和参状态结果
 	QueryDZHC(context.Context, *CommitDZHCRequest) (*DZHCFinishResponse, error)
 	mustEmbedUnimplementedAlgoRecordServiceServer()
@@ -173,7 +172,7 @@ func (UnimplementedAlgoRecordServiceServer) QueryTAlgoRecordInfo(context.Context
 func (UnimplementedAlgoRecordServiceServer) SubAlgoReceiveFinish(*AlgoReceiveFinishRequest, AlgoRecordService_SubAlgoReceiveFinishServer) error {
 	return status.Errorf(codes.Unimplemented, "method SubAlgoReceiveFinish not implemented")
 }
-func (UnimplementedAlgoRecordServiceServer) CommitDZHC(context.Context, *CommitDZHCRequest) (*emptypb.Empty, error) {
+func (UnimplementedAlgoRecordServiceServer) CommitDZHC(context.Context, *CommitDZHCRequest) (*CommitDZHCResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CommitDZHC not implemented")
 }
 func (UnimplementedAlgoRecordServiceServer) QueryDZHC(context.Context, *CommitDZHCRequest) (*DZHCFinishResponse, error) {

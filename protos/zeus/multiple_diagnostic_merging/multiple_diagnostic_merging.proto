@@ -24,6 +24,20 @@ service MultipleDiagnosticMergingService {
       get: "/v1/multiple_diagnostic/report"
     };
   }
+  // 获取生成按钮状态
+  rpc GetIsComplyCondition(GetIsComplyConditionRequest) returns(GetIsComplyConditionResponse) {
+    option (google.api.http) = {
+      get: "/v1/multiple_diagnostic/is_comply_condition"
+    };
+  }
+}
+
+message GetIsComplyConditionRequest {
+  string outpatient_no = 2; // 门诊流水号
+}
+
+message GetIsComplyConditionResponse {
+  int64 status = 1; // 状态 -1 为满足条件 1 满足条件
 }
 
 message GetLastChecksStatusRequest {

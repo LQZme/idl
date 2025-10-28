@@ -80,6 +80,37 @@ public final class MultipleDiagnosticMergingServiceGrpc {
     return getCreateReportMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionRequest,
+      zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionResponse> getGetIsComplyConditionMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetIsComplyCondition",
+      requestType = zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionRequest.class,
+      responseType = zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionRequest,
+      zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionResponse> getGetIsComplyConditionMethod() {
+    io.grpc.MethodDescriptor<zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionRequest, zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionResponse> getGetIsComplyConditionMethod;
+    if ((getGetIsComplyConditionMethod = MultipleDiagnosticMergingServiceGrpc.getGetIsComplyConditionMethod) == null) {
+      synchronized (MultipleDiagnosticMergingServiceGrpc.class) {
+        if ((getGetIsComplyConditionMethod = MultipleDiagnosticMergingServiceGrpc.getGetIsComplyConditionMethod) == null) {
+          MultipleDiagnosticMergingServiceGrpc.getGetIsComplyConditionMethod = getGetIsComplyConditionMethod =
+              io.grpc.MethodDescriptor.<zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionRequest, zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetIsComplyCondition"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MultipleDiagnosticMergingServiceMethodDescriptorSupplier("GetIsComplyCondition"))
+              .build();
+        }
+      }
+    }
+    return getGetIsComplyConditionMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -151,6 +182,16 @@ public final class MultipleDiagnosticMergingServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateReportMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 获取生成按钮状态
+     * </pre>
+     */
+    public void getIsComplyCondition(zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionRequest request,
+        io.grpc.stub.StreamObserver<zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetIsComplyConditionMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -167,6 +208,13 @@ public final class MultipleDiagnosticMergingServiceGrpc {
                 zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_CREATE_REPORT)))
+          .addMethod(
+            getGetIsComplyConditionMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionRequest,
+                zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionResponse>(
+                  this, METHODID_GET_IS_COMPLY_CONDITION)))
           .build();
     }
   }
@@ -209,6 +257,17 @@ public final class MultipleDiagnosticMergingServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateReportMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 获取生成按钮状态
+     * </pre>
+     */
+    public void getIsComplyCondition(zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionRequest request,
+        io.grpc.stub.StreamObserver<zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetIsComplyConditionMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -246,6 +305,16 @@ public final class MultipleDiagnosticMergingServiceGrpc {
     public com.google.protobuf.Empty createReport(zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateReportMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取生成按钮状态
+     * </pre>
+     */
+    public zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionResponse getIsComplyCondition(zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetIsComplyConditionMethod(), getCallOptions(), request);
     }
   }
 
@@ -287,10 +356,22 @@ public final class MultipleDiagnosticMergingServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateReportMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取生成按钮状态
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionResponse> getIsComplyCondition(
+        zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetIsComplyConditionMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_LAST_CHECKS = 0;
   private static final int METHODID_CREATE_REPORT = 1;
+  private static final int METHODID_GET_IS_COMPLY_CONDITION = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -316,6 +397,10 @@ public final class MultipleDiagnosticMergingServiceGrpc {
         case METHODID_CREATE_REPORT:
           serviceImpl.createReport((zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.CreateReportRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_GET_IS_COMPLY_CONDITION:
+          serviceImpl.getIsComplyCondition((zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionRequest) request,
+              (io.grpc.stub.StreamObserver<zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingClass.GetIsComplyConditionResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -380,6 +465,7 @@ public final class MultipleDiagnosticMergingServiceGrpc {
               .setSchemaDescriptor(new MultipleDiagnosticMergingServiceFileDescriptorSupplier())
               .addMethod(getGetLastChecksMethod())
               .addMethod(getCreateReportMethod())
+              .addMethod(getGetIsComplyConditionMethod())
               .build();
         }
       }
