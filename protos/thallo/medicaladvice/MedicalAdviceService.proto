@@ -47,7 +47,12 @@ service MedicalAdviceService {
       get: "/v1/external_treatment_medical_advice/search"
     };
   };
-
+  // 获取執行方案列表
+  rpc GetExternalTreatExecPlanList(ExternalTreatExecPlanRequest) returns (GetExternalTreatExecPlanResponse) {
+     option (google.api.http) = {
+        get: "/v1/external_treatment_medical_advice/search_ids"
+      };
+  };
   //计算价格
   rpc CalculatePrice(CalculatePriceRequest) returns (CalculatePriceResponse) {
     option (google.api.http) = {
@@ -56,7 +61,23 @@ service MedicalAdviceService {
     };
   };
 }
+message ExternalTreatExecPlanRequest {
+  // 方案编码
+  repeated int32 id = 1;
+}
+message GetExternalTreatExecPlanResponse{
 
+  repeated GetExternalTreatExecPlanListItem list = 1;
+
+  message GetExternalTreatExecPlanListItem{
+    int32   id = 1;
+    int32   projectId = 2;
+    string  projectName = 3;
+    string  hisCode = 4;
+    string  planInfo = 5;
+    int32  callBackUse = 6;
+  }
+}
 message CalculatePriceRequest{
   //机构编码
   string mechanism_code = 1;

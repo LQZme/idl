@@ -5891,6 +5891,68 @@
 				]
 			}
 		},
+		"/v1/algo/commitdzhc": {
+			"get": {
+				"operationId": "AlgoRecordService_CommitDZHC",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "outpatientNo",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalCommitDZHCResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "请求多诊和参算法",
+				"tags": [
+					"AlgoRecordService"
+				]
+			}
+		},
+		"/v1/algo/querydzhc": {
+			"get": {
+				"operationId": "AlgoRecordService_QueryDZHC",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "outpatientNo",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalDZHCFinishResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "查询多诊和参状态结果",
+				"tags": [
+					"AlgoRecordService"
+				]
+			}
+		},
 		"/v1/algo/record": {
 			"get": {
 				"operationId": "AlgoRecordService_GetTAlgoRecord",
@@ -11345,6 +11407,43 @@
 					}
 				},
 				"summary": "搜索外治方案",
+				"tags": [
+					"MedicalAdviceService"
+				]
+			}
+		},
+		"/v1/external_treatment_medical_advice/search_ids": {
+			"get": {
+				"operationId": "MedicalAdviceService_GetExternalTreatExecPlanList",
+				"parameters": [
+					{
+						"collectionFormat": "multi",
+						"description": "方案编码",
+						"in": "query",
+						"items": {
+							"format": "int32",
+							"type": "integer"
+						},
+						"name": "id",
+						"required": false,
+						"type": "array"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloGetExternalTreatExecPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取執行方案列表",
 				"tags": [
 					"MedicalAdviceService"
 				]
@@ -19142,6 +19241,38 @@
 				]
 			}
 		},
+		"/v1/multiple_diagnostic/is_comply_condition": {
+			"get": {
+				"operationId": "MultipleDiagnosticMergingService_GetIsComplyCondition",
+				"parameters": [
+					{
+						"description": "门诊流水号",
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/multiple_diagnostic_mergingGetIsComplyConditionResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取生成按钮状态",
+				"tags": [
+					"MultipleDiagnosticMergingService"
+				]
+			}
+		},
 		"/v1/multiple_diagnostic/last_checks": {
 			"get": {
 				"operationId": "MultipleDiagnosticMergingService_GetLastChecks",
@@ -19176,6 +19307,38 @@
 					}
 				},
 				"summary": "获取最近一次各检查结果",
+				"tags": [
+					"MultipleDiagnosticMergingService"
+				]
+			}
+		},
+		"/v1/multiple_diagnostic/report": {
+			"get": {
+				"operationId": "MultipleDiagnosticMergingService_CreateReport",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "生成多诊合参报告",
 				"tags": [
 					"MultipleDiagnosticMergingService"
 				]
@@ -25187,6 +25350,32 @@
 				},
 				"knowledge": {
 					"$ref": "#/definitions/thalloGetExecRecordResponseknowledge"
+				}
+			},
+			"type": "object"
+		},
+		"GetExternalTreatExecPlanResponseGetExternalTreatExecPlanListItem": {
+			"properties": {
+				"callBackUse": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"hisCode": {
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"planInfo": {
+					"type": "string"
+				},
+				"projectId": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"projectName": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -39337,6 +39526,18 @@
 			"title": "检查记录信息",
 			"type": "object"
 		},
+		"medicalCommitDZHCResponse": {
+			"properties": {
+				"code": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"message": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"medicalCreateTAlgoRecordRequest": {
 			"properties": {
 				"algo_id": {
@@ -42432,6 +42633,25 @@
 				"result": {
 					"format": "int32",
 					"title": "添加结果",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"medicalDZHCFinishResponse": {
+			"properties": {
+				"message": {
+					"type": "string"
+				},
+				"outpatientNo": {
+					"type": "string"
+				},
+				"pdfUrl": {
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "1.算法分析中 2.算法分析完成 3.算法分析失败 4.报告生成中  5.报告生成完成 6.报告生成完成",
 					"type": "integer"
 				}
 			},
@@ -51936,6 +52156,16 @@
 			},
 			"type": "object"
 		},
+		"multiple_diagnostic_mergingGetIsComplyConditionResponse": {
+			"properties": {
+				"status": {
+					"format": "int64",
+					"title": "状态 -1 为满足条件 1 满足条件",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"multiple_diagnostic_mergingGetLastChecksStatusResponse": {
 			"properties": {
 				"items": {
@@ -58856,6 +59086,18 @@
 				"taboo": {
 					"title": "禁忌",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloGetExternalTreatExecPlanResponse": {
+			"properties": {
+				"list": {
+					"items": {
+						"$ref": "#/definitions/GetExternalTreatExecPlanResponseGetExternalTreatExecPlanListItem",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"

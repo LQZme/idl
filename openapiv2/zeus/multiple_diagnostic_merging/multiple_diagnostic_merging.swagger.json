@@ -16,6 +16,38 @@
     "application/json"
   ],
   "paths": {
+    "/v1/multiple_diagnostic/is_comply_condition": {
+      "get": {
+        "summary": "获取生成按钮状态",
+        "operationId": "MultipleDiagnosticMergingService_GetIsComplyCondition",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/multiple_diagnostic_mergingGetIsComplyConditionResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "outpatient_no",
+            "description": "门诊流水号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MultipleDiagnosticMergingService"
+        ]
+      }
+    },
     "/v1/multiple_diagnostic/last_checks": {
       "get": {
         "summary": "获取最近一次各检查结果",
@@ -54,6 +86,38 @@
           "MultipleDiagnosticMergingService"
         ]
       }
+    },
+    "/v1/multiple_diagnostic/report": {
+      "get": {
+        "summary": "生成多诊合参报告",
+        "operationId": "MultipleDiagnosticMergingService_CreateReport",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "outpatient_no",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MultipleDiagnosticMergingService"
+        ]
+      }
     }
   },
   "definitions": {
@@ -79,6 +143,16 @@
         "inspect_project_code": {
           "type": "string",
           "title": "检查项目编码"
+        }
+      }
+    },
+    "multiple_diagnostic_mergingGetIsComplyConditionResponse": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 -1 为满足条件 1 满足条件"
         }
       }
     },

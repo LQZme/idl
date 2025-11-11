@@ -35,6 +35,216 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on GetIsComplyConditionRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetIsComplyConditionRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetIsComplyConditionRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetIsComplyConditionRequestMultiError, or nil if none found.
+func (m *GetIsComplyConditionRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetIsComplyConditionRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for OutpatientNo
+
+	if len(errors) > 0 {
+		return GetIsComplyConditionRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetIsComplyConditionRequestMultiError is an error wrapping multiple
+// validation errors returned by GetIsComplyConditionRequest.ValidateAll() if
+// the designated constraints aren't met.
+type GetIsComplyConditionRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetIsComplyConditionRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetIsComplyConditionRequestMultiError) AllErrors() []error { return m }
+
+// GetIsComplyConditionRequestValidationError is the validation error returned
+// by GetIsComplyConditionRequest.Validate if the designated constraints
+// aren't met.
+type GetIsComplyConditionRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetIsComplyConditionRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetIsComplyConditionRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetIsComplyConditionRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetIsComplyConditionRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetIsComplyConditionRequestValidationError) ErrorName() string {
+	return "GetIsComplyConditionRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetIsComplyConditionRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetIsComplyConditionRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetIsComplyConditionRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetIsComplyConditionRequestValidationError{}
+
+// Validate checks the field values on GetIsComplyConditionResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetIsComplyConditionResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetIsComplyConditionResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetIsComplyConditionResponseMultiError, or nil if none found.
+func (m *GetIsComplyConditionResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetIsComplyConditionResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Status
+
+	if len(errors) > 0 {
+		return GetIsComplyConditionResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetIsComplyConditionResponseMultiError is an error wrapping multiple
+// validation errors returned by GetIsComplyConditionResponse.ValidateAll() if
+// the designated constraints aren't met.
+type GetIsComplyConditionResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetIsComplyConditionResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetIsComplyConditionResponseMultiError) AllErrors() []error { return m }
+
+// GetIsComplyConditionResponseValidationError is the validation error returned
+// by GetIsComplyConditionResponse.Validate if the designated constraints
+// aren't met.
+type GetIsComplyConditionResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetIsComplyConditionResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetIsComplyConditionResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetIsComplyConditionResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetIsComplyConditionResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetIsComplyConditionResponseValidationError) ErrorName() string {
+	return "GetIsComplyConditionResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetIsComplyConditionResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetIsComplyConditionResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetIsComplyConditionResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetIsComplyConditionResponseValidationError{}
+
 // Validate checks the field values on GetLastChecksStatusRequest with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -517,3 +727,107 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MedicalRecordValidationError{}
+
+// Validate checks the field values on CreateReportRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CreateReportRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CreateReportRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CreateReportRequestMultiError, or nil if none found.
+func (m *CreateReportRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CreateReportRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for OutpatientNo
+
+	if len(errors) > 0 {
+		return CreateReportRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CreateReportRequestMultiError is an error wrapping multiple validation
+// errors returned by CreateReportRequest.ValidateAll() if the designated
+// constraints aren't met.
+type CreateReportRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CreateReportRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CreateReportRequestMultiError) AllErrors() []error { return m }
+
+// CreateReportRequestValidationError is the validation error returned by
+// CreateReportRequest.Validate if the designated constraints aren't met.
+type CreateReportRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CreateReportRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CreateReportRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CreateReportRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CreateReportRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CreateReportRequestValidationError) ErrorName() string {
+	return "CreateReportRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CreateReportRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCreateReportRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CreateReportRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CreateReportRequestValidationError{}

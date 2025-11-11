@@ -11,6 +11,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -24,6 +25,10 @@ const _ = grpc.SupportPackageIsVersion7
 type MultipleDiagnosticMergingServiceClient interface {
 	// 获取最近一次各检查结果
 	GetLastChecks(ctx context.Context, in *GetLastChecksStatusRequest, opts ...grpc.CallOption) (*GetLastChecksStatusResponse, error)
+	// 生成多诊合参报告
+	CreateReport(ctx context.Context, in *CreateReportRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 获取生成按钮状态
+	GetIsComplyCondition(ctx context.Context, in *GetIsComplyConditionRequest, opts ...grpc.CallOption) (*GetIsComplyConditionResponse, error)
 }
 
 type multipleDiagnosticMergingServiceClient struct {
@@ -43,12 +48,34 @@ func (c *multipleDiagnosticMergingServiceClient) GetLastChecks(ctx context.Conte
 	return out, nil
 }
 
+func (c *multipleDiagnosticMergingServiceClient) CreateReport(ctx context.Context, in *CreateReportRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingService/CreateReport", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *multipleDiagnosticMergingServiceClient) GetIsComplyCondition(ctx context.Context, in *GetIsComplyConditionRequest, opts ...grpc.CallOption) (*GetIsComplyConditionResponse, error) {
+	out := new(GetIsComplyConditionResponse)
+	err := c.cc.Invoke(ctx, "/zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingService/GetIsComplyCondition", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MultipleDiagnosticMergingServiceServer is the server API for MultipleDiagnosticMergingService service.
 // All implementations must embed UnimplementedMultipleDiagnosticMergingServiceServer
 // for forward compatibility
 type MultipleDiagnosticMergingServiceServer interface {
 	// 获取最近一次各检查结果
 	GetLastChecks(context.Context, *GetLastChecksStatusRequest) (*GetLastChecksStatusResponse, error)
+	// 生成多诊合参报告
+	CreateReport(context.Context, *CreateReportRequest) (*emptypb.Empty, error)
+	// 获取生成按钮状态
+	GetIsComplyCondition(context.Context, *GetIsComplyConditionRequest) (*GetIsComplyConditionResponse, error)
 	mustEmbedUnimplementedMultipleDiagnosticMergingServiceServer()
 }
 
@@ -58,6 +85,12 @@ type UnimplementedMultipleDiagnosticMergingServiceServer struct {
 
 func (UnimplementedMultipleDiagnosticMergingServiceServer) GetLastChecks(context.Context, *GetLastChecksStatusRequest) (*GetLastChecksStatusResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetLastChecks not implemented")
+}
+func (UnimplementedMultipleDiagnosticMergingServiceServer) CreateReport(context.Context, *CreateReportRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateReport not implemented")
+}
+func (UnimplementedMultipleDiagnosticMergingServiceServer) GetIsComplyCondition(context.Context, *GetIsComplyConditionRequest) (*GetIsComplyConditionResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetIsComplyCondition not implemented")
 }
 func (UnimplementedMultipleDiagnosticMergingServiceServer) mustEmbedUnimplementedMultipleDiagnosticMergingServiceServer() {
 }
@@ -91,6 +124,42 @@ func _MultipleDiagnosticMergingService_GetLastChecks_Handler(srv interface{}, ct
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MultipleDiagnosticMergingService_CreateReport_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateReportRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MultipleDiagnosticMergingServiceServer).CreateReport(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingService/CreateReport",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MultipleDiagnosticMergingServiceServer).CreateReport(ctx, req.(*CreateReportRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MultipleDiagnosticMergingService_GetIsComplyCondition_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetIsComplyConditionRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MultipleDiagnosticMergingServiceServer).GetIsComplyCondition(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.multiple_diagnostic_merging.MultipleDiagnosticMergingService/GetIsComplyCondition",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MultipleDiagnosticMergingServiceServer).GetIsComplyCondition(ctx, req.(*GetIsComplyConditionRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MultipleDiagnosticMergingService_ServiceDesc is the grpc.ServiceDesc for MultipleDiagnosticMergingService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -101,6 +170,14 @@ var MultipleDiagnosticMergingService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetLastChecks",
 			Handler:    _MultipleDiagnosticMergingService_GetLastChecks_Handler,
+		},
+		{
+			MethodName: "CreateReport",
+			Handler:    _MultipleDiagnosticMergingService_CreateReport_Handler,
+		},
+		{
+			MethodName: "GetIsComplyCondition",
+			Handler:    _MultipleDiagnosticMergingService_GetIsComplyCondition_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

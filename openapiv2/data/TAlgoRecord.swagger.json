@@ -16,6 +16,68 @@
     "application/json"
   ],
   "paths": {
+    "/v1/algo/commitdzhc": {
+      "get": {
+        "summary": "请求多诊和参算法",
+        "operationId": "AlgoRecordService_CommitDZHC",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalCommitDZHCResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "outpatientNo",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "AlgoRecordService"
+        ]
+      }
+    },
+    "/v1/algo/querydzhc": {
+      "get": {
+        "summary": "查询多诊和参状态结果",
+        "operationId": "AlgoRecordService_QueryDZHC",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalDZHCFinishResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "outpatientNo",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "AlgoRecordService"
+        ]
+      }
+    },
     "/v1/algo/record": {
       "get": {
         "summary": "查询算法记录",
@@ -161,6 +223,18 @@
         }
       }
     },
+    "medicalCommitDZHCResponse": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        }
+      }
+    },
     "medicalCreateTAlgoRecordRequest": {
       "type": "object",
       "properties": {
@@ -194,6 +268,25 @@
           "type": "integer",
           "format": "int32",
           "title": "添加结果"
+        }
+      }
+    },
+    "medicalDZHCFinishResponse": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "1.算法分析中 2.算法分析完成 3.算法分析失败 4.报告生成中  5.报告生成完成 6.报告生成完成"
+        },
+        "pdfUrl": {
+          "type": "string"
+        },
+        "outpatientNo": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
         }
       }
     },

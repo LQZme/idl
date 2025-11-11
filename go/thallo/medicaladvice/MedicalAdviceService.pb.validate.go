@@ -35,6 +35,248 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on ExternalTreatExecPlanRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalTreatExecPlanRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalTreatExecPlanRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ExternalTreatExecPlanRequestMultiError, or nil if none found.
+func (m *ExternalTreatExecPlanRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalTreatExecPlanRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if len(errors) > 0 {
+		return ExternalTreatExecPlanRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalTreatExecPlanRequestMultiError is an error wrapping multiple
+// validation errors returned by ExternalTreatExecPlanRequest.ValidateAll() if
+// the designated constraints aren't met.
+type ExternalTreatExecPlanRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalTreatExecPlanRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalTreatExecPlanRequestMultiError) AllErrors() []error { return m }
+
+// ExternalTreatExecPlanRequestValidationError is the validation error returned
+// by ExternalTreatExecPlanRequest.Validate if the designated constraints
+// aren't met.
+type ExternalTreatExecPlanRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalTreatExecPlanRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalTreatExecPlanRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalTreatExecPlanRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalTreatExecPlanRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalTreatExecPlanRequestValidationError) ErrorName() string {
+	return "ExternalTreatExecPlanRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalTreatExecPlanRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalTreatExecPlanRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalTreatExecPlanRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalTreatExecPlanRequestValidationError{}
+
+// Validate checks the field values on GetExternalTreatExecPlanResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *GetExternalTreatExecPlanResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetExternalTreatExecPlanResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// GetExternalTreatExecPlanResponseMultiError, or nil if none found.
+func (m *GetExternalTreatExecPlanResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetExternalTreatExecPlanResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetExternalTreatExecPlanResponseValidationError{
+						field:  fmt.Sprintf("List[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetExternalTreatExecPlanResponseValidationError{
+						field:  fmt.Sprintf("List[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetExternalTreatExecPlanResponseValidationError{
+					field:  fmt.Sprintf("List[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetExternalTreatExecPlanResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetExternalTreatExecPlanResponseMultiError is an error wrapping multiple
+// validation errors returned by
+// GetExternalTreatExecPlanResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetExternalTreatExecPlanResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetExternalTreatExecPlanResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetExternalTreatExecPlanResponseMultiError) AllErrors() []error { return m }
+
+// GetExternalTreatExecPlanResponseValidationError is the validation error
+// returned by GetExternalTreatExecPlanResponse.Validate if the designated
+// constraints aren't met.
+type GetExternalTreatExecPlanResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetExternalTreatExecPlanResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetExternalTreatExecPlanResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetExternalTreatExecPlanResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetExternalTreatExecPlanResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetExternalTreatExecPlanResponseValidationError) ErrorName() string {
+	return "GetExternalTreatExecPlanResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetExternalTreatExecPlanResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetExternalTreatExecPlanResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetExternalTreatExecPlanResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetExternalTreatExecPlanResponseValidationError{}
+
 // Validate checks the field values on CalculatePriceRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -1815,6 +2057,136 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = GetRequestValidationError{}
+
+// Validate checks the field values on
+// GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItem with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItem with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemMultiError,
+// or nil if none found.
+func (m *GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for ProjectId
+
+	// no validation rules for ProjectName
+
+	// no validation rules for HisCode
+
+	// no validation rules for PlanInfo
+
+	// no validation rules for CallBackUse
+
+	if len(errors) > 0 {
+		return GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemMultiError
+// is an error wrapping multiple validation errors returned by
+// GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItem.ValidateAll()
+// if the designated constraints aren't met.
+type GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemMultiError) AllErrors() []error {
+	return m
+}
+
+// GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemValidationError
+// is the validation error returned by
+// GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItem.Validate
+// if the designated constraints aren't met.
+type GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemValidationError) Field() string {
+	return e.field
+}
+
+// Reason function returns reason value.
+func (e GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemValidationError) Reason() string {
+	return e.reason
+}
+
+// Cause function returns cause value.
+func (e GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemValidationError) Cause() error {
+	return e.cause
+}
+
+// Key function returns key value.
+func (e GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemValidationError) Key() bool {
+	return e.key
+}
+
+// ErrorName returns error name.
+func (e GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemValidationError) ErrorName() string {
+	return "GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetExternalTreatExecPlanResponse_GetExternalTreatExecPlanListItemValidationError{}
 
 // Validate checks the field values on CalculatePriceRequestPlanTypePriceItem
 // with the rules defined in the proto definition for this message. If any
