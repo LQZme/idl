@@ -18,15 +18,15 @@ service RemoteConsultationService {
     };
   };
 
-  // 机构列表（除了自身这个机构本身）
-  rpc GetConsultationMechanisms(google.protobuf.Empty) returns (RemoteConsultationOrgListResponse) {
+  // 获取机构列表（申请方查参会机构列表，参会方查申请机构列表）
+  rpc GetConsultationMechanisms(GetConsultationMechanismsRequest) returns (RemoteConsultationOrgListResponse) {
     option (google.api.http) = {
       get: "/v1/remoteConsultation/getConsultationMechanisms"
     };
   };
 
   // 就诊记录列表
-  rpc GetMedicalRecords(google.protobuf.Empty) returns (GetMedicalRecordsResponse) {
+  rpc GetMedicalRecords(GetMedicalRecordsRequest) returns (GetMedicalRecordsResponse) {
     option (google.api.http) = {
       get: "/v1/remoteConsultation/getMedicalRecords"
     };
@@ -76,6 +76,31 @@ service RemoteConsultationService {
     };
   }
 
+  // 申请医生列表
+  rpc GetApplyDoctors(GetApplyDoctorsRequest) returns (GetApplyDoctorsResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/getApplyDoctors"
+    };
+  }
+
+}
+
+/**
+ * 当前登录用户信息DTO
+ */
+message CurrentLoginUserInfo {
+
+  // 当前登录用户的医生ID（区别于前端传入的医生ID）
+  string currentLoginDoctorId = 1;
+
+  // 当前登录用户的医生姓名
+  string currentLoginDoctorName = 2;
+
+  // 当前登录用户所属机构代码
+  string currentLoginMechanismCode = 3;
+
+  // 当前登录用户所属机构名称
+  string currentLoginMechanismName = 4;
 }
 
 // 申请会诊--请求dto
@@ -88,6 +113,8 @@ message RemoteConsultationApplyRequest {
   string content = 3;
   // 会诊机构codes
   repeated string mechanism_codes = 4;
+  // 当前登录用户信息
+  CurrentLoginUserInfo current_login_user_info = 5;
 }
 
 // 申请会诊--响应dto
@@ -95,6 +122,12 @@ message RemoteConsultationApplyResponse {
   bool success = 1;
   string message = 2;
   string consultation_id = 3;
+}
+
+// 获取会诊机构列表--请求dto
+message GetConsultationMechanismsRequest {
+  // 当前登录用户信息
+  CurrentLoginUserInfo current_login_user_info = 1;
 }
 
 // 机构列表--响应dto
@@ -105,6 +138,12 @@ message RemoteConsultationOrgListResponse {
 message ConsultationMechanismList {
   string mechanism_code = 1;
   string mechanism_name = 2;
+}
+
+// 就诊记录列表--请求dto
+message GetMedicalRecordsRequest {
+  // 当前登录用户信息
+  CurrentLoginUserInfo current_login_user_info = 1;
 }
 
 // 就诊记录列表--响应dto
@@ -128,6 +167,8 @@ message RevokeRemoteConsultationRequest {
   string consultation_id = 1;
   // 撤销原因
   string revoke_reason = 2;
+  // 当前登录用户信息
+  CurrentLoginUserInfo current_login_user_info = 3;
 }
 
 // 撤销远程会诊响应
@@ -138,7 +179,7 @@ message RevokeRemoteConsultationResponse {
 
 // 会诊发起端--会诊信息列表分页查询请求
 message ApplyRemoteConsultationPageQueryRequest {
-  int32 page_num = 1;
+  int32 page = 1;
   int32 page_size = 2;
   // 患者姓名
   string patient_name = 3;
@@ -148,6 +189,8 @@ message ApplyRemoteConsultationPageQueryRequest {
   string apply_doctor_id = 5;
   // 会诊状态(1:未开始,2:进行中,3:已撤销,4:已结束)
   int32 status = 6;
+  // 当前登录用户信息
+  CurrentLoginUserInfo current_login_user_info = 7;
 }
 
 // 会诊发起端--会诊信息列表分页查询返回
@@ -182,11 +225,13 @@ message ApplyRemoteConsultationPageResp {
   int32 status = 14;
   // 当前状态描述
   string status_desc = 15;
+  // 撤销原因
+  string revoke_reason = 16;
 }
 
 // 会诊参与端--会诊信息列表分页查询请求
 message ParticipatingRemoteConsultationPageQueryRequest {
-  int32 page_num = 1;
+  int32 page = 1;
   int32 page_size = 2;
   // 患者姓名
   string patient_name = 3;
@@ -196,6 +241,8 @@ message ParticipatingRemoteConsultationPageQueryRequest {
   string mechanism_code = 5;
   // 状态(0:未开始,1:进行中,2:已撤销,3:已结束)
   int32 status = 6;
+  // 当前登录用户信息
+  CurrentLoginUserInfo current_login_user_info = 7;
 }
 
 // 会诊参与端--会诊信息列表分页查询返回
@@ -230,6 +277,8 @@ message ParticipatingRemoteConsultationPageResp {
   int32 status = 14;
   // 当前状态描述
   string status_desc = 15;
+  // 撤销原因
+  string revoke_reason = 16;
 }
 
 // 会诊发起端分页响应
@@ -275,3 +324,21 @@ message IsSentConsultationSummaryRequest {
 message IsSentConsultationSummaryResponse {
   bool sent = 1;  // 是否已发送会诊小结
 }
+
+// 申请医生列表响应消息
+message ApplyDoctorRespVO {
+  string doctor_id = 1;
+  string doctor_name = 2;
+}
+
+// 申请医生列表请求
+message GetApplyDoctorsRequest {
+  CurrentLoginUserInfo current_login_user_info = 1;
+}
+
+// 申请医生列表响应
+message GetApplyDoctorsResponse {
+  repeated ApplyDoctorRespVO items = 1;
+}
+
+
