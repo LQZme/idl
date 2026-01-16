@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package gaia;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaia";
+option java_package = "gaia";
+option java_outer_classname = "User";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service UserService {
+
+  // 将账号信息注册到腾讯IM
+  rpc CreateUser(UserInfoDTO) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/user/createUser"
+      body: "*"
+    };
+  };
+}
+
+message UserInfoDTO {
+  // 用户Code
+  // @gotags: binding:"required"
+  string userCode = 1;
+  // 用户名称
+  string userName = 2;
+  // 用户头像地址
+  string userAvatar = 3;
+}
