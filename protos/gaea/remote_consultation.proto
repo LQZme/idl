@@ -4,9 +4,9 @@ package gaea;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
 option java_package = "gaea";
-option java_outer_classname = "GaeaRemoteConsultation";
-import "google/protobuf/any.proto";
+option java_outer_classname = "RemoteConsultationServiceGrpc";
 import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
 
 service RemoteConsultationService {
   // 申请会诊
