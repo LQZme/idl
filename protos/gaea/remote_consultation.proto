@@ -21,16 +21,14 @@ service RemoteConsultationService {
   // 机构列表（除了自身这个机构本身）
   rpc GetConsultationMechanisms(RemoteConsultationOrgListRequest) returns (RemoteConsultationOrgListResponse) {
     option (google.api.http) = {
-      get: "/v1/remoteConsultation/getConsultationMechanisms/{mechanism_code}",
-      body: "*"
+      get: "/v1/remoteConsultation/getConsultationMechanisms/{mechanism_code}"
     };
   };
 
   // 就诊记录列表
   rpc GetMedicalRecords(GetMedicalRecordsRequest) returns (GetMedicalRecordsResponse) {
     option (google.api.http) = {
-      get: "/v1/remoteConsultation/getMedicalRecords/{mechanism_code}",
-      body: "*"
+      get: "/v1/remoteConsultation/getMedicalRecords/{mechanism_code}"
     };
   };
 
@@ -45,16 +43,14 @@ service RemoteConsultationService {
   // 会诊发起端--会诊信息列表分页查询
   rpc GetApplyConsultations(ApplyRemoteConsultationPageQueryRequest) returns (ApplyRemoteConsultationPageResponse) {
     option (google.api.http) = {
-      get: "/v1/remoteConsultation/getApplyConsultations",
-      body: "*"
+      get: "/v1/remoteConsultation/getApplyConsultations"
     };
   };
 
   // 会诊参与端--会诊信息列表分页查询
   rpc GetParticipatingConsultations(ParticipatingRemoteConsultationPageQueryRequest) returns (ParticipatingRemoteConsultationPageResponse) {
     option (google.api.http) = {
-      get: "/v1/remoteConsultation/getParticipatingConsultations",
-      body: "*"
+      get: "/v1/remoteConsultation/getParticipatingConsultations"
     };
   };
 
