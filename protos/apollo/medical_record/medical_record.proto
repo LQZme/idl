@@ -79,6 +79,7 @@ message GetMedicalRecordListRequest {
   string mechanism_code = 8; // 机构code
   string patient_id = 9; // 患者id
   string dept_id = 10; // 服务科室id
+  int64 audit_status = 11; // 审核状态
 }
 
 message GetMedicalRecordListResponse {
@@ -149,6 +150,7 @@ message MedicalRecord {
   string chief_complaint_keyword = 56;
   string four_diagnosis = 57; // 中医四诊
   int64  huiyi_status = 58; //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
+  int64 audit_status = 59; // 审核状态
 }
 
 message FieldLabel {
