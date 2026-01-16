@@ -535,6 +535,8 @@ func (m *GetMedicalRecordListRequest) validate(all bool) error {
 
 	// no validation rules for DeptId
 
+	// no validation rules for AuditStatus
+
 	if len(errors) > 0 {
 		return GetMedicalRecordListRequestMultiError(errors)
 	}
@@ -994,6 +996,8 @@ func (m *MedicalRecord) validate(all bool) error {
 	// no validation rules for FourDiagnosis
 
 	// no validation rules for HuiyiStatus
+
+	// no validation rules for AuditStatus
 
 	if len(errors) > 0 {
 		return MedicalRecordMultiError(errors)

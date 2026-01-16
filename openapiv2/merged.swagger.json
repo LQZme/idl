@@ -17794,6 +17794,14 @@
 						"name": "dept_id",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "审核状态",
+						"format": "int64",
+						"in": "query",
+						"name": "audit_status",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -50975,6 +50983,11 @@
 				},
 				"allergy_history": {
 					"title": "过敏史",
+					"type": "string"
+				},
+				"audit_status": {
+					"format": "int64",
+					"title": "审核状态",
 					"type": "string"
 				},
 				"auxiliary_examination": {
