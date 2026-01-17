@@ -4,7 +4,7 @@ package gaea;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
 option java_package = "gaea";
-option java_outer_classname = "SystemMessageService";
+option java_outer_classname = "SystemMessage";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 
