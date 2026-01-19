@@ -13,12 +13,16 @@ service SystemMessageService{
 
   //标记为已读
   rpc markAsRead(SystemMessageRequest)
-      returns(google.protobuf.Empty) {};
-
+    returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/message/markAsRead"
+      body: "*"
+    };
+  };
   // 获取消息列表
   rpc getMessageList(SystemMessageListRequest) returns(SystemMessageResponse) {
     option (google.api.http) = {
-      get: "/v1/prescription"
+      get: "/v1/message/getList"
     };
   };
 }
