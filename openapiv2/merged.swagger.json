@@ -12963,7 +12963,7 @@
 					{
 						"description": "机构code",
 						"in": "query",
-						"name": "mechanismCode",
+						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
 					}

@@ -23,7 +23,7 @@ public final class MechanismInfo {
      * 机构code
      * </pre>
      *
-     * <code>string mechanismCode = 1;</code>
+     * <code>string mechanism_code = 1;</code>
      * @return The mechanismCode.
      */
     java.lang.String getMechanismCode();
@@ -32,7 +32,7 @@ public final class MechanismInfo {
      * 机构code
      * </pre>
      *
-     * <code>string mechanismCode = 1;</code>
+     * <code>string mechanism_code = 1;</code>
      * @return The bytes for mechanismCode.
      */
     com.google.protobuf.ByteString
@@ -74,7 +74,7 @@ public final class MechanismInfo {
               gaea.MechanismInfo.GetMechanismInfoRequest.class, gaea.MechanismInfo.GetMechanismInfoRequest.Builder.class);
     }
 
-    public static final int MECHANISMCODE_FIELD_NUMBER = 1;
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object mechanismCode_ = "";
     /**
@@ -82,7 +82,7 @@ public final class MechanismInfo {
      * 机构code
      * </pre>
      *
-     * <code>string mechanismCode = 1;</code>
+     * <code>string mechanism_code = 1;</code>
      * @return The mechanismCode.
      */
     @java.lang.Override
@@ -103,7 +103,7 @@ public final class MechanismInfo {
      * 机构code
      * </pre>
      *
-     * <code>string mechanismCode = 1;</code>
+     * <code>string mechanism_code = 1;</code>
      * @return The bytes for mechanismCode.
      */
     @java.lang.Override
@@ -178,7 +178,7 @@ public final class MechanismInfo {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -453,7 +453,7 @@ public final class MechanismInfo {
        * 机构code
        * </pre>
        *
-       * <code>string mechanismCode = 1;</code>
+       * <code>string mechanism_code = 1;</code>
        * @return The mechanismCode.
        */
       public java.lang.String getMechanismCode() {
@@ -473,7 +473,7 @@ public final class MechanismInfo {
        * 机构code
        * </pre>
        *
-       * <code>string mechanismCode = 1;</code>
+       * <code>string mechanism_code = 1;</code>
        * @return The bytes for mechanismCode.
        */
       public com.google.protobuf.ByteString
@@ -494,7 +494,7 @@ public final class MechanismInfo {
        * 机构code
        * </pre>
        *
-       * <code>string mechanismCode = 1;</code>
+       * <code>string mechanism_code = 1;</code>
        * @param value The mechanismCode to set.
        * @return This builder for chaining.
        */
@@ -511,7 +511,7 @@ public final class MechanismInfo {
        * 机构code
        * </pre>
        *
-       * <code>string mechanismCode = 1;</code>
+       * <code>string mechanism_code = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearMechanismCode() {
@@ -525,7 +525,7 @@ public final class MechanismInfo {
        * 机构code
        * </pre>
        *
-       * <code>string mechanismCode = 1;</code>
+       * <code>string mechanism_code = 1;</code>
        * @param value The bytes for mechanismCode to set.
        * @return This builder for chaining.
        */
@@ -3490,21 +3490,21 @@ public final class MechanismInfo {
     java.lang.String[] descriptorData = {
       "\n\031gaea/mechanism_info.proto\022\004gaea\032\033googl" +
       "e/protobuf/empty.proto\032\034google/api/annot" +
-      "ations.proto\"0\n\027GetMechanismInfoRequest\022" +
-      "\025\n\rmechanismCode\030\001 \001(\t\"A\n\030GetMechanismIn" +
-      "foResponse\022%\n\005items\030\001 \003(\0132\026.gaea.Mechani" +
-      "smExtInfo\"\333\001\n\020MechanismExtInfo\022\n\n\002id\030\001 \001" +
-      "(\005\022\026\n\016mechanism_name\030\002 \001(\t\022\026\n\016mechanism_" +
-      "code\030\004 \001(\t\022\026\n\016mechanism_type\030\007 \001(\005\022\020\n\010su" +
-      "perior\030\005 \001(\t\022\017\n\007creator\030\006 \001(\t\022\023\n\013create_" +
-      "time\030\010 \001(\t\022\017\n\007updater\030\t \001(\t\022\023\n\013update_ti" +
-      "me\030\n \001(\t\022\025\n\rupstream_flag\030\013 \001(\0052\217\001\n\024Mech" +
-      "anismInfoService\022w\n\024GetMechanismInfoList" +
-      "\022\035.gaea.GetMechanismInfoRequest\032\036.gaea.G" +
-      "etMechanismInfoResponse\" \202\323\344\223\002\032\022\030/v1/get" +
-      "MechanismInfoListB=\n\004gaeaB\rMechanismInfo" +
-      "Z&gitlab.yzygs.com/physician/idl/go/gaea" +
-      "b\006proto3"
+      "ations.proto\"1\n\027GetMechanismInfoRequest\022" +
+      "\026\n\016mechanism_code\030\001 \001(\t\"A\n\030GetMechanismI" +
+      "nfoResponse\022%\n\005items\030\001 \003(\0132\026.gaea.Mechan" +
+      "ismExtInfo\"\333\001\n\020MechanismExtInfo\022\n\n\002id\030\001 " +
+      "\001(\005\022\026\n\016mechanism_name\030\002 \001(\t\022\026\n\016mechanism" +
+      "_code\030\004 \001(\t\022\026\n\016mechanism_type\030\007 \001(\005\022\020\n\010s" +
+      "uperior\030\005 \001(\t\022\017\n\007creator\030\006 \001(\t\022\023\n\013create" +
+      "_time\030\010 \001(\t\022\017\n\007updater\030\t \001(\t\022\023\n\013update_t" +
+      "ime\030\n \001(\t\022\025\n\rupstream_flag\030\013 \001(\0052\217\001\n\024Mec" +
+      "hanismInfoService\022w\n\024GetMechanismInfoLis" +
+      "t\022\035.gaea.GetMechanismInfoRequest\032\036.gaea." +
+      "GetMechanismInfoResponse\" \202\323\344\223\002\032\022\030/v1/ge" +
+      "tMechanismInfoListB=\n\004gaeaB\rMechanismInf" +
+      "oZ&gitlab.yzygs.com/physician/idl/go/gae" +
+      "ab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
