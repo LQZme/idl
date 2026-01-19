@@ -1,0 +1,45 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "MechanismInfo";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service MechanismInfoService {
+
+  // 获取机构列表信息
+  rpc GetMechanismInfoList(GetMechanismInfoRequest) returns(GetMechanismInfoResponse) {
+    option (google.api.http) = {
+      get: "/v1/getMechanismInfoList"
+    };
+  };
+
+}
+
+message GetMechanismInfoRequest {
+  // 机构code
+  string mechanismCode = 1;
+}
+
+message GetMechanismInfoResponse {
+  // 机构列表信息
+  repeated MechanismInfo items = 1;
+
+}
+
+message MechanismInfo {
+  int32 id = 1;
+  string mechanism_name = 2;
+  string mechanism_code = 4; // 名字/手机号
+  int32 mechanism_type = 7; // 状态, 1待诊 2接诊中 3已完成
+  string superior = 5; // 开始时间
+  string creator = 6; // 结束时间
+  string create_time = 8; // 机构code
+  string updater = 9; // 患者id
+  string update_time = 10; // 服务科室id
+  int32 upstream_flag = 11; // 审核状态
+}
+
