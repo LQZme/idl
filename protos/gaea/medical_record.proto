@@ -7,6 +7,7 @@ option java_package = "gaea";
 option java_outer_classname = "MedicalRecord";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
+import "gaea/prescription.proto";
 
 service MedicalRecordService {
 
@@ -112,37 +113,13 @@ message Prescription {
   // 费用类型
   int32 cost_type = 18;
   // 药材信息列表
-  repeated DrugInfo drugs = 19;
+  repeated gaea.DrugInfo drugs = 19;
   // 是否结束问诊
   bool is_end_consult = 20;
   // 处方单号
   string prescription_no = 21;
   // 门诊流水号
   string outpatientNo = 22;
-}
-
-message DrugInfo {
-  int64 id = 1;
-  // 处方id
-  int64 prescription_id = 2;
-  // 药材id(算法中台)
-  string center_drug_id = 3;
-  // 药材名称(算法中台)
-  string center_drug_name = 4;
-  // 单位
-  string unit = 5;
-  // 数量
-  int64 quantity = 6;
-  // 加工类型, 中药材煎法id
-  string machining_type = 7;
-  // 最高限制数量
-  int64 max_limit_quantity = 8;
-  // 毒性 0无 1无毒 2小毒 3大毒 4有毒
-  int64 toxicity = 9;
-  // 药材id(his)
-  string his_drug_id = 10;
-  // 药材名称(his)
-  string his_drug_name = 11;
 }
 
 message RevokeAuditRequest {
