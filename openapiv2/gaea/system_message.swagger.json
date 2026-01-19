@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/prescription": {
+    "/v1/message/getList": {
       "get": {
         "summary": "获取消息列表",
         "operationId": "SystemMessageService_getMessageList",
@@ -67,9 +67,54 @@
           "SystemMessageService"
         ]
       }
+    },
+    "/v1/message/markAsRead": {
+      "post": {
+        "summary": "标记为已读",
+        "operationId": "SystemMessageService_markAsRead",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaSystemMessageRequest"
+            }
+          }
+        ],
+        "tags": [
+          "SystemMessageService"
+        ]
+      }
     }
   },
   "definitions": {
+    "gaeaSystemMessageRequest": {
+      "type": "object",
+      "properties": {
+        "messageId": {
+          "type": "string"
+        },
+        "mechanismCode": {
+          "type": "string"
+        }
+      }
+    },
     "gaeaSystemMessageResponse": {
       "type": "object",
       "properties": {

@@ -19138,6 +19138,92 @@
 				]
 			}
 		},
+		"/v1/message/getList": {
+			"get": {
+				"operationId": "SystemMessageService_getMessageList",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "current",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "isRead",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaSystemMessageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取消息列表",
+				"tags": [
+					"SystemMessageService"
+				]
+			}
+		},
+		"/v1/message/markAsRead": {
+			"post": {
+				"operationId": "SystemMessageService_markAsRead",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaSystemMessageRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "标记为已读",
+				"tags": [
+					"SystemMessageService"
+				]
+			}
+		},
 		"/v1/message/{id}": {
 			"delete": {
 				"operationId": "MessageService_Delete",
@@ -20663,32 +20749,76 @@
 		},
 		"/v1/prescription": {
 			"get": {
-				"operationId": "SystemMessageService_getMessageList",
+				"operationId": "PrescriptionService_GetPrescriptionList",
 				"parameters": [
 					{
-						"format": "int64",
+						"description": "处方编号",
 						"in": "query",
-						"name": "current",
+						"name": "prescription_no",
 						"required": false,
 						"type": "string"
 					},
 					{
-						"format": "int64",
+						"description": "患者姓名",
 						"in": "query",
-						"name": "size",
+						"name": "patient_name",
 						"required": false,
 						"type": "string"
 					},
 					{
+						"description": "患者手机号",
 						"in": "query",
-						"name": "mechanismCode",
+						"name": "patient_phone",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "处方类型",
+						"in": "query",
+						"name": "prescription_type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室科室编码",
+						"in": "query",
+						"name": "department_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "缴费状态",
+						"in": "query",
+						"name": "payment_state",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "处方状态",
+						"format": "int32",
+						"in": "query",
+						"name": "prescription_state",
+						"required": false,
+						"type": "integer"
 					},
 					{
 						"format": "int32",
 						"in": "query",
-						"name": "isRead",
+						"name": "page",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page_size",
 						"required": false,
 						"type": "integer"
 					}
@@ -20697,7 +20827,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/gaeaSystemMessageResponse"
+							"$ref": "#/definitions/gaeaPrescriptionListResponse"
 						}
 					},
 					"default": {
@@ -20707,9 +20837,40 @@
 						}
 					}
 				},
-				"summary": "获取消息列表",
+				"summary": "获取处方列表",
 				"tags": [
-					"SystemMessageService"
+					"PrescriptionService"
+				]
+			},
+			"post": {
+				"operationId": "PrescriptionService_CreateUpdate",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaPrescriptionCreateUpdateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaPrescriptionCreateUpdateResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "新建或更新处方",
+				"tags": [
+					"PrescriptionService"
 				]
 			}
 		},
@@ -37882,6 +38043,17 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaSystemMessageRequest": {
+			"properties": {
+				"mechanismCode": {
+					"type": "string"
+				},
+				"messageId": {
+					"type": "string"
 				}
 			},
 			"type": "object"
