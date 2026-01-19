@@ -115,7 +115,7 @@ func RegisterSystemMessageServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/gaea.SystemMessageService/MarkAsRead", runtime.WithHTTPPathPattern("/gaea.SystemMessageService/markAsRead"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/gaea.SystemMessageService/MarkAsRead", runtime.WithHTTPPathPattern("/v1/message/markAsRead"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -140,7 +140,7 @@ func RegisterSystemMessageServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/gaea.SystemMessageService/GetMessageList", runtime.WithHTTPPathPattern("/v1/prescription"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/gaea.SystemMessageService/GetMessageList", runtime.WithHTTPPathPattern("/v1/message/getList"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -204,7 +204,7 @@ func RegisterSystemMessageServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/gaea.SystemMessageService/MarkAsRead", runtime.WithHTTPPathPattern("/gaea.SystemMessageService/markAsRead"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/gaea.SystemMessageService/MarkAsRead", runtime.WithHTTPPathPattern("/v1/message/markAsRead"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -226,7 +226,7 @@ func RegisterSystemMessageServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/gaea.SystemMessageService/GetMessageList", runtime.WithHTTPPathPattern("/v1/prescription"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/gaea.SystemMessageService/GetMessageList", runtime.WithHTTPPathPattern("/v1/message/getList"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -246,9 +246,9 @@ func RegisterSystemMessageServiceHandlerClient(ctx context.Context, mux *runtime
 }
 
 var (
-	pattern_SystemMessageService_MarkAsRead_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"gaea.SystemMessageService", "markAsRead"}, ""))
+	pattern_SystemMessageService_MarkAsRead_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "message", "markAsRead"}, ""))
 
-	pattern_SystemMessageService_GetMessageList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "prescription"}, ""))
+	pattern_SystemMessageService_GetMessageList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "message", "getList"}, ""))
 )
 
 var (

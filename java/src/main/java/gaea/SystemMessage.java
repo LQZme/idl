@@ -2713,14 +2713,15 @@ public final class SystemMessage {
       "\n\007_isRead\"\217\001\n\025SystemMessageResponse\022\017\n\002i" +
       "d\030\001 \001(\tH\000\210\001\001\022\022\n\005title\030\002 \001(\tH\001\210\001\001\022\024\n\007cont" +
       "ent\030\003 \001(\tH\002\210\001\001\022\023\n\006isRead\030\004 \001(\005H\003\210\001\001B\005\n\003_" +
-      "idB\010\n\006_titleB\n\n\010_contentB\t\n\007_isRead2\303\001\n\024" +
-      "SystemMessageService\022B\n\nmarkAsRead\022\032.gae" +
+      "idB\010\n\006_titleB\n\n\010_contentB\t\n\007_isRead2\347\001\n\024" +
+      "SystemMessageService\022c\n\nmarkAsRead\022\032.gae" +
       "a.SystemMessageRequest\032\026.google.protobuf" +
-      ".Empty\"\000\022g\n\016getMessageList\022\036.gaea.System" +
-      "MessageListRequest\032\033.gaea.SystemMessageR" +
-      "esponse\"\030\202\323\344\223\002\022\022\020/v1/prescriptionB=\n\004gae" +
-      "aB\rSystemMessageZ&gitlab.yzygs.com/physi" +
-      "cian/idl/go/gaeab\006proto3"
+      ".Empty\"!\202\323\344\223\002\033\"\026/v1/message/markAsRead:\001" +
+      "*\022j\n\016getMessageList\022\036.gaea.SystemMessage" +
+      "ListRequest\032\033.gaea.SystemMessageResponse" +
+      "\"\033\202\323\344\223\002\025\022\023/v1/message/getListB=\n\004gaeaB\rS" +
+      "ystemMessageZ&gitlab.yzygs.com/physician" +
+      "/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
