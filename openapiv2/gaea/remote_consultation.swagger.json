@@ -49,10 +49,120 @@
         ]
       }
     },
-    "/v1/remoteConsultation/getApplyConsultations": {
+    "/v1/remoteConsultation/existUnfinishedConsultation/{outpatient_no}": {
+      "get": {
+        "summary": "检查是否存在未完成的会诊",
+        "operationId": "RemoteConsultationService_ExistUnfinishedConsultation",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaExistUnfinishedConsultationResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "outpatient_no",
+            "description": "就诊号",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "RemoteConsultationService"
+        ]
+      }
+    },
+    "/v1/remoteConsultation/getConsultationMechanisms": {
+      "get": {
+        "summary": "机构列表（除了自身这个机构本身）",
+        "operationId": "RemoteConsultationService_GetConsultationMechanisms",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaRemoteConsultationOrgListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "RemoteConsultationService"
+        ]
+      }
+    },
+    "/v1/remoteConsultation/getMedicalRecords": {
+      "get": {
+        "summary": "就诊记录列表",
+        "operationId": "RemoteConsultationService_GetMedicalRecords",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaGetMedicalRecordsResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "RemoteConsultationService"
+        ]
+      }
+    },
+    "/v1/remoteConsultation/isSentConsultationSummary/{consultation_id}": {
+      "get": {
+        "summary": "检查是否已发送会诊小结",
+        "operationId": "RemoteConsultationService_IsSentConsultationSummary",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaIsSentConsultationSummaryResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "consultation_id",
+            "description": "会诊ID",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "RemoteConsultationService"
+        ]
+      }
+    },
+    "/v1/remoteConsultation/pageApplyConsultations": {
       "get": {
         "summary": "会诊发起端--会诊信息列表分页查询",
-        "operationId": "RemoteConsultationService_GetApplyConsultations",
+        "operationId": "RemoteConsultationService_PageApplyConsultations",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -83,8 +193,8 @@
             "format": "int32"
           },
           {
-            "name": "patient_id",
-            "description": "患者id",
+            "name": "patient_name",
+            "description": "患者姓名",
             "in": "query",
             "required": false,
             "type": "string"
@@ -117,74 +227,10 @@
         ]
       }
     },
-    "/v1/remoteConsultation/getConsultationMechanisms/{mechanism_code}": {
-      "get": {
-        "summary": "机构列表（除了自身这个机构本身）",
-        "operationId": "RemoteConsultationService_GetConsultationMechanisms",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/gaeaRemoteConsultationOrgListResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "mechanism_code",
-            "description": "当前机构code，用于排除自身",
-            "in": "path",
-            "required": true,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "RemoteConsultationService"
-        ]
-      }
-    },
-    "/v1/remoteConsultation/getMedicalRecords/{mechanism_code}": {
-      "get": {
-        "summary": "就诊记录列表",
-        "operationId": "RemoteConsultationService_GetMedicalRecords",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/gaeaGetMedicalRecordsResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "mechanism_code",
-            "description": "机构code",
-            "in": "path",
-            "required": true,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "RemoteConsultationService"
-        ]
-      }
-    },
-    "/v1/remoteConsultation/getParticipatingConsultations": {
+    "/v1/remoteConsultation/pageParticipatingConsultations": {
       "get": {
         "summary": "会诊参与端--会诊信息列表分页查询",
-        "operationId": "RemoteConsultationService_GetParticipatingConsultations",
+        "operationId": "RemoteConsultationService_PageParticipatingConsultations",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -215,8 +261,8 @@
             "format": "int32"
           },
           {
-            "name": "patient_id",
-            "description": "患者id",
+            "name": "patient_name",
+            "description": "患者姓名",
             "in": "query",
             "required": false,
             "type": "string"
@@ -329,8 +375,8 @@
       "type": "object",
       "properties": {
         "id": {
-          "type": "string",
-          "format": "int64",
+          "type": "integer",
+          "format": "int32",
           "title": "id"
         },
         "consultation_id": {
@@ -341,9 +387,9 @@
           "type": "string",
           "title": "会议房间号"
         },
-        "medical_record_id": {
+        "outpatient_no": {
           "type": "string",
-          "title": "病历表id"
+          "title": "就诊号"
         },
         "patient_id": {
           "type": "string",
@@ -390,6 +436,10 @@
           "type": "integer",
           "format": "int32",
           "title": "当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）"
+        },
+        "status_desc": {
+          "type": "string",
+          "title": "当前状态描述"
         }
       },
       "title": "会诊发起端--会诊信息列表分页查询返回"
@@ -422,6 +472,16 @@
         }
       }
     },
+    "gaeaExistUnfinishedConsultationResponse": {
+      "type": "object",
+      "properties": {
+        "exists": {
+          "type": "boolean",
+          "title": "是否存在未完成的会诊"
+        }
+      },
+      "title": "检查是否存在未完成的会诊响应"
+    },
     "gaeaGetMedicalRecordsResponse": {
       "type": "object",
       "properties": {
@@ -434,6 +494,16 @@
         }
       },
       "title": "就诊记录列表--响应dto"
+    },
+    "gaeaIsSentConsultationSummaryResponse": {
+      "type": "object",
+      "properties": {
+        "sent": {
+          "type": "boolean",
+          "title": "是否已发送会诊小结"
+        }
+      },
+      "title": "检查是否已发送会诊小结响应"
     },
     "gaeaMedicalRecordRespVo": {
       "type": "object",
@@ -457,8 +527,8 @@
       "type": "object",
       "properties": {
         "id": {
-          "type": "string",
-          "format": "int64",
+          "type": "integer",
+          "format": "int32",
           "title": "id"
         },
         "consultation_id": {
@@ -469,9 +539,9 @@
           "type": "string",
           "title": "会议房间号"
         },
-        "medical_record_id": {
+        "outpatient_no": {
           "type": "string",
-          "title": "病历表id"
+          "title": "就诊号"
         },
         "patient_id": {
           "type": "string",
@@ -518,6 +588,10 @@
           "type": "integer",
           "format": "int32",
           "title": "当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）"
+        },
+        "status_desc": {
+          "type": "string",
+          "title": "当前状态描述"
         }
       },
       "title": "会诊参与端--会诊信息列表分页查询返回"
@@ -542,17 +616,9 @@
     "gaeaRemoteConsultationApplyRequest": {
       "type": "object",
       "properties": {
-        "medical_record_id": {
+        "outpatient_no": {
           "type": "string",
-          "title": "病历表id(诊中)"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "申请机构code"
-        },
-        "apply_doctor_id": {
-          "type": "string",
-          "title": "申请医生ID"
+          "title": "就诊号(诊中)"
         },
         "push_notice": {
           "type": "integer",
@@ -607,10 +673,6 @@
         "consultation_id": {
           "type": "string",
           "title": "撤销的远程会诊id"
-        },
-        "revoke_doctor_id": {
-          "type": "string",
-          "title": "撤销医生"
         },
         "revoke_reason": {
           "type": "string",
