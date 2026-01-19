@@ -80,6 +80,8 @@ message UserRelationshipDTO {
   int64 orderPayTime = 6;
   // 是否需要实名认证
   bool realNameAuth = 7;
+  // 用户code列表
+  repeated string userCodes = 8;
 }
 
 message UserRelationshipResDTO {
