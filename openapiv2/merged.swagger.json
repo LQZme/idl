@@ -40142,6 +40142,13 @@
 				"userCode": {
 					"title": "用户code",
 					"type": "string"
+				},
+				"userCodes": {
+					"items": {
+						"type": "string"
+					},
+					"title": "用户code列表",
+					"type": "array"
 				}
 			},
 			"type": "object"

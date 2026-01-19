@@ -649,6 +649,13 @@
         "realNameAuth": {
           "type": "boolean",
           "title": "是否需要实名认证"
+        },
+        "userCodes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "用户code列表"
         }
       }
     },
