@@ -6909,6 +6909,39 @@
 				]
 			}
 		},
+		"/v1/auditMedicalRecord": {
+			"post": {
+				"operationId": "MedicalRecordService_AuditMedicalRecord",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaAuditMedicalRecordRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaAuditMedicalRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "审核病历处方",
+				"tags": [
+					"MedicalRecordService"
+				]
+			}
+		},
 		"/v1/body_position": {
 			"get": {
 				"operationId": "BodyPositionService_List",
@@ -12920,6 +12953,38 @@
 				},
 				"tags": [
 					"FriedOralDictService"
+				]
+			}
+		},
+		"/v1/getMechanismInfoList": {
+			"get": {
+				"operationId": "MechanismInfoService_GetMechanismInfoList",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaGetMechanismInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构列表信息",
+				"tags": [
+					"MechanismInfoService"
 				]
 			}
 		},
@@ -22147,6 +22212,39 @@
 				]
 			}
 		},
+		"/v1/revokeAudit": {
+			"post": {
+				"operationId": "MedicalRecordService_RevokeAudit",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaRevokeAuditRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaRevokeAuditResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "撤回审核",
+				"tags": [
+					"MedicalRecordService"
+				]
+			}
+		},
 		"/v1/risk_dict": {
 			"get": {
 				"operationId": "RiskDictService_RiskDict",
@@ -22919,6 +23017,39 @@
 				"summary": "药品入库接口",
 				"tags": [
 					"MedicamentStoreService"
+				]
+			}
+		},
+		"/v1/submitReview": {
+			"post": {
+				"operationId": "MedicalRecordService_SubmitReview",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaSubmitReviewRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaSubmitReviewResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "提交审核",
+				"tags": [
+					"MedicalRecordService"
 				]
 			}
 		},
@@ -34403,6 +34534,27 @@
 			},
 			"type": "object"
 		},
+		"gaeaAuditMedicalRecordRequest": {
+			"properties": {
+				"audit_fail_reason": {
+					"title": "失败理由",
+					"type": "string"
+				},
+				"audit_status": {
+					"title": "审核状态",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "病历ID",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaAuditMedicalRecordResponse": {
+			"type": "object"
+		},
 		"gaeaCalculateTotalPriceRequest": {
 			"properties": {
 				"departmentCode": {
@@ -34858,6 +35010,19 @@
 			},
 			"type": "object"
 		},
+		"gaeaGetMechanismInfoResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaMechanismExtInfo",
+						"type": "object"
+					},
+					"title": "机构列表信息",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaInboundListResponse": {
 			"properties": {
 				"items": {
@@ -35142,6 +35307,54 @@
 				"targetUnit": {
 					"title": "映射药品单位",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMechanismExtInfo": {
+			"properties": {
+				"create_time": {
+					"title": "开始时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "机构ID",
+					"type": "integer"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"mechanism_type": {
+					"format": "int32",
+					"title": "机构类型",
+					"type": "integer"
+				},
+				"superior": {
+					"title": "上级机构",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "/ 更新时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
+					"type": "string"
+				},
+				"upstream_flag": {
+					"format": "int32",
+					"title": "是否为当前机构的上级机构",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -36067,6 +36280,112 @@
 				},
 				"prescription": {
 					"$ref": "#/definitions/PaymentOrderPrintDataResponsePrescriptionPrintData"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaPrescription": {
+			"properties": {
+				"cost_type": {
+					"format": "int32",
+					"title": "费用类型",
+					"type": "integer"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"daily_dosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"daily_frequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"department_code": {
+					"title": "科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"dosage_total": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaDrugInfo",
+						"type": "object"
+					},
+					"title": "药材信息列表",
+					"type": "array"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"is_agent": {
+					"format": "int32",
+					"title": "是否代煎",
+					"type": "integer"
+				},
+				"is_end_consult": {
+					"title": "是否结束问诊",
+					"type": "boolean"
+				},
+				"machining_type": {
+					"format": "int32",
+					"title": "加工类型，中药服法id",
+					"type": "integer"
+				},
+				"mechanism_code": {
+					"title": "机构代码",
+					"type": "string"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
+				"prescription_doctor": {
+					"title": "处方医生",
+					"type": "string"
+				},
+				"prescription_no": {
+					"title": "处方单号",
+					"type": "string"
+				},
+				"prescription_state": {
+					"format": "int32",
+					"title": "处方状态",
+					"type": "integer"
+				},
+				"prescription_type": {
+					"format": "int32",
+					"title": "处方类型",
+					"type": "integer"
+				},
+				"updater": {
+					"title": "更新人",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -37256,6 +37575,19 @@
 			},
 			"type": "object"
 		},
+		"gaeaRevokeAuditRequest": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "病历ID",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaRevokeAuditResponse": {
+			"type": "object"
+		},
 		"gaeaSaleTypeListResponse": {
 			"properties": {
 				"items": {
@@ -37420,6 +37752,83 @@
 					"type": "integer"
 				}
 			},
+			"type": "object"
+		},
+		"gaeaSubmitReviewRequest": {
+			"properties": {
+				"audit_mechanism_code": {
+					"title": "审核机构code",
+					"type": "string"
+				},
+				"audit_remark": {
+					"title": "审核备注",
+					"type": "string"
+				},
+				"auxiliary_examination": {
+					"title": "辅助检查",
+					"type": "string"
+				},
+				"chief_complaint": {
+					"title": "主诉",
+					"type": "string"
+				},
+				"chinese_medicine_diagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
+				"current_medical_history": {
+					"title": "现病史",
+					"type": "string"
+				},
+				"four_diagnosis": {
+					"title": "中医四诊",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "病历ID",
+					"type": "string"
+				},
+				"past_history": {
+					"title": "既往史",
+					"type": "string"
+				},
+				"physical_examination": {
+					"title": "体格检查",
+					"type": "string"
+				},
+				"prescription_list": {
+					"items": {
+						"$ref": "#/definitions/gaeaPrescription",
+						"type": "object"
+					},
+					"title": "处方列表",
+					"type": "array"
+				},
+				"pulse_condition": {
+					"title": "脉象",
+					"type": "string"
+				},
+				"syndrome_type": {
+					"title": "证型",
+					"type": "string"
+				},
+				"therapeutic_method": {
+					"title": "治法",
+					"type": "string"
+				},
+				"tongue_image": {
+					"title": "舌象",
+					"type": "string"
+				},
+				"western_medicine_diagnosis": {
+					"title": "西医诊断",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaSubmitReviewResponse": {
 			"type": "object"
 		},
 		"gaeaSwitchPrescriptionTypeDrug": {
