@@ -19,16 +19,16 @@ service RemoteConsultationService {
   };
 
   // 机构列表（除了自身这个机构本身）
-  rpc GetConsultationMechanisms(RemoteConsultationOrgListRequest) returns (RemoteConsultationOrgListResponse) {
+  rpc GetConsultationMechanisms(google.protobuf.Empty) returns (RemoteConsultationOrgListResponse) {
     option (google.api.http) = {
-      get: "/v1/remoteConsultation/getConsultationMechanisms/{mechanism_code}"
+      get: "/v1/remoteConsultation/getConsultationMechanisms"
     };
   };
 
   // 就诊记录列表
-  rpc GetMedicalRecords(GetMedicalRecordsRequest) returns (GetMedicalRecordsResponse) {
+  rpc GetMedicalRecords(google.protobuf.Empty) returns (GetMedicalRecordsResponse) {
     option (google.api.http) = {
-      get: "/v1/remoteConsultation/getMedicalRecords/{mechanism_code}"
+      get: "/v1/remoteConsultation/getMedicalRecords"
     };
   };
 
@@ -41,16 +41,16 @@ service RemoteConsultationService {
   };
 
   // 会诊发起端--会诊信息列表分页查询
-  rpc GetApplyConsultations(ApplyRemoteConsultationPageQueryRequest) returns (ApplyRemoteConsultationPageResponse) {
+  rpc PageApplyConsultations(ApplyRemoteConsultationPageQueryRequest) returns (ApplyRemoteConsultationPageResponse) {
     option (google.api.http) = {
-      get: "/v1/remoteConsultation/getApplyConsultations"
+      get: "/v1/remoteConsultation/pageApplyConsultations"
     };
   };
 
   // 会诊参与端--会诊信息列表分页查询
-  rpc GetParticipatingConsultations(ParticipatingRemoteConsultationPageQueryRequest) returns (ParticipatingRemoteConsultationPageResponse) {
+  rpc PageParticipatingConsultations(ParticipatingRemoteConsultationPageQueryRequest) returns (ParticipatingRemoteConsultationPageResponse) {
     option (google.api.http) = {
-      get: "/v1/remoteConsultation/getParticipatingConsultations"
+      get: "/v1/remoteConsultation/pageParticipatingConsultations"
     };
   };
 
@@ -61,22 +61,33 @@ service RemoteConsultationService {
       body: "*"
     };
   };
+
+  // 检查是否存在未完成的会诊
+  rpc ExistUnfinishedConsultation(ExistUnfinishedConsultationRequest) returns (ExistUnfinishedConsultationResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/existUnfinishedConsultation/{outpatient_no}"
+    };
+  }
+
+  // 检查是否已发送会诊小结
+  rpc IsSentConsultationSummary(IsSentConsultationSummaryRequest) returns (IsSentConsultationSummaryResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/isSentConsultationSummary/{consultation_id}"
+    };
+  }
+
 }
 
 // 申请会诊--请求dto
 message RemoteConsultationApplyRequest {
-  // 病历表id(诊中)
-  string medical_record_id = 1;
-  // 申请机构code
-  string mechanism_code = 2;
-  // 申请医生ID
-  string apply_doctor_id = 3;
+  // 就诊号(诊中)
+  string outpatient_no = 1;
   // 是否推送弹窗提醒，1:提醒，0:不提醒
-  int32 push_notice = 4;
+  int32 push_notice = 2;
   // 备注
-  string content = 5;
+  string content = 3;
   // 会诊机构codes
-  repeated string mechanism_codes = 6;
+  repeated string mechanism_codes = 4;
 }
 
 // 申请会诊--响应dto
@@ -84,11 +95,6 @@ message RemoteConsultationApplyResponse {
   bool success = 1;
   string message = 2;
   string consultation_id = 3;
-}
-
-// 机构列表--请求dto
-message RemoteConsultationOrgListRequest {
-  string mechanism_code = 1;  // 当前机构code，用于排除自身
 }
 
 // 机构列表--响应dto
@@ -99,11 +105,6 @@ message RemoteConsultationOrgListResponse {
 message ConsultationMechanismList {
   string mechanism_code = 1;
   string mechanism_name = 2;
-}
-
-// 就诊记录列表--请求dto
-message GetMedicalRecordsRequest {
-  string mechanism_code = 1;  // 机构code
 }
 
 // 就诊记录列表--响应dto
@@ -125,10 +126,8 @@ message MedicalRecordRespVo {
 message RevokeRemoteConsultationRequest {
   // 撤销的远程会诊id
   string consultation_id = 1;
-  // 撤销医生
-  string revoke_doctor_id = 2;
   // 撤销原因
-  string revoke_reason = 3;
+  string revoke_reason = 2;
 }
 
 // 撤销远程会诊响应
@@ -141,8 +140,8 @@ message RevokeRemoteConsultationResponse {
 message ApplyRemoteConsultationPageQueryRequest {
   int32 page_num = 1;
   int32 page_size = 2;
-  // 患者id
-  string patient_id = 3;
+  // 患者姓名
+  string patient_name = 3;
   // 会诊id
   string consultation_id = 4;
   // 申请医生
@@ -154,13 +153,13 @@ message ApplyRemoteConsultationPageQueryRequest {
 // 会诊发起端--会诊信息列表分页查询返回
 message ApplyRemoteConsultationPageResp {
   // id
-  int64 id = 1;
+  int32 id = 1;
   // 会诊id
   string consultation_id = 2;
   // 会议房间号
   string im_group_id = 3;
-  // 病历表id
-  string medical_record_id = 4;
+  // 就诊号
+  string outpatient_no = 4;
   // 患者id
   string patient_id = 5;
   // 就诊人名字
@@ -181,14 +180,16 @@ message ApplyRemoteConsultationPageResp {
   string content = 13;
   // 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
   int32 status = 14;
+  // 当前状态描述
+  string status_desc = 15;
 }
 
 // 会诊参与端--会诊信息列表分页查询请求
 message ParticipatingRemoteConsultationPageQueryRequest {
   int32 page_num = 1;
   int32 page_size = 2;
-  // 患者id
-  string patient_id = 3;
+  // 患者姓名
+  string patient_name = 3;
   // 会诊id
   string consultation_id = 4;
   // 申请机构code
@@ -200,13 +201,13 @@ message ParticipatingRemoteConsultationPageQueryRequest {
 // 会诊参与端--会诊信息列表分页查询返回
 message ParticipatingRemoteConsultationPageResp {
   // id
-  int64 id = 1;
+  int32 id = 1;
   // 会诊id
   string consultation_id = 2;
   // 会议房间号
   string im_group_id = 3;
-  // 病历表id
-  string medical_record_id = 4;
+  // 就诊号
+  string outpatient_no = 4;
   // 患者id
   string patient_id = 5;
   // 就诊人名字
@@ -227,6 +228,8 @@ message ParticipatingRemoteConsultationPageResp {
   string content = 13;
   // 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
   int32 status = 14;
+  // 当前状态描述
+  string status_desc = 15;
 }
 
 // 会诊发起端分页响应
@@ -251,4 +254,24 @@ message SmsRemindApplyMechanismRequest {
 message SmsRemindApplyMechanismResponse {
   bool success = 1;
   string message = 2;
+}
+
+// 检查是否存在未完成的会诊请求
+message ExistUnfinishedConsultationRequest {
+  string outpatient_no = 1;  // 就诊号
+}
+
+// 检查是否存在未完成的会诊响应
+message ExistUnfinishedConsultationResponse {
+  bool exists = 1;  // 是否存在未完成的会诊
+}
+
+// 检查是否已发送会诊小结请求
+message IsSentConsultationSummaryRequest {
+  string consultation_id = 1;  // 会诊ID
+}
+
+// 检查是否已发送会诊小结响应
+message IsSentConsultationSummaryResponse {
+  bool sent = 1;  // 是否已发送会诊小结
 }
