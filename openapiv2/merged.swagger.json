@@ -38102,6 +38102,9 @@
 				"content": {
 					"type": "string"
 				},
+				"createTime": {
+					"type": "string"
+				},
 				"id": {
 					"type": "string"
 				},

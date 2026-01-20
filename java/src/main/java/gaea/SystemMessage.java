@@ -2700,6 +2700,23 @@ public final class SystemMessage {
      * @return The isRead.
      */
     int getIsRead();
+
+    /**
+     * <code>optional string createTime = 5;</code>
+     * @return Whether the createTime field is set.
+     */
+    boolean hasCreateTime();
+    /**
+     * <code>optional string createTime = 5;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <code>optional string createTime = 5;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
   }
   /**
    * Protobuf type {@code gaea.SystemMessageItem}
@@ -2717,6 +2734,7 @@ public final class SystemMessage {
       id_ = "";
       title_ = "";
       content_ = "";
+      createTime_ = "";
     }
 
     @java.lang.Override
@@ -2900,6 +2918,53 @@ public final class SystemMessage {
       return isRead_;
     }
 
+    public static final int CREATETIME_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <code>optional string createTime = 5;</code>
+     * @return Whether the createTime field is set.
+     */
+    @java.lang.Override
+    public boolean hasCreateTime() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <code>optional string createTime = 5;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>optional string createTime = 5;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2926,6 +2991,9 @@ public final class SystemMessage {
       if (((bitField0_ & 0x00000008) != 0)) {
         output.writeInt32(4, isRead_);
       }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, createTime_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2947,6 +3015,9 @@ public final class SystemMessage {
       if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(4, isRead_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, createTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2983,6 +3054,11 @@ public final class SystemMessage {
         if (getIsRead()
             != other.getIsRead()) return false;
       }
+      if (hasCreateTime() != other.hasCreateTime()) return false;
+      if (hasCreateTime()) {
+        if (!getCreateTime()
+            .equals(other.getCreateTime())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3009,6 +3085,10 @@ public final class SystemMessage {
       if (hasIsRead()) {
         hash = (37 * hash) + ISREAD_FIELD_NUMBER;
         hash = (53 * hash) + getIsRead();
+      }
+      if (hasCreateTime()) {
+        hash = (37 * hash) + CREATETIME_FIELD_NUMBER;
+        hash = (53 * hash) + getCreateTime().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -3145,6 +3225,7 @@ public final class SystemMessage {
         title_ = "";
         content_ = "";
         isRead_ = 0;
+        createTime_ = "";
         return this;
       }
 
@@ -3194,6 +3275,10 @@ public final class SystemMessage {
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isRead_ = isRead_;
           to_bitField0_ |= 0x00000008;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.createTime_ = createTime_;
+          to_bitField0_ |= 0x00000010;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -3260,6 +3345,11 @@ public final class SystemMessage {
         if (other.hasIsRead()) {
           setIsRead(other.getIsRead());
         }
+        if (other.hasCreateTime()) {
+          createTime_ = other.createTime_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3306,6 +3396,11 @@ public final class SystemMessage {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
+              case 42: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3599,6 +3694,85 @@ public final class SystemMessage {
         onChanged();
         return this;
       }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <code>optional string createTime = 5;</code>
+       * @return Whether the createTime field is set.
+       */
+      public boolean hasCreateTime() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <code>optional string createTime = 5;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>optional string createTime = 5;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>optional string createTime = 5;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional string createTime = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional string createTime = 5;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -3703,10 +3877,11 @@ public final class SystemMessage {
       "\n\n\010_currentB\007\n\005_sizeB\020\n\016_mechanismCodeB\t" +
       "\n\007_isRead\"N\n\025SystemMessageResponse\022\r\n\005to" +
       "tal\030\001 \001(\005\022&\n\005items\030\002 \003(\0132\027.gaea.SystemMe" +
-      "ssageItem\"\213\001\n\021SystemMessageItem\022\017\n\002id\030\001 " +
+      "ssageItem\"\263\001\n\021SystemMessageItem\022\017\n\002id\030\001 " +
       "\001(\tH\000\210\001\001\022\022\n\005title\030\002 \001(\tH\001\210\001\001\022\024\n\007content\030" +
-      "\003 \001(\tH\002\210\001\001\022\023\n\006isRead\030\004 \001(\005H\003\210\001\001B\005\n\003_idB\010" +
-      "\n\006_titleB\n\n\010_contentB\t\n\007_isRead2\347\001\n\024Syst" +
+      "\003 \001(\tH\002\210\001\001\022\023\n\006isRead\030\004 \001(\005H\003\210\001\001\022\027\n\ncreat" +
+      "eTime\030\005 \001(\tH\004\210\001\001B\005\n\003_idB\010\n\006_titleB\n\n\010_co" +
+      "ntentB\t\n\007_isReadB\r\n\013_createTime2\347\001\n\024Syst" +
       "emMessageService\022c\n\nmarkAsRead\022\032.gaea.Sy" +
       "stemMessageRequest\032\026.google.protobuf.Emp" +
       "ty\"!\202\323\344\223\002\033\"\026/v1/message/markAsRead:\001*\022j\n" +
@@ -3745,7 +3920,7 @@ public final class SystemMessage {
     internal_static_gaea_SystemMessageItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_SystemMessageItem_descriptor,
-        new java.lang.String[] { "Id", "Title", "Content", "IsRead", "Id", "Title", "Content", "IsRead", });
+        new java.lang.String[] { "Id", "Title", "Content", "IsRead", "CreateTime", "Id", "Title", "Content", "IsRead", "CreateTime", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
