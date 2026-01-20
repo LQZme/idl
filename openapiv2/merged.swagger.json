@@ -22292,28 +22292,28 @@
 					{
 						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
 						"in": "query",
-						"name": "login_user_info.login_doctor_id",
+						"name": "im_login_user_info.login_doctor_id",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户的医生姓名",
 						"in": "query",
-						"name": "login_user_info.login_doctor_name",
+						"name": "im_login_user_info.login_doctor_name",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构代码",
 						"in": "query",
-						"name": "login_user_info.login_mechanism_code",
+						"name": "im_login_user_info.login_mechanism_code",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构名称",
 						"in": "query",
-						"name": "login_user_info.login_mechanism_name",
+						"name": "im_login_user_info.login_mechanism_name",
 						"required": false,
 						"type": "string"
 					}
@@ -22345,28 +22345,28 @@
 					{
 						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
 						"in": "query",
-						"name": "login_user_info.login_doctor_id",
+						"name": "im_login_user_info.login_doctor_id",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户的医生姓名",
 						"in": "query",
-						"name": "login_user_info.login_doctor_name",
+						"name": "im_login_user_info.login_doctor_name",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构代码",
 						"in": "query",
-						"name": "login_user_info.login_mechanism_code",
+						"name": "im_login_user_info.login_mechanism_code",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构名称",
 						"in": "query",
-						"name": "login_user_info.login_mechanism_name",
+						"name": "im_login_user_info.login_mechanism_name",
 						"required": false,
 						"type": "string"
 					},
@@ -35742,8 +35742,8 @@
 				"consultation_id": {
 					"type": "string"
 				},
-				"login_user_info": {
-					"$ref": "#/definitions/gaeaLoginUserInfo"
+				"im_login_user_info": {
+					"$ref": "#/definitions/gaeaImLoginUserInfo"
 				}
 			},
 			"title": "结束会诊请求",
@@ -35927,6 +35927,28 @@
 			"title": "获取会诊小结确认状态响应",
 			"type": "object"
 		},
+		"gaeaImLoginUserInfo": {
+			"properties": {
+				"login_doctor_id": {
+					"title": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+					"type": "string"
+				},
+				"login_doctor_name": {
+					"title": "当前登录用户的医生姓名",
+					"type": "string"
+				},
+				"login_mechanism_code": {
+					"title": "当前登录用户所属机构代码",
+					"type": "string"
+				},
+				"login_mechanism_name": {
+					"title": "当前登录用户所属机构名称",
+					"type": "string"
+				}
+			},
+			"title": "当前登录用户信息DTO",
+			"type": "object"
+		},
 		"gaeaInboundListResponse": {
 			"properties": {
 				"items": {
@@ -36096,8 +36118,8 @@
 				"doctor_id": {
 					"type": "string"
 				},
-				"login_user_info": {
-					"$ref": "#/definitions/gaeaLoginUserInfo"
+				"im_login_user_info": {
+					"$ref": "#/definitions/gaeaImLoginUserInfo"
 				}
 			},
 			"title": "加入会诊请求",
@@ -38719,8 +38741,8 @@
 				"consultation_summary": {
 					"type": "string"
 				},
-				"login_user_info": {
-					"$ref": "#/definitions/gaeaLoginUserInfo"
+				"im_login_user_info": {
+					"$ref": "#/definitions/gaeaImLoginUserInfo"
 				}
 			},
 			"title": "发送会诊小结请求",
@@ -38758,8 +38780,8 @@
 					},
 					"type": "array"
 				},
-				"login_user_info": {
-					"$ref": "#/definitions/gaeaLoginUserInfo"
+				"im_login_user_info": {
+					"$ref": "#/definitions/gaeaImLoginUserInfo"
 				}
 			},
 			"title": "开始会诊请求",
