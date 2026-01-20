@@ -100,28 +100,28 @@
         },
         "parameters": [
           {
-            "name": "login_user_info.login_doctor_id",
+            "name": "im_login_user_info.login_doctor_id",
             "description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
             "in": "query",
             "required": false,
             "type": "string"
           },
           {
-            "name": "login_user_info.login_doctor_name",
+            "name": "im_login_user_info.login_doctor_name",
             "description": "当前登录用户的医生姓名",
             "in": "query",
             "required": false,
             "type": "string"
           },
           {
-            "name": "login_user_info.login_mechanism_code",
+            "name": "im_login_user_info.login_mechanism_code",
             "description": "当前登录用户所属机构代码",
             "in": "query",
             "required": false,
             "type": "string"
           },
           {
-            "name": "login_user_info.login_mechanism_name",
+            "name": "im_login_user_info.login_mechanism_name",
             "description": "当前登录用户所属机构名称",
             "in": "query",
             "required": false,
@@ -153,28 +153,28 @@
         },
         "parameters": [
           {
-            "name": "login_user_info.login_doctor_id",
+            "name": "im_login_user_info.login_doctor_id",
             "description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
             "in": "query",
             "required": false,
             "type": "string"
           },
           {
-            "name": "login_user_info.login_doctor_name",
+            "name": "im_login_user_info.login_doctor_name",
             "description": "当前登录用户的医生姓名",
             "in": "query",
             "required": false,
             "type": "string"
           },
           {
-            "name": "login_user_info.login_mechanism_code",
+            "name": "im_login_user_info.login_mechanism_code",
             "description": "当前登录用户所属机构代码",
             "in": "query",
             "required": false,
             "type": "string"
           },
           {
-            "name": "login_user_info.login_mechanism_name",
+            "name": "im_login_user_info.login_mechanism_name",
             "description": "当前登录用户所属机构名称",
             "in": "query",
             "required": false,
@@ -296,8 +296,8 @@
     "gaeaEndConsultationRequest": {
       "type": "object",
       "properties": {
-        "login_user_info": {
-          "$ref": "#/definitions/gaeaLoginUserInfo"
+        "im_login_user_info": {
+          "$ref": "#/definitions/gaeaImLoginUserInfo"
         },
         "consultation_id": {
           "type": "string"
@@ -345,31 +345,7 @@
       },
       "title": "获取会诊小结确认状态响应"
     },
-    "gaeaJoinConsultationRequest": {
-      "type": "object",
-      "properties": {
-        "login_user_info": {
-          "$ref": "#/definitions/gaeaLoginUserInfo"
-        },
-        "consultation_id": {
-          "type": "string"
-        },
-        "doctor_id": {
-          "type": "string"
-        }
-      },
-      "title": "加入会诊请求"
-    },
-    "gaeaJoinConsultationResponse": {
-      "type": "object",
-      "properties": {
-        "result": {
-          "type": "string"
-        }
-      },
-      "title": "加入会诊响应"
-    },
-    "gaeaLoginUserInfo": {
+    "gaeaImLoginUserInfo": {
       "type": "object",
       "properties": {
         "login_doctor_id": {
@@ -391,11 +367,35 @@
       },
       "title": "当前登录用户信息DTO"
     },
+    "gaeaJoinConsultationRequest": {
+      "type": "object",
+      "properties": {
+        "im_login_user_info": {
+          "$ref": "#/definitions/gaeaImLoginUserInfo"
+        },
+        "consultation_id": {
+          "type": "string"
+        },
+        "doctor_id": {
+          "type": "string"
+        }
+      },
+      "title": "加入会诊请求"
+    },
+    "gaeaJoinConsultationResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "string"
+        }
+      },
+      "title": "加入会诊响应"
+    },
     "gaeaSendConsultationSummaryRequest": {
       "type": "object",
       "properties": {
-        "login_user_info": {
-          "$ref": "#/definitions/gaeaLoginUserInfo"
+        "im_login_user_info": {
+          "$ref": "#/definitions/gaeaImLoginUserInfo"
         },
         "consultation_id": {
           "type": "string"
@@ -418,8 +418,8 @@
     "gaeaStartConsultationRequest": {
       "type": "object",
       "properties": {
-        "login_user_info": {
-          "$ref": "#/definitions/gaeaLoginUserInfo"
+        "im_login_user_info": {
+          "$ref": "#/definitions/gaeaImLoginUserInfo"
         },
         "consultation_id": {
           "type": "string"

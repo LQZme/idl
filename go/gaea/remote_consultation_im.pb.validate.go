@@ -35,22 +35,22 @@ var (
 	_ = sort.Sort
 )
 
-// Validate checks the field values on LoginUserInfo with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *LoginUserInfo) Validate() error {
+// Validate checks the field values on ImLoginUserInfo with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *ImLoginUserInfo) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on LoginUserInfo with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in LoginUserInfoMultiError, or
-// nil if none found.
-func (m *LoginUserInfo) ValidateAll() error {
+// ValidateAll checks the field values on ImLoginUserInfo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ImLoginUserInfoMultiError, or nil if none found.
+func (m *ImLoginUserInfo) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *LoginUserInfo) validate(all bool) error {
+func (m *ImLoginUserInfo) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -66,19 +66,19 @@ func (m *LoginUserInfo) validate(all bool) error {
 	// no validation rules for LoginMechanismName
 
 	if len(errors) > 0 {
-		return LoginUserInfoMultiError(errors)
+		return ImLoginUserInfoMultiError(errors)
 	}
 
 	return nil
 }
 
-// LoginUserInfoMultiError is an error wrapping multiple validation errors
-// returned by LoginUserInfo.ValidateAll() if the designated constraints
+// ImLoginUserInfoMultiError is an error wrapping multiple validation errors
+// returned by ImLoginUserInfo.ValidateAll() if the designated constraints
 // aren't met.
-type LoginUserInfoMultiError []error
+type ImLoginUserInfoMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m LoginUserInfoMultiError) Error() string {
+func (m ImLoginUserInfoMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -87,11 +87,11 @@ func (m LoginUserInfoMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m LoginUserInfoMultiError) AllErrors() []error { return m }
+func (m ImLoginUserInfoMultiError) AllErrors() []error { return m }
 
-// LoginUserInfoValidationError is the validation error returned by
-// LoginUserInfo.Validate if the designated constraints aren't met.
-type LoginUserInfoValidationError struct {
+// ImLoginUserInfoValidationError is the validation error returned by
+// ImLoginUserInfo.Validate if the designated constraints aren't met.
+type ImLoginUserInfoValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -99,22 +99,22 @@ type LoginUserInfoValidationError struct {
 }
 
 // Field function returns field value.
-func (e LoginUserInfoValidationError) Field() string { return e.field }
+func (e ImLoginUserInfoValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e LoginUserInfoValidationError) Reason() string { return e.reason }
+func (e ImLoginUserInfoValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e LoginUserInfoValidationError) Cause() error { return e.cause }
+func (e ImLoginUserInfoValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e LoginUserInfoValidationError) Key() bool { return e.key }
+func (e ImLoginUserInfoValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e LoginUserInfoValidationError) ErrorName() string { return "LoginUserInfoValidationError" }
+func (e ImLoginUserInfoValidationError) ErrorName() string { return "ImLoginUserInfoValidationError" }
 
 // Error satisfies the builtin error interface
-func (e LoginUserInfoValidationError) Error() string {
+func (e ImLoginUserInfoValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -126,14 +126,14 @@ func (e LoginUserInfoValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sLoginUserInfo.%s: %s%s",
+		"invalid %sImLoginUserInfo.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = LoginUserInfoValidationError{}
+var _ error = ImLoginUserInfoValidationError{}
 
 var _ interface {
 	Field() string
@@ -141,7 +141,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = LoginUserInfoValidationError{}
+} = ImLoginUserInfoValidationError{}
 
 // Validate checks the field values on GetImSignRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
@@ -166,11 +166,11 @@ func (m *GetImSignRequest) validate(all bool) error {
 	var errors []error
 
 	if all {
-		switch v := interface{}(m.GetLoginUserInfo()).(type) {
+		switch v := interface{}(m.GetImLoginUserInfo()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
 				errors = append(errors, GetImSignRequestValidationError{
-					field:  "LoginUserInfo",
+					field:  "ImLoginUserInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
@@ -178,16 +178,16 @@ func (m *GetImSignRequest) validate(all bool) error {
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
 				errors = append(errors, GetImSignRequestValidationError{
-					field:  "LoginUserInfo",
+					field:  "ImLoginUserInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
 			}
 		}
-	} else if v, ok := interface{}(m.GetLoginUserInfo()).(interface{ Validate() error }); ok {
+	} else if v, ok := interface{}(m.GetImLoginUserInfo()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
 			return GetImSignRequestValidationError{
-				field:  "LoginUserInfo",
+				field:  "ImLoginUserInfo",
 				reason: "embedded message failed validation",
 				cause:  err,
 			}
@@ -399,11 +399,11 @@ func (m *StartConsultationRequest) validate(all bool) error {
 	var errors []error
 
 	if all {
-		switch v := interface{}(m.GetLoginUserInfo()).(type) {
+		switch v := interface{}(m.GetImLoginUserInfo()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
 				errors = append(errors, StartConsultationRequestValidationError{
-					field:  "LoginUserInfo",
+					field:  "ImLoginUserInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
@@ -411,16 +411,16 @@ func (m *StartConsultationRequest) validate(all bool) error {
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
 				errors = append(errors, StartConsultationRequestValidationError{
-					field:  "LoginUserInfo",
+					field:  "ImLoginUserInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
 			}
 		}
-	} else if v, ok := interface{}(m.GetLoginUserInfo()).(interface{ Validate() error }); ok {
+	} else if v, ok := interface{}(m.GetImLoginUserInfo()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
 			return StartConsultationRequestValidationError{
-				field:  "LoginUserInfo",
+				field:  "ImLoginUserInfo",
 				reason: "embedded message failed validation",
 				cause:  err,
 			}
@@ -636,11 +636,11 @@ func (m *JoinConsultationRequest) validate(all bool) error {
 	var errors []error
 
 	if all {
-		switch v := interface{}(m.GetLoginUserInfo()).(type) {
+		switch v := interface{}(m.GetImLoginUserInfo()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
 				errors = append(errors, JoinConsultationRequestValidationError{
-					field:  "LoginUserInfo",
+					field:  "ImLoginUserInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
@@ -648,16 +648,16 @@ func (m *JoinConsultationRequest) validate(all bool) error {
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
 				errors = append(errors, JoinConsultationRequestValidationError{
-					field:  "LoginUserInfo",
+					field:  "ImLoginUserInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
 			}
 		}
-	} else if v, ok := interface{}(m.GetLoginUserInfo()).(interface{ Validate() error }); ok {
+	} else if v, ok := interface{}(m.GetImLoginUserInfo()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
 			return JoinConsultationRequestValidationError{
-				field:  "LoginUserInfo",
+				field:  "ImLoginUserInfo",
 				reason: "embedded message failed validation",
 				cause:  err,
 			}
@@ -875,11 +875,11 @@ func (m *EndConsultationRequest) validate(all bool) error {
 	var errors []error
 
 	if all {
-		switch v := interface{}(m.GetLoginUserInfo()).(type) {
+		switch v := interface{}(m.GetImLoginUserInfo()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
 				errors = append(errors, EndConsultationRequestValidationError{
-					field:  "LoginUserInfo",
+					field:  "ImLoginUserInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
@@ -887,16 +887,16 @@ func (m *EndConsultationRequest) validate(all bool) error {
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
 				errors = append(errors, EndConsultationRequestValidationError{
-					field:  "LoginUserInfo",
+					field:  "ImLoginUserInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
 			}
 		}
-	} else if v, ok := interface{}(m.GetLoginUserInfo()).(interface{ Validate() error }); ok {
+	} else if v, ok := interface{}(m.GetImLoginUserInfo()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
 			return EndConsultationRequestValidationError{
-				field:  "LoginUserInfo",
+				field:  "ImLoginUserInfo",
 				reason: "embedded message failed validation",
 				cause:  err,
 			}
@@ -1112,11 +1112,11 @@ func (m *GetSummaryConfirmStatusRequest) validate(all bool) error {
 	var errors []error
 
 	if all {
-		switch v := interface{}(m.GetLoginUserInfo()).(type) {
+		switch v := interface{}(m.GetImLoginUserInfo()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
 				errors = append(errors, GetSummaryConfirmStatusRequestValidationError{
-					field:  "LoginUserInfo",
+					field:  "ImLoginUserInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
@@ -1124,16 +1124,16 @@ func (m *GetSummaryConfirmStatusRequest) validate(all bool) error {
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
 				errors = append(errors, GetSummaryConfirmStatusRequestValidationError{
-					field:  "LoginUserInfo",
+					field:  "ImLoginUserInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
 			}
 		}
-	} else if v, ok := interface{}(m.GetLoginUserInfo()).(interface{ Validate() error }); ok {
+	} else if v, ok := interface{}(m.GetImLoginUserInfo()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
 			return GetSummaryConfirmStatusRequestValidationError{
-				field:  "LoginUserInfo",
+				field:  "ImLoginUserInfo",
 				reason: "embedded message failed validation",
 				cause:  err,
 			}
@@ -1567,11 +1567,11 @@ func (m *SendConsultationSummaryRequest) validate(all bool) error {
 	var errors []error
 
 	if all {
-		switch v := interface{}(m.GetLoginUserInfo()).(type) {
+		switch v := interface{}(m.GetImLoginUserInfo()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
 				errors = append(errors, SendConsultationSummaryRequestValidationError{
-					field:  "LoginUserInfo",
+					field:  "ImLoginUserInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
@@ -1579,16 +1579,16 @@ func (m *SendConsultationSummaryRequest) validate(all bool) error {
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
 				errors = append(errors, SendConsultationSummaryRequestValidationError{
-					field:  "LoginUserInfo",
+					field:  "ImLoginUserInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
 			}
 		}
-	} else if v, ok := interface{}(m.GetLoginUserInfo()).(interface{ Validate() error }); ok {
+	} else if v, ok := interface{}(m.GetImLoginUserInfo()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
 			return SendConsultationSummaryRequestValidationError{
-				field:  "LoginUserInfo",
+				field:  "ImLoginUserInfo",
 				reason: "embedded message failed validation",
 				cause:  err,
 			}
