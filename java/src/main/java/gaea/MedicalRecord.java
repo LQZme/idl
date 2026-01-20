@@ -351,6 +351,26 @@ public final class MedicalRecord {
      */
     gaea.MedicalRecord.PrescriptionOrBuilder getPrescriptionListOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 审核机构名称
+     * </pre>
+     *
+     * <code>string audit_mechanism_name = 17;</code>
+     * @return The auditMechanismName.
+     */
+    java.lang.String getAuditMechanismName();
+    /**
+     * <pre>
+     * 审核机构名称
+     * </pre>
+     *
+     * <code>string audit_mechanism_name = 17;</code>
+     * @return The bytes for auditMechanismName.
+     */
+    com.google.protobuf.ByteString
+        getAuditMechanismNameBytes();
   }
   /**
    * Protobuf type {@code gaea.SubmitReviewRequest}
@@ -380,6 +400,7 @@ public final class MedicalRecord {
       auditMechanismCode_ = "";
       auditRemark_ = "";
       prescriptionList_ = java.util.Collections.emptyList();
+      auditMechanismName_ = "";
     }
 
     @java.lang.Override
@@ -1136,6 +1157,53 @@ public final class MedicalRecord {
       return prescriptionList_.get(index);
     }
 
+    public static final int AUDIT_MECHANISM_NAME_FIELD_NUMBER = 17;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object auditMechanismName_ = "";
+    /**
+     * <pre>
+     * 审核机构名称
+     * </pre>
+     *
+     * <code>string audit_mechanism_name = 17;</code>
+     * @return The auditMechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getAuditMechanismName() {
+      java.lang.Object ref = auditMechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        auditMechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 审核机构名称
+     * </pre>
+     *
+     * <code>string audit_mechanism_name = 17;</code>
+     * @return The bytes for auditMechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAuditMechanismNameBytes() {
+      java.lang.Object ref = auditMechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        auditMechanismName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1198,6 +1266,9 @@ public final class MedicalRecord {
       for (int i = 0; i < prescriptionList_.size(); i++) {
         output.writeMessage(16, prescriptionList_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditMechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 17, auditMechanismName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1257,6 +1328,9 @@ public final class MedicalRecord {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(16, prescriptionList_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditMechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, auditMechanismName_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1304,6 +1378,8 @@ public final class MedicalRecord {
           .equals(other.getAuditRemark())) return false;
       if (!getPrescriptionListList()
           .equals(other.getPrescriptionListList())) return false;
+      if (!getAuditMechanismName()
+          .equals(other.getAuditMechanismName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1350,6 +1426,8 @@ public final class MedicalRecord {
         hash = (37 * hash) + PRESCRIPTION_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getPrescriptionListList().hashCode();
       }
+      hash = (37 * hash) + AUDIT_MECHANISM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getAuditMechanismName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1503,6 +1581,7 @@ public final class MedicalRecord {
           prescriptionListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00008000);
+        auditMechanismName_ = "";
         return this;
       }
 
@@ -1593,6 +1672,9 @@ public final class MedicalRecord {
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
           result.auditRemark_ = auditRemark_;
+        }
+        if (((from_bitField0_ & 0x00010000) != 0)) {
+          result.auditMechanismName_ = auditMechanismName_;
         }
       }
 
@@ -1739,6 +1821,11 @@ public final class MedicalRecord {
             }
           }
         }
+        if (!other.getAuditMechanismName().isEmpty()) {
+          auditMechanismName_ = other.auditMechanismName_;
+          bitField0_ |= 0x00010000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1853,6 +1940,11 @@ public final class MedicalRecord {
                 }
                 break;
               } // case 130
+              case 138: {
+                auditMechanismName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 138
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3512,6 +3604,98 @@ public final class MedicalRecord {
           prescriptionList_ = null;
         }
         return prescriptionListBuilder_;
+      }
+
+      private java.lang.Object auditMechanismName_ = "";
+      /**
+       * <pre>
+       * 审核机构名称
+       * </pre>
+       *
+       * <code>string audit_mechanism_name = 17;</code>
+       * @return The auditMechanismName.
+       */
+      public java.lang.String getAuditMechanismName() {
+        java.lang.Object ref = auditMechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          auditMechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 审核机构名称
+       * </pre>
+       *
+       * <code>string audit_mechanism_name = 17;</code>
+       * @return The bytes for auditMechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getAuditMechanismNameBytes() {
+        java.lang.Object ref = auditMechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          auditMechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 审核机构名称
+       * </pre>
+       *
+       * <code>string audit_mechanism_name = 17;</code>
+       * @param value The auditMechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        auditMechanismName_ = value;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 审核机构名称
+       * </pre>
+       *
+       * <code>string audit_mechanism_name = 17;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAuditMechanismName() {
+        auditMechanismName_ = getDefaultInstance().getAuditMechanismName();
+        bitField0_ = (bitField0_ & ~0x00010000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 审核机构名称
+       * </pre>
+       *
+       * <code>string audit_mechanism_name = 17;</code>
+       * @param value The bytes for auditMechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        auditMechanismName_ = value;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -9908,7 +10092,7 @@ public final class MedicalRecord {
     java.lang.String[] descriptorData = {
       "\n\031gaea/medical_record.proto\022\004gaea\032\033googl" +
       "e/protobuf/empty.proto\032\034google/api/annot" +
-      "ations.proto\032\027gaea/prescription.proto\"\323\003" +
+      "ations.proto\032\027gaea/prescription.proto\"\361\003" +
       "\n\023SubmitReviewRequest\022\n\n\002id\030\001 \001(\003\022\027\n\017chi" +
       "ef_complaint\030\002 \001(\t\022\037\n\027current_medical_hi" +
       "story\030\003 \001(\t\022\024\n\014past_history\030\004 \001(\t\022\024\n\014ton" +
@@ -9920,35 +10104,36 @@ public final class MedicalRecord {
       "cine_diagnosis\030\014 \001(\t\022\032\n\022therapeutic_meth" +
       "od\030\r \001(\t\022\034\n\024audit_mechanism_code\030\016 \001(\t\022\024" +
       "\n\014audit_remark\030\017 \001(\t\022-\n\021prescription_lis" +
-      "t\030\020 \003(\0132\022.gaea.Prescription\"\026\n\024SubmitRev" +
-      "iewResponse\"\371\003\n\014Prescription\022\n\n\002id\030\001 \001(\003" +
-      "\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004name\030\003 \001(" +
-      "\t\022\026\n\016machining_type\030\004 \001(\005\022\024\n\014dosage_tota" +
-      "l\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_f" +
-      "requency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017departme" +
-      "nt_code\030\t \001(\t\022\027\n\017department_name\030\n \001(\t\022\031" +
-      "\n\021prescription_type\030\013 \001(\005\022\033\n\023prescriptio" +
-      "n_doctor\030\014 \001(\t\022\032\n\022prescription_state\030\r \001" +
-      "(\005\022\020\n\010is_agent\030\016 \001(\005\022\026\n\016mechanism_code\030\017" +
-      " \001(\t\022\017\n\007creator\030\020 \001(\t\022\017\n\007updater\030\021 \001(\t\022\021" +
-      "\n\tcost_type\030\022 \001(\005\022\035\n\005drugs\030\023 \003(\0132\016.gaea." +
-      "DrugInfo\022\026\n\016is_end_consult\030\024 \001(\010\022\027\n\017pres" +
-      "cription_no\030\025 \001(\t\022\024\n\014outpatientNo\030\026 \001(\t\"" +
-      " \n\022RevokeAuditRequest\022\n\n\002id\030\001 \001(\003\"\025\n\023Rev" +
-      "okeAuditResponse\"X\n\031AuditMedicalRecordRe" +
-      "quest\022\n\n\002id\030\001 \001(\003\022\024\n\014audit_status\030\002 \001(\t\022" +
-      "\031\n\021audit_fail_reason\030\003 \001(\t\"\034\n\032AuditMedic" +
-      "alRecordResponse2\326\002\n\024MedicalRecordServic" +
-      "e\022b\n\014SubmitReview\022\031.gaea.SubmitReviewReq" +
-      "uest\032\032.gaea.SubmitReviewResponse\"\033\202\323\344\223\002\025" +
-      "\"\020/v1/submitReview:\001*\022^\n\013RevokeAudit\022\030.g" +
-      "aea.RevokeAuditRequest\032\031.gaea.RevokeAudi" +
-      "tResponse\"\032\202\323\344\223\002\024\"\017/v1/revokeAudit:\001*\022z\n" +
-      "\022AuditMedicalRecord\022\037.gaea.AuditMedicalR" +
-      "ecordRequest\032 .gaea.AuditMedicalRecordRe" +
-      "sponse\"!\202\323\344\223\002\033\"\026/v1/auditMedicalRecord:\001" +
-      "*B=\n\004gaeaB\rMedicalRecordZ&gitlab.yzygs.c" +
-      "om/physician/idl/go/gaeab\006proto3"
+      "t\030\020 \003(\0132\022.gaea.Prescription\022\034\n\024audit_mec" +
+      "hanism_name\030\021 \001(\t\"\026\n\024SubmitReviewRespons" +
+      "e\"\371\003\n\014Prescription\022\n\n\002id\030\001 \001(\003\022\031\n\021medica" +
+      "l_record_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\026\n\016machi" +
+      "ning_type\030\004 \001(\005\022\024\n\014dosage_total\030\005 \001(\003\022\024\n" +
+      "\014daily_dosage\030\006 \001(\003\022\027\n\017daily_frequency\030\007" +
+      " \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017department_code\030\t " +
+      "\001(\t\022\027\n\017department_name\030\n \001(\t\022\031\n\021prescrip" +
+      "tion_type\030\013 \001(\005\022\033\n\023prescription_doctor\030\014" +
+      " \001(\t\022\032\n\022prescription_state\030\r \001(\005\022\020\n\010is_a" +
+      "gent\030\016 \001(\005\022\026\n\016mechanism_code\030\017 \001(\t\022\017\n\007cr" +
+      "eator\030\020 \001(\t\022\017\n\007updater\030\021 \001(\t\022\021\n\tcost_typ" +
+      "e\030\022 \001(\005\022\035\n\005drugs\030\023 \003(\0132\016.gaea.DrugInfo\022\026" +
+      "\n\016is_end_consult\030\024 \001(\010\022\027\n\017prescription_n" +
+      "o\030\025 \001(\t\022\024\n\014outpatientNo\030\026 \001(\t\" \n\022RevokeA" +
+      "uditRequest\022\n\n\002id\030\001 \001(\003\"\025\n\023RevokeAuditRe" +
+      "sponse\"X\n\031AuditMedicalRecordRequest\022\n\n\002i" +
+      "d\030\001 \001(\003\022\024\n\014audit_status\030\002 \001(\t\022\031\n\021audit_f" +
+      "ail_reason\030\003 \001(\t\"\034\n\032AuditMedicalRecordRe" +
+      "sponse2\326\002\n\024MedicalRecordService\022b\n\014Submi" +
+      "tReview\022\031.gaea.SubmitReviewRequest\032\032.gae" +
+      "a.SubmitReviewResponse\"\033\202\323\344\223\002\025\"\020/v1/subm" +
+      "itReview:\001*\022^\n\013RevokeAudit\022\030.gaea.Revoke" +
+      "AuditRequest\032\031.gaea.RevokeAuditResponse\"" +
+      "\032\202\323\344\223\002\024\"\017/v1/revokeAudit:\001*\022z\n\022AuditMedi" +
+      "calRecord\022\037.gaea.AuditMedicalRecordReque" +
+      "st\032 .gaea.AuditMedicalRecordResponse\"!\202\323" +
+      "\344\223\002\033\"\026/v1/auditMedicalRecord:\001*B=\n\004gaeaB" +
+      "\rMedicalRecordZ&gitlab.yzygs.com/physici" +
+      "an/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9962,7 +10147,7 @@ public final class MedicalRecord {
     internal_static_gaea_SubmitReviewRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_SubmitReviewRequest_descriptor,
-        new java.lang.String[] { "Id", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "TongueImage", "PulseCondition", "FourDiagnosis", "PhysicalExamination", "AuxiliaryExamination", "ChineseMedicineDiagnosis", "SyndromeType", "WesternMedicineDiagnosis", "TherapeuticMethod", "AuditMechanismCode", "AuditRemark", "PrescriptionList", });
+        new java.lang.String[] { "Id", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "TongueImage", "PulseCondition", "FourDiagnosis", "PhysicalExamination", "AuxiliaryExamination", "ChineseMedicineDiagnosis", "SyndromeType", "WesternMedicineDiagnosis", "TherapeuticMethod", "AuditMechanismCode", "AuditRemark", "PrescriptionList", "AuditMechanismName", });
     internal_static_gaea_SubmitReviewResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_gaea_SubmitReviewResponse_fieldAccessorTable = new
