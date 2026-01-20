@@ -14,6 +14,1156 @@ public final class RemoteConsultation {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface CurrentLoginUserInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.CurrentLoginUserInfo)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 当前登录用户的医生ID（区别于前端传入的医生ID）
+     * </pre>
+     *
+     * <code>string currentLoginDoctorId = 1;</code>
+     * @return The currentLoginDoctorId.
+     */
+    java.lang.String getCurrentLoginDoctorId();
+    /**
+     * <pre>
+     * 当前登录用户的医生ID（区别于前端传入的医生ID）
+     * </pre>
+     *
+     * <code>string currentLoginDoctorId = 1;</code>
+     * @return The bytes for currentLoginDoctorId.
+     */
+    com.google.protobuf.ByteString
+        getCurrentLoginDoctorIdBytes();
+
+    /**
+     * <pre>
+     * 当前登录用户的医生姓名
+     * </pre>
+     *
+     * <code>string currentLoginDoctorName = 2;</code>
+     * @return The currentLoginDoctorName.
+     */
+    java.lang.String getCurrentLoginDoctorName();
+    /**
+     * <pre>
+     * 当前登录用户的医生姓名
+     * </pre>
+     *
+     * <code>string currentLoginDoctorName = 2;</code>
+     * @return The bytes for currentLoginDoctorName.
+     */
+    com.google.protobuf.ByteString
+        getCurrentLoginDoctorNameBytes();
+
+    /**
+     * <pre>
+     * 当前登录用户所属机构代码
+     * </pre>
+     *
+     * <code>string currentLoginMechanismCode = 3;</code>
+     * @return The currentLoginMechanismCode.
+     */
+    java.lang.String getCurrentLoginMechanismCode();
+    /**
+     * <pre>
+     * 当前登录用户所属机构代码
+     * </pre>
+     *
+     * <code>string currentLoginMechanismCode = 3;</code>
+     * @return The bytes for currentLoginMechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getCurrentLoginMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 当前登录用户所属机构名称
+     * </pre>
+     *
+     * <code>string currentLoginMechanismName = 4;</code>
+     * @return The currentLoginMechanismName.
+     */
+    java.lang.String getCurrentLoginMechanismName();
+    /**
+     * <pre>
+     * 当前登录用户所属机构名称
+     * </pre>
+     *
+     * <code>string currentLoginMechanismName = 4;</code>
+     * @return The bytes for currentLoginMechanismName.
+     */
+    com.google.protobuf.ByteString
+        getCurrentLoginMechanismNameBytes();
+  }
+  /**
+   * <pre>
+   **
+   * 当前登录用户信息DTO
+   * </pre>
+   *
+   * Protobuf type {@code gaea.CurrentLoginUserInfo}
+   */
+  public static final class CurrentLoginUserInfo extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.CurrentLoginUserInfo)
+      CurrentLoginUserInfoOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CurrentLoginUserInfo.newBuilder() to construct.
+    private CurrentLoginUserInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CurrentLoginUserInfo() {
+      currentLoginDoctorId_ = "";
+      currentLoginDoctorName_ = "";
+      currentLoginMechanismCode_ = "";
+      currentLoginMechanismName_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CurrentLoginUserInfo();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.RemoteConsultation.internal_static_gaea_CurrentLoginUserInfo_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.RemoteConsultation.internal_static_gaea_CurrentLoginUserInfo_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.RemoteConsultation.CurrentLoginUserInfo.class, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder.class);
+    }
+
+    public static final int CURRENTLOGINDOCTORID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object currentLoginDoctorId_ = "";
+    /**
+     * <pre>
+     * 当前登录用户的医生ID（区别于前端传入的医生ID）
+     * </pre>
+     *
+     * <code>string currentLoginDoctorId = 1;</code>
+     * @return The currentLoginDoctorId.
+     */
+    @java.lang.Override
+    public java.lang.String getCurrentLoginDoctorId() {
+      java.lang.Object ref = currentLoginDoctorId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        currentLoginDoctorId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 当前登录用户的医生ID（区别于前端传入的医生ID）
+     * </pre>
+     *
+     * <code>string currentLoginDoctorId = 1;</code>
+     * @return The bytes for currentLoginDoctorId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCurrentLoginDoctorIdBytes() {
+      java.lang.Object ref = currentLoginDoctorId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        currentLoginDoctorId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CURRENTLOGINDOCTORNAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object currentLoginDoctorName_ = "";
+    /**
+     * <pre>
+     * 当前登录用户的医生姓名
+     * </pre>
+     *
+     * <code>string currentLoginDoctorName = 2;</code>
+     * @return The currentLoginDoctorName.
+     */
+    @java.lang.Override
+    public java.lang.String getCurrentLoginDoctorName() {
+      java.lang.Object ref = currentLoginDoctorName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        currentLoginDoctorName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 当前登录用户的医生姓名
+     * </pre>
+     *
+     * <code>string currentLoginDoctorName = 2;</code>
+     * @return The bytes for currentLoginDoctorName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCurrentLoginDoctorNameBytes() {
+      java.lang.Object ref = currentLoginDoctorName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        currentLoginDoctorName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CURRENTLOGINMECHANISMCODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object currentLoginMechanismCode_ = "";
+    /**
+     * <pre>
+     * 当前登录用户所属机构代码
+     * </pre>
+     *
+     * <code>string currentLoginMechanismCode = 3;</code>
+     * @return The currentLoginMechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getCurrentLoginMechanismCode() {
+      java.lang.Object ref = currentLoginMechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        currentLoginMechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 当前登录用户所属机构代码
+     * </pre>
+     *
+     * <code>string currentLoginMechanismCode = 3;</code>
+     * @return The bytes for currentLoginMechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCurrentLoginMechanismCodeBytes() {
+      java.lang.Object ref = currentLoginMechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        currentLoginMechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CURRENTLOGINMECHANISMNAME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object currentLoginMechanismName_ = "";
+    /**
+     * <pre>
+     * 当前登录用户所属机构名称
+     * </pre>
+     *
+     * <code>string currentLoginMechanismName = 4;</code>
+     * @return The currentLoginMechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getCurrentLoginMechanismName() {
+      java.lang.Object ref = currentLoginMechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        currentLoginMechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 当前登录用户所属机构名称
+     * </pre>
+     *
+     * <code>string currentLoginMechanismName = 4;</code>
+     * @return The bytes for currentLoginMechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCurrentLoginMechanismNameBytes() {
+      java.lang.Object ref = currentLoginMechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        currentLoginMechanismName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginDoctorId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, currentLoginDoctorId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginDoctorName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, currentLoginDoctorName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginMechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, currentLoginMechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginMechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, currentLoginMechanismName_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginDoctorId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, currentLoginDoctorId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginDoctorName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, currentLoginDoctorName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginMechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, currentLoginMechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginMechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, currentLoginMechanismName_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.RemoteConsultation.CurrentLoginUserInfo)) {
+        return super.equals(obj);
+      }
+      gaea.RemoteConsultation.CurrentLoginUserInfo other = (gaea.RemoteConsultation.CurrentLoginUserInfo) obj;
+
+      if (!getCurrentLoginDoctorId()
+          .equals(other.getCurrentLoginDoctorId())) return false;
+      if (!getCurrentLoginDoctorName()
+          .equals(other.getCurrentLoginDoctorName())) return false;
+      if (!getCurrentLoginMechanismCode()
+          .equals(other.getCurrentLoginMechanismCode())) return false;
+      if (!getCurrentLoginMechanismName()
+          .equals(other.getCurrentLoginMechanismName())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CURRENTLOGINDOCTORID_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrentLoginDoctorId().hashCode();
+      hash = (37 * hash) + CURRENTLOGINDOCTORNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrentLoginDoctorName().hashCode();
+      hash = (37 * hash) + CURRENTLOGINMECHANISMCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrentLoginMechanismCode().hashCode();
+      hash = (37 * hash) + CURRENTLOGINMECHANISMNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrentLoginMechanismName().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.RemoteConsultation.CurrentLoginUserInfo parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.CurrentLoginUserInfo parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.CurrentLoginUserInfo parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.CurrentLoginUserInfo parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.CurrentLoginUserInfo parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.CurrentLoginUserInfo parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.CurrentLoginUserInfo parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.CurrentLoginUserInfo parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.RemoteConsultation.CurrentLoginUserInfo parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.RemoteConsultation.CurrentLoginUserInfo parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.CurrentLoginUserInfo parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.CurrentLoginUserInfo parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.RemoteConsultation.CurrentLoginUserInfo prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     **
+     * 当前登录用户信息DTO
+     * </pre>
+     *
+     * Protobuf type {@code gaea.CurrentLoginUserInfo}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.CurrentLoginUserInfo)
+        gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.RemoteConsultation.internal_static_gaea_CurrentLoginUserInfo_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.RemoteConsultation.internal_static_gaea_CurrentLoginUserInfo_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.RemoteConsultation.CurrentLoginUserInfo.class, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder.class);
+      }
+
+      // Construct using gaea.RemoteConsultation.CurrentLoginUserInfo.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        currentLoginDoctorId_ = "";
+        currentLoginDoctorName_ = "";
+        currentLoginMechanismCode_ = "";
+        currentLoginMechanismName_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.RemoteConsultation.internal_static_gaea_CurrentLoginUserInfo_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.CurrentLoginUserInfo getDefaultInstanceForType() {
+        return gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.CurrentLoginUserInfo build() {
+        gaea.RemoteConsultation.CurrentLoginUserInfo result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.CurrentLoginUserInfo buildPartial() {
+        gaea.RemoteConsultation.CurrentLoginUserInfo result = new gaea.RemoteConsultation.CurrentLoginUserInfo(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.RemoteConsultation.CurrentLoginUserInfo result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.currentLoginDoctorId_ = currentLoginDoctorId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.currentLoginDoctorName_ = currentLoginDoctorName_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.currentLoginMechanismCode_ = currentLoginMechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.currentLoginMechanismName_ = currentLoginMechanismName_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.RemoteConsultation.CurrentLoginUserInfo) {
+          return mergeFrom((gaea.RemoteConsultation.CurrentLoginUserInfo)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.RemoteConsultation.CurrentLoginUserInfo other) {
+        if (other == gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance()) return this;
+        if (!other.getCurrentLoginDoctorId().isEmpty()) {
+          currentLoginDoctorId_ = other.currentLoginDoctorId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getCurrentLoginDoctorName().isEmpty()) {
+          currentLoginDoctorName_ = other.currentLoginDoctorName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getCurrentLoginMechanismCode().isEmpty()) {
+          currentLoginMechanismCode_ = other.currentLoginMechanismCode_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getCurrentLoginMechanismName().isEmpty()) {
+          currentLoginMechanismName_ = other.currentLoginMechanismName_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                currentLoginDoctorId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                currentLoginDoctorName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                currentLoginMechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                currentLoginMechanismName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object currentLoginDoctorId_ = "";
+      /**
+       * <pre>
+       * 当前登录用户的医生ID（区别于前端传入的医生ID）
+       * </pre>
+       *
+       * <code>string currentLoginDoctorId = 1;</code>
+       * @return The currentLoginDoctorId.
+       */
+      public java.lang.String getCurrentLoginDoctorId() {
+        java.lang.Object ref = currentLoginDoctorId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          currentLoginDoctorId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户的医生ID（区别于前端传入的医生ID）
+       * </pre>
+       *
+       * <code>string currentLoginDoctorId = 1;</code>
+       * @return The bytes for currentLoginDoctorId.
+       */
+      public com.google.protobuf.ByteString
+          getCurrentLoginDoctorIdBytes() {
+        java.lang.Object ref = currentLoginDoctorId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          currentLoginDoctorId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户的医生ID（区别于前端传入的医生ID）
+       * </pre>
+       *
+       * <code>string currentLoginDoctorId = 1;</code>
+       * @param value The currentLoginDoctorId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentLoginDoctorId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        currentLoginDoctorId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户的医生ID（区别于前端传入的医生ID）
+       * </pre>
+       *
+       * <code>string currentLoginDoctorId = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurrentLoginDoctorId() {
+        currentLoginDoctorId_ = getDefaultInstance().getCurrentLoginDoctorId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户的医生ID（区别于前端传入的医生ID）
+       * </pre>
+       *
+       * <code>string currentLoginDoctorId = 1;</code>
+       * @param value The bytes for currentLoginDoctorId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentLoginDoctorIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        currentLoginDoctorId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object currentLoginDoctorName_ = "";
+      /**
+       * <pre>
+       * 当前登录用户的医生姓名
+       * </pre>
+       *
+       * <code>string currentLoginDoctorName = 2;</code>
+       * @return The currentLoginDoctorName.
+       */
+      public java.lang.String getCurrentLoginDoctorName() {
+        java.lang.Object ref = currentLoginDoctorName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          currentLoginDoctorName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户的医生姓名
+       * </pre>
+       *
+       * <code>string currentLoginDoctorName = 2;</code>
+       * @return The bytes for currentLoginDoctorName.
+       */
+      public com.google.protobuf.ByteString
+          getCurrentLoginDoctorNameBytes() {
+        java.lang.Object ref = currentLoginDoctorName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          currentLoginDoctorName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户的医生姓名
+       * </pre>
+       *
+       * <code>string currentLoginDoctorName = 2;</code>
+       * @param value The currentLoginDoctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentLoginDoctorName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        currentLoginDoctorName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户的医生姓名
+       * </pre>
+       *
+       * <code>string currentLoginDoctorName = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurrentLoginDoctorName() {
+        currentLoginDoctorName_ = getDefaultInstance().getCurrentLoginDoctorName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户的医生姓名
+       * </pre>
+       *
+       * <code>string currentLoginDoctorName = 2;</code>
+       * @param value The bytes for currentLoginDoctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentLoginDoctorNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        currentLoginDoctorName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object currentLoginMechanismCode_ = "";
+      /**
+       * <pre>
+       * 当前登录用户所属机构代码
+       * </pre>
+       *
+       * <code>string currentLoginMechanismCode = 3;</code>
+       * @return The currentLoginMechanismCode.
+       */
+      public java.lang.String getCurrentLoginMechanismCode() {
+        java.lang.Object ref = currentLoginMechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          currentLoginMechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户所属机构代码
+       * </pre>
+       *
+       * <code>string currentLoginMechanismCode = 3;</code>
+       * @return The bytes for currentLoginMechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getCurrentLoginMechanismCodeBytes() {
+        java.lang.Object ref = currentLoginMechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          currentLoginMechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户所属机构代码
+       * </pre>
+       *
+       * <code>string currentLoginMechanismCode = 3;</code>
+       * @param value The currentLoginMechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentLoginMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        currentLoginMechanismCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户所属机构代码
+       * </pre>
+       *
+       * <code>string currentLoginMechanismCode = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurrentLoginMechanismCode() {
+        currentLoginMechanismCode_ = getDefaultInstance().getCurrentLoginMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户所属机构代码
+       * </pre>
+       *
+       * <code>string currentLoginMechanismCode = 3;</code>
+       * @param value The bytes for currentLoginMechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentLoginMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        currentLoginMechanismCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object currentLoginMechanismName_ = "";
+      /**
+       * <pre>
+       * 当前登录用户所属机构名称
+       * </pre>
+       *
+       * <code>string currentLoginMechanismName = 4;</code>
+       * @return The currentLoginMechanismName.
+       */
+      public java.lang.String getCurrentLoginMechanismName() {
+        java.lang.Object ref = currentLoginMechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          currentLoginMechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户所属机构名称
+       * </pre>
+       *
+       * <code>string currentLoginMechanismName = 4;</code>
+       * @return The bytes for currentLoginMechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getCurrentLoginMechanismNameBytes() {
+        java.lang.Object ref = currentLoginMechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          currentLoginMechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户所属机构名称
+       * </pre>
+       *
+       * <code>string currentLoginMechanismName = 4;</code>
+       * @param value The currentLoginMechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentLoginMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        currentLoginMechanismName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户所属机构名称
+       * </pre>
+       *
+       * <code>string currentLoginMechanismName = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurrentLoginMechanismName() {
+        currentLoginMechanismName_ = getDefaultInstance().getCurrentLoginMechanismName();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户所属机构名称
+       * </pre>
+       *
+       * <code>string currentLoginMechanismName = 4;</code>
+       * @param value The bytes for currentLoginMechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentLoginMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        currentLoginMechanismName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.CurrentLoginUserInfo)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.CurrentLoginUserInfo)
+    private static final gaea.RemoteConsultation.CurrentLoginUserInfo DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.RemoteConsultation.CurrentLoginUserInfo();
+    }
+
+    public static gaea.RemoteConsultation.CurrentLoginUserInfo getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CurrentLoginUserInfo>
+        PARSER = new com.google.protobuf.AbstractParser<CurrentLoginUserInfo>() {
+      @java.lang.Override
+      public CurrentLoginUserInfo parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CurrentLoginUserInfo> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CurrentLoginUserInfo> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfo getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface RemoteConsultationApplyRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:gaea.RemoteConsultationApplyRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -108,6 +1258,33 @@ public final class RemoteConsultation {
      */
     com.google.protobuf.ByteString
         getMechanismCodesBytes(int index);
+
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+     * @return Whether the currentLoginUserInfo field is set.
+     */
+    boolean hasCurrentLoginUserInfo();
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+     * @return The currentLoginUserInfo.
+     */
+    gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo();
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+     */
+    gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder();
   }
   /**
    * <pre>
@@ -314,6 +1491,44 @@ public final class RemoteConsultation {
       return mechanismCodes_.getByteString(index);
     }
 
+    public static final int CURRENT_LOGIN_USER_INFO_FIELD_NUMBER = 5;
+    private gaea.RemoteConsultation.CurrentLoginUserInfo currentLoginUserInfo_;
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+     * @return Whether the currentLoginUserInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasCurrentLoginUserInfo() {
+      return currentLoginUserInfo_ != null;
+    }
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+     * @return The currentLoginUserInfo.
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo() {
+      return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+    }
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder() {
+      return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -339,6 +1554,9 @@ public final class RemoteConsultation {
       }
       for (int i = 0; i < mechanismCodes_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, mechanismCodes_.getRaw(i));
+      }
+      if (currentLoginUserInfo_ != null) {
+        output.writeMessage(5, getCurrentLoginUserInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -367,6 +1585,10 @@ public final class RemoteConsultation {
         size += dataSize;
         size += 1 * getMechanismCodesList().size();
       }
+      if (currentLoginUserInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(5, getCurrentLoginUserInfo());
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -390,6 +1612,11 @@ public final class RemoteConsultation {
           .equals(other.getContent())) return false;
       if (!getMechanismCodesList()
           .equals(other.getMechanismCodesList())) return false;
+      if (hasCurrentLoginUserInfo() != other.hasCurrentLoginUserInfo()) return false;
+      if (hasCurrentLoginUserInfo()) {
+        if (!getCurrentLoginUserInfo()
+            .equals(other.getCurrentLoginUserInfo())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -410,6 +1637,10 @@ public final class RemoteConsultation {
       if (getMechanismCodesCount() > 0) {
         hash = (37 * hash) + MECHANISM_CODES_FIELD_NUMBER;
         hash = (53 * hash) + getMechanismCodesList().hashCode();
+      }
+      if (hasCurrentLoginUserInfo()) {
+        hash = (37 * hash) + CURRENT_LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getCurrentLoginUserInfo().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -551,6 +1782,11 @@ public final class RemoteConsultation {
         content_ = "";
         mechanismCodes_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        currentLoginUserInfo_ = null;
+        if (currentLoginUserInfoBuilder_ != null) {
+          currentLoginUserInfoBuilder_.dispose();
+          currentLoginUserInfoBuilder_ = null;
+        }
         return this;
       }
 
@@ -596,6 +1832,11 @@ public final class RemoteConsultation {
         if (((from_bitField0_ & 0x00000008) != 0)) {
           mechanismCodes_.makeImmutable();
           result.mechanismCodes_ = mechanismCodes_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.currentLoginUserInfo_ = currentLoginUserInfoBuilder_ == null
+              ? currentLoginUserInfo_
+              : currentLoginUserInfoBuilder_.build();
         }
       }
 
@@ -666,6 +1907,9 @@ public final class RemoteConsultation {
           }
           onChanged();
         }
+        if (other.hasCurrentLoginUserInfo()) {
+          mergeCurrentLoginUserInfo(other.getCurrentLoginUserInfo());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -713,6 +1957,13 @@ public final class RemoteConsultation {
                 mechanismCodes_.add(s);
                 break;
               } // case 34
+              case 42: {
+                input.readMessage(
+                    getCurrentLoginUserInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1103,6 +2354,161 @@ public final class RemoteConsultation {
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
+      }
+
+      private gaea.RemoteConsultation.CurrentLoginUserInfo currentLoginUserInfo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder> currentLoginUserInfoBuilder_;
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+       * @return Whether the currentLoginUserInfo field is set.
+       */
+      public boolean hasCurrentLoginUserInfo() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+       * @return The currentLoginUserInfo.
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo() {
+        if (currentLoginUserInfoBuilder_ == null) {
+          return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+        } else {
+          return currentLoginUserInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+       */
+      public Builder setCurrentLoginUserInfo(gaea.RemoteConsultation.CurrentLoginUserInfo value) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          currentLoginUserInfo_ = value;
+        } else {
+          currentLoginUserInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+       */
+      public Builder setCurrentLoginUserInfo(
+          gaea.RemoteConsultation.CurrentLoginUserInfo.Builder builderForValue) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          currentLoginUserInfo_ = builderForValue.build();
+        } else {
+          currentLoginUserInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+       */
+      public Builder mergeCurrentLoginUserInfo(gaea.RemoteConsultation.CurrentLoginUserInfo value) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            currentLoginUserInfo_ != null &&
+            currentLoginUserInfo_ != gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance()) {
+            getCurrentLoginUserInfoBuilder().mergeFrom(value);
+          } else {
+            currentLoginUserInfo_ = value;
+          }
+        } else {
+          currentLoginUserInfoBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+       */
+      public Builder clearCurrentLoginUserInfo() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        currentLoginUserInfo_ = null;
+        if (currentLoginUserInfoBuilder_ != null) {
+          currentLoginUserInfoBuilder_.dispose();
+          currentLoginUserInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfo.Builder getCurrentLoginUserInfoBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return getCurrentLoginUserInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder() {
+        if (currentLoginUserInfoBuilder_ != null) {
+          return currentLoginUserInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return currentLoginUserInfo_ == null ?
+              gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 5;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder> 
+          getCurrentLoginUserInfoFieldBuilder() {
+        if (currentLoginUserInfoBuilder_ == null) {
+          currentLoginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder>(
+                  getCurrentLoginUserInfo(),
+                  getParentForChildren(),
+                  isClean());
+          currentLoginUserInfo_ = null;
+        }
+        return currentLoginUserInfoBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -1944,6 +3350,674 @@ public final class RemoteConsultation {
 
     @java.lang.Override
     public gaea.RemoteConsultation.RemoteConsultationApplyResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetConsultationMechanismsRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.GetConsultationMechanismsRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     * @return Whether the currentLoginUserInfo field is set.
+     */
+    boolean hasCurrentLoginUserInfo();
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     * @return The currentLoginUserInfo.
+     */
+    gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo();
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     */
+    gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder();
+  }
+  /**
+   * <pre>
+   * 获取会诊机构列表--请求dto
+   * </pre>
+   *
+   * Protobuf type {@code gaea.GetConsultationMechanismsRequest}
+   */
+  public static final class GetConsultationMechanismsRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.GetConsultationMechanismsRequest)
+      GetConsultationMechanismsRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetConsultationMechanismsRequest.newBuilder() to construct.
+    private GetConsultationMechanismsRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetConsultationMechanismsRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetConsultationMechanismsRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.RemoteConsultation.internal_static_gaea_GetConsultationMechanismsRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.RemoteConsultation.internal_static_gaea_GetConsultationMechanismsRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.RemoteConsultation.GetConsultationMechanismsRequest.class, gaea.RemoteConsultation.GetConsultationMechanismsRequest.Builder.class);
+    }
+
+    public static final int CURRENT_LOGIN_USER_INFO_FIELD_NUMBER = 1;
+    private gaea.RemoteConsultation.CurrentLoginUserInfo currentLoginUserInfo_;
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     * @return Whether the currentLoginUserInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasCurrentLoginUserInfo() {
+      return currentLoginUserInfo_ != null;
+    }
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     * @return The currentLoginUserInfo.
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo() {
+      return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+    }
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder() {
+      return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (currentLoginUserInfo_ != null) {
+        output.writeMessage(1, getCurrentLoginUserInfo());
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (currentLoginUserInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getCurrentLoginUserInfo());
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.RemoteConsultation.GetConsultationMechanismsRequest)) {
+        return super.equals(obj);
+      }
+      gaea.RemoteConsultation.GetConsultationMechanismsRequest other = (gaea.RemoteConsultation.GetConsultationMechanismsRequest) obj;
+
+      if (hasCurrentLoginUserInfo() != other.hasCurrentLoginUserInfo()) return false;
+      if (hasCurrentLoginUserInfo()) {
+        if (!getCurrentLoginUserInfo()
+            .equals(other.getCurrentLoginUserInfo())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasCurrentLoginUserInfo()) {
+        hash = (37 * hash) + CURRENT_LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getCurrentLoginUserInfo().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.RemoteConsultation.GetConsultationMechanismsRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetConsultationMechanismsRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetConsultationMechanismsRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetConsultationMechanismsRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetConsultationMechanismsRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetConsultationMechanismsRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetConsultationMechanismsRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.GetConsultationMechanismsRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.RemoteConsultation.GetConsultationMechanismsRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.RemoteConsultation.GetConsultationMechanismsRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetConsultationMechanismsRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.GetConsultationMechanismsRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.RemoteConsultation.GetConsultationMechanismsRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 获取会诊机构列表--请求dto
+     * </pre>
+     *
+     * Protobuf type {@code gaea.GetConsultationMechanismsRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.GetConsultationMechanismsRequest)
+        gaea.RemoteConsultation.GetConsultationMechanismsRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetConsultationMechanismsRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetConsultationMechanismsRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.RemoteConsultation.GetConsultationMechanismsRequest.class, gaea.RemoteConsultation.GetConsultationMechanismsRequest.Builder.class);
+      }
+
+      // Construct using gaea.RemoteConsultation.GetConsultationMechanismsRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        currentLoginUserInfo_ = null;
+        if (currentLoginUserInfoBuilder_ != null) {
+          currentLoginUserInfoBuilder_.dispose();
+          currentLoginUserInfoBuilder_ = null;
+        }
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetConsultationMechanismsRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetConsultationMechanismsRequest getDefaultInstanceForType() {
+        return gaea.RemoteConsultation.GetConsultationMechanismsRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetConsultationMechanismsRequest build() {
+        gaea.RemoteConsultation.GetConsultationMechanismsRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetConsultationMechanismsRequest buildPartial() {
+        gaea.RemoteConsultation.GetConsultationMechanismsRequest result = new gaea.RemoteConsultation.GetConsultationMechanismsRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.RemoteConsultation.GetConsultationMechanismsRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.currentLoginUserInfo_ = currentLoginUserInfoBuilder_ == null
+              ? currentLoginUserInfo_
+              : currentLoginUserInfoBuilder_.build();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.RemoteConsultation.GetConsultationMechanismsRequest) {
+          return mergeFrom((gaea.RemoteConsultation.GetConsultationMechanismsRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.RemoteConsultation.GetConsultationMechanismsRequest other) {
+        if (other == gaea.RemoteConsultation.GetConsultationMechanismsRequest.getDefaultInstance()) return this;
+        if (other.hasCurrentLoginUserInfo()) {
+          mergeCurrentLoginUserInfo(other.getCurrentLoginUserInfo());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getCurrentLoginUserInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private gaea.RemoteConsultation.CurrentLoginUserInfo currentLoginUserInfo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder> currentLoginUserInfoBuilder_;
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       * @return Whether the currentLoginUserInfo field is set.
+       */
+      public boolean hasCurrentLoginUserInfo() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       * @return The currentLoginUserInfo.
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo() {
+        if (currentLoginUserInfoBuilder_ == null) {
+          return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+        } else {
+          return currentLoginUserInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public Builder setCurrentLoginUserInfo(gaea.RemoteConsultation.CurrentLoginUserInfo value) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          currentLoginUserInfo_ = value;
+        } else {
+          currentLoginUserInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public Builder setCurrentLoginUserInfo(
+          gaea.RemoteConsultation.CurrentLoginUserInfo.Builder builderForValue) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          currentLoginUserInfo_ = builderForValue.build();
+        } else {
+          currentLoginUserInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public Builder mergeCurrentLoginUserInfo(gaea.RemoteConsultation.CurrentLoginUserInfo value) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            currentLoginUserInfo_ != null &&
+            currentLoginUserInfo_ != gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance()) {
+            getCurrentLoginUserInfoBuilder().mergeFrom(value);
+          } else {
+            currentLoginUserInfo_ = value;
+          }
+        } else {
+          currentLoginUserInfoBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public Builder clearCurrentLoginUserInfo() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        currentLoginUserInfo_ = null;
+        if (currentLoginUserInfoBuilder_ != null) {
+          currentLoginUserInfoBuilder_.dispose();
+          currentLoginUserInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfo.Builder getCurrentLoginUserInfoBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getCurrentLoginUserInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder() {
+        if (currentLoginUserInfoBuilder_ != null) {
+          return currentLoginUserInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return currentLoginUserInfo_ == null ?
+              gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder> 
+          getCurrentLoginUserInfoFieldBuilder() {
+        if (currentLoginUserInfoBuilder_ == null) {
+          currentLoginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder>(
+                  getCurrentLoginUserInfo(),
+                  getParentForChildren(),
+                  isClean());
+          currentLoginUserInfo_ = null;
+        }
+        return currentLoginUserInfoBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.GetConsultationMechanismsRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.GetConsultationMechanismsRequest)
+    private static final gaea.RemoteConsultation.GetConsultationMechanismsRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.RemoteConsultation.GetConsultationMechanismsRequest();
+    }
+
+    public static gaea.RemoteConsultation.GetConsultationMechanismsRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetConsultationMechanismsRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetConsultationMechanismsRequest>() {
+      @java.lang.Override
+      public GetConsultationMechanismsRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetConsultationMechanismsRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetConsultationMechanismsRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.RemoteConsultation.GetConsultationMechanismsRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -3434,6 +5508,674 @@ public final class RemoteConsultation {
 
     @java.lang.Override
     public gaea.RemoteConsultation.ConsultationMechanismList getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetMedicalRecordsRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.GetMedicalRecordsRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     * @return Whether the currentLoginUserInfo field is set.
+     */
+    boolean hasCurrentLoginUserInfo();
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     * @return The currentLoginUserInfo.
+     */
+    gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo();
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     */
+    gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder();
+  }
+  /**
+   * <pre>
+   * 就诊记录列表--请求dto
+   * </pre>
+   *
+   * Protobuf type {@code gaea.GetMedicalRecordsRequest}
+   */
+  public static final class GetMedicalRecordsRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.GetMedicalRecordsRequest)
+      GetMedicalRecordsRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetMedicalRecordsRequest.newBuilder() to construct.
+    private GetMedicalRecordsRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetMedicalRecordsRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetMedicalRecordsRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.RemoteConsultation.internal_static_gaea_GetMedicalRecordsRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.RemoteConsultation.internal_static_gaea_GetMedicalRecordsRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.RemoteConsultation.GetMedicalRecordsRequest.class, gaea.RemoteConsultation.GetMedicalRecordsRequest.Builder.class);
+    }
+
+    public static final int CURRENT_LOGIN_USER_INFO_FIELD_NUMBER = 1;
+    private gaea.RemoteConsultation.CurrentLoginUserInfo currentLoginUserInfo_;
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     * @return Whether the currentLoginUserInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasCurrentLoginUserInfo() {
+      return currentLoginUserInfo_ != null;
+    }
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     * @return The currentLoginUserInfo.
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo() {
+      return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+    }
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder() {
+      return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (currentLoginUserInfo_ != null) {
+        output.writeMessage(1, getCurrentLoginUserInfo());
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (currentLoginUserInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getCurrentLoginUserInfo());
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.RemoteConsultation.GetMedicalRecordsRequest)) {
+        return super.equals(obj);
+      }
+      gaea.RemoteConsultation.GetMedicalRecordsRequest other = (gaea.RemoteConsultation.GetMedicalRecordsRequest) obj;
+
+      if (hasCurrentLoginUserInfo() != other.hasCurrentLoginUserInfo()) return false;
+      if (hasCurrentLoginUserInfo()) {
+        if (!getCurrentLoginUserInfo()
+            .equals(other.getCurrentLoginUserInfo())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasCurrentLoginUserInfo()) {
+        hash = (37 * hash) + CURRENT_LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getCurrentLoginUserInfo().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.RemoteConsultation.GetMedicalRecordsRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetMedicalRecordsRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetMedicalRecordsRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetMedicalRecordsRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetMedicalRecordsRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetMedicalRecordsRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetMedicalRecordsRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.GetMedicalRecordsRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.RemoteConsultation.GetMedicalRecordsRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.RemoteConsultation.GetMedicalRecordsRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetMedicalRecordsRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.GetMedicalRecordsRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.RemoteConsultation.GetMedicalRecordsRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 就诊记录列表--请求dto
+     * </pre>
+     *
+     * Protobuf type {@code gaea.GetMedicalRecordsRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.GetMedicalRecordsRequest)
+        gaea.RemoteConsultation.GetMedicalRecordsRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetMedicalRecordsRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetMedicalRecordsRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.RemoteConsultation.GetMedicalRecordsRequest.class, gaea.RemoteConsultation.GetMedicalRecordsRequest.Builder.class);
+      }
+
+      // Construct using gaea.RemoteConsultation.GetMedicalRecordsRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        currentLoginUserInfo_ = null;
+        if (currentLoginUserInfoBuilder_ != null) {
+          currentLoginUserInfoBuilder_.dispose();
+          currentLoginUserInfoBuilder_ = null;
+        }
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetMedicalRecordsRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetMedicalRecordsRequest getDefaultInstanceForType() {
+        return gaea.RemoteConsultation.GetMedicalRecordsRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetMedicalRecordsRequest build() {
+        gaea.RemoteConsultation.GetMedicalRecordsRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetMedicalRecordsRequest buildPartial() {
+        gaea.RemoteConsultation.GetMedicalRecordsRequest result = new gaea.RemoteConsultation.GetMedicalRecordsRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.RemoteConsultation.GetMedicalRecordsRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.currentLoginUserInfo_ = currentLoginUserInfoBuilder_ == null
+              ? currentLoginUserInfo_
+              : currentLoginUserInfoBuilder_.build();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.RemoteConsultation.GetMedicalRecordsRequest) {
+          return mergeFrom((gaea.RemoteConsultation.GetMedicalRecordsRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.RemoteConsultation.GetMedicalRecordsRequest other) {
+        if (other == gaea.RemoteConsultation.GetMedicalRecordsRequest.getDefaultInstance()) return this;
+        if (other.hasCurrentLoginUserInfo()) {
+          mergeCurrentLoginUserInfo(other.getCurrentLoginUserInfo());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getCurrentLoginUserInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private gaea.RemoteConsultation.CurrentLoginUserInfo currentLoginUserInfo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder> currentLoginUserInfoBuilder_;
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       * @return Whether the currentLoginUserInfo field is set.
+       */
+      public boolean hasCurrentLoginUserInfo() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       * @return The currentLoginUserInfo.
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo() {
+        if (currentLoginUserInfoBuilder_ == null) {
+          return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+        } else {
+          return currentLoginUserInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public Builder setCurrentLoginUserInfo(gaea.RemoteConsultation.CurrentLoginUserInfo value) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          currentLoginUserInfo_ = value;
+        } else {
+          currentLoginUserInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public Builder setCurrentLoginUserInfo(
+          gaea.RemoteConsultation.CurrentLoginUserInfo.Builder builderForValue) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          currentLoginUserInfo_ = builderForValue.build();
+        } else {
+          currentLoginUserInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public Builder mergeCurrentLoginUserInfo(gaea.RemoteConsultation.CurrentLoginUserInfo value) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            currentLoginUserInfo_ != null &&
+            currentLoginUserInfo_ != gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance()) {
+            getCurrentLoginUserInfoBuilder().mergeFrom(value);
+          } else {
+            currentLoginUserInfo_ = value;
+          }
+        } else {
+          currentLoginUserInfoBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public Builder clearCurrentLoginUserInfo() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        currentLoginUserInfo_ = null;
+        if (currentLoginUserInfoBuilder_ != null) {
+          currentLoginUserInfoBuilder_.dispose();
+          currentLoginUserInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfo.Builder getCurrentLoginUserInfoBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getCurrentLoginUserInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder() {
+        if (currentLoginUserInfoBuilder_ != null) {
+          return currentLoginUserInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return currentLoginUserInfo_ == null ?
+              gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder> 
+          getCurrentLoginUserInfoFieldBuilder() {
+        if (currentLoginUserInfoBuilder_ == null) {
+          currentLoginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder>(
+                  getCurrentLoginUserInfo(),
+                  getParentForChildren(),
+                  isClean());
+          currentLoginUserInfo_ = null;
+        }
+        return currentLoginUserInfoBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.GetMedicalRecordsRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.GetMedicalRecordsRequest)
+    private static final gaea.RemoteConsultation.GetMedicalRecordsRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.RemoteConsultation.GetMedicalRecordsRequest();
+    }
+
+    public static gaea.RemoteConsultation.GetMedicalRecordsRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetMedicalRecordsRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetMedicalRecordsRequest>() {
+      @java.lang.Override
+      public GetMedicalRecordsRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetMedicalRecordsRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetMedicalRecordsRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.RemoteConsultation.GetMedicalRecordsRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -5236,6 +7978,33 @@ public final class RemoteConsultation {
      */
     com.google.protobuf.ByteString
         getRevokeReasonBytes();
+
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+     * @return Whether the currentLoginUserInfo field is set.
+     */
+    boolean hasCurrentLoginUserInfo();
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+     * @return The currentLoginUserInfo.
+     */
+    gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo();
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+     */
+    gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder();
   }
   /**
    * <pre>
@@ -5372,6 +8141,44 @@ public final class RemoteConsultation {
       }
     }
 
+    public static final int CURRENT_LOGIN_USER_INFO_FIELD_NUMBER = 3;
+    private gaea.RemoteConsultation.CurrentLoginUserInfo currentLoginUserInfo_;
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+     * @return Whether the currentLoginUserInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasCurrentLoginUserInfo() {
+      return currentLoginUserInfo_ != null;
+    }
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+     * @return The currentLoginUserInfo.
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo() {
+      return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+    }
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder() {
+      return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5392,6 +8199,9 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(revokeReason_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, revokeReason_);
       }
+      if (currentLoginUserInfo_ != null) {
+        output.writeMessage(3, getCurrentLoginUserInfo());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5406,6 +8216,10 @@ public final class RemoteConsultation {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(revokeReason_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, revokeReason_);
+      }
+      if (currentLoginUserInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, getCurrentLoginUserInfo());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5426,6 +8240,11 @@ public final class RemoteConsultation {
           .equals(other.getConsultationId())) return false;
       if (!getRevokeReason()
           .equals(other.getRevokeReason())) return false;
+      if (hasCurrentLoginUserInfo() != other.hasCurrentLoginUserInfo()) return false;
+      if (hasCurrentLoginUserInfo()) {
+        if (!getCurrentLoginUserInfo()
+            .equals(other.getCurrentLoginUserInfo())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5441,6 +8260,10 @@ public final class RemoteConsultation {
       hash = (53 * hash) + getConsultationId().hashCode();
       hash = (37 * hash) + REVOKE_REASON_FIELD_NUMBER;
       hash = (53 * hash) + getRevokeReason().hashCode();
+      if (hasCurrentLoginUserInfo()) {
+        hash = (37 * hash) + CURRENT_LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getCurrentLoginUserInfo().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5578,6 +8401,11 @@ public final class RemoteConsultation {
         bitField0_ = 0;
         consultationId_ = "";
         revokeReason_ = "";
+        currentLoginUserInfo_ = null;
+        if (currentLoginUserInfoBuilder_ != null) {
+          currentLoginUserInfoBuilder_.dispose();
+          currentLoginUserInfoBuilder_ = null;
+        }
         return this;
       }
 
@@ -5616,6 +8444,11 @@ public final class RemoteConsultation {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.revokeReason_ = revokeReason_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.currentLoginUserInfo_ = currentLoginUserInfoBuilder_ == null
+              ? currentLoginUserInfo_
+              : currentLoginUserInfoBuilder_.build();
         }
       }
 
@@ -5673,6 +8506,9 @@ public final class RemoteConsultation {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (other.hasCurrentLoginUserInfo()) {
+          mergeCurrentLoginUserInfo(other.getCurrentLoginUserInfo());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5709,6 +8545,13 @@ public final class RemoteConsultation {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 26: {
+                input.readMessage(
+                    getCurrentLoginUserInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5908,6 +8751,161 @@ public final class RemoteConsultation {
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
+      }
+
+      private gaea.RemoteConsultation.CurrentLoginUserInfo currentLoginUserInfo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder> currentLoginUserInfoBuilder_;
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+       * @return Whether the currentLoginUserInfo field is set.
+       */
+      public boolean hasCurrentLoginUserInfo() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+       * @return The currentLoginUserInfo.
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo() {
+        if (currentLoginUserInfoBuilder_ == null) {
+          return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+        } else {
+          return currentLoginUserInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+       */
+      public Builder setCurrentLoginUserInfo(gaea.RemoteConsultation.CurrentLoginUserInfo value) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          currentLoginUserInfo_ = value;
+        } else {
+          currentLoginUserInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+       */
+      public Builder setCurrentLoginUserInfo(
+          gaea.RemoteConsultation.CurrentLoginUserInfo.Builder builderForValue) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          currentLoginUserInfo_ = builderForValue.build();
+        } else {
+          currentLoginUserInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+       */
+      public Builder mergeCurrentLoginUserInfo(gaea.RemoteConsultation.CurrentLoginUserInfo value) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0) &&
+            currentLoginUserInfo_ != null &&
+            currentLoginUserInfo_ != gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance()) {
+            getCurrentLoginUserInfoBuilder().mergeFrom(value);
+          } else {
+            currentLoginUserInfo_ = value;
+          }
+        } else {
+          currentLoginUserInfoBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+       */
+      public Builder clearCurrentLoginUserInfo() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        currentLoginUserInfo_ = null;
+        if (currentLoginUserInfoBuilder_ != null) {
+          currentLoginUserInfoBuilder_.dispose();
+          currentLoginUserInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfo.Builder getCurrentLoginUserInfoBuilder() {
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return getCurrentLoginUserInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder() {
+        if (currentLoginUserInfoBuilder_ != null) {
+          return currentLoginUserInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return currentLoginUserInfo_ == null ?
+              gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 3;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder> 
+          getCurrentLoginUserInfoFieldBuilder() {
+        if (currentLoginUserInfoBuilder_ == null) {
+          currentLoginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder>(
+                  getCurrentLoginUserInfo(),
+                  getParentForChildren(),
+                  isClean());
+          currentLoginUserInfo_ = null;
+        }
+        return currentLoginUserInfoBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -6611,10 +9609,10 @@ public final class RemoteConsultation {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 page_num = 1;</code>
-     * @return The pageNum.
+     * <code>int32 page = 1;</code>
+     * @return The page.
      */
-    int getPageNum();
+    int getPage();
 
     /**
      * <code>int32 page_size = 2;</code>
@@ -6691,6 +9689,33 @@ public final class RemoteConsultation {
      * @return The status.
      */
     int getStatus();
+
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+     * @return Whether the currentLoginUserInfo field is set.
+     */
+    boolean hasCurrentLoginUserInfo();
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+     * @return The currentLoginUserInfo.
+     */
+    gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo();
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+     */
+    gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder();
   }
   /**
    * <pre>
@@ -6734,15 +9759,15 @@ public final class RemoteConsultation {
               gaea.RemoteConsultation.ApplyRemoteConsultationPageQueryRequest.class, gaea.RemoteConsultation.ApplyRemoteConsultationPageQueryRequest.Builder.class);
     }
 
-    public static final int PAGE_NUM_FIELD_NUMBER = 1;
-    private int pageNum_ = 0;
+    public static final int PAGE_FIELD_NUMBER = 1;
+    private int page_ = 0;
     /**
-     * <code>int32 page_num = 1;</code>
-     * @return The pageNum.
+     * <code>int32 page = 1;</code>
+     * @return The page.
      */
     @java.lang.Override
-    public int getPageNum() {
-      return pageNum_;
+    public int getPage() {
+      return page_;
     }
 
     public static final int PAGE_SIZE_FIELD_NUMBER = 2;
@@ -6912,6 +9937,44 @@ public final class RemoteConsultation {
       return status_;
     }
 
+    public static final int CURRENT_LOGIN_USER_INFO_FIELD_NUMBER = 7;
+    private gaea.RemoteConsultation.CurrentLoginUserInfo currentLoginUserInfo_;
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+     * @return Whether the currentLoginUserInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasCurrentLoginUserInfo() {
+      return currentLoginUserInfo_ != null;
+    }
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+     * @return The currentLoginUserInfo.
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo() {
+      return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+    }
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder() {
+      return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -6926,8 +9989,8 @@ public final class RemoteConsultation {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (pageNum_ != 0) {
-        output.writeInt32(1, pageNum_);
+      if (page_ != 0) {
+        output.writeInt32(1, page_);
       }
       if (pageSize_ != 0) {
         output.writeInt32(2, pageSize_);
@@ -6944,6 +10007,9 @@ public final class RemoteConsultation {
       if (status_ != 0) {
         output.writeInt32(6, status_);
       }
+      if (currentLoginUserInfo_ != null) {
+        output.writeMessage(7, getCurrentLoginUserInfo());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -6953,9 +10019,9 @@ public final class RemoteConsultation {
       if (size != -1) return size;
 
       size = 0;
-      if (pageNum_ != 0) {
+      if (page_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, pageNum_);
+          .computeInt32Size(1, page_);
       }
       if (pageSize_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -6974,6 +10040,10 @@ public final class RemoteConsultation {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(6, status_);
       }
+      if (currentLoginUserInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(7, getCurrentLoginUserInfo());
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -6989,8 +10059,8 @@ public final class RemoteConsultation {
       }
       gaea.RemoteConsultation.ApplyRemoteConsultationPageQueryRequest other = (gaea.RemoteConsultation.ApplyRemoteConsultationPageQueryRequest) obj;
 
-      if (getPageNum()
-          != other.getPageNum()) return false;
+      if (getPage()
+          != other.getPage()) return false;
       if (getPageSize()
           != other.getPageSize()) return false;
       if (!getPatientName()
@@ -7001,6 +10071,11 @@ public final class RemoteConsultation {
           .equals(other.getApplyDoctorId())) return false;
       if (getStatus()
           != other.getStatus()) return false;
+      if (hasCurrentLoginUserInfo() != other.hasCurrentLoginUserInfo()) return false;
+      if (hasCurrentLoginUserInfo()) {
+        if (!getCurrentLoginUserInfo()
+            .equals(other.getCurrentLoginUserInfo())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7012,8 +10087,8 @@ public final class RemoteConsultation {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PAGE_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getPageNum();
+      hash = (37 * hash) + PAGE_FIELD_NUMBER;
+      hash = (53 * hash) + getPage();
       hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
       hash = (53 * hash) + getPageSize();
       hash = (37 * hash) + PATIENT_NAME_FIELD_NUMBER;
@@ -7024,6 +10099,10 @@ public final class RemoteConsultation {
       hash = (53 * hash) + getApplyDoctorId().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + getStatus();
+      if (hasCurrentLoginUserInfo()) {
+        hash = (37 * hash) + CURRENT_LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getCurrentLoginUserInfo().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7159,12 +10238,17 @@ public final class RemoteConsultation {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pageNum_ = 0;
+        page_ = 0;
         pageSize_ = 0;
         patientName_ = "";
         consultationId_ = "";
         applyDoctorId_ = "";
         status_ = 0;
+        currentLoginUserInfo_ = null;
+        if (currentLoginUserInfoBuilder_ != null) {
+          currentLoginUserInfoBuilder_.dispose();
+          currentLoginUserInfoBuilder_ = null;
+        }
         return this;
       }
 
@@ -7199,7 +10283,7 @@ public final class RemoteConsultation {
       private void buildPartial0(gaea.RemoteConsultation.ApplyRemoteConsultationPageQueryRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.pageNum_ = pageNum_;
+          result.page_ = page_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.pageSize_ = pageSize_;
@@ -7215,6 +10299,11 @@ public final class RemoteConsultation {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.currentLoginUserInfo_ = currentLoginUserInfoBuilder_ == null
+              ? currentLoginUserInfo_
+              : currentLoginUserInfoBuilder_.build();
         }
       }
 
@@ -7262,8 +10351,8 @@ public final class RemoteConsultation {
 
       public Builder mergeFrom(gaea.RemoteConsultation.ApplyRemoteConsultationPageQueryRequest other) {
         if (other == gaea.RemoteConsultation.ApplyRemoteConsultationPageQueryRequest.getDefaultInstance()) return this;
-        if (other.getPageNum() != 0) {
-          setPageNum(other.getPageNum());
+        if (other.getPage() != 0) {
+          setPage(other.getPage());
         }
         if (other.getPageSize() != 0) {
           setPageSize(other.getPageSize());
@@ -7285,6 +10374,9 @@ public final class RemoteConsultation {
         }
         if (other.getStatus() != 0) {
           setStatus(other.getStatus());
+        }
+        if (other.hasCurrentLoginUserInfo()) {
+          mergeCurrentLoginUserInfo(other.getCurrentLoginUserInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -7313,7 +10405,7 @@ public final class RemoteConsultation {
                 done = true;
                 break;
               case 8: {
-                pageNum_ = input.readInt32();
+                page_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
@@ -7342,6 +10434,13 @@ public final class RemoteConsultation {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 48
+              case 58: {
+                input.readMessage(
+                    getCurrentLoginUserInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7359,34 +10458,34 @@ public final class RemoteConsultation {
       }
       private int bitField0_;
 
-      private int pageNum_ ;
+      private int page_ ;
       /**
-       * <code>int32 page_num = 1;</code>
-       * @return The pageNum.
+       * <code>int32 page = 1;</code>
+       * @return The page.
        */
       @java.lang.Override
-      public int getPageNum() {
-        return pageNum_;
+      public int getPage() {
+        return page_;
       }
       /**
-       * <code>int32 page_num = 1;</code>
-       * @param value The pageNum to set.
+       * <code>int32 page = 1;</code>
+       * @param value The page to set.
        * @return This builder for chaining.
        */
-      public Builder setPageNum(int value) {
+      public Builder setPage(int value) {
 
-        pageNum_ = value;
+        page_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 page_num = 1;</code>
+       * <code>int32 page = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPageNum() {
+      public Builder clearPage() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        pageNum_ = 0;
+        page_ = 0;
         onChanged();
         return this;
       }
@@ -7741,6 +10840,161 @@ public final class RemoteConsultation {
         status_ = 0;
         onChanged();
         return this;
+      }
+
+      private gaea.RemoteConsultation.CurrentLoginUserInfo currentLoginUserInfo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder> currentLoginUserInfoBuilder_;
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       * @return Whether the currentLoginUserInfo field is set.
+       */
+      public boolean hasCurrentLoginUserInfo() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       * @return The currentLoginUserInfo.
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo() {
+        if (currentLoginUserInfoBuilder_ == null) {
+          return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+        } else {
+          return currentLoginUserInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       */
+      public Builder setCurrentLoginUserInfo(gaea.RemoteConsultation.CurrentLoginUserInfo value) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          currentLoginUserInfo_ = value;
+        } else {
+          currentLoginUserInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       */
+      public Builder setCurrentLoginUserInfo(
+          gaea.RemoteConsultation.CurrentLoginUserInfo.Builder builderForValue) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          currentLoginUserInfo_ = builderForValue.build();
+        } else {
+          currentLoginUserInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       */
+      public Builder mergeCurrentLoginUserInfo(gaea.RemoteConsultation.CurrentLoginUserInfo value) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0) &&
+            currentLoginUserInfo_ != null &&
+            currentLoginUserInfo_ != gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance()) {
+            getCurrentLoginUserInfoBuilder().mergeFrom(value);
+          } else {
+            currentLoginUserInfo_ = value;
+          }
+        } else {
+          currentLoginUserInfoBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       */
+      public Builder clearCurrentLoginUserInfo() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        currentLoginUserInfo_ = null;
+        if (currentLoginUserInfoBuilder_ != null) {
+          currentLoginUserInfoBuilder_.dispose();
+          currentLoginUserInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfo.Builder getCurrentLoginUserInfoBuilder() {
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return getCurrentLoginUserInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder() {
+        if (currentLoginUserInfoBuilder_ != null) {
+          return currentLoginUserInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return currentLoginUserInfo_ == null ?
+              gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder> 
+          getCurrentLoginUserInfoFieldBuilder() {
+        if (currentLoginUserInfoBuilder_ == null) {
+          currentLoginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder>(
+                  getCurrentLoginUserInfo(),
+                  getParentForChildren(),
+                  isClean());
+          currentLoginUserInfo_ = null;
+        }
+        return currentLoginUserInfoBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -8100,6 +11354,26 @@ public final class RemoteConsultation {
      */
     com.google.protobuf.ByteString
         getStatusDescBytes();
+
+    /**
+     * <pre>
+     * 撤销原因
+     * </pre>
+     *
+     * <code>string revoke_reason = 16;</code>
+     * @return The revokeReason.
+     */
+    java.lang.String getRevokeReason();
+    /**
+     * <pre>
+     * 撤销原因
+     * </pre>
+     *
+     * <code>string revoke_reason = 16;</code>
+     * @return The bytes for revokeReason.
+     */
+    com.google.protobuf.ByteString
+        getRevokeReasonBytes();
   }
   /**
    * <pre>
@@ -8131,6 +11405,7 @@ public final class RemoteConsultation {
           com.google.protobuf.LazyStringArrayList.emptyList();
       content_ = "";
       statusDesc_ = "";
+      revokeReason_ = "";
     }
 
     @java.lang.Override
@@ -8768,6 +12043,53 @@ public final class RemoteConsultation {
       }
     }
 
+    public static final int REVOKE_REASON_FIELD_NUMBER = 16;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object revokeReason_ = "";
+    /**
+     * <pre>
+     * 撤销原因
+     * </pre>
+     *
+     * <code>string revoke_reason = 16;</code>
+     * @return The revokeReason.
+     */
+    @java.lang.Override
+    public java.lang.String getRevokeReason() {
+      java.lang.Object ref = revokeReason_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        revokeReason_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 撤销原因
+     * </pre>
+     *
+     * <code>string revoke_reason = 16;</code>
+     * @return The bytes for revokeReason.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRevokeReasonBytes() {
+      java.lang.Object ref = revokeReason_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        revokeReason_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -8826,6 +12148,9 @@ public final class RemoteConsultation {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(statusDesc_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 15, statusDesc_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(revokeReason_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, revokeReason_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -8889,6 +12214,9 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(statusDesc_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, statusDesc_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(revokeReason_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, revokeReason_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -8934,6 +12262,8 @@ public final class RemoteConsultation {
           != other.getStatus()) return false;
       if (!getStatusDesc()
           .equals(other.getStatusDesc())) return false;
+      if (!getRevokeReason()
+          .equals(other.getRevokeReason())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -8978,6 +12308,8 @@ public final class RemoteConsultation {
       hash = (53 * hash) + getStatus();
       hash = (37 * hash) + STATUS_DESC_FIELD_NUMBER;
       hash = (53 * hash) + getStatusDesc().hashCode();
+      hash = (37 * hash) + REVOKE_REASON_FIELD_NUMBER;
+      hash = (53 * hash) + getRevokeReason().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -9129,6 +12461,7 @@ public final class RemoteConsultation {
         content_ = "";
         status_ = 0;
         statusDesc_ = "";
+        revokeReason_ = "";
         return this;
       }
 
@@ -9207,6 +12540,9 @@ public final class RemoteConsultation {
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
           result.statusDesc_ = statusDesc_;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.revokeReason_ = revokeReason_;
         }
       }
 
@@ -9328,6 +12664,11 @@ public final class RemoteConsultation {
           bitField0_ |= 0x00004000;
           onChanged();
         }
+        if (!other.getRevokeReason().isEmpty()) {
+          revokeReason_ = other.revokeReason_;
+          bitField0_ |= 0x00008000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -9430,6 +12771,11 @@ public final class RemoteConsultation {
                 bitField0_ |= 0x00004000;
                 break;
               } // case 122
+              case 130: {
+                revokeReason_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 130
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -10737,6 +14083,98 @@ public final class RemoteConsultation {
         onChanged();
         return this;
       }
+
+      private java.lang.Object revokeReason_ = "";
+      /**
+       * <pre>
+       * 撤销原因
+       * </pre>
+       *
+       * <code>string revoke_reason = 16;</code>
+       * @return The revokeReason.
+       */
+      public java.lang.String getRevokeReason() {
+        java.lang.Object ref = revokeReason_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          revokeReason_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 撤销原因
+       * </pre>
+       *
+       * <code>string revoke_reason = 16;</code>
+       * @return The bytes for revokeReason.
+       */
+      public com.google.protobuf.ByteString
+          getRevokeReasonBytes() {
+        java.lang.Object ref = revokeReason_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          revokeReason_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 撤销原因
+       * </pre>
+       *
+       * <code>string revoke_reason = 16;</code>
+       * @param value The revokeReason to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRevokeReason(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        revokeReason_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 撤销原因
+       * </pre>
+       *
+       * <code>string revoke_reason = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRevokeReason() {
+        revokeReason_ = getDefaultInstance().getRevokeReason();
+        bitField0_ = (bitField0_ & ~0x00008000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 撤销原因
+       * </pre>
+       *
+       * <code>string revoke_reason = 16;</code>
+       * @param value The bytes for revokeReason to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRevokeReasonBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        revokeReason_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -10806,10 +14244,10 @@ public final class RemoteConsultation {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 page_num = 1;</code>
-     * @return The pageNum.
+     * <code>int32 page = 1;</code>
+     * @return The page.
      */
-    int getPageNum();
+    int getPage();
 
     /**
      * <code>int32 page_size = 2;</code>
@@ -10886,6 +14324,33 @@ public final class RemoteConsultation {
      * @return The status.
      */
     int getStatus();
+
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+     * @return Whether the currentLoginUserInfo field is set.
+     */
+    boolean hasCurrentLoginUserInfo();
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+     * @return The currentLoginUserInfo.
+     */
+    gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo();
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+     */
+    gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder();
   }
   /**
    * <pre>
@@ -10929,15 +14394,15 @@ public final class RemoteConsultation {
               gaea.RemoteConsultation.ParticipatingRemoteConsultationPageQueryRequest.class, gaea.RemoteConsultation.ParticipatingRemoteConsultationPageQueryRequest.Builder.class);
     }
 
-    public static final int PAGE_NUM_FIELD_NUMBER = 1;
-    private int pageNum_ = 0;
+    public static final int PAGE_FIELD_NUMBER = 1;
+    private int page_ = 0;
     /**
-     * <code>int32 page_num = 1;</code>
-     * @return The pageNum.
+     * <code>int32 page = 1;</code>
+     * @return The page.
      */
     @java.lang.Override
-    public int getPageNum() {
-      return pageNum_;
+    public int getPage() {
+      return page_;
     }
 
     public static final int PAGE_SIZE_FIELD_NUMBER = 2;
@@ -11107,6 +14572,44 @@ public final class RemoteConsultation {
       return status_;
     }
 
+    public static final int CURRENT_LOGIN_USER_INFO_FIELD_NUMBER = 7;
+    private gaea.RemoteConsultation.CurrentLoginUserInfo currentLoginUserInfo_;
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+     * @return Whether the currentLoginUserInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasCurrentLoginUserInfo() {
+      return currentLoginUserInfo_ != null;
+    }
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+     * @return The currentLoginUserInfo.
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo() {
+      return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+    }
+    /**
+     * <pre>
+     * 当前登录用户信息
+     * </pre>
+     *
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder() {
+      return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -11121,8 +14624,8 @@ public final class RemoteConsultation {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (pageNum_ != 0) {
-        output.writeInt32(1, pageNum_);
+      if (page_ != 0) {
+        output.writeInt32(1, page_);
       }
       if (pageSize_ != 0) {
         output.writeInt32(2, pageSize_);
@@ -11139,6 +14642,9 @@ public final class RemoteConsultation {
       if (status_ != 0) {
         output.writeInt32(6, status_);
       }
+      if (currentLoginUserInfo_ != null) {
+        output.writeMessage(7, getCurrentLoginUserInfo());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -11148,9 +14654,9 @@ public final class RemoteConsultation {
       if (size != -1) return size;
 
       size = 0;
-      if (pageNum_ != 0) {
+      if (page_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, pageNum_);
+          .computeInt32Size(1, page_);
       }
       if (pageSize_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -11169,6 +14675,10 @@ public final class RemoteConsultation {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(6, status_);
       }
+      if (currentLoginUserInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(7, getCurrentLoginUserInfo());
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -11184,8 +14694,8 @@ public final class RemoteConsultation {
       }
       gaea.RemoteConsultation.ParticipatingRemoteConsultationPageQueryRequest other = (gaea.RemoteConsultation.ParticipatingRemoteConsultationPageQueryRequest) obj;
 
-      if (getPageNum()
-          != other.getPageNum()) return false;
+      if (getPage()
+          != other.getPage()) return false;
       if (getPageSize()
           != other.getPageSize()) return false;
       if (!getPatientName()
@@ -11196,6 +14706,11 @@ public final class RemoteConsultation {
           .equals(other.getMechanismCode())) return false;
       if (getStatus()
           != other.getStatus()) return false;
+      if (hasCurrentLoginUserInfo() != other.hasCurrentLoginUserInfo()) return false;
+      if (hasCurrentLoginUserInfo()) {
+        if (!getCurrentLoginUserInfo()
+            .equals(other.getCurrentLoginUserInfo())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -11207,8 +14722,8 @@ public final class RemoteConsultation {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PAGE_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getPageNum();
+      hash = (37 * hash) + PAGE_FIELD_NUMBER;
+      hash = (53 * hash) + getPage();
       hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
       hash = (53 * hash) + getPageSize();
       hash = (37 * hash) + PATIENT_NAME_FIELD_NUMBER;
@@ -11219,6 +14734,10 @@ public final class RemoteConsultation {
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + getStatus();
+      if (hasCurrentLoginUserInfo()) {
+        hash = (37 * hash) + CURRENT_LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getCurrentLoginUserInfo().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -11354,12 +14873,17 @@ public final class RemoteConsultation {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pageNum_ = 0;
+        page_ = 0;
         pageSize_ = 0;
         patientName_ = "";
         consultationId_ = "";
         mechanismCode_ = "";
         status_ = 0;
+        currentLoginUserInfo_ = null;
+        if (currentLoginUserInfoBuilder_ != null) {
+          currentLoginUserInfoBuilder_.dispose();
+          currentLoginUserInfoBuilder_ = null;
+        }
         return this;
       }
 
@@ -11394,7 +14918,7 @@ public final class RemoteConsultation {
       private void buildPartial0(gaea.RemoteConsultation.ParticipatingRemoteConsultationPageQueryRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.pageNum_ = pageNum_;
+          result.page_ = page_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.pageSize_ = pageSize_;
@@ -11410,6 +14934,11 @@ public final class RemoteConsultation {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.currentLoginUserInfo_ = currentLoginUserInfoBuilder_ == null
+              ? currentLoginUserInfo_
+              : currentLoginUserInfoBuilder_.build();
         }
       }
 
@@ -11457,8 +14986,8 @@ public final class RemoteConsultation {
 
       public Builder mergeFrom(gaea.RemoteConsultation.ParticipatingRemoteConsultationPageQueryRequest other) {
         if (other == gaea.RemoteConsultation.ParticipatingRemoteConsultationPageQueryRequest.getDefaultInstance()) return this;
-        if (other.getPageNum() != 0) {
-          setPageNum(other.getPageNum());
+        if (other.getPage() != 0) {
+          setPage(other.getPage());
         }
         if (other.getPageSize() != 0) {
           setPageSize(other.getPageSize());
@@ -11480,6 +15009,9 @@ public final class RemoteConsultation {
         }
         if (other.getStatus() != 0) {
           setStatus(other.getStatus());
+        }
+        if (other.hasCurrentLoginUserInfo()) {
+          mergeCurrentLoginUserInfo(other.getCurrentLoginUserInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -11508,7 +15040,7 @@ public final class RemoteConsultation {
                 done = true;
                 break;
               case 8: {
-                pageNum_ = input.readInt32();
+                page_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
@@ -11537,6 +15069,13 @@ public final class RemoteConsultation {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 48
+              case 58: {
+                input.readMessage(
+                    getCurrentLoginUserInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11554,34 +15093,34 @@ public final class RemoteConsultation {
       }
       private int bitField0_;
 
-      private int pageNum_ ;
+      private int page_ ;
       /**
-       * <code>int32 page_num = 1;</code>
-       * @return The pageNum.
+       * <code>int32 page = 1;</code>
+       * @return The page.
        */
       @java.lang.Override
-      public int getPageNum() {
-        return pageNum_;
+      public int getPage() {
+        return page_;
       }
       /**
-       * <code>int32 page_num = 1;</code>
-       * @param value The pageNum to set.
+       * <code>int32 page = 1;</code>
+       * @param value The page to set.
        * @return This builder for chaining.
        */
-      public Builder setPageNum(int value) {
+      public Builder setPage(int value) {
 
-        pageNum_ = value;
+        page_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 page_num = 1;</code>
+       * <code>int32 page = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPageNum() {
+      public Builder clearPage() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        pageNum_ = 0;
+        page_ = 0;
         onChanged();
         return this;
       }
@@ -11936,6 +15475,161 @@ public final class RemoteConsultation {
         status_ = 0;
         onChanged();
         return this;
+      }
+
+      private gaea.RemoteConsultation.CurrentLoginUserInfo currentLoginUserInfo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder> currentLoginUserInfoBuilder_;
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       * @return Whether the currentLoginUserInfo field is set.
+       */
+      public boolean hasCurrentLoginUserInfo() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       * @return The currentLoginUserInfo.
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo() {
+        if (currentLoginUserInfoBuilder_ == null) {
+          return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+        } else {
+          return currentLoginUserInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       */
+      public Builder setCurrentLoginUserInfo(gaea.RemoteConsultation.CurrentLoginUserInfo value) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          currentLoginUserInfo_ = value;
+        } else {
+          currentLoginUserInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       */
+      public Builder setCurrentLoginUserInfo(
+          gaea.RemoteConsultation.CurrentLoginUserInfo.Builder builderForValue) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          currentLoginUserInfo_ = builderForValue.build();
+        } else {
+          currentLoginUserInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       */
+      public Builder mergeCurrentLoginUserInfo(gaea.RemoteConsultation.CurrentLoginUserInfo value) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0) &&
+            currentLoginUserInfo_ != null &&
+            currentLoginUserInfo_ != gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance()) {
+            getCurrentLoginUserInfoBuilder().mergeFrom(value);
+          } else {
+            currentLoginUserInfo_ = value;
+          }
+        } else {
+          currentLoginUserInfoBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       */
+      public Builder clearCurrentLoginUserInfo() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        currentLoginUserInfo_ = null;
+        if (currentLoginUserInfoBuilder_ != null) {
+          currentLoginUserInfoBuilder_.dispose();
+          currentLoginUserInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfo.Builder getCurrentLoginUserInfoBuilder() {
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return getCurrentLoginUserInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder() {
+        if (currentLoginUserInfoBuilder_ != null) {
+          return currentLoginUserInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return currentLoginUserInfo_ == null ?
+              gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+        }
+      }
+      /**
+       * <pre>
+       * 当前登录用户信息
+       * </pre>
+       *
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 7;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder> 
+          getCurrentLoginUserInfoFieldBuilder() {
+        if (currentLoginUserInfoBuilder_ == null) {
+          currentLoginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder>(
+                  getCurrentLoginUserInfo(),
+                  getParentForChildren(),
+                  isClean());
+          currentLoginUserInfo_ = null;
+        }
+        return currentLoginUserInfoBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -12295,6 +15989,26 @@ public final class RemoteConsultation {
      */
     com.google.protobuf.ByteString
         getStatusDescBytes();
+
+    /**
+     * <pre>
+     * 撤销原因
+     * </pre>
+     *
+     * <code>string revoke_reason = 16;</code>
+     * @return The revokeReason.
+     */
+    java.lang.String getRevokeReason();
+    /**
+     * <pre>
+     * 撤销原因
+     * </pre>
+     *
+     * <code>string revoke_reason = 16;</code>
+     * @return The bytes for revokeReason.
+     */
+    com.google.protobuf.ByteString
+        getRevokeReasonBytes();
   }
   /**
    * <pre>
@@ -12326,6 +16040,7 @@ public final class RemoteConsultation {
           com.google.protobuf.LazyStringArrayList.emptyList();
       content_ = "";
       statusDesc_ = "";
+      revokeReason_ = "";
     }
 
     @java.lang.Override
@@ -12963,6 +16678,53 @@ public final class RemoteConsultation {
       }
     }
 
+    public static final int REVOKE_REASON_FIELD_NUMBER = 16;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object revokeReason_ = "";
+    /**
+     * <pre>
+     * 撤销原因
+     * </pre>
+     *
+     * <code>string revoke_reason = 16;</code>
+     * @return The revokeReason.
+     */
+    @java.lang.Override
+    public java.lang.String getRevokeReason() {
+      java.lang.Object ref = revokeReason_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        revokeReason_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 撤销原因
+     * </pre>
+     *
+     * <code>string revoke_reason = 16;</code>
+     * @return The bytes for revokeReason.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRevokeReasonBytes() {
+      java.lang.Object ref = revokeReason_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        revokeReason_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -13021,6 +16783,9 @@ public final class RemoteConsultation {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(statusDesc_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 15, statusDesc_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(revokeReason_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, revokeReason_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -13084,6 +16849,9 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(statusDesc_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, statusDesc_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(revokeReason_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, revokeReason_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -13129,6 +16897,8 @@ public final class RemoteConsultation {
           != other.getStatus()) return false;
       if (!getStatusDesc()
           .equals(other.getStatusDesc())) return false;
+      if (!getRevokeReason()
+          .equals(other.getRevokeReason())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13173,6 +16943,8 @@ public final class RemoteConsultation {
       hash = (53 * hash) + getStatus();
       hash = (37 * hash) + STATUS_DESC_FIELD_NUMBER;
       hash = (53 * hash) + getStatusDesc().hashCode();
+      hash = (37 * hash) + REVOKE_REASON_FIELD_NUMBER;
+      hash = (53 * hash) + getRevokeReason().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -13324,6 +17096,7 @@ public final class RemoteConsultation {
         content_ = "";
         status_ = 0;
         statusDesc_ = "";
+        revokeReason_ = "";
         return this;
       }
 
@@ -13402,6 +17175,9 @@ public final class RemoteConsultation {
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
           result.statusDesc_ = statusDesc_;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.revokeReason_ = revokeReason_;
         }
       }
 
@@ -13523,6 +17299,11 @@ public final class RemoteConsultation {
           bitField0_ |= 0x00004000;
           onChanged();
         }
+        if (!other.getRevokeReason().isEmpty()) {
+          revokeReason_ = other.revokeReason_;
+          bitField0_ |= 0x00008000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -13625,6 +17406,11 @@ public final class RemoteConsultation {
                 bitField0_ |= 0x00004000;
                 break;
               } // case 122
+              case 130: {
+                revokeReason_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 130
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -14929,6 +18715,98 @@ public final class RemoteConsultation {
         checkByteStringIsUtf8(value);
         statusDesc_ = value;
         bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object revokeReason_ = "";
+      /**
+       * <pre>
+       * 撤销原因
+       * </pre>
+       *
+       * <code>string revoke_reason = 16;</code>
+       * @return The revokeReason.
+       */
+      public java.lang.String getRevokeReason() {
+        java.lang.Object ref = revokeReason_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          revokeReason_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 撤销原因
+       * </pre>
+       *
+       * <code>string revoke_reason = 16;</code>
+       * @return The bytes for revokeReason.
+       */
+      public com.google.protobuf.ByteString
+          getRevokeReasonBytes() {
+        java.lang.Object ref = revokeReason_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          revokeReason_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 撤销原因
+       * </pre>
+       *
+       * <code>string revoke_reason = 16;</code>
+       * @param value The revokeReason to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRevokeReason(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        revokeReason_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 撤销原因
+       * </pre>
+       *
+       * <code>string revoke_reason = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRevokeReason() {
+        revokeReason_ = getDefaultInstance().getRevokeReason();
+        bitField0_ = (bitField0_ & ~0x00008000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 撤销原因
+       * </pre>
+       *
+       * <code>string revoke_reason = 16;</code>
+       * @param value The bytes for revokeReason to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRevokeReasonBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        revokeReason_ = value;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -20153,6 +24031,2117 @@ public final class RemoteConsultation {
 
   }
 
+  public interface ApplyDoctorRespVOOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.ApplyDoctorRespVO)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string doctor_id = 1;</code>
+     * @return The doctorId.
+     */
+    java.lang.String getDoctorId();
+    /**
+     * <code>string doctor_id = 1;</code>
+     * @return The bytes for doctorId.
+     */
+    com.google.protobuf.ByteString
+        getDoctorIdBytes();
+
+    /**
+     * <code>string doctor_name = 2;</code>
+     * @return The doctorName.
+     */
+    java.lang.String getDoctorName();
+    /**
+     * <code>string doctor_name = 2;</code>
+     * @return The bytes for doctorName.
+     */
+    com.google.protobuf.ByteString
+        getDoctorNameBytes();
+  }
+  /**
+   * <pre>
+   * 申请医生列表响应消息
+   * </pre>
+   *
+   * Protobuf type {@code gaea.ApplyDoctorRespVO}
+   */
+  public static final class ApplyDoctorRespVO extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.ApplyDoctorRespVO)
+      ApplyDoctorRespVOOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ApplyDoctorRespVO.newBuilder() to construct.
+    private ApplyDoctorRespVO(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ApplyDoctorRespVO() {
+      doctorId_ = "";
+      doctorName_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ApplyDoctorRespVO();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.RemoteConsultation.internal_static_gaea_ApplyDoctorRespVO_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.RemoteConsultation.internal_static_gaea_ApplyDoctorRespVO_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.RemoteConsultation.ApplyDoctorRespVO.class, gaea.RemoteConsultation.ApplyDoctorRespVO.Builder.class);
+    }
+
+    public static final int DOCTOR_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctorId_ = "";
+    /**
+     * <code>string doctor_id = 1;</code>
+     * @return The doctorId.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctorId() {
+      java.lang.Object ref = doctorId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctorId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string doctor_id = 1;</code>
+     * @return The bytes for doctorId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorIdBytes() {
+      java.lang.Object ref = doctorId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctorId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOCTOR_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctorName_ = "";
+    /**
+     * <code>string doctor_name = 2;</code>
+     * @return The doctorName.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctorName() {
+      java.lang.Object ref = doctorName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctorName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string doctor_name = 2;</code>
+     * @return The bytes for doctorName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorNameBytes() {
+      java.lang.Object ref = doctorName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctorName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, doctorId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, doctorName_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, doctorId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, doctorName_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.RemoteConsultation.ApplyDoctorRespVO)) {
+        return super.equals(obj);
+      }
+      gaea.RemoteConsultation.ApplyDoctorRespVO other = (gaea.RemoteConsultation.ApplyDoctorRespVO) obj;
+
+      if (!getDoctorId()
+          .equals(other.getDoctorId())) return false;
+      if (!getDoctorName()
+          .equals(other.getDoctorName())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DOCTOR_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctorId().hashCode();
+      hash = (37 * hash) + DOCTOR_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctorName().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.RemoteConsultation.ApplyDoctorRespVO parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.ApplyDoctorRespVO parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.ApplyDoctorRespVO parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.ApplyDoctorRespVO parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.ApplyDoctorRespVO parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.ApplyDoctorRespVO parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.ApplyDoctorRespVO parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.ApplyDoctorRespVO parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.RemoteConsultation.ApplyDoctorRespVO parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.RemoteConsultation.ApplyDoctorRespVO parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.ApplyDoctorRespVO parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.ApplyDoctorRespVO parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.RemoteConsultation.ApplyDoctorRespVO prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 申请医生列表响应消息
+     * </pre>
+     *
+     * Protobuf type {@code gaea.ApplyDoctorRespVO}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.ApplyDoctorRespVO)
+        gaea.RemoteConsultation.ApplyDoctorRespVOOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.RemoteConsultation.internal_static_gaea_ApplyDoctorRespVO_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.RemoteConsultation.internal_static_gaea_ApplyDoctorRespVO_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.RemoteConsultation.ApplyDoctorRespVO.class, gaea.RemoteConsultation.ApplyDoctorRespVO.Builder.class);
+      }
+
+      // Construct using gaea.RemoteConsultation.ApplyDoctorRespVO.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        doctorId_ = "";
+        doctorName_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.RemoteConsultation.internal_static_gaea_ApplyDoctorRespVO_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.ApplyDoctorRespVO getDefaultInstanceForType() {
+        return gaea.RemoteConsultation.ApplyDoctorRespVO.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.ApplyDoctorRespVO build() {
+        gaea.RemoteConsultation.ApplyDoctorRespVO result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.ApplyDoctorRespVO buildPartial() {
+        gaea.RemoteConsultation.ApplyDoctorRespVO result = new gaea.RemoteConsultation.ApplyDoctorRespVO(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.RemoteConsultation.ApplyDoctorRespVO result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.doctorId_ = doctorId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.doctorName_ = doctorName_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.RemoteConsultation.ApplyDoctorRespVO) {
+          return mergeFrom((gaea.RemoteConsultation.ApplyDoctorRespVO)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.RemoteConsultation.ApplyDoctorRespVO other) {
+        if (other == gaea.RemoteConsultation.ApplyDoctorRespVO.getDefaultInstance()) return this;
+        if (!other.getDoctorId().isEmpty()) {
+          doctorId_ = other.doctorId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getDoctorName().isEmpty()) {
+          doctorName_ = other.doctorName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                doctorId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                doctorName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object doctorId_ = "";
+      /**
+       * <code>string doctor_id = 1;</code>
+       * @return The doctorId.
+       */
+      public java.lang.String getDoctorId() {
+        java.lang.Object ref = doctorId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctorId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string doctor_id = 1;</code>
+       * @return The bytes for doctorId.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorIdBytes() {
+        java.lang.Object ref = doctorId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctorId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string doctor_id = 1;</code>
+       * @param value The doctorId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctorId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string doctor_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctorId() {
+        doctorId_ = getDefaultInstance().getDoctorId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string doctor_id = 1;</code>
+       * @param value The bytes for doctorId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctorId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object doctorName_ = "";
+      /**
+       * <code>string doctor_name = 2;</code>
+       * @return The doctorName.
+       */
+      public java.lang.String getDoctorName() {
+        java.lang.Object ref = doctorName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctorName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string doctor_name = 2;</code>
+       * @return The bytes for doctorName.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorNameBytes() {
+        java.lang.Object ref = doctorName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctorName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string doctor_name = 2;</code>
+       * @param value The doctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctorName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string doctor_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctorName() {
+        doctorName_ = getDefaultInstance().getDoctorName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string doctor_name = 2;</code>
+       * @param value The bytes for doctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctorName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.ApplyDoctorRespVO)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.ApplyDoctorRespVO)
+    private static final gaea.RemoteConsultation.ApplyDoctorRespVO DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.RemoteConsultation.ApplyDoctorRespVO();
+    }
+
+    public static gaea.RemoteConsultation.ApplyDoctorRespVO getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ApplyDoctorRespVO>
+        PARSER = new com.google.protobuf.AbstractParser<ApplyDoctorRespVO>() {
+      @java.lang.Override
+      public ApplyDoctorRespVO parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ApplyDoctorRespVO> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ApplyDoctorRespVO> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.RemoteConsultation.ApplyDoctorRespVO getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetApplyDoctorsRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.GetApplyDoctorsRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     * @return Whether the currentLoginUserInfo field is set.
+     */
+    boolean hasCurrentLoginUserInfo();
+    /**
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     * @return The currentLoginUserInfo.
+     */
+    gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo();
+    /**
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     */
+    gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder();
+  }
+  /**
+   * <pre>
+   * 申请医生列表请求
+   * </pre>
+   *
+   * Protobuf type {@code gaea.GetApplyDoctorsRequest}
+   */
+  public static final class GetApplyDoctorsRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.GetApplyDoctorsRequest)
+      GetApplyDoctorsRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetApplyDoctorsRequest.newBuilder() to construct.
+    private GetApplyDoctorsRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetApplyDoctorsRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetApplyDoctorsRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.RemoteConsultation.internal_static_gaea_GetApplyDoctorsRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.RemoteConsultation.internal_static_gaea_GetApplyDoctorsRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.RemoteConsultation.GetApplyDoctorsRequest.class, gaea.RemoteConsultation.GetApplyDoctorsRequest.Builder.class);
+    }
+
+    public static final int CURRENT_LOGIN_USER_INFO_FIELD_NUMBER = 1;
+    private gaea.RemoteConsultation.CurrentLoginUserInfo currentLoginUserInfo_;
+    /**
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     * @return Whether the currentLoginUserInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasCurrentLoginUserInfo() {
+      return currentLoginUserInfo_ != null;
+    }
+    /**
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     * @return The currentLoginUserInfo.
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo() {
+      return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+    }
+    /**
+     * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder() {
+      return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (currentLoginUserInfo_ != null) {
+        output.writeMessage(1, getCurrentLoginUserInfo());
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (currentLoginUserInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getCurrentLoginUserInfo());
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.RemoteConsultation.GetApplyDoctorsRequest)) {
+        return super.equals(obj);
+      }
+      gaea.RemoteConsultation.GetApplyDoctorsRequest other = (gaea.RemoteConsultation.GetApplyDoctorsRequest) obj;
+
+      if (hasCurrentLoginUserInfo() != other.hasCurrentLoginUserInfo()) return false;
+      if (hasCurrentLoginUserInfo()) {
+        if (!getCurrentLoginUserInfo()
+            .equals(other.getCurrentLoginUserInfo())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasCurrentLoginUserInfo()) {
+        hash = (37 * hash) + CURRENT_LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getCurrentLoginUserInfo().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.RemoteConsultation.GetApplyDoctorsRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.RemoteConsultation.GetApplyDoctorsRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.RemoteConsultation.GetApplyDoctorsRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.RemoteConsultation.GetApplyDoctorsRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 申请医生列表请求
+     * </pre>
+     *
+     * Protobuf type {@code gaea.GetApplyDoctorsRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.GetApplyDoctorsRequest)
+        gaea.RemoteConsultation.GetApplyDoctorsRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetApplyDoctorsRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetApplyDoctorsRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.RemoteConsultation.GetApplyDoctorsRequest.class, gaea.RemoteConsultation.GetApplyDoctorsRequest.Builder.class);
+      }
+
+      // Construct using gaea.RemoteConsultation.GetApplyDoctorsRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        currentLoginUserInfo_ = null;
+        if (currentLoginUserInfoBuilder_ != null) {
+          currentLoginUserInfoBuilder_.dispose();
+          currentLoginUserInfoBuilder_ = null;
+        }
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetApplyDoctorsRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetApplyDoctorsRequest getDefaultInstanceForType() {
+        return gaea.RemoteConsultation.GetApplyDoctorsRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetApplyDoctorsRequest build() {
+        gaea.RemoteConsultation.GetApplyDoctorsRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetApplyDoctorsRequest buildPartial() {
+        gaea.RemoteConsultation.GetApplyDoctorsRequest result = new gaea.RemoteConsultation.GetApplyDoctorsRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.RemoteConsultation.GetApplyDoctorsRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.currentLoginUserInfo_ = currentLoginUserInfoBuilder_ == null
+              ? currentLoginUserInfo_
+              : currentLoginUserInfoBuilder_.build();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.RemoteConsultation.GetApplyDoctorsRequest) {
+          return mergeFrom((gaea.RemoteConsultation.GetApplyDoctorsRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.RemoteConsultation.GetApplyDoctorsRequest other) {
+        if (other == gaea.RemoteConsultation.GetApplyDoctorsRequest.getDefaultInstance()) return this;
+        if (other.hasCurrentLoginUserInfo()) {
+          mergeCurrentLoginUserInfo(other.getCurrentLoginUserInfo());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getCurrentLoginUserInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private gaea.RemoteConsultation.CurrentLoginUserInfo currentLoginUserInfo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder> currentLoginUserInfoBuilder_;
+      /**
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       * @return Whether the currentLoginUserInfo field is set.
+       */
+      public boolean hasCurrentLoginUserInfo() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       * @return The currentLoginUserInfo.
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfo getCurrentLoginUserInfo() {
+        if (currentLoginUserInfoBuilder_ == null) {
+          return currentLoginUserInfo_ == null ? gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+        } else {
+          return currentLoginUserInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public Builder setCurrentLoginUserInfo(gaea.RemoteConsultation.CurrentLoginUserInfo value) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          currentLoginUserInfo_ = value;
+        } else {
+          currentLoginUserInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public Builder setCurrentLoginUserInfo(
+          gaea.RemoteConsultation.CurrentLoginUserInfo.Builder builderForValue) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          currentLoginUserInfo_ = builderForValue.build();
+        } else {
+          currentLoginUserInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public Builder mergeCurrentLoginUserInfo(gaea.RemoteConsultation.CurrentLoginUserInfo value) {
+        if (currentLoginUserInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            currentLoginUserInfo_ != null &&
+            currentLoginUserInfo_ != gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance()) {
+            getCurrentLoginUserInfoBuilder().mergeFrom(value);
+          } else {
+            currentLoginUserInfo_ = value;
+          }
+        } else {
+          currentLoginUserInfoBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public Builder clearCurrentLoginUserInfo() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        currentLoginUserInfo_ = null;
+        if (currentLoginUserInfoBuilder_ != null) {
+          currentLoginUserInfoBuilder_.dispose();
+          currentLoginUserInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfo.Builder getCurrentLoginUserInfoBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getCurrentLoginUserInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      public gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder getCurrentLoginUserInfoOrBuilder() {
+        if (currentLoginUserInfoBuilder_ != null) {
+          return currentLoginUserInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return currentLoginUserInfo_ == null ?
+              gaea.RemoteConsultation.CurrentLoginUserInfo.getDefaultInstance() : currentLoginUserInfo_;
+        }
+      }
+      /**
+       * <code>.gaea.CurrentLoginUserInfo current_login_user_info = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder> 
+          getCurrentLoginUserInfoFieldBuilder() {
+        if (currentLoginUserInfoBuilder_ == null) {
+          currentLoginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultation.CurrentLoginUserInfo, gaea.RemoteConsultation.CurrentLoginUserInfo.Builder, gaea.RemoteConsultation.CurrentLoginUserInfoOrBuilder>(
+                  getCurrentLoginUserInfo(),
+                  getParentForChildren(),
+                  isClean());
+          currentLoginUserInfo_ = null;
+        }
+        return currentLoginUserInfoBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.GetApplyDoctorsRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.GetApplyDoctorsRequest)
+    private static final gaea.RemoteConsultation.GetApplyDoctorsRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.RemoteConsultation.GetApplyDoctorsRequest();
+    }
+
+    public static gaea.RemoteConsultation.GetApplyDoctorsRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetApplyDoctorsRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetApplyDoctorsRequest>() {
+      @java.lang.Override
+      public GetApplyDoctorsRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetApplyDoctorsRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetApplyDoctorsRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.RemoteConsultation.GetApplyDoctorsRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetApplyDoctorsResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.GetApplyDoctorsResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+     */
+    java.util.List<gaea.RemoteConsultation.ApplyDoctorRespVO> 
+        getItemsList();
+    /**
+     * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+     */
+    gaea.RemoteConsultation.ApplyDoctorRespVO getItems(int index);
+    /**
+     * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+     */
+    int getItemsCount();
+    /**
+     * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+     */
+    java.util.List<? extends gaea.RemoteConsultation.ApplyDoctorRespVOOrBuilder> 
+        getItemsOrBuilderList();
+    /**
+     * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+     */
+    gaea.RemoteConsultation.ApplyDoctorRespVOOrBuilder getItemsOrBuilder(
+        int index);
+  }
+  /**
+   * <pre>
+   * 申请医生列表响应
+   * </pre>
+   *
+   * Protobuf type {@code gaea.GetApplyDoctorsResponse}
+   */
+  public static final class GetApplyDoctorsResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.GetApplyDoctorsResponse)
+      GetApplyDoctorsResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetApplyDoctorsResponse.newBuilder() to construct.
+    private GetApplyDoctorsResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetApplyDoctorsResponse() {
+      items_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetApplyDoctorsResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.RemoteConsultation.internal_static_gaea_GetApplyDoctorsResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.RemoteConsultation.internal_static_gaea_GetApplyDoctorsResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.RemoteConsultation.GetApplyDoctorsResponse.class, gaea.RemoteConsultation.GetApplyDoctorsResponse.Builder.class);
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<gaea.RemoteConsultation.ApplyDoctorRespVO> items_;
+    /**
+     * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<gaea.RemoteConsultation.ApplyDoctorRespVO> getItemsList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends gaea.RemoteConsultation.ApplyDoctorRespVOOrBuilder> 
+        getItemsOrBuilderList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+     */
+    @java.lang.Override
+    public int getItemsCount() {
+      return items_.size();
+    }
+    /**
+     * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.ApplyDoctorRespVO getItems(int index) {
+      return items_.get(index);
+    }
+    /**
+     * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.ApplyDoctorRespVOOrBuilder getItemsOrBuilder(
+        int index) {
+      return items_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < items_.size(); i++) {
+        output.writeMessage(1, items_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < items_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, items_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.RemoteConsultation.GetApplyDoctorsResponse)) {
+        return super.equals(obj);
+      }
+      gaea.RemoteConsultation.GetApplyDoctorsResponse other = (gaea.RemoteConsultation.GetApplyDoctorsResponse) obj;
+
+      if (!getItemsList()
+          .equals(other.getItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getItemsCount() > 0) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.RemoteConsultation.GetApplyDoctorsResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.RemoteConsultation.GetApplyDoctorsResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.RemoteConsultation.GetApplyDoctorsResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.GetApplyDoctorsResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.RemoteConsultation.GetApplyDoctorsResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 申请医生列表响应
+     * </pre>
+     *
+     * Protobuf type {@code gaea.GetApplyDoctorsResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.GetApplyDoctorsResponse)
+        gaea.RemoteConsultation.GetApplyDoctorsResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetApplyDoctorsResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetApplyDoctorsResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.RemoteConsultation.GetApplyDoctorsResponse.class, gaea.RemoteConsultation.GetApplyDoctorsResponse.Builder.class);
+      }
+
+      // Construct using gaea.RemoteConsultation.GetApplyDoctorsResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+        } else {
+          items_ = null;
+          itemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetApplyDoctorsResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetApplyDoctorsResponse getDefaultInstanceForType() {
+        return gaea.RemoteConsultation.GetApplyDoctorsResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetApplyDoctorsResponse build() {
+        gaea.RemoteConsultation.GetApplyDoctorsResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetApplyDoctorsResponse buildPartial() {
+        gaea.RemoteConsultation.GetApplyDoctorsResponse result = new gaea.RemoteConsultation.GetApplyDoctorsResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(gaea.RemoteConsultation.GetApplyDoctorsResponse result) {
+        if (itemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            items_ = java.util.Collections.unmodifiableList(items_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.items_ = items_;
+        } else {
+          result.items_ = itemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(gaea.RemoteConsultation.GetApplyDoctorsResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.RemoteConsultation.GetApplyDoctorsResponse) {
+          return mergeFrom((gaea.RemoteConsultation.GetApplyDoctorsResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.RemoteConsultation.GetApplyDoctorsResponse other) {
+        if (other == gaea.RemoteConsultation.GetApplyDoctorsResponse.getDefaultInstance()) return this;
+        if (itemsBuilder_ == null) {
+          if (!other.items_.isEmpty()) {
+            if (items_.isEmpty()) {
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureItemsIsMutable();
+              items_.addAll(other.items_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.items_.isEmpty()) {
+            if (itemsBuilder_.isEmpty()) {
+              itemsBuilder_.dispose();
+              itemsBuilder_ = null;
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              itemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getItemsFieldBuilder() : null;
+            } else {
+              itemsBuilder_.addAllMessages(other.items_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                gaea.RemoteConsultation.ApplyDoctorRespVO m =
+                    input.readMessage(
+                        gaea.RemoteConsultation.ApplyDoctorRespVO.parser(),
+                        extensionRegistry);
+                if (itemsBuilder_ == null) {
+                  ensureItemsIsMutable();
+                  items_.add(m);
+                } else {
+                  itemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<gaea.RemoteConsultation.ApplyDoctorRespVO> items_ =
+        java.util.Collections.emptyList();
+      private void ensureItemsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          items_ = new java.util.ArrayList<gaea.RemoteConsultation.ApplyDoctorRespVO>(items_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.RemoteConsultation.ApplyDoctorRespVO, gaea.RemoteConsultation.ApplyDoctorRespVO.Builder, gaea.RemoteConsultation.ApplyDoctorRespVOOrBuilder> itemsBuilder_;
+
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public java.util.List<gaea.RemoteConsultation.ApplyDoctorRespVO> getItemsList() {
+        if (itemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(items_);
+        } else {
+          return itemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public int getItemsCount() {
+        if (itemsBuilder_ == null) {
+          return items_.size();
+        } else {
+          return itemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public gaea.RemoteConsultation.ApplyDoctorRespVO getItems(int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);
+        } else {
+          return itemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public Builder setItems(
+          int index, gaea.RemoteConsultation.ApplyDoctorRespVO value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.set(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public Builder setItems(
+          int index, gaea.RemoteConsultation.ApplyDoctorRespVO.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public Builder addItems(gaea.RemoteConsultation.ApplyDoctorRespVO value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public Builder addItems(
+          int index, gaea.RemoteConsultation.ApplyDoctorRespVO value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public Builder addItems(
+          gaea.RemoteConsultation.ApplyDoctorRespVO.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public Builder addItems(
+          int index, gaea.RemoteConsultation.ApplyDoctorRespVO.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public Builder addAllItems(
+          java.lang.Iterable<? extends gaea.RemoteConsultation.ApplyDoctorRespVO> values) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, items_);
+          onChanged();
+        } else {
+          itemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public Builder clearItems() {
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          itemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public Builder removeItems(int index) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.remove(index);
+          onChanged();
+        } else {
+          itemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public gaea.RemoteConsultation.ApplyDoctorRespVO.Builder getItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public gaea.RemoteConsultation.ApplyDoctorRespVOOrBuilder getItemsOrBuilder(
+          int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);  } else {
+          return itemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public java.util.List<? extends gaea.RemoteConsultation.ApplyDoctorRespVOOrBuilder> 
+           getItemsOrBuilderList() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(items_);
+        }
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public gaea.RemoteConsultation.ApplyDoctorRespVO.Builder addItemsBuilder() {
+        return getItemsFieldBuilder().addBuilder(
+            gaea.RemoteConsultation.ApplyDoctorRespVO.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public gaea.RemoteConsultation.ApplyDoctorRespVO.Builder addItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().addBuilder(
+            index, gaea.RemoteConsultation.ApplyDoctorRespVO.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .gaea.ApplyDoctorRespVO items = 1;</code>
+       */
+      public java.util.List<gaea.RemoteConsultation.ApplyDoctorRespVO.Builder> 
+           getItemsBuilderList() {
+        return getItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.RemoteConsultation.ApplyDoctorRespVO, gaea.RemoteConsultation.ApplyDoctorRespVO.Builder, gaea.RemoteConsultation.ApplyDoctorRespVOOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              gaea.RemoteConsultation.ApplyDoctorRespVO, gaea.RemoteConsultation.ApplyDoctorRespVO.Builder, gaea.RemoteConsultation.ApplyDoctorRespVOOrBuilder>(
+                  items_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          items_ = null;
+        }
+        return itemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.GetApplyDoctorsResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.GetApplyDoctorsResponse)
+    private static final gaea.RemoteConsultation.GetApplyDoctorsResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.RemoteConsultation.GetApplyDoctorsResponse();
+    }
+
+    public static gaea.RemoteConsultation.GetApplyDoctorsResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetApplyDoctorsResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetApplyDoctorsResponse>() {
+      @java.lang.Override
+      public GetApplyDoctorsResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetApplyDoctorsResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetApplyDoctorsResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.RemoteConsultation.GetApplyDoctorsResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_CurrentLoginUserInfo_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_CurrentLoginUserInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_RemoteConsultationApplyRequest_descriptor;
   private static final 
@@ -20164,6 +26153,11 @@ public final class RemoteConsultation {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_RemoteConsultationApplyResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_GetConsultationMechanismsRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_GetConsultationMechanismsRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_RemoteConsultationOrgListResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -20173,6 +26167,11 @@ public final class RemoteConsultation {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_ConsultationMechanismList_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_GetMedicalRecordsRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_GetMedicalRecordsRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_GetMedicalRecordsResponse_descriptor;
   private static final 
@@ -20253,6 +26252,21 @@ public final class RemoteConsultation {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_IsSentConsultationSummaryResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_ApplyDoctorRespVO_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_ApplyDoctorRespVO_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_GetApplyDoctorsRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_GetApplyDoctorsRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_GetApplyDoctorsResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_GetApplyDoctorsResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -20264,105 +26278,130 @@ public final class RemoteConsultation {
     java.lang.String[] descriptorData = {
       "\n\036gaea/remote_consultation.proto\022\004gaea\032\033" +
       "google/protobuf/empty.proto\032\034google/api/" +
-      "annotations.proto\"v\n\036RemoteConsultationA" +
-      "pplyRequest\022\025\n\routpatient_no\030\001 \001(\t\022\023\n\013pu" +
-      "sh_notice\030\002 \001(\005\022\017\n\007content\030\003 \001(\t\022\027\n\017mech" +
-      "anism_codes\030\004 \003(\t\"\\\n\037RemoteConsultationA" +
-      "pplyResponse\022\017\n\007success\030\001 \001(\010\022\017\n\007message" +
-      "\030\002 \001(\t\022\027\n\017consultation_id\030\003 \001(\t\"S\n!Remot" +
-      "eConsultationOrgListResponse\022.\n\005items\030\001 " +
-      "\003(\0132\037.gaea.ConsultationMechanismList\"K\n\031" +
-      "ConsultationMechanismList\022\026\n\016mechanism_c" +
-      "ode\030\001 \001(\t\022\026\n\016mechanism_name\030\002 \001(\t\"E\n\031Get" +
-      "MedicalRecordsResponse\022(\n\005items\030\001 \003(\0132\031." +
-      "gaea.MedicalRecordRespVo\"N\n\023MedicalRecor" +
-      "dRespVo\022\025\n\routpatient_id\030\001 \001(\t\022\022\n\npatien" +
-      "t_id\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"Q\n\037RevokeRemote" +
-      "ConsultationRequest\022\027\n\017consultation_id\030\001" +
-      " \001(\t\022\025\n\rrevoke_reason\030\002 \001(\t\"D\n RevokeRem" +
-      "oteConsultationResponse\022\017\n\007success\030\001 \001(\010" +
-      "\022\017\n\007message\030\002 \001(\t\"\246\001\n\'ApplyRemoteConsult" +
-      "ationPageQueryRequest\022\020\n\010page_num\030\001 \001(\005\022" +
-      "\021\n\tpage_size\030\002 \001(\005\022\024\n\014patient_name\030\003 \001(\t" +
-      "\022\027\n\017consultation_id\030\004 \001(\t\022\027\n\017apply_docto" +
-      "r_id\030\005 \001(\t\022\016\n\006status\030\006 \001(\005\"\331\002\n\037ApplyRemo" +
-      "teConsultationPageResp\022\n\n\002id\030\001 \001(\005\022\027\n\017co" +
-      "nsultation_id\030\002 \001(\t\022\023\n\013im_group_id\030\003 \001(\t" +
-      "\022\025\n\routpatient_no\030\004 \001(\t\022\022\n\npatient_id\030\005 " +
-      "\001(\t\022\014\n\004name\030\006 \001(\t\022\027\n\017chief_complaint\030\007 \001" +
-      "(\t\022\026\n\016mechanism_code\030\010 \001(\t\022\026\n\016mechanism_" +
-      "name\030\t \001(\t\022\027\n\017apply_doctor_id\030\n \001(\t\022\022\n\na" +
-      "pply_time\030\013 \001(\003\022\027\n\017mechanism_names\030\014 \003(\t" +
-      "\022\017\n\007content\030\r \001(\t\022\016\n\006status\030\016 \001(\005\022\023\n\013sta" +
-      "tus_desc\030\017 \001(\t\"\255\001\n/ParticipatingRemoteCo" +
-      "nsultationPageQueryRequest\022\020\n\010page_num\030\001" +
-      " \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\024\n\014patient_name\030" +
-      "\003 \001(\t\022\027\n\017consultation_id\030\004 \001(\t\022\026\n\016mechan" +
-      "ism_code\030\005 \001(\t\022\016\n\006status\030\006 \001(\005\"\341\002\n\'Parti" +
-      "cipatingRemoteConsultationPageResp\022\n\n\002id" +
-      "\030\001 \001(\005\022\027\n\017consultation_id\030\002 \001(\t\022\023\n\013im_gr" +
-      "oup_id\030\003 \001(\t\022\025\n\routpatient_no\030\004 \001(\t\022\022\n\np" +
-      "atient_id\030\005 \001(\t\022\014\n\004name\030\006 \001(\t\022\027\n\017chief_c" +
-      "omplaint\030\007 \001(\t\022\026\n\016mechanism_code\030\010 \001(\t\022\026" +
-      "\n\016mechanism_name\030\t \001(\t\022\027\n\017apply_doctor_i" +
-      "d\030\n \001(\t\022\022\n\napply_time\030\013 \001(\003\022\027\n\017mechanism" +
-      "_names\030\014 \003(\t\022\017\n\007content\030\r \001(\t\022\016\n\006status\030" +
-      "\016 \001(\005\022\023\n\013status_desc\030\017 \001(\t\"j\n#ApplyRemot" +
-      "eConsultationPageResponse\022\r\n\005total\030\001 \001(\003" +
-      "\0224\n\005items\030\002 \003(\0132%.gaea.ApplyRemoteConsul" +
-      "tationPageResp\"z\n+ParticipatingRemoteCon" +
-      "sultationPageResponse\022\r\n\005total\030\001 \001(\003\022<\n\005" +
-      "items\030\002 \003(\0132-.gaea.ParticipatingRemoteCo" +
-      "nsultationPageResp\"9\n\036SmsRemindApplyMech" +
-      "anismRequest\022\027\n\017consultation_id\030\001 \001(\t\"C\n" +
-      "\037SmsRemindApplyMechanismResponse\022\017\n\007succ" +
-      "ess\030\001 \001(\010\022\017\n\007message\030\002 \001(\t\";\n\"ExistUnfin" +
-      "ishedConsultationRequest\022\025\n\routpatient_n" +
-      "o\030\001 \001(\t\"5\n#ExistUnfinishedConsultationRe" +
-      "sponse\022\016\n\006exists\030\001 \001(\010\";\n IsSentConsulta" +
-      "tionSummaryRequest\022\027\n\017consultation_id\030\001 " +
-      "\001(\t\"1\n!IsSentConsultationSummaryResponse" +
-      "\022\014\n\004sent\030\001 \001(\0102\206\014\n\031RemoteConsultationSer" +
-      "vice\022\217\001\n\027ApplyRemoteConsultation\022$.gaea." +
-      "RemoteConsultationApplyRequest\032%.gaea.Re" +
-      "moteConsultationApplyResponse\"\'\202\323\344\223\002!\"\034/" +
-      "v1/remoteConsultation/apply:\001*\022\226\001\n\031GetCo" +
-      "nsultationMechanisms\022\026.google.protobuf.E" +
-      "mpty\032\'.gaea.RemoteConsultationOrgListRes" +
-      "ponse\"8\202\323\344\223\0022\0220/v1/remoteConsultation/ge" +
-      "tConsultationMechanisms\022~\n\021GetMedicalRec" +
-      "ords\022\026.google.protobuf.Empty\032\037.gaea.GetM" +
-      "edicalRecordsResponse\"0\202\323\344\223\002*\022(/v1/remot" +
-      "eConsultation/getMedicalRecords\022\223\001\n\030Revo" +
-      "keRemoteConsultation\022%.gaea.RevokeRemote" +
-      "ConsultationRequest\032&.gaea.RevokeRemoteC" +
-      "onsultationResponse\"(\202\323\344\223\002\"\"\035/v1/remoteC" +
-      "onsultation/revoke:\001*\022\251\001\n\026PageApplyConsu" +
-      "ltations\022-.gaea.ApplyRemoteConsultationP" +
-      "ageQueryRequest\032).gaea.ApplyRemoteConsul" +
-      "tationPageResponse\"5\202\323\344\223\002/\022-/v1/remoteCo" +
-      "nsultation/pageApplyConsultations\022\311\001\n\036Pa" +
-      "geParticipatingConsultations\0225.gaea.Part" +
-      "icipatingRemoteConsultationPageQueryRequ" +
-      "est\0321.gaea.ParticipatingRemoteConsultati" +
-      "onPageResponse\"=\202\323\344\223\0027\0225/v1/remoteConsul" +
-      "tation/pageParticipatingConsultations\022\263\001" +
-      "\n\027SmsRemindApplyMechanism\022$.gaea.SmsRemi" +
-      "ndApplyMechanismRequest\032%.gaea.SmsRemind" +
-      "ApplyMechanismResponse\"K\202\323\344\223\002E\"@/v1/remo" +
-      "teConsultation/smsRemindApplyMechanism/{" +
-      "consultation_id}:\001*\022\276\001\n\033ExistUnfinishedC" +
-      "onsultation\022(.gaea.ExistUnfinishedConsul" +
-      "tationRequest\032).gaea.ExistUnfinishedCons" +
-      "ultationResponse\"J\202\323\344\223\002D\022B/v1/remoteCons" +
-      "ultation/existUnfinishedConsultation/{ou" +
-      "tpatient_no}\022\270\001\n\031IsSentConsultationSumma" +
-      "ry\022&.gaea.IsSentConsultationSummaryReque" +
-      "st\032\'.gaea.IsSentConsultationSummaryRespo" +
-      "nse\"J\202\323\344\223\002D\022B/v1/remoteConsultation/isSe" +
-      "ntConsultationSummary/{consultation_id}B" +
-      "B\n\004gaeaB\022RemoteConsultationZ&gitlab.yzyg" +
-      "s.com/physician/idl/go/gaeab\006proto3"
+      "annotations.proto\"\232\001\n\024CurrentLoginUserIn" +
+      "fo\022\034\n\024currentLoginDoctorId\030\001 \001(\t\022\036\n\026curr" +
+      "entLoginDoctorName\030\002 \001(\t\022!\n\031currentLogin" +
+      "MechanismCode\030\003 \001(\t\022!\n\031currentLoginMecha" +
+      "nismName\030\004 \001(\t\"\263\001\n\036RemoteConsultationApp" +
+      "lyRequest\022\025\n\routpatient_no\030\001 \001(\t\022\023\n\013push" +
+      "_notice\030\002 \001(\005\022\017\n\007content\030\003 \001(\t\022\027\n\017mechan" +
+      "ism_codes\030\004 \003(\t\022;\n\027current_login_user_in" +
+      "fo\030\005 \001(\0132\032.gaea.CurrentLoginUserInfo\"\\\n\037" +
+      "RemoteConsultationApplyResponse\022\017\n\007succe" +
+      "ss\030\001 \001(\010\022\017\n\007message\030\002 \001(\t\022\027\n\017consultatio" +
+      "n_id\030\003 \001(\t\"_\n GetConsultationMechanismsR" +
+      "equest\022;\n\027current_login_user_info\030\001 \001(\0132" +
+      "\032.gaea.CurrentLoginUserInfo\"S\n!RemoteCon" +
+      "sultationOrgListResponse\022.\n\005items\030\001 \003(\0132" +
+      "\037.gaea.ConsultationMechanismList\"K\n\031Cons" +
+      "ultationMechanismList\022\026\n\016mechanism_code\030" +
+      "\001 \001(\t\022\026\n\016mechanism_name\030\002 \001(\t\"W\n\030GetMedi" +
+      "calRecordsRequest\022;\n\027current_login_user_" +
+      "info\030\001 \001(\0132\032.gaea.CurrentLoginUserInfo\"E" +
+      "\n\031GetMedicalRecordsResponse\022(\n\005items\030\001 \003" +
+      "(\0132\031.gaea.MedicalRecordRespVo\"N\n\023Medical" +
+      "RecordRespVo\022\025\n\routpatient_id\030\001 \001(\t\022\022\n\np" +
+      "atient_id\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"\216\001\n\037Revoke" +
+      "RemoteConsultationRequest\022\027\n\017consultatio" +
+      "n_id\030\001 \001(\t\022\025\n\rrevoke_reason\030\002 \001(\t\022;\n\027cur" +
+      "rent_login_user_info\030\003 \001(\0132\032.gaea.Curren" +
+      "tLoginUserInfo\"D\n RevokeRemoteConsultati" +
+      "onResponse\022\017\n\007success\030\001 \001(\010\022\017\n\007message\030\002" +
+      " \001(\t\"\337\001\n\'ApplyRemoteConsultationPageQuer" +
+      "yRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(" +
+      "\005\022\024\n\014patient_name\030\003 \001(\t\022\027\n\017consultation_" +
+      "id\030\004 \001(\t\022\027\n\017apply_doctor_id\030\005 \001(\t\022\016\n\006sta" +
+      "tus\030\006 \001(\005\022;\n\027current_login_user_info\030\007 \001" +
+      "(\0132\032.gaea.CurrentLoginUserInfo\"\360\002\n\037Apply" +
+      "RemoteConsultationPageResp\022\n\n\002id\030\001 \001(\005\022\027" +
+      "\n\017consultation_id\030\002 \001(\t\022\023\n\013im_group_id\030\003" +
+      " \001(\t\022\025\n\routpatient_no\030\004 \001(\t\022\022\n\npatient_i" +
+      "d\030\005 \001(\t\022\014\n\004name\030\006 \001(\t\022\027\n\017chief_complaint" +
+      "\030\007 \001(\t\022\026\n\016mechanism_code\030\010 \001(\t\022\026\n\016mechan" +
+      "ism_name\030\t \001(\t\022\027\n\017apply_doctor_id\030\n \001(\t\022" +
+      "\022\n\napply_time\030\013 \001(\003\022\027\n\017mechanism_names\030\014" +
+      " \003(\t\022\017\n\007content\030\r \001(\t\022\016\n\006status\030\016 \001(\005\022\023\n" +
+      "\013status_desc\030\017 \001(\t\022\025\n\rrevoke_reason\030\020 \001(" +
+      "\t\"\346\001\n/ParticipatingRemoteConsultationPag" +
+      "eQueryRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size" +
+      "\030\002 \001(\005\022\024\n\014patient_name\030\003 \001(\t\022\027\n\017consulta" +
+      "tion_id\030\004 \001(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\016\n" +
+      "\006status\030\006 \001(\005\022;\n\027current_login_user_info" +
+      "\030\007 \001(\0132\032.gaea.CurrentLoginUserInfo\"\370\002\n\'P" +
+      "articipatingRemoteConsultationPageResp\022\n" +
+      "\n\002id\030\001 \001(\005\022\027\n\017consultation_id\030\002 \001(\t\022\023\n\013i" +
+      "m_group_id\030\003 \001(\t\022\025\n\routpatient_no\030\004 \001(\t\022" +
+      "\022\n\npatient_id\030\005 \001(\t\022\014\n\004name\030\006 \001(\t\022\027\n\017chi" +
+      "ef_complaint\030\007 \001(\t\022\026\n\016mechanism_code\030\010 \001" +
+      "(\t\022\026\n\016mechanism_name\030\t \001(\t\022\027\n\017apply_doct" +
+      "or_id\030\n \001(\t\022\022\n\napply_time\030\013 \001(\003\022\027\n\017mecha" +
+      "nism_names\030\014 \003(\t\022\017\n\007content\030\r \001(\t\022\016\n\006sta" +
+      "tus\030\016 \001(\005\022\023\n\013status_desc\030\017 \001(\t\022\025\n\rrevoke" +
+      "_reason\030\020 \001(\t\"j\n#ApplyRemoteConsultation" +
+      "PageResponse\022\r\n\005total\030\001 \001(\003\0224\n\005items\030\002 \003" +
+      "(\0132%.gaea.ApplyRemoteConsultationPageRes" +
+      "p\"z\n+ParticipatingRemoteConsultationPage" +
+      "Response\022\r\n\005total\030\001 \001(\003\022<\n\005items\030\002 \003(\0132-" +
+      ".gaea.ParticipatingRemoteConsultationPag" +
+      "eResp\"9\n\036SmsRemindApplyMechanismRequest\022" +
+      "\027\n\017consultation_id\030\001 \001(\t\"C\n\037SmsRemindApp" +
+      "lyMechanismResponse\022\017\n\007success\030\001 \001(\010\022\017\n\007" +
+      "message\030\002 \001(\t\";\n\"ExistUnfinishedConsulta" +
+      "tionRequest\022\025\n\routpatient_no\030\001 \001(\t\"5\n#Ex" +
+      "istUnfinishedConsultationResponse\022\016\n\006exi" +
+      "sts\030\001 \001(\010\";\n IsSentConsultationSummaryRe" +
+      "quest\022\027\n\017consultation_id\030\001 \001(\t\"1\n!IsSent" +
+      "ConsultationSummaryResponse\022\014\n\004sent\030\001 \001(" +
+      "\010\";\n\021ApplyDoctorRespVO\022\021\n\tdoctor_id\030\001 \001(" +
+      "\t\022\023\n\013doctor_name\030\002 \001(\t\"U\n\026GetApplyDoctor" +
+      "sRequest\022;\n\027current_login_user_info\030\001 \001(" +
+      "\0132\032.gaea.CurrentLoginUserInfo\"A\n\027GetAppl" +
+      "yDoctorsResponse\022&\n\005items\030\001 \003(\0132\027.gaea.A" +
+      "pplyDoctorRespVO2\237\r\n\031RemoteConsultationS" +
+      "ervice\022\217\001\n\027ApplyRemoteConsultation\022$.gae" +
+      "a.RemoteConsultationApplyRequest\032%.gaea." +
+      "RemoteConsultationApplyResponse\"\'\202\323\344\223\002!\"" +
+      "\034/v1/remoteConsultation/apply:\001*\022\246\001\n\031Get" +
+      "ConsultationMechanisms\022&.gaea.GetConsult" +
+      "ationMechanismsRequest\032\'.gaea.RemoteCons" +
+      "ultationOrgListResponse\"8\202\323\344\223\0022\0220/v1/rem" +
+      "oteConsultation/getConsultationMechanism" +
+      "s\022\206\001\n\021GetMedicalRecords\022\036.gaea.GetMedica" +
+      "lRecordsRequest\032\037.gaea.GetMedicalRecords" +
+      "Response\"0\202\323\344\223\002*\022(/v1/remoteConsultation" +
+      "/getMedicalRecords\022\223\001\n\030RevokeRemoteConsu" +
+      "ltation\022%.gaea.RevokeRemoteConsultationR" +
+      "equest\032&.gaea.RevokeRemoteConsultationRe" +
+      "sponse\"(\202\323\344\223\002\"\"\035/v1/remoteConsultation/r" +
+      "evoke:\001*\022\251\001\n\026PageApplyConsultations\022-.ga" +
+      "ea.ApplyRemoteConsultationPageQueryReque" +
+      "st\032).gaea.ApplyRemoteConsultationPageRes" +
+      "ponse\"5\202\323\344\223\002/\022-/v1/remoteConsultation/pa" +
+      "geApplyConsultations\022\311\001\n\036PageParticipati" +
+      "ngConsultations\0225.gaea.ParticipatingRemo" +
+      "teConsultationPageQueryRequest\0321.gaea.Pa" +
+      "rticipatingRemoteConsultationPageRespons" +
+      "e\"=\202\323\344\223\0027\0225/v1/remoteConsultation/pagePa" +
+      "rticipatingConsultations\022\263\001\n\027SmsRemindAp" +
+      "plyMechanism\022$.gaea.SmsRemindApplyMechan" +
+      "ismRequest\032%.gaea.SmsRemindApplyMechanis" +
+      "mResponse\"K\202\323\344\223\002E\"@/v1/remoteConsultatio" +
+      "n/smsRemindApplyMechanism/{consultation_" +
+      "id}:\001*\022\276\001\n\033ExistUnfinishedConsultation\022(" +
+      ".gaea.ExistUnfinishedConsultationRequest" +
+      "\032).gaea.ExistUnfinishedConsultationRespo" +
+      "nse\"J\202\323\344\223\002D\022B/v1/remoteConsultation/exis" +
+      "tUnfinishedConsultation/{outpatient_no}\022" +
+      "\270\001\n\031IsSentConsultationSummary\022&.gaea.IsS" +
+      "entConsultationSummaryRequest\032\'.gaea.IsS" +
+      "entConsultationSummaryResponse\"J\202\323\344\223\002D\022B" +
+      "/v1/remoteConsultation/isSentConsultatio" +
+      "nSummary/{consultation_id}\022~\n\017GetApplyDo" +
+      "ctors\022\034.gaea.GetApplyDoctorsRequest\032\035.ga" +
+      "ea.GetApplyDoctorsResponse\".\202\323\344\223\002(\022&/v1/" +
+      "remoteConsultation/getApplyDoctorsBB\n\004ga" +
+      "eaB\022RemoteConsultationZ&gitlab.yzygs.com" +
+      "/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -20370,126 +26409,162 @@ public final class RemoteConsultation {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_gaea_RemoteConsultationApplyRequest_descriptor =
+    internal_static_gaea_CurrentLoginUserInfo_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_gaea_CurrentLoginUserInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_CurrentLoginUserInfo_descriptor,
+        new java.lang.String[] { "CurrentLoginDoctorId", "CurrentLoginDoctorName", "CurrentLoginMechanismCode", "CurrentLoginMechanismName", });
+    internal_static_gaea_RemoteConsultationApplyRequest_descriptor =
+      getDescriptor().getMessageTypes().get(1);
     internal_static_gaea_RemoteConsultationApplyRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_RemoteConsultationApplyRequest_descriptor,
-        new java.lang.String[] { "OutpatientNo", "PushNotice", "Content", "MechanismCodes", });
+        new java.lang.String[] { "OutpatientNo", "PushNotice", "Content", "MechanismCodes", "CurrentLoginUserInfo", });
     internal_static_gaea_RemoteConsultationApplyResponse_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(2);
     internal_static_gaea_RemoteConsultationApplyResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_RemoteConsultationApplyResponse_descriptor,
         new java.lang.String[] { "Success", "Message", "ConsultationId", });
+    internal_static_gaea_GetConsultationMechanismsRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_gaea_GetConsultationMechanismsRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_GetConsultationMechanismsRequest_descriptor,
+        new java.lang.String[] { "CurrentLoginUserInfo", });
     internal_static_gaea_RemoteConsultationOrgListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_gaea_RemoteConsultationOrgListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_RemoteConsultationOrgListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_gaea_ConsultationMechanismList_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_gaea_ConsultationMechanismList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ConsultationMechanismList_descriptor,
         new java.lang.String[] { "MechanismCode", "MechanismName", });
+    internal_static_gaea_GetMedicalRecordsRequest_descriptor =
+      getDescriptor().getMessageTypes().get(6);
+    internal_static_gaea_GetMedicalRecordsRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_GetMedicalRecordsRequest_descriptor,
+        new java.lang.String[] { "CurrentLoginUserInfo", });
     internal_static_gaea_GetMedicalRecordsResponse_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_gaea_GetMedicalRecordsResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetMedicalRecordsResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_gaea_MedicalRecordRespVo_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_gaea_MedicalRecordRespVo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_MedicalRecordRespVo_descriptor,
         new java.lang.String[] { "OutpatientId", "PatientId", "Name", });
     internal_static_gaea_RevokeRemoteConsultationRequest_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_gaea_RevokeRemoteConsultationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_RevokeRemoteConsultationRequest_descriptor,
-        new java.lang.String[] { "ConsultationId", "RevokeReason", });
+        new java.lang.String[] { "ConsultationId", "RevokeReason", "CurrentLoginUserInfo", });
     internal_static_gaea_RevokeRemoteConsultationResponse_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_gaea_RevokeRemoteConsultationResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_RevokeRemoteConsultationResponse_descriptor,
         new java.lang.String[] { "Success", "Message", });
     internal_static_gaea_ApplyRemoteConsultationPageQueryRequest_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_gaea_ApplyRemoteConsultationPageQueryRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ApplyRemoteConsultationPageQueryRequest_descriptor,
-        new java.lang.String[] { "PageNum", "PageSize", "PatientName", "ConsultationId", "ApplyDoctorId", "Status", });
+        new java.lang.String[] { "Page", "PageSize", "PatientName", "ConsultationId", "ApplyDoctorId", "Status", "CurrentLoginUserInfo", });
     internal_static_gaea_ApplyRemoteConsultationPageResp_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_gaea_ApplyRemoteConsultationPageResp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ApplyRemoteConsultationPageResp_descriptor,
-        new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "OutpatientNo", "PatientId", "Name", "ChiefComplaint", "MechanismCode", "MechanismName", "ApplyDoctorId", "ApplyTime", "MechanismNames", "Content", "Status", "StatusDesc", });
+        new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "OutpatientNo", "PatientId", "Name", "ChiefComplaint", "MechanismCode", "MechanismName", "ApplyDoctorId", "ApplyTime", "MechanismNames", "Content", "Status", "StatusDesc", "RevokeReason", });
     internal_static_gaea_ParticipatingRemoteConsultationPageQueryRequest_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_gaea_ParticipatingRemoteConsultationPageQueryRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ParticipatingRemoteConsultationPageQueryRequest_descriptor,
-        new java.lang.String[] { "PageNum", "PageSize", "PatientName", "ConsultationId", "MechanismCode", "Status", });
+        new java.lang.String[] { "Page", "PageSize", "PatientName", "ConsultationId", "MechanismCode", "Status", "CurrentLoginUserInfo", });
     internal_static_gaea_ParticipatingRemoteConsultationPageResp_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_gaea_ParticipatingRemoteConsultationPageResp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ParticipatingRemoteConsultationPageResp_descriptor,
-        new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "OutpatientNo", "PatientId", "Name", "ChiefComplaint", "MechanismCode", "MechanismName", "ApplyDoctorId", "ApplyTime", "MechanismNames", "Content", "Status", "StatusDesc", });
+        new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "OutpatientNo", "PatientId", "Name", "ChiefComplaint", "MechanismCode", "MechanismName", "ApplyDoctorId", "ApplyTime", "MechanismNames", "Content", "Status", "StatusDesc", "RevokeReason", });
     internal_static_gaea_ApplyRemoteConsultationPageResponse_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_gaea_ApplyRemoteConsultationPageResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ApplyRemoteConsultationPageResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
     internal_static_gaea_ParticipatingRemoteConsultationPageResponse_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_gaea_ParticipatingRemoteConsultationPageResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ParticipatingRemoteConsultationPageResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
     internal_static_gaea_SmsRemindApplyMechanismRequest_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_gaea_SmsRemindApplyMechanismRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_SmsRemindApplyMechanismRequest_descriptor,
         new java.lang.String[] { "ConsultationId", });
     internal_static_gaea_SmsRemindApplyMechanismResponse_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_gaea_SmsRemindApplyMechanismResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_SmsRemindApplyMechanismResponse_descriptor,
         new java.lang.String[] { "Success", "Message", });
     internal_static_gaea_ExistUnfinishedConsultationRequest_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(19);
     internal_static_gaea_ExistUnfinishedConsultationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ExistUnfinishedConsultationRequest_descriptor,
         new java.lang.String[] { "OutpatientNo", });
     internal_static_gaea_ExistUnfinishedConsultationResponse_descriptor =
-      getDescriptor().getMessageTypes().get(17);
+      getDescriptor().getMessageTypes().get(20);
     internal_static_gaea_ExistUnfinishedConsultationResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ExistUnfinishedConsultationResponse_descriptor,
         new java.lang.String[] { "Exists", });
     internal_static_gaea_IsSentConsultationSummaryRequest_descriptor =
-      getDescriptor().getMessageTypes().get(18);
+      getDescriptor().getMessageTypes().get(21);
     internal_static_gaea_IsSentConsultationSummaryRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_IsSentConsultationSummaryRequest_descriptor,
         new java.lang.String[] { "ConsultationId", });
     internal_static_gaea_IsSentConsultationSummaryResponse_descriptor =
-      getDescriptor().getMessageTypes().get(19);
+      getDescriptor().getMessageTypes().get(22);
     internal_static_gaea_IsSentConsultationSummaryResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_IsSentConsultationSummaryResponse_descriptor,
         new java.lang.String[] { "Sent", });
+    internal_static_gaea_ApplyDoctorRespVO_descriptor =
+      getDescriptor().getMessageTypes().get(23);
+    internal_static_gaea_ApplyDoctorRespVO_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_ApplyDoctorRespVO_descriptor,
+        new java.lang.String[] { "DoctorId", "DoctorName", });
+    internal_static_gaea_GetApplyDoctorsRequest_descriptor =
+      getDescriptor().getMessageTypes().get(24);
+    internal_static_gaea_GetApplyDoctorsRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_GetApplyDoctorsRequest_descriptor,
+        new java.lang.String[] { "CurrentLoginUserInfo", });
+    internal_static_gaea_GetApplyDoctorsResponse_descriptor =
+      getDescriptor().getMessageTypes().get(25);
+    internal_static_gaea_GetApplyDoctorsResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_GetApplyDoctorsResponse_descriptor,
+        new java.lang.String[] { "Items", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

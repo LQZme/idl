@@ -22310,9 +22310,92 @@
 				]
 			}
 		},
+		"/v1/remoteConsultation/getApplyDoctors": {
+			"get": {
+				"operationId": "RemoteConsultationService_GetApplyDoctors",
+				"parameters": [
+					{
+						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginDoctorId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户的医生姓名",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginDoctorName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构代码",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginMechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构名称",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginMechanismName",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaGetApplyDoctorsResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "申请医生列表",
+				"tags": [
+					"RemoteConsultationService"
+				]
+			}
+		},
 		"/v1/remoteConsultation/getConsultationMechanisms": {
 			"get": {
 				"operationId": "RemoteConsultationService_GetConsultationMechanisms",
+				"parameters": [
+					{
+						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginDoctorId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户的医生姓名",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginDoctorName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构代码",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginMechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构名称",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginMechanismName",
+						"required": false,
+						"type": "string"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -22327,7 +22410,7 @@
 						}
 					}
 				},
-				"summary": "机构列表（除了自身这个机构本身）",
+				"summary": "获取机构列表（申请方查参会机构列表，参会方查申请机构列表）",
 				"tags": [
 					"RemoteConsultationService"
 				]
@@ -22336,6 +22419,36 @@
 		"/v1/remoteConsultation/getMedicalRecords": {
 			"get": {
 				"operationId": "RemoteConsultationService_GetMedicalRecords",
+				"parameters": [
+					{
+						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginDoctorId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户的医生姓名",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginDoctorName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构代码",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginMechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构名称",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginMechanismName",
+						"required": false,
+						"type": "string"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -22395,7 +22508,7 @@
 					{
 						"format": "int32",
 						"in": "query",
-						"name": "page_num",
+						"name": "page",
 						"required": false,
 						"type": "integer"
 					},
@@ -22434,6 +22547,34 @@
 						"name": "status",
 						"required": false,
 						"type": "integer"
+					},
+					{
+						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginDoctorId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户的医生姓名",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginDoctorName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构代码",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginMechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构名称",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginMechanismName",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -22463,7 +22604,7 @@
 					{
 						"format": "int32",
 						"in": "query",
-						"name": "page_num",
+						"name": "page",
 						"required": false,
 						"type": "integer"
 					},
@@ -22502,6 +22643,34 @@
 						"name": "status",
 						"required": false,
 						"type": "integer"
+					},
+					{
+						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginDoctorId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户的医生姓名",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginDoctorName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构代码",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginMechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构名称",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginMechanismName",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -22595,6 +22764,281 @@
 				"summary": "短信提醒申请机构",
 				"tags": [
 					"RemoteConsultationService"
+				]
+			}
+		},
+		"/v1/remoteConsultationIm/endConsultation": {
+			"post": {
+				"operationId": "RemoteConsultationImService_EndConsultation",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaEndConsultationRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaEndConsultationResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "结束会诊",
+				"tags": [
+					"RemoteConsultationImService"
+				]
+			}
+		},
+		"/v1/remoteConsultationIm/getConsultationSummaryInfo/{consultation_id}": {
+			"get": {
+				"operationId": "RemoteConsultationImService_GetConsultationSummaryInfo",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "consultation_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaGetConsultationSummaryInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取会诊小结相关信息",
+				"tags": [
+					"RemoteConsultationImService"
+				]
+			}
+		},
+		"/v1/remoteConsultationIm/getImSign": {
+			"get": {
+				"operationId": "RemoteConsultationImService_GetImSign",
+				"parameters": [
+					{
+						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginDoctorId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户的医生姓名",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginDoctorName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构代码",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginMechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构名称",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginMechanismName",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaGetImSignResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取IM签名",
+				"tags": [
+					"RemoteConsultationImService"
+				]
+			}
+		},
+		"/v1/remoteConsultationIm/getSummaryConfirmStatus": {
+			"get": {
+				"operationId": "RemoteConsultationImService_GetSummaryConfirmStatus",
+				"parameters": [
+					{
+						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginDoctorId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户的医生姓名",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginDoctorName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构代码",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginMechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构名称",
+						"in": "query",
+						"name": "current_login_user_info.currentLoginMechanismName",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "consultation_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaGetSummaryConfirmStatusResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取会诊小结确认状态",
+				"tags": [
+					"RemoteConsultationImService"
+				]
+			}
+		},
+		"/v1/remoteConsultationIm/joinConsultation": {
+			"post": {
+				"operationId": "RemoteConsultationImService_JoinConsultation",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaJoinConsultationRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaJoinConsultationResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "加入会诊",
+				"tags": [
+					"RemoteConsultationImService"
+				]
+			}
+		},
+		"/v1/remoteConsultationIm/sendConsultationSummary": {
+			"post": {
+				"operationId": "RemoteConsultationImService_SendConsultationSummary",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaSendConsultationSummaryRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaSendConsultationSummaryResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "发送会诊小结",
+				"tags": [
+					"RemoteConsultationImService"
+				]
+			}
+		},
+		"/v1/remoteConsultationIm/startConsultation": {
+			"post": {
+				"operationId": "RemoteConsultationImService_StartConsultation",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaStartConsultationRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaStartConsultationResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "开始会诊",
+				"tags": [
+					"RemoteConsultationImService"
 				]
 			}
 		},
@@ -36334,6 +36778,18 @@
 			},
 			"type": "object"
 		},
+		"gaeaApplyDoctorRespVO": {
+			"properties": {
+				"doctor_id": {
+					"type": "string"
+				},
+				"doctor_name": {
+					"type": "string"
+				}
+			},
+			"title": "申请医生列表响应消息",
+			"type": "object"
+		},
 		"gaeaApplyRemoteConsultationPageResp": {
 			"properties": {
 				"apply_doctor_id": {
@@ -36392,6 +36848,10 @@
 				},
 				"patient_id": {
 					"title": "患者id",
+					"type": "string"
+				},
+				"revoke_reason": {
+					"title": "撤销原因",
 					"type": "string"
 				},
 				"status": {
@@ -36695,6 +37155,28 @@
 			},
 			"type": "object"
 		},
+		"gaeaCurrentLoginUserInfo": {
+			"properties": {
+				"currentLoginDoctorId": {
+					"title": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+					"type": "string"
+				},
+				"currentLoginDoctorName": {
+					"title": "当前登录用户的医生姓名",
+					"type": "string"
+				},
+				"currentLoginMechanismCode": {
+					"title": "当前登录用户所属机构代码",
+					"type": "string"
+				},
+				"currentLoginMechanismName": {
+					"title": "当前登录用户所属机构名称",
+					"type": "string"
+				}
+			},
+			"title": "*\n当前登录用户信息DTO",
+			"type": "object"
+		},
 		"gaeaDefaultConfigResponse": {
 			"properties": {
 				"totalQuantityWarn": {
@@ -36809,6 +37291,27 @@
 			},
 			"type": "object"
 		},
+		"gaeaEndConsultationRequest": {
+			"properties": {
+				"consultation_id": {
+					"type": "string"
+				},
+				"current_login_user_info": {
+					"$ref": "#/definitions/gaeaCurrentLoginUserInfo"
+				}
+			},
+			"title": "结束会诊请求",
+			"type": "object"
+		},
+		"gaeaEndConsultationResponse": {
+			"properties": {
+				"result": {
+					"type": "string"
+				}
+			},
+			"title": "结束会诊响应",
+			"type": "object"
+		},
 		"gaeaExistUnfinishedConsultationResponse": {
 			"properties": {
 				"exists": {
@@ -36908,6 +37411,19 @@
 			},
 			"type": "object"
 		},
+		"gaeaGetApplyDoctorsResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaApplyDoctorRespVO",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"title": "申请医生列表响应",
+			"type": "object"
+		},
 		"gaeaGetCollectedPrescriptionResponse": {
 			"properties": {
 				"items": {
@@ -36919,6 +37435,27 @@
 					"type": "array"
 				}
 			},
+			"type": "object"
+		},
+		"gaeaGetConsultationSummaryInfoResponse": {
+			"properties": {
+				"consultation_id": {
+					"type": "string"
+				},
+				"outpatient_no": {
+					"type": "string"
+				}
+			},
+			"title": "获取会诊小结相关信息响应",
+			"type": "object"
+		},
+		"gaeaGetImSignResponse": {
+			"properties": {
+				"im_sign": {
+					"type": "string"
+				}
+			},
+			"title": "获取IM签名响应",
 			"type": "object"
 		},
 		"gaeaGetMechanismInfoResponse": {
@@ -36945,6 +37482,16 @@
 				}
 			},
 			"title": "就诊记录列表--响应dto",
+			"type": "object"
+		},
+		"gaeaGetSummaryConfirmStatusResponse": {
+			"properties": {
+				"status": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"title": "获取会诊小结确认状态响应",
 			"type": "object"
 		},
 		"gaeaInboundListResponse": {
@@ -37106,6 +37653,30 @@
 				}
 			},
 			"title": "检查是否已发送会诊小结响应",
+			"type": "object"
+		},
+		"gaeaJoinConsultationRequest": {
+			"properties": {
+				"consultation_id": {
+					"type": "string"
+				},
+				"current_login_user_info": {
+					"$ref": "#/definitions/gaeaCurrentLoginUserInfo"
+				},
+				"doctor_id": {
+					"type": "string"
+				}
+			},
+			"title": "加入会诊请求",
+			"type": "object"
+		},
+		"gaeaJoinConsultationResponse": {
+			"properties": {
+				"result": {
+					"type": "string"
+				}
+			},
+			"title": "加入会诊响应",
 			"type": "object"
 		},
 		"gaeaListResponse": {
@@ -38280,6 +38851,10 @@
 				},
 				"patient_id": {
 					"title": "患者id",
+					"type": "string"
+				},
+				"revoke_reason": {
+					"title": "撤销原因",
 					"type": "string"
 				},
 				"status": {
@@ -39606,6 +40181,10 @@
 					"title": "备注",
 					"type": "string"
 				},
+				"current_login_user_info": {
+					"$ref": "#/definitions/gaeaCurrentLoginUserInfo",
+					"title": "当前登录用户信息"
+				},
 				"mechanism_codes": {
 					"items": {
 						"type": "string"
@@ -39689,6 +40268,10 @@
 				"consultation_id": {
 					"title": "撤销的远程会诊id",
 					"type": "string"
+				},
+				"current_login_user_info": {
+					"$ref": "#/definitions/gaeaCurrentLoginUserInfo",
+					"title": "当前登录用户信息"
 				},
 				"revoke_reason": {
 					"title": "撤销原因",
@@ -39840,6 +40423,30 @@
 			},
 			"type": "object"
 		},
+		"gaeaSendConsultationSummaryRequest": {
+			"properties": {
+				"consultation_id": {
+					"type": "string"
+				},
+				"consultation_summary": {
+					"type": "string"
+				},
+				"current_login_user_info": {
+					"$ref": "#/definitions/gaeaCurrentLoginUserInfo"
+				}
+			},
+			"title": "发送会诊小结请求",
+			"type": "object"
+		},
+		"gaeaSendConsultationSummaryResponse": {
+			"properties": {
+				"success": {
+					"type": "boolean"
+				}
+			},
+			"title": "发送会诊小结响应",
+			"type": "object"
+		},
 		"gaeaSmsRemindApplyMechanismResponse": {
 			"properties": {
 				"message": {
@@ -39850,6 +40457,33 @@
 				}
 			},
 			"title": "短信提醒申请机构响应",
+			"type": "object"
+		},
+		"gaeaStartConsultationRequest": {
+			"properties": {
+				"consultation_id": {
+					"type": "string"
+				},
+				"current_login_user_info": {
+					"$ref": "#/definitions/gaeaCurrentLoginUserInfo"
+				},
+				"doctor_ids": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
+				}
+			},
+			"title": "开始会诊请求",
+			"type": "object"
+		},
+		"gaeaStartConsultationResponse": {
+			"properties": {
+				"result": {
+					"type": "string"
+				}
+			},
+			"title": "开始会诊响应",
 			"type": "object"
 		},
 		"gaeaStatisticsListResponse": {
