@@ -1654,6 +1654,992 @@ public final class SystemMessage {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * 总条数
+     * </pre>
+     *
+     * <code>int32 total = 1;</code>
+     * @return The total.
+     */
+    int getTotal();
+
+    /**
+     * <pre>
+     * 详细数据
+     * </pre>
+     *
+     * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+     */
+    java.util.List<gaea.SystemMessage.SystemMessageItem> 
+        getItemsList();
+    /**
+     * <pre>
+     * 详细数据
+     * </pre>
+     *
+     * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+     */
+    gaea.SystemMessage.SystemMessageItem getItems(int index);
+    /**
+     * <pre>
+     * 详细数据
+     * </pre>
+     *
+     * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+     */
+    int getItemsCount();
+    /**
+     * <pre>
+     * 详细数据
+     * </pre>
+     *
+     * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+     */
+    java.util.List<? extends gaea.SystemMessage.SystemMessageItemOrBuilder> 
+        getItemsOrBuilderList();
+    /**
+     * <pre>
+     * 详细数据
+     * </pre>
+     *
+     * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+     */
+    gaea.SystemMessage.SystemMessageItemOrBuilder getItemsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code gaea.SystemMessageResponse}
+   */
+  public static final class SystemMessageResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.SystemMessageResponse)
+      SystemMessageResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SystemMessageResponse.newBuilder() to construct.
+    private SystemMessageResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SystemMessageResponse() {
+      items_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SystemMessageResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.SystemMessage.internal_static_gaea_SystemMessageResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.SystemMessage.internal_static_gaea_SystemMessageResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.SystemMessage.SystemMessageResponse.class, gaea.SystemMessage.SystemMessageResponse.Builder.class);
+    }
+
+    public static final int TOTAL_FIELD_NUMBER = 1;
+    private int total_ = 0;
+    /**
+     * <pre>
+     * 总条数
+     * </pre>
+     *
+     * <code>int32 total = 1;</code>
+     * @return The total.
+     */
+    @java.lang.Override
+    public int getTotal() {
+      return total_;
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<gaea.SystemMessage.SystemMessageItem> items_;
+    /**
+     * <pre>
+     * 详细数据
+     * </pre>
+     *
+     * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<gaea.SystemMessage.SystemMessageItem> getItemsList() {
+      return items_;
+    }
+    /**
+     * <pre>
+     * 详细数据
+     * </pre>
+     *
+     * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends gaea.SystemMessage.SystemMessageItemOrBuilder> 
+        getItemsOrBuilderList() {
+      return items_;
+    }
+    /**
+     * <pre>
+     * 详细数据
+     * </pre>
+     *
+     * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+     */
+    @java.lang.Override
+    public int getItemsCount() {
+      return items_.size();
+    }
+    /**
+     * <pre>
+     * 详细数据
+     * </pre>
+     *
+     * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+     */
+    @java.lang.Override
+    public gaea.SystemMessage.SystemMessageItem getItems(int index) {
+      return items_.get(index);
+    }
+    /**
+     * <pre>
+     * 详细数据
+     * </pre>
+     *
+     * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+     */
+    @java.lang.Override
+    public gaea.SystemMessage.SystemMessageItemOrBuilder getItemsOrBuilder(
+        int index) {
+      return items_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (total_ != 0) {
+        output.writeInt32(1, total_);
+      }
+      for (int i = 0; i < items_.size(); i++) {
+        output.writeMessage(2, items_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (total_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, total_);
+      }
+      for (int i = 0; i < items_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, items_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.SystemMessage.SystemMessageResponse)) {
+        return super.equals(obj);
+      }
+      gaea.SystemMessage.SystemMessageResponse other = (gaea.SystemMessage.SystemMessageResponse) obj;
+
+      if (getTotal()
+          != other.getTotal()) return false;
+      if (!getItemsList()
+          .equals(other.getItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TOTAL_FIELD_NUMBER;
+      hash = (53 * hash) + getTotal();
+      if (getItemsCount() > 0) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.SystemMessage.SystemMessageResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.SystemMessage.SystemMessageResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.SystemMessage.SystemMessageResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.SystemMessage.SystemMessageResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.SystemMessage.SystemMessageResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.SystemMessageResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.SystemMessageResponse)
+        gaea.SystemMessage.SystemMessageResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.SystemMessage.internal_static_gaea_SystemMessageResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.SystemMessage.internal_static_gaea_SystemMessageResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.SystemMessage.SystemMessageResponse.class, gaea.SystemMessage.SystemMessageResponse.Builder.class);
+      }
+
+      // Construct using gaea.SystemMessage.SystemMessageResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        total_ = 0;
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+        } else {
+          items_ = null;
+          itemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.SystemMessage.internal_static_gaea_SystemMessageResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.SystemMessage.SystemMessageResponse getDefaultInstanceForType() {
+        return gaea.SystemMessage.SystemMessageResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.SystemMessage.SystemMessageResponse build() {
+        gaea.SystemMessage.SystemMessageResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.SystemMessage.SystemMessageResponse buildPartial() {
+        gaea.SystemMessage.SystemMessageResponse result = new gaea.SystemMessage.SystemMessageResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(gaea.SystemMessage.SystemMessageResponse result) {
+        if (itemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            items_ = java.util.Collections.unmodifiableList(items_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.items_ = items_;
+        } else {
+          result.items_ = itemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(gaea.SystemMessage.SystemMessageResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.total_ = total_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.SystemMessage.SystemMessageResponse) {
+          return mergeFrom((gaea.SystemMessage.SystemMessageResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.SystemMessage.SystemMessageResponse other) {
+        if (other == gaea.SystemMessage.SystemMessageResponse.getDefaultInstance()) return this;
+        if (other.getTotal() != 0) {
+          setTotal(other.getTotal());
+        }
+        if (itemsBuilder_ == null) {
+          if (!other.items_.isEmpty()) {
+            if (items_.isEmpty()) {
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureItemsIsMutable();
+              items_.addAll(other.items_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.items_.isEmpty()) {
+            if (itemsBuilder_.isEmpty()) {
+              itemsBuilder_.dispose();
+              itemsBuilder_ = null;
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              itemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getItemsFieldBuilder() : null;
+            } else {
+              itemsBuilder_.addAllMessages(other.items_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                total_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                gaea.SystemMessage.SystemMessageItem m =
+                    input.readMessage(
+                        gaea.SystemMessage.SystemMessageItem.parser(),
+                        extensionRegistry);
+                if (itemsBuilder_ == null) {
+                  ensureItemsIsMutable();
+                  items_.add(m);
+                } else {
+                  itemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int total_ ;
+      /**
+       * <pre>
+       * 总条数
+       * </pre>
+       *
+       * <code>int32 total = 1;</code>
+       * @return The total.
+       */
+      @java.lang.Override
+      public int getTotal() {
+        return total_;
+      }
+      /**
+       * <pre>
+       * 总条数
+       * </pre>
+       *
+       * <code>int32 total = 1;</code>
+       * @param value The total to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotal(int value) {
+
+        total_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 总条数
+       * </pre>
+       *
+       * <code>int32 total = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotal() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        total_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<gaea.SystemMessage.SystemMessageItem> items_ =
+        java.util.Collections.emptyList();
+      private void ensureItemsIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          items_ = new java.util.ArrayList<gaea.SystemMessage.SystemMessageItem>(items_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.SystemMessage.SystemMessageItem, gaea.SystemMessage.SystemMessageItem.Builder, gaea.SystemMessage.SystemMessageItemOrBuilder> itemsBuilder_;
+
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public java.util.List<gaea.SystemMessage.SystemMessageItem> getItemsList() {
+        if (itemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(items_);
+        } else {
+          return itemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public int getItemsCount() {
+        if (itemsBuilder_ == null) {
+          return items_.size();
+        } else {
+          return itemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public gaea.SystemMessage.SystemMessageItem getItems(int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);
+        } else {
+          return itemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public Builder setItems(
+          int index, gaea.SystemMessage.SystemMessageItem value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.set(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public Builder setItems(
+          int index, gaea.SystemMessage.SystemMessageItem.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public Builder addItems(gaea.SystemMessage.SystemMessageItem value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public Builder addItems(
+          int index, gaea.SystemMessage.SystemMessageItem value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public Builder addItems(
+          gaea.SystemMessage.SystemMessageItem.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public Builder addItems(
+          int index, gaea.SystemMessage.SystemMessageItem.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public Builder addAllItems(
+          java.lang.Iterable<? extends gaea.SystemMessage.SystemMessageItem> values) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, items_);
+          onChanged();
+        } else {
+          itemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public Builder clearItems() {
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          itemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public Builder removeItems(int index) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.remove(index);
+          onChanged();
+        } else {
+          itemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public gaea.SystemMessage.SystemMessageItem.Builder getItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public gaea.SystemMessage.SystemMessageItemOrBuilder getItemsOrBuilder(
+          int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);  } else {
+          return itemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public java.util.List<? extends gaea.SystemMessage.SystemMessageItemOrBuilder> 
+           getItemsOrBuilderList() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(items_);
+        }
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public gaea.SystemMessage.SystemMessageItem.Builder addItemsBuilder() {
+        return getItemsFieldBuilder().addBuilder(
+            gaea.SystemMessage.SystemMessageItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public gaea.SystemMessage.SystemMessageItem.Builder addItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().addBuilder(
+            index, gaea.SystemMessage.SystemMessageItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 详细数据
+       * </pre>
+       *
+       * <code>repeated .gaea.SystemMessageItem items = 2;</code>
+       */
+      public java.util.List<gaea.SystemMessage.SystemMessageItem.Builder> 
+           getItemsBuilderList() {
+        return getItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.SystemMessage.SystemMessageItem, gaea.SystemMessage.SystemMessageItem.Builder, gaea.SystemMessage.SystemMessageItemOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              gaea.SystemMessage.SystemMessageItem, gaea.SystemMessage.SystemMessageItem.Builder, gaea.SystemMessage.SystemMessageItemOrBuilder>(
+                  items_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          items_ = null;
+        }
+        return itemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.SystemMessageResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.SystemMessageResponse)
+    private static final gaea.SystemMessage.SystemMessageResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.SystemMessage.SystemMessageResponse();
+    }
+
+    public static gaea.SystemMessage.SystemMessageResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SystemMessageResponse>
+        PARSER = new com.google.protobuf.AbstractParser<SystemMessageResponse>() {
+      @java.lang.Override
+      public SystemMessageResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SystemMessageResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SystemMessageResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.SystemMessage.SystemMessageResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface SystemMessageItemOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.SystemMessageItem)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
      * <code>optional string id = 1;</code>
      * @return Whether the id field is set.
      */
@@ -1716,18 +2702,18 @@ public final class SystemMessage {
     int getIsRead();
   }
   /**
-   * Protobuf type {@code gaea.SystemMessageResponse}
+   * Protobuf type {@code gaea.SystemMessageItem}
    */
-  public static final class SystemMessageResponse extends
+  public static final class SystemMessageItem extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:gaea.SystemMessageResponse)
-      SystemMessageResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:gaea.SystemMessageItem)
+      SystemMessageItemOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use SystemMessageResponse.newBuilder() to construct.
-    private SystemMessageResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use SystemMessageItem.newBuilder() to construct.
+    private SystemMessageItem(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private SystemMessageResponse() {
+    private SystemMessageItem() {
       id_ = "";
       title_ = "";
       content_ = "";
@@ -1737,20 +2723,20 @@ public final class SystemMessage {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new SystemMessageResponse();
+      return new SystemMessageItem();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return gaea.SystemMessage.internal_static_gaea_SystemMessageResponse_descriptor;
+      return gaea.SystemMessage.internal_static_gaea_SystemMessageItem_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return gaea.SystemMessage.internal_static_gaea_SystemMessageResponse_fieldAccessorTable
+      return gaea.SystemMessage.internal_static_gaea_SystemMessageItem_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              gaea.SystemMessage.SystemMessageResponse.class, gaea.SystemMessage.SystemMessageResponse.Builder.class);
+              gaea.SystemMessage.SystemMessageItem.class, gaea.SystemMessage.SystemMessageItem.Builder.class);
     }
 
     private int bitField0_;
@@ -1972,10 +2958,10 @@ public final class SystemMessage {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof gaea.SystemMessage.SystemMessageResponse)) {
+      if (!(obj instanceof gaea.SystemMessage.SystemMessageItem)) {
         return super.equals(obj);
       }
-      gaea.SystemMessage.SystemMessageResponse other = (gaea.SystemMessage.SystemMessageResponse) obj;
+      gaea.SystemMessage.SystemMessageItem other = (gaea.SystemMessage.SystemMessageItem) obj;
 
       if (hasId() != other.hasId()) return false;
       if (hasId()) {
@@ -2029,44 +3015,44 @@ public final class SystemMessage {
       return hash;
     }
 
-    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+    public static gaea.SystemMessage.SystemMessageItem parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+    public static gaea.SystemMessage.SystemMessageItem parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+    public static gaea.SystemMessage.SystemMessageItem parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+    public static gaea.SystemMessage.SystemMessageItem parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.SystemMessage.SystemMessageResponse parseFrom(byte[] data)
+    public static gaea.SystemMessage.SystemMessageItem parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+    public static gaea.SystemMessage.SystemMessageItem parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.SystemMessage.SystemMessageResponse parseFrom(java.io.InputStream input)
+    public static gaea.SystemMessage.SystemMessageItem parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+    public static gaea.SystemMessage.SystemMessageItem parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -2074,26 +3060,26 @@ public final class SystemMessage {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static gaea.SystemMessage.SystemMessageResponse parseDelimitedFrom(java.io.InputStream input)
+    public static gaea.SystemMessage.SystemMessageItem parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static gaea.SystemMessage.SystemMessageResponse parseDelimitedFrom(
+    public static gaea.SystemMessage.SystemMessageItem parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+    public static gaea.SystemMessage.SystemMessageItem parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.SystemMessage.SystemMessageResponse parseFrom(
+    public static gaea.SystemMessage.SystemMessageItem parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -2106,7 +3092,7 @@ public final class SystemMessage {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(gaea.SystemMessage.SystemMessageResponse prototype) {
+    public static Builder newBuilder(gaea.SystemMessage.SystemMessageItem prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -2122,26 +3108,26 @@ public final class SystemMessage {
       return builder;
     }
     /**
-     * Protobuf type {@code gaea.SystemMessageResponse}
+     * Protobuf type {@code gaea.SystemMessageItem}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:gaea.SystemMessageResponse)
-        gaea.SystemMessage.SystemMessageResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:gaea.SystemMessageItem)
+        gaea.SystemMessage.SystemMessageItemOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return gaea.SystemMessage.internal_static_gaea_SystemMessageResponse_descriptor;
+        return gaea.SystemMessage.internal_static_gaea_SystemMessageItem_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return gaea.SystemMessage.internal_static_gaea_SystemMessageResponse_fieldAccessorTable
+        return gaea.SystemMessage.internal_static_gaea_SystemMessageItem_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                gaea.SystemMessage.SystemMessageResponse.class, gaea.SystemMessage.SystemMessageResponse.Builder.class);
+                gaea.SystemMessage.SystemMessageItem.class, gaea.SystemMessage.SystemMessageItem.Builder.class);
       }
 
-      // Construct using gaea.SystemMessage.SystemMessageResponse.newBuilder()
+      // Construct using gaea.SystemMessage.SystemMessageItem.newBuilder()
       private Builder() {
 
       }
@@ -2165,17 +3151,17 @@ public final class SystemMessage {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return gaea.SystemMessage.internal_static_gaea_SystemMessageResponse_descriptor;
+        return gaea.SystemMessage.internal_static_gaea_SystemMessageItem_descriptor;
       }
 
       @java.lang.Override
-      public gaea.SystemMessage.SystemMessageResponse getDefaultInstanceForType() {
-        return gaea.SystemMessage.SystemMessageResponse.getDefaultInstance();
+      public gaea.SystemMessage.SystemMessageItem getDefaultInstanceForType() {
+        return gaea.SystemMessage.SystemMessageItem.getDefaultInstance();
       }
 
       @java.lang.Override
-      public gaea.SystemMessage.SystemMessageResponse build() {
-        gaea.SystemMessage.SystemMessageResponse result = buildPartial();
+      public gaea.SystemMessage.SystemMessageItem build() {
+        gaea.SystemMessage.SystemMessageItem result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -2183,14 +3169,14 @@ public final class SystemMessage {
       }
 
       @java.lang.Override
-      public gaea.SystemMessage.SystemMessageResponse buildPartial() {
-        gaea.SystemMessage.SystemMessageResponse result = new gaea.SystemMessage.SystemMessageResponse(this);
+      public gaea.SystemMessage.SystemMessageItem buildPartial() {
+        gaea.SystemMessage.SystemMessageItem result = new gaea.SystemMessage.SystemMessageItem(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(gaea.SystemMessage.SystemMessageResponse result) {
+      private void buildPartial0(gaea.SystemMessage.SystemMessageItem result) {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
@@ -2246,16 +3232,16 @@ public final class SystemMessage {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof gaea.SystemMessage.SystemMessageResponse) {
-          return mergeFrom((gaea.SystemMessage.SystemMessageResponse)other);
+        if (other instanceof gaea.SystemMessage.SystemMessageItem) {
+          return mergeFrom((gaea.SystemMessage.SystemMessageItem)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(gaea.SystemMessage.SystemMessageResponse other) {
-        if (other == gaea.SystemMessage.SystemMessageResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(gaea.SystemMessage.SystemMessageItem other) {
+        if (other == gaea.SystemMessage.SystemMessageItem.getDefaultInstance()) return this;
         if (other.hasId()) {
           id_ = other.id_;
           bitField0_ |= 0x00000001;
@@ -2626,23 +3612,23 @@ public final class SystemMessage {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:gaea.SystemMessageResponse)
+      // @@protoc_insertion_point(builder_scope:gaea.SystemMessageItem)
     }
 
-    // @@protoc_insertion_point(class_scope:gaea.SystemMessageResponse)
-    private static final gaea.SystemMessage.SystemMessageResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:gaea.SystemMessageItem)
+    private static final gaea.SystemMessage.SystemMessageItem DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new gaea.SystemMessage.SystemMessageResponse();
+      DEFAULT_INSTANCE = new gaea.SystemMessage.SystemMessageItem();
     }
 
-    public static gaea.SystemMessage.SystemMessageResponse getDefaultInstance() {
+    public static gaea.SystemMessage.SystemMessageItem getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<SystemMessageResponse>
-        PARSER = new com.google.protobuf.AbstractParser<SystemMessageResponse>() {
+    private static final com.google.protobuf.Parser<SystemMessageItem>
+        PARSER = new com.google.protobuf.AbstractParser<SystemMessageItem>() {
       @java.lang.Override
-      public SystemMessageResponse parsePartialFrom(
+      public SystemMessageItem parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -2661,17 +3647,17 @@ public final class SystemMessage {
       }
     };
 
-    public static com.google.protobuf.Parser<SystemMessageResponse> parser() {
+    public static com.google.protobuf.Parser<SystemMessageItem> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<SystemMessageResponse> getParserForType() {
+    public com.google.protobuf.Parser<SystemMessageItem> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public gaea.SystemMessage.SystemMessageResponse getDefaultInstanceForType() {
+    public gaea.SystemMessage.SystemMessageItem getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -2692,6 +3678,11 @@ public final class SystemMessage {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_SystemMessageResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_SystemMessageItem_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_SystemMessageItem_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -2710,18 +3701,20 @@ public final class SystemMessage {
       "\030\001 \001(\003H\000\210\001\001\022\021\n\004size\030\002 \001(\003H\001\210\001\001\022\032\n\rmechan" +
       "ismCode\030\003 \001(\tH\002\210\001\001\022\023\n\006isRead\030\004 \001(\005H\003\210\001\001B" +
       "\n\n\010_currentB\007\n\005_sizeB\020\n\016_mechanismCodeB\t" +
-      "\n\007_isRead\"\217\001\n\025SystemMessageResponse\022\017\n\002i" +
-      "d\030\001 \001(\tH\000\210\001\001\022\022\n\005title\030\002 \001(\tH\001\210\001\001\022\024\n\007cont" +
-      "ent\030\003 \001(\tH\002\210\001\001\022\023\n\006isRead\030\004 \001(\005H\003\210\001\001B\005\n\003_" +
-      "idB\010\n\006_titleB\n\n\010_contentB\t\n\007_isRead2\347\001\n\024" +
-      "SystemMessageService\022c\n\nmarkAsRead\022\032.gae" +
-      "a.SystemMessageRequest\032\026.google.protobuf" +
-      ".Empty\"!\202\323\344\223\002\033\"\026/v1/message/markAsRead:\001" +
-      "*\022j\n\016getMessageList\022\036.gaea.SystemMessage" +
-      "ListRequest\032\033.gaea.SystemMessageResponse" +
-      "\"\033\202\323\344\223\002\025\022\023/v1/message/getListB=\n\004gaeaB\rS" +
-      "ystemMessageZ&gitlab.yzygs.com/physician" +
-      "/idl/go/gaeab\006proto3"
+      "\n\007_isRead\"N\n\025SystemMessageResponse\022\r\n\005to" +
+      "tal\030\001 \001(\005\022&\n\005items\030\002 \003(\0132\027.gaea.SystemMe" +
+      "ssageItem\"\213\001\n\021SystemMessageItem\022\017\n\002id\030\001 " +
+      "\001(\tH\000\210\001\001\022\022\n\005title\030\002 \001(\tH\001\210\001\001\022\024\n\007content\030" +
+      "\003 \001(\tH\002\210\001\001\022\023\n\006isRead\030\004 \001(\005H\003\210\001\001B\005\n\003_idB\010" +
+      "\n\006_titleB\n\n\010_contentB\t\n\007_isRead2\347\001\n\024Syst" +
+      "emMessageService\022c\n\nmarkAsRead\022\032.gaea.Sy" +
+      "stemMessageRequest\032\026.google.protobuf.Emp" +
+      "ty\"!\202\323\344\223\002\033\"\026/v1/message/markAsRead:\001*\022j\n" +
+      "\016getMessageList\022\036.gaea.SystemMessageList" +
+      "Request\032\033.gaea.SystemMessageResponse\"\033\202\323" +
+      "\344\223\002\025\022\023/v1/message/getListB=\n\004gaeaB\rSyste" +
+      "mMessageZ&gitlab.yzygs.com/physician/idl" +
+      "/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2746,6 +3739,12 @@ public final class SystemMessage {
     internal_static_gaea_SystemMessageResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_SystemMessageResponse_descriptor,
+        new java.lang.String[] { "Total", "Items", });
+    internal_static_gaea_SystemMessageItem_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_gaea_SystemMessageItem_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_SystemMessageItem_descriptor,
         new java.lang.String[] { "Id", "Title", "Content", "IsRead", "Id", "Title", "Content", "IsRead", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();

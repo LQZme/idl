@@ -104,18 +104,7 @@
     }
   },
   "definitions": {
-    "gaeaSystemMessageRequest": {
-      "type": "object",
-      "properties": {
-        "messageId": {
-          "type": "string"
-        },
-        "mechanismCode": {
-          "type": "string"
-        }
-      }
-    },
-    "gaeaSystemMessageResponse": {
+    "gaeaSystemMessageItem": {
       "type": "object",
       "properties": {
         "id": {
@@ -130,6 +119,35 @@
         "isRead": {
           "type": "integer",
           "format": "int32"
+        }
+      }
+    },
+    "gaeaSystemMessageRequest": {
+      "type": "object",
+      "properties": {
+        "messageId": {
+          "type": "string"
+        },
+        "mechanismCode": {
+          "type": "string"
+        }
+      }
+    },
+    "gaeaSystemMessageResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总条数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaSystemMessageItem"
+          },
+          "title": "详细数据"
         }
       }
     },
