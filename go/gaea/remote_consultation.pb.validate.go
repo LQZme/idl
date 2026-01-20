@@ -57,13 +57,13 @@ func (m *CurrentLoginUserInfo) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for CurrentLoginDoctorId
+	// no validation rules for LoginDoctorId
 
-	// no validation rules for CurrentLoginDoctorName
+	// no validation rules for LoginDoctorName
 
-	// no validation rules for CurrentLoginMechanismCode
+	// no validation rules for LoginMechanismCode
 
-	// no validation rules for CurrentLoginMechanismName
+	// no validation rules for LoginMechanismName
 
 	if len(errors) > 0 {
 		return CurrentLoginUserInfoMultiError(errors)
