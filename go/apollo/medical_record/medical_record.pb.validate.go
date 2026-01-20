@@ -999,6 +999,14 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for AuditStatus
 
+	// no validation rules for AuditMechanismCode
+
+	// no validation rules for AuditMechanismName
+
+	// no validation rules for AuditRemark
+
+	// no validation rules for AuditFailReason
+
 	if len(errors) > 0 {
 		return MedicalRecordMultiError(errors)
 	}

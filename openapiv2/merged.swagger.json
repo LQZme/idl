@@ -55512,9 +55512,25 @@
 					"title": "过敏史",
 					"type": "string"
 				},
+				"audit_fail_reason": {
+					"title": "审核失败原因",
+					"type": "string"
+				},
+				"audit_mechanism_code": {
+					"title": "审核机构code",
+					"type": "string"
+				},
+				"audit_mechanism_name": {
+					"title": "审核机构名称",
+					"type": "string"
+				},
+				"audit_remark": {
+					"title": "审核备注",
+					"type": "string"
+				},
 				"audit_status": {
 					"format": "int64",
-					"title": "审核状态",
+					"title": "审核状态：1-审核中，2-审核成功，3审核失败",
 					"type": "string"
 				},
 				"auxiliary_examination": {
