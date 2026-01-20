@@ -1,0 +1,110 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "gaia/user_sig.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "UserSigService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/user_sig/generateUserSig": {
+      "post": {
+        "summary": "生成秘钥",
+        "operationId": "UserSigService_GenerateUserSig",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaiaUserSigResDTO"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaiaGenerateUserSigRequest"
+            }
+          }
+        ],
+        "tags": [
+          "UserSigService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "gaiaGenerateUserSigRequest": {
+      "type": "object",
+      "properties": {
+        "userCode": {
+          "type": "string",
+          "title": "用户Code\n@gotags: binding:\"required\""
+        }
+      }
+    },
+    "gaiaUserSigResDTO": {
+      "type": "object",
+      "properties": {
+        "timUserId": {
+          "type": "string",
+          "title": "tim的userId"
+        },
+        "userSig": {
+          "type": "string",
+          "title": "秘钥"
+        },
+        "sdkAppId": {
+          "type": "string",
+          "format": "int64",
+          "title": "腾讯sdkAppId"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

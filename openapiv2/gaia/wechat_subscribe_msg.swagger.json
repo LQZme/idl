@@ -1,0 +1,255 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "gaia/wechat_subscribe_msg.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "WeChatSubscribeMsgService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/wechat_subscribe_msg/sendInquiryReminderMsg": {
+      "post": {
+        "summary": "发送服务消息(问诊提醒)",
+        "operationId": "WeChatSubscribeMsgService_SendInquiryReminderMsg",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaiaWeChatSendInquiryReminderMsgDTO"
+            }
+          }
+        ],
+        "tags": [
+          "WeChatSubscribeMsgService"
+        ]
+      }
+    },
+    "/v1/wechat_subscribe_msg/sendMsg": {
+      "post": {
+        "summary": "发送服务消息",
+        "operationId": "WeChatSubscribeMsgService_SendMsg",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaiaWeChatSendMsgDTO"
+            }
+          }
+        ],
+        "tags": [
+          "WeChatSubscribeMsgService"
+        ]
+      }
+    },
+    "/v1/wechat_subscribe_msg/sendPrescriptionReminderMsg": {
+      "post": {
+        "summary": "发送服务消息(处方生成提醒)",
+        "operationId": "WeChatSubscribeMsgService_SendPrescriptionReminderMsg",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaiaWeChatSendPrescriptionReminderMsgDTO"
+            }
+          }
+        ],
+        "tags": [
+          "WeChatSubscribeMsgService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "gaiaWeChatSendInquiryReminderMsgDTO": {
+      "type": "object",
+      "properties": {
+        "touser": {
+          "type": "string",
+          "title": "接收者（用户）的 openid\n@gotags: binding:\"required\""
+        },
+        "reminderContent": {
+          "type": "string",
+          "title": "提醒内容\n@gotags: binding:\"required\""
+        },
+        "doctorName": {
+          "type": "string",
+          "title": "问诊医生\n@gotags: binding:\"required\""
+        },
+        "tipContent": {
+          "type": "string",
+          "title": "提示说明\n@gotags: binding:\"required\""
+        },
+        "patientCode": {
+          "type": "string",
+          "title": "患者Code"
+        },
+        "doctorCode": {
+          "type": "string",
+          "title": "医生Code"
+        },
+        "orderCode": {
+          "type": "string",
+          "title": "订单号\n@gotags: binding:\"required\""
+        }
+      }
+    },
+    "gaiaWeChatSendMsgDTO": {
+      "type": "object",
+      "properties": {
+        "touser": {
+          "type": "string",
+          "title": "接收者（用户）的 openid\n@gotags: binding:\"required\""
+        },
+        "templateId": {
+          "type": "string",
+          "title": "所需下发的订阅模板id\n@gotags: binding:\"required\""
+        },
+        "page": {
+          "type": "string",
+          "title": "点击模板卡片后的跳转页面，仅限本小程序内的页面。支持带参数,（示例index?foo=bar）。该字段不填则模板无跳转"
+        },
+        "data": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/definitions/gaiaWeChatTemplateData"
+          },
+          "title": "模板内容，格式形如 { \"key1\": { \"value\": any }, \"key2\": { \"value\": any } }的object\n@gotags: binding:\"required\""
+        }
+      }
+    },
+    "gaiaWeChatSendPrescriptionReminderMsgDTO": {
+      "type": "object",
+      "properties": {
+        "touser": {
+          "type": "string",
+          "title": "接收者（用户）的 openid\n@gotags: binding:\"required\""
+        },
+        "patientName": {
+          "type": "string",
+          "title": "就诊人\n@gotags: binding:\"required\""
+        },
+        "doctorName": {
+          "type": "string",
+          "title": "开方医生\n@gotags: binding:\"required\""
+        },
+        "prescriptionType": {
+          "type": "string",
+          "title": "处方类型\n@gotags: binding:\"required\""
+        },
+        "prescriptionCode": {
+          "type": "string",
+          "title": "处方Code\n@gotags: binding:\"required\""
+        },
+        "orderCode": {
+          "type": "string",
+          "title": "订单号\n@gotags: binding:\"required\""
+        },
+        "prescriptionOrderCode": {
+          "type": "string",
+          "title": "处方购药订单"
+        }
+      }
+    },
+    "gaiaWeChatTemplateData": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "title": "模板内容val"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "protobufNullValue": {
+      "type": "string",
+      "enum": [
+        "NULL_VALUE"
+      ],
+      "default": "NULL_VALUE",
+      "description": "`NullValue` is a singleton enumeration to represent the null value for the\n`Value` type union.\n\nThe JSON representation for `NullValue` is JSON `null`.\n\n - NULL_VALUE: Null value."
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

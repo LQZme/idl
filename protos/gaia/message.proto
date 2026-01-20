@@ -1,0 +1,272 @@
+syntax = "proto3";
+
+package gaia;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaia";
+option java_package = "gaia";
+option java_outer_classname = "Message";
+import "google/protobuf/empty.proto";
+import "google/protobuf/wrappers.proto";
+import "google/api/annotations.proto";
+
+service MessageService {
+
+  // 发送消息
+  rpc SendMsg(SendMsgDTO) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/message/sendMsg"
+      body: "*"
+    };
+  };
+
+  // 分页查询回话中的历史消息, 消息倒叙返回，仅返回指定参数中的最近20条
+  rpc PageQueryHistoryMsg(QueryHistoryMsgReqDTO) returns(PageQueryHistoryMsgResponse) {
+    option (google.api.http) = {
+      get: "/v1/message/pageQueryHistoryMsg"
+    };
+  };
+
+  // 根据问诊单查询历史消息--患者角度
+  rpc QueryMsgByConsultationOrderCode(QueryMsgByOrderCodeReqDTO) returns(QueryMsgByOrderCodeResDTO) {
+    option (google.api.http) = {
+      get: "/v1/message/queryMsgByConsultationOrderCode"
+    };
+  };
+
+  // 标记消息操作
+  rpc MarkMsg(MarkMsgDTO) returns(MarkMsgResDTO) {
+    option (google.api.http) = {
+      post: "/v1/message/markMsg"
+      body: "*"
+    };
+  };
+
+  // 查询历史消息数量
+  rpc SearchMessageCount(QueryHistoryMsgReqDTO) returns(google.protobuf.Int64Value) {
+    option (google.api.http) = {
+      get: "/v1/message/searchMessageCount"
+    };
+  };
+}
+
+message SendMsgDTO {
+  // msgId
+  string msgId = 1;
+  // 消息类型
+  // @see cn.ihawk.im.enums.MsgTypeE
+  // @gotags: binding:"required"
+  int32 msgType = 2;
+  // 群组ID
+  // @gotags: binding:"required"
+  string groupCode = 3;
+  // 会话code
+  string sessionCode = 4;
+  // 医患关系code
+  string relationshipCode = 5;
+  // 发送者账号
+  // @gotags: binding:"required"
+  string fromAccount = 6;
+  // 单聊消息接收方 UserCode
+  // @gotags: binding:"required"
+  string targetAccount = 7;
+  // 可见用户列表  若当前字段为空则认为是全部可见，反之指定用户可见
+  repeated string visibleUsers = 8;
+  // 可见角色列表  若当前字段为空则认为是全部可见，反之指定角色可见
+  // 0000：都不能看
+  // 0001：医生能看
+  // 0010：患者能看
+  // 0011：都能看（默认）
+  // @see cn.ihawk.im.enums.VisibleRoleE
+  string visibleRoles = 9;
+  // 消息触发类型 1：系统触发 2：用户触发
+  // @see cn.ihawk.im.enums.MsgTriggerTypeE
+  // @gotags: binding:"required"
+  int32 msgTriggerType = 10;
+  // 群聊类型  PRIVATE(0, "单聊"), PUBLIC(1, "群聊");
+  // @see cn.ihawk.im.enums.GroupTypeE
+  // @gotags: binding:"required"
+  int32 groupType = 11;
+  // 问诊订单Code
+  string consultationOrderCode = 12;
+  // 消息摘要  有摘要的一定要传，im默认为空
+  string msgDigest = 13;
+  // 消息序列号
+  int64 msgSeq = 14;
+  // 消息内容
+  string content = 15;
+  repeated string sendMsgControl = 16;
+  repeated string toAccount = 17;
+  // 默认为 0，表示消息存历史聊天记录
+  // 1表示消息不存历史聊天记录，即发送消息时，若接收方在线，则能收到此消息，若接收方不在线，则收不到该消息。适用于实现一些实时状态类的功能，如实现“对方正在输入”功能
+  int32 onlineOnlyFlag = 18;
+  // 用户是否跳过和大模型聊天
+  bool skip = 19;
+}
+
+message QueryHistoryMsgReqDTO {
+  // 用户唯一id
+  // @gotags: binding:"required"
+  string userCode = 1;
+  // 用户类型
+  // @see cn.ihawk.im.enums.UserTypeE
+  // @gotags: binding:"required"
+  int32 userType = 2;
+  // 群组ID
+  // @gotags: binding:"required"
+  string groupCode = 3;
+  // 群组类型
+  // @see cn.ihawk.im.enums.GroupTypeE
+  int32 groupType = 4;
+  // 发送时间
+  // 秒级时间戳，查询小于此时间戳，或等于此时间戳小于msg的消息
+  int64 msgTime = 5;
+  // 消息序列号，一条消息的唯一标示
+  // 群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值
+  int64 msgSeq = 6;
+  // 一次抓取消息的数量
+  int32 queryCount = 7;
+}
+
+message MessageDTO {
+  // 群组code
+  string groupCode = 1;
+  // 发送人code
+  string senderCode = 2;
+  // 消息唯一标识
+  string msgKey = 3;
+  // 消息序列号，一条消息的唯一标示
+  // 群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值
+  int64 msgSeq = 4;
+  // 消息类型 0 ：文本 1：图片 2：视频3：文件 等
+  int32 msgType = 5;
+  // 消息内容
+  string msgContent = 6;
+  // 发送时间
+  int64 msgTime = 7;
+  // 0：不撤回，1：撤回
+  int32 msgRetraction = 8;
+  // 消息触发类型 1：系统触发 2：用户触发
+  int32 msgTriggerType = 9;
+  // 消息发送方,  医生： 医生code  患者：患者code
+  string fromAccount = 10;
+}
+
+message PageQueryHistoryMsgResponse {
+  // 消息列表
+  repeated MessageDTO items = 1;
+}
+
+message QueryMsgByOrderCodeReqDTO {
+  // 会话群组Code
+  // 群组Code与医生Code&患者Code同时存在时使用groupCode
+  string groupCode = 1;
+  // 医生Code
+  // 用于与患者Code对应医患关系定位的群组
+  string doctorCode = 2;
+  // 患者Code
+  // 用于与医生Code对应医患关系定位的群组
+  string patientCode = 3;
+  // 问诊订单Code
+  // @gotags: binding:"required"
+  string consultationOrderCode = 4;
+  // 问诊类型
+  string consultationType = 5;
+}
+
+message QueryMsgByOrderCodeResDTO {
+  // 当前问诊订单Code
+  string currConsultationOrderCode = 1;
+  // 之前问诊订单Code
+  string beforeConsultationOrderCode = 2;
+  // 之后问诊订单Code
+  string afterConsultationOrderCode = 3;
+  // 消息列表
+  repeated MessageInfo messageInfos = 4;
+  // 医生Code
+  string doctorCode = 5;
+  // 医生Name
+  string doctorName = 6;
+  // 医生头像
+  string doctorImage = 7;
+  // 患者Code
+  string patientCode = 8;
+  // 患者Name
+  string patientName = 9;
+  // 患者头像
+  string patientImage = 10;
+  // 用户Code
+  string userCode = 11;
+  // aiCode
+  string aiCode = 12;
+  // 患者Name
+  string aiName = 13;
+  // 患者头像
+  string aiImage = 14;
+
+  message MessageInfo {
+    // 群组code
+    string groupCode = 1;
+    // 发送人code
+    string senderCode = 2;
+    // 消息唯一标识
+    string msgKey = 3;
+    // 消息序列号，一条消息的唯一标示
+    // 群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值
+    int64 msgSeq = 4;
+    // 消息类型 0 ：文本 1：图片 2：视频3：文件 等
+    int32 msgType = 5;
+    // 消息内容
+    string msgContent = 6;
+    // 发送时间
+    int64 msgTime = 7;
+    // 0：不撤回，1：撤回
+    int32 msgRetraction = 8;
+    // 消息触发类型 1：系统触发 2：用户触发
+    int32 msgTriggerType = 9;
+    // 问诊订单Code
+    string consultationOrderCode = 10;
+  }
+}
+
+message MarkMsgDTO {
+  // 标记消息对应群组Code
+  // @gotags: binding:"required"
+  string groupCode = 1;
+  // 操作人Code
+  // @gotags: binding:"required"
+  string operatorCode = 2;
+  // 操作类型，默认为：点击
+  // @see cn.ihawk.im.enums.MarkMsgOperationTypeE
+  int32 operationType = 3;
+  // 标记消息数据
+  // @gotags: binding:"required"
+  repeated MarkMsgItemDTO markMses = 4;
+
+  message MarkMsgItemDTO {
+    // 发送时间
+    int64 msgTime = 1;
+    // 消息序列号，一条消息的唯一标示
+    // 群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值
+    int64 msgSeq = 2;
+  }
+}
+
+message MarkMsgResDTO {
+  // 标记消息对应群组Code
+  string groupCode = 1;
+  // 标记消息数据结果
+  repeated MarkMsgResItemDTO markMsgRests = 2;
+
+  message MarkMsgResItemDTO {
+    // 发送时间
+    int64 msgTime = 1;
+    // 消息序列号，一条消息的唯一标示
+    // 群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值
+    int64 msgSeq = 2;
+    // 标记错误码
+    // @see cn.ihawk.im.enums.IMResCodeE
+    string code = 3;
+    // 标记消息结果描述
+    string message = 4;
+  }
+}

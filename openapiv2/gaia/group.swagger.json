@@ -1,0 +1,272 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "gaia/group.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "GroupService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/group/banChatGroupMembers": {
+      "post": {
+        "summary": "禁言/解禁所有群组成员",
+        "operationId": "GroupService_BanChatGroupMembers",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaiaBanChatGroupDTO"
+            }
+          }
+        ],
+        "tags": [
+          "GroupService"
+        ]
+      }
+    },
+    "/v1/group/inviteGroupMembers": {
+      "post": {
+        "summary": "邀请成员进入群组",
+        "operationId": "GroupService_InviteGroupMembers",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaiaGroupInviteDTO"
+            }
+          }
+        ],
+        "tags": [
+          "GroupService"
+        ]
+      }
+    },
+    "/v1/group/listGroupMember": {
+      "post": {
+        "summary": "查询群组成员",
+        "operationId": "GroupService_ListGroupMember",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaiaListGroupMemberResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaiaListGroupMemberDTO"
+            }
+          }
+        ],
+        "tags": [
+          "GroupService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "gaiaBanChatGroupDTO": {
+      "type": "object",
+      "properties": {
+        "groupCode": {
+          "type": "string",
+          "title": "群组id（支持业务自定义群组ID）\n最大48字节\n@gotags: binding:\"required\""
+        },
+        "silence": {
+          "type": "integer",
+          "format": "int32",
+          "title": "0：不禁言，1：禁言\n@gotags: binding:\"required\""
+        },
+        "memberList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "群成员"
+        }
+      }
+    },
+    "gaiaGroupInviteDTO": {
+      "type": "object",
+      "properties": {
+        "groupCode": {
+          "type": "string",
+          "title": "群组id（支持业务自定义群组ID）\n最大48字节\n@gotags: binding:\"required\""
+        },
+        "memberType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "成员类型 0：医生，1：患者"
+        },
+        "inviteMemberCode": {
+          "type": "string",
+          "title": "邀请新成员code"
+        }
+      }
+    },
+    "gaiaGroupMemberDTO": {
+      "type": "object",
+      "properties": {
+        "memberCode": {
+          "type": "string",
+          "title": "群成员code, 如果是患者 需要传患者code， 如果是医生就传 医生code"
+        },
+        "memberType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "群成员类型\n@see cn.ihawk.im.enums.UserTypeE"
+        }
+      }
+    },
+    "gaiaListGroupMemberDTO": {
+      "type": "object",
+      "properties": {
+        "groupCode": {
+          "type": "string",
+          "title": "会话群组Code\n群组Code与医生Code\u0026患者Code同时存在时使用groupCode"
+        },
+        "doctorCode": {
+          "type": "string",
+          "title": "医生Code\n用于与患者Code对应医患关系定位的群组"
+        },
+        "patientCode": {
+          "type": "string",
+          "title": "患者Code\n用于与医生Code对应医患关系定位的群组"
+        },
+        "selfDoctorCode": {
+          "type": "string",
+          "title": "自营医生Code\n用于与医生Code对应医患关系定位的群组"
+        },
+        "groupMemberList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaiaGroupMemberDTO"
+          },
+          "title": "基于群组成员查询医患关系对应的群组，数据至少为2个成员"
+        }
+      }
+    },
+    "gaiaListGroupMemberResDTO": {
+      "type": "object",
+      "properties": {
+        "groupCode": {
+          "type": "string",
+          "title": "群组code"
+        },
+        "memberCode": {
+          "type": "string",
+          "title": "群成员code"
+        },
+        "memberType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "群成员类型\n@see cn.ihawk.im.enums.UserTypeE"
+        },
+        "patientCode": {
+          "type": "string",
+          "title": "患者Code"
+        },
+        "timUserId": {
+          "type": "string",
+          "title": "tim的userId"
+        }
+      }
+    },
+    "gaiaListGroupMemberResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaiaListGroupMemberResDTO"
+          },
+          "title": "群组成员信息"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

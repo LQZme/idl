@@ -1,0 +1,688 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "gaia/message.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MessageService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/message/markMsg": {
+      "post": {
+        "summary": "标记消息操作",
+        "operationId": "MessageService_MarkMsg",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaiaMarkMsgResDTO"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaiaMarkMsgDTO"
+            }
+          }
+        ],
+        "tags": [
+          "MessageService"
+        ]
+      }
+    },
+    "/v1/message/pageQueryHistoryMsg": {
+      "get": {
+        "summary": "分页查询回话中的历史消息, 消息倒叙返回，仅返回指定参数中的最近20条",
+        "operationId": "MessageService_PageQueryHistoryMsg",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaiaPageQueryHistoryMsgResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "userCode",
+            "description": "用户唯一id\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "userType",
+            "description": "用户类型\n@see cn.ihawk.im.enums.UserTypeE\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "groupCode",
+            "description": "群组ID\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "groupType",
+            "description": "群组类型\n@see cn.ihawk.im.enums.GroupTypeE",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "msgTime",
+            "description": "发送时间\n秒级时间戳，查询小于此时间戳，或等于此时间戳小于msg的消息",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "msgSeq",
+            "description": "消息序列号，一条消息的唯一标示\n群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "queryCount",
+            "description": "一次抓取消息的数量",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "MessageService"
+        ]
+      }
+    },
+    "/v1/message/queryMsgByConsultationOrderCode": {
+      "get": {
+        "summary": "根据问诊单查询历史消息--患者角度",
+        "operationId": "MessageService_QueryMsgByConsultationOrderCode",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaiaQueryMsgByOrderCodeResDTO"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "groupCode",
+            "description": "会话群组Code\n群组Code与医生Code\u0026患者Code同时存在时使用groupCode",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "doctorCode",
+            "description": "医生Code\n用于与患者Code对应医患关系定位的群组",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patientCode",
+            "description": "患者Code\n用于与医生Code对应医患关系定位的群组",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "consultationOrderCode",
+            "description": "问诊订单Code\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "consultationType",
+            "description": "问诊类型",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MessageService"
+        ]
+      }
+    },
+    "/v1/message/searchMessageCount": {
+      "get": {
+        "summary": "查询历史消息数量",
+        "operationId": "MessageService_SearchMessageCount",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "string",
+              "format": "int64"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "userCode",
+            "description": "用户唯一id\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "userType",
+            "description": "用户类型\n@see cn.ihawk.im.enums.UserTypeE\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "groupCode",
+            "description": "群组ID\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "groupType",
+            "description": "群组类型\n@see cn.ihawk.im.enums.GroupTypeE",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "msgTime",
+            "description": "发送时间\n秒级时间戳，查询小于此时间戳，或等于此时间戳小于msg的消息",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "msgSeq",
+            "description": "消息序列号，一条消息的唯一标示\n群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "queryCount",
+            "description": "一次抓取消息的数量",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "MessageService"
+        ]
+      }
+    },
+    "/v1/message/sendMsg": {
+      "post": {
+        "summary": "发送消息",
+        "operationId": "MessageService_SendMsg",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaiaSendMsgDTO"
+            }
+          }
+        ],
+        "tags": [
+          "MessageService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "MarkMsgDTOMarkMsgItemDTO": {
+      "type": "object",
+      "properties": {
+        "msgTime": {
+          "type": "string",
+          "format": "int64",
+          "title": "发送时间"
+        },
+        "msgSeq": {
+          "type": "string",
+          "format": "int64",
+          "title": "消息序列号，一条消息的唯一标示\n群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值"
+        }
+      }
+    },
+    "MarkMsgResDTOMarkMsgResItemDTO": {
+      "type": "object",
+      "properties": {
+        "msgTime": {
+          "type": "string",
+          "format": "int64",
+          "title": "发送时间"
+        },
+        "msgSeq": {
+          "type": "string",
+          "format": "int64",
+          "title": "消息序列号，一条消息的唯一标示\n群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值"
+        },
+        "code": {
+          "type": "string",
+          "title": "标记错误码\n@see cn.ihawk.im.enums.IMResCodeE"
+        },
+        "message": {
+          "type": "string",
+          "title": "标记消息结果描述"
+        }
+      }
+    },
+    "QueryMsgByOrderCodeResDTOMessageInfo": {
+      "type": "object",
+      "properties": {
+        "groupCode": {
+          "type": "string",
+          "title": "群组code"
+        },
+        "senderCode": {
+          "type": "string",
+          "title": "发送人code"
+        },
+        "msgKey": {
+          "type": "string",
+          "title": "消息唯一标识"
+        },
+        "msgSeq": {
+          "type": "string",
+          "format": "int64",
+          "title": "消息序列号，一条消息的唯一标示\n群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值"
+        },
+        "msgType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "消息类型 0 ：文本 1：图片 2：视频3：文件 等"
+        },
+        "msgContent": {
+          "type": "string",
+          "title": "消息内容"
+        },
+        "msgTime": {
+          "type": "string",
+          "format": "int64",
+          "title": "发送时间"
+        },
+        "msgRetraction": {
+          "type": "integer",
+          "format": "int32",
+          "title": "0：不撤回，1：撤回"
+        },
+        "msgTriggerType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "消息触发类型 1：系统触发 2：用户触发"
+        },
+        "consultationOrderCode": {
+          "type": "string",
+          "title": "问诊订单Code"
+        }
+      }
+    },
+    "gaiaMarkMsgDTO": {
+      "type": "object",
+      "properties": {
+        "groupCode": {
+          "type": "string",
+          "title": "标记消息对应群组Code\n@gotags: binding:\"required\""
+        },
+        "operatorCode": {
+          "type": "string",
+          "title": "操作人Code\n@gotags: binding:\"required\""
+        },
+        "operationType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "操作类型，默认为：点击\n@see cn.ihawk.im.enums.MarkMsgOperationTypeE"
+        },
+        "markMses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/MarkMsgDTOMarkMsgItemDTO"
+          },
+          "title": "标记消息数据\n@gotags: binding:\"required\""
+        }
+      }
+    },
+    "gaiaMarkMsgResDTO": {
+      "type": "object",
+      "properties": {
+        "groupCode": {
+          "type": "string",
+          "title": "标记消息对应群组Code"
+        },
+        "markMsgRests": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/MarkMsgResDTOMarkMsgResItemDTO"
+          },
+          "title": "标记消息数据结果"
+        }
+      }
+    },
+    "gaiaMessageDTO": {
+      "type": "object",
+      "properties": {
+        "groupCode": {
+          "type": "string",
+          "title": "群组code"
+        },
+        "senderCode": {
+          "type": "string",
+          "title": "发送人code"
+        },
+        "msgKey": {
+          "type": "string",
+          "title": "消息唯一标识"
+        },
+        "msgSeq": {
+          "type": "string",
+          "format": "int64",
+          "title": "消息序列号，一条消息的唯一标示\n群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值"
+        },
+        "msgType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "消息类型 0 ：文本 1：图片 2：视频3：文件 等"
+        },
+        "msgContent": {
+          "type": "string",
+          "title": "消息内容"
+        },
+        "msgTime": {
+          "type": "string",
+          "format": "int64",
+          "title": "发送时间"
+        },
+        "msgRetraction": {
+          "type": "integer",
+          "format": "int32",
+          "title": "0：不撤回，1：撤回"
+        },
+        "msgTriggerType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "消息触发类型 1：系统触发 2：用户触发"
+        },
+        "fromAccount": {
+          "type": "string",
+          "title": "消息发送方,  医生： 医生code  患者：患者code"
+        }
+      }
+    },
+    "gaiaPageQueryHistoryMsgResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaiaMessageDTO"
+          },
+          "title": "消息列表"
+        }
+      }
+    },
+    "gaiaQueryMsgByOrderCodeResDTO": {
+      "type": "object",
+      "properties": {
+        "currConsultationOrderCode": {
+          "type": "string",
+          "title": "当前问诊订单Code"
+        },
+        "beforeConsultationOrderCode": {
+          "type": "string",
+          "title": "之前问诊订单Code"
+        },
+        "afterConsultationOrderCode": {
+          "type": "string",
+          "title": "之后问诊订单Code"
+        },
+        "messageInfos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/QueryMsgByOrderCodeResDTOMessageInfo"
+          },
+          "title": "消息列表"
+        },
+        "doctorCode": {
+          "type": "string",
+          "title": "医生Code"
+        },
+        "doctorName": {
+          "type": "string",
+          "title": "医生Name"
+        },
+        "doctorImage": {
+          "type": "string",
+          "title": "医生头像"
+        },
+        "patientCode": {
+          "type": "string",
+          "title": "患者Code"
+        },
+        "patientName": {
+          "type": "string",
+          "title": "患者Name"
+        },
+        "patientImage": {
+          "type": "string",
+          "title": "患者头像"
+        },
+        "userCode": {
+          "type": "string",
+          "title": "用户Code"
+        },
+        "aiCode": {
+          "type": "string",
+          "title": "aiCode"
+        },
+        "aiName": {
+          "type": "string",
+          "title": "患者Name"
+        },
+        "aiImage": {
+          "type": "string",
+          "title": "患者头像"
+        }
+      }
+    },
+    "gaiaSendMsgDTO": {
+      "type": "object",
+      "properties": {
+        "msgId": {
+          "type": "string",
+          "title": "msgId"
+        },
+        "msgType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "消息类型\n@see cn.ihawk.im.enums.MsgTypeE\n@gotags: binding:\"required\""
+        },
+        "groupCode": {
+          "type": "string",
+          "title": "群组ID\n@gotags: binding:\"required\""
+        },
+        "sessionCode": {
+          "type": "string",
+          "title": "会话code"
+        },
+        "relationshipCode": {
+          "type": "string",
+          "title": "医患关系code"
+        },
+        "fromAccount": {
+          "type": "string",
+          "title": "发送者账号\n@gotags: binding:\"required\""
+        },
+        "targetAccount": {
+          "type": "string",
+          "title": "单聊消息接收方 UserCode\n@gotags: binding:\"required\""
+        },
+        "visibleUsers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "可见用户列表  若当前字段为空则认为是全部可见，反之指定用户可见"
+        },
+        "visibleRoles": {
+          "type": "string",
+          "title": "可见角色列表  若当前字段为空则认为是全部可见，反之指定角色可见\n0000：都不能看\n0001：医生能看\n0010：患者能看\n0011：都能看（默认）\n@see cn.ihawk.im.enums.VisibleRoleE"
+        },
+        "msgTriggerType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "消息触发类型 1：系统触发 2：用户触发\n@see cn.ihawk.im.enums.MsgTriggerTypeE\n@gotags: binding:\"required\""
+        },
+        "groupType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "群聊类型  PRIVATE(0, \"单聊\"), PUBLIC(1, \"群聊\");\n@see cn.ihawk.im.enums.GroupTypeE\n@gotags: binding:\"required\""
+        },
+        "consultationOrderCode": {
+          "type": "string",
+          "title": "问诊订单Code"
+        },
+        "msgDigest": {
+          "type": "string",
+          "title": "消息摘要  有摘要的一定要传，im默认为空"
+        },
+        "msgSeq": {
+          "type": "string",
+          "format": "int64",
+          "title": "消息序列号"
+        },
+        "content": {
+          "type": "string",
+          "title": "消息内容"
+        },
+        "sendMsgControl": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "toAccount": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "onlineOnlyFlag": {
+          "type": "integer",
+          "format": "int32",
+          "title": "默认为 0，表示消息存历史聊天记录\n1表示消息不存历史聊天记录，即发送消息时，若接收方在线，则能收到此消息，若接收方不在线，则收不到该消息。适用于实现一些实时状态类的功能，如实现“对方正在输入”功能"
+        },
+        "skip": {
+          "type": "boolean",
+          "title": "用户是否跳过和大模型聊天"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
