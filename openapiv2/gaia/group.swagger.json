@@ -155,6 +155,10 @@
         "inviteMemberCode": {
           "type": "string",
           "title": "邀请新成员code"
+        },
+        "inviteMemberName": {
+          "type": "string",
+          "title": "邀请新成员code"
         }
       }
     },

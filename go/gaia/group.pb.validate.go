@@ -792,6 +792,8 @@ func (m *GroupInviteDTO) validate(all bool) error {
 
 	// no validation rules for InviteMemberCode
 
+	// no validation rules for InviteMemberName
+
 	if len(errors) > 0 {
 		return GroupInviteDTOMultiError(errors)
 	}

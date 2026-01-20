@@ -131,44 +131,47 @@ public final class UserRelationship {
 
     /**
      * <pre>
-     * 用户code列表
+     * 用户code name对象列表
      * </pre>
      *
-     * <code>repeated string userCodes = 8;</code>
-     * @return A list containing the userCodes.
+     * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
      */
-    java.util.List<java.lang.String>
-        getUserCodesList();
+    java.util.List<gaia.UserRelationship.UserMemberDTO> 
+        getUserMemberListList();
     /**
      * <pre>
-     * 用户code列表
+     * 用户code name对象列表
      * </pre>
      *
-     * <code>repeated string userCodes = 8;</code>
-     * @return The count of userCodes.
+     * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
      */
-    int getUserCodesCount();
+    gaia.UserRelationship.UserMemberDTO getUserMemberList(int index);
     /**
      * <pre>
-     * 用户code列表
+     * 用户code name对象列表
      * </pre>
      *
-     * <code>repeated string userCodes = 8;</code>
-     * @param index The index of the element to return.
-     * @return The userCodes at the given index.
+     * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
      */
-    java.lang.String getUserCodes(int index);
+    int getUserMemberListCount();
     /**
      * <pre>
-     * 用户code列表
+     * 用户code name对象列表
      * </pre>
      *
-     * <code>repeated string userCodes = 8;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the userCodes at the given index.
+     * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
      */
-    com.google.protobuf.ByteString
-        getUserCodesBytes(int index);
+    java.util.List<? extends gaia.UserRelationship.UserMemberDTOOrBuilder> 
+        getUserMemberListOrBuilderList();
+    /**
+     * <pre>
+     * 用户code name对象列表
+     * </pre>
+     *
+     * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
+     */
+    gaia.UserRelationship.UserMemberDTOOrBuilder getUserMemberListOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code gaia.UserRelationshipDTO}
@@ -187,8 +190,7 @@ public final class UserRelationship {
       patientCode_ = "";
       userCode_ = "";
       orderCode_ = "";
-      userCodes_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      userMemberList_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -445,57 +447,65 @@ public final class UserRelationship {
       return realNameAuth_;
     }
 
-    public static final int USERCODES_FIELD_NUMBER = 8;
+    public static final int USERMEMBERLIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList userCodes_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+    private java.util.List<gaia.UserRelationship.UserMemberDTO> userMemberList_;
     /**
      * <pre>
-     * 用户code列表
+     * 用户code name对象列表
      * </pre>
      *
-     * <code>repeated string userCodes = 8;</code>
-     * @return A list containing the userCodes.
+     * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
      */
-    public com.google.protobuf.ProtocolStringList
-        getUserCodesList() {
-      return userCodes_;
+    @java.lang.Override
+    public java.util.List<gaia.UserRelationship.UserMemberDTO> getUserMemberListList() {
+      return userMemberList_;
     }
     /**
      * <pre>
-     * 用户code列表
+     * 用户code name对象列表
      * </pre>
      *
-     * <code>repeated string userCodes = 8;</code>
-     * @return The count of userCodes.
+     * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
      */
-    public int getUserCodesCount() {
-      return userCodes_.size();
+    @java.lang.Override
+    public java.util.List<? extends gaia.UserRelationship.UserMemberDTOOrBuilder> 
+        getUserMemberListOrBuilderList() {
+      return userMemberList_;
     }
     /**
      * <pre>
-     * 用户code列表
+     * 用户code name对象列表
      * </pre>
      *
-     * <code>repeated string userCodes = 8;</code>
-     * @param index The index of the element to return.
-     * @return The userCodes at the given index.
+     * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
      */
-    public java.lang.String getUserCodes(int index) {
-      return userCodes_.get(index);
+    @java.lang.Override
+    public int getUserMemberListCount() {
+      return userMemberList_.size();
     }
     /**
      * <pre>
-     * 用户code列表
+     * 用户code name对象列表
      * </pre>
      *
-     * <code>repeated string userCodes = 8;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the userCodes at the given index.
+     * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
      */
-    public com.google.protobuf.ByteString
-        getUserCodesBytes(int index) {
-      return userCodes_.getByteString(index);
+    @java.lang.Override
+    public gaia.UserRelationship.UserMemberDTO getUserMemberList(int index) {
+      return userMemberList_.get(index);
+    }
+    /**
+     * <pre>
+     * 用户code name对象列表
+     * </pre>
+     *
+     * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
+     */
+    @java.lang.Override
+    public gaia.UserRelationship.UserMemberDTOOrBuilder getUserMemberListOrBuilder(
+        int index) {
+      return userMemberList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -533,8 +543,8 @@ public final class UserRelationship {
       if (realNameAuth_ != false) {
         output.writeBool(7, realNameAuth_);
       }
-      for (int i = 0; i < userCodes_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, userCodes_.getRaw(i));
+      for (int i = 0; i < userMemberList_.size(); i++) {
+        output.writeMessage(8, userMemberList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -569,13 +579,9 @@ public final class UserRelationship {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(7, realNameAuth_);
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < userCodes_.size(); i++) {
-          dataSize += computeStringSizeNoTag(userCodes_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getUserCodesList().size();
+      for (int i = 0; i < userMemberList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(8, userMemberList_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -606,8 +612,8 @@ public final class UserRelationship {
           != other.getOrderPayTime()) return false;
       if (getRealNameAuth()
           != other.getRealNameAuth()) return false;
-      if (!getUserCodesList()
-          .equals(other.getUserCodesList())) return false;
+      if (!getUserMemberListList()
+          .equals(other.getUserMemberListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -635,9 +641,9 @@ public final class UserRelationship {
       hash = (37 * hash) + REALNAMEAUTH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getRealNameAuth());
-      if (getUserCodesCount() > 0) {
-        hash = (37 * hash) + USERCODES_FIELD_NUMBER;
-        hash = (53 * hash) + getUserCodesList().hashCode();
+      if (getUserMemberListCount() > 0) {
+        hash = (37 * hash) + USERMEMBERLIST_FIELD_NUMBER;
+        hash = (53 * hash) + getUserMemberListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -777,8 +783,13 @@ public final class UserRelationship {
         orderCode_ = "";
         orderPayTime_ = 0L;
         realNameAuth_ = false;
-        userCodes_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+        if (userMemberListBuilder_ == null) {
+          userMemberList_ = java.util.Collections.emptyList();
+        } else {
+          userMemberList_ = null;
+          userMemberListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000080);
         return this;
       }
 
@@ -805,9 +816,22 @@ public final class UserRelationship {
       @java.lang.Override
       public gaia.UserRelationship.UserRelationshipDTO buildPartial() {
         gaia.UserRelationship.UserRelationshipDTO result = new gaia.UserRelationship.UserRelationshipDTO(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(gaia.UserRelationship.UserRelationshipDTO result) {
+        if (userMemberListBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0)) {
+            userMemberList_ = java.util.Collections.unmodifiableList(userMemberList_);
+            bitField0_ = (bitField0_ & ~0x00000080);
+          }
+          result.userMemberList_ = userMemberList_;
+        } else {
+          result.userMemberList_ = userMemberListBuilder_.build();
+        }
       }
 
       private void buildPartial0(gaia.UserRelationship.UserRelationshipDTO result) {
@@ -832,10 +856,6 @@ public final class UserRelationship {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.realNameAuth_ = realNameAuth_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          userCodes_.makeImmutable();
-          result.userCodes_ = userCodes_;
         }
       }
 
@@ -912,15 +932,31 @@ public final class UserRelationship {
         if (other.getRealNameAuth() != false) {
           setRealNameAuth(other.getRealNameAuth());
         }
-        if (!other.userCodes_.isEmpty()) {
-          if (userCodes_.isEmpty()) {
-            userCodes_ = other.userCodes_;
-            bitField0_ |= 0x00000080;
-          } else {
-            ensureUserCodesIsMutable();
-            userCodes_.addAll(other.userCodes_);
+        if (userMemberListBuilder_ == null) {
+          if (!other.userMemberList_.isEmpty()) {
+            if (userMemberList_.isEmpty()) {
+              userMemberList_ = other.userMemberList_;
+              bitField0_ = (bitField0_ & ~0x00000080);
+            } else {
+              ensureUserMemberListIsMutable();
+              userMemberList_.addAll(other.userMemberList_);
+            }
+            onChanged();
           }
-          onChanged();
+        } else {
+          if (!other.userMemberList_.isEmpty()) {
+            if (userMemberListBuilder_.isEmpty()) {
+              userMemberListBuilder_.dispose();
+              userMemberListBuilder_ = null;
+              userMemberList_ = other.userMemberList_;
+              bitField0_ = (bitField0_ & ~0x00000080);
+              userMemberListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getUserMemberListFieldBuilder() : null;
+            } else {
+              userMemberListBuilder_.addAllMessages(other.userMemberList_);
+            }
+          }
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -984,9 +1020,16 @@ public final class UserRelationship {
                 break;
               } // case 56
               case 66: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensureUserCodesIsMutable();
-                userCodes_.add(s);
+                gaia.UserRelationship.UserMemberDTO m =
+                    input.readMessage(
+                        gaia.UserRelationship.UserMemberDTO.parser(),
+                        extensionRegistry);
+                if (userMemberListBuilder_ == null) {
+                  ensureUserMemberListIsMutable();
+                  userMemberList_.add(m);
+                } else {
+                  userMemberListBuilder_.addMessage(m);
+                }
                 break;
               } // case 66
               default: {
@@ -1509,151 +1552,316 @@ public final class UserRelationship {
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList userCodes_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureUserCodesIsMutable() {
-        if (!userCodes_.isModifiable()) {
-          userCodes_ = new com.google.protobuf.LazyStringArrayList(userCodes_);
+      private java.util.List<gaia.UserRelationship.UserMemberDTO> userMemberList_ =
+        java.util.Collections.emptyList();
+      private void ensureUserMemberListIsMutable() {
+        if (!((bitField0_ & 0x00000080) != 0)) {
+          userMemberList_ = new java.util.ArrayList<gaia.UserRelationship.UserMemberDTO>(userMemberList_);
+          bitField0_ |= 0x00000080;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaia.UserRelationship.UserMemberDTO, gaia.UserRelationship.UserMemberDTO.Builder, gaia.UserRelationship.UserMemberDTOOrBuilder> userMemberListBuilder_;
+
+      /**
+       * <pre>
+       * 用户code name对象列表
+       * </pre>
+       *
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
+       */
+      public java.util.List<gaia.UserRelationship.UserMemberDTO> getUserMemberListList() {
+        if (userMemberListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(userMemberList_);
+        } else {
+          return userMemberListBuilder_.getMessageList();
         }
-        bitField0_ |= 0x00000080;
       }
       /**
        * <pre>
-       * 用户code列表
+       * 用户code name对象列表
        * </pre>
        *
-       * <code>repeated string userCodes = 8;</code>
-       * @return A list containing the userCodes.
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
        */
-      public com.google.protobuf.ProtocolStringList
-          getUserCodesList() {
-        userCodes_.makeImmutable();
-        return userCodes_;
+      public int getUserMemberListCount() {
+        if (userMemberListBuilder_ == null) {
+          return userMemberList_.size();
+        } else {
+          return userMemberListBuilder_.getCount();
+        }
       }
       /**
        * <pre>
-       * 用户code列表
+       * 用户code name对象列表
        * </pre>
        *
-       * <code>repeated string userCodes = 8;</code>
-       * @return The count of userCodes.
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
        */
-      public int getUserCodesCount() {
-        return userCodes_.size();
+      public gaia.UserRelationship.UserMemberDTO getUserMemberList(int index) {
+        if (userMemberListBuilder_ == null) {
+          return userMemberList_.get(index);
+        } else {
+          return userMemberListBuilder_.getMessage(index);
+        }
       }
       /**
        * <pre>
-       * 用户code列表
+       * 用户code name对象列表
        * </pre>
        *
-       * <code>repeated string userCodes = 8;</code>
-       * @param index The index of the element to return.
-       * @return The userCodes at the given index.
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
        */
-      public java.lang.String getUserCodes(int index) {
-        return userCodes_.get(index);
-      }
-      /**
-       * <pre>
-       * 用户code列表
-       * </pre>
-       *
-       * <code>repeated string userCodes = 8;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the userCodes at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getUserCodesBytes(int index) {
-        return userCodes_.getByteString(index);
-      }
-      /**
-       * <pre>
-       * 用户code列表
-       * </pre>
-       *
-       * <code>repeated string userCodes = 8;</code>
-       * @param index The index to set the value at.
-       * @param value The userCodes to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUserCodes(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureUserCodesIsMutable();
-        userCodes_.set(index, value);
-        bitField0_ |= 0x00000080;
-        onChanged();
+      public Builder setUserMemberList(
+          int index, gaia.UserRelationship.UserMemberDTO value) {
+        if (userMemberListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureUserMemberListIsMutable();
+          userMemberList_.set(index, value);
+          onChanged();
+        } else {
+          userMemberListBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
        * <pre>
-       * 用户code列表
+       * 用户code name对象列表
        * </pre>
        *
-       * <code>repeated string userCodes = 8;</code>
-       * @param value The userCodes to add.
-       * @return This builder for chaining.
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
        */
-      public Builder addUserCodes(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureUserCodesIsMutable();
-        userCodes_.add(value);
-        bitField0_ |= 0x00000080;
-        onChanged();
+      public Builder setUserMemberList(
+          int index, gaia.UserRelationship.UserMemberDTO.Builder builderForValue) {
+        if (userMemberListBuilder_ == null) {
+          ensureUserMemberListIsMutable();
+          userMemberList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          userMemberListBuilder_.setMessage(index, builderForValue.build());
+        }
         return this;
       }
       /**
        * <pre>
-       * 用户code列表
+       * 用户code name对象列表
        * </pre>
        *
-       * <code>repeated string userCodes = 8;</code>
-       * @param values The userCodes to add.
-       * @return This builder for chaining.
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
        */
-      public Builder addAllUserCodes(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureUserCodesIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, userCodes_);
-        bitField0_ |= 0x00000080;
-        onChanged();
+      public Builder addUserMemberList(gaia.UserRelationship.UserMemberDTO value) {
+        if (userMemberListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureUserMemberListIsMutable();
+          userMemberList_.add(value);
+          onChanged();
+        } else {
+          userMemberListBuilder_.addMessage(value);
+        }
         return this;
       }
       /**
        * <pre>
-       * 用户code列表
+       * 用户code name对象列表
        * </pre>
        *
-       * <code>repeated string userCodes = 8;</code>
-       * @return This builder for chaining.
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
        */
-      public Builder clearUserCodes() {
-        userCodes_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000080);;
-        onChanged();
+      public Builder addUserMemberList(
+          int index, gaia.UserRelationship.UserMemberDTO value) {
+        if (userMemberListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureUserMemberListIsMutable();
+          userMemberList_.add(index, value);
+          onChanged();
+        } else {
+          userMemberListBuilder_.addMessage(index, value);
+        }
         return this;
       }
       /**
        * <pre>
-       * 用户code列表
+       * 用户code name对象列表
        * </pre>
        *
-       * <code>repeated string userCodes = 8;</code>
-       * @param value The bytes of the userCodes to add.
-       * @return This builder for chaining.
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
        */
-      public Builder addUserCodesBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureUserCodesIsMutable();
-        userCodes_.add(value);
-        bitField0_ |= 0x00000080;
-        onChanged();
+      public Builder addUserMemberList(
+          gaia.UserRelationship.UserMemberDTO.Builder builderForValue) {
+        if (userMemberListBuilder_ == null) {
+          ensureUserMemberListIsMutable();
+          userMemberList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          userMemberListBuilder_.addMessage(builderForValue.build());
+        }
         return this;
+      }
+      /**
+       * <pre>
+       * 用户code name对象列表
+       * </pre>
+       *
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
+       */
+      public Builder addUserMemberList(
+          int index, gaia.UserRelationship.UserMemberDTO.Builder builderForValue) {
+        if (userMemberListBuilder_ == null) {
+          ensureUserMemberListIsMutable();
+          userMemberList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          userMemberListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户code name对象列表
+       * </pre>
+       *
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
+       */
+      public Builder addAllUserMemberList(
+          java.lang.Iterable<? extends gaia.UserRelationship.UserMemberDTO> values) {
+        if (userMemberListBuilder_ == null) {
+          ensureUserMemberListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, userMemberList_);
+          onChanged();
+        } else {
+          userMemberListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户code name对象列表
+       * </pre>
+       *
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
+       */
+      public Builder clearUserMemberList() {
+        if (userMemberListBuilder_ == null) {
+          userMemberList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000080);
+          onChanged();
+        } else {
+          userMemberListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户code name对象列表
+       * </pre>
+       *
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
+       */
+      public Builder removeUserMemberList(int index) {
+        if (userMemberListBuilder_ == null) {
+          ensureUserMemberListIsMutable();
+          userMemberList_.remove(index);
+          onChanged();
+        } else {
+          userMemberListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户code name对象列表
+       * </pre>
+       *
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
+       */
+      public gaia.UserRelationship.UserMemberDTO.Builder getUserMemberListBuilder(
+          int index) {
+        return getUserMemberListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 用户code name对象列表
+       * </pre>
+       *
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
+       */
+      public gaia.UserRelationship.UserMemberDTOOrBuilder getUserMemberListOrBuilder(
+          int index) {
+        if (userMemberListBuilder_ == null) {
+          return userMemberList_.get(index);  } else {
+          return userMemberListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 用户code name对象列表
+       * </pre>
+       *
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
+       */
+      public java.util.List<? extends gaia.UserRelationship.UserMemberDTOOrBuilder> 
+           getUserMemberListOrBuilderList() {
+        if (userMemberListBuilder_ != null) {
+          return userMemberListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(userMemberList_);
+        }
+      }
+      /**
+       * <pre>
+       * 用户code name对象列表
+       * </pre>
+       *
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
+       */
+      public gaia.UserRelationship.UserMemberDTO.Builder addUserMemberListBuilder() {
+        return getUserMemberListFieldBuilder().addBuilder(
+            gaia.UserRelationship.UserMemberDTO.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 用户code name对象列表
+       * </pre>
+       *
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
+       */
+      public gaia.UserRelationship.UserMemberDTO.Builder addUserMemberListBuilder(
+          int index) {
+        return getUserMemberListFieldBuilder().addBuilder(
+            index, gaia.UserRelationship.UserMemberDTO.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 用户code name对象列表
+       * </pre>
+       *
+       * <code>repeated .gaia.UserMemberDTO userMemberList = 8;</code>
+       */
+      public java.util.List<gaia.UserRelationship.UserMemberDTO.Builder> 
+           getUserMemberListBuilderList() {
+        return getUserMemberListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaia.UserRelationship.UserMemberDTO, gaia.UserRelationship.UserMemberDTO.Builder, gaia.UserRelationship.UserMemberDTOOrBuilder> 
+          getUserMemberListFieldBuilder() {
+        if (userMemberListBuilder_ == null) {
+          userMemberListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              gaia.UserRelationship.UserMemberDTO, gaia.UserRelationship.UserMemberDTO.Builder, gaia.UserRelationship.UserMemberDTOOrBuilder>(
+                  userMemberList_,
+                  ((bitField0_ & 0x00000080) != 0),
+                  getParentForChildren(),
+                  isClean());
+          userMemberList_ = null;
+        }
+        return userMemberListBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -1714,6 +1922,778 @@ public final class UserRelationship {
 
     @java.lang.Override
     public gaia.UserRelationship.UserRelationshipDTO getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface UserMemberDTOOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaia.UserMemberDTO)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 用户code
+     * </pre>
+     *
+     * <code>string userCode = 1;</code>
+     * @return The userCode.
+     */
+    java.lang.String getUserCode();
+    /**
+     * <pre>
+     * 用户code
+     * </pre>
+     *
+     * <code>string userCode = 1;</code>
+     * @return The bytes for userCode.
+     */
+    com.google.protobuf.ByteString
+        getUserCodeBytes();
+
+    /**
+     * <pre>
+     * 用户名称
+     * </pre>
+     *
+     * <code>string userName = 2;</code>
+     * @return The userName.
+     */
+    java.lang.String getUserName();
+    /**
+     * <pre>
+     * 用户名称
+     * </pre>
+     *
+     * <code>string userName = 2;</code>
+     * @return The bytes for userName.
+     */
+    com.google.protobuf.ByteString
+        getUserNameBytes();
+  }
+  /**
+   * Protobuf type {@code gaia.UserMemberDTO}
+   */
+  public static final class UserMemberDTO extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaia.UserMemberDTO)
+      UserMemberDTOOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use UserMemberDTO.newBuilder() to construct.
+    private UserMemberDTO(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private UserMemberDTO() {
+      userCode_ = "";
+      userName_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new UserMemberDTO();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaia.UserRelationship.internal_static_gaia_UserMemberDTO_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaia.UserRelationship.internal_static_gaia_UserMemberDTO_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaia.UserRelationship.UserMemberDTO.class, gaia.UserRelationship.UserMemberDTO.Builder.class);
+    }
+
+    public static final int USERCODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userCode_ = "";
+    /**
+     * <pre>
+     * 用户code
+     * </pre>
+     *
+     * <code>string userCode = 1;</code>
+     * @return The userCode.
+     */
+    @java.lang.Override
+    public java.lang.String getUserCode() {
+      java.lang.Object ref = userCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 用户code
+     * </pre>
+     *
+     * <code>string userCode = 1;</code>
+     * @return The bytes for userCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserCodeBytes() {
+      java.lang.Object ref = userCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int USERNAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userName_ = "";
+    /**
+     * <pre>
+     * 用户名称
+     * </pre>
+     *
+     * <code>string userName = 2;</code>
+     * @return The userName.
+     */
+    @java.lang.Override
+    public java.lang.String getUserName() {
+      java.lang.Object ref = userName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 用户名称
+     * </pre>
+     *
+     * <code>string userName = 2;</code>
+     * @return The bytes for userName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserNameBytes() {
+      java.lang.Object ref = userName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, userCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, userName_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, userCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, userName_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaia.UserRelationship.UserMemberDTO)) {
+        return super.equals(obj);
+      }
+      gaia.UserRelationship.UserMemberDTO other = (gaia.UserRelationship.UserMemberDTO) obj;
+
+      if (!getUserCode()
+          .equals(other.getUserCode())) return false;
+      if (!getUserName()
+          .equals(other.getUserName())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + USERCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getUserCode().hashCode();
+      hash = (37 * hash) + USERNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getUserName().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaia.UserRelationship.UserMemberDTO parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaia.UserRelationship.UserMemberDTO parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaia.UserRelationship.UserMemberDTO parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaia.UserRelationship.UserMemberDTO parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaia.UserRelationship.UserMemberDTO parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaia.UserRelationship.UserMemberDTO parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaia.UserRelationship.UserMemberDTO parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaia.UserRelationship.UserMemberDTO parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaia.UserRelationship.UserMemberDTO parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaia.UserRelationship.UserMemberDTO parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaia.UserRelationship.UserMemberDTO parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaia.UserRelationship.UserMemberDTO parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaia.UserRelationship.UserMemberDTO prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaia.UserMemberDTO}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaia.UserMemberDTO)
+        gaia.UserRelationship.UserMemberDTOOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaia.UserRelationship.internal_static_gaia_UserMemberDTO_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaia.UserRelationship.internal_static_gaia_UserMemberDTO_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaia.UserRelationship.UserMemberDTO.class, gaia.UserRelationship.UserMemberDTO.Builder.class);
+      }
+
+      // Construct using gaia.UserRelationship.UserMemberDTO.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        userCode_ = "";
+        userName_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaia.UserRelationship.internal_static_gaia_UserMemberDTO_descriptor;
+      }
+
+      @java.lang.Override
+      public gaia.UserRelationship.UserMemberDTO getDefaultInstanceForType() {
+        return gaia.UserRelationship.UserMemberDTO.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaia.UserRelationship.UserMemberDTO build() {
+        gaia.UserRelationship.UserMemberDTO result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaia.UserRelationship.UserMemberDTO buildPartial() {
+        gaia.UserRelationship.UserMemberDTO result = new gaia.UserRelationship.UserMemberDTO(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaia.UserRelationship.UserMemberDTO result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.userCode_ = userCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.userName_ = userName_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaia.UserRelationship.UserMemberDTO) {
+          return mergeFrom((gaia.UserRelationship.UserMemberDTO)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaia.UserRelationship.UserMemberDTO other) {
+        if (other == gaia.UserRelationship.UserMemberDTO.getDefaultInstance()) return this;
+        if (!other.getUserCode().isEmpty()) {
+          userCode_ = other.userCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getUserName().isEmpty()) {
+          userName_ = other.userName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                userCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                userName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object userCode_ = "";
+      /**
+       * <pre>
+       * 用户code
+       * </pre>
+       *
+       * <code>string userCode = 1;</code>
+       * @return The userCode.
+       */
+      public java.lang.String getUserCode() {
+        java.lang.Object ref = userCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 用户code
+       * </pre>
+       *
+       * <code>string userCode = 1;</code>
+       * @return The bytes for userCode.
+       */
+      public com.google.protobuf.ByteString
+          getUserCodeBytes() {
+        java.lang.Object ref = userCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 用户code
+       * </pre>
+       *
+       * <code>string userCode = 1;</code>
+       * @param value The userCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        userCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户code
+       * </pre>
+       *
+       * <code>string userCode = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserCode() {
+        userCode_ = getDefaultInstance().getUserCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户code
+       * </pre>
+       *
+       * <code>string userCode = 1;</code>
+       * @param value The bytes for userCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object userName_ = "";
+      /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
+       * <code>string userName = 2;</code>
+       * @return The userName.
+       */
+      public java.lang.String getUserName() {
+        java.lang.Object ref = userName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
+       * <code>string userName = 2;</code>
+       * @return The bytes for userName.
+       */
+      public com.google.protobuf.ByteString
+          getUserNameBytes() {
+        java.lang.Object ref = userName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
+       * <code>string userName = 2;</code>
+       * @param value The userName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        userName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
+       * <code>string userName = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserName() {
+        userName_ = getDefaultInstance().getUserName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
+       * <code>string userName = 2;</code>
+       * @param value The bytes for userName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaia.UserMemberDTO)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaia.UserMemberDTO)
+    private static final gaia.UserRelationship.UserMemberDTO DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaia.UserRelationship.UserMemberDTO();
+    }
+
+    public static gaia.UserRelationship.UserMemberDTO getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<UserMemberDTO>
+        PARSER = new com.google.protobuf.AbstractParser<UserMemberDTO>() {
+      @java.lang.Override
+      public UserMemberDTO parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<UserMemberDTO> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<UserMemberDTO> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaia.UserRelationship.UserMemberDTO getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -18919,6 +19899,11 @@ public final class UserRelationship {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaia_UserRelationshipDTO_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaia_UserMemberDTO_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaia_UserMemberDTO_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaia_UserRelationshipResDTO_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -19004,85 +19989,87 @@ public final class UserRelationship {
     java.lang.String[] descriptorData = {
       "\n\034gaia/user_relationship.proto\022\004gaia\032\036go" +
       "ogle/protobuf/wrappers.proto\032\034google/api" +
-      "/annotations.proto\032\020gaia/group.proto\"\265\001\n" +
+      "/annotations.proto\032\020gaia/group.proto\"\317\001\n" +
       "\023UserRelationshipDTO\022\022\n\ndoctorCode\030\001 \001(\t" +
       "\022\023\n\013patientCode\030\002 \001(\t\022\020\n\010userCode\030\003 \001(\t\022" +
       "\021\n\tbizOrigin\030\004 \001(\005\022\021\n\torderCode\030\005 \001(\t\022\024\n" +
       "\014orderPayTime\030\006 \001(\003\022\024\n\014realNameAuth\030\007 \001(" +
-      "\010\022\021\n\tuserCodes\030\010 \003(\t\"\215\001\n\026UserRelationshi" +
-      "pResDTO\022\021\n\tgroupCode\030\001 \001(\t\022\021\n\tgroupType\030" +
-      "\002 \001(\005\0223\n\021memberSessionList\030\003 \003(\0132\030.gaia." +
-      "GroupSessionResDTO\022\030\n\020relationshipCode\030\004" +
-      " \001(\t\"\204\001\n\024RelationshipQueryDTO\022\030\n\020relatio" +
-      "nshipCode\030\001 \001(\t\022\022\n\ndoctorCode\030\002 \001(\t\022\023\n\013p" +
-      "atientCode\030\003 \001(\t\022\026\n\016selfDoctorCode\030\004 \001(\t" +
-      "\022\021\n\tbizOrigin\030\005 \001(\005\"S\n\017QuerySessionDTO\022\021" +
-      "\n\townerCode\030\001 \001(\t\022-\n\017groupMemberList\030\002 \003" +
-      "(\0132\024.gaia.GroupMemberDTO\"q\n\rSessionResDT" +
-      "O\022\023\n\013sessionCode\030\001 \001(\t\022\021\n\tgroupCode\030\002 \001(" +
-      "\t\022\021\n\tgroupType\030\003 \001(\005\022\021\n\townerCode\030\004 \001(\t\022" +
-      "\022\n\ntargetCode\030\005 \001(\t\"w\n\023SessionOrderCodeD" +
-      "TO\022\022\n\ndoctorCode\030\001 \001(\t\022\023\n\013patientCode\030\002 " +
-      "\001(\t\022\021\n\townerCode\030\003 \001(\t\022\021\n\torderCode\030\004 \001(" +
-      "\t\022\021\n\tbizOrigin\030\005 \001(\005\"\334\001\n\021SessionInfoResD" +
+      "\010\022+\n\016userMemberList\030\010 \003(\0132\023.gaia.UserMem" +
+      "berDTO\"3\n\rUserMemberDTO\022\020\n\010userCode\030\001 \001(" +
+      "\t\022\020\n\010userName\030\002 \001(\t\"\215\001\n\026UserRelationship" +
+      "ResDTO\022\021\n\tgroupCode\030\001 \001(\t\022\021\n\tgroupType\030\002" +
+      " \001(\005\0223\n\021memberSessionList\030\003 \003(\0132\030.gaia.G" +
+      "roupSessionResDTO\022\030\n\020relationshipCode\030\004 " +
+      "\001(\t\"\204\001\n\024RelationshipQueryDTO\022\030\n\020relation" +
+      "shipCode\030\001 \001(\t\022\022\n\ndoctorCode\030\002 \001(\t\022\023\n\013pa" +
+      "tientCode\030\003 \001(\t\022\026\n\016selfDoctorCode\030\004 \001(\t\022" +
+      "\021\n\tbizOrigin\030\005 \001(\005\"S\n\017QuerySessionDTO\022\021\n" +
+      "\townerCode\030\001 \001(\t\022-\n\017groupMemberList\030\002 \003(" +
+      "\0132\024.gaia.GroupMemberDTO\"q\n\rSessionResDTO" +
+      "\022\023\n\013sessionCode\030\001 \001(\t\022\021\n\tgroupCode\030\002 \001(\t" +
+      "\022\021\n\tgroupType\030\003 \001(\005\022\021\n\townerCode\030\004 \001(\t\022\022" +
+      "\n\ntargetCode\030\005 \001(\t\"w\n\023SessionOrderCodeDT" +
+      "O\022\022\n\ndoctorCode\030\001 \001(\t\022\023\n\013patientCode\030\002 \001" +
+      "(\t\022\021\n\townerCode\030\003 \001(\t\022\021\n\torderCode\030\004 \001(\t" +
+      "\022\021\n\tbizOrigin\030\005 \001(\005\"\334\001\n\021SessionInfoResDT" +
+      "O\022\021\n\tgroupCode\030\001 \001(\t\022\021\n\tgroupType\030\002 \001(\005\022" +
+      "\021\n\townerCode\030\003 \001(\t\022\022\n\ntargetCode\030\004 \001(\t\022\023" +
+      "\n\013patientCode\030\005 \001(\t\022\017\n\007silence\030\006 \001(\005\022\036\n\026" +
+      "privateTargetTimUserId\030\007 \001(\t\0224\n\017groupMem" +
+      "berList\030\010 \003(\0132\033.gaia.ListGroupMemberResD" +
+      "TO\"\221\001\n\023DoctorAddressResDTO\022\030\n\020relationsh" +
+      "ipCode\030\001 \001(\t\022\022\n\ndoctorCode\030\002 \001(\t\022\023\n\013pati" +
+      "entCode\030\003 \001(\t\022\021\n\tbizOrigin\030\004 \001(\005\022\020\n\010user" +
+      "Code\030\005 \001(\t\022\022\n\ncreateTime\030\006 \001(\003\"g\n\026OrderS" +
+      "essionInfoResDTO\022\035\n\025consultationOrderCod" +
+      "e\030\001 \001(\t\022\023\n\013lastMsgTime\030\002 \001(\003\022\031\n\021lastMsgS" +
+      "enderCode\030\003 \001(\t\"\237\002\n\026RelationshipInfoResD" +
       "TO\022\021\n\tgroupCode\030\001 \001(\t\022\021\n\tgroupType\030\002 \001(\005" +
-      "\022\021\n\townerCode\030\003 \001(\t\022\022\n\ntargetCode\030\004 \001(\t\022" +
-      "\023\n\013patientCode\030\005 \001(\t\022\017\n\007silence\030\006 \001(\005\022\036\n" +
-      "\026privateTargetTimUserId\030\007 \001(\t\0224\n\017groupMe" +
-      "mberList\030\010 \003(\0132\033.gaia.ListGroupMemberRes" +
-      "DTO\"\221\001\n\023DoctorAddressResDTO\022\030\n\020relations" +
-      "hipCode\030\001 \001(\t\022\022\n\ndoctorCode\030\002 \001(\t\022\023\n\013pat" +
-      "ientCode\030\003 \001(\t\022\021\n\tbizOrigin\030\004 \001(\005\022\020\n\010use" +
-      "rCode\030\005 \001(\t\022\022\n\ncreateTime\030\006 \001(\003\"g\n\026Order" +
-      "SessionInfoResDTO\022\035\n\025consultationOrderCo" +
-      "de\030\001 \001(\t\022\023\n\013lastMsgTime\030\002 \001(\003\022\031\n\021lastMsg" +
-      "SenderCode\030\003 \001(\t\"\237\002\n\026RelationshipInfoRes" +
-      "DTO\022\021\n\tgroupCode\030\001 \001(\t\022\021\n\tgroupType\030\002 \001(" +
-      "\005\022\030\n\020relationshipCode\030\003 \001(\t\022\022\n\ndoctorCod" +
-      "e\030\004 \001(\t\022\020\n\010userCode\030\005 \001(\t\022\023\n\013patientCode" +
-      "\030\006 \001(\t\022\026\n\016selfDoctorCode\030\007 \001(\t\022\021\n\tbizOri" +
-      "gin\030\010 \001(\005\022\026\n\016firstOrderCode\030\t \001(\t\022\027\n\017lat" +
-      "estOrderCode\030\n \001(\t\022\032\n\022latestOrderPayTime" +
-      "\030\013 \001(\003\022\022\n\ncreateTime\030\014 \001(\003\"3\n\035QueryDocto" +
-      "rAddressListRequest\022\022\n\ndoctorCode\030\001 \001(\t\"" +
-      "/\n\031CountDoctorAddressRequest\022\022\n\ndoctorCo" +
-      "de\030\001 \001(\t\"E\n#QuerySessionInfoByOrderCodes" +
-      "Request\022\036\n\026consultationOrderCodes\030\001 \003(\t\"" +
-      "M\n#QuerySessionListByOrderCodeResponse\022&" +
-      "\n\005items\030\001 \003(\0132\027.gaia.SessionInfoResDTO\"J" +
-      "\n\036QueryDoctorAddressListResponse\022(\n\005item" +
-      "s\030\001 \003(\0132\031.gaia.DoctorAddressResDTO\"S\n$Qu" +
-      "erySessionInfoByOrderCodesResponse\022+\n\005it" +
-      "ems\030\001 \003(\0132\034.gaia.OrderSessionInfoResDTO2" +
-      "\231\010\n\027UserRelationshipService\022\206\001\n\024SyncUser" +
-      "Relationship\022\031.gaia.UserRelationshipDTO\032" +
-      "\034.gaia.UserRelationshipResDTO\"5\202\323\344\223\002/\"*/" +
-      "v1/user_relationship/syncUserRelationshi" +
-      "p:\001*\022\206\001\n\025QueryRelationshipInfo\022\032.gaia.Re" +
-      "lationshipQueryDTO\032\034.gaia.RelationshipIn" +
-      "foResDTO\"3\202\323\344\223\002-\022+/v1/user_relationship/" +
-      "queryRelationshipInfo\022q\n\020QuerySessionInf" +
-      "o\022\025.gaia.QuerySessionDTO\032\023.gaia.SessionR" +
-      "esDTO\"1\202\323\344\223\002+\"&/v1/user_relationship/que" +
-      "rySessionInfo:\001*\022\236\001\n\033QuerySessionListByO" +
-      "rderCode\022\031.gaia.SessionOrderCodeDTO\032).ga" +
-      "ia.QuerySessionListByOrderCodeResponse\"9" +
-      "\202\323\344\223\0023\0221/v1/user_relationship/querySessi" +
-      "onListByOrderCode\022\231\001\n\026QueryDoctorAddress" +
-      "List\022#.gaia.QueryDoctorAddressListReques" +
-      "t\032$.gaia.QueryDoctorAddressListResponse\"" +
-      "4\202\323\344\223\002.\022,/v1/user_relationship/queryDoct" +
-      "orAddressList\022\204\001\n\022CountDoctorAddress\022\037.g" +
-      "aia.CountDoctorAddressRequest\032\033.google.p" +
-      "rotobuf.Int64Value\"0\202\323\344\223\002*\022(/v1/user_rel" +
-      "ationship/countDoctorAddress\022\264\001\n\034QuerySe" +
-      "ssionInfoByOrderCodes\022).gaia.QuerySessio" +
-      "nInfoByOrderCodesRequest\032*.gaia.QuerySes" +
-      "sionInfoByOrderCodesResponse\"=\202\323\344\223\0027\"2/v" +
-      "1/user_relationship/querySessionInfoByOr" +
-      "derCodes:\001*B@\n\004gaiaB\020UserRelationshipZ&g" +
-      "itlab.yzygs.com/physician/idl/go/gaiab\006p" +
-      "roto3"
+      "\022\030\n\020relationshipCode\030\003 \001(\t\022\022\n\ndoctorCode" +
+      "\030\004 \001(\t\022\020\n\010userCode\030\005 \001(\t\022\023\n\013patientCode\030" +
+      "\006 \001(\t\022\026\n\016selfDoctorCode\030\007 \001(\t\022\021\n\tbizOrig" +
+      "in\030\010 \001(\005\022\026\n\016firstOrderCode\030\t \001(\t\022\027\n\017late" +
+      "stOrderCode\030\n \001(\t\022\032\n\022latestOrderPayTime\030" +
+      "\013 \001(\003\022\022\n\ncreateTime\030\014 \001(\003\"3\n\035QueryDoctor" +
+      "AddressListRequest\022\022\n\ndoctorCode\030\001 \001(\t\"/" +
+      "\n\031CountDoctorAddressRequest\022\022\n\ndoctorCod" +
+      "e\030\001 \001(\t\"E\n#QuerySessionInfoByOrderCodesR" +
+      "equest\022\036\n\026consultationOrderCodes\030\001 \003(\t\"M" +
+      "\n#QuerySessionListByOrderCodeResponse\022&\n" +
+      "\005items\030\001 \003(\0132\027.gaia.SessionInfoResDTO\"J\n" +
+      "\036QueryDoctorAddressListResponse\022(\n\005items" +
+      "\030\001 \003(\0132\031.gaia.DoctorAddressResDTO\"S\n$Que" +
+      "rySessionInfoByOrderCodesResponse\022+\n\005ite" +
+      "ms\030\001 \003(\0132\034.gaia.OrderSessionInfoResDTO2\231" +
+      "\010\n\027UserRelationshipService\022\206\001\n\024SyncUserR" +
+      "elationship\022\031.gaia.UserRelationshipDTO\032\034" +
+      ".gaia.UserRelationshipResDTO\"5\202\323\344\223\002/\"*/v" +
+      "1/user_relationship/syncUserRelationship" +
+      ":\001*\022\206\001\n\025QueryRelationshipInfo\022\032.gaia.Rel" +
+      "ationshipQueryDTO\032\034.gaia.RelationshipInf" +
+      "oResDTO\"3\202\323\344\223\002-\022+/v1/user_relationship/q" +
+      "ueryRelationshipInfo\022q\n\020QuerySessionInfo" +
+      "\022\025.gaia.QuerySessionDTO\032\023.gaia.SessionRe" +
+      "sDTO\"1\202\323\344\223\002+\"&/v1/user_relationship/quer" +
+      "ySessionInfo:\001*\022\236\001\n\033QuerySessionListByOr" +
+      "derCode\022\031.gaia.SessionOrderCodeDTO\032).gai" +
+      "a.QuerySessionListByOrderCodeResponse\"9\202" +
+      "\323\344\223\0023\0221/v1/user_relationship/querySessio" +
+      "nListByOrderCode\022\231\001\n\026QueryDoctorAddressL" +
+      "ist\022#.gaia.QueryDoctorAddressListRequest" +
+      "\032$.gaia.QueryDoctorAddressListResponse\"4" +
+      "\202\323\344\223\002.\022,/v1/user_relationship/queryDocto" +
+      "rAddressList\022\204\001\n\022CountDoctorAddress\022\037.ga" +
+      "ia.CountDoctorAddressRequest\032\033.google.pr" +
+      "otobuf.Int64Value\"0\202\323\344\223\002*\022(/v1/user_rela" +
+      "tionship/countDoctorAddress\022\264\001\n\034QuerySes" +
+      "sionInfoByOrderCodes\022).gaia.QuerySession" +
+      "InfoByOrderCodesRequest\032*.gaia.QuerySess" +
+      "ionInfoByOrderCodesResponse\"=\202\323\344\223\0027\"2/v1" +
+      "/user_relationship/querySessionInfoByOrd" +
+      "erCodes:\001*B@\n\004gaiaB\020UserRelationshipZ&gi" +
+      "tlab.yzygs.com/physician/idl/go/gaiab\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -19096,93 +20083,99 @@ public final class UserRelationship {
     internal_static_gaia_UserRelationshipDTO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_UserRelationshipDTO_descriptor,
-        new java.lang.String[] { "DoctorCode", "PatientCode", "UserCode", "BizOrigin", "OrderCode", "OrderPayTime", "RealNameAuth", "UserCodes", });
-    internal_static_gaia_UserRelationshipResDTO_descriptor =
+        new java.lang.String[] { "DoctorCode", "PatientCode", "UserCode", "BizOrigin", "OrderCode", "OrderPayTime", "RealNameAuth", "UserMemberList", });
+    internal_static_gaia_UserMemberDTO_descriptor =
       getDescriptor().getMessageTypes().get(1);
+    internal_static_gaia_UserMemberDTO_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaia_UserMemberDTO_descriptor,
+        new java.lang.String[] { "UserCode", "UserName", });
+    internal_static_gaia_UserRelationshipResDTO_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_gaia_UserRelationshipResDTO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_UserRelationshipResDTO_descriptor,
         new java.lang.String[] { "GroupCode", "GroupType", "MemberSessionList", "RelationshipCode", });
     internal_static_gaia_RelationshipQueryDTO_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_gaia_RelationshipQueryDTO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_RelationshipQueryDTO_descriptor,
         new java.lang.String[] { "RelationshipCode", "DoctorCode", "PatientCode", "SelfDoctorCode", "BizOrigin", });
     internal_static_gaia_QuerySessionDTO_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_gaia_QuerySessionDTO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_QuerySessionDTO_descriptor,
         new java.lang.String[] { "OwnerCode", "GroupMemberList", });
     internal_static_gaia_SessionResDTO_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_gaia_SessionResDTO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_SessionResDTO_descriptor,
         new java.lang.String[] { "SessionCode", "GroupCode", "GroupType", "OwnerCode", "TargetCode", });
     internal_static_gaia_SessionOrderCodeDTO_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_gaia_SessionOrderCodeDTO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_SessionOrderCodeDTO_descriptor,
         new java.lang.String[] { "DoctorCode", "PatientCode", "OwnerCode", "OrderCode", "BizOrigin", });
     internal_static_gaia_SessionInfoResDTO_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_gaia_SessionInfoResDTO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_SessionInfoResDTO_descriptor,
         new java.lang.String[] { "GroupCode", "GroupType", "OwnerCode", "TargetCode", "PatientCode", "Silence", "PrivateTargetTimUserId", "GroupMemberList", });
     internal_static_gaia_DoctorAddressResDTO_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_gaia_DoctorAddressResDTO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_DoctorAddressResDTO_descriptor,
         new java.lang.String[] { "RelationshipCode", "DoctorCode", "PatientCode", "BizOrigin", "UserCode", "CreateTime", });
     internal_static_gaia_OrderSessionInfoResDTO_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_gaia_OrderSessionInfoResDTO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_OrderSessionInfoResDTO_descriptor,
         new java.lang.String[] { "ConsultationOrderCode", "LastMsgTime", "LastMsgSenderCode", });
     internal_static_gaia_RelationshipInfoResDTO_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_gaia_RelationshipInfoResDTO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_RelationshipInfoResDTO_descriptor,
         new java.lang.String[] { "GroupCode", "GroupType", "RelationshipCode", "DoctorCode", "UserCode", "PatientCode", "SelfDoctorCode", "BizOrigin", "FirstOrderCode", "LatestOrderCode", "LatestOrderPayTime", "CreateTime", });
     internal_static_gaia_QueryDoctorAddressListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_gaia_QueryDoctorAddressListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_QueryDoctorAddressListRequest_descriptor,
         new java.lang.String[] { "DoctorCode", });
     internal_static_gaia_CountDoctorAddressRequest_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_gaia_CountDoctorAddressRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_CountDoctorAddressRequest_descriptor,
         new java.lang.String[] { "DoctorCode", });
     internal_static_gaia_QuerySessionInfoByOrderCodesRequest_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_gaia_QuerySessionInfoByOrderCodesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_QuerySessionInfoByOrderCodesRequest_descriptor,
         new java.lang.String[] { "ConsultationOrderCodes", });
     internal_static_gaia_QuerySessionListByOrderCodeResponse_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_gaia_QuerySessionListByOrderCodeResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_QuerySessionListByOrderCodeResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_gaia_QueryDoctorAddressListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_gaia_QueryDoctorAddressListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_QueryDoctorAddressListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_gaia_QuerySessionInfoByOrderCodesResponse_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_gaia_QuerySessionInfoByOrderCodesResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_QuerySessionInfoByOrderCodesResponse_descriptor,
