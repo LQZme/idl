@@ -85,22 +85,20 @@ service RemoteConsultationService {
 
 }
 
-/**
- * 当前登录用户信息DTO
- */
-message CurrentLoginUserInfo {
 
+// 当前登录用户信息DTO
+message CurrentLoginUserInfo {
   // 当前登录用户的医生ID（区别于前端传入的医生ID）
-  string currentLoginDoctorId = 1;
+  string login_doctor_id = 1;
 
   // 当前登录用户的医生姓名
-  string currentLoginDoctorName = 2;
+  string login_doctor_name = 2;
 
   // 当前登录用户所属机构代码
-  string currentLoginMechanismCode = 3;
+  string login_mechanism_code = 3;
 
   // 当前登录用户所属机构名称
-  string currentLoginMechanismName = 4;
+  string login_mechanism_name = 4;
 }
 
 // 申请会诊--请求dto
