@@ -37919,19 +37919,6 @@
 			},
 			"type": "object"
 		},
-		"gaeaMedicalSendPrescriptionRequest": {
-			"properties": {
-				"id": {
-					"format": "int64",
-					"title": "病历ID",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"gaeaMedicalSendPrescriptionResponse": {
-			"type": "object"
-		},
 		"gaeaMedicalRecordRespVo": {
 			"properties": {
 				"name": {
@@ -40742,6 +40729,9 @@
 		"gaeaSystemMessageItem": {
 			"properties": {
 				"content": {
+					"type": "string"
+				},
+				"createTime": {
 					"type": "string"
 				},
 				"id": {

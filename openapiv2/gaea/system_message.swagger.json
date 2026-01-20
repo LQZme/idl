@@ -119,6 +119,9 @@
         "isRead": {
           "type": "integer",
           "format": "int32"
+        },
+        "createTime": {
+          "type": "string"
         }
       }
     },

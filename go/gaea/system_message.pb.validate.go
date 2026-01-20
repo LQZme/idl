@@ -439,6 +439,10 @@ func (m *SystemMessageItem) validate(all bool) error {
 		// no validation rules for IsRead
 	}
 
+	if m.CreateTime != nil {
+		// no validation rules for CreateTime
+	}
+
 	if len(errors) > 0 {
 		return SystemMessageItemMultiError(errors)
 	}
