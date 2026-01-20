@@ -70,6 +70,8 @@ message SubmitReviewRequest {
   string audit_remark = 15;
   // 处方列表
   repeated Prescription prescription_list = 16;
+  // 审核机构名称
+  string audit_mechanism_name = 17;
 }
 
 message SubmitReviewResponse {
