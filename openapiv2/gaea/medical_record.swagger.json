@@ -381,6 +381,10 @@
             "$ref": "#/definitions/gaeaPrescription"
           },
           "title": "处方列表"
+        },
+        "audit_mechanism_name": {
+          "type": "string",
+          "title": "审核机构名称"
         }
       }
     },

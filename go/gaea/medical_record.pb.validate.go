@@ -121,6 +121,8 @@ func (m *SubmitReviewRequest) validate(all bool) error {
 
 	}
 
+	// no validation rules for AuditMechanismName
+
 	if len(errors) > 0 {
 		return SubmitReviewRequestMultiError(errors)
 	}
