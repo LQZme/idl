@@ -1,0 +1,164 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "RemoteConsultationIm";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+
+service RemoteConsultationImService {
+
+  // 获取IM签名
+  rpc GetImSign(GetImSignRequest) returns (GetImSignResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultationIm/getImSign"
+    };
+  }
+
+  // 开始会诊
+  rpc StartConsultation(StartConsultationRequest) returns (StartConsultationResponse) {
+    option (google.api.http) = {
+      post: "/v1/remoteConsultationIm/startConsultation",
+      body: "*"
+    };
+  }
+
+  // 加入会诊
+  rpc JoinConsultation(JoinConsultationRequest) returns (JoinConsultationResponse) {
+    option (google.api.http) = {
+      post: "/v1/remoteConsultationIm/joinConsultation",
+      body: "*"
+    };
+  }
+
+  // 结束会诊
+  rpc EndConsultation(EndConsultationRequest) returns (EndConsultationResponse) {
+    option (google.api.http) = {
+      post: "/v1/remoteConsultationIm/endConsultation",
+      body: "*"
+    };
+  }
+
+  // 获取会诊小结确认状态
+  rpc GetSummaryConfirmStatus(GetSummaryConfirmStatusRequest) returns (GetSummaryConfirmStatusResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultationIm/getSummaryConfirmStatus"
+    };
+  }
+
+  // 获取会诊小结相关信息
+  rpc GetConsultationSummaryInfo(GetConsultationSummaryInfoRequest) returns (GetConsultationSummaryInfoResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultationIm/getConsultationSummaryInfo/{consultation_id}"
+    };
+  }
+
+  // 发送会诊小结
+  rpc SendConsultationSummary(SendConsultationSummaryRequest) returns (SendConsultationSummaryResponse) {
+    option (google.api.http) = {
+      post: "/v1/remoteConsultationIm/sendConsultationSummary",
+      body: "*"
+    };
+  }
+
+}
+
+/**
+ * 当前登录用户信息DTO
+ */
+message CurrentLoginUserInfo {
+
+  // 当前登录用户的医生ID（区别于前端传入的医生ID）
+  string currentLoginDoctorId = 1;
+
+  // 当前登录用户的医生姓名
+  string currentLoginDoctorName = 2;
+
+  // 当前登录用户所属机构代码
+  string currentLoginMechanismCode = 3;
+
+  // 当前登录用户所属机构名称
+  string currentLoginMechanismName = 4;
+}
+
+// 获取IM签名请求
+message GetImSignRequest {
+  CurrentLoginUserInfo current_login_user_info = 1;
+}
+
+// 获取IM签名响应
+message GetImSignResponse {
+  string im_sign = 1;
+}
+
+// 开始会诊请求
+message StartConsultationRequest {
+  CurrentLoginUserInfo current_login_user_info = 1;
+  string consultation_id = 2;
+  repeated string doctor_ids = 3;
+}
+
+// 开始会诊响应
+message StartConsultationResponse {
+  string result = 1;
+}
+
+// 加入会诊请求
+message JoinConsultationRequest {
+  CurrentLoginUserInfo current_login_user_info = 1;
+  string consultation_id = 2;
+  string doctor_id = 3;
+}
+
+// 加入会诊响应
+message JoinConsultationResponse {
+  string result = 1;
+}
+
+// 结束会诊请求
+message EndConsultationRequest {
+  CurrentLoginUserInfo current_login_user_info = 1;
+  string consultation_id = 2;
+}
+
+// 结束会诊响应
+message EndConsultationResponse {
+  string result = 1;
+}
+
+// 获取会诊小结确认状态请求
+message GetSummaryConfirmStatusRequest {
+  CurrentLoginUserInfo current_login_user_info = 1;
+  string consultation_id = 2;
+}
+
+// 获取会诊小结确认状态响应
+message GetSummaryConfirmStatusResponse {
+  int32 status = 1;
+}
+
+// 获取会诊小结相关信息请求
+message GetConsultationSummaryInfoRequest {
+  string consultation_id = 1;
+}
+
+// 获取会诊小结相关信息响应
+message GetConsultationSummaryInfoResponse {
+  string consultation_id = 1;
+  string outpatient_no = 2;
+}
+
+// 发送会诊小结请求
+message SendConsultationSummaryRequest {
+  CurrentLoginUserInfo current_login_user_info = 1;
+  string consultation_id = 2;
+  string consultation_summary = 3;
+}
+
+// 发送会诊小结响应
+message SendConsultationSummaryResponse {
+  bool success = 1;
+}
