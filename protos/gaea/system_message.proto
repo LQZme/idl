@@ -51,4 +51,5 @@ message SystemMessageItem {
   optional string title = 2;
   optional string content = 3;
   optional int32 isRead = 4;
+  optional string createTime = 5;
 }

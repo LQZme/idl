@@ -23873,6 +23873,39 @@
 				]
 			}
 		},
+		"/v1/sendPrescription": {
+			"post": {
+				"operationId": "MedicalRecordService_sendPrescription",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicalSendPrescriptionRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicalSendPrescriptionResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "发送处方",
+				"tags": [
+					"MedicalRecordService"
+				]
+			}
+		},
 		"/v1/service_project": {
 			"get": {
 				"operationId": "ServiceProjectService_ServiceProjectByCode",
@@ -37884,6 +37917,19 @@
 					"type": "integer"
 				}
 			},
+			"type": "object"
+		},
+		"gaeaMedicalSendPrescriptionRequest": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "病历ID",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicalSendPrescriptionResponse": {
 			"type": "object"
 		},
 		"gaeaMedicalRecordRespVo": {
