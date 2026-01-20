@@ -40,9 +40,15 @@ message SystemMessageListRequest{
 }
 
 message SystemMessageResponse{
+  // 总条数
+  int32 total = 1;
+  // 详细数据
+  repeated SystemMessageItem items = 2;
+}
+
+message SystemMessageItem {
   optional string id = 1;
   optional string title = 2;
   optional string content = 3;
   optional int32 isRead = 4;
 }
-
