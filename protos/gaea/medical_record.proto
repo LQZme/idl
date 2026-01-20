@@ -35,6 +35,14 @@ service MedicalRecordService {
     };
   };
 
+  //发送处方
+  rpc sendPrescription(MedicalSendPrescriptionRequest) returns(MedicalSendPrescriptionResponse) {
+    option (google.api.http) = {
+      post: "/v1/sendPrescription"
+      body: "*"
+    };
+  };
+
 }
 
 message SubmitReviewRequest {
@@ -143,5 +151,14 @@ message AuditMedicalRecordRequest {
 }
 
 message AuditMedicalRecordResponse {
+
+}
+
+message MedicalSendPrescriptionRequest {
+  // 病历ID
+  int64 id = 1;
+}
+
+message MedicalSendPrescriptionResponse {
 
 }
