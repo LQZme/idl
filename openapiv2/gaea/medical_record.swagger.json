@@ -82,6 +82,39 @@
         ]
       }
     },
+    "/v1/sendPrescription": {
+      "post": {
+        "summary": "发送处方",
+        "operationId": "MedicalRecordService_sendPrescription",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaMedicalSendPrescriptionResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaMedicalSendPrescriptionRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordService"
+        ]
+      }
+    },
     "/v1/submitReview": {
       "post": {
         "summary": "提交审核",
@@ -190,6 +223,19 @@
           "title": "药材名称(his)"
         }
       }
+    },
+    "gaeaMedicalSendPrescriptionRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历ID"
+        }
+      }
+    },
+    "gaeaMedicalSendPrescriptionResponse": {
+      "type": "object"
     },
     "gaeaPrescription": {
       "type": "object",
