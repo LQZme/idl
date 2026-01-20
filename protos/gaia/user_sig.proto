@@ -22,6 +22,8 @@ message GenerateUserSigRequest {
   // 用户Code
   // @gotags: binding:"required"
   string userCode = 1;
+  // 用户名称
+  string userName = 2;
 }
 
 message UserSigResDTO {
