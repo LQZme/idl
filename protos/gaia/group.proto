@@ -136,6 +136,8 @@ message GroupInviteDTO {
   int32 memberType = 2;
   // 邀请新成员code
   string inviteMemberCode = 3;
+  // 邀请新成员code
+  string inviteMemberName = 4;
 }
 
 message ListGroupMemberResponse {

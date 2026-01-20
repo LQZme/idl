@@ -59,6 +59,8 @@ func (m *GenerateUserSigRequest) validate(all bool) error {
 
 	// no validation rules for UserCode
 
+	// no validation rules for UserName
+
 	if len(errors) > 0 {
 		return GenerateUserSigRequestMultiError(errors)
 	}

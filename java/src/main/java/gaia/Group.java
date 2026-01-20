@@ -8445,6 +8445,26 @@ public final class Group {
      */
     com.google.protobuf.ByteString
         getInviteMemberCodeBytes();
+
+    /**
+     * <pre>
+     * 邀请新成员code
+     * </pre>
+     *
+     * <code>string inviteMemberName = 4;</code>
+     * @return The inviteMemberName.
+     */
+    java.lang.String getInviteMemberName();
+    /**
+     * <pre>
+     * 邀请新成员code
+     * </pre>
+     *
+     * <code>string inviteMemberName = 4;</code>
+     * @return The bytes for inviteMemberName.
+     */
+    com.google.protobuf.ByteString
+        getInviteMemberNameBytes();
   }
   /**
    * Protobuf type {@code gaia.GroupInviteDTO}
@@ -8461,6 +8481,7 @@ public final class Group {
     private GroupInviteDTO() {
       groupCode_ = "";
       inviteMemberCode_ = "";
+      inviteMemberName_ = "";
     }
 
     @java.lang.Override
@@ -8596,6 +8617,53 @@ public final class Group {
       }
     }
 
+    public static final int INVITEMEMBERNAME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object inviteMemberName_ = "";
+    /**
+     * <pre>
+     * 邀请新成员code
+     * </pre>
+     *
+     * <code>string inviteMemberName = 4;</code>
+     * @return The inviteMemberName.
+     */
+    @java.lang.Override
+    public java.lang.String getInviteMemberName() {
+      java.lang.Object ref = inviteMemberName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        inviteMemberName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 邀请新成员code
+     * </pre>
+     *
+     * <code>string inviteMemberName = 4;</code>
+     * @return The bytes for inviteMemberName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getInviteMemberNameBytes() {
+      java.lang.Object ref = inviteMemberName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        inviteMemberName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -8619,6 +8687,9 @@ public final class Group {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inviteMemberCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, inviteMemberCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inviteMemberName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, inviteMemberName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -8637,6 +8708,9 @@ public final class Group {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inviteMemberCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, inviteMemberCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inviteMemberName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, inviteMemberName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -8659,6 +8733,8 @@ public final class Group {
           != other.getMemberType()) return false;
       if (!getInviteMemberCode()
           .equals(other.getInviteMemberCode())) return false;
+      if (!getInviteMemberName()
+          .equals(other.getInviteMemberName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -8676,6 +8752,8 @@ public final class Group {
       hash = (53 * hash) + getMemberType();
       hash = (37 * hash) + INVITEMEMBERCODE_FIELD_NUMBER;
       hash = (53 * hash) + getInviteMemberCode().hashCode();
+      hash = (37 * hash) + INVITEMEMBERNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getInviteMemberName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -8810,6 +8888,7 @@ public final class Group {
         groupCode_ = "";
         memberType_ = 0;
         inviteMemberCode_ = "";
+        inviteMemberName_ = "";
         return this;
       }
 
@@ -8851,6 +8930,9 @@ public final class Group {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.inviteMemberCode_ = inviteMemberCode_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.inviteMemberName_ = inviteMemberName_;
         }
       }
 
@@ -8911,6 +8993,11 @@ public final class Group {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (!other.getInviteMemberName().isEmpty()) {
+          inviteMemberName_ = other.inviteMemberName_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -8952,6 +9039,11 @@ public final class Group {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                inviteMemberName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9203,6 +9295,98 @@ public final class Group {
         checkByteStringIsUtf8(value);
         inviteMemberCode_ = value;
         bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object inviteMemberName_ = "";
+      /**
+       * <pre>
+       * 邀请新成员code
+       * </pre>
+       *
+       * <code>string inviteMemberName = 4;</code>
+       * @return The inviteMemberName.
+       */
+      public java.lang.String getInviteMemberName() {
+        java.lang.Object ref = inviteMemberName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          inviteMemberName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 邀请新成员code
+       * </pre>
+       *
+       * <code>string inviteMemberName = 4;</code>
+       * @return The bytes for inviteMemberName.
+       */
+      public com.google.protobuf.ByteString
+          getInviteMemberNameBytes() {
+        java.lang.Object ref = inviteMemberName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          inviteMemberName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 邀请新成员code
+       * </pre>
+       *
+       * <code>string inviteMemberName = 4;</code>
+       * @param value The inviteMemberName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInviteMemberName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        inviteMemberName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 邀请新成员code
+       * </pre>
+       *
+       * <code>string inviteMemberName = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInviteMemberName() {
+        inviteMemberName_ = getDefaultInstance().getInviteMemberName();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 邀请新成员code
+       * </pre>
+       *
+       * <code>string inviteMemberName = 4;</code>
+       * @param value The bytes for inviteMemberName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInviteMemberNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        inviteMemberName_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -10235,21 +10419,22 @@ public final class Group {
       "emberDTO\"z\n\025ListGroupMemberResDTO\022\021\n\tgro" +
       "upCode\030\001 \001(\t\022\022\n\nmemberCode\030\002 \001(\t\022\022\n\nmemb" +
       "erType\030\003 \001(\005\022\023\n\013patientCode\030\004 \001(\t\022\021\n\ttim" +
-      "UserId\030\005 \001(\t\"Q\n\016GroupInviteDTO\022\021\n\tgroupC" +
+      "UserId\030\005 \001(\t\"k\n\016GroupInviteDTO\022\021\n\tgroupC" +
       "ode\030\001 \001(\t\022\022\n\nmemberType\030\002 \001(\005\022\030\n\020inviteM" +
-      "emberCode\030\003 \001(\t\"E\n\027ListGroupMemberRespon" +
-      "se\022*\n\005items\030\001 \003(\0132\033.gaia.ListGroupMember" +
-      "ResDTO2\335\002\n\014GroupService\022n\n\023BanChatGroupM" +
-      "embers\022\025.gaia.BanChatGroupDTO\032\026.google.p" +
-      "rotobuf.Empty\"(\202\323\344\223\002\"\"\035/v1/group/banChat" +
-      "GroupMembers:\001*\022p\n\017ListGroupMember\022\030.gai" +
-      "a.ListGroupMemberDTO\032\035.gaia.ListGroupMem" +
-      "berResponse\"$\202\323\344\223\002\036\"\031/v1/group/listGroup" +
-      "Member:\001*\022k\n\022InviteGroupMembers\022\024.gaia.G" +
-      "roupInviteDTO\032\026.google.protobuf.Empty\"\'\202" +
-      "\323\344\223\002!\"\034/v1/group/inviteGroupMembers:\001*B5" +
-      "\n\004gaiaB\005GroupZ&gitlab.yzygs.com/physicia" +
-      "n/idl/go/gaiab\006proto3"
+      "emberCode\030\003 \001(\t\022\030\n\020inviteMemberName\030\004 \001(" +
+      "\t\"E\n\027ListGroupMemberResponse\022*\n\005items\030\001 " +
+      "\003(\0132\033.gaia.ListGroupMemberResDTO2\335\002\n\014Gro" +
+      "upService\022n\n\023BanChatGroupMembers\022\025.gaia." +
+      "BanChatGroupDTO\032\026.google.protobuf.Empty\"" +
+      "(\202\323\344\223\002\"\"\035/v1/group/banChatGroupMembers:\001" +
+      "*\022p\n\017ListGroupMember\022\030.gaia.ListGroupMem" +
+      "berDTO\032\035.gaia.ListGroupMemberResponse\"$\202" +
+      "\323\344\223\002\036\"\031/v1/group/listGroupMember:\001*\022k\n\022I" +
+      "nviteGroupMembers\022\024.gaia.GroupInviteDTO\032" +
+      "\026.google.protobuf.Empty\"\'\202\323\344\223\002!\"\034/v1/gro" +
+      "up/inviteGroupMembers:\001*B5\n\004gaiaB\005GroupZ" +
+      "&gitlab.yzygs.com/physician/idl/go/gaiab" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10298,7 +10483,7 @@ public final class Group {
     internal_static_gaia_GroupInviteDTO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_GroupInviteDTO_descriptor,
-        new java.lang.String[] { "GroupCode", "MemberType", "InviteMemberCode", });
+        new java.lang.String[] { "GroupCode", "MemberType", "InviteMemberCode", "InviteMemberName", });
     internal_static_gaia_ListGroupMemberResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_gaia_ListGroupMemberResponse_fieldAccessorTable = new

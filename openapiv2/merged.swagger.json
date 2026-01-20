@@ -40219,6 +40219,10 @@
 				"userCode": {
 					"title": "用户Code\n@gotags: binding:\"required\"",
 					"type": "string"
+				},
+				"userName": {
+					"title": "用户名称",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -40230,6 +40234,10 @@
 					"type": "string"
 				},
 				"inviteMemberCode": {
+					"title": "邀请新成员code",
+					"type": "string"
+				},
+				"inviteMemberName": {
 					"title": "邀请新成员code",
 					"type": "string"
 				},
@@ -41330,6 +41338,19 @@
 			},
 			"type": "object"
 		},
+		"gaiaUserMemberDTO": {
+			"properties": {
+				"userCode": {
+					"title": "用户code",
+					"type": "string"
+				},
+				"userName": {
+					"title": "用户名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaiaUserRelationshipDTO": {
 			"properties": {
 				"bizOrigin": {
@@ -41362,11 +41383,12 @@
 					"title": "用户code",
 					"type": "string"
 				},
-				"userCodes": {
+				"userMemberList": {
 					"items": {
-						"type": "string"
+						"$ref": "#/definitions/gaiaUserMemberDTO",
+						"type": "object"
 					},
-					"title": "用户code列表",
+					"title": "用户code name对象列表",
 					"type": "array"
 				}
 			},

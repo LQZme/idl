@@ -71,6 +71,40 @@ func (m *UserRelationshipDTO) validate(all bool) error {
 
 	// no validation rules for RealNameAuth
 
+	for idx, item := range m.GetUserMemberList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, UserRelationshipDTOValidationError{
+						field:  fmt.Sprintf("UserMemberList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, UserRelationshipDTOValidationError{
+						field:  fmt.Sprintf("UserMemberList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return UserRelationshipDTOValidationError{
+					field:  fmt.Sprintf("UserMemberList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
 	if len(errors) > 0 {
 		return UserRelationshipDTOMultiError(errors)
 	}
@@ -150,6 +184,110 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = UserRelationshipDTOValidationError{}
+
+// Validate checks the field values on UserMemberDTO with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *UserMemberDTO) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UserMemberDTO with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in UserMemberDTOMultiError, or
+// nil if none found.
+func (m *UserMemberDTO) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UserMemberDTO) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for UserCode
+
+	// no validation rules for UserName
+
+	if len(errors) > 0 {
+		return UserMemberDTOMultiError(errors)
+	}
+
+	return nil
+}
+
+// UserMemberDTOMultiError is an error wrapping multiple validation errors
+// returned by UserMemberDTO.ValidateAll() if the designated constraints
+// aren't met.
+type UserMemberDTOMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UserMemberDTOMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UserMemberDTOMultiError) AllErrors() []error { return m }
+
+// UserMemberDTOValidationError is the validation error returned by
+// UserMemberDTO.Validate if the designated constraints aren't met.
+type UserMemberDTOValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UserMemberDTOValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UserMemberDTOValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UserMemberDTOValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UserMemberDTOValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UserMemberDTOValidationError) ErrorName() string { return "UserMemberDTOValidationError" }
+
+// Error satisfies the builtin error interface
+func (e UserMemberDTOValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUserMemberDTO.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UserMemberDTOValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UserMemberDTOValidationError{}
 
 // Validate checks the field values on UserRelationshipResDTO with the rules
 // defined in the proto definition for this message. If any rules are

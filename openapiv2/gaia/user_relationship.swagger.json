@@ -617,6 +617,19 @@
         }
       }
     },
+    "gaiaUserMemberDTO": {
+      "type": "object",
+      "properties": {
+        "userCode": {
+          "type": "string",
+          "title": "用户code"
+        },
+        "userName": {
+          "type": "string",
+          "title": "用户名称"
+        }
+      }
+    },
     "gaiaUserRelationshipDTO": {
       "type": "object",
       "properties": {
@@ -650,12 +663,13 @@
           "type": "boolean",
           "title": "是否需要实名认证"
         },
-        "userCodes": {
+        "userMemberList": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "object",
+            "$ref": "#/definitions/gaiaUserMemberDTO"
           },
-          "title": "用户code列表"
+          "title": "用户code name对象列表"
         }
       }
     },

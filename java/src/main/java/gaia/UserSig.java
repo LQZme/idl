@@ -39,6 +39,26 @@ public final class UserSig {
      */
     com.google.protobuf.ByteString
         getUserCodeBytes();
+
+    /**
+     * <pre>
+     * 用户名称
+     * </pre>
+     *
+     * <code>string userName = 2;</code>
+     * @return The userName.
+     */
+    java.lang.String getUserName();
+    /**
+     * <pre>
+     * 用户名称
+     * </pre>
+     *
+     * <code>string userName = 2;</code>
+     * @return The bytes for userName.
+     */
+    com.google.protobuf.ByteString
+        getUserNameBytes();
   }
   /**
    * Protobuf type {@code gaia.GenerateUserSigRequest}
@@ -54,6 +74,7 @@ public final class UserSig {
     }
     private GenerateUserSigRequest() {
       userCode_ = "";
+      userName_ = "";
     }
 
     @java.lang.Override
@@ -125,6 +146,53 @@ public final class UserSig {
       }
     }
 
+    public static final int USERNAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userName_ = "";
+    /**
+     * <pre>
+     * 用户名称
+     * </pre>
+     *
+     * <code>string userName = 2;</code>
+     * @return The userName.
+     */
+    @java.lang.Override
+    public java.lang.String getUserName() {
+      java.lang.Object ref = userName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 用户名称
+     * </pre>
+     *
+     * <code>string userName = 2;</code>
+     * @return The bytes for userName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserNameBytes() {
+      java.lang.Object ref = userName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -142,6 +210,9 @@ public final class UserSig {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, userCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, userName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -153,6 +224,9 @@ public final class UserSig {
       size = 0;
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, userCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, userName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -171,6 +245,8 @@ public final class UserSig {
 
       if (!getUserCode()
           .equals(other.getUserCode())) return false;
+      if (!getUserName()
+          .equals(other.getUserName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -184,6 +260,8 @@ public final class UserSig {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + USERCODE_FIELD_NUMBER;
       hash = (53 * hash) + getUserCode().hashCode();
+      hash = (37 * hash) + USERNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getUserName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -316,6 +394,7 @@ public final class UserSig {
         super.clear();
         bitField0_ = 0;
         userCode_ = "";
+        userName_ = "";
         return this;
       }
 
@@ -351,6 +430,9 @@ public final class UserSig {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.userCode_ = userCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.userName_ = userName_;
         }
       }
 
@@ -403,6 +485,11 @@ public final class UserSig {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (!other.getUserName().isEmpty()) {
+          userName_ = other.userName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -434,6 +521,11 @@ public final class UserSig {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 18: {
+                userName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -544,6 +636,98 @@ public final class UserSig {
         checkByteStringIsUtf8(value);
         userCode_ = value;
         bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object userName_ = "";
+      /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
+       * <code>string userName = 2;</code>
+       * @return The userName.
+       */
+      public java.lang.String getUserName() {
+        java.lang.Object ref = userName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
+       * <code>string userName = 2;</code>
+       * @return The bytes for userName.
+       */
+      public com.google.protobuf.ByteString
+          getUserNameBytes() {
+        java.lang.Object ref = userName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
+       * <code>string userName = 2;</code>
+       * @param value The userName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        userName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
+       * <code>string userName = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserName() {
+        userName_ = getDefaultInstance().getUserName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
+       * <code>string userName = 2;</code>
+       * @param value The bytes for userName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userName_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1496,15 +1680,15 @@ public final class UserSig {
   static {
     java.lang.String[] descriptorData = {
       "\n\023gaia/user_sig.proto\022\004gaia\032\034google/api/" +
-      "annotations.proto\"*\n\026GenerateUserSigRequ" +
-      "est\022\020\n\010userCode\030\001 \001(\t\"E\n\rUserSigResDTO\022\021" +
-      "\n\ttimUserId\030\001 \001(\t\022\017\n\007userSig\030\002 \001(\t\022\020\n\010sd" +
-      "kAppId\030\003 \001(\0032\177\n\016UserSigService\022m\n\017Genera" +
-      "teUserSig\022\034.gaia.GenerateUserSigRequest\032" +
-      "\023.gaia.UserSigResDTO\"\'\202\323\344\223\002!\"\034/v1/user_s" +
-      "ig/generateUserSig:\001*B7\n\004gaiaB\007UserSigZ&" +
-      "gitlab.yzygs.com/physician/idl/go/gaiab\006" +
-      "proto3"
+      "annotations.proto\"<\n\026GenerateUserSigRequ" +
+      "est\022\020\n\010userCode\030\001 \001(\t\022\020\n\010userName\030\002 \001(\t\"" +
+      "E\n\rUserSigResDTO\022\021\n\ttimUserId\030\001 \001(\t\022\017\n\007u" +
+      "serSig\030\002 \001(\t\022\020\n\010sdkAppId\030\003 \001(\0032\177\n\016UserSi" +
+      "gService\022m\n\017GenerateUserSig\022\034.gaia.Gener" +
+      "ateUserSigRequest\032\023.gaia.UserSigResDTO\"\'" +
+      "\202\323\344\223\002!\"\034/v1/user_sig/generateUserSig:\001*B" +
+      "7\n\004gaiaB\007UserSigZ&gitlab.yzygs.com/physi" +
+      "cian/idl/go/gaiab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1516,7 +1700,7 @@ public final class UserSig {
     internal_static_gaia_GenerateUserSigRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaia_GenerateUserSigRequest_descriptor,
-        new java.lang.String[] { "UserCode", });
+        new java.lang.String[] { "UserCode", "UserName", });
     internal_static_gaia_UserSigResDTO_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_gaia_UserSigResDTO_fieldAccessorTable = new

@@ -57,6 +57,10 @@
         "userCode": {
           "type": "string",
           "title": "用户Code\n@gotags: binding:\"required\""
+        },
+        "userName": {
+          "type": "string",
+          "title": "用户名称"
         }
       }
     },
