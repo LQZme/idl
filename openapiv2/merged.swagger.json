@@ -19325,6 +19325,292 @@
 				]
 			}
 		},
+		"/v1/message/markMsg": {
+			"post": {
+				"operationId": "MessageService_MarkMsg",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaiaMarkMsgDTO"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaiaMarkMsgResDTO"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "标记消息操作",
+				"tags": [
+					"MessageService"
+				]
+			}
+		},
+		"/v1/message/pageQueryHistoryMsg": {
+			"get": {
+				"operationId": "MessageService_PageQueryHistoryMsg",
+				"parameters": [
+					{
+						"description": "用户唯一id\n@gotags: binding:\"required\"",
+						"in": "query",
+						"name": "userCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "用户类型\n@see cn.ihawk.im.enums.UserTypeE\n@gotags: binding:\"required\"",
+						"format": "int32",
+						"in": "query",
+						"name": "userType",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "群组ID\n@gotags: binding:\"required\"",
+						"in": "query",
+						"name": "groupCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "群组类型\n@see cn.ihawk.im.enums.GroupTypeE",
+						"format": "int32",
+						"in": "query",
+						"name": "groupType",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "发送时间\n秒级时间戳，查询小于此时间戳，或等于此时间戳小于msg的消息",
+						"format": "int64",
+						"in": "query",
+						"name": "msgTime",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "消息序列号，一条消息的唯一标示\n群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值",
+						"format": "int64",
+						"in": "query",
+						"name": "msgSeq",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "一次抓取消息的数量",
+						"format": "int32",
+						"in": "query",
+						"name": "queryCount",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaiaPageQueryHistoryMsgResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "分页查询回话中的历史消息, 消息倒叙返回，仅返回指定参数中的最近20条",
+				"tags": [
+					"MessageService"
+				]
+			}
+		},
+		"/v1/message/queryMsgByConsultationOrderCode": {
+			"get": {
+				"operationId": "MessageService_QueryMsgByConsultationOrderCode",
+				"parameters": [
+					{
+						"description": "会话群组Code\n群组Code与医生Code\u0026患者Code同时存在时使用groupCode",
+						"in": "query",
+						"name": "groupCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "医生Code\n用于与患者Code对应医患关系定位的群组",
+						"in": "query",
+						"name": "doctorCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者Code\n用于与医生Code对应医患关系定位的群组",
+						"in": "query",
+						"name": "patientCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "问诊订单Code\n@gotags: binding:\"required\"",
+						"in": "query",
+						"name": "consultationOrderCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "问诊类型",
+						"in": "query",
+						"name": "consultationType",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaiaQueryMsgByOrderCodeResDTO"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据问诊单查询历史消息--患者角度",
+				"tags": [
+					"MessageService"
+				]
+			}
+		},
+		"/v1/message/searchMessageCount": {
+			"get": {
+				"operationId": "MessageService_SearchMessageCount",
+				"parameters": [
+					{
+						"description": "用户唯一id\n@gotags: binding:\"required\"",
+						"in": "query",
+						"name": "userCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "用户类型\n@see cn.ihawk.im.enums.UserTypeE\n@gotags: binding:\"required\"",
+						"format": "int32",
+						"in": "query",
+						"name": "userType",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "群组ID\n@gotags: binding:\"required\"",
+						"in": "query",
+						"name": "groupCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "群组类型\n@see cn.ihawk.im.enums.GroupTypeE",
+						"format": "int32",
+						"in": "query",
+						"name": "groupType",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "发送时间\n秒级时间戳，查询小于此时间戳，或等于此时间戳小于msg的消息",
+						"format": "int64",
+						"in": "query",
+						"name": "msgTime",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "消息序列号，一条消息的唯一标示\n群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值",
+						"format": "int64",
+						"in": "query",
+						"name": "msgSeq",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "一次抓取消息的数量",
+						"format": "int32",
+						"in": "query",
+						"name": "queryCount",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"format": "int64",
+							"type": "string"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "查询历史消息数量",
+				"tags": [
+					"MessageService"
+				]
+			}
+		},
+		"/v1/message/sendMsg": {
+			"post": {
+				"operationId": "MessageService_SendMsg",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaiaSendMsgDTO"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "发送消息",
+				"tags": [
+					"MessageService"
+				]
+			}
+		},
 		"/v1/message/{id}": {
 			"delete": {
 				"operationId": "MessageService_Delete",
