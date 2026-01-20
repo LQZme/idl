@@ -150,7 +150,11 @@ message MedicalRecord {
   string chief_complaint_keyword = 56;
   string four_diagnosis = 57; // 中医四诊
   int64  huiyi_status = 58; //惠医保标识 -1为否 1为是  2-已投保但姓名不匹配
-  int64 audit_status = 59; // 审核状态
+  int64 audit_status = 59; // 审核状态：1-审核中，2-审核成功，3审核失败
+  string audit_mechanism_code = 60; // 审核机构code
+  string audit_mechanism_name = 61; // 审核机构名称
+  string audit_remark = 62; // 审核备注
+  string audit_fail_reason = 63; // 审核失败原因
 }
 
 message FieldLabel {
