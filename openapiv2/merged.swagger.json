@@ -37950,6 +37950,19 @@
 			"title": "就诊记录返回对象",
 			"type": "object"
 		},
+		"gaeaMedicalSendPrescriptionRequest": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "病历ID",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicalSendPrescriptionResponse": {
+			"type": "object"
+		},
 		"gaeaMedicamentDetailInfo": {
 			"properties": {
 				"batchNo": {
