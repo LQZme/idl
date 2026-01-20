@@ -23,84 +23,83 @@ public final class RemoteConsultationIm {
      * 当前登录用户的医生ID（区别于前端传入的医生ID）
      * </pre>
      *
-     * <code>string currentLoginDoctorId = 1;</code>
-     * @return The currentLoginDoctorId.
+     * <code>string login_doctor_id = 1;</code>
+     * @return The loginDoctorId.
      */
-    java.lang.String getCurrentLoginDoctorId();
+    java.lang.String getLoginDoctorId();
     /**
      * <pre>
      * 当前登录用户的医生ID（区别于前端传入的医生ID）
      * </pre>
      *
-     * <code>string currentLoginDoctorId = 1;</code>
-     * @return The bytes for currentLoginDoctorId.
+     * <code>string login_doctor_id = 1;</code>
+     * @return The bytes for loginDoctorId.
      */
     com.google.protobuf.ByteString
-        getCurrentLoginDoctorIdBytes();
+        getLoginDoctorIdBytes();
 
     /**
      * <pre>
      * 当前登录用户的医生姓名
      * </pre>
      *
-     * <code>string currentLoginDoctorName = 2;</code>
-     * @return The currentLoginDoctorName.
+     * <code>string login_doctor_name = 2;</code>
+     * @return The loginDoctorName.
      */
-    java.lang.String getCurrentLoginDoctorName();
+    java.lang.String getLoginDoctorName();
     /**
      * <pre>
      * 当前登录用户的医生姓名
      * </pre>
      *
-     * <code>string currentLoginDoctorName = 2;</code>
-     * @return The bytes for currentLoginDoctorName.
+     * <code>string login_doctor_name = 2;</code>
+     * @return The bytes for loginDoctorName.
      */
     com.google.protobuf.ByteString
-        getCurrentLoginDoctorNameBytes();
+        getLoginDoctorNameBytes();
 
     /**
      * <pre>
      * 当前登录用户所属机构代码
      * </pre>
      *
-     * <code>string currentLoginMechanismCode = 3;</code>
-     * @return The currentLoginMechanismCode.
+     * <code>string login_mechanism_code = 3;</code>
+     * @return The loginMechanismCode.
      */
-    java.lang.String getCurrentLoginMechanismCode();
+    java.lang.String getLoginMechanismCode();
     /**
      * <pre>
      * 当前登录用户所属机构代码
      * </pre>
      *
-     * <code>string currentLoginMechanismCode = 3;</code>
-     * @return The bytes for currentLoginMechanismCode.
+     * <code>string login_mechanism_code = 3;</code>
+     * @return The bytes for loginMechanismCode.
      */
     com.google.protobuf.ByteString
-        getCurrentLoginMechanismCodeBytes();
+        getLoginMechanismCodeBytes();
 
     /**
      * <pre>
      * 当前登录用户所属机构名称
      * </pre>
      *
-     * <code>string currentLoginMechanismName = 4;</code>
-     * @return The currentLoginMechanismName.
+     * <code>string login_mechanism_name = 4;</code>
+     * @return The loginMechanismName.
      */
-    java.lang.String getCurrentLoginMechanismName();
+    java.lang.String getLoginMechanismName();
     /**
      * <pre>
      * 当前登录用户所属机构名称
      * </pre>
      *
-     * <code>string currentLoginMechanismName = 4;</code>
-     * @return The bytes for currentLoginMechanismName.
+     * <code>string login_mechanism_name = 4;</code>
+     * @return The bytes for loginMechanismName.
      */
     com.google.protobuf.ByteString
-        getCurrentLoginMechanismNameBytes();
+        getLoginMechanismNameBytes();
   }
   /**
    * <pre>
-   **
    * 当前登录用户信息DTO
    * </pre>
    *
@@ -116,10 +115,10 @@ public final class RemoteConsultationIm {
       super(builder);
     }
     private CurrentLoginUserInfo() {
-      currentLoginDoctorId_ = "";
-      currentLoginDoctorName_ = "";
-      currentLoginMechanismCode_ = "";
-      currentLoginMechanismName_ = "";
+      loginDoctorId_ = "";
+      loginDoctorName_ = "";
+      loginMechanismCode_ = "";
+      loginMechanismName_ = "";
     }
 
     @java.lang.Override
@@ -142,27 +141,27 @@ public final class RemoteConsultationIm {
               gaea.RemoteConsultationIm.CurrentLoginUserInfo.class, gaea.RemoteConsultationIm.CurrentLoginUserInfo.Builder.class);
     }
 
-    public static final int CURRENTLOGINDOCTORID_FIELD_NUMBER = 1;
+    public static final int LOGIN_DOCTOR_ID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object currentLoginDoctorId_ = "";
+    private volatile java.lang.Object loginDoctorId_ = "";
     /**
      * <pre>
      * 当前登录用户的医生ID（区别于前端传入的医生ID）
      * </pre>
      *
-     * <code>string currentLoginDoctorId = 1;</code>
-     * @return The currentLoginDoctorId.
+     * <code>string login_doctor_id = 1;</code>
+     * @return The loginDoctorId.
      */
     @java.lang.Override
-    public java.lang.String getCurrentLoginDoctorId() {
-      java.lang.Object ref = currentLoginDoctorId_;
+    public java.lang.String getLoginDoctorId() {
+      java.lang.Object ref = loginDoctorId_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        currentLoginDoctorId_ = s;
+        loginDoctorId_ = s;
         return s;
       }
     }
@@ -171,45 +170,45 @@ public final class RemoteConsultationIm {
      * 当前登录用户的医生ID（区别于前端传入的医生ID）
      * </pre>
      *
-     * <code>string currentLoginDoctorId = 1;</code>
-     * @return The bytes for currentLoginDoctorId.
+     * <code>string login_doctor_id = 1;</code>
+     * @return The bytes for loginDoctorId.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCurrentLoginDoctorIdBytes() {
-      java.lang.Object ref = currentLoginDoctorId_;
+        getLoginDoctorIdBytes() {
+      java.lang.Object ref = loginDoctorId_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        currentLoginDoctorId_ = b;
+        loginDoctorId_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int CURRENTLOGINDOCTORNAME_FIELD_NUMBER = 2;
+    public static final int LOGIN_DOCTOR_NAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object currentLoginDoctorName_ = "";
+    private volatile java.lang.Object loginDoctorName_ = "";
     /**
      * <pre>
      * 当前登录用户的医生姓名
      * </pre>
      *
-     * <code>string currentLoginDoctorName = 2;</code>
-     * @return The currentLoginDoctorName.
+     * <code>string login_doctor_name = 2;</code>
+     * @return The loginDoctorName.
      */
     @java.lang.Override
-    public java.lang.String getCurrentLoginDoctorName() {
-      java.lang.Object ref = currentLoginDoctorName_;
+    public java.lang.String getLoginDoctorName() {
+      java.lang.Object ref = loginDoctorName_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        currentLoginDoctorName_ = s;
+        loginDoctorName_ = s;
         return s;
       }
     }
@@ -218,45 +217,45 @@ public final class RemoteConsultationIm {
      * 当前登录用户的医生姓名
      * </pre>
      *
-     * <code>string currentLoginDoctorName = 2;</code>
-     * @return The bytes for currentLoginDoctorName.
+     * <code>string login_doctor_name = 2;</code>
+     * @return The bytes for loginDoctorName.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCurrentLoginDoctorNameBytes() {
-      java.lang.Object ref = currentLoginDoctorName_;
+        getLoginDoctorNameBytes() {
+      java.lang.Object ref = loginDoctorName_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        currentLoginDoctorName_ = b;
+        loginDoctorName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int CURRENTLOGINMECHANISMCODE_FIELD_NUMBER = 3;
+    public static final int LOGIN_MECHANISM_CODE_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object currentLoginMechanismCode_ = "";
+    private volatile java.lang.Object loginMechanismCode_ = "";
     /**
      * <pre>
      * 当前登录用户所属机构代码
      * </pre>
      *
-     * <code>string currentLoginMechanismCode = 3;</code>
-     * @return The currentLoginMechanismCode.
+     * <code>string login_mechanism_code = 3;</code>
+     * @return The loginMechanismCode.
      */
     @java.lang.Override
-    public java.lang.String getCurrentLoginMechanismCode() {
-      java.lang.Object ref = currentLoginMechanismCode_;
+    public java.lang.String getLoginMechanismCode() {
+      java.lang.Object ref = loginMechanismCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        currentLoginMechanismCode_ = s;
+        loginMechanismCode_ = s;
         return s;
       }
     }
@@ -265,45 +264,45 @@ public final class RemoteConsultationIm {
      * 当前登录用户所属机构代码
      * </pre>
      *
-     * <code>string currentLoginMechanismCode = 3;</code>
-     * @return The bytes for currentLoginMechanismCode.
+     * <code>string login_mechanism_code = 3;</code>
+     * @return The bytes for loginMechanismCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCurrentLoginMechanismCodeBytes() {
-      java.lang.Object ref = currentLoginMechanismCode_;
+        getLoginMechanismCodeBytes() {
+      java.lang.Object ref = loginMechanismCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        currentLoginMechanismCode_ = b;
+        loginMechanismCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int CURRENTLOGINMECHANISMNAME_FIELD_NUMBER = 4;
+    public static final int LOGIN_MECHANISM_NAME_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object currentLoginMechanismName_ = "";
+    private volatile java.lang.Object loginMechanismName_ = "";
     /**
      * <pre>
      * 当前登录用户所属机构名称
      * </pre>
      *
-     * <code>string currentLoginMechanismName = 4;</code>
-     * @return The currentLoginMechanismName.
+     * <code>string login_mechanism_name = 4;</code>
+     * @return The loginMechanismName.
      */
     @java.lang.Override
-    public java.lang.String getCurrentLoginMechanismName() {
-      java.lang.Object ref = currentLoginMechanismName_;
+    public java.lang.String getLoginMechanismName() {
+      java.lang.Object ref = loginMechanismName_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        currentLoginMechanismName_ = s;
+        loginMechanismName_ = s;
         return s;
       }
     }
@@ -312,18 +311,18 @@ public final class RemoteConsultationIm {
      * 当前登录用户所属机构名称
      * </pre>
      *
-     * <code>string currentLoginMechanismName = 4;</code>
-     * @return The bytes for currentLoginMechanismName.
+     * <code>string login_mechanism_name = 4;</code>
+     * @return The bytes for loginMechanismName.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCurrentLoginMechanismNameBytes() {
-      java.lang.Object ref = currentLoginMechanismName_;
+        getLoginMechanismNameBytes() {
+      java.lang.Object ref = loginMechanismName_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        currentLoginMechanismName_ = b;
+        loginMechanismName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -344,17 +343,17 @@ public final class RemoteConsultationIm {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginDoctorId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, currentLoginDoctorId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(loginDoctorId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, loginDoctorId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginDoctorName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, currentLoginDoctorName_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(loginDoctorName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, loginDoctorName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginMechanismCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, currentLoginMechanismCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(loginMechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, loginMechanismCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginMechanismName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, currentLoginMechanismName_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(loginMechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, loginMechanismName_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -365,17 +364,17 @@ public final class RemoteConsultationIm {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginDoctorId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, currentLoginDoctorId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(loginDoctorId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, loginDoctorId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginDoctorName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, currentLoginDoctorName_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(loginDoctorName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, loginDoctorName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginMechanismCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, currentLoginMechanismCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(loginMechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, loginMechanismCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentLoginMechanismName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, currentLoginMechanismName_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(loginMechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, loginMechanismName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -392,14 +391,14 @@ public final class RemoteConsultationIm {
       }
       gaea.RemoteConsultationIm.CurrentLoginUserInfo other = (gaea.RemoteConsultationIm.CurrentLoginUserInfo) obj;
 
-      if (!getCurrentLoginDoctorId()
-          .equals(other.getCurrentLoginDoctorId())) return false;
-      if (!getCurrentLoginDoctorName()
-          .equals(other.getCurrentLoginDoctorName())) return false;
-      if (!getCurrentLoginMechanismCode()
-          .equals(other.getCurrentLoginMechanismCode())) return false;
-      if (!getCurrentLoginMechanismName()
-          .equals(other.getCurrentLoginMechanismName())) return false;
+      if (!getLoginDoctorId()
+          .equals(other.getLoginDoctorId())) return false;
+      if (!getLoginDoctorName()
+          .equals(other.getLoginDoctorName())) return false;
+      if (!getLoginMechanismCode()
+          .equals(other.getLoginMechanismCode())) return false;
+      if (!getLoginMechanismName()
+          .equals(other.getLoginMechanismName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -411,14 +410,14 @@ public final class RemoteConsultationIm {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CURRENTLOGINDOCTORID_FIELD_NUMBER;
-      hash = (53 * hash) + getCurrentLoginDoctorId().hashCode();
-      hash = (37 * hash) + CURRENTLOGINDOCTORNAME_FIELD_NUMBER;
-      hash = (53 * hash) + getCurrentLoginDoctorName().hashCode();
-      hash = (37 * hash) + CURRENTLOGINMECHANISMCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getCurrentLoginMechanismCode().hashCode();
-      hash = (37 * hash) + CURRENTLOGINMECHANISMNAME_FIELD_NUMBER;
-      hash = (53 * hash) + getCurrentLoginMechanismName().hashCode();
+      hash = (37 * hash) + LOGIN_DOCTOR_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLoginDoctorId().hashCode();
+      hash = (37 * hash) + LOGIN_DOCTOR_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getLoginDoctorName().hashCode();
+      hash = (37 * hash) + LOGIN_MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getLoginMechanismCode().hashCode();
+      hash = (37 * hash) + LOGIN_MECHANISM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getLoginMechanismName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -518,7 +517,6 @@ public final class RemoteConsultationIm {
     }
     /**
      * <pre>
-     **
      * 当前登录用户信息DTO
      * </pre>
      *
@@ -555,10 +553,10 @@ public final class RemoteConsultationIm {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        currentLoginDoctorId_ = "";
-        currentLoginDoctorName_ = "";
-        currentLoginMechanismCode_ = "";
-        currentLoginMechanismName_ = "";
+        loginDoctorId_ = "";
+        loginDoctorName_ = "";
+        loginMechanismCode_ = "";
+        loginMechanismName_ = "";
         return this;
       }
 
@@ -593,16 +591,16 @@ public final class RemoteConsultationIm {
       private void buildPartial0(gaea.RemoteConsultationIm.CurrentLoginUserInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.currentLoginDoctorId_ = currentLoginDoctorId_;
+          result.loginDoctorId_ = loginDoctorId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.currentLoginDoctorName_ = currentLoginDoctorName_;
+          result.loginDoctorName_ = loginDoctorName_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.currentLoginMechanismCode_ = currentLoginMechanismCode_;
+          result.loginMechanismCode_ = loginMechanismCode_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.currentLoginMechanismName_ = currentLoginMechanismName_;
+          result.loginMechanismName_ = loginMechanismName_;
         }
       }
 
@@ -650,23 +648,23 @@ public final class RemoteConsultationIm {
 
       public Builder mergeFrom(gaea.RemoteConsultationIm.CurrentLoginUserInfo other) {
         if (other == gaea.RemoteConsultationIm.CurrentLoginUserInfo.getDefaultInstance()) return this;
-        if (!other.getCurrentLoginDoctorId().isEmpty()) {
-          currentLoginDoctorId_ = other.currentLoginDoctorId_;
+        if (!other.getLoginDoctorId().isEmpty()) {
+          loginDoctorId_ = other.loginDoctorId_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getCurrentLoginDoctorName().isEmpty()) {
-          currentLoginDoctorName_ = other.currentLoginDoctorName_;
+        if (!other.getLoginDoctorName().isEmpty()) {
+          loginDoctorName_ = other.loginDoctorName_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getCurrentLoginMechanismCode().isEmpty()) {
-          currentLoginMechanismCode_ = other.currentLoginMechanismCode_;
+        if (!other.getLoginMechanismCode().isEmpty()) {
+          loginMechanismCode_ = other.loginMechanismCode_;
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (!other.getCurrentLoginMechanismName().isEmpty()) {
-          currentLoginMechanismName_ = other.currentLoginMechanismName_;
+        if (!other.getLoginMechanismName().isEmpty()) {
+          loginMechanismName_ = other.loginMechanismName_;
           bitField0_ |= 0x00000008;
           onChanged();
         }
@@ -697,22 +695,22 @@ public final class RemoteConsultationIm {
                 done = true;
                 break;
               case 10: {
-                currentLoginDoctorId_ = input.readStringRequireUtf8();
+                loginDoctorId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
-                currentLoginDoctorName_ = input.readStringRequireUtf8();
+                loginDoctorName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
-                currentLoginMechanismCode_ = input.readStringRequireUtf8();
+                loginMechanismCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
-                currentLoginMechanismName_ = input.readStringRequireUtf8();
+                loginMechanismName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
@@ -733,22 +731,22 @@ public final class RemoteConsultationIm {
       }
       private int bitField0_;
 
-      private java.lang.Object currentLoginDoctorId_ = "";
+      private java.lang.Object loginDoctorId_ = "";
       /**
        * <pre>
        * 当前登录用户的医生ID（区别于前端传入的医生ID）
        * </pre>
        *
-       * <code>string currentLoginDoctorId = 1;</code>
-       * @return The currentLoginDoctorId.
+       * <code>string login_doctor_id = 1;</code>
+       * @return The loginDoctorId.
        */
-      public java.lang.String getCurrentLoginDoctorId() {
-        java.lang.Object ref = currentLoginDoctorId_;
+      public java.lang.String getLoginDoctorId() {
+        java.lang.Object ref = loginDoctorId_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          currentLoginDoctorId_ = s;
+          loginDoctorId_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -759,17 +757,17 @@ public final class RemoteConsultationIm {
        * 当前登录用户的医生ID（区别于前端传入的医生ID）
        * </pre>
        *
-       * <code>string currentLoginDoctorId = 1;</code>
-       * @return The bytes for currentLoginDoctorId.
+       * <code>string login_doctor_id = 1;</code>
+       * @return The bytes for loginDoctorId.
        */
       public com.google.protobuf.ByteString
-          getCurrentLoginDoctorIdBytes() {
-        java.lang.Object ref = currentLoginDoctorId_;
+          getLoginDoctorIdBytes() {
+        java.lang.Object ref = loginDoctorId_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          currentLoginDoctorId_ = b;
+          loginDoctorId_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -780,14 +778,14 @@ public final class RemoteConsultationIm {
        * 当前登录用户的医生ID（区别于前端传入的医生ID）
        * </pre>
        *
-       * <code>string currentLoginDoctorId = 1;</code>
-       * @param value The currentLoginDoctorId to set.
+       * <code>string login_doctor_id = 1;</code>
+       * @param value The loginDoctorId to set.
        * @return This builder for chaining.
        */
-      public Builder setCurrentLoginDoctorId(
+      public Builder setLoginDoctorId(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        currentLoginDoctorId_ = value;
+        loginDoctorId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -797,11 +795,11 @@ public final class RemoteConsultationIm {
        * 当前登录用户的医生ID（区别于前端传入的医生ID）
        * </pre>
        *
-       * <code>string currentLoginDoctorId = 1;</code>
+       * <code>string login_doctor_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCurrentLoginDoctorId() {
-        currentLoginDoctorId_ = getDefaultInstance().getCurrentLoginDoctorId();
+      public Builder clearLoginDoctorId() {
+        loginDoctorId_ = getDefaultInstance().getLoginDoctorId();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -811,36 +809,36 @@ public final class RemoteConsultationIm {
        * 当前登录用户的医生ID（区别于前端传入的医生ID）
        * </pre>
        *
-       * <code>string currentLoginDoctorId = 1;</code>
-       * @param value The bytes for currentLoginDoctorId to set.
+       * <code>string login_doctor_id = 1;</code>
+       * @param value The bytes for loginDoctorId to set.
        * @return This builder for chaining.
        */
-      public Builder setCurrentLoginDoctorIdBytes(
+      public Builder setLoginDoctorIdBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        currentLoginDoctorId_ = value;
+        loginDoctorId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
 
-      private java.lang.Object currentLoginDoctorName_ = "";
+      private java.lang.Object loginDoctorName_ = "";
       /**
        * <pre>
        * 当前登录用户的医生姓名
        * </pre>
        *
-       * <code>string currentLoginDoctorName = 2;</code>
-       * @return The currentLoginDoctorName.
+       * <code>string login_doctor_name = 2;</code>
+       * @return The loginDoctorName.
        */
-      public java.lang.String getCurrentLoginDoctorName() {
-        java.lang.Object ref = currentLoginDoctorName_;
+      public java.lang.String getLoginDoctorName() {
+        java.lang.Object ref = loginDoctorName_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          currentLoginDoctorName_ = s;
+          loginDoctorName_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -851,17 +849,17 @@ public final class RemoteConsultationIm {
        * 当前登录用户的医生姓名
        * </pre>
        *
-       * <code>string currentLoginDoctorName = 2;</code>
-       * @return The bytes for currentLoginDoctorName.
+       * <code>string login_doctor_name = 2;</code>
+       * @return The bytes for loginDoctorName.
        */
       public com.google.protobuf.ByteString
-          getCurrentLoginDoctorNameBytes() {
-        java.lang.Object ref = currentLoginDoctorName_;
+          getLoginDoctorNameBytes() {
+        java.lang.Object ref = loginDoctorName_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          currentLoginDoctorName_ = b;
+          loginDoctorName_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -872,14 +870,14 @@ public final class RemoteConsultationIm {
        * 当前登录用户的医生姓名
        * </pre>
        *
-       * <code>string currentLoginDoctorName = 2;</code>
-       * @param value The currentLoginDoctorName to set.
+       * <code>string login_doctor_name = 2;</code>
+       * @param value The loginDoctorName to set.
        * @return This builder for chaining.
        */
-      public Builder setCurrentLoginDoctorName(
+      public Builder setLoginDoctorName(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        currentLoginDoctorName_ = value;
+        loginDoctorName_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -889,11 +887,11 @@ public final class RemoteConsultationIm {
        * 当前登录用户的医生姓名
        * </pre>
        *
-       * <code>string currentLoginDoctorName = 2;</code>
+       * <code>string login_doctor_name = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCurrentLoginDoctorName() {
-        currentLoginDoctorName_ = getDefaultInstance().getCurrentLoginDoctorName();
+      public Builder clearLoginDoctorName() {
+        loginDoctorName_ = getDefaultInstance().getLoginDoctorName();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -903,36 +901,36 @@ public final class RemoteConsultationIm {
        * 当前登录用户的医生姓名
        * </pre>
        *
-       * <code>string currentLoginDoctorName = 2;</code>
-       * @param value The bytes for currentLoginDoctorName to set.
+       * <code>string login_doctor_name = 2;</code>
+       * @param value The bytes for loginDoctorName to set.
        * @return This builder for chaining.
        */
-      public Builder setCurrentLoginDoctorNameBytes(
+      public Builder setLoginDoctorNameBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        currentLoginDoctorName_ = value;
+        loginDoctorName_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
 
-      private java.lang.Object currentLoginMechanismCode_ = "";
+      private java.lang.Object loginMechanismCode_ = "";
       /**
        * <pre>
        * 当前登录用户所属机构代码
        * </pre>
        *
-       * <code>string currentLoginMechanismCode = 3;</code>
-       * @return The currentLoginMechanismCode.
+       * <code>string login_mechanism_code = 3;</code>
+       * @return The loginMechanismCode.
        */
-      public java.lang.String getCurrentLoginMechanismCode() {
-        java.lang.Object ref = currentLoginMechanismCode_;
+      public java.lang.String getLoginMechanismCode() {
+        java.lang.Object ref = loginMechanismCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          currentLoginMechanismCode_ = s;
+          loginMechanismCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -943,17 +941,17 @@ public final class RemoteConsultationIm {
        * 当前登录用户所属机构代码
        * </pre>
        *
-       * <code>string currentLoginMechanismCode = 3;</code>
-       * @return The bytes for currentLoginMechanismCode.
+       * <code>string login_mechanism_code = 3;</code>
+       * @return The bytes for loginMechanismCode.
        */
       public com.google.protobuf.ByteString
-          getCurrentLoginMechanismCodeBytes() {
-        java.lang.Object ref = currentLoginMechanismCode_;
+          getLoginMechanismCodeBytes() {
+        java.lang.Object ref = loginMechanismCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          currentLoginMechanismCode_ = b;
+          loginMechanismCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -964,14 +962,14 @@ public final class RemoteConsultationIm {
        * 当前登录用户所属机构代码
        * </pre>
        *
-       * <code>string currentLoginMechanismCode = 3;</code>
-       * @param value The currentLoginMechanismCode to set.
+       * <code>string login_mechanism_code = 3;</code>
+       * @param value The loginMechanismCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCurrentLoginMechanismCode(
+      public Builder setLoginMechanismCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        currentLoginMechanismCode_ = value;
+        loginMechanismCode_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -981,11 +979,11 @@ public final class RemoteConsultationIm {
        * 当前登录用户所属机构代码
        * </pre>
        *
-       * <code>string currentLoginMechanismCode = 3;</code>
+       * <code>string login_mechanism_code = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCurrentLoginMechanismCode() {
-        currentLoginMechanismCode_ = getDefaultInstance().getCurrentLoginMechanismCode();
+      public Builder clearLoginMechanismCode() {
+        loginMechanismCode_ = getDefaultInstance().getLoginMechanismCode();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -995,36 +993,36 @@ public final class RemoteConsultationIm {
        * 当前登录用户所属机构代码
        * </pre>
        *
-       * <code>string currentLoginMechanismCode = 3;</code>
-       * @param value The bytes for currentLoginMechanismCode to set.
+       * <code>string login_mechanism_code = 3;</code>
+       * @param value The bytes for loginMechanismCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCurrentLoginMechanismCodeBytes(
+      public Builder setLoginMechanismCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        currentLoginMechanismCode_ = value;
+        loginMechanismCode_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
 
-      private java.lang.Object currentLoginMechanismName_ = "";
+      private java.lang.Object loginMechanismName_ = "";
       /**
        * <pre>
        * 当前登录用户所属机构名称
        * </pre>
        *
-       * <code>string currentLoginMechanismName = 4;</code>
-       * @return The currentLoginMechanismName.
+       * <code>string login_mechanism_name = 4;</code>
+       * @return The loginMechanismName.
        */
-      public java.lang.String getCurrentLoginMechanismName() {
-        java.lang.Object ref = currentLoginMechanismName_;
+      public java.lang.String getLoginMechanismName() {
+        java.lang.Object ref = loginMechanismName_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          currentLoginMechanismName_ = s;
+          loginMechanismName_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -1035,17 +1033,17 @@ public final class RemoteConsultationIm {
        * 当前登录用户所属机构名称
        * </pre>
        *
-       * <code>string currentLoginMechanismName = 4;</code>
-       * @return The bytes for currentLoginMechanismName.
+       * <code>string login_mechanism_name = 4;</code>
+       * @return The bytes for loginMechanismName.
        */
       public com.google.protobuf.ByteString
-          getCurrentLoginMechanismNameBytes() {
-        java.lang.Object ref = currentLoginMechanismName_;
+          getLoginMechanismNameBytes() {
+        java.lang.Object ref = loginMechanismName_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          currentLoginMechanismName_ = b;
+          loginMechanismName_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -1056,14 +1054,14 @@ public final class RemoteConsultationIm {
        * 当前登录用户所属机构名称
        * </pre>
        *
-       * <code>string currentLoginMechanismName = 4;</code>
-       * @param value The currentLoginMechanismName to set.
+       * <code>string login_mechanism_name = 4;</code>
+       * @param value The loginMechanismName to set.
        * @return This builder for chaining.
        */
-      public Builder setCurrentLoginMechanismName(
+      public Builder setLoginMechanismName(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        currentLoginMechanismName_ = value;
+        loginMechanismName_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -1073,11 +1071,11 @@ public final class RemoteConsultationIm {
        * 当前登录用户所属机构名称
        * </pre>
        *
-       * <code>string currentLoginMechanismName = 4;</code>
+       * <code>string login_mechanism_name = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCurrentLoginMechanismName() {
-        currentLoginMechanismName_ = getDefaultInstance().getCurrentLoginMechanismName();
+      public Builder clearLoginMechanismName() {
+        loginMechanismName_ = getDefaultInstance().getLoginMechanismName();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -1087,15 +1085,15 @@ public final class RemoteConsultationIm {
        * 当前登录用户所属机构名称
        * </pre>
        *
-       * <code>string currentLoginMechanismName = 4;</code>
-       * @param value The bytes for currentLoginMechanismName to set.
+       * <code>string login_mechanism_name = 4;</code>
+       * @param value The bytes for loginMechanismName to set.
        * @return This builder for chaining.
        */
-      public Builder setCurrentLoginMechanismNameBytes(
+      public Builder setLoginMechanismNameBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        currentLoginMechanismName_ = value;
+        loginMechanismName_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -10625,69 +10623,68 @@ public final class RemoteConsultationIm {
     java.lang.String[] descriptorData = {
       "\n!gaea/remote_consultation_im.proto\022\004gae" +
       "a\032\033google/protobuf/empty.proto\032\034google/a" +
-      "pi/annotations.proto\"\232\001\n\024CurrentLoginUse" +
-      "rInfo\022\034\n\024currentLoginDoctorId\030\001 \001(\t\022\036\n\026c" +
-      "urrentLoginDoctorName\030\002 \001(\t\022!\n\031currentLo" +
-      "ginMechanismCode\030\003 \001(\t\022!\n\031currentLoginMe" +
-      "chanismName\030\004 \001(\t\"O\n\020GetImSignRequest\022;\n" +
-      "\027current_login_user_info\030\001 \001(\0132\032.gaea.Cu" +
-      "rrentLoginUserInfo\"$\n\021GetImSignResponse\022" +
-      "\017\n\007im_sign\030\001 \001(\t\"\204\001\n\030StartConsultationRe" +
-      "quest\022;\n\027current_login_user_info\030\001 \001(\0132\032" +
-      ".gaea.CurrentLoginUserInfo\022\027\n\017consultati" +
-      "on_id\030\002 \001(\t\022\022\n\ndoctor_ids\030\003 \003(\t\"+\n\031Start" +
-      "ConsultationResponse\022\016\n\006result\030\001 \001(\t\"\202\001\n" +
-      "\027JoinConsultationRequest\022;\n\027current_logi" +
-      "n_user_info\030\001 \001(\0132\032.gaea.CurrentLoginUse" +
-      "rInfo\022\027\n\017consultation_id\030\002 \001(\t\022\021\n\tdoctor" +
-      "_id\030\003 \001(\t\"*\n\030JoinConsultationResponse\022\016\n" +
-      "\006result\030\001 \001(\t\"n\n\026EndConsultationRequest\022" +
-      ";\n\027current_login_user_info\030\001 \001(\0132\032.gaea." +
-      "CurrentLoginUserInfo\022\027\n\017consultation_id\030" +
-      "\002 \001(\t\")\n\027EndConsultationResponse\022\016\n\006resu" +
-      "lt\030\001 \001(\t\"v\n\036GetSummaryConfirmStatusReque" +
-      "st\022;\n\027current_login_user_info\030\001 \001(\0132\032.ga" +
-      "ea.CurrentLoginUserInfo\022\027\n\017consultation_" +
-      "id\030\002 \001(\t\"1\n\037GetSummaryConfirmStatusRespo" +
-      "nse\022\016\n\006status\030\001 \001(\005\"<\n!GetConsultationSu" +
-      "mmaryInfoRequest\022\027\n\017consultation_id\030\001 \001(" +
-      "\t\"T\n\"GetConsultationSummaryInfoResponse\022" +
-      "\027\n\017consultation_id\030\001 \001(\t\022\025\n\routpatient_n" +
-      "o\030\002 \001(\t\"\224\001\n\036SendConsultationSummaryReque" +
-      "st\022;\n\027current_login_user_info\030\001 \001(\0132\032.ga" +
-      "ea.CurrentLoginUserInfo\022\027\n\017consultation_" +
-      "id\030\002 \001(\t\022\034\n\024consultation_summary\030\003 \001(\t\"2" +
-      "\n\037SendConsultationSummaryResponse\022\017\n\007suc" +
-      "cess\030\001 \001(\0102\257\010\n\033RemoteConsultationImServi" +
-      "ce\022h\n\tGetImSign\022\026.gaea.GetImSignRequest\032" +
-      "\027.gaea.GetImSignResponse\"*\202\323\344\223\002$\022\"/v1/re" +
-      "moteConsultationIm/getImSign\022\213\001\n\021StartCo" +
-      "nsultation\022\036.gaea.StartConsultationReque" +
-      "st\032\037.gaea.StartConsultationResponse\"5\202\323\344" +
-      "\223\002/\"*/v1/remoteConsultationIm/startConsu" +
-      "ltation:\001*\022\207\001\n\020JoinConsultation\022\035.gaea.J" +
-      "oinConsultationRequest\032\036.gaea.JoinConsul" +
-      "tationResponse\"4\202\323\344\223\002.\")/v1/remoteConsul" +
-      "tationIm/joinConsultation:\001*\022\203\001\n\017EndCons" +
-      "ultation\022\034.gaea.EndConsultationRequest\032\035" +
-      ".gaea.EndConsultationResponse\"3\202\323\344\223\002-\"(/" +
-      "v1/remoteConsultationIm/endConsultation:" +
-      "\001*\022\240\001\n\027GetSummaryConfirmStatus\022$.gaea.Ge" +
-      "tSummaryConfirmStatusRequest\032%.gaea.GetS" +
-      "ummaryConfirmStatusResponse\"8\202\323\344\223\0022\0220/v1" +
-      "/remoteConsultationIm/getSummaryConfirmS" +
-      "tatus\022\276\001\n\032GetConsultationSummaryInfo\022\'.g" +
-      "aea.GetConsultationSummaryInfoRequest\032(." +
-      "gaea.GetConsultationSummaryInfoResponse\"" +
-      "M\202\323\344\223\002G\022E/v1/remoteConsultationIm/getCon" +
-      "sultationSummaryInfo/{consultation_id}\022\243" +
-      "\001\n\027SendConsultationSummary\022$.gaea.SendCo" +
-      "nsultationSummaryRequest\032%.gaea.SendCons" +
-      "ultationSummaryResponse\";\202\323\344\223\0025\"0/v1/rem" +
-      "oteConsultationIm/sendConsultationSummar" +
-      "y:\001*BD\n\004gaeaB\024RemoteConsultationImZ&gitl" +
-      "ab.yzygs.com/physician/idl/go/gaeab\006prot" +
-      "o3"
+      "pi/annotations.proto\"\206\001\n\024CurrentLoginUse" +
+      "rInfo\022\027\n\017login_doctor_id\030\001 \001(\t\022\031\n\021login_" +
+      "doctor_name\030\002 \001(\t\022\034\n\024login_mechanism_cod" +
+      "e\030\003 \001(\t\022\034\n\024login_mechanism_name\030\004 \001(\t\"O\n" +
+      "\020GetImSignRequest\022;\n\027current_login_user_" +
+      "info\030\001 \001(\0132\032.gaea.CurrentLoginUserInfo\"$" +
+      "\n\021GetImSignResponse\022\017\n\007im_sign\030\001 \001(\t\"\204\001\n" +
+      "\030StartConsultationRequest\022;\n\027current_log" +
+      "in_user_info\030\001 \001(\0132\032.gaea.CurrentLoginUs" +
+      "erInfo\022\027\n\017consultation_id\030\002 \001(\t\022\022\n\ndocto" +
+      "r_ids\030\003 \003(\t\"+\n\031StartConsultationResponse" +
+      "\022\016\n\006result\030\001 \001(\t\"\202\001\n\027JoinConsultationReq" +
+      "uest\022;\n\027current_login_user_info\030\001 \001(\0132\032." +
+      "gaea.CurrentLoginUserInfo\022\027\n\017consultatio" +
+      "n_id\030\002 \001(\t\022\021\n\tdoctor_id\030\003 \001(\t\"*\n\030JoinCon" +
+      "sultationResponse\022\016\n\006result\030\001 \001(\t\"n\n\026End" +
+      "ConsultationRequest\022;\n\027current_login_use" +
+      "r_info\030\001 \001(\0132\032.gaea.CurrentLoginUserInfo" +
+      "\022\027\n\017consultation_id\030\002 \001(\t\")\n\027EndConsulta" +
+      "tionResponse\022\016\n\006result\030\001 \001(\t\"v\n\036GetSumma" +
+      "ryConfirmStatusRequest\022;\n\027current_login_" +
+      "user_info\030\001 \001(\0132\032.gaea.CurrentLoginUserI" +
+      "nfo\022\027\n\017consultation_id\030\002 \001(\t\"1\n\037GetSumma" +
+      "ryConfirmStatusResponse\022\016\n\006status\030\001 \001(\005\"" +
+      "<\n!GetConsultationSummaryInfoRequest\022\027\n\017" +
+      "consultation_id\030\001 \001(\t\"T\n\"GetConsultation" +
+      "SummaryInfoResponse\022\027\n\017consultation_id\030\001" +
+      " \001(\t\022\025\n\routpatient_no\030\002 \001(\t\"\224\001\n\036SendCons" +
+      "ultationSummaryRequest\022;\n\027current_login_" +
+      "user_info\030\001 \001(\0132\032.gaea.CurrentLoginUserI" +
+      "nfo\022\027\n\017consultation_id\030\002 \001(\t\022\034\n\024consulta" +
+      "tion_summary\030\003 \001(\t\"2\n\037SendConsultationSu" +
+      "mmaryResponse\022\017\n\007success\030\001 \001(\0102\257\010\n\033Remot" +
+      "eConsultationImService\022h\n\tGetImSign\022\026.ga" +
+      "ea.GetImSignRequest\032\027.gaea.GetImSignResp" +
+      "onse\"*\202\323\344\223\002$\022\"/v1/remoteConsultationIm/g" +
+      "etImSign\022\213\001\n\021StartConsultation\022\036.gaea.St" +
+      "artConsultationRequest\032\037.gaea.StartConsu" +
+      "ltationResponse\"5\202\323\344\223\002/\"*/v1/remoteConsu" +
+      "ltationIm/startConsultation:\001*\022\207\001\n\020JoinC" +
+      "onsultation\022\035.gaea.JoinConsultationReque" +
+      "st\032\036.gaea.JoinConsultationResponse\"4\202\323\344\223" +
+      "\002.\")/v1/remoteConsultationIm/joinConsult" +
+      "ation:\001*\022\203\001\n\017EndConsultation\022\034.gaea.EndC" +
+      "onsultationRequest\032\035.gaea.EndConsultatio" +
+      "nResponse\"3\202\323\344\223\002-\"(/v1/remoteConsultatio" +
+      "nIm/endConsultation:\001*\022\240\001\n\027GetSummaryCon" +
+      "firmStatus\022$.gaea.GetSummaryConfirmStatu" +
+      "sRequest\032%.gaea.GetSummaryConfirmStatusR" +
+      "esponse\"8\202\323\344\223\0022\0220/v1/remoteConsultationI" +
+      "m/getSummaryConfirmStatus\022\276\001\n\032GetConsult" +
+      "ationSummaryInfo\022\'.gaea.GetConsultationS" +
+      "ummaryInfoRequest\032(.gaea.GetConsultation" +
+      "SummaryInfoResponse\"M\202\323\344\223\002G\022E/v1/remoteC" +
+      "onsultationIm/getConsultationSummaryInfo" +
+      "/{consultation_id}\022\243\001\n\027SendConsultationS" +
+      "ummary\022$.gaea.SendConsultationSummaryReq" +
+      "uest\032%.gaea.SendConsultationSummaryRespo" +
+      "nse\";\202\323\344\223\0025\"0/v1/remoteConsultationIm/se" +
+      "ndConsultationSummary:\001*BD\n\004gaeaB\024Remote" +
+      "ConsultationImZ&gitlab.yzygs.com/physici" +
+      "an/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10700,7 +10697,7 @@ public final class RemoteConsultationIm {
     internal_static_gaea_CurrentLoginUserInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_CurrentLoginUserInfo_descriptor,
-        new java.lang.String[] { "CurrentLoginDoctorId", "CurrentLoginDoctorName", "CurrentLoginMechanismCode", "CurrentLoginMechanismName", });
+        new java.lang.String[] { "LoginDoctorId", "LoginDoctorName", "LoginMechanismCode", "LoginMechanismName", });
     internal_static_gaea_GetImSignRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_gaea_GetImSignRequest_fieldAccessorTable = new

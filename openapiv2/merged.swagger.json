@@ -22317,28 +22317,28 @@
 					{
 						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginDoctorId",
+						"name": "current_login_user_info.login_doctor_id",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户的医生姓名",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginDoctorName",
+						"name": "current_login_user_info.login_doctor_name",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构代码",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginMechanismCode",
+						"name": "current_login_user_info.login_mechanism_code",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构名称",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginMechanismName",
+						"name": "current_login_user_info.login_mechanism_name",
 						"required": false,
 						"type": "string"
 					}
@@ -22370,28 +22370,28 @@
 					{
 						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginDoctorId",
+						"name": "current_login_user_info.login_doctor_id",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户的医生姓名",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginDoctorName",
+						"name": "current_login_user_info.login_doctor_name",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构代码",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginMechanismCode",
+						"name": "current_login_user_info.login_mechanism_code",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构名称",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginMechanismName",
+						"name": "current_login_user_info.login_mechanism_name",
 						"required": false,
 						"type": "string"
 					}
@@ -22423,28 +22423,28 @@
 					{
 						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginDoctorId",
+						"name": "current_login_user_info.login_doctor_id",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户的医生姓名",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginDoctorName",
+						"name": "current_login_user_info.login_doctor_name",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构代码",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginMechanismCode",
+						"name": "current_login_user_info.login_mechanism_code",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构名称",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginMechanismName",
+						"name": "current_login_user_info.login_mechanism_name",
 						"required": false,
 						"type": "string"
 					}
@@ -22551,28 +22551,28 @@
 					{
 						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginDoctorId",
+						"name": "current_login_user_info.login_doctor_id",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户的医生姓名",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginDoctorName",
+						"name": "current_login_user_info.login_doctor_name",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构代码",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginMechanismCode",
+						"name": "current_login_user_info.login_mechanism_code",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构名称",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginMechanismName",
+						"name": "current_login_user_info.login_mechanism_name",
 						"required": false,
 						"type": "string"
 					}
@@ -22647,28 +22647,28 @@
 					{
 						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginDoctorId",
+						"name": "current_login_user_info.login_doctor_id",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户的医生姓名",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginDoctorName",
+						"name": "current_login_user_info.login_doctor_name",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构代码",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginMechanismCode",
+						"name": "current_login_user_info.login_mechanism_code",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构名称",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginMechanismName",
+						"name": "current_login_user_info.login_mechanism_name",
 						"required": false,
 						"type": "string"
 					}
@@ -22838,28 +22838,28 @@
 					{
 						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginDoctorId",
+						"name": "current_login_user_info.login_doctor_id",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户的医生姓名",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginDoctorName",
+						"name": "current_login_user_info.login_doctor_name",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构代码",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginMechanismCode",
+						"name": "current_login_user_info.login_mechanism_code",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构名称",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginMechanismName",
+						"name": "current_login_user_info.login_mechanism_name",
 						"required": false,
 						"type": "string"
 					}
@@ -22891,28 +22891,28 @@
 					{
 						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginDoctorId",
+						"name": "current_login_user_info.login_doctor_id",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户的医生姓名",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginDoctorName",
+						"name": "current_login_user_info.login_doctor_name",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构代码",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginMechanismCode",
+						"name": "current_login_user_info.login_mechanism_code",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "当前登录用户所属机构名称",
 						"in": "query",
-						"name": "current_login_user_info.currentLoginMechanismName",
+						"name": "current_login_user_info.login_mechanism_name",
 						"required": false,
 						"type": "string"
 					},
@@ -37157,24 +37157,24 @@
 		},
 		"gaeaCurrentLoginUserInfo": {
 			"properties": {
-				"currentLoginDoctorId": {
+				"login_doctor_id": {
 					"title": "当前登录用户的医生ID（区别于前端传入的医生ID）",
 					"type": "string"
 				},
-				"currentLoginDoctorName": {
+				"login_doctor_name": {
 					"title": "当前登录用户的医生姓名",
 					"type": "string"
 				},
-				"currentLoginMechanismCode": {
+				"login_mechanism_code": {
 					"title": "当前登录用户所属机构代码",
 					"type": "string"
 				},
-				"currentLoginMechanismName": {
+				"login_mechanism_name": {
 					"title": "当前登录用户所属机构名称",
 					"type": "string"
 				}
 			},
-			"title": "*\n当前登录用户信息DTO",
+			"title": "当前登录用户信息DTO",
 			"type": "object"
 		},
 		"gaeaDefaultConfigResponse": {
