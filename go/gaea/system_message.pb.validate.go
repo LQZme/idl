@@ -285,20 +285,40 @@ func (m *SystemMessageResponse) validate(all bool) error {
 
 	var errors []error
 
-	if m.Id != nil {
-		// no validation rules for Id
-	}
+	// no validation rules for Total
 
-	if m.Title != nil {
-		// no validation rules for Title
-	}
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
 
-	if m.Content != nil {
-		// no validation rules for Content
-	}
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, SystemMessageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, SystemMessageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return SystemMessageResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
 
-	if m.IsRead != nil {
-		// no validation rules for IsRead
 	}
 
 	if len(errors) > 0 {
@@ -380,3 +400,121 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = SystemMessageResponseValidationError{}
+
+// Validate checks the field values on SystemMessageItem with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *SystemMessageItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SystemMessageItem with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SystemMessageItemMultiError, or nil if none found.
+func (m *SystemMessageItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SystemMessageItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if m.Id != nil {
+		// no validation rules for Id
+	}
+
+	if m.Title != nil {
+		// no validation rules for Title
+	}
+
+	if m.Content != nil {
+		// no validation rules for Content
+	}
+
+	if m.IsRead != nil {
+		// no validation rules for IsRead
+	}
+
+	if len(errors) > 0 {
+		return SystemMessageItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// SystemMessageItemMultiError is an error wrapping multiple validation errors
+// returned by SystemMessageItem.ValidateAll() if the designated constraints
+// aren't met.
+type SystemMessageItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SystemMessageItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SystemMessageItemMultiError) AllErrors() []error { return m }
+
+// SystemMessageItemValidationError is the validation error returned by
+// SystemMessageItem.Validate if the designated constraints aren't met.
+type SystemMessageItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SystemMessageItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SystemMessageItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SystemMessageItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SystemMessageItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SystemMessageItemValidationError) ErrorName() string {
+	return "SystemMessageItemValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SystemMessageItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSystemMessageItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SystemMessageItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SystemMessageItemValidationError{}
