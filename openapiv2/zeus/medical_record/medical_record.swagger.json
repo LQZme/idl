@@ -1115,7 +1115,23 @@
         "audit_status": {
           "type": "string",
           "format": "int64",
-          "title": "审核状态"
+          "title": "审核状态：1-审核中，2-审核成功，3审核失败"
+        },
+        "audit_mechanism_code": {
+          "type": "string",
+          "title": "审核机构code"
+        },
+        "audit_mechanism_name": {
+          "type": "string",
+          "title": "审核机构名称"
+        },
+        "audit_remark": {
+          "type": "string",
+          "title": "审核备注"
+        },
+        "audit_fail_reason": {
+          "type": "string",
+          "title": "审核失败原因"
         }
       },
       "title": "病历"
