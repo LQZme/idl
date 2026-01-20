@@ -87,7 +87,7 @@ service RemoteConsultationService {
 
 
 // 当前登录用户信息DTO
-message CurrentLoginUserInfo {
+message LoginUserInfo {
   // 当前登录用户的医生ID（区别于前端传入的医生ID）
   string login_doctor_id = 1;
 
@@ -112,7 +112,7 @@ message RemoteConsultationApplyRequest {
   // 会诊机构codes
   repeated string mechanism_codes = 4;
   // 当前登录用户信息
-  CurrentLoginUserInfo current_login_user_info = 5;
+   LoginUserInfo  login_user_info = 5;
 }
 
 // 申请会诊--响应dto
@@ -125,7 +125,7 @@ message RemoteConsultationApplyResponse {
 // 获取会诊机构列表--请求dto
 message GetConsultationMechanismsRequest {
   // 当前登录用户信息
-  CurrentLoginUserInfo current_login_user_info = 1;
+   LoginUserInfo  login_user_info = 1;
 }
 
 // 机构列表--响应dto
@@ -141,7 +141,7 @@ message ConsultationMechanismList {
 // 就诊记录列表--请求dto
 message GetMedicalRecordsRequest {
   // 当前登录用户信息
-  CurrentLoginUserInfo current_login_user_info = 1;
+   LoginUserInfo  login_user_info = 1;
 }
 
 // 就诊记录列表--响应dto
@@ -166,7 +166,7 @@ message RevokeRemoteConsultationRequest {
   // 撤销原因
   string revoke_reason = 2;
   // 当前登录用户信息
-  CurrentLoginUserInfo current_login_user_info = 3;
+   LoginUserInfo  login_user_info = 3;
 }
 
 // 撤销远程会诊响应
@@ -188,7 +188,7 @@ message ApplyRemoteConsultationPageQueryRequest {
   // 会诊状态(1:未开始,2:进行中,3:已撤销,4:已结束)
   int32 status = 6;
   // 当前登录用户信息
-  CurrentLoginUserInfo current_login_user_info = 7;
+   LoginUserInfo  login_user_info = 7;
 }
 
 // 会诊发起端--会诊信息列表分页查询返回
@@ -240,7 +240,7 @@ message ParticipatingRemoteConsultationPageQueryRequest {
   // 状态(0:未开始,1:进行中,2:已撤销,3:已结束)
   int32 status = 6;
   // 当前登录用户信息
-  CurrentLoginUserInfo current_login_user_info = 7;
+   LoginUserInfo  login_user_info = 7;
 }
 
 // 会诊参与端--会诊信息列表分页查询返回
@@ -331,7 +331,7 @@ message ApplyDoctorRespVO {
 
 // 申请医生列表请求
 message GetApplyDoctorsRequest {
-  CurrentLoginUserInfo current_login_user_info = 1;
+   LoginUserInfo  login_user_info = 1;
 }
 
 // 申请医生列表响应
