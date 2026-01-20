@@ -68,7 +68,7 @@ service RemoteConsultationImService {
 
 
 // 当前登录用户信息DTO
-message LoginUserInfo {
+message ImLoginUserInfo {
   // 当前登录用户的医生ID（区别于前端传入的医生ID）
   string login_doctor_id = 1;
 
@@ -84,7 +84,7 @@ message LoginUserInfo {
 
 // 获取IM签名请求
 message GetImSignRequest {
-   LoginUserInfo login_user_info = 1;
+   ImLoginUserInfo im_login_user_info = 1;
 }
 
 // 获取IM签名响应
@@ -94,7 +94,7 @@ message GetImSignResponse {
 
 // 开始会诊请求
 message StartConsultationRequest {
-   LoginUserInfo login_user_info = 1;
+   ImLoginUserInfo im_login_user_info = 1;
   string consultation_id = 2;
   repeated string doctor_ids = 3;
 }
@@ -106,7 +106,7 @@ message StartConsultationResponse {
 
 // 加入会诊请求
 message JoinConsultationRequest {
-   LoginUserInfo login_user_info = 1;
+   ImLoginUserInfo im_login_user_info = 1;
   string consultation_id = 2;
   string doctor_id = 3;
 }
@@ -118,7 +118,7 @@ message JoinConsultationResponse {
 
 // 结束会诊请求
 message EndConsultationRequest {
-   LoginUserInfo login_user_info = 1;
+   ImLoginUserInfo im_login_user_info = 1;
   string consultation_id = 2;
 }
 
@@ -129,7 +129,7 @@ message EndConsultationResponse {
 
 // 获取会诊小结确认状态请求
 message GetSummaryConfirmStatusRequest {
-   LoginUserInfo login_user_info = 1;
+   ImLoginUserInfo im_login_user_info = 1;
   string consultation_id = 2;
 }
 
@@ -151,7 +151,7 @@ message GetConsultationSummaryInfoResponse {
 
 // 发送会诊小结请求
 message SendConsultationSummaryRequest {
-   LoginUserInfo login_user_info = 1;
+   ImLoginUserInfo im_login_user_info = 1;
   string consultation_id = 2;
   string consultation_summary = 3;
 }
