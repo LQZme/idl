@@ -11,7 +11,6 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -25,10 +24,10 @@ const _ = grpc.SupportPackageIsVersion7
 type RemoteConsultationServiceClient interface {
 	// 申请会诊
 	ApplyRemoteConsultation(ctx context.Context, in *RemoteConsultationApplyRequest, opts ...grpc.CallOption) (*RemoteConsultationApplyResponse, error)
-	// 机构列表（除了自身这个机构本身）
-	GetConsultationMechanisms(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*RemoteConsultationOrgListResponse, error)
+	// 获取机构列表（申请方查参会机构列表，参会方查申请机构列表）
+	GetConsultationMechanisms(ctx context.Context, in *GetConsultationMechanismsRequest, opts ...grpc.CallOption) (*RemoteConsultationOrgListResponse, error)
 	// 就诊记录列表
-	GetMedicalRecords(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*GetMedicalRecordsResponse, error)
+	GetMedicalRecords(ctx context.Context, in *GetMedicalRecordsRequest, opts ...grpc.CallOption) (*GetMedicalRecordsResponse, error)
 	// 撤销会诊
 	RevokeRemoteConsultation(ctx context.Context, in *RevokeRemoteConsultationRequest, opts ...grpc.CallOption) (*RevokeRemoteConsultationResponse, error)
 	// 会诊发起端--会诊信息列表分页查询
@@ -41,6 +40,8 @@ type RemoteConsultationServiceClient interface {
 	ExistUnfinishedConsultation(ctx context.Context, in *ExistUnfinishedConsultationRequest, opts ...grpc.CallOption) (*ExistUnfinishedConsultationResponse, error)
 	// 检查是否已发送会诊小结
 	IsSentConsultationSummary(ctx context.Context, in *IsSentConsultationSummaryRequest, opts ...grpc.CallOption) (*IsSentConsultationSummaryResponse, error)
+	// 申请医生列表
+	GetApplyDoctors(ctx context.Context, in *GetApplyDoctorsRequest, opts ...grpc.CallOption) (*GetApplyDoctorsResponse, error)
 }
 
 type remoteConsultationServiceClient struct {
@@ -60,7 +61,7 @@ func (c *remoteConsultationServiceClient) ApplyRemoteConsultation(ctx context.Co
 	return out, nil
 }
 
-func (c *remoteConsultationServiceClient) GetConsultationMechanisms(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*RemoteConsultationOrgListResponse, error) {
+func (c *remoteConsultationServiceClient) GetConsultationMechanisms(ctx context.Context, in *GetConsultationMechanismsRequest, opts ...grpc.CallOption) (*RemoteConsultationOrgListResponse, error) {
 	out := new(RemoteConsultationOrgListResponse)
 	err := c.cc.Invoke(ctx, "/gaea.RemoteConsultationService/GetConsultationMechanisms", in, out, opts...)
 	if err != nil {
@@ -69,7 +70,7 @@ func (c *remoteConsultationServiceClient) GetConsultationMechanisms(ctx context.
 	return out, nil
 }
 
-func (c *remoteConsultationServiceClient) GetMedicalRecords(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*GetMedicalRecordsResponse, error) {
+func (c *remoteConsultationServiceClient) GetMedicalRecords(ctx context.Context, in *GetMedicalRecordsRequest, opts ...grpc.CallOption) (*GetMedicalRecordsResponse, error) {
 	out := new(GetMedicalRecordsResponse)
 	err := c.cc.Invoke(ctx, "/gaea.RemoteConsultationService/GetMedicalRecords", in, out, opts...)
 	if err != nil {
@@ -132,16 +133,25 @@ func (c *remoteConsultationServiceClient) IsSentConsultationSummary(ctx context.
 	return out, nil
 }
 
+func (c *remoteConsultationServiceClient) GetApplyDoctors(ctx context.Context, in *GetApplyDoctorsRequest, opts ...grpc.CallOption) (*GetApplyDoctorsResponse, error) {
+	out := new(GetApplyDoctorsResponse)
+	err := c.cc.Invoke(ctx, "/gaea.RemoteConsultationService/GetApplyDoctors", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // RemoteConsultationServiceServer is the server API for RemoteConsultationService service.
 // All implementations must embed UnimplementedRemoteConsultationServiceServer
 // for forward compatibility
 type RemoteConsultationServiceServer interface {
 	// 申请会诊
 	ApplyRemoteConsultation(context.Context, *RemoteConsultationApplyRequest) (*RemoteConsultationApplyResponse, error)
-	// 机构列表（除了自身这个机构本身）
-	GetConsultationMechanisms(context.Context, *emptypb.Empty) (*RemoteConsultationOrgListResponse, error)
+	// 获取机构列表（申请方查参会机构列表，参会方查申请机构列表）
+	GetConsultationMechanisms(context.Context, *GetConsultationMechanismsRequest) (*RemoteConsultationOrgListResponse, error)
 	// 就诊记录列表
-	GetMedicalRecords(context.Context, *emptypb.Empty) (*GetMedicalRecordsResponse, error)
+	GetMedicalRecords(context.Context, *GetMedicalRecordsRequest) (*GetMedicalRecordsResponse, error)
 	// 撤销会诊
 	RevokeRemoteConsultation(context.Context, *RevokeRemoteConsultationRequest) (*RevokeRemoteConsultationResponse, error)
 	// 会诊发起端--会诊信息列表分页查询
@@ -154,6 +164,8 @@ type RemoteConsultationServiceServer interface {
 	ExistUnfinishedConsultation(context.Context, *ExistUnfinishedConsultationRequest) (*ExistUnfinishedConsultationResponse, error)
 	// 检查是否已发送会诊小结
 	IsSentConsultationSummary(context.Context, *IsSentConsultationSummaryRequest) (*IsSentConsultationSummaryResponse, error)
+	// 申请医生列表
+	GetApplyDoctors(context.Context, *GetApplyDoctorsRequest) (*GetApplyDoctorsResponse, error)
 	mustEmbedUnimplementedRemoteConsultationServiceServer()
 }
 
@@ -164,10 +176,10 @@ type UnimplementedRemoteConsultationServiceServer struct {
 func (UnimplementedRemoteConsultationServiceServer) ApplyRemoteConsultation(context.Context, *RemoteConsultationApplyRequest) (*RemoteConsultationApplyResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ApplyRemoteConsultation not implemented")
 }
-func (UnimplementedRemoteConsultationServiceServer) GetConsultationMechanisms(context.Context, *emptypb.Empty) (*RemoteConsultationOrgListResponse, error) {
+func (UnimplementedRemoteConsultationServiceServer) GetConsultationMechanisms(context.Context, *GetConsultationMechanismsRequest) (*RemoteConsultationOrgListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetConsultationMechanisms not implemented")
 }
-func (UnimplementedRemoteConsultationServiceServer) GetMedicalRecords(context.Context, *emptypb.Empty) (*GetMedicalRecordsResponse, error) {
+func (UnimplementedRemoteConsultationServiceServer) GetMedicalRecords(context.Context, *GetMedicalRecordsRequest) (*GetMedicalRecordsResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetMedicalRecords not implemented")
 }
 func (UnimplementedRemoteConsultationServiceServer) RevokeRemoteConsultation(context.Context, *RevokeRemoteConsultationRequest) (*RevokeRemoteConsultationResponse, error) {
@@ -187,6 +199,9 @@ func (UnimplementedRemoteConsultationServiceServer) ExistUnfinishedConsultation(
 }
 func (UnimplementedRemoteConsultationServiceServer) IsSentConsultationSummary(context.Context, *IsSentConsultationSummaryRequest) (*IsSentConsultationSummaryResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method IsSentConsultationSummary not implemented")
+}
+func (UnimplementedRemoteConsultationServiceServer) GetApplyDoctors(context.Context, *GetApplyDoctorsRequest) (*GetApplyDoctorsResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetApplyDoctors not implemented")
 }
 func (UnimplementedRemoteConsultationServiceServer) mustEmbedUnimplementedRemoteConsultationServiceServer() {
 }
@@ -221,7 +236,7 @@ func _RemoteConsultationService_ApplyRemoteConsultation_Handler(srv interface{},
 }
 
 func _RemoteConsultationService_GetConsultationMechanisms_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(emptypb.Empty)
+	in := new(GetConsultationMechanismsRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -233,13 +248,13 @@ func _RemoteConsultationService_GetConsultationMechanisms_Handler(srv interface{
 		FullMethod: "/gaea.RemoteConsultationService/GetConsultationMechanisms",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(RemoteConsultationServiceServer).GetConsultationMechanisms(ctx, req.(*emptypb.Empty))
+		return srv.(RemoteConsultationServiceServer).GetConsultationMechanisms(ctx, req.(*GetConsultationMechanismsRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _RemoteConsultationService_GetMedicalRecords_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(emptypb.Empty)
+	in := new(GetMedicalRecordsRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -251,7 +266,7 @@ func _RemoteConsultationService_GetMedicalRecords_Handler(srv interface{}, ctx c
 		FullMethod: "/gaea.RemoteConsultationService/GetMedicalRecords",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(RemoteConsultationServiceServer).GetMedicalRecords(ctx, req.(*emptypb.Empty))
+		return srv.(RemoteConsultationServiceServer).GetMedicalRecords(ctx, req.(*GetMedicalRecordsRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -364,6 +379,24 @@ func _RemoteConsultationService_IsSentConsultationSummary_Handler(srv interface{
 	return interceptor(ctx, in, info, handler)
 }
 
+func _RemoteConsultationService_GetApplyDoctors_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetApplyDoctorsRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(RemoteConsultationServiceServer).GetApplyDoctors(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/gaea.RemoteConsultationService/GetApplyDoctors",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(RemoteConsultationServiceServer).GetApplyDoctors(ctx, req.(*GetApplyDoctorsRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // RemoteConsultationService_ServiceDesc is the grpc.ServiceDesc for RemoteConsultationService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -406,6 +439,10 @@ var RemoteConsultationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "IsSentConsultationSummary",
 			Handler:    _RemoteConsultationService_IsSentConsultationSummary_Handler,
+		},
+		{
+			MethodName: "GetApplyDoctors",
+			Handler:    _RemoteConsultationService_GetApplyDoctors_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

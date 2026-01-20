@@ -35,6 +35,116 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on CurrentLoginUserInfo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CurrentLoginUserInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CurrentLoginUserInfo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CurrentLoginUserInfoMultiError, or nil if none found.
+func (m *CurrentLoginUserInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CurrentLoginUserInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CurrentLoginDoctorId
+
+	// no validation rules for CurrentLoginDoctorName
+
+	// no validation rules for CurrentLoginMechanismCode
+
+	// no validation rules for CurrentLoginMechanismName
+
+	if len(errors) > 0 {
+		return CurrentLoginUserInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// CurrentLoginUserInfoMultiError is an error wrapping multiple validation
+// errors returned by CurrentLoginUserInfo.ValidateAll() if the designated
+// constraints aren't met.
+type CurrentLoginUserInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CurrentLoginUserInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CurrentLoginUserInfoMultiError) AllErrors() []error { return m }
+
+// CurrentLoginUserInfoValidationError is the validation error returned by
+// CurrentLoginUserInfo.Validate if the designated constraints aren't met.
+type CurrentLoginUserInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CurrentLoginUserInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CurrentLoginUserInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CurrentLoginUserInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CurrentLoginUserInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CurrentLoginUserInfoValidationError) ErrorName() string {
+	return "CurrentLoginUserInfoValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CurrentLoginUserInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCurrentLoginUserInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CurrentLoginUserInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CurrentLoginUserInfoValidationError{}
+
 // Validate checks the field values on RemoteConsultationApplyRequest with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -62,6 +172,35 @@ func (m *RemoteConsultationApplyRequest) validate(all bool) error {
 	// no validation rules for PushNotice
 
 	// no validation rules for Content
+
+	if all {
+		switch v := interface{}(m.GetCurrentLoginUserInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, RemoteConsultationApplyRequestValidationError{
+					field:  "CurrentLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, RemoteConsultationApplyRequestValidationError{
+					field:  "CurrentLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetCurrentLoginUserInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return RemoteConsultationApplyRequestValidationError{
+				field:  "CurrentLoginUserInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
 
 	if len(errors) > 0 {
 		return RemoteConsultationApplyRequestMultiError(errors)
@@ -252,6 +391,140 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = RemoteConsultationApplyResponseValidationError{}
+
+// Validate checks the field values on GetConsultationMechanismsRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *GetConsultationMechanismsRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetConsultationMechanismsRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// GetConsultationMechanismsRequestMultiError, or nil if none found.
+func (m *GetConsultationMechanismsRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetConsultationMechanismsRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if all {
+		switch v := interface{}(m.GetCurrentLoginUserInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, GetConsultationMechanismsRequestValidationError{
+					field:  "CurrentLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, GetConsultationMechanismsRequestValidationError{
+					field:  "CurrentLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetCurrentLoginUserInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return GetConsultationMechanismsRequestValidationError{
+				field:  "CurrentLoginUserInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if len(errors) > 0 {
+		return GetConsultationMechanismsRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetConsultationMechanismsRequestMultiError is an error wrapping multiple
+// validation errors returned by
+// GetConsultationMechanismsRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetConsultationMechanismsRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetConsultationMechanismsRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetConsultationMechanismsRequestMultiError) AllErrors() []error { return m }
+
+// GetConsultationMechanismsRequestValidationError is the validation error
+// returned by GetConsultationMechanismsRequest.Validate if the designated
+// constraints aren't met.
+type GetConsultationMechanismsRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetConsultationMechanismsRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetConsultationMechanismsRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetConsultationMechanismsRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetConsultationMechanismsRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetConsultationMechanismsRequestValidationError) ErrorName() string {
+	return "GetConsultationMechanismsRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetConsultationMechanismsRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetConsultationMechanismsRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetConsultationMechanismsRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetConsultationMechanismsRequestValidationError{}
 
 // Validate checks the field values on RemoteConsultationOrgListResponse with
 // the rules defined in the proto definition for this message. If any rules
@@ -497,6 +770,137 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ConsultationMechanismListValidationError{}
+
+// Validate checks the field values on GetMedicalRecordsRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetMedicalRecordsRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetMedicalRecordsRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetMedicalRecordsRequestMultiError, or nil if none found.
+func (m *GetMedicalRecordsRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetMedicalRecordsRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if all {
+		switch v := interface{}(m.GetCurrentLoginUserInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, GetMedicalRecordsRequestValidationError{
+					field:  "CurrentLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, GetMedicalRecordsRequestValidationError{
+					field:  "CurrentLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetCurrentLoginUserInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return GetMedicalRecordsRequestValidationError{
+				field:  "CurrentLoginUserInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if len(errors) > 0 {
+		return GetMedicalRecordsRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetMedicalRecordsRequestMultiError is an error wrapping multiple validation
+// errors returned by GetMedicalRecordsRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetMedicalRecordsRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetMedicalRecordsRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetMedicalRecordsRequestMultiError) AllErrors() []error { return m }
+
+// GetMedicalRecordsRequestValidationError is the validation error returned by
+// GetMedicalRecordsRequest.Validate if the designated constraints aren't met.
+type GetMedicalRecordsRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetMedicalRecordsRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetMedicalRecordsRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetMedicalRecordsRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetMedicalRecordsRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetMedicalRecordsRequestValidationError) ErrorName() string {
+	return "GetMedicalRecordsRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetMedicalRecordsRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetMedicalRecordsRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetMedicalRecordsRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetMedicalRecordsRequestValidationError{}
 
 // Validate checks the field values on GetMedicalRecordsResponse with the rules
 // defined in the proto definition for this message. If any rules are
@@ -768,6 +1172,35 @@ func (m *RevokeRemoteConsultationRequest) validate(all bool) error {
 
 	// no validation rules for RevokeReason
 
+	if all {
+		switch v := interface{}(m.GetCurrentLoginUserInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, RevokeRemoteConsultationRequestValidationError{
+					field:  "CurrentLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, RevokeRemoteConsultationRequestValidationError{
+					field:  "CurrentLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetCurrentLoginUserInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return RevokeRemoteConsultationRequestValidationError{
+				field:  "CurrentLoginUserInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
 	if len(errors) > 0 {
 		return RevokeRemoteConsultationRequestMultiError(errors)
 	}
@@ -982,7 +1415,7 @@ func (m *ApplyRemoteConsultationPageQueryRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for PageNum
+	// no validation rules for Page
 
 	// no validation rules for PageSize
 
@@ -993,6 +1426,35 @@ func (m *ApplyRemoteConsultationPageQueryRequest) validate(all bool) error {
 	// no validation rules for ApplyDoctorId
 
 	// no validation rules for Status
+
+	if all {
+		switch v := interface{}(m.GetCurrentLoginUserInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, ApplyRemoteConsultationPageQueryRequestValidationError{
+					field:  "CurrentLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, ApplyRemoteConsultationPageQueryRequestValidationError{
+					field:  "CurrentLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetCurrentLoginUserInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return ApplyRemoteConsultationPageQueryRequestValidationError{
+				field:  "CurrentLoginUserInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
 
 	if len(errors) > 0 {
 		return ApplyRemoteConsultationPageQueryRequestMultiError(errors)
@@ -1126,6 +1588,8 @@ func (m *ApplyRemoteConsultationPageResp) validate(all bool) error {
 
 	// no validation rules for StatusDesc
 
+	// no validation rules for RevokeReason
+
 	if len(errors) > 0 {
 		return ApplyRemoteConsultationPageRespMultiError(errors)
 	}
@@ -1231,7 +1695,7 @@ func (m *ParticipatingRemoteConsultationPageQueryRequest) validate(all bool) err
 
 	var errors []error
 
-	// no validation rules for PageNum
+	// no validation rules for Page
 
 	// no validation rules for PageSize
 
@@ -1242,6 +1706,35 @@ func (m *ParticipatingRemoteConsultationPageQueryRequest) validate(all bool) err
 	// no validation rules for MechanismCode
 
 	// no validation rules for Status
+
+	if all {
+		switch v := interface{}(m.GetCurrentLoginUserInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, ParticipatingRemoteConsultationPageQueryRequestValidationError{
+					field:  "CurrentLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, ParticipatingRemoteConsultationPageQueryRequestValidationError{
+					field:  "CurrentLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetCurrentLoginUserInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return ParticipatingRemoteConsultationPageQueryRequestValidationError{
+				field:  "CurrentLoginUserInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
 
 	if len(errors) > 0 {
 		return ParticipatingRemoteConsultationPageQueryRequestMultiError(errors)
@@ -1381,6 +1874,8 @@ func (m *ParticipatingRemoteConsultationPageResp) validate(all bool) error {
 	// no validation rules for Status
 
 	// no validation rules for StatusDesc
+
+	// no validation rules for RevokeReason
 
 	if len(errors) > 0 {
 		return ParticipatingRemoteConsultationPageRespMultiError(errors)
@@ -2386,3 +2881,376 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = IsSentConsultationSummaryResponseValidationError{}
+
+// Validate checks the field values on ApplyDoctorRespVO with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *ApplyDoctorRespVO) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ApplyDoctorRespVO with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ApplyDoctorRespVOMultiError, or nil if none found.
+func (m *ApplyDoctorRespVO) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ApplyDoctorRespVO) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for DoctorId
+
+	// no validation rules for DoctorName
+
+	if len(errors) > 0 {
+		return ApplyDoctorRespVOMultiError(errors)
+	}
+
+	return nil
+}
+
+// ApplyDoctorRespVOMultiError is an error wrapping multiple validation errors
+// returned by ApplyDoctorRespVO.ValidateAll() if the designated constraints
+// aren't met.
+type ApplyDoctorRespVOMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ApplyDoctorRespVOMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ApplyDoctorRespVOMultiError) AllErrors() []error { return m }
+
+// ApplyDoctorRespVOValidationError is the validation error returned by
+// ApplyDoctorRespVO.Validate if the designated constraints aren't met.
+type ApplyDoctorRespVOValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ApplyDoctorRespVOValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ApplyDoctorRespVOValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ApplyDoctorRespVOValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ApplyDoctorRespVOValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ApplyDoctorRespVOValidationError) ErrorName() string {
+	return "ApplyDoctorRespVOValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ApplyDoctorRespVOValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sApplyDoctorRespVO.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ApplyDoctorRespVOValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ApplyDoctorRespVOValidationError{}
+
+// Validate checks the field values on GetApplyDoctorsRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetApplyDoctorsRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetApplyDoctorsRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetApplyDoctorsRequestMultiError, or nil if none found.
+func (m *GetApplyDoctorsRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetApplyDoctorsRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if all {
+		switch v := interface{}(m.GetCurrentLoginUserInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, GetApplyDoctorsRequestValidationError{
+					field:  "CurrentLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, GetApplyDoctorsRequestValidationError{
+					field:  "CurrentLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetCurrentLoginUserInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return GetApplyDoctorsRequestValidationError{
+				field:  "CurrentLoginUserInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if len(errors) > 0 {
+		return GetApplyDoctorsRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetApplyDoctorsRequestMultiError is an error wrapping multiple validation
+// errors returned by GetApplyDoctorsRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetApplyDoctorsRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetApplyDoctorsRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetApplyDoctorsRequestMultiError) AllErrors() []error { return m }
+
+// GetApplyDoctorsRequestValidationError is the validation error returned by
+// GetApplyDoctorsRequest.Validate if the designated constraints aren't met.
+type GetApplyDoctorsRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetApplyDoctorsRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetApplyDoctorsRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetApplyDoctorsRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetApplyDoctorsRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetApplyDoctorsRequestValidationError) ErrorName() string {
+	return "GetApplyDoctorsRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetApplyDoctorsRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetApplyDoctorsRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetApplyDoctorsRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetApplyDoctorsRequestValidationError{}
+
+// Validate checks the field values on GetApplyDoctorsResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetApplyDoctorsResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetApplyDoctorsResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetApplyDoctorsResponseMultiError, or nil if none found.
+func (m *GetApplyDoctorsResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetApplyDoctorsResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetApplyDoctorsResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetApplyDoctorsResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetApplyDoctorsResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetApplyDoctorsResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetApplyDoctorsResponseMultiError is an error wrapping multiple validation
+// errors returned by GetApplyDoctorsResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetApplyDoctorsResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetApplyDoctorsResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetApplyDoctorsResponseMultiError) AllErrors() []error { return m }
+
+// GetApplyDoctorsResponseValidationError is the validation error returned by
+// GetApplyDoctorsResponse.Validate if the designated constraints aren't met.
+type GetApplyDoctorsResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetApplyDoctorsResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetApplyDoctorsResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetApplyDoctorsResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetApplyDoctorsResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetApplyDoctorsResponseValidationError) ErrorName() string {
+	return "GetApplyDoctorsResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetApplyDoctorsResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetApplyDoctorsResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetApplyDoctorsResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetApplyDoctorsResponseValidationError{}

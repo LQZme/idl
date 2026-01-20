@@ -81,9 +81,62 @@
         ]
       }
     },
+    "/v1/remoteConsultation/getApplyDoctors": {
+      "get": {
+        "summary": "申请医生列表",
+        "operationId": "RemoteConsultationService_GetApplyDoctors",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaGetApplyDoctorsResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "current_login_user_info.currentLoginDoctorId",
+            "description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginDoctorName",
+            "description": "当前登录用户的医生姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginMechanismCode",
+            "description": "当前登录用户所属机构代码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginMechanismName",
+            "description": "当前登录用户所属机构名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "RemoteConsultationService"
+        ]
+      }
+    },
     "/v1/remoteConsultation/getConsultationMechanisms": {
       "get": {
-        "summary": "机构列表（除了自身这个机构本身）",
+        "summary": "获取机构列表（申请方查参会机构列表，参会方查申请机构列表）",
         "operationId": "RemoteConsultationService_GetConsultationMechanisms",
         "responses": {
           "200": {
@@ -99,6 +152,36 @@
             }
           }
         },
+        "parameters": [
+          {
+            "name": "current_login_user_info.currentLoginDoctorId",
+            "description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginDoctorName",
+            "description": "当前登录用户的医生姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginMechanismCode",
+            "description": "当前登录用户所属机构代码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginMechanismName",
+            "description": "当前登录用户所属机构名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
         "tags": [
           "RemoteConsultationService"
         ]
@@ -122,6 +205,36 @@
             }
           }
         },
+        "parameters": [
+          {
+            "name": "current_login_user_info.currentLoginDoctorId",
+            "description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginDoctorName",
+            "description": "当前登录用户的医生姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginMechanismCode",
+            "description": "当前登录用户所属机构代码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginMechanismName",
+            "description": "当前登录用户所属机构名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
         "tags": [
           "RemoteConsultationService"
         ]
@@ -179,7 +292,7 @@
         },
         "parameters": [
           {
-            "name": "page_num",
+            "name": "page",
             "in": "query",
             "required": false,
             "type": "integer",
@@ -220,6 +333,34 @@
             "required": false,
             "type": "integer",
             "format": "int32"
+          },
+          {
+            "name": "current_login_user_info.currentLoginDoctorId",
+            "description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginDoctorName",
+            "description": "当前登录用户的医生姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginMechanismCode",
+            "description": "当前登录用户所属机构代码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginMechanismName",
+            "description": "当前登录用户所属机构名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -247,7 +388,7 @@
         },
         "parameters": [
           {
-            "name": "page_num",
+            "name": "page",
             "in": "query",
             "required": false,
             "type": "integer",
@@ -288,6 +429,34 @@
             "required": false,
             "type": "integer",
             "format": "int32"
+          },
+          {
+            "name": "current_login_user_info.currentLoginDoctorId",
+            "description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginDoctorName",
+            "description": "当前登录用户的医生姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginMechanismCode",
+            "description": "当前登录用户所属机构代码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "current_login_user_info.currentLoginMechanismName",
+            "description": "当前登录用户所属机构名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -371,6 +540,18 @@
     }
   },
   "definitions": {
+    "gaeaApplyDoctorRespVO": {
+      "type": "object",
+      "properties": {
+        "doctor_id": {
+          "type": "string"
+        },
+        "doctor_name": {
+          "type": "string"
+        }
+      },
+      "title": "申请医生列表响应消息"
+    },
     "gaeaApplyRemoteConsultationPageResp": {
       "type": "object",
       "properties": {
@@ -440,6 +621,10 @@
         "status_desc": {
           "type": "string",
           "title": "当前状态描述"
+        },
+        "revoke_reason": {
+          "type": "string",
+          "title": "撤销原因"
         }
       },
       "title": "会诊发起端--会诊信息列表分页查询返回"
@@ -472,6 +657,28 @@
         }
       }
     },
+    "gaeaCurrentLoginUserInfo": {
+      "type": "object",
+      "properties": {
+        "currentLoginDoctorId": {
+          "type": "string",
+          "title": "当前登录用户的医生ID（区别于前端传入的医生ID）"
+        },
+        "currentLoginDoctorName": {
+          "type": "string",
+          "title": "当前登录用户的医生姓名"
+        },
+        "currentLoginMechanismCode": {
+          "type": "string",
+          "title": "当前登录用户所属机构代码"
+        },
+        "currentLoginMechanismName": {
+          "type": "string",
+          "title": "当前登录用户所属机构名称"
+        }
+      },
+      "title": "*\n当前登录用户信息DTO"
+    },
     "gaeaExistUnfinishedConsultationResponse": {
       "type": "object",
       "properties": {
@@ -481,6 +688,19 @@
         }
       },
       "title": "检查是否存在未完成的会诊响应"
+    },
+    "gaeaGetApplyDoctorsResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaApplyDoctorRespVO"
+          }
+        }
+      },
+      "title": "申请医生列表响应"
     },
     "gaeaGetMedicalRecordsResponse": {
       "type": "object",
@@ -592,6 +812,10 @@
         "status_desc": {
           "type": "string",
           "title": "当前状态描述"
+        },
+        "revoke_reason": {
+          "type": "string",
+          "title": "撤销原因"
         }
       },
       "title": "会诊参与端--会诊信息列表分页查询返回"
@@ -635,6 +859,10 @@
             "type": "string"
           },
           "title": "会诊机构codes"
+        },
+        "current_login_user_info": {
+          "$ref": "#/definitions/gaeaCurrentLoginUserInfo",
+          "title": "当前登录用户信息"
         }
       },
       "title": "申请会诊--请求dto"
@@ -677,6 +905,10 @@
         "revoke_reason": {
           "type": "string",
           "title": "撤销原因"
+        },
+        "current_login_user_info": {
+          "$ref": "#/definitions/gaeaCurrentLoginUserInfo",
+          "title": "当前登录用户信息"
         }
       },
       "title": "撤销远程会诊请求参数"
