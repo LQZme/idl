@@ -38005,6 +38005,11 @@
 					"title": "病历ID",
 					"type": "string"
 				},
+				"operation_type": {
+					"format": "int32",
+					"title": "1-提交审核，2-重新提交审核",
+					"type": "integer"
+				},
 				"past_history": {
 					"title": "既往史",
 					"type": "string"

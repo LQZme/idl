@@ -371,6 +371,16 @@ public final class MedicalRecord {
      */
     com.google.protobuf.ByteString
         getAuditMechanismNameBytes();
+
+    /**
+     * <pre>
+     * 1-提交审核，2-重新提交审核
+     * </pre>
+     *
+     * <code>int32 operation_type = 18;</code>
+     * @return The operationType.
+     */
+    int getOperationType();
   }
   /**
    * Protobuf type {@code gaea.SubmitReviewRequest}
@@ -1204,6 +1214,21 @@ public final class MedicalRecord {
       }
     }
 
+    public static final int OPERATION_TYPE_FIELD_NUMBER = 18;
+    private int operationType_ = 0;
+    /**
+     * <pre>
+     * 1-提交审核，2-重新提交审核
+     * </pre>
+     *
+     * <code>int32 operation_type = 18;</code>
+     * @return The operationType.
+     */
+    @java.lang.Override
+    public int getOperationType() {
+      return operationType_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1269,6 +1294,9 @@ public final class MedicalRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditMechanismName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 17, auditMechanismName_);
       }
+      if (operationType_ != 0) {
+        output.writeInt32(18, operationType_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1331,6 +1359,10 @@ public final class MedicalRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditMechanismName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, auditMechanismName_);
       }
+      if (operationType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(18, operationType_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1380,6 +1412,8 @@ public final class MedicalRecord {
           .equals(other.getPrescriptionListList())) return false;
       if (!getAuditMechanismName()
           .equals(other.getAuditMechanismName())) return false;
+      if (getOperationType()
+          != other.getOperationType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1428,6 +1462,8 @@ public final class MedicalRecord {
       }
       hash = (37 * hash) + AUDIT_MECHANISM_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getAuditMechanismName().hashCode();
+      hash = (37 * hash) + OPERATION_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getOperationType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1582,6 +1618,7 @@ public final class MedicalRecord {
         }
         bitField0_ = (bitField0_ & ~0x00008000);
         auditMechanismName_ = "";
+        operationType_ = 0;
         return this;
       }
 
@@ -1675,6 +1712,9 @@ public final class MedicalRecord {
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
           result.auditMechanismName_ = auditMechanismName_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          result.operationType_ = operationType_;
         }
       }
 
@@ -1826,6 +1866,9 @@ public final class MedicalRecord {
           bitField0_ |= 0x00010000;
           onChanged();
         }
+        if (other.getOperationType() != 0) {
+          setOperationType(other.getOperationType());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1945,6 +1988,11 @@ public final class MedicalRecord {
                 bitField0_ |= 0x00010000;
                 break;
               } // case 138
+              case 144: {
+                operationType_ = input.readInt32();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 144
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3694,6 +3742,50 @@ public final class MedicalRecord {
         checkByteStringIsUtf8(value);
         auditMechanismName_ = value;
         bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+
+      private int operationType_ ;
+      /**
+       * <pre>
+       * 1-提交审核，2-重新提交审核
+       * </pre>
+       *
+       * <code>int32 operation_type = 18;</code>
+       * @return The operationType.
+       */
+      @java.lang.Override
+      public int getOperationType() {
+        return operationType_;
+      }
+      /**
+       * <pre>
+       * 1-提交审核，2-重新提交审核
+       * </pre>
+       *
+       * <code>int32 operation_type = 18;</code>
+       * @param value The operationType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperationType(int value) {
+
+        operationType_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 1-提交审核，2-重新提交审核
+       * </pre>
+       *
+       * <code>int32 operation_type = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOperationType() {
+        bitField0_ = (bitField0_ & ~0x00020000);
+        operationType_ = 0;
         onChanged();
         return this;
       }
@@ -11089,7 +11181,7 @@ public final class MedicalRecord {
     java.lang.String[] descriptorData = {
       "\n\031gaea/medical_record.proto\022\004gaea\032\033googl" +
       "e/protobuf/empty.proto\032\034google/api/annot" +
-      "ations.proto\032\027gaea/prescription.proto\"\361\003" +
+      "ations.proto\032\027gaea/prescription.proto\"\211\004" +
       "\n\023SubmitReviewRequest\022\n\n\002id\030\001 \001(\003\022\027\n\017chi" +
       "ef_complaint\030\002 \001(\t\022\037\n\027current_medical_hi" +
       "story\030\003 \001(\t\022\024\n\014past_history\030\004 \001(\t\022\024\n\014ton" +
@@ -11102,42 +11194,43 @@ public final class MedicalRecord {
       "od\030\r \001(\t\022\034\n\024audit_mechanism_code\030\016 \001(\t\022\024" +
       "\n\014audit_remark\030\017 \001(\t\022-\n\021prescription_lis" +
       "t\030\020 \003(\0132\022.gaea.Prescription\022\034\n\024audit_mec" +
-      "hanism_name\030\021 \001(\t\"\026\n\024SubmitReviewRespons" +
-      "e\"\371\003\n\014Prescription\022\n\n\002id\030\001 \001(\003\022\031\n\021medica" +
-      "l_record_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\026\n\016machi" +
-      "ning_type\030\004 \001(\005\022\024\n\014dosage_total\030\005 \001(\003\022\024\n" +
-      "\014daily_dosage\030\006 \001(\003\022\027\n\017daily_frequency\030\007" +
-      " \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017department_code\030\t " +
-      "\001(\t\022\027\n\017department_name\030\n \001(\t\022\031\n\021prescrip" +
-      "tion_type\030\013 \001(\005\022\033\n\023prescription_doctor\030\014" +
-      " \001(\t\022\032\n\022prescription_state\030\r \001(\005\022\020\n\010is_a" +
-      "gent\030\016 \001(\005\022\026\n\016mechanism_code\030\017 \001(\t\022\017\n\007cr" +
-      "eator\030\020 \001(\t\022\017\n\007updater\030\021 \001(\t\022\021\n\tcost_typ" +
-      "e\030\022 \001(\005\022\035\n\005drugs\030\023 \003(\0132\016.gaea.DrugInfo\022\026" +
-      "\n\016is_end_consult\030\024 \001(\010\022\027\n\017prescription_n" +
-      "o\030\025 \001(\t\022\024\n\014outpatientNo\030\026 \001(\t\" \n\022RevokeA" +
-      "uditRequest\022\n\n\002id\030\001 \001(\003\"\025\n\023RevokeAuditRe" +
-      "sponse\"X\n\031AuditMedicalRecordRequest\022\n\n\002i" +
-      "d\030\001 \001(\003\022\024\n\014audit_status\030\002 \001(\t\022\031\n\021audit_f" +
-      "ail_reason\030\003 \001(\t\"\034\n\032AuditMedicalRecordRe" +
-      "sponse\"J\n$OperationUpstreamPrescriptionR" +
-      "equest\022\n\n\002id\030\001 \001(\003\022\026\n\016operation_type\030\002 \001" +
-      "(\003\"\'\n%OperationUpstreamPrescriptionRespo" +
-      "nse2\377\003\n\024MedicalRecordService\022b\n\014SubmitRe" +
-      "view\022\031.gaea.SubmitReviewRequest\032\032.gaea.S" +
-      "ubmitReviewResponse\"\033\202\323\344\223\002\025\"\020/v1/submitR" +
-      "eview:\001*\022^\n\013RevokeAudit\022\030.gaea.RevokeAud" +
-      "itRequest\032\031.gaea.RevokeAuditResponse\"\032\202\323" +
-      "\344\223\002\024\"\017/v1/revokeAudit:\001*\022z\n\022AuditMedical" +
-      "Record\022\037.gaea.AuditMedicalRecordRequest\032" +
-      " .gaea.AuditMedicalRecordResponse\"!\202\323\344\223\002" +
-      "\033\"\026/v1/auditMedicalRecord:\001*\022\246\001\n\035operati" +
-      "onUpstreamPrescription\022*.gaea.OperationU" +
-      "pstreamPrescriptionRequest\032+.gaea.Operat" +
-      "ionUpstreamPrescriptionResponse\",\202\323\344\223\002&\"" +
-      "!/v1/operationUpstreamPrescription:\001*B=\n" +
-      "\004gaeaB\rMedicalRecordZ&gitlab.yzygs.com/p" +
-      "hysician/idl/go/gaeab\006proto3"
+      "hanism_name\030\021 \001(\t\022\026\n\016operation_type\030\022 \001(" +
+      "\005\"\026\n\024SubmitReviewResponse\"\371\003\n\014Prescripti" +
+      "on\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(" +
+      "\003\022\014\n\004name\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\005\022" +
+      "\024\n\014dosage_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 " +
+      "\001(\003\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001" +
+      "(\t\022\027\n\017department_code\030\t \001(\t\022\027\n\017departmen" +
+      "t_name\030\n \001(\t\022\031\n\021prescription_type\030\013 \001(\005\022" +
+      "\033\n\023prescription_doctor\030\014 \001(\t\022\032\n\022prescrip" +
+      "tion_state\030\r \001(\005\022\020\n\010is_agent\030\016 \001(\005\022\026\n\016me" +
+      "chanism_code\030\017 \001(\t\022\017\n\007creator\030\020 \001(\t\022\017\n\007u" +
+      "pdater\030\021 \001(\t\022\021\n\tcost_type\030\022 \001(\005\022\035\n\005drugs" +
+      "\030\023 \003(\0132\016.gaea.DrugInfo\022\026\n\016is_end_consult" +
+      "\030\024 \001(\010\022\027\n\017prescription_no\030\025 \001(\t\022\024\n\014outpa" +
+      "tientNo\030\026 \001(\t\" \n\022RevokeAuditRequest\022\n\n\002i" +
+      "d\030\001 \001(\003\"\025\n\023RevokeAuditResponse\"X\n\031AuditM" +
+      "edicalRecordRequest\022\n\n\002id\030\001 \001(\003\022\024\n\014audit" +
+      "_status\030\002 \001(\t\022\031\n\021audit_fail_reason\030\003 \001(\t" +
+      "\"\034\n\032AuditMedicalRecordResponse\"J\n$Operat" +
+      "ionUpstreamPrescriptionRequest\022\n\n\002id\030\001 \001" +
+      "(\003\022\026\n\016operation_type\030\002 \001(\003\"\'\n%OperationU" +
+      "pstreamPrescriptionResponse2\377\003\n\024MedicalR" +
+      "ecordService\022b\n\014SubmitReview\022\031.gaea.Subm" +
+      "itReviewRequest\032\032.gaea.SubmitReviewRespo" +
+      "nse\"\033\202\323\344\223\002\025\"\020/v1/submitReview:\001*\022^\n\013Revo" +
+      "keAudit\022\030.gaea.RevokeAuditRequest\032\031.gaea" +
+      ".RevokeAuditResponse\"\032\202\323\344\223\002\024\"\017/v1/revoke" +
+      "Audit:\001*\022z\n\022AuditMedicalRecord\022\037.gaea.Au" +
+      "ditMedicalRecordRequest\032 .gaea.AuditMedi" +
+      "calRecordResponse\"!\202\323\344\223\002\033\"\026/v1/auditMedi" +
+      "calRecord:\001*\022\246\001\n\035operationUpstreamPrescr" +
+      "iption\022*.gaea.OperationUpstreamPrescript" +
+      "ionRequest\032+.gaea.OperationUpstreamPresc" +
+      "riptionResponse\",\202\323\344\223\002&\"!/v1/operationUp" +
+      "streamPrescription:\001*B=\n\004gaeaB\rMedicalRe" +
+      "cordZ&gitlab.yzygs.com/physician/idl/go/" +
+      "gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11151,7 +11244,7 @@ public final class MedicalRecord {
     internal_static_gaea_SubmitReviewRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_SubmitReviewRequest_descriptor,
-        new java.lang.String[] { "Id", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "TongueImage", "PulseCondition", "FourDiagnosis", "PhysicalExamination", "AuxiliaryExamination", "ChineseMedicineDiagnosis", "SyndromeType", "WesternMedicineDiagnosis", "TherapeuticMethod", "AuditMechanismCode", "AuditRemark", "PrescriptionList", "AuditMechanismName", });
+        new java.lang.String[] { "Id", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "TongueImage", "PulseCondition", "FourDiagnosis", "PhysicalExamination", "AuxiliaryExamination", "ChineseMedicineDiagnosis", "SyndromeType", "WesternMedicineDiagnosis", "TherapeuticMethod", "AuditMechanismCode", "AuditRemark", "PrescriptionList", "AuditMechanismName", "OperationType", });
     internal_static_gaea_SubmitReviewResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_gaea_SubmitReviewResponse_fieldAccessorTable = new
