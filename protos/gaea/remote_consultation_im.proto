@@ -64,6 +64,16 @@ service RemoteConsultationImService {
     };
   }
 
+
+  // 确认会诊小结
+  rpc ConfirmConsultationSummary(ConfirmConsultationSummaryRequest) returns (ConfirmConsultationSummaryResponse) {
+    option (google.api.http) = {
+      post: "/v1/remoteConsultationIm/confirmConsultationSummary",
+      body: "*"
+    };
+  }
+
+
 }
 
 
@@ -130,11 +140,13 @@ message EndConsultationResponse {
 // 获取会诊小结确认状态请求
 message GetSummaryConfirmStatusRequest {
    ImLoginUserInfo im_login_user_info = 1;
+   // 会诊ID
   string consultation_id = 2;
 }
 
 // 获取会诊小结确认状态响应
 message GetSummaryConfirmStatusResponse {
+  // 会诊小结确认状态(1:未确认,2:已确认)
   int32 status = 1;
 }
 
@@ -152,7 +164,9 @@ message GetConsultationSummaryInfoResponse {
 // 发送会诊小结请求
 message SendConsultationSummaryRequest {
    ImLoginUserInfo im_login_user_info = 1;
+   // 会诊id
   string consultation_id = 2;
+  // 会诊小结内容
   string consultation_summary = 3;
 }
 
@@ -160,3 +174,15 @@ message SendConsultationSummaryRequest {
 message SendConsultationSummaryResponse {
   bool success = 1;
 }
+
+// 确认会诊小结请求
+message ConfirmConsultationSummaryRequest {
+  ImLoginUserInfo im_login_user_info = 1;
+  string consultation_id = 2;
+}
+
+// 确认会诊小结响应
+message ConfirmConsultationSummaryResponse {
+  bool success = 1;
+}
+
