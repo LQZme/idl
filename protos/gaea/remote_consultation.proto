@@ -82,14 +82,6 @@ service RemoteConsultationService {
       get: "/v1/remoteConsultation/getApplyDoctors"
     };
   }
-
-  // 会诊参与端 确认会诊小结
-  rpc ConfirmConsultationSummary(ConfirmConsultationSummaryRequest) returns (ConfirmConsultationSummaryResponse) {
-    option (google.api.http) = {
-      post: "/v1/remoteConsultation/confirmConsultationSummary",
-      body: "*"
-    };
-  };
 }
 
 
@@ -344,18 +336,6 @@ message GetApplyDoctorsRequest {
 // 申请医生列表响应
 message GetApplyDoctorsResponse {
   repeated ApplyDoctorRespVO items = 1;
-}
-
-message ConfirmConsultationSummaryRequest {
-  // 会诊id
-  string consultation_id = 1;
-  // 登录信息
-  LoginUserInfo login_user_info = 2;
-}
-
-message ConfirmConsultationSummaryResponse {
-  // 状态
-  bool success = 1;
 }
 
 
