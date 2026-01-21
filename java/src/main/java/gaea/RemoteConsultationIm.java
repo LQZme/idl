@@ -14,8 +14,8 @@ public final class RemoteConsultationIm {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
-  public interface LoginUserInfoOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:gaea.LoginUserInfo)
+  public interface ImLoginUserInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.ImLoginUserInfo)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -103,18 +103,18 @@ public final class RemoteConsultationIm {
    * 当前登录用户信息DTO
    * </pre>
    *
-   * Protobuf type {@code gaea.LoginUserInfo}
+   * Protobuf type {@code gaea.ImLoginUserInfo}
    */
-  public static final class LoginUserInfo extends
+  public static final class ImLoginUserInfo extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:gaea.LoginUserInfo)
-      LoginUserInfoOrBuilder {
+      // @@protoc_insertion_point(message_implements:gaea.ImLoginUserInfo)
+      ImLoginUserInfoOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use LoginUserInfo.newBuilder() to construct.
-    private LoginUserInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use ImLoginUserInfo.newBuilder() to construct.
+    private ImLoginUserInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private LoginUserInfo() {
+    private ImLoginUserInfo() {
       loginDoctorId_ = "";
       loginDoctorName_ = "";
       loginMechanismCode_ = "";
@@ -125,20 +125,20 @@ public final class RemoteConsultationIm {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new LoginUserInfo();
+      return new ImLoginUserInfo();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return gaea.RemoteConsultationIm.internal_static_gaea_LoginUserInfo_descriptor;
+      return gaea.RemoteConsultationIm.internal_static_gaea_ImLoginUserInfo_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return gaea.RemoteConsultationIm.internal_static_gaea_LoginUserInfo_fieldAccessorTable
+      return gaea.RemoteConsultationIm.internal_static_gaea_ImLoginUserInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              gaea.RemoteConsultationIm.LoginUserInfo.class, gaea.RemoteConsultationIm.LoginUserInfo.Builder.class);
+              gaea.RemoteConsultationIm.ImLoginUserInfo.class, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder.class);
     }
 
     public static final int LOGIN_DOCTOR_ID_FIELD_NUMBER = 1;
@@ -386,10 +386,10 @@ public final class RemoteConsultationIm {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof gaea.RemoteConsultationIm.LoginUserInfo)) {
+      if (!(obj instanceof gaea.RemoteConsultationIm.ImLoginUserInfo)) {
         return super.equals(obj);
       }
-      gaea.RemoteConsultationIm.LoginUserInfo other = (gaea.RemoteConsultationIm.LoginUserInfo) obj;
+      gaea.RemoteConsultationIm.ImLoginUserInfo other = (gaea.RemoteConsultationIm.ImLoginUserInfo) obj;
 
       if (!getLoginDoctorId()
           .equals(other.getLoginDoctorId())) return false;
@@ -423,44 +423,44 @@ public final class RemoteConsultationIm {
       return hash;
     }
 
-    public static gaea.RemoteConsultationIm.LoginUserInfo parseFrom(
+    public static gaea.RemoteConsultationIm.ImLoginUserInfo parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.RemoteConsultationIm.LoginUserInfo parseFrom(
+    public static gaea.RemoteConsultationIm.ImLoginUserInfo parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.RemoteConsultationIm.LoginUserInfo parseFrom(
+    public static gaea.RemoteConsultationIm.ImLoginUserInfo parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.RemoteConsultationIm.LoginUserInfo parseFrom(
+    public static gaea.RemoteConsultationIm.ImLoginUserInfo parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.RemoteConsultationIm.LoginUserInfo parseFrom(byte[] data)
+    public static gaea.RemoteConsultationIm.ImLoginUserInfo parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.RemoteConsultationIm.LoginUserInfo parseFrom(
+    public static gaea.RemoteConsultationIm.ImLoginUserInfo parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.RemoteConsultationIm.LoginUserInfo parseFrom(java.io.InputStream input)
+    public static gaea.RemoteConsultationIm.ImLoginUserInfo parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.RemoteConsultationIm.LoginUserInfo parseFrom(
+    public static gaea.RemoteConsultationIm.ImLoginUserInfo parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -468,26 +468,26 @@ public final class RemoteConsultationIm {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static gaea.RemoteConsultationIm.LoginUserInfo parseDelimitedFrom(java.io.InputStream input)
+    public static gaea.RemoteConsultationIm.ImLoginUserInfo parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static gaea.RemoteConsultationIm.LoginUserInfo parseDelimitedFrom(
+    public static gaea.RemoteConsultationIm.ImLoginUserInfo parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static gaea.RemoteConsultationIm.LoginUserInfo parseFrom(
+    public static gaea.RemoteConsultationIm.ImLoginUserInfo parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.RemoteConsultationIm.LoginUserInfo parseFrom(
+    public static gaea.RemoteConsultationIm.ImLoginUserInfo parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -500,7 +500,7 @@ public final class RemoteConsultationIm {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(gaea.RemoteConsultationIm.LoginUserInfo prototype) {
+    public static Builder newBuilder(gaea.RemoteConsultationIm.ImLoginUserInfo prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -520,26 +520,26 @@ public final class RemoteConsultationIm {
      * 当前登录用户信息DTO
      * </pre>
      *
-     * Protobuf type {@code gaea.LoginUserInfo}
+     * Protobuf type {@code gaea.ImLoginUserInfo}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:gaea.LoginUserInfo)
-        gaea.RemoteConsultationIm.LoginUserInfoOrBuilder {
+        // @@protoc_insertion_point(builder_implements:gaea.ImLoginUserInfo)
+        gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return gaea.RemoteConsultationIm.internal_static_gaea_LoginUserInfo_descriptor;
+        return gaea.RemoteConsultationIm.internal_static_gaea_ImLoginUserInfo_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return gaea.RemoteConsultationIm.internal_static_gaea_LoginUserInfo_fieldAccessorTable
+        return gaea.RemoteConsultationIm.internal_static_gaea_ImLoginUserInfo_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                gaea.RemoteConsultationIm.LoginUserInfo.class, gaea.RemoteConsultationIm.LoginUserInfo.Builder.class);
+                gaea.RemoteConsultationIm.ImLoginUserInfo.class, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder.class);
       }
 
-      // Construct using gaea.RemoteConsultationIm.LoginUserInfo.newBuilder()
+      // Construct using gaea.RemoteConsultationIm.ImLoginUserInfo.newBuilder()
       private Builder() {
 
       }
@@ -563,17 +563,17 @@ public final class RemoteConsultationIm {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return gaea.RemoteConsultationIm.internal_static_gaea_LoginUserInfo_descriptor;
+        return gaea.RemoteConsultationIm.internal_static_gaea_ImLoginUserInfo_descriptor;
       }
 
       @java.lang.Override
-      public gaea.RemoteConsultationIm.LoginUserInfo getDefaultInstanceForType() {
-        return gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance();
+      public gaea.RemoteConsultationIm.ImLoginUserInfo getDefaultInstanceForType() {
+        return gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance();
       }
 
       @java.lang.Override
-      public gaea.RemoteConsultationIm.LoginUserInfo build() {
-        gaea.RemoteConsultationIm.LoginUserInfo result = buildPartial();
+      public gaea.RemoteConsultationIm.ImLoginUserInfo build() {
+        gaea.RemoteConsultationIm.ImLoginUserInfo result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -581,14 +581,14 @@ public final class RemoteConsultationIm {
       }
 
       @java.lang.Override
-      public gaea.RemoteConsultationIm.LoginUserInfo buildPartial() {
-        gaea.RemoteConsultationIm.LoginUserInfo result = new gaea.RemoteConsultationIm.LoginUserInfo(this);
+      public gaea.RemoteConsultationIm.ImLoginUserInfo buildPartial() {
+        gaea.RemoteConsultationIm.ImLoginUserInfo result = new gaea.RemoteConsultationIm.ImLoginUserInfo(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(gaea.RemoteConsultationIm.LoginUserInfo result) {
+      private void buildPartial0(gaea.RemoteConsultationIm.ImLoginUserInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.loginDoctorId_ = loginDoctorId_;
@@ -638,16 +638,16 @@ public final class RemoteConsultationIm {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof gaea.RemoteConsultationIm.LoginUserInfo) {
-          return mergeFrom((gaea.RemoteConsultationIm.LoginUserInfo)other);
+        if (other instanceof gaea.RemoteConsultationIm.ImLoginUserInfo) {
+          return mergeFrom((gaea.RemoteConsultationIm.ImLoginUserInfo)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(gaea.RemoteConsultationIm.LoginUserInfo other) {
-        if (other == gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance()) return this;
+      public Builder mergeFrom(gaea.RemoteConsultationIm.ImLoginUserInfo other) {
+        if (other == gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance()) return this;
         if (!other.getLoginDoctorId().isEmpty()) {
           loginDoctorId_ = other.loginDoctorId_;
           bitField0_ |= 0x00000001;
@@ -1111,23 +1111,23 @@ public final class RemoteConsultationIm {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:gaea.LoginUserInfo)
+      // @@protoc_insertion_point(builder_scope:gaea.ImLoginUserInfo)
     }
 
-    // @@protoc_insertion_point(class_scope:gaea.LoginUserInfo)
-    private static final gaea.RemoteConsultationIm.LoginUserInfo DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:gaea.ImLoginUserInfo)
+    private static final gaea.RemoteConsultationIm.ImLoginUserInfo DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new gaea.RemoteConsultationIm.LoginUserInfo();
+      DEFAULT_INSTANCE = new gaea.RemoteConsultationIm.ImLoginUserInfo();
     }
 
-    public static gaea.RemoteConsultationIm.LoginUserInfo getDefaultInstance() {
+    public static gaea.RemoteConsultationIm.ImLoginUserInfo getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<LoginUserInfo>
-        PARSER = new com.google.protobuf.AbstractParser<LoginUserInfo>() {
+    private static final com.google.protobuf.Parser<ImLoginUserInfo>
+        PARSER = new com.google.protobuf.AbstractParser<ImLoginUserInfo>() {
       @java.lang.Override
-      public LoginUserInfo parsePartialFrom(
+      public ImLoginUserInfo parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -1146,17 +1146,17 @@ public final class RemoteConsultationIm {
       }
     };
 
-    public static com.google.protobuf.Parser<LoginUserInfo> parser() {
+    public static com.google.protobuf.Parser<ImLoginUserInfo> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<LoginUserInfo> getParserForType() {
+    public com.google.protobuf.Parser<ImLoginUserInfo> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public gaea.RemoteConsultationIm.LoginUserInfo getDefaultInstanceForType() {
+    public gaea.RemoteConsultationIm.ImLoginUserInfo getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -1167,19 +1167,19 @@ public final class RemoteConsultationIm {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return Whether the loginUserInfo field is set.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return Whether the imLoginUserInfo field is set.
      */
-    boolean hasLoginUserInfo();
+    boolean hasImLoginUserInfo();
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return The loginUserInfo.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return The imLoginUserInfo.
      */
-    gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo();
+    gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo();
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
      */
-    gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder();
+    gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder();
   }
   /**
    * <pre>
@@ -1220,30 +1220,30 @@ public final class RemoteConsultationIm {
               gaea.RemoteConsultationIm.GetImSignRequest.class, gaea.RemoteConsultationIm.GetImSignRequest.Builder.class);
     }
 
-    public static final int LOGIN_USER_INFO_FIELD_NUMBER = 1;
-    private gaea.RemoteConsultationIm.LoginUserInfo loginUserInfo_;
+    public static final int IM_LOGIN_USER_INFO_FIELD_NUMBER = 1;
+    private gaea.RemoteConsultationIm.ImLoginUserInfo imLoginUserInfo_;
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return Whether the loginUserInfo field is set.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return Whether the imLoginUserInfo field is set.
      */
     @java.lang.Override
-    public boolean hasLoginUserInfo() {
-      return loginUserInfo_ != null;
+    public boolean hasImLoginUserInfo() {
+      return imLoginUserInfo_ != null;
     }
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return The loginUserInfo.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return The imLoginUserInfo.
      */
     @java.lang.Override
-    public gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo() {
-      return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+    public gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo() {
+      return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
     }
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
      */
     @java.lang.Override
-    public gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
-      return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+    public gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder() {
+      return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -1260,8 +1260,8 @@ public final class RemoteConsultationIm {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (loginUserInfo_ != null) {
-        output.writeMessage(1, getLoginUserInfo());
+      if (imLoginUserInfo_ != null) {
+        output.writeMessage(1, getImLoginUserInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -1272,9 +1272,9 @@ public final class RemoteConsultationIm {
       if (size != -1) return size;
 
       size = 0;
-      if (loginUserInfo_ != null) {
+      if (imLoginUserInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getLoginUserInfo());
+          .computeMessageSize(1, getImLoginUserInfo());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1291,10 +1291,10 @@ public final class RemoteConsultationIm {
       }
       gaea.RemoteConsultationIm.GetImSignRequest other = (gaea.RemoteConsultationIm.GetImSignRequest) obj;
 
-      if (hasLoginUserInfo() != other.hasLoginUserInfo()) return false;
-      if (hasLoginUserInfo()) {
-        if (!getLoginUserInfo()
-            .equals(other.getLoginUserInfo())) return false;
+      if (hasImLoginUserInfo() != other.hasImLoginUserInfo()) return false;
+      if (hasImLoginUserInfo()) {
+        if (!getImLoginUserInfo()
+            .equals(other.getImLoginUserInfo())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -1307,9 +1307,9 @@ public final class RemoteConsultationIm {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasLoginUserInfo()) {
-        hash = (37 * hash) + LOGIN_USER_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getLoginUserInfo().hashCode();
+      if (hasImLoginUserInfo()) {
+        hash = (37 * hash) + IM_LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getImLoginUserInfo().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -1446,10 +1446,10 @@ public final class RemoteConsultationIm {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        loginUserInfo_ = null;
-        if (loginUserInfoBuilder_ != null) {
-          loginUserInfoBuilder_.dispose();
-          loginUserInfoBuilder_ = null;
+        imLoginUserInfo_ = null;
+        if (imLoginUserInfoBuilder_ != null) {
+          imLoginUserInfoBuilder_.dispose();
+          imLoginUserInfoBuilder_ = null;
         }
         return this;
       }
@@ -1485,9 +1485,9 @@ public final class RemoteConsultationIm {
       private void buildPartial0(gaea.RemoteConsultationIm.GetImSignRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.loginUserInfo_ = loginUserInfoBuilder_ == null
-              ? loginUserInfo_
-              : loginUserInfoBuilder_.build();
+          result.imLoginUserInfo_ = imLoginUserInfoBuilder_ == null
+              ? imLoginUserInfo_
+              : imLoginUserInfoBuilder_.build();
         }
       }
 
@@ -1535,8 +1535,8 @@ public final class RemoteConsultationIm {
 
       public Builder mergeFrom(gaea.RemoteConsultationIm.GetImSignRequest other) {
         if (other == gaea.RemoteConsultationIm.GetImSignRequest.getDefaultInstance()) return this;
-        if (other.hasLoginUserInfo()) {
-          mergeLoginUserInfo(other.getLoginUserInfo());
+        if (other.hasImLoginUserInfo()) {
+          mergeImLoginUserInfo(other.getImLoginUserInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1566,7 +1566,7 @@ public final class RemoteConsultationIm {
                 break;
               case 10: {
                 input.readMessage(
-                    getLoginUserInfoFieldBuilder().getBuilder(),
+                    getImLoginUserInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
@@ -1588,123 +1588,123 @@ public final class RemoteConsultationIm {
       }
       private int bitField0_;
 
-      private gaea.RemoteConsultationIm.LoginUserInfo loginUserInfo_;
+      private gaea.RemoteConsultationIm.ImLoginUserInfo imLoginUserInfo_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder> loginUserInfoBuilder_;
+          gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder> imLoginUserInfoBuilder_;
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-       * @return Whether the loginUserInfo field is set.
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       * @return Whether the imLoginUserInfo field is set.
        */
-      public boolean hasLoginUserInfo() {
+      public boolean hasImLoginUserInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-       * @return The loginUserInfo.
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       * @return The imLoginUserInfo.
        */
-      public gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo() {
-        if (loginUserInfoBuilder_ == null) {
-          return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+      public gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo() {
+        if (imLoginUserInfoBuilder_ == null) {
+          return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
         } else {
-          return loginUserInfoBuilder_.getMessage();
+          return imLoginUserInfoBuilder_.getMessage();
         }
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder setLoginUserInfo(gaea.RemoteConsultationIm.LoginUserInfo value) {
-        if (loginUserInfoBuilder_ == null) {
+      public Builder setImLoginUserInfo(gaea.RemoteConsultationIm.ImLoginUserInfo value) {
+        if (imLoginUserInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          loginUserInfo_ = value;
+          imLoginUserInfo_ = value;
         } else {
-          loginUserInfoBuilder_.setMessage(value);
+          imLoginUserInfoBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder setLoginUserInfo(
-          gaea.RemoteConsultationIm.LoginUserInfo.Builder builderForValue) {
-        if (loginUserInfoBuilder_ == null) {
-          loginUserInfo_ = builderForValue.build();
+      public Builder setImLoginUserInfo(
+          gaea.RemoteConsultationIm.ImLoginUserInfo.Builder builderForValue) {
+        if (imLoginUserInfoBuilder_ == null) {
+          imLoginUserInfo_ = builderForValue.build();
         } else {
-          loginUserInfoBuilder_.setMessage(builderForValue.build());
+          imLoginUserInfoBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder mergeLoginUserInfo(gaea.RemoteConsultationIm.LoginUserInfo value) {
-        if (loginUserInfoBuilder_ == null) {
+      public Builder mergeImLoginUserInfo(gaea.RemoteConsultationIm.ImLoginUserInfo value) {
+        if (imLoginUserInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            loginUserInfo_ != null &&
-            loginUserInfo_ != gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance()) {
-            getLoginUserInfoBuilder().mergeFrom(value);
+            imLoginUserInfo_ != null &&
+            imLoginUserInfo_ != gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance()) {
+            getImLoginUserInfoBuilder().mergeFrom(value);
           } else {
-            loginUserInfo_ = value;
+            imLoginUserInfo_ = value;
           }
         } else {
-          loginUserInfoBuilder_.mergeFrom(value);
+          imLoginUserInfoBuilder_.mergeFrom(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder clearLoginUserInfo() {
+      public Builder clearImLoginUserInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        loginUserInfo_ = null;
-        if (loginUserInfoBuilder_ != null) {
-          loginUserInfoBuilder_.dispose();
-          loginUserInfoBuilder_ = null;
+        imLoginUserInfo_ = null;
+        if (imLoginUserInfoBuilder_ != null) {
+          imLoginUserInfoBuilder_.dispose();
+          imLoginUserInfoBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public gaea.RemoteConsultationIm.LoginUserInfo.Builder getLoginUserInfoBuilder() {
+      public gaea.RemoteConsultationIm.ImLoginUserInfo.Builder getImLoginUserInfoBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return getLoginUserInfoFieldBuilder().getBuilder();
+        return getImLoginUserInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
-        if (loginUserInfoBuilder_ != null) {
-          return loginUserInfoBuilder_.getMessageOrBuilder();
+      public gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder() {
+        if (imLoginUserInfoBuilder_ != null) {
+          return imLoginUserInfoBuilder_.getMessageOrBuilder();
         } else {
-          return loginUserInfo_ == null ?
-              gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+          return imLoginUserInfo_ == null ?
+              gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
         }
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder> 
-          getLoginUserInfoFieldBuilder() {
-        if (loginUserInfoBuilder_ == null) {
-          loginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder>(
-                  getLoginUserInfo(),
+          gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder> 
+          getImLoginUserInfoFieldBuilder() {
+        if (imLoginUserInfoBuilder_ == null) {
+          imLoginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder>(
+                  getImLoginUserInfo(),
                   getParentForChildren(),
                   isClean());
-          loginUserInfo_ = null;
+          imLoginUserInfo_ = null;
         }
-        return loginUserInfoBuilder_;
+        return imLoginUserInfoBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -2335,19 +2335,19 @@ public final class RemoteConsultationIm {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return Whether the loginUserInfo field is set.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return Whether the imLoginUserInfo field is set.
      */
-    boolean hasLoginUserInfo();
+    boolean hasImLoginUserInfo();
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return The loginUserInfo.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return The imLoginUserInfo.
      */
-    gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo();
+    gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo();
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
      */
-    gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder();
+    gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder();
 
     /**
      * <code>string consultation_id = 2;</code>
@@ -2428,30 +2428,30 @@ public final class RemoteConsultationIm {
               gaea.RemoteConsultationIm.StartConsultationRequest.class, gaea.RemoteConsultationIm.StartConsultationRequest.Builder.class);
     }
 
-    public static final int LOGIN_USER_INFO_FIELD_NUMBER = 1;
-    private gaea.RemoteConsultationIm.LoginUserInfo loginUserInfo_;
+    public static final int IM_LOGIN_USER_INFO_FIELD_NUMBER = 1;
+    private gaea.RemoteConsultationIm.ImLoginUserInfo imLoginUserInfo_;
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return Whether the loginUserInfo field is set.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return Whether the imLoginUserInfo field is set.
      */
     @java.lang.Override
-    public boolean hasLoginUserInfo() {
-      return loginUserInfo_ != null;
+    public boolean hasImLoginUserInfo() {
+      return imLoginUserInfo_ != null;
     }
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return The loginUserInfo.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return The imLoginUserInfo.
      */
     @java.lang.Override
-    public gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo() {
-      return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+    public gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo() {
+      return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
     }
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
      */
     @java.lang.Override
-    public gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
-      return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+    public gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder() {
+      return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
     }
 
     public static final int CONSULTATION_ID_FIELD_NUMBER = 2;
@@ -2544,8 +2544,8 @@ public final class RemoteConsultationIm {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (loginUserInfo_ != null) {
-        output.writeMessage(1, getLoginUserInfo());
+      if (imLoginUserInfo_ != null) {
+        output.writeMessage(1, getImLoginUserInfo());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(consultationId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, consultationId_);
@@ -2562,9 +2562,9 @@ public final class RemoteConsultationIm {
       if (size != -1) return size;
 
       size = 0;
-      if (loginUserInfo_ != null) {
+      if (imLoginUserInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getLoginUserInfo());
+          .computeMessageSize(1, getImLoginUserInfo());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(consultationId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, consultationId_);
@@ -2592,10 +2592,10 @@ public final class RemoteConsultationIm {
       }
       gaea.RemoteConsultationIm.StartConsultationRequest other = (gaea.RemoteConsultationIm.StartConsultationRequest) obj;
 
-      if (hasLoginUserInfo() != other.hasLoginUserInfo()) return false;
-      if (hasLoginUserInfo()) {
-        if (!getLoginUserInfo()
-            .equals(other.getLoginUserInfo())) return false;
+      if (hasImLoginUserInfo() != other.hasImLoginUserInfo()) return false;
+      if (hasImLoginUserInfo()) {
+        if (!getImLoginUserInfo()
+            .equals(other.getImLoginUserInfo())) return false;
       }
       if (!getConsultationId()
           .equals(other.getConsultationId())) return false;
@@ -2612,9 +2612,9 @@ public final class RemoteConsultationIm {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasLoginUserInfo()) {
-        hash = (37 * hash) + LOGIN_USER_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getLoginUserInfo().hashCode();
+      if (hasImLoginUserInfo()) {
+        hash = (37 * hash) + IM_LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getImLoginUserInfo().hashCode();
       }
       hash = (37 * hash) + CONSULTATION_ID_FIELD_NUMBER;
       hash = (53 * hash) + getConsultationId().hashCode();
@@ -2757,10 +2757,10 @@ public final class RemoteConsultationIm {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        loginUserInfo_ = null;
-        if (loginUserInfoBuilder_ != null) {
-          loginUserInfoBuilder_.dispose();
-          loginUserInfoBuilder_ = null;
+        imLoginUserInfo_ = null;
+        if (imLoginUserInfoBuilder_ != null) {
+          imLoginUserInfoBuilder_.dispose();
+          imLoginUserInfoBuilder_ = null;
         }
         consultationId_ = "";
         doctorIds_ =
@@ -2799,9 +2799,9 @@ public final class RemoteConsultationIm {
       private void buildPartial0(gaea.RemoteConsultationIm.StartConsultationRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.loginUserInfo_ = loginUserInfoBuilder_ == null
-              ? loginUserInfo_
-              : loginUserInfoBuilder_.build();
+          result.imLoginUserInfo_ = imLoginUserInfoBuilder_ == null
+              ? imLoginUserInfo_
+              : imLoginUserInfoBuilder_.build();
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.consultationId_ = consultationId_;
@@ -2856,8 +2856,8 @@ public final class RemoteConsultationIm {
 
       public Builder mergeFrom(gaea.RemoteConsultationIm.StartConsultationRequest other) {
         if (other == gaea.RemoteConsultationIm.StartConsultationRequest.getDefaultInstance()) return this;
-        if (other.hasLoginUserInfo()) {
-          mergeLoginUserInfo(other.getLoginUserInfo());
+        if (other.hasImLoginUserInfo()) {
+          mergeImLoginUserInfo(other.getImLoginUserInfo());
         }
         if (!other.getConsultationId().isEmpty()) {
           consultationId_ = other.consultationId_;
@@ -2902,7 +2902,7 @@ public final class RemoteConsultationIm {
                 break;
               case 10: {
                 input.readMessage(
-                    getLoginUserInfoFieldBuilder().getBuilder(),
+                    getImLoginUserInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
@@ -2935,123 +2935,123 @@ public final class RemoteConsultationIm {
       }
       private int bitField0_;
 
-      private gaea.RemoteConsultationIm.LoginUserInfo loginUserInfo_;
+      private gaea.RemoteConsultationIm.ImLoginUserInfo imLoginUserInfo_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder> loginUserInfoBuilder_;
+          gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder> imLoginUserInfoBuilder_;
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-       * @return Whether the loginUserInfo field is set.
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       * @return Whether the imLoginUserInfo field is set.
        */
-      public boolean hasLoginUserInfo() {
+      public boolean hasImLoginUserInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-       * @return The loginUserInfo.
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       * @return The imLoginUserInfo.
        */
-      public gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo() {
-        if (loginUserInfoBuilder_ == null) {
-          return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+      public gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo() {
+        if (imLoginUserInfoBuilder_ == null) {
+          return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
         } else {
-          return loginUserInfoBuilder_.getMessage();
+          return imLoginUserInfoBuilder_.getMessage();
         }
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder setLoginUserInfo(gaea.RemoteConsultationIm.LoginUserInfo value) {
-        if (loginUserInfoBuilder_ == null) {
+      public Builder setImLoginUserInfo(gaea.RemoteConsultationIm.ImLoginUserInfo value) {
+        if (imLoginUserInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          loginUserInfo_ = value;
+          imLoginUserInfo_ = value;
         } else {
-          loginUserInfoBuilder_.setMessage(value);
+          imLoginUserInfoBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder setLoginUserInfo(
-          gaea.RemoteConsultationIm.LoginUserInfo.Builder builderForValue) {
-        if (loginUserInfoBuilder_ == null) {
-          loginUserInfo_ = builderForValue.build();
+      public Builder setImLoginUserInfo(
+          gaea.RemoteConsultationIm.ImLoginUserInfo.Builder builderForValue) {
+        if (imLoginUserInfoBuilder_ == null) {
+          imLoginUserInfo_ = builderForValue.build();
         } else {
-          loginUserInfoBuilder_.setMessage(builderForValue.build());
+          imLoginUserInfoBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder mergeLoginUserInfo(gaea.RemoteConsultationIm.LoginUserInfo value) {
-        if (loginUserInfoBuilder_ == null) {
+      public Builder mergeImLoginUserInfo(gaea.RemoteConsultationIm.ImLoginUserInfo value) {
+        if (imLoginUserInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            loginUserInfo_ != null &&
-            loginUserInfo_ != gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance()) {
-            getLoginUserInfoBuilder().mergeFrom(value);
+            imLoginUserInfo_ != null &&
+            imLoginUserInfo_ != gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance()) {
+            getImLoginUserInfoBuilder().mergeFrom(value);
           } else {
-            loginUserInfo_ = value;
+            imLoginUserInfo_ = value;
           }
         } else {
-          loginUserInfoBuilder_.mergeFrom(value);
+          imLoginUserInfoBuilder_.mergeFrom(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder clearLoginUserInfo() {
+      public Builder clearImLoginUserInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        loginUserInfo_ = null;
-        if (loginUserInfoBuilder_ != null) {
-          loginUserInfoBuilder_.dispose();
-          loginUserInfoBuilder_ = null;
+        imLoginUserInfo_ = null;
+        if (imLoginUserInfoBuilder_ != null) {
+          imLoginUserInfoBuilder_.dispose();
+          imLoginUserInfoBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public gaea.RemoteConsultationIm.LoginUserInfo.Builder getLoginUserInfoBuilder() {
+      public gaea.RemoteConsultationIm.ImLoginUserInfo.Builder getImLoginUserInfoBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return getLoginUserInfoFieldBuilder().getBuilder();
+        return getImLoginUserInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
-        if (loginUserInfoBuilder_ != null) {
-          return loginUserInfoBuilder_.getMessageOrBuilder();
+      public gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder() {
+        if (imLoginUserInfoBuilder_ != null) {
+          return imLoginUserInfoBuilder_.getMessageOrBuilder();
         } else {
-          return loginUserInfo_ == null ?
-              gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+          return imLoginUserInfo_ == null ?
+              gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
         }
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder> 
-          getLoginUserInfoFieldBuilder() {
-        if (loginUserInfoBuilder_ == null) {
-          loginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder>(
-                  getLoginUserInfo(),
+          gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder> 
+          getImLoginUserInfoFieldBuilder() {
+        if (imLoginUserInfoBuilder_ == null) {
+          imLoginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder>(
+                  getImLoginUserInfo(),
                   getParentForChildren(),
                   isClean());
-          loginUserInfo_ = null;
+          imLoginUserInfo_ = null;
         }
-        return loginUserInfoBuilder_;
+        return imLoginUserInfoBuilder_;
       }
 
       private java.lang.Object consultationId_ = "";
@@ -3865,19 +3865,19 @@ public final class RemoteConsultationIm {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return Whether the loginUserInfo field is set.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return Whether the imLoginUserInfo field is set.
      */
-    boolean hasLoginUserInfo();
+    boolean hasImLoginUserInfo();
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return The loginUserInfo.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return The imLoginUserInfo.
      */
-    gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo();
+    gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo();
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
      */
-    gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder();
+    gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder();
 
     /**
      * <code>string consultation_id = 2;</code>
@@ -3944,30 +3944,30 @@ public final class RemoteConsultationIm {
               gaea.RemoteConsultationIm.JoinConsultationRequest.class, gaea.RemoteConsultationIm.JoinConsultationRequest.Builder.class);
     }
 
-    public static final int LOGIN_USER_INFO_FIELD_NUMBER = 1;
-    private gaea.RemoteConsultationIm.LoginUserInfo loginUserInfo_;
+    public static final int IM_LOGIN_USER_INFO_FIELD_NUMBER = 1;
+    private gaea.RemoteConsultationIm.ImLoginUserInfo imLoginUserInfo_;
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return Whether the loginUserInfo field is set.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return Whether the imLoginUserInfo field is set.
      */
     @java.lang.Override
-    public boolean hasLoginUserInfo() {
-      return loginUserInfo_ != null;
+    public boolean hasImLoginUserInfo() {
+      return imLoginUserInfo_ != null;
     }
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return The loginUserInfo.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return The imLoginUserInfo.
      */
     @java.lang.Override
-    public gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo() {
-      return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+    public gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo() {
+      return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
     }
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
      */
     @java.lang.Override
-    public gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
-      return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+    public gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder() {
+      return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
     }
 
     public static final int CONSULTATION_ID_FIELD_NUMBER = 2;
@@ -4062,8 +4062,8 @@ public final class RemoteConsultationIm {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (loginUserInfo_ != null) {
-        output.writeMessage(1, getLoginUserInfo());
+      if (imLoginUserInfo_ != null) {
+        output.writeMessage(1, getImLoginUserInfo());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(consultationId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, consultationId_);
@@ -4080,9 +4080,9 @@ public final class RemoteConsultationIm {
       if (size != -1) return size;
 
       size = 0;
-      if (loginUserInfo_ != null) {
+      if (imLoginUserInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getLoginUserInfo());
+          .computeMessageSize(1, getImLoginUserInfo());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(consultationId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, consultationId_);
@@ -4105,10 +4105,10 @@ public final class RemoteConsultationIm {
       }
       gaea.RemoteConsultationIm.JoinConsultationRequest other = (gaea.RemoteConsultationIm.JoinConsultationRequest) obj;
 
-      if (hasLoginUserInfo() != other.hasLoginUserInfo()) return false;
-      if (hasLoginUserInfo()) {
-        if (!getLoginUserInfo()
-            .equals(other.getLoginUserInfo())) return false;
+      if (hasImLoginUserInfo() != other.hasImLoginUserInfo()) return false;
+      if (hasImLoginUserInfo()) {
+        if (!getImLoginUserInfo()
+            .equals(other.getImLoginUserInfo())) return false;
       }
       if (!getConsultationId()
           .equals(other.getConsultationId())) return false;
@@ -4125,9 +4125,9 @@ public final class RemoteConsultationIm {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasLoginUserInfo()) {
-        hash = (37 * hash) + LOGIN_USER_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getLoginUserInfo().hashCode();
+      if (hasImLoginUserInfo()) {
+        hash = (37 * hash) + IM_LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getImLoginUserInfo().hashCode();
       }
       hash = (37 * hash) + CONSULTATION_ID_FIELD_NUMBER;
       hash = (53 * hash) + getConsultationId().hashCode();
@@ -4268,10 +4268,10 @@ public final class RemoteConsultationIm {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        loginUserInfo_ = null;
-        if (loginUserInfoBuilder_ != null) {
-          loginUserInfoBuilder_.dispose();
-          loginUserInfoBuilder_ = null;
+        imLoginUserInfo_ = null;
+        if (imLoginUserInfoBuilder_ != null) {
+          imLoginUserInfoBuilder_.dispose();
+          imLoginUserInfoBuilder_ = null;
         }
         consultationId_ = "";
         doctorId_ = "";
@@ -4309,9 +4309,9 @@ public final class RemoteConsultationIm {
       private void buildPartial0(gaea.RemoteConsultationIm.JoinConsultationRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.loginUserInfo_ = loginUserInfoBuilder_ == null
-              ? loginUserInfo_
-              : loginUserInfoBuilder_.build();
+          result.imLoginUserInfo_ = imLoginUserInfoBuilder_ == null
+              ? imLoginUserInfo_
+              : imLoginUserInfoBuilder_.build();
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.consultationId_ = consultationId_;
@@ -4365,8 +4365,8 @@ public final class RemoteConsultationIm {
 
       public Builder mergeFrom(gaea.RemoteConsultationIm.JoinConsultationRequest other) {
         if (other == gaea.RemoteConsultationIm.JoinConsultationRequest.getDefaultInstance()) return this;
-        if (other.hasLoginUserInfo()) {
-          mergeLoginUserInfo(other.getLoginUserInfo());
+        if (other.hasImLoginUserInfo()) {
+          mergeImLoginUserInfo(other.getImLoginUserInfo());
         }
         if (!other.getConsultationId().isEmpty()) {
           consultationId_ = other.consultationId_;
@@ -4406,7 +4406,7 @@ public final class RemoteConsultationIm {
                 break;
               case 10: {
                 input.readMessage(
-                    getLoginUserInfoFieldBuilder().getBuilder(),
+                    getImLoginUserInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
@@ -4438,123 +4438,123 @@ public final class RemoteConsultationIm {
       }
       private int bitField0_;
 
-      private gaea.RemoteConsultationIm.LoginUserInfo loginUserInfo_;
+      private gaea.RemoteConsultationIm.ImLoginUserInfo imLoginUserInfo_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder> loginUserInfoBuilder_;
+          gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder> imLoginUserInfoBuilder_;
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-       * @return Whether the loginUserInfo field is set.
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       * @return Whether the imLoginUserInfo field is set.
        */
-      public boolean hasLoginUserInfo() {
+      public boolean hasImLoginUserInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-       * @return The loginUserInfo.
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       * @return The imLoginUserInfo.
        */
-      public gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo() {
-        if (loginUserInfoBuilder_ == null) {
-          return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+      public gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo() {
+        if (imLoginUserInfoBuilder_ == null) {
+          return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
         } else {
-          return loginUserInfoBuilder_.getMessage();
+          return imLoginUserInfoBuilder_.getMessage();
         }
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder setLoginUserInfo(gaea.RemoteConsultationIm.LoginUserInfo value) {
-        if (loginUserInfoBuilder_ == null) {
+      public Builder setImLoginUserInfo(gaea.RemoteConsultationIm.ImLoginUserInfo value) {
+        if (imLoginUserInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          loginUserInfo_ = value;
+          imLoginUserInfo_ = value;
         } else {
-          loginUserInfoBuilder_.setMessage(value);
+          imLoginUserInfoBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder setLoginUserInfo(
-          gaea.RemoteConsultationIm.LoginUserInfo.Builder builderForValue) {
-        if (loginUserInfoBuilder_ == null) {
-          loginUserInfo_ = builderForValue.build();
+      public Builder setImLoginUserInfo(
+          gaea.RemoteConsultationIm.ImLoginUserInfo.Builder builderForValue) {
+        if (imLoginUserInfoBuilder_ == null) {
+          imLoginUserInfo_ = builderForValue.build();
         } else {
-          loginUserInfoBuilder_.setMessage(builderForValue.build());
+          imLoginUserInfoBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder mergeLoginUserInfo(gaea.RemoteConsultationIm.LoginUserInfo value) {
-        if (loginUserInfoBuilder_ == null) {
+      public Builder mergeImLoginUserInfo(gaea.RemoteConsultationIm.ImLoginUserInfo value) {
+        if (imLoginUserInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            loginUserInfo_ != null &&
-            loginUserInfo_ != gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance()) {
-            getLoginUserInfoBuilder().mergeFrom(value);
+            imLoginUserInfo_ != null &&
+            imLoginUserInfo_ != gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance()) {
+            getImLoginUserInfoBuilder().mergeFrom(value);
           } else {
-            loginUserInfo_ = value;
+            imLoginUserInfo_ = value;
           }
         } else {
-          loginUserInfoBuilder_.mergeFrom(value);
+          imLoginUserInfoBuilder_.mergeFrom(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder clearLoginUserInfo() {
+      public Builder clearImLoginUserInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        loginUserInfo_ = null;
-        if (loginUserInfoBuilder_ != null) {
-          loginUserInfoBuilder_.dispose();
-          loginUserInfoBuilder_ = null;
+        imLoginUserInfo_ = null;
+        if (imLoginUserInfoBuilder_ != null) {
+          imLoginUserInfoBuilder_.dispose();
+          imLoginUserInfoBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public gaea.RemoteConsultationIm.LoginUserInfo.Builder getLoginUserInfoBuilder() {
+      public gaea.RemoteConsultationIm.ImLoginUserInfo.Builder getImLoginUserInfoBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return getLoginUserInfoFieldBuilder().getBuilder();
+        return getImLoginUserInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
-        if (loginUserInfoBuilder_ != null) {
-          return loginUserInfoBuilder_.getMessageOrBuilder();
+      public gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder() {
+        if (imLoginUserInfoBuilder_ != null) {
+          return imLoginUserInfoBuilder_.getMessageOrBuilder();
         } else {
-          return loginUserInfo_ == null ?
-              gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+          return imLoginUserInfo_ == null ?
+              gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
         }
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder> 
-          getLoginUserInfoFieldBuilder() {
-        if (loginUserInfoBuilder_ == null) {
-          loginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder>(
-                  getLoginUserInfo(),
+          gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder> 
+          getImLoginUserInfoFieldBuilder() {
+        if (imLoginUserInfoBuilder_ == null) {
+          imLoginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder>(
+                  getImLoginUserInfo(),
                   getParentForChildren(),
                   isClean());
-          loginUserInfo_ = null;
+          imLoginUserInfo_ = null;
         }
-        return loginUserInfoBuilder_;
+        return imLoginUserInfoBuilder_;
       }
 
       private java.lang.Object consultationId_ = "";
@@ -5329,19 +5329,19 @@ public final class RemoteConsultationIm {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return Whether the loginUserInfo field is set.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return Whether the imLoginUserInfo field is set.
      */
-    boolean hasLoginUserInfo();
+    boolean hasImLoginUserInfo();
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return The loginUserInfo.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return The imLoginUserInfo.
      */
-    gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo();
+    gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo();
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
      */
-    gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder();
+    gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder();
 
     /**
      * <code>string consultation_id = 2;</code>
@@ -5395,30 +5395,30 @@ public final class RemoteConsultationIm {
               gaea.RemoteConsultationIm.EndConsultationRequest.class, gaea.RemoteConsultationIm.EndConsultationRequest.Builder.class);
     }
 
-    public static final int LOGIN_USER_INFO_FIELD_NUMBER = 1;
-    private gaea.RemoteConsultationIm.LoginUserInfo loginUserInfo_;
+    public static final int IM_LOGIN_USER_INFO_FIELD_NUMBER = 1;
+    private gaea.RemoteConsultationIm.ImLoginUserInfo imLoginUserInfo_;
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return Whether the loginUserInfo field is set.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return Whether the imLoginUserInfo field is set.
      */
     @java.lang.Override
-    public boolean hasLoginUserInfo() {
-      return loginUserInfo_ != null;
+    public boolean hasImLoginUserInfo() {
+      return imLoginUserInfo_ != null;
     }
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return The loginUserInfo.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return The imLoginUserInfo.
      */
     @java.lang.Override
-    public gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo() {
-      return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+    public gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo() {
+      return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
     }
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
      */
     @java.lang.Override
-    public gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
-      return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+    public gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder() {
+      return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
     }
 
     public static final int CONSULTATION_ID_FIELD_NUMBER = 2;
@@ -5474,8 +5474,8 @@ public final class RemoteConsultationIm {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (loginUserInfo_ != null) {
-        output.writeMessage(1, getLoginUserInfo());
+      if (imLoginUserInfo_ != null) {
+        output.writeMessage(1, getImLoginUserInfo());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(consultationId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, consultationId_);
@@ -5489,9 +5489,9 @@ public final class RemoteConsultationIm {
       if (size != -1) return size;
 
       size = 0;
-      if (loginUserInfo_ != null) {
+      if (imLoginUserInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getLoginUserInfo());
+          .computeMessageSize(1, getImLoginUserInfo());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(consultationId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, consultationId_);
@@ -5511,10 +5511,10 @@ public final class RemoteConsultationIm {
       }
       gaea.RemoteConsultationIm.EndConsultationRequest other = (gaea.RemoteConsultationIm.EndConsultationRequest) obj;
 
-      if (hasLoginUserInfo() != other.hasLoginUserInfo()) return false;
-      if (hasLoginUserInfo()) {
-        if (!getLoginUserInfo()
-            .equals(other.getLoginUserInfo())) return false;
+      if (hasImLoginUserInfo() != other.hasImLoginUserInfo()) return false;
+      if (hasImLoginUserInfo()) {
+        if (!getImLoginUserInfo()
+            .equals(other.getImLoginUserInfo())) return false;
       }
       if (!getConsultationId()
           .equals(other.getConsultationId())) return false;
@@ -5529,9 +5529,9 @@ public final class RemoteConsultationIm {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasLoginUserInfo()) {
-        hash = (37 * hash) + LOGIN_USER_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getLoginUserInfo().hashCode();
+      if (hasImLoginUserInfo()) {
+        hash = (37 * hash) + IM_LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getImLoginUserInfo().hashCode();
       }
       hash = (37 * hash) + CONSULTATION_ID_FIELD_NUMBER;
       hash = (53 * hash) + getConsultationId().hashCode();
@@ -5670,10 +5670,10 @@ public final class RemoteConsultationIm {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        loginUserInfo_ = null;
-        if (loginUserInfoBuilder_ != null) {
-          loginUserInfoBuilder_.dispose();
-          loginUserInfoBuilder_ = null;
+        imLoginUserInfo_ = null;
+        if (imLoginUserInfoBuilder_ != null) {
+          imLoginUserInfoBuilder_.dispose();
+          imLoginUserInfoBuilder_ = null;
         }
         consultationId_ = "";
         return this;
@@ -5710,9 +5710,9 @@ public final class RemoteConsultationIm {
       private void buildPartial0(gaea.RemoteConsultationIm.EndConsultationRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.loginUserInfo_ = loginUserInfoBuilder_ == null
-              ? loginUserInfo_
-              : loginUserInfoBuilder_.build();
+          result.imLoginUserInfo_ = imLoginUserInfoBuilder_ == null
+              ? imLoginUserInfo_
+              : imLoginUserInfoBuilder_.build();
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.consultationId_ = consultationId_;
@@ -5763,8 +5763,8 @@ public final class RemoteConsultationIm {
 
       public Builder mergeFrom(gaea.RemoteConsultationIm.EndConsultationRequest other) {
         if (other == gaea.RemoteConsultationIm.EndConsultationRequest.getDefaultInstance()) return this;
-        if (other.hasLoginUserInfo()) {
-          mergeLoginUserInfo(other.getLoginUserInfo());
+        if (other.hasImLoginUserInfo()) {
+          mergeImLoginUserInfo(other.getImLoginUserInfo());
         }
         if (!other.getConsultationId().isEmpty()) {
           consultationId_ = other.consultationId_;
@@ -5799,7 +5799,7 @@ public final class RemoteConsultationIm {
                 break;
               case 10: {
                 input.readMessage(
-                    getLoginUserInfoFieldBuilder().getBuilder(),
+                    getImLoginUserInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
@@ -5826,123 +5826,123 @@ public final class RemoteConsultationIm {
       }
       private int bitField0_;
 
-      private gaea.RemoteConsultationIm.LoginUserInfo loginUserInfo_;
+      private gaea.RemoteConsultationIm.ImLoginUserInfo imLoginUserInfo_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder> loginUserInfoBuilder_;
+          gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder> imLoginUserInfoBuilder_;
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-       * @return Whether the loginUserInfo field is set.
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       * @return Whether the imLoginUserInfo field is set.
        */
-      public boolean hasLoginUserInfo() {
+      public boolean hasImLoginUserInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-       * @return The loginUserInfo.
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       * @return The imLoginUserInfo.
        */
-      public gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo() {
-        if (loginUserInfoBuilder_ == null) {
-          return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+      public gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo() {
+        if (imLoginUserInfoBuilder_ == null) {
+          return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
         } else {
-          return loginUserInfoBuilder_.getMessage();
+          return imLoginUserInfoBuilder_.getMessage();
         }
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder setLoginUserInfo(gaea.RemoteConsultationIm.LoginUserInfo value) {
-        if (loginUserInfoBuilder_ == null) {
+      public Builder setImLoginUserInfo(gaea.RemoteConsultationIm.ImLoginUserInfo value) {
+        if (imLoginUserInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          loginUserInfo_ = value;
+          imLoginUserInfo_ = value;
         } else {
-          loginUserInfoBuilder_.setMessage(value);
+          imLoginUserInfoBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder setLoginUserInfo(
-          gaea.RemoteConsultationIm.LoginUserInfo.Builder builderForValue) {
-        if (loginUserInfoBuilder_ == null) {
-          loginUserInfo_ = builderForValue.build();
+      public Builder setImLoginUserInfo(
+          gaea.RemoteConsultationIm.ImLoginUserInfo.Builder builderForValue) {
+        if (imLoginUserInfoBuilder_ == null) {
+          imLoginUserInfo_ = builderForValue.build();
         } else {
-          loginUserInfoBuilder_.setMessage(builderForValue.build());
+          imLoginUserInfoBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder mergeLoginUserInfo(gaea.RemoteConsultationIm.LoginUserInfo value) {
-        if (loginUserInfoBuilder_ == null) {
+      public Builder mergeImLoginUserInfo(gaea.RemoteConsultationIm.ImLoginUserInfo value) {
+        if (imLoginUserInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            loginUserInfo_ != null &&
-            loginUserInfo_ != gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance()) {
-            getLoginUserInfoBuilder().mergeFrom(value);
+            imLoginUserInfo_ != null &&
+            imLoginUserInfo_ != gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance()) {
+            getImLoginUserInfoBuilder().mergeFrom(value);
           } else {
-            loginUserInfo_ = value;
+            imLoginUserInfo_ = value;
           }
         } else {
-          loginUserInfoBuilder_.mergeFrom(value);
+          imLoginUserInfoBuilder_.mergeFrom(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder clearLoginUserInfo() {
+      public Builder clearImLoginUserInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        loginUserInfo_ = null;
-        if (loginUserInfoBuilder_ != null) {
-          loginUserInfoBuilder_.dispose();
-          loginUserInfoBuilder_ = null;
+        imLoginUserInfo_ = null;
+        if (imLoginUserInfoBuilder_ != null) {
+          imLoginUserInfoBuilder_.dispose();
+          imLoginUserInfoBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public gaea.RemoteConsultationIm.LoginUserInfo.Builder getLoginUserInfoBuilder() {
+      public gaea.RemoteConsultationIm.ImLoginUserInfo.Builder getImLoginUserInfoBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return getLoginUserInfoFieldBuilder().getBuilder();
+        return getImLoginUserInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
-        if (loginUserInfoBuilder_ != null) {
-          return loginUserInfoBuilder_.getMessageOrBuilder();
+      public gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder() {
+        if (imLoginUserInfoBuilder_ != null) {
+          return imLoginUserInfoBuilder_.getMessageOrBuilder();
         } else {
-          return loginUserInfo_ == null ?
-              gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+          return imLoginUserInfo_ == null ?
+              gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
         }
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder> 
-          getLoginUserInfoFieldBuilder() {
-        if (loginUserInfoBuilder_ == null) {
-          loginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder>(
-                  getLoginUserInfo(),
+          gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder> 
+          getImLoginUserInfoFieldBuilder() {
+        if (imLoginUserInfoBuilder_ == null) {
+          imLoginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder>(
+                  getImLoginUserInfo(),
                   getParentForChildren(),
                   isClean());
-          loginUserInfo_ = null;
+          imLoginUserInfo_ = null;
         }
-        return loginUserInfoBuilder_;
+        return imLoginUserInfoBuilder_;
       }
 
       private java.lang.Object consultationId_ = "";
@@ -6645,19 +6645,19 @@ public final class RemoteConsultationIm {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return Whether the loginUserInfo field is set.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return Whether the imLoginUserInfo field is set.
      */
-    boolean hasLoginUserInfo();
+    boolean hasImLoginUserInfo();
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return The loginUserInfo.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return The imLoginUserInfo.
      */
-    gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo();
+    gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo();
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
      */
-    gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder();
+    gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder();
 
     /**
      * <code>string consultation_id = 2;</code>
@@ -6711,30 +6711,30 @@ public final class RemoteConsultationIm {
               gaea.RemoteConsultationIm.GetSummaryConfirmStatusRequest.class, gaea.RemoteConsultationIm.GetSummaryConfirmStatusRequest.Builder.class);
     }
 
-    public static final int LOGIN_USER_INFO_FIELD_NUMBER = 1;
-    private gaea.RemoteConsultationIm.LoginUserInfo loginUserInfo_;
+    public static final int IM_LOGIN_USER_INFO_FIELD_NUMBER = 1;
+    private gaea.RemoteConsultationIm.ImLoginUserInfo imLoginUserInfo_;
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return Whether the loginUserInfo field is set.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return Whether the imLoginUserInfo field is set.
      */
     @java.lang.Override
-    public boolean hasLoginUserInfo() {
-      return loginUserInfo_ != null;
+    public boolean hasImLoginUserInfo() {
+      return imLoginUserInfo_ != null;
     }
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return The loginUserInfo.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return The imLoginUserInfo.
      */
     @java.lang.Override
-    public gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo() {
-      return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+    public gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo() {
+      return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
     }
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
      */
     @java.lang.Override
-    public gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
-      return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+    public gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder() {
+      return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
     }
 
     public static final int CONSULTATION_ID_FIELD_NUMBER = 2;
@@ -6790,8 +6790,8 @@ public final class RemoteConsultationIm {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (loginUserInfo_ != null) {
-        output.writeMessage(1, getLoginUserInfo());
+      if (imLoginUserInfo_ != null) {
+        output.writeMessage(1, getImLoginUserInfo());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(consultationId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, consultationId_);
@@ -6805,9 +6805,9 @@ public final class RemoteConsultationIm {
       if (size != -1) return size;
 
       size = 0;
-      if (loginUserInfo_ != null) {
+      if (imLoginUserInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getLoginUserInfo());
+          .computeMessageSize(1, getImLoginUserInfo());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(consultationId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, consultationId_);
@@ -6827,10 +6827,10 @@ public final class RemoteConsultationIm {
       }
       gaea.RemoteConsultationIm.GetSummaryConfirmStatusRequest other = (gaea.RemoteConsultationIm.GetSummaryConfirmStatusRequest) obj;
 
-      if (hasLoginUserInfo() != other.hasLoginUserInfo()) return false;
-      if (hasLoginUserInfo()) {
-        if (!getLoginUserInfo()
-            .equals(other.getLoginUserInfo())) return false;
+      if (hasImLoginUserInfo() != other.hasImLoginUserInfo()) return false;
+      if (hasImLoginUserInfo()) {
+        if (!getImLoginUserInfo()
+            .equals(other.getImLoginUserInfo())) return false;
       }
       if (!getConsultationId()
           .equals(other.getConsultationId())) return false;
@@ -6845,9 +6845,9 @@ public final class RemoteConsultationIm {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasLoginUserInfo()) {
-        hash = (37 * hash) + LOGIN_USER_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getLoginUserInfo().hashCode();
+      if (hasImLoginUserInfo()) {
+        hash = (37 * hash) + IM_LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getImLoginUserInfo().hashCode();
       }
       hash = (37 * hash) + CONSULTATION_ID_FIELD_NUMBER;
       hash = (53 * hash) + getConsultationId().hashCode();
@@ -6986,10 +6986,10 @@ public final class RemoteConsultationIm {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        loginUserInfo_ = null;
-        if (loginUserInfoBuilder_ != null) {
-          loginUserInfoBuilder_.dispose();
-          loginUserInfoBuilder_ = null;
+        imLoginUserInfo_ = null;
+        if (imLoginUserInfoBuilder_ != null) {
+          imLoginUserInfoBuilder_.dispose();
+          imLoginUserInfoBuilder_ = null;
         }
         consultationId_ = "";
         return this;
@@ -7026,9 +7026,9 @@ public final class RemoteConsultationIm {
       private void buildPartial0(gaea.RemoteConsultationIm.GetSummaryConfirmStatusRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.loginUserInfo_ = loginUserInfoBuilder_ == null
-              ? loginUserInfo_
-              : loginUserInfoBuilder_.build();
+          result.imLoginUserInfo_ = imLoginUserInfoBuilder_ == null
+              ? imLoginUserInfo_
+              : imLoginUserInfoBuilder_.build();
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.consultationId_ = consultationId_;
@@ -7079,8 +7079,8 @@ public final class RemoteConsultationIm {
 
       public Builder mergeFrom(gaea.RemoteConsultationIm.GetSummaryConfirmStatusRequest other) {
         if (other == gaea.RemoteConsultationIm.GetSummaryConfirmStatusRequest.getDefaultInstance()) return this;
-        if (other.hasLoginUserInfo()) {
-          mergeLoginUserInfo(other.getLoginUserInfo());
+        if (other.hasImLoginUserInfo()) {
+          mergeImLoginUserInfo(other.getImLoginUserInfo());
         }
         if (!other.getConsultationId().isEmpty()) {
           consultationId_ = other.consultationId_;
@@ -7115,7 +7115,7 @@ public final class RemoteConsultationIm {
                 break;
               case 10: {
                 input.readMessage(
-                    getLoginUserInfoFieldBuilder().getBuilder(),
+                    getImLoginUserInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
@@ -7142,123 +7142,123 @@ public final class RemoteConsultationIm {
       }
       private int bitField0_;
 
-      private gaea.RemoteConsultationIm.LoginUserInfo loginUserInfo_;
+      private gaea.RemoteConsultationIm.ImLoginUserInfo imLoginUserInfo_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder> loginUserInfoBuilder_;
+          gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder> imLoginUserInfoBuilder_;
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-       * @return Whether the loginUserInfo field is set.
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       * @return Whether the imLoginUserInfo field is set.
        */
-      public boolean hasLoginUserInfo() {
+      public boolean hasImLoginUserInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-       * @return The loginUserInfo.
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       * @return The imLoginUserInfo.
        */
-      public gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo() {
-        if (loginUserInfoBuilder_ == null) {
-          return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+      public gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo() {
+        if (imLoginUserInfoBuilder_ == null) {
+          return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
         } else {
-          return loginUserInfoBuilder_.getMessage();
+          return imLoginUserInfoBuilder_.getMessage();
         }
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder setLoginUserInfo(gaea.RemoteConsultationIm.LoginUserInfo value) {
-        if (loginUserInfoBuilder_ == null) {
+      public Builder setImLoginUserInfo(gaea.RemoteConsultationIm.ImLoginUserInfo value) {
+        if (imLoginUserInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          loginUserInfo_ = value;
+          imLoginUserInfo_ = value;
         } else {
-          loginUserInfoBuilder_.setMessage(value);
+          imLoginUserInfoBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder setLoginUserInfo(
-          gaea.RemoteConsultationIm.LoginUserInfo.Builder builderForValue) {
-        if (loginUserInfoBuilder_ == null) {
-          loginUserInfo_ = builderForValue.build();
+      public Builder setImLoginUserInfo(
+          gaea.RemoteConsultationIm.ImLoginUserInfo.Builder builderForValue) {
+        if (imLoginUserInfoBuilder_ == null) {
+          imLoginUserInfo_ = builderForValue.build();
         } else {
-          loginUserInfoBuilder_.setMessage(builderForValue.build());
+          imLoginUserInfoBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder mergeLoginUserInfo(gaea.RemoteConsultationIm.LoginUserInfo value) {
-        if (loginUserInfoBuilder_ == null) {
+      public Builder mergeImLoginUserInfo(gaea.RemoteConsultationIm.ImLoginUserInfo value) {
+        if (imLoginUserInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            loginUserInfo_ != null &&
-            loginUserInfo_ != gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance()) {
-            getLoginUserInfoBuilder().mergeFrom(value);
+            imLoginUserInfo_ != null &&
+            imLoginUserInfo_ != gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance()) {
+            getImLoginUserInfoBuilder().mergeFrom(value);
           } else {
-            loginUserInfo_ = value;
+            imLoginUserInfo_ = value;
           }
         } else {
-          loginUserInfoBuilder_.mergeFrom(value);
+          imLoginUserInfoBuilder_.mergeFrom(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder clearLoginUserInfo() {
+      public Builder clearImLoginUserInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        loginUserInfo_ = null;
-        if (loginUserInfoBuilder_ != null) {
-          loginUserInfoBuilder_.dispose();
-          loginUserInfoBuilder_ = null;
+        imLoginUserInfo_ = null;
+        if (imLoginUserInfoBuilder_ != null) {
+          imLoginUserInfoBuilder_.dispose();
+          imLoginUserInfoBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public gaea.RemoteConsultationIm.LoginUserInfo.Builder getLoginUserInfoBuilder() {
+      public gaea.RemoteConsultationIm.ImLoginUserInfo.Builder getImLoginUserInfoBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return getLoginUserInfoFieldBuilder().getBuilder();
+        return getImLoginUserInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
-        if (loginUserInfoBuilder_ != null) {
-          return loginUserInfoBuilder_.getMessageOrBuilder();
+      public gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder() {
+        if (imLoginUserInfoBuilder_ != null) {
+          return imLoginUserInfoBuilder_.getMessageOrBuilder();
         } else {
-          return loginUserInfo_ == null ?
-              gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+          return imLoginUserInfo_ == null ?
+              gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
         }
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder> 
-          getLoginUserInfoFieldBuilder() {
-        if (loginUserInfoBuilder_ == null) {
-          loginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder>(
-                  getLoginUserInfo(),
+          gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder> 
+          getImLoginUserInfoFieldBuilder() {
+        if (imLoginUserInfoBuilder_ == null) {
+          imLoginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder>(
+                  getImLoginUserInfo(),
                   getParentForChildren(),
                   isClean());
-          loginUserInfo_ = null;
+          imLoginUserInfo_ = null;
         }
-        return loginUserInfoBuilder_;
+        return imLoginUserInfoBuilder_;
       }
 
       private java.lang.Object consultationId_ = "";
@@ -9153,19 +9153,19 @@ public final class RemoteConsultationIm {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return Whether the loginUserInfo field is set.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return Whether the imLoginUserInfo field is set.
      */
-    boolean hasLoginUserInfo();
+    boolean hasImLoginUserInfo();
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return The loginUserInfo.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return The imLoginUserInfo.
      */
-    gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo();
+    gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo();
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
      */
-    gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder();
+    gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder();
 
     /**
      * <code>string consultation_id = 2;</code>
@@ -9232,30 +9232,30 @@ public final class RemoteConsultationIm {
               gaea.RemoteConsultationIm.SendConsultationSummaryRequest.class, gaea.RemoteConsultationIm.SendConsultationSummaryRequest.Builder.class);
     }
 
-    public static final int LOGIN_USER_INFO_FIELD_NUMBER = 1;
-    private gaea.RemoteConsultationIm.LoginUserInfo loginUserInfo_;
+    public static final int IM_LOGIN_USER_INFO_FIELD_NUMBER = 1;
+    private gaea.RemoteConsultationIm.ImLoginUserInfo imLoginUserInfo_;
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return Whether the loginUserInfo field is set.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return Whether the imLoginUserInfo field is set.
      */
     @java.lang.Override
-    public boolean hasLoginUserInfo() {
-      return loginUserInfo_ != null;
+    public boolean hasImLoginUserInfo() {
+      return imLoginUserInfo_ != null;
     }
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-     * @return The loginUserInfo.
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return The imLoginUserInfo.
      */
     @java.lang.Override
-    public gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo() {
-      return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+    public gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo() {
+      return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
     }
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
      */
     @java.lang.Override
-    public gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
-      return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+    public gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder() {
+      return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
     }
 
     public static final int CONSULTATION_ID_FIELD_NUMBER = 2;
@@ -9350,8 +9350,8 @@ public final class RemoteConsultationIm {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (loginUserInfo_ != null) {
-        output.writeMessage(1, getLoginUserInfo());
+      if (imLoginUserInfo_ != null) {
+        output.writeMessage(1, getImLoginUserInfo());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(consultationId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, consultationId_);
@@ -9368,9 +9368,9 @@ public final class RemoteConsultationIm {
       if (size != -1) return size;
 
       size = 0;
-      if (loginUserInfo_ != null) {
+      if (imLoginUserInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getLoginUserInfo());
+          .computeMessageSize(1, getImLoginUserInfo());
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(consultationId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, consultationId_);
@@ -9393,10 +9393,10 @@ public final class RemoteConsultationIm {
       }
       gaea.RemoteConsultationIm.SendConsultationSummaryRequest other = (gaea.RemoteConsultationIm.SendConsultationSummaryRequest) obj;
 
-      if (hasLoginUserInfo() != other.hasLoginUserInfo()) return false;
-      if (hasLoginUserInfo()) {
-        if (!getLoginUserInfo()
-            .equals(other.getLoginUserInfo())) return false;
+      if (hasImLoginUserInfo() != other.hasImLoginUserInfo()) return false;
+      if (hasImLoginUserInfo()) {
+        if (!getImLoginUserInfo()
+            .equals(other.getImLoginUserInfo())) return false;
       }
       if (!getConsultationId()
           .equals(other.getConsultationId())) return false;
@@ -9413,9 +9413,9 @@ public final class RemoteConsultationIm {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasLoginUserInfo()) {
-        hash = (37 * hash) + LOGIN_USER_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getLoginUserInfo().hashCode();
+      if (hasImLoginUserInfo()) {
+        hash = (37 * hash) + IM_LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getImLoginUserInfo().hashCode();
       }
       hash = (37 * hash) + CONSULTATION_ID_FIELD_NUMBER;
       hash = (53 * hash) + getConsultationId().hashCode();
@@ -9556,10 +9556,10 @@ public final class RemoteConsultationIm {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        loginUserInfo_ = null;
-        if (loginUserInfoBuilder_ != null) {
-          loginUserInfoBuilder_.dispose();
-          loginUserInfoBuilder_ = null;
+        imLoginUserInfo_ = null;
+        if (imLoginUserInfoBuilder_ != null) {
+          imLoginUserInfoBuilder_.dispose();
+          imLoginUserInfoBuilder_ = null;
         }
         consultationId_ = "";
         consultationSummary_ = "";
@@ -9597,9 +9597,9 @@ public final class RemoteConsultationIm {
       private void buildPartial0(gaea.RemoteConsultationIm.SendConsultationSummaryRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.loginUserInfo_ = loginUserInfoBuilder_ == null
-              ? loginUserInfo_
-              : loginUserInfoBuilder_.build();
+          result.imLoginUserInfo_ = imLoginUserInfoBuilder_ == null
+              ? imLoginUserInfo_
+              : imLoginUserInfoBuilder_.build();
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.consultationId_ = consultationId_;
@@ -9653,8 +9653,8 @@ public final class RemoteConsultationIm {
 
       public Builder mergeFrom(gaea.RemoteConsultationIm.SendConsultationSummaryRequest other) {
         if (other == gaea.RemoteConsultationIm.SendConsultationSummaryRequest.getDefaultInstance()) return this;
-        if (other.hasLoginUserInfo()) {
-          mergeLoginUserInfo(other.getLoginUserInfo());
+        if (other.hasImLoginUserInfo()) {
+          mergeImLoginUserInfo(other.getImLoginUserInfo());
         }
         if (!other.getConsultationId().isEmpty()) {
           consultationId_ = other.consultationId_;
@@ -9694,7 +9694,7 @@ public final class RemoteConsultationIm {
                 break;
               case 10: {
                 input.readMessage(
-                    getLoginUserInfoFieldBuilder().getBuilder(),
+                    getImLoginUserInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
@@ -9726,123 +9726,123 @@ public final class RemoteConsultationIm {
       }
       private int bitField0_;
 
-      private gaea.RemoteConsultationIm.LoginUserInfo loginUserInfo_;
+      private gaea.RemoteConsultationIm.ImLoginUserInfo imLoginUserInfo_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder> loginUserInfoBuilder_;
+          gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder> imLoginUserInfoBuilder_;
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-       * @return Whether the loginUserInfo field is set.
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       * @return Whether the imLoginUserInfo field is set.
        */
-      public boolean hasLoginUserInfo() {
+      public boolean hasImLoginUserInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
-       * @return The loginUserInfo.
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       * @return The imLoginUserInfo.
        */
-      public gaea.RemoteConsultationIm.LoginUserInfo getLoginUserInfo() {
-        if (loginUserInfoBuilder_ == null) {
-          return loginUserInfo_ == null ? gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+      public gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo() {
+        if (imLoginUserInfoBuilder_ == null) {
+          return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
         } else {
-          return loginUserInfoBuilder_.getMessage();
+          return imLoginUserInfoBuilder_.getMessage();
         }
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder setLoginUserInfo(gaea.RemoteConsultationIm.LoginUserInfo value) {
-        if (loginUserInfoBuilder_ == null) {
+      public Builder setImLoginUserInfo(gaea.RemoteConsultationIm.ImLoginUserInfo value) {
+        if (imLoginUserInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          loginUserInfo_ = value;
+          imLoginUserInfo_ = value;
         } else {
-          loginUserInfoBuilder_.setMessage(value);
+          imLoginUserInfoBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder setLoginUserInfo(
-          gaea.RemoteConsultationIm.LoginUserInfo.Builder builderForValue) {
-        if (loginUserInfoBuilder_ == null) {
-          loginUserInfo_ = builderForValue.build();
+      public Builder setImLoginUserInfo(
+          gaea.RemoteConsultationIm.ImLoginUserInfo.Builder builderForValue) {
+        if (imLoginUserInfoBuilder_ == null) {
+          imLoginUserInfo_ = builderForValue.build();
         } else {
-          loginUserInfoBuilder_.setMessage(builderForValue.build());
+          imLoginUserInfoBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder mergeLoginUserInfo(gaea.RemoteConsultationIm.LoginUserInfo value) {
-        if (loginUserInfoBuilder_ == null) {
+      public Builder mergeImLoginUserInfo(gaea.RemoteConsultationIm.ImLoginUserInfo value) {
+        if (imLoginUserInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            loginUserInfo_ != null &&
-            loginUserInfo_ != gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance()) {
-            getLoginUserInfoBuilder().mergeFrom(value);
+            imLoginUserInfo_ != null &&
+            imLoginUserInfo_ != gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance()) {
+            getImLoginUserInfoBuilder().mergeFrom(value);
           } else {
-            loginUserInfo_ = value;
+            imLoginUserInfo_ = value;
           }
         } else {
-          loginUserInfoBuilder_.mergeFrom(value);
+          imLoginUserInfoBuilder_.mergeFrom(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public Builder clearLoginUserInfo() {
+      public Builder clearImLoginUserInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        loginUserInfo_ = null;
-        if (loginUserInfoBuilder_ != null) {
-          loginUserInfoBuilder_.dispose();
-          loginUserInfoBuilder_ = null;
+        imLoginUserInfo_ = null;
+        if (imLoginUserInfoBuilder_ != null) {
+          imLoginUserInfoBuilder_.dispose();
+          imLoginUserInfoBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public gaea.RemoteConsultationIm.LoginUserInfo.Builder getLoginUserInfoBuilder() {
+      public gaea.RemoteConsultationIm.ImLoginUserInfo.Builder getImLoginUserInfoBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return getLoginUserInfoFieldBuilder().getBuilder();
+        return getImLoginUserInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
-      public gaea.RemoteConsultationIm.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
-        if (loginUserInfoBuilder_ != null) {
-          return loginUserInfoBuilder_.getMessageOrBuilder();
+      public gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder() {
+        if (imLoginUserInfoBuilder_ != null) {
+          return imLoginUserInfoBuilder_.getMessageOrBuilder();
         } else {
-          return loginUserInfo_ == null ?
-              gaea.RemoteConsultationIm.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+          return imLoginUserInfo_ == null ?
+              gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
         }
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder> 
-          getLoginUserInfoFieldBuilder() {
-        if (loginUserInfoBuilder_ == null) {
-          loginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              gaea.RemoteConsultationIm.LoginUserInfo, gaea.RemoteConsultationIm.LoginUserInfo.Builder, gaea.RemoteConsultationIm.LoginUserInfoOrBuilder>(
-                  getLoginUserInfo(),
+          gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder> 
+          getImLoginUserInfoFieldBuilder() {
+        if (imLoginUserInfoBuilder_ == null) {
+          imLoginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder>(
+                  getImLoginUserInfo(),
                   getParentForChildren(),
                   isClean());
-          loginUserInfo_ = null;
+          imLoginUserInfo_ = null;
         }
-        return loginUserInfoBuilder_;
+        return imLoginUserInfoBuilder_;
       }
 
       private java.lang.Object consultationId_ = "";
@@ -10538,10 +10538,10 @@ public final class RemoteConsultationIm {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_gaea_LoginUserInfo_descriptor;
+    internal_static_gaea_ImLoginUserInfo_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_gaea_LoginUserInfo_fieldAccessorTable;
+      internal_static_gaea_ImLoginUserInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_GetImSignRequest_descriptor;
   private static final 
@@ -10623,66 +10623,66 @@ public final class RemoteConsultationIm {
     java.lang.String[] descriptorData = {
       "\n!gaea/remote_consultation_im.proto\022\004gae" +
       "a\032\033google/protobuf/empty.proto\032\034google/a" +
-      "pi/annotations.proto\"\177\n\rLoginUserInfo\022\027\n" +
-      "\017login_doctor_id\030\001 \001(\t\022\031\n\021login_doctor_n" +
-      "ame\030\002 \001(\t\022\034\n\024login_mechanism_code\030\003 \001(\t\022" +
-      "\034\n\024login_mechanism_name\030\004 \001(\t\"@\n\020GetImSi" +
-      "gnRequest\022,\n\017login_user_info\030\001 \001(\0132\023.gae" +
-      "a.LoginUserInfo\"$\n\021GetImSignResponse\022\017\n\007" +
-      "im_sign\030\001 \001(\t\"u\n\030StartConsultationReques" +
-      "t\022,\n\017login_user_info\030\001 \001(\0132\023.gaea.LoginU" +
-      "serInfo\022\027\n\017consultation_id\030\002 \001(\t\022\022\n\ndoct" +
-      "or_ids\030\003 \003(\t\"+\n\031StartConsultationRespons" +
-      "e\022\016\n\006result\030\001 \001(\t\"s\n\027JoinConsultationReq" +
-      "uest\022,\n\017login_user_info\030\001 \001(\0132\023.gaea.Log" +
-      "inUserInfo\022\027\n\017consultation_id\030\002 \001(\t\022\021\n\td" +
-      "octor_id\030\003 \001(\t\"*\n\030JoinConsultationRespon" +
-      "se\022\016\n\006result\030\001 \001(\t\"_\n\026EndConsultationReq" +
-      "uest\022,\n\017login_user_info\030\001 \001(\0132\023.gaea.Log" +
-      "inUserInfo\022\027\n\017consultation_id\030\002 \001(\t\")\n\027E" +
-      "ndConsultationResponse\022\016\n\006result\030\001 \001(\t\"g" +
-      "\n\036GetSummaryConfirmStatusRequest\022,\n\017logi" +
-      "n_user_info\030\001 \001(\0132\023.gaea.LoginUserInfo\022\027" +
-      "\n\017consultation_id\030\002 \001(\t\"1\n\037GetSummaryCon" +
-      "firmStatusResponse\022\016\n\006status\030\001 \001(\005\"<\n!Ge" +
-      "tConsultationSummaryInfoRequest\022\027\n\017consu" +
-      "ltation_id\030\001 \001(\t\"T\n\"GetConsultationSumma" +
-      "ryInfoResponse\022\027\n\017consultation_id\030\001 \001(\t\022" +
-      "\025\n\routpatient_no\030\002 \001(\t\"\205\001\n\036SendConsultat" +
-      "ionSummaryRequest\022,\n\017login_user_info\030\001 \001" +
-      "(\0132\023.gaea.LoginUserInfo\022\027\n\017consultation_" +
-      "id\030\002 \001(\t\022\034\n\024consultation_summary\030\003 \001(\t\"2" +
-      "\n\037SendConsultationSummaryResponse\022\017\n\007suc" +
-      "cess\030\001 \001(\0102\257\010\n\033RemoteConsultationImServi" +
-      "ce\022h\n\tGetImSign\022\026.gaea.GetImSignRequest\032" +
-      "\027.gaea.GetImSignResponse\"*\202\323\344\223\002$\022\"/v1/re" +
-      "moteConsultationIm/getImSign\022\213\001\n\021StartCo" +
-      "nsultation\022\036.gaea.StartConsultationReque" +
-      "st\032\037.gaea.StartConsultationResponse\"5\202\323\344" +
-      "\223\002/\"*/v1/remoteConsultationIm/startConsu" +
-      "ltation:\001*\022\207\001\n\020JoinConsultation\022\035.gaea.J" +
-      "oinConsultationRequest\032\036.gaea.JoinConsul" +
-      "tationResponse\"4\202\323\344\223\002.\")/v1/remoteConsul" +
-      "tationIm/joinConsultation:\001*\022\203\001\n\017EndCons" +
-      "ultation\022\034.gaea.EndConsultationRequest\032\035" +
-      ".gaea.EndConsultationResponse\"3\202\323\344\223\002-\"(/" +
-      "v1/remoteConsultationIm/endConsultation:" +
-      "\001*\022\240\001\n\027GetSummaryConfirmStatus\022$.gaea.Ge" +
-      "tSummaryConfirmStatusRequest\032%.gaea.GetS" +
-      "ummaryConfirmStatusResponse\"8\202\323\344\223\0022\0220/v1" +
-      "/remoteConsultationIm/getSummaryConfirmS" +
-      "tatus\022\276\001\n\032GetConsultationSummaryInfo\022\'.g" +
-      "aea.GetConsultationSummaryInfoRequest\032(." +
-      "gaea.GetConsultationSummaryInfoResponse\"" +
-      "M\202\323\344\223\002G\022E/v1/remoteConsultationIm/getCon" +
-      "sultationSummaryInfo/{consultation_id}\022\243" +
-      "\001\n\027SendConsultationSummary\022$.gaea.SendCo" +
-      "nsultationSummaryRequest\032%.gaea.SendCons" +
-      "ultationSummaryResponse\";\202\323\344\223\0025\"0/v1/rem" +
-      "oteConsultationIm/sendConsultationSummar" +
-      "y:\001*BD\n\004gaeaB\024RemoteConsultationImZ&gitl" +
-      "ab.yzygs.com/physician/idl/go/gaeab\006prot" +
-      "o3"
+      "pi/annotations.proto\"\201\001\n\017ImLoginUserInfo" +
+      "\022\027\n\017login_doctor_id\030\001 \001(\t\022\031\n\021login_docto" +
+      "r_name\030\002 \001(\t\022\034\n\024login_mechanism_code\030\003 \001" +
+      "(\t\022\034\n\024login_mechanism_name\030\004 \001(\t\"E\n\020GetI" +
+      "mSignRequest\0221\n\022im_login_user_info\030\001 \001(\013" +
+      "2\025.gaea.ImLoginUserInfo\"$\n\021GetImSignResp" +
+      "onse\022\017\n\007im_sign\030\001 \001(\t\"z\n\030StartConsultati" +
+      "onRequest\0221\n\022im_login_user_info\030\001 \001(\0132\025." +
+      "gaea.ImLoginUserInfo\022\027\n\017consultation_id\030" +
+      "\002 \001(\t\022\022\n\ndoctor_ids\030\003 \003(\t\"+\n\031StartConsul" +
+      "tationResponse\022\016\n\006result\030\001 \001(\t\"x\n\027JoinCo" +
+      "nsultationRequest\0221\n\022im_login_user_info\030" +
+      "\001 \001(\0132\025.gaea.ImLoginUserInfo\022\027\n\017consulta" +
+      "tion_id\030\002 \001(\t\022\021\n\tdoctor_id\030\003 \001(\t\"*\n\030Join" +
+      "ConsultationResponse\022\016\n\006result\030\001 \001(\t\"d\n\026" +
+      "EndConsultationRequest\0221\n\022im_login_user_" +
+      "info\030\001 \001(\0132\025.gaea.ImLoginUserInfo\022\027\n\017con" +
+      "sultation_id\030\002 \001(\t\")\n\027EndConsultationRes" +
+      "ponse\022\016\n\006result\030\001 \001(\t\"l\n\036GetSummaryConfi" +
+      "rmStatusRequest\0221\n\022im_login_user_info\030\001 " +
+      "\001(\0132\025.gaea.ImLoginUserInfo\022\027\n\017consultati" +
+      "on_id\030\002 \001(\t\"1\n\037GetSummaryConfirmStatusRe" +
+      "sponse\022\016\n\006status\030\001 \001(\005\"<\n!GetConsultatio" +
+      "nSummaryInfoRequest\022\027\n\017consultation_id\030\001" +
+      " \001(\t\"T\n\"GetConsultationSummaryInfoRespon" +
+      "se\022\027\n\017consultation_id\030\001 \001(\t\022\025\n\routpatien" +
+      "t_no\030\002 \001(\t\"\212\001\n\036SendConsultationSummaryRe" +
+      "quest\0221\n\022im_login_user_info\030\001 \001(\0132\025.gaea" +
+      ".ImLoginUserInfo\022\027\n\017consultation_id\030\002 \001(" +
+      "\t\022\034\n\024consultation_summary\030\003 \001(\t\"2\n\037SendC" +
+      "onsultationSummaryResponse\022\017\n\007success\030\001 " +
+      "\001(\0102\257\010\n\033RemoteConsultationImService\022h\n\tG" +
+      "etImSign\022\026.gaea.GetImSignRequest\032\027.gaea." +
+      "GetImSignResponse\"*\202\323\344\223\002$\022\"/v1/remoteCon" +
+      "sultationIm/getImSign\022\213\001\n\021StartConsultat" +
+      "ion\022\036.gaea.StartConsultationRequest\032\037.ga" +
+      "ea.StartConsultationResponse\"5\202\323\344\223\002/\"*/v" +
+      "1/remoteConsultationIm/startConsultation" +
+      ":\001*\022\207\001\n\020JoinConsultation\022\035.gaea.JoinCons" +
+      "ultationRequest\032\036.gaea.JoinConsultationR" +
+      "esponse\"4\202\323\344\223\002.\")/v1/remoteConsultationI" +
+      "m/joinConsultation:\001*\022\203\001\n\017EndConsultatio" +
+      "n\022\034.gaea.EndConsultationRequest\032\035.gaea.E" +
+      "ndConsultationResponse\"3\202\323\344\223\002-\"(/v1/remo" +
+      "teConsultationIm/endConsultation:\001*\022\240\001\n\027" +
+      "GetSummaryConfirmStatus\022$.gaea.GetSummar" +
+      "yConfirmStatusRequest\032%.gaea.GetSummaryC" +
+      "onfirmStatusResponse\"8\202\323\344\223\0022\0220/v1/remote" +
+      "ConsultationIm/getSummaryConfirmStatus\022\276" +
+      "\001\n\032GetConsultationSummaryInfo\022\'.gaea.Get" +
+      "ConsultationSummaryInfoRequest\032(.gaea.Ge" +
+      "tConsultationSummaryInfoResponse\"M\202\323\344\223\002G" +
+      "\022E/v1/remoteConsultationIm/getConsultati" +
+      "onSummaryInfo/{consultation_id}\022\243\001\n\027Send" +
+      "ConsultationSummary\022$.gaea.SendConsultat" +
+      "ionSummaryRequest\032%.gaea.SendConsultatio" +
+      "nSummaryResponse\";\202\323\344\223\0025\"0/v1/remoteCons" +
+      "ultationIm/sendConsultationSummary:\001*BD\n" +
+      "\004gaeaB\024RemoteConsultationImZ&gitlab.yzyg" +
+      "s.com/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10690,18 +10690,18 @@ public final class RemoteConsultationIm {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_gaea_LoginUserInfo_descriptor =
+    internal_static_gaea_ImLoginUserInfo_descriptor =
       getDescriptor().getMessageTypes().get(0);
-    internal_static_gaea_LoginUserInfo_fieldAccessorTable = new
+    internal_static_gaea_ImLoginUserInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_gaea_LoginUserInfo_descriptor,
+        internal_static_gaea_ImLoginUserInfo_descriptor,
         new java.lang.String[] { "LoginDoctorId", "LoginDoctorName", "LoginMechanismCode", "LoginMechanismName", });
     internal_static_gaea_GetImSignRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_gaea_GetImSignRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetImSignRequest_descriptor,
-        new java.lang.String[] { "LoginUserInfo", });
+        new java.lang.String[] { "ImLoginUserInfo", });
     internal_static_gaea_GetImSignResponse_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_gaea_GetImSignResponse_fieldAccessorTable = new
@@ -10713,7 +10713,7 @@ public final class RemoteConsultationIm {
     internal_static_gaea_StartConsultationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_StartConsultationRequest_descriptor,
-        new java.lang.String[] { "LoginUserInfo", "ConsultationId", "DoctorIds", });
+        new java.lang.String[] { "ImLoginUserInfo", "ConsultationId", "DoctorIds", });
     internal_static_gaea_StartConsultationResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_gaea_StartConsultationResponse_fieldAccessorTable = new
@@ -10725,7 +10725,7 @@ public final class RemoteConsultationIm {
     internal_static_gaea_JoinConsultationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_JoinConsultationRequest_descriptor,
-        new java.lang.String[] { "LoginUserInfo", "ConsultationId", "DoctorId", });
+        new java.lang.String[] { "ImLoginUserInfo", "ConsultationId", "DoctorId", });
     internal_static_gaea_JoinConsultationResponse_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_gaea_JoinConsultationResponse_fieldAccessorTable = new
@@ -10737,7 +10737,7 @@ public final class RemoteConsultationIm {
     internal_static_gaea_EndConsultationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_EndConsultationRequest_descriptor,
-        new java.lang.String[] { "LoginUserInfo", "ConsultationId", });
+        new java.lang.String[] { "ImLoginUserInfo", "ConsultationId", });
     internal_static_gaea_EndConsultationResponse_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_gaea_EndConsultationResponse_fieldAccessorTable = new
@@ -10749,7 +10749,7 @@ public final class RemoteConsultationIm {
     internal_static_gaea_GetSummaryConfirmStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetSummaryConfirmStatusRequest_descriptor,
-        new java.lang.String[] { "LoginUserInfo", "ConsultationId", });
+        new java.lang.String[] { "ImLoginUserInfo", "ConsultationId", });
     internal_static_gaea_GetSummaryConfirmStatusResponse_descriptor =
       getDescriptor().getMessageTypes().get(10);
     internal_static_gaea_GetSummaryConfirmStatusResponse_fieldAccessorTable = new
@@ -10773,7 +10773,7 @@ public final class RemoteConsultationIm {
     internal_static_gaea_SendConsultationSummaryRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_SendConsultationSummaryRequest_descriptor,
-        new java.lang.String[] { "LoginUserInfo", "ConsultationId", "ConsultationSummary", });
+        new java.lang.String[] { "ImLoginUserInfo", "ConsultationId", "ConsultationSummary", });
     internal_static_gaea_SendConsultationSummaryResponse_descriptor =
       getDescriptor().getMessageTypes().get(14);
     internal_static_gaea_SendConsultationSummaryResponse_fieldAccessorTable = new
