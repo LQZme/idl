@@ -294,7 +294,15 @@ func (m *GetImSignResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for ImSign
+	// no validation rules for TimUserId
+
+	// no validation rules for UserSig
+
+	// no validation rules for SdkAppId
+
+	// no validation rules for UserCode
+
+	// no validation rules for UserName
 
 	if len(errors) > 0 {
 		return GetImSignResponseMultiError(errors)

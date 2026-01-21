@@ -35985,7 +35985,19 @@
 		},
 		"gaeaGetImSignResponse": {
 			"properties": {
-				"im_sign": {
+				"sdk_app_id": {
+					"type": "string"
+				},
+				"tim_user_id": {
+					"type": "string"
+				},
+				"user_code": {
+					"type": "string"
+				},
+				"user_name": {
+					"type": "string"
+				},
+				"user_sig": {
 					"type": "string"
 				}
 			},
