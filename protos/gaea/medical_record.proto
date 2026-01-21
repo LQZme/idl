@@ -35,10 +35,10 @@ service MedicalRecordService {
     };
   };
 
-  //发送处方
-  rpc sendPrescription(MedicalSendPrescriptionRequest) returns(MedicalSendPrescriptionResponse) {
+  // 操作上游机构处方
+  rpc sendPrescription(OperationUpstreamPrescriptionRequest) returns(OperationUpstreamPrescriptionResponse) {
     option (google.api.http) = {
-      post: "/v1/sendPrescription"
+      post: "/v1/operationUpstreamPrescription"
       body: "*"
     };
   };
@@ -154,11 +154,13 @@ message AuditMedicalRecordResponse {
 
 }
 
-message MedicalSendPrescriptionRequest {
+message OperationUpstreamPrescriptionRequest {
   // 病历ID
   int64 id = 1;
+  // 操作状态：1-创建处方，2-发送处方，3-引用处方
+  int64 operation_type = 2;
 }
 
-message MedicalSendPrescriptionResponse {
+message OperationUpstreamPrescriptionResponse {
 
 }
