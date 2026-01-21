@@ -82,6 +82,35 @@ service RemoteConsultationService {
       get: "/v1/remoteConsultation/getApplyDoctors"
     };
   }
+
+  // 会诊基本信息
+  rpc GetConsultationBasicInfo(GetConsultationBasicInfoRequest) returns (GetConsultationBasicInfoResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/getConsultationBasicInfo"
+    };
+  }
+  // 会诊明细详情
+  rpc GetConsultationDetail(GetConsultationDetailRequest) returns (GetConsultationDetailResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/getConsultationDetail"
+    };
+  }
+  // 会诊通知弹窗
+  rpc GetConsultationInvitationNotification(GetConsultationInvitationNotificationRequest) returns (GetConsultationInvitationNotificationResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/getConsultationInvitationNotification"
+    };
+  }
+
+  // 获取会诊数
+  rpc GetConsultationRecordsNumber(GetConsultationRecordsNumberRequest) returns (GetConsultationRecordsNumberResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/getConsultationRecordsNumber"
+    };
+  }
+
+
+
 }
 
 
@@ -338,4 +367,518 @@ message GetApplyDoctorsResponse {
   repeated ApplyDoctorRespVO items = 1;
 }
 
+// 会诊基本信息请求
+message GetConsultationBasicInfoRequest {
+  string consultation_id = 1;
+  string mechanism_code = 2;
+}
 
+// 会诊基本信息相应
+message GetConsultationBasicInfoResponse {
+  /**
+ * id
+ */
+  int32 id = 1;
+
+  /**
+   * 会诊id
+   */
+  string consultation_id = 2; // proto3 推荐 snake_case 命名
+
+  /**
+   * 会议房间号
+   */
+  string im_group_id = 3;
+
+  /**
+   * 申请机构code
+   */
+  string apply_mechanism_code = 4;
+
+  /**
+   * 申请机构名称
+   */
+  string apply_mechanism_name = 5;
+
+  /**
+   * 会诊机构code
+   */
+  string consultation_mechanism_code = 6;
+
+  /**
+   * 会诊机构名称
+   */
+  string consultation_mechanism_names = 7;
+
+  /**
+   * 申请医生
+   */
+  string apply_doctor_id = 8;
+
+  /**
+   * 申请时间
+   */
+  string apply_time = 9;
+
+  /**
+   * 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
+   */
+  int32 status = 10;
+
+  /**
+   * 当前状态名称
+   */
+  string status_name = 11;
+
+  /**
+   * 撤销医生
+   */
+  string revoke_doctor_id = 12;
+
+  /**
+   * 撤销原因
+   */
+  string revoke_reason = 13;
+
+  /**
+   * 撤销时间
+   */
+  string revoke_time = 14;
+
+  /**
+   * 是否为发起方机构
+   */
+  int32 is_initiator = 15;
+}
+
+message GetConsultationDetailRequest {
+  string consultation_id = 1;
+
+  string mechanism_code = 2;
+}
+
+
+message GetConsultationDetailResponse {
+  /**
+   * id
+   */
+  int32 id = 1;
+
+  /**
+   * 会诊id
+   */
+  string consultation_id = 2;
+
+  /**
+   * 会议房间号
+   */
+  string im_group_id = 3;
+
+  /**
+   * 名字
+   */
+  string name = 4;
+
+  /**
+   * 性别 1男 2女
+   */
+  int32 gender = 5;
+
+  /**
+   * 生日
+   */
+  string birthday = 6;
+
+  /**
+   * 年龄
+   */
+  int32 age = 7;
+
+  /**
+   * 身高(cm)
+   */
+  float height = 8;
+
+  /**
+   * 体重(kg)
+   */
+  float weight = 9;
+
+  /**
+   * 手机号
+   */
+  string phone = 10;
+
+  /**
+   * 体温(°C)
+   */
+  float temperature = 11;
+
+  /**
+   * 血糖(mmo/L)
+   */
+  float blood_sugar = 12;
+
+  /**
+   * 收缩压(mmHg)
+   */
+  int32 systolic_pressure = 13;
+
+  /**
+   * 舒张压(mmHg)
+   */
+  int32 diastolic_pressure = 14;
+
+  /**
+   * 呼吸(次)
+   */
+  int32 breath = 15;
+
+  /**
+   * 诊疗标识 1初诊 2复诊
+   */
+  int32 diagnosis_treatment_sign = 16;
+
+  /**
+   * 发病节气
+   */
+  string onset_solar_term = 17;
+
+  /**
+   * 治疗建议
+   */
+  string treatment_recommendations = 18;
+
+  /**
+   * 医生
+   */
+  string doctor = 19;
+
+  /**
+   * 主诉
+   */
+  string chief_complaint = 20;
+
+  /**
+   * 现病史
+   */
+  string current_medical_history = 21;
+
+  /**
+   * 既往史
+   */
+  string past_history = 22;
+
+  /**
+   * 脉象
+   */
+  string pulse_condition = 23;
+
+  /**
+   * 舌象
+   */
+  string tongue_image = 24;
+
+  /**
+   * 心率(次/分)
+   */
+  int32 heart_rate = 25;
+
+  /**
+   * 体格检查
+   */
+  string physical_examination = 26;
+
+  /**
+   * 西医诊断
+   */
+  string western_medicine_diagnosis = 27;
+
+  /**
+   * 中医诊断
+   */
+  string chinese_medicine_diagnosis = 28;
+
+  /**
+   * 中医主要诊断
+   */
+  string chinese_medicine_main_diagnosis = 29;
+
+  /**
+   * 西医主要诊断
+   */
+  string western_medicine_main_diagnosis = 30;
+
+  /**
+   * 辅助检查
+   */
+  string auxiliary_examination = 31;
+
+  /**
+   * 证型
+   */
+  string syndrome_type = 32;
+
+  /**
+   * 治法
+   */
+  string therapeutic_method = 33;
+
+  /**
+   * 就诊时间
+   */
+  string visit_time = 34;
+
+  /**
+   * 状态  1待诊 2接诊中 3已完成
+   */
+  int32 status = 35;
+
+  /**
+   * 创建时间
+   */
+  string create_time = 36;
+
+  /**
+   * 机构code
+   */
+  string mechanism_code = 37;
+
+  /**
+   * 更新时间
+   */
+  string update_time = 38;
+
+  /**
+   * 门诊ID
+   */
+  string outpatient_id = 39;
+
+  /**
+   * 住院ID
+   */
+  string inpatient_id = 40;
+
+  /**
+   * 门诊流水号
+   */
+  string outpatient_no = 41;
+
+  /**
+   * 病历ID
+   */
+  string medical_record_id = 42;
+
+  /**
+   * 机构名称
+   */
+  string mechanism_name = 43;
+
+  /**
+   * 接诊医生code
+   */
+  string doctor_code = 44;
+
+  /**
+   * 主述
+   */
+  string main_suit = 45;
+
+  /**
+   * 手术状态
+   */
+  string operation_status = 46;
+
+  /**
+   * 七博状态
+   */
+  string qibo_status = 47;
+
+  /**
+   * 科室ID
+   */
+  string dept_id = 48;
+
+  /**
+   * 科室名称
+   */
+  string dept_name = 49;
+
+  /**
+   * 科室
+   */
+  string department = 50;
+
+  /**
+   * 分词主诉
+   */
+  string chief_complaint_keyword = 51;
+
+  /**
+   * 处方列表
+   */
+  repeated PrescriptionInfo prescriptionList = 52;
+}
+
+message PrescriptionInfo {
+  int64 id = 1;
+  // 病历id
+  int64 medical_record_id = 2;
+  // 处方名称
+  string name = 3;
+  // 加工类型，中药服法id
+  string machining_type = 4;
+  // 总剂数
+  int64 dosage_total = 5;
+  // 每日剂数
+  int64 daily_dosage = 6;
+  // 分几次服用
+  int64 daily_frequency = 7;
+  // 处方说明
+  string desc = 8;
+  // 处方编号
+  string prescription_no = 9;
+  // 机构code
+  string mechanism_code = 10;
+  // 创建时间
+  string create_time = 11;
+  // 更新时间
+  string update_time = 12;
+  // 科室科室编码
+  string department_code = 13;
+  // 科室名称
+  string department_name = 14;
+  // 处方类型
+  int32 prescription_type = 15;
+  // 处方医生
+  string prescription_doctor = 16;
+  // 缴费时间
+  string payment_time = 17;
+  // 缴费状态
+  int32 payment_state = 18;
+  // 缴费单号
+  string payment_order_no = 19;
+  // 缴费信息
+  string payment_msg = 20;
+  // 处方状态
+  int32 prescription_state = 21;
+  // 是否代煎
+  int32 is_agent = 22;
+  // 驳回原因
+  string reject_reason = 23;
+  // 驳回时间
+  string reject_time = 24;
+  // 驳回人
+  string reject_user = 25;
+  // 费用类型
+  int32 cost_type = 26;
+  // 审核人
+  string audit_user = 27;
+  // 审核时间
+  string audit_time = 28;
+  // 调配人
+  string dispense_user = 29;
+  // 调配时间
+  string dispense_time = 30;
+  // 发药人
+  string deliver_user = 31;
+  // 发药时间
+  string deliver_time = 32;
+  // 总价
+  string total_price = 33;
+  // 药材信息列表
+  repeated DrugInfo drugs = 34;
+}
+
+message DrugInfo {
+  int64 id = 1;
+  // 处方id
+  int64 prescription_id = 2;
+  // 药材id(算法中台)
+  string center_drug_id = 3;
+  // 药材名称(算法中台)
+  string center_drug_name = 4;
+  // 单位
+  string unit = 5;
+  // 数量
+  int64 quantity = 6;
+  // 加工类型, 中药材煎法id
+  string machining_type = 7;
+  // 最高限制数量
+  int64 max_limit_quantity = 8;
+  // 毒性 0无 1无毒 2小毒 3大毒 4有毒
+  int64 toxicity = 9;
+  // 药材id(his)
+  string his_drug_id = 10;
+  // 药材名称(his)
+  string his_drug_name = 11;
+}
+
+
+
+message GetConsultationInvitationNotificationRequest {
+  string mechanism_code = 1;
+}
+message GetConsultationInvitationNotificationResponse {
+  /**
+   * id
+   */
+  int32 id = 1;
+
+  /**
+   * 会诊id
+   */
+  string consultation_id = 2;
+
+  /**
+   * 会议房间号
+   */
+  string im_group_id = 3;
+
+  /**
+   * 申请机构code
+   */
+  string apply_mechanism_code = 4;
+
+  /**
+   * 申请机构名称
+   */
+  string apply_mechanism_name = 5;
+
+  /**
+   * 患者姓名
+   */
+  string patient_name = 6;
+
+  /**
+   * 申请医生
+   */
+  string apply_doctor_id = 7;
+
+  /**
+   * 地址
+   */
+  string patient_address = 8;
+
+  /**
+   * 身份证号
+   */
+  string id_card = 9;
+
+  /**
+   * 主诉
+   */
+  string chief_complaint = 10;
+
+  /**
+   * 备注
+   */
+  string content = 11;
+}
+
+message GetConsultationRecordsNumberRequest {
+  string mechanism_code = 1;
+}
+message GetConsultationRecordsNumberResponse {
+  int64 consultation_count = 1;
+}
