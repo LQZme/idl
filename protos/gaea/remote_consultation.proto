@@ -717,10 +717,10 @@ message GetConsultationDetailResponse {
   /**
    * 处方列表
    */
-  repeated PrescriptionInfo prescriptionList = 52;
+  repeated PrescriptionDetail prescriptionList = 52;
 }
 
-message PrescriptionInfo {
+message PrescriptionDetail {
   int64 id = 1;
   // 病历id
   int64 medical_record_id = 2;
