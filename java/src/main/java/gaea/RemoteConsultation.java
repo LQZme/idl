@@ -26217,7 +26217,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         consultationId_ = s;
@@ -26233,7 +26233,7 @@ public final class RemoteConsultation {
         getConsultationIdBytes() {
       java.lang.Object ref = consultationId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         consultationId_ = b;
@@ -26256,7 +26256,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         mechanismCode_ = s;
@@ -26272,7 +26272,7 @@ public final class RemoteConsultation {
         getMechanismCodeBytes() {
       java.lang.Object ref = mechanismCode_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         mechanismCode_ = b;
@@ -26661,7 +26661,7 @@ public final class RemoteConsultation {
           getConsultationIdBytes() {
         java.lang.Object ref = consultationId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           consultationId_ = b;
@@ -26733,7 +26733,7 @@ public final class RemoteConsultation {
           getMechanismCodeBytes() {
         java.lang.Object ref = mechanismCode_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           mechanismCode_ = b;
@@ -27229,7 +27229,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         consultationId_ = s;
@@ -27250,7 +27250,7 @@ public final class RemoteConsultation {
         getConsultationIdBytes() {
       java.lang.Object ref = consultationId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         consultationId_ = b;
@@ -27278,7 +27278,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         imGroupId_ = s;
@@ -27299,7 +27299,7 @@ public final class RemoteConsultation {
         getImGroupIdBytes() {
       java.lang.Object ref = imGroupId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         imGroupId_ = b;
@@ -27327,7 +27327,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         applyMechanismCode_ = s;
@@ -27348,7 +27348,7 @@ public final class RemoteConsultation {
         getApplyMechanismCodeBytes() {
       java.lang.Object ref = applyMechanismCode_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         applyMechanismCode_ = b;
@@ -27376,7 +27376,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         applyMechanismName_ = s;
@@ -27397,7 +27397,7 @@ public final class RemoteConsultation {
         getApplyMechanismNameBytes() {
       java.lang.Object ref = applyMechanismName_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         applyMechanismName_ = b;
@@ -27425,7 +27425,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         consultationMechanismCode_ = s;
@@ -27446,7 +27446,7 @@ public final class RemoteConsultation {
         getConsultationMechanismCodeBytes() {
       java.lang.Object ref = consultationMechanismCode_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         consultationMechanismCode_ = b;
@@ -27474,7 +27474,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         consultationMechanismNames_ = s;
@@ -27495,7 +27495,7 @@ public final class RemoteConsultation {
         getConsultationMechanismNamesBytes() {
       java.lang.Object ref = consultationMechanismNames_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         consultationMechanismNames_ = b;
@@ -27523,7 +27523,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         applyDoctorId_ = s;
@@ -27544,7 +27544,7 @@ public final class RemoteConsultation {
         getApplyDoctorIdBytes() {
       java.lang.Object ref = applyDoctorId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         applyDoctorId_ = b;
@@ -27572,7 +27572,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         applyTime_ = s;
@@ -27593,7 +27593,7 @@ public final class RemoteConsultation {
         getApplyTimeBytes() {
       java.lang.Object ref = applyTime_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         applyTime_ = b;
@@ -27637,7 +27637,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         statusName_ = s;
@@ -27658,7 +27658,7 @@ public final class RemoteConsultation {
         getStatusNameBytes() {
       java.lang.Object ref = statusName_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         statusName_ = b;
@@ -27686,7 +27686,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         revokeDoctorId_ = s;
@@ -27707,7 +27707,7 @@ public final class RemoteConsultation {
         getRevokeDoctorIdBytes() {
       java.lang.Object ref = revokeDoctorId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         revokeDoctorId_ = b;
@@ -27735,7 +27735,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         revokeReason_ = s;
@@ -27756,7 +27756,7 @@ public final class RemoteConsultation {
         getRevokeReasonBytes() {
       java.lang.Object ref = revokeReason_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         revokeReason_ = b;
@@ -27784,7 +27784,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         revokeTime_ = s;
@@ -27805,7 +27805,7 @@ public final class RemoteConsultation {
         getRevokeTimeBytes() {
       java.lang.Object ref = revokeTime_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         revokeTime_ = b;
@@ -28576,7 +28576,7 @@ public final class RemoteConsultation {
           getConsultationIdBytes() {
         java.lang.Object ref = consultationId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           consultationId_ = b;
@@ -28673,7 +28673,7 @@ public final class RemoteConsultation {
           getImGroupIdBytes() {
         java.lang.Object ref = imGroupId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           imGroupId_ = b;
@@ -28770,7 +28770,7 @@ public final class RemoteConsultation {
           getApplyMechanismCodeBytes() {
         java.lang.Object ref = applyMechanismCode_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           applyMechanismCode_ = b;
@@ -28867,7 +28867,7 @@ public final class RemoteConsultation {
           getApplyMechanismNameBytes() {
         java.lang.Object ref = applyMechanismName_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           applyMechanismName_ = b;
@@ -28964,7 +28964,7 @@ public final class RemoteConsultation {
           getConsultationMechanismCodeBytes() {
         java.lang.Object ref = consultationMechanismCode_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           consultationMechanismCode_ = b;
@@ -29061,7 +29061,7 @@ public final class RemoteConsultation {
           getConsultationMechanismNamesBytes() {
         java.lang.Object ref = consultationMechanismNames_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           consultationMechanismNames_ = b;
@@ -29158,7 +29158,7 @@ public final class RemoteConsultation {
           getApplyDoctorIdBytes() {
         java.lang.Object ref = applyDoctorId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           applyDoctorId_ = b;
@@ -29255,7 +29255,7 @@ public final class RemoteConsultation {
           getApplyTimeBytes() {
         java.lang.Object ref = applyTime_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           applyTime_ = b;
@@ -29399,7 +29399,7 @@ public final class RemoteConsultation {
           getStatusNameBytes() {
         java.lang.Object ref = statusName_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           statusName_ = b;
@@ -29496,7 +29496,7 @@ public final class RemoteConsultation {
           getRevokeDoctorIdBytes() {
         java.lang.Object ref = revokeDoctorId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           revokeDoctorId_ = b;
@@ -29593,7 +29593,7 @@ public final class RemoteConsultation {
           getRevokeReasonBytes() {
         java.lang.Object ref = revokeReason_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           revokeReason_ = b;
@@ -29690,7 +29690,7 @@ public final class RemoteConsultation {
           getRevokeTimeBytes() {
         java.lang.Object ref = revokeTime_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           revokeTime_ = b;
@@ -29940,7 +29940,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         consultationId_ = s;
@@ -29956,7 +29956,7 @@ public final class RemoteConsultation {
         getConsultationIdBytes() {
       java.lang.Object ref = consultationId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         consultationId_ = b;
@@ -29979,7 +29979,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         mechanismCode_ = s;
@@ -29995,7 +29995,7 @@ public final class RemoteConsultation {
         getMechanismCodeBytes() {
       java.lang.Object ref = mechanismCode_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         mechanismCode_ = b;
@@ -30380,7 +30380,7 @@ public final class RemoteConsultation {
           getConsultationIdBytes() {
         java.lang.Object ref = consultationId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           consultationId_ = b;
@@ -30452,7 +30452,7 @@ public final class RemoteConsultation {
           getMechanismCodeBytes() {
         java.lang.Object ref = mechanismCode_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           mechanismCode_ = b;
@@ -31553,7 +31553,7 @@ public final class RemoteConsultation {
      *
      * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
      */
-    java.util.List<gaea.RemoteConsultation.PrescriptionDetail>
+    java.util.List<gaea.RemoteConsultation.PrescriptionDetail> 
         getPrescriptionListList();
     /**
      * <pre>
@@ -31581,7 +31581,7 @@ public final class RemoteConsultation {
      *
      * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
      */
-    java.util.List<? extends gaea.RemoteConsultation.PrescriptionDetailOrBuilder>
+    java.util.List<? extends gaea.RemoteConsultation.PrescriptionDetailOrBuilder> 
         getPrescriptionListOrBuilderList();
     /**
      * <pre>
@@ -31702,7 +31702,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         consultationId_ = s;
@@ -31723,7 +31723,7 @@ public final class RemoteConsultation {
         getConsultationIdBytes() {
       java.lang.Object ref = consultationId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         consultationId_ = b;
@@ -31751,7 +31751,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         imGroupId_ = s;
@@ -31772,7 +31772,7 @@ public final class RemoteConsultation {
         getImGroupIdBytes() {
       java.lang.Object ref = imGroupId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         imGroupId_ = b;
@@ -31800,7 +31800,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         name_ = s;
@@ -31821,7 +31821,7 @@ public final class RemoteConsultation {
         getNameBytes() {
       java.lang.Object ref = name_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         name_ = b;
@@ -31865,7 +31865,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         birthday_ = s;
@@ -31886,7 +31886,7 @@ public final class RemoteConsultation {
         getBirthdayBytes() {
       java.lang.Object ref = birthday_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         birthday_ = b;
@@ -31962,7 +31962,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         phone_ = s;
@@ -31983,7 +31983,7 @@ public final class RemoteConsultation {
         getPhoneBytes() {
       java.lang.Object ref = phone_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         phone_ = b;
@@ -32107,7 +32107,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         onsetSolarTerm_ = s;
@@ -32128,7 +32128,7 @@ public final class RemoteConsultation {
         getOnsetSolarTermBytes() {
       java.lang.Object ref = onsetSolarTerm_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         onsetSolarTerm_ = b;
@@ -32156,7 +32156,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         treatmentRecommendations_ = s;
@@ -32177,7 +32177,7 @@ public final class RemoteConsultation {
         getTreatmentRecommendationsBytes() {
       java.lang.Object ref = treatmentRecommendations_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         treatmentRecommendations_ = b;
@@ -32205,7 +32205,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         doctor_ = s;
@@ -32226,7 +32226,7 @@ public final class RemoteConsultation {
         getDoctorBytes() {
       java.lang.Object ref = doctor_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         doctor_ = b;
@@ -32254,7 +32254,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         chiefComplaint_ = s;
@@ -32275,7 +32275,7 @@ public final class RemoteConsultation {
         getChiefComplaintBytes() {
       java.lang.Object ref = chiefComplaint_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         chiefComplaint_ = b;
@@ -32303,7 +32303,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         currentMedicalHistory_ = s;
@@ -32324,7 +32324,7 @@ public final class RemoteConsultation {
         getCurrentMedicalHistoryBytes() {
       java.lang.Object ref = currentMedicalHistory_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         currentMedicalHistory_ = b;
@@ -32352,7 +32352,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         pastHistory_ = s;
@@ -32373,7 +32373,7 @@ public final class RemoteConsultation {
         getPastHistoryBytes() {
       java.lang.Object ref = pastHistory_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         pastHistory_ = b;
@@ -32401,7 +32401,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         pulseCondition_ = s;
@@ -32422,7 +32422,7 @@ public final class RemoteConsultation {
         getPulseConditionBytes() {
       java.lang.Object ref = pulseCondition_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         pulseCondition_ = b;
@@ -32450,7 +32450,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         tongueImage_ = s;
@@ -32471,7 +32471,7 @@ public final class RemoteConsultation {
         getTongueImageBytes() {
       java.lang.Object ref = tongueImage_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         tongueImage_ = b;
@@ -32515,7 +32515,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         physicalExamination_ = s;
@@ -32536,7 +32536,7 @@ public final class RemoteConsultation {
         getPhysicalExaminationBytes() {
       java.lang.Object ref = physicalExamination_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         physicalExamination_ = b;
@@ -32564,7 +32564,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         westernMedicineDiagnosis_ = s;
@@ -32585,7 +32585,7 @@ public final class RemoteConsultation {
         getWesternMedicineDiagnosisBytes() {
       java.lang.Object ref = westernMedicineDiagnosis_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         westernMedicineDiagnosis_ = b;
@@ -32613,7 +32613,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         chineseMedicineDiagnosis_ = s;
@@ -32634,7 +32634,7 @@ public final class RemoteConsultation {
         getChineseMedicineDiagnosisBytes() {
       java.lang.Object ref = chineseMedicineDiagnosis_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         chineseMedicineDiagnosis_ = b;
@@ -32662,7 +32662,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         chineseMedicineMainDiagnosis_ = s;
@@ -32683,7 +32683,7 @@ public final class RemoteConsultation {
         getChineseMedicineMainDiagnosisBytes() {
       java.lang.Object ref = chineseMedicineMainDiagnosis_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         chineseMedicineMainDiagnosis_ = b;
@@ -32711,7 +32711,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         westernMedicineMainDiagnosis_ = s;
@@ -32732,7 +32732,7 @@ public final class RemoteConsultation {
         getWesternMedicineMainDiagnosisBytes() {
       java.lang.Object ref = westernMedicineMainDiagnosis_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         westernMedicineMainDiagnosis_ = b;
@@ -32760,7 +32760,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         auxiliaryExamination_ = s;
@@ -32781,7 +32781,7 @@ public final class RemoteConsultation {
         getAuxiliaryExaminationBytes() {
       java.lang.Object ref = auxiliaryExamination_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         auxiliaryExamination_ = b;
@@ -32809,7 +32809,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         syndromeType_ = s;
@@ -32830,7 +32830,7 @@ public final class RemoteConsultation {
         getSyndromeTypeBytes() {
       java.lang.Object ref = syndromeType_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         syndromeType_ = b;
@@ -32858,7 +32858,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         therapeuticMethod_ = s;
@@ -32879,7 +32879,7 @@ public final class RemoteConsultation {
         getTherapeuticMethodBytes() {
       java.lang.Object ref = therapeuticMethod_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         therapeuticMethod_ = b;
@@ -32907,7 +32907,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         visitTime_ = s;
@@ -32928,7 +32928,7 @@ public final class RemoteConsultation {
         getVisitTimeBytes() {
       java.lang.Object ref = visitTime_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         visitTime_ = b;
@@ -32972,7 +32972,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         createTime_ = s;
@@ -32993,7 +32993,7 @@ public final class RemoteConsultation {
         getCreateTimeBytes() {
       java.lang.Object ref = createTime_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         createTime_ = b;
@@ -33021,7 +33021,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         mechanismCode_ = s;
@@ -33042,7 +33042,7 @@ public final class RemoteConsultation {
         getMechanismCodeBytes() {
       java.lang.Object ref = mechanismCode_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         mechanismCode_ = b;
@@ -33070,7 +33070,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         updateTime_ = s;
@@ -33091,7 +33091,7 @@ public final class RemoteConsultation {
         getUpdateTimeBytes() {
       java.lang.Object ref = updateTime_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         updateTime_ = b;
@@ -33119,7 +33119,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         outpatientId_ = s;
@@ -33140,7 +33140,7 @@ public final class RemoteConsultation {
         getOutpatientIdBytes() {
       java.lang.Object ref = outpatientId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         outpatientId_ = b;
@@ -33168,7 +33168,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         inpatientId_ = s;
@@ -33189,7 +33189,7 @@ public final class RemoteConsultation {
         getInpatientIdBytes() {
       java.lang.Object ref = inpatientId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         inpatientId_ = b;
@@ -33217,7 +33217,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         outpatientNo_ = s;
@@ -33238,7 +33238,7 @@ public final class RemoteConsultation {
         getOutpatientNoBytes() {
       java.lang.Object ref = outpatientNo_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         outpatientNo_ = b;
@@ -33266,7 +33266,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         medicalRecordId_ = s;
@@ -33287,7 +33287,7 @@ public final class RemoteConsultation {
         getMedicalRecordIdBytes() {
       java.lang.Object ref = medicalRecordId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         medicalRecordId_ = b;
@@ -33315,7 +33315,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         mechanismName_ = s;
@@ -33336,7 +33336,7 @@ public final class RemoteConsultation {
         getMechanismNameBytes() {
       java.lang.Object ref = mechanismName_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         mechanismName_ = b;
@@ -33364,7 +33364,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         doctorCode_ = s;
@@ -33385,7 +33385,7 @@ public final class RemoteConsultation {
         getDoctorCodeBytes() {
       java.lang.Object ref = doctorCode_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         doctorCode_ = b;
@@ -33413,7 +33413,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         mainSuit_ = s;
@@ -33434,7 +33434,7 @@ public final class RemoteConsultation {
         getMainSuitBytes() {
       java.lang.Object ref = mainSuit_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         mainSuit_ = b;
@@ -33462,7 +33462,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         operationStatus_ = s;
@@ -33483,7 +33483,7 @@ public final class RemoteConsultation {
         getOperationStatusBytes() {
       java.lang.Object ref = operationStatus_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         operationStatus_ = b;
@@ -33511,7 +33511,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         qiboStatus_ = s;
@@ -33532,7 +33532,7 @@ public final class RemoteConsultation {
         getQiboStatusBytes() {
       java.lang.Object ref = qiboStatus_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         qiboStatus_ = b;
@@ -33560,7 +33560,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         deptId_ = s;
@@ -33581,7 +33581,7 @@ public final class RemoteConsultation {
         getDeptIdBytes() {
       java.lang.Object ref = deptId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         deptId_ = b;
@@ -33609,7 +33609,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         deptName_ = s;
@@ -33630,7 +33630,7 @@ public final class RemoteConsultation {
         getDeptNameBytes() {
       java.lang.Object ref = deptName_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         deptName_ = b;
@@ -33658,7 +33658,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         department_ = s;
@@ -33679,7 +33679,7 @@ public final class RemoteConsultation {
         getDepartmentBytes() {
       java.lang.Object ref = department_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         department_ = b;
@@ -33707,7 +33707,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         chiefComplaintKeyword_ = s;
@@ -33728,7 +33728,7 @@ public final class RemoteConsultation {
         getChiefComplaintKeywordBytes() {
       java.lang.Object ref = chiefComplaintKeyword_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         chiefComplaintKeyword_ = b;
@@ -33762,7 +33762,7 @@ public final class RemoteConsultation {
      * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends gaea.RemoteConsultation.PrescriptionDetailOrBuilder>
+    public java.util.List<? extends gaea.RemoteConsultation.PrescriptionDetailOrBuilder> 
         getPrescriptionListOrBuilderList() {
       return prescriptionList_;
     }
@@ -35084,7 +35084,7 @@ public final class RemoteConsultation {
               prescriptionListBuilder_ = null;
               prescriptionList_ = other.prescriptionList_;
               bitField1_ = (bitField1_ & ~0x00080000);
-              prescriptionListBuilder_ =
+              prescriptionListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getPrescriptionListFieldBuilder() : null;
             } else {
@@ -35486,7 +35486,7 @@ public final class RemoteConsultation {
           getConsultationIdBytes() {
         java.lang.Object ref = consultationId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           consultationId_ = b;
@@ -35583,7 +35583,7 @@ public final class RemoteConsultation {
           getImGroupIdBytes() {
         java.lang.Object ref = imGroupId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           imGroupId_ = b;
@@ -35680,7 +35680,7 @@ public final class RemoteConsultation {
           getNameBytes() {
         java.lang.Object ref = name_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           name_ = b;
@@ -35824,7 +35824,7 @@ public final class RemoteConsultation {
           getBirthdayBytes() {
         java.lang.Object ref = birthday_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           birthday_ = b;
@@ -36062,7 +36062,7 @@ public final class RemoteConsultation {
           getPhoneBytes() {
         java.lang.Object ref = phone_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           phone_ = b;
@@ -36441,7 +36441,7 @@ public final class RemoteConsultation {
           getOnsetSolarTermBytes() {
         java.lang.Object ref = onsetSolarTerm_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           onsetSolarTerm_ = b;
@@ -36538,7 +36538,7 @@ public final class RemoteConsultation {
           getTreatmentRecommendationsBytes() {
         java.lang.Object ref = treatmentRecommendations_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           treatmentRecommendations_ = b;
@@ -36635,7 +36635,7 @@ public final class RemoteConsultation {
           getDoctorBytes() {
         java.lang.Object ref = doctor_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           doctor_ = b;
@@ -36732,7 +36732,7 @@ public final class RemoteConsultation {
           getChiefComplaintBytes() {
         java.lang.Object ref = chiefComplaint_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           chiefComplaint_ = b;
@@ -36829,7 +36829,7 @@ public final class RemoteConsultation {
           getCurrentMedicalHistoryBytes() {
         java.lang.Object ref = currentMedicalHistory_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           currentMedicalHistory_ = b;
@@ -36926,7 +36926,7 @@ public final class RemoteConsultation {
           getPastHistoryBytes() {
         java.lang.Object ref = pastHistory_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           pastHistory_ = b;
@@ -37023,7 +37023,7 @@ public final class RemoteConsultation {
           getPulseConditionBytes() {
         java.lang.Object ref = pulseCondition_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           pulseCondition_ = b;
@@ -37120,7 +37120,7 @@ public final class RemoteConsultation {
           getTongueImageBytes() {
         java.lang.Object ref = tongueImage_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           tongueImage_ = b;
@@ -37264,7 +37264,7 @@ public final class RemoteConsultation {
           getPhysicalExaminationBytes() {
         java.lang.Object ref = physicalExamination_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           physicalExamination_ = b;
@@ -37361,7 +37361,7 @@ public final class RemoteConsultation {
           getWesternMedicineDiagnosisBytes() {
         java.lang.Object ref = westernMedicineDiagnosis_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           westernMedicineDiagnosis_ = b;
@@ -37458,7 +37458,7 @@ public final class RemoteConsultation {
           getChineseMedicineDiagnosisBytes() {
         java.lang.Object ref = chineseMedicineDiagnosis_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           chineseMedicineDiagnosis_ = b;
@@ -37555,7 +37555,7 @@ public final class RemoteConsultation {
           getChineseMedicineMainDiagnosisBytes() {
         java.lang.Object ref = chineseMedicineMainDiagnosis_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           chineseMedicineMainDiagnosis_ = b;
@@ -37652,7 +37652,7 @@ public final class RemoteConsultation {
           getWesternMedicineMainDiagnosisBytes() {
         java.lang.Object ref = westernMedicineMainDiagnosis_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           westernMedicineMainDiagnosis_ = b;
@@ -37749,7 +37749,7 @@ public final class RemoteConsultation {
           getAuxiliaryExaminationBytes() {
         java.lang.Object ref = auxiliaryExamination_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           auxiliaryExamination_ = b;
@@ -37846,7 +37846,7 @@ public final class RemoteConsultation {
           getSyndromeTypeBytes() {
         java.lang.Object ref = syndromeType_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           syndromeType_ = b;
@@ -37943,7 +37943,7 @@ public final class RemoteConsultation {
           getTherapeuticMethodBytes() {
         java.lang.Object ref = therapeuticMethod_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           therapeuticMethod_ = b;
@@ -38040,7 +38040,7 @@ public final class RemoteConsultation {
           getVisitTimeBytes() {
         java.lang.Object ref = visitTime_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           visitTime_ = b;
@@ -38184,7 +38184,7 @@ public final class RemoteConsultation {
           getCreateTimeBytes() {
         java.lang.Object ref = createTime_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           createTime_ = b;
@@ -38281,7 +38281,7 @@ public final class RemoteConsultation {
           getMechanismCodeBytes() {
         java.lang.Object ref = mechanismCode_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           mechanismCode_ = b;
@@ -38378,7 +38378,7 @@ public final class RemoteConsultation {
           getUpdateTimeBytes() {
         java.lang.Object ref = updateTime_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           updateTime_ = b;
@@ -38475,7 +38475,7 @@ public final class RemoteConsultation {
           getOutpatientIdBytes() {
         java.lang.Object ref = outpatientId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           outpatientId_ = b;
@@ -38572,7 +38572,7 @@ public final class RemoteConsultation {
           getInpatientIdBytes() {
         java.lang.Object ref = inpatientId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           inpatientId_ = b;
@@ -38669,7 +38669,7 @@ public final class RemoteConsultation {
           getOutpatientNoBytes() {
         java.lang.Object ref = outpatientNo_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           outpatientNo_ = b;
@@ -38766,7 +38766,7 @@ public final class RemoteConsultation {
           getMedicalRecordIdBytes() {
         java.lang.Object ref = medicalRecordId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           medicalRecordId_ = b;
@@ -38863,7 +38863,7 @@ public final class RemoteConsultation {
           getMechanismNameBytes() {
         java.lang.Object ref = mechanismName_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           mechanismName_ = b;
@@ -38960,7 +38960,7 @@ public final class RemoteConsultation {
           getDoctorCodeBytes() {
         java.lang.Object ref = doctorCode_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           doctorCode_ = b;
@@ -39057,7 +39057,7 @@ public final class RemoteConsultation {
           getMainSuitBytes() {
         java.lang.Object ref = mainSuit_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           mainSuit_ = b;
@@ -39154,7 +39154,7 @@ public final class RemoteConsultation {
           getOperationStatusBytes() {
         java.lang.Object ref = operationStatus_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           operationStatus_ = b;
@@ -39251,7 +39251,7 @@ public final class RemoteConsultation {
           getQiboStatusBytes() {
         java.lang.Object ref = qiboStatus_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           qiboStatus_ = b;
@@ -39348,7 +39348,7 @@ public final class RemoteConsultation {
           getDeptIdBytes() {
         java.lang.Object ref = deptId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           deptId_ = b;
@@ -39445,7 +39445,7 @@ public final class RemoteConsultation {
           getDeptNameBytes() {
         java.lang.Object ref = deptName_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           deptName_ = b;
@@ -39542,7 +39542,7 @@ public final class RemoteConsultation {
           getDepartmentBytes() {
         java.lang.Object ref = department_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           department_ = b;
@@ -39639,7 +39639,7 @@ public final class RemoteConsultation {
           getChiefComplaintKeywordBytes() {
         java.lang.Object ref = chiefComplaintKeyword_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           chiefComplaintKeyword_ = b;
@@ -39971,7 +39971,7 @@ public final class RemoteConsultation {
        *
        * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
-      public java.util.List<? extends gaea.RemoteConsultation.PrescriptionDetailOrBuilder>
+      public java.util.List<? extends gaea.RemoteConsultation.PrescriptionDetailOrBuilder> 
            getPrescriptionListOrBuilderList() {
         if (prescriptionListBuilder_ != null) {
           return prescriptionListBuilder_.getMessageOrBuilderList();
@@ -40012,12 +40012,12 @@ public final class RemoteConsultation {
        *
        * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
-      public java.util.List<gaea.RemoteConsultation.PrescriptionDetail.Builder>
+      public java.util.List<gaea.RemoteConsultation.PrescriptionDetail.Builder> 
            getPrescriptionListBuilderList() {
         return getPrescriptionListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          gaea.RemoteConsultation.PrescriptionDetail, gaea.RemoteConsultation.PrescriptionDetail.Builder, gaea.RemoteConsultation.PrescriptionDetailOrBuilder>
+          gaea.RemoteConsultation.PrescriptionDetail, gaea.RemoteConsultation.PrescriptionDetail.Builder, gaea.RemoteConsultation.PrescriptionDetailOrBuilder> 
           getPrescriptionListFieldBuilder() {
         if (prescriptionListBuilder_ == null) {
           prescriptionListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
@@ -40661,7 +40661,7 @@ public final class RemoteConsultation {
      *
      * <code>repeated .gaea.DrugDetail drugs = 34;</code>
      */
-    java.util.List<gaea.RemoteConsultation.DrugDetail>
+    java.util.List<gaea.RemoteConsultation.DrugDetail> 
         getDrugsList();
     /**
      * <pre>
@@ -40686,7 +40686,7 @@ public final class RemoteConsultation {
      *
      * <code>repeated .gaea.DrugDetail drugs = 34;</code>
      */
-    java.util.List<? extends gaea.RemoteConsultation.DrugDetailOrBuilder>
+    java.util.List<? extends gaea.RemoteConsultation.DrugDetailOrBuilder> 
         getDrugsOrBuilderList();
     /**
      * <pre>
@@ -40800,7 +40800,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         name_ = s;
@@ -40820,7 +40820,7 @@ public final class RemoteConsultation {
         getNameBytes() {
       java.lang.Object ref = name_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         name_ = b;
@@ -40847,7 +40847,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         machiningType_ = s;
@@ -40867,7 +40867,7 @@ public final class RemoteConsultation {
         getMachiningTypeBytes() {
       java.lang.Object ref = machiningType_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         machiningType_ = b;
@@ -40939,7 +40939,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         desc_ = s;
@@ -40959,7 +40959,7 @@ public final class RemoteConsultation {
         getDescBytes() {
       java.lang.Object ref = desc_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         desc_ = b;
@@ -40986,7 +40986,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         prescriptionNo_ = s;
@@ -41006,7 +41006,7 @@ public final class RemoteConsultation {
         getPrescriptionNoBytes() {
       java.lang.Object ref = prescriptionNo_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         prescriptionNo_ = b;
@@ -41033,7 +41033,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         mechanismCode_ = s;
@@ -41053,7 +41053,7 @@ public final class RemoteConsultation {
         getMechanismCodeBytes() {
       java.lang.Object ref = mechanismCode_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         mechanismCode_ = b;
@@ -41080,7 +41080,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         createTime_ = s;
@@ -41100,7 +41100,7 @@ public final class RemoteConsultation {
         getCreateTimeBytes() {
       java.lang.Object ref = createTime_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         createTime_ = b;
@@ -41127,7 +41127,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         updateTime_ = s;
@@ -41147,7 +41147,7 @@ public final class RemoteConsultation {
         getUpdateTimeBytes() {
       java.lang.Object ref = updateTime_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         updateTime_ = b;
@@ -41174,7 +41174,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         departmentCode_ = s;
@@ -41194,7 +41194,7 @@ public final class RemoteConsultation {
         getDepartmentCodeBytes() {
       java.lang.Object ref = departmentCode_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         departmentCode_ = b;
@@ -41221,7 +41221,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         departmentName_ = s;
@@ -41241,7 +41241,7 @@ public final class RemoteConsultation {
         getDepartmentNameBytes() {
       java.lang.Object ref = departmentName_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         departmentName_ = b;
@@ -41283,7 +41283,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         prescriptionDoctor_ = s;
@@ -41303,7 +41303,7 @@ public final class RemoteConsultation {
         getPrescriptionDoctorBytes() {
       java.lang.Object ref = prescriptionDoctor_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         prescriptionDoctor_ = b;
@@ -41330,7 +41330,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         paymentTime_ = s;
@@ -41350,7 +41350,7 @@ public final class RemoteConsultation {
         getPaymentTimeBytes() {
       java.lang.Object ref = paymentTime_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         paymentTime_ = b;
@@ -41392,7 +41392,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         paymentOrderNo_ = s;
@@ -41412,7 +41412,7 @@ public final class RemoteConsultation {
         getPaymentOrderNoBytes() {
       java.lang.Object ref = paymentOrderNo_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         paymentOrderNo_ = b;
@@ -41439,7 +41439,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         paymentMsg_ = s;
@@ -41459,7 +41459,7 @@ public final class RemoteConsultation {
         getPaymentMsgBytes() {
       java.lang.Object ref = paymentMsg_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         paymentMsg_ = b;
@@ -41516,7 +41516,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         rejectReason_ = s;
@@ -41536,7 +41536,7 @@ public final class RemoteConsultation {
         getRejectReasonBytes() {
       java.lang.Object ref = rejectReason_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         rejectReason_ = b;
@@ -41563,7 +41563,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         rejectTime_ = s;
@@ -41583,7 +41583,7 @@ public final class RemoteConsultation {
         getRejectTimeBytes() {
       java.lang.Object ref = rejectTime_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         rejectTime_ = b;
@@ -41610,7 +41610,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         rejectUser_ = s;
@@ -41630,7 +41630,7 @@ public final class RemoteConsultation {
         getRejectUserBytes() {
       java.lang.Object ref = rejectUser_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         rejectUser_ = b;
@@ -41672,7 +41672,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         auditUser_ = s;
@@ -41692,7 +41692,7 @@ public final class RemoteConsultation {
         getAuditUserBytes() {
       java.lang.Object ref = auditUser_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         auditUser_ = b;
@@ -41719,7 +41719,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         auditTime_ = s;
@@ -41739,7 +41739,7 @@ public final class RemoteConsultation {
         getAuditTimeBytes() {
       java.lang.Object ref = auditTime_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         auditTime_ = b;
@@ -41766,7 +41766,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         dispenseUser_ = s;
@@ -41786,7 +41786,7 @@ public final class RemoteConsultation {
         getDispenseUserBytes() {
       java.lang.Object ref = dispenseUser_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         dispenseUser_ = b;
@@ -41813,7 +41813,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         dispenseTime_ = s;
@@ -41833,7 +41833,7 @@ public final class RemoteConsultation {
         getDispenseTimeBytes() {
       java.lang.Object ref = dispenseTime_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         dispenseTime_ = b;
@@ -41860,7 +41860,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         deliverUser_ = s;
@@ -41880,7 +41880,7 @@ public final class RemoteConsultation {
         getDeliverUserBytes() {
       java.lang.Object ref = deliverUser_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         deliverUser_ = b;
@@ -41907,7 +41907,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         deliverTime_ = s;
@@ -41927,7 +41927,7 @@ public final class RemoteConsultation {
         getDeliverTimeBytes() {
       java.lang.Object ref = deliverTime_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         deliverTime_ = b;
@@ -41954,7 +41954,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         totalPrice_ = s;
@@ -41974,7 +41974,7 @@ public final class RemoteConsultation {
         getTotalPriceBytes() {
       java.lang.Object ref = totalPrice_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         totalPrice_ = b;
@@ -42006,7 +42006,7 @@ public final class RemoteConsultation {
      * <code>repeated .gaea.DrugDetail drugs = 34;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends gaea.RemoteConsultation.DrugDetailOrBuilder>
+    public java.util.List<? extends gaea.RemoteConsultation.DrugDetailOrBuilder> 
         getDrugsOrBuilderList() {
       return drugs_;
     }
@@ -42983,7 +42983,7 @@ public final class RemoteConsultation {
               drugsBuilder_ = null;
               drugs_ = other.drugs_;
               bitField1_ = (bitField1_ & ~0x00000002);
-              drugsBuilder_ =
+              drugsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getDrugsFieldBuilder() : null;
             } else {
@@ -43322,7 +43322,7 @@ public final class RemoteConsultation {
           getNameBytes() {
         java.lang.Object ref = name_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           name_ = b;
@@ -43414,7 +43414,7 @@ public final class RemoteConsultation {
           getMachiningTypeBytes() {
         java.lang.Object ref = machiningType_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           machiningType_ = b;
@@ -43638,7 +43638,7 @@ public final class RemoteConsultation {
           getDescBytes() {
         java.lang.Object ref = desc_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           desc_ = b;
@@ -43730,7 +43730,7 @@ public final class RemoteConsultation {
           getPrescriptionNoBytes() {
         java.lang.Object ref = prescriptionNo_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           prescriptionNo_ = b;
@@ -43822,7 +43822,7 @@ public final class RemoteConsultation {
           getMechanismCodeBytes() {
         java.lang.Object ref = mechanismCode_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           mechanismCode_ = b;
@@ -43914,7 +43914,7 @@ public final class RemoteConsultation {
           getCreateTimeBytes() {
         java.lang.Object ref = createTime_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           createTime_ = b;
@@ -44006,7 +44006,7 @@ public final class RemoteConsultation {
           getUpdateTimeBytes() {
         java.lang.Object ref = updateTime_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           updateTime_ = b;
@@ -44098,7 +44098,7 @@ public final class RemoteConsultation {
           getDepartmentCodeBytes() {
         java.lang.Object ref = departmentCode_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           departmentCode_ = b;
@@ -44190,7 +44190,7 @@ public final class RemoteConsultation {
           getDepartmentNameBytes() {
         java.lang.Object ref = departmentName_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           departmentName_ = b;
@@ -44326,7 +44326,7 @@ public final class RemoteConsultation {
           getPrescriptionDoctorBytes() {
         java.lang.Object ref = prescriptionDoctor_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           prescriptionDoctor_ = b;
@@ -44418,7 +44418,7 @@ public final class RemoteConsultation {
           getPaymentTimeBytes() {
         java.lang.Object ref = paymentTime_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           paymentTime_ = b;
@@ -44554,7 +44554,7 @@ public final class RemoteConsultation {
           getPaymentOrderNoBytes() {
         java.lang.Object ref = paymentOrderNo_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           paymentOrderNo_ = b;
@@ -44646,7 +44646,7 @@ public final class RemoteConsultation {
           getPaymentMsgBytes() {
         java.lang.Object ref = paymentMsg_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           paymentMsg_ = b;
@@ -44826,7 +44826,7 @@ public final class RemoteConsultation {
           getRejectReasonBytes() {
         java.lang.Object ref = rejectReason_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           rejectReason_ = b;
@@ -44918,7 +44918,7 @@ public final class RemoteConsultation {
           getRejectTimeBytes() {
         java.lang.Object ref = rejectTime_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           rejectTime_ = b;
@@ -45010,7 +45010,7 @@ public final class RemoteConsultation {
           getRejectUserBytes() {
         java.lang.Object ref = rejectUser_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           rejectUser_ = b;
@@ -45146,7 +45146,7 @@ public final class RemoteConsultation {
           getAuditUserBytes() {
         java.lang.Object ref = auditUser_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           auditUser_ = b;
@@ -45238,7 +45238,7 @@ public final class RemoteConsultation {
           getAuditTimeBytes() {
         java.lang.Object ref = auditTime_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           auditTime_ = b;
@@ -45330,7 +45330,7 @@ public final class RemoteConsultation {
           getDispenseUserBytes() {
         java.lang.Object ref = dispenseUser_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           dispenseUser_ = b;
@@ -45422,7 +45422,7 @@ public final class RemoteConsultation {
           getDispenseTimeBytes() {
         java.lang.Object ref = dispenseTime_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           dispenseTime_ = b;
@@ -45514,7 +45514,7 @@ public final class RemoteConsultation {
           getDeliverUserBytes() {
         java.lang.Object ref = deliverUser_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           deliverUser_ = b;
@@ -45606,7 +45606,7 @@ public final class RemoteConsultation {
           getDeliverTimeBytes() {
         java.lang.Object ref = deliverTime_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           deliverTime_ = b;
@@ -45698,7 +45698,7 @@ public final class RemoteConsultation {
           getTotalPriceBytes() {
         java.lang.Object ref = totalPrice_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           totalPrice_ = b;
@@ -46012,7 +46012,7 @@ public final class RemoteConsultation {
        *
        * <code>repeated .gaea.DrugDetail drugs = 34;</code>
        */
-      public java.util.List<? extends gaea.RemoteConsultation.DrugDetailOrBuilder>
+      public java.util.List<? extends gaea.RemoteConsultation.DrugDetailOrBuilder> 
            getDrugsOrBuilderList() {
         if (drugsBuilder_ != null) {
           return drugsBuilder_.getMessageOrBuilderList();
@@ -46050,12 +46050,12 @@ public final class RemoteConsultation {
        *
        * <code>repeated .gaea.DrugDetail drugs = 34;</code>
        */
-      public java.util.List<gaea.RemoteConsultation.DrugDetail.Builder>
+      public java.util.List<gaea.RemoteConsultation.DrugDetail.Builder> 
            getDrugsBuilderList() {
         return getDrugsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          gaea.RemoteConsultation.DrugDetail, gaea.RemoteConsultation.DrugDetail.Builder, gaea.RemoteConsultation.DrugDetailOrBuilder>
+          gaea.RemoteConsultation.DrugDetail, gaea.RemoteConsultation.DrugDetail.Builder, gaea.RemoteConsultation.DrugDetailOrBuilder> 
           getDrugsFieldBuilder() {
         if (drugsBuilder_ == null) {
           drugsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
@@ -46386,7 +46386,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         centerDrugId_ = s;
@@ -46406,7 +46406,7 @@ public final class RemoteConsultation {
         getCenterDrugIdBytes() {
       java.lang.Object ref = centerDrugId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         centerDrugId_ = b;
@@ -46433,7 +46433,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         centerDrugName_ = s;
@@ -46453,7 +46453,7 @@ public final class RemoteConsultation {
         getCenterDrugNameBytes() {
       java.lang.Object ref = centerDrugName_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         centerDrugName_ = b;
@@ -46480,7 +46480,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         unit_ = s;
@@ -46500,7 +46500,7 @@ public final class RemoteConsultation {
         getUnitBytes() {
       java.lang.Object ref = unit_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         unit_ = b;
@@ -46542,7 +46542,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         machiningType_ = s;
@@ -46562,7 +46562,7 @@ public final class RemoteConsultation {
         getMachiningTypeBytes() {
       java.lang.Object ref = machiningType_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         machiningType_ = b;
@@ -46619,7 +46619,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         hisDrugId_ = s;
@@ -46639,7 +46639,7 @@ public final class RemoteConsultation {
         getHisDrugIdBytes() {
       java.lang.Object ref = hisDrugId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         hisDrugId_ = b;
@@ -46666,7 +46666,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         hisDrugName_ = s;
@@ -46686,7 +46686,7 @@ public final class RemoteConsultation {
         getHisDrugNameBytes() {
       java.lang.Object ref = hisDrugName_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         hisDrugName_ = b;
@@ -47371,7 +47371,7 @@ public final class RemoteConsultation {
           getCenterDrugIdBytes() {
         java.lang.Object ref = centerDrugId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           centerDrugId_ = b;
@@ -47463,7 +47463,7 @@ public final class RemoteConsultation {
           getCenterDrugNameBytes() {
         java.lang.Object ref = centerDrugName_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           centerDrugName_ = b;
@@ -47555,7 +47555,7 @@ public final class RemoteConsultation {
           getUnitBytes() {
         java.lang.Object ref = unit_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           unit_ = b;
@@ -47691,7 +47691,7 @@ public final class RemoteConsultation {
           getMachiningTypeBytes() {
         java.lang.Object ref = machiningType_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           machiningType_ = b;
@@ -47871,7 +47871,7 @@ public final class RemoteConsultation {
           getHisDrugIdBytes() {
         java.lang.Object ref = hisDrugId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           hisDrugId_ = b;
@@ -47963,7 +47963,7 @@ public final class RemoteConsultation {
           getHisDrugNameBytes() {
         java.lang.Object ref = hisDrugName_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           hisDrugName_ = b;
@@ -48150,7 +48150,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         mechanismCode_ = s;
@@ -48166,7 +48166,7 @@ public final class RemoteConsultation {
         getMechanismCodeBytes() {
       java.lang.Object ref = mechanismCode_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         mechanismCode_ = b;
@@ -48527,7 +48527,7 @@ public final class RemoteConsultation {
           getMechanismCodeBytes() {
         java.lang.Object ref = mechanismCode_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           mechanismCode_ = b;
@@ -48951,7 +48951,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         consultationId_ = s;
@@ -48972,7 +48972,7 @@ public final class RemoteConsultation {
         getConsultationIdBytes() {
       java.lang.Object ref = consultationId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         consultationId_ = b;
@@ -49000,7 +49000,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         imGroupId_ = s;
@@ -49021,7 +49021,7 @@ public final class RemoteConsultation {
         getImGroupIdBytes() {
       java.lang.Object ref = imGroupId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         imGroupId_ = b;
@@ -49049,7 +49049,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         applyMechanismCode_ = s;
@@ -49070,7 +49070,7 @@ public final class RemoteConsultation {
         getApplyMechanismCodeBytes() {
       java.lang.Object ref = applyMechanismCode_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         applyMechanismCode_ = b;
@@ -49098,7 +49098,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         applyMechanismName_ = s;
@@ -49119,7 +49119,7 @@ public final class RemoteConsultation {
         getApplyMechanismNameBytes() {
       java.lang.Object ref = applyMechanismName_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         applyMechanismName_ = b;
@@ -49147,7 +49147,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         patientName_ = s;
@@ -49168,7 +49168,7 @@ public final class RemoteConsultation {
         getPatientNameBytes() {
       java.lang.Object ref = patientName_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         patientName_ = b;
@@ -49196,7 +49196,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         applyDoctorId_ = s;
@@ -49217,7 +49217,7 @@ public final class RemoteConsultation {
         getApplyDoctorIdBytes() {
       java.lang.Object ref = applyDoctorId_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         applyDoctorId_ = b;
@@ -49245,7 +49245,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         patientAddress_ = s;
@@ -49266,7 +49266,7 @@ public final class RemoteConsultation {
         getPatientAddressBytes() {
       java.lang.Object ref = patientAddress_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         patientAddress_ = b;
@@ -49294,7 +49294,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         idCard_ = s;
@@ -49315,7 +49315,7 @@ public final class RemoteConsultation {
         getIdCardBytes() {
       java.lang.Object ref = idCard_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         idCard_ = b;
@@ -49343,7 +49343,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         chiefComplaint_ = s;
@@ -49364,7 +49364,7 @@ public final class RemoteConsultation {
         getChiefComplaintBytes() {
       java.lang.Object ref = chiefComplaint_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         chiefComplaint_ = b;
@@ -49392,7 +49392,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         content_ = s;
@@ -49413,7 +49413,7 @@ public final class RemoteConsultation {
         getContentBytes() {
       java.lang.Object ref = content_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         content_ = b;
@@ -50070,7 +50070,7 @@ public final class RemoteConsultation {
           getConsultationIdBytes() {
         java.lang.Object ref = consultationId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           consultationId_ = b;
@@ -50167,7 +50167,7 @@ public final class RemoteConsultation {
           getImGroupIdBytes() {
         java.lang.Object ref = imGroupId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           imGroupId_ = b;
@@ -50264,7 +50264,7 @@ public final class RemoteConsultation {
           getApplyMechanismCodeBytes() {
         java.lang.Object ref = applyMechanismCode_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           applyMechanismCode_ = b;
@@ -50361,7 +50361,7 @@ public final class RemoteConsultation {
           getApplyMechanismNameBytes() {
         java.lang.Object ref = applyMechanismName_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           applyMechanismName_ = b;
@@ -50458,7 +50458,7 @@ public final class RemoteConsultation {
           getPatientNameBytes() {
         java.lang.Object ref = patientName_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           patientName_ = b;
@@ -50555,7 +50555,7 @@ public final class RemoteConsultation {
           getApplyDoctorIdBytes() {
         java.lang.Object ref = applyDoctorId_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           applyDoctorId_ = b;
@@ -50652,7 +50652,7 @@ public final class RemoteConsultation {
           getPatientAddressBytes() {
         java.lang.Object ref = patientAddress_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           patientAddress_ = b;
@@ -50749,7 +50749,7 @@ public final class RemoteConsultation {
           getIdCardBytes() {
         java.lang.Object ref = idCard_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           idCard_ = b;
@@ -50846,7 +50846,7 @@ public final class RemoteConsultation {
           getChiefComplaintBytes() {
         java.lang.Object ref = chiefComplaint_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           chiefComplaint_ = b;
@@ -50943,7 +50943,7 @@ public final class RemoteConsultation {
           getContentBytes() {
         java.lang.Object ref = content_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           content_ = b;
@@ -51133,7 +51133,7 @@ public final class RemoteConsultation {
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
-        com.google.protobuf.ByteString bs =
+        com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
         mechanismCode_ = s;
@@ -51149,7 +51149,7 @@ public final class RemoteConsultation {
         getMechanismCodeBytes() {
       java.lang.Object ref = mechanismCode_;
       if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b =
+        com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         mechanismCode_ = b;
@@ -51510,7 +51510,7 @@ public final class RemoteConsultation {
           getMechanismCodeBytes() {
         java.lang.Object ref = mechanismCode_;
         if (ref instanceof String) {
-          com.google.protobuf.ByteString b =
+          com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
           mechanismCode_ = b;
@@ -52229,52 +52229,52 @@ public final class RemoteConsultation {
       internal_static_gaea_GetApplyDoctorsResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_GetConsultationBasicInfoRequest_descriptor;
-  private static final
+  private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_GetConsultationBasicInfoRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_GetConsultationBasicInfoResponse_descriptor;
-  private static final
+  private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_GetConsultationBasicInfoResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_GetConsultationDetailRequest_descriptor;
-  private static final
+  private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_GetConsultationDetailRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_GetConsultationDetailResponse_descriptor;
-  private static final
+  private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_GetConsultationDetailResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_PrescriptionDetail_descriptor;
-  private static final
+  private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_PrescriptionDetail_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_DrugDetail_descriptor;
-  private static final
+  private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_DrugDetail_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_GetConsultationInvitationNotificationRequest_descriptor;
-  private static final
+  private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_GetConsultationInvitationNotificationRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_GetConsultationInvitationNotificationResponse_descriptor;
-  private static final
+  private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_GetConsultationInvitationNotificationResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_GetConsultationRecordsNumberRequest_descriptor;
-  private static final
+  private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_GetConsultationRecordsNumberRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_GetConsultationRecordsNumberResponse_descriptor;
-  private static final
+  private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_GetConsultationRecordsNumberResponse_fieldAccessorTable;
 
