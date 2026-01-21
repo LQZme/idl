@@ -3252,3 +3252,1366 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = GetApplyDoctorsResponseValidationError{}
+
+// Validate checks the field values on GetConsultationBasicInfoRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetConsultationBasicInfoRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetConsultationBasicInfoRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// GetConsultationBasicInfoRequestMultiError, or nil if none found.
+func (m *GetConsultationBasicInfoRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetConsultationBasicInfoRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ConsultationId
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return GetConsultationBasicInfoRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetConsultationBasicInfoRequestMultiError is an error wrapping multiple
+// validation errors returned by GetConsultationBasicInfoRequest.ValidateAll()
+// if the designated constraints aren't met.
+type GetConsultationBasicInfoRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetConsultationBasicInfoRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetConsultationBasicInfoRequestMultiError) AllErrors() []error { return m }
+
+// GetConsultationBasicInfoRequestValidationError is the validation error
+// returned by GetConsultationBasicInfoRequest.Validate if the designated
+// constraints aren't met.
+type GetConsultationBasicInfoRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetConsultationBasicInfoRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetConsultationBasicInfoRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetConsultationBasicInfoRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetConsultationBasicInfoRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetConsultationBasicInfoRequestValidationError) ErrorName() string {
+	return "GetConsultationBasicInfoRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetConsultationBasicInfoRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetConsultationBasicInfoRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetConsultationBasicInfoRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetConsultationBasicInfoRequestValidationError{}
+
+// Validate checks the field values on GetConsultationBasicInfoResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *GetConsultationBasicInfoResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetConsultationBasicInfoResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// GetConsultationBasicInfoResponseMultiError, or nil if none found.
+func (m *GetConsultationBasicInfoResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetConsultationBasicInfoResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for ConsultationId
+
+	// no validation rules for ImGroupId
+
+	// no validation rules for ApplyMechanismCode
+
+	// no validation rules for ApplyMechanismName
+
+	// no validation rules for ConsultationMechanismCode
+
+	// no validation rules for ConsultationMechanismNames
+
+	// no validation rules for ApplyDoctorId
+
+	// no validation rules for ApplyTime
+
+	// no validation rules for Status
+
+	// no validation rules for StatusName
+
+	// no validation rules for RevokeDoctorId
+
+	// no validation rules for RevokeReason
+
+	// no validation rules for RevokeTime
+
+	// no validation rules for IsInitiator
+
+	if len(errors) > 0 {
+		return GetConsultationBasicInfoResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetConsultationBasicInfoResponseMultiError is an error wrapping multiple
+// validation errors returned by
+// GetConsultationBasicInfoResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetConsultationBasicInfoResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetConsultationBasicInfoResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetConsultationBasicInfoResponseMultiError) AllErrors() []error { return m }
+
+// GetConsultationBasicInfoResponseValidationError is the validation error
+// returned by GetConsultationBasicInfoResponse.Validate if the designated
+// constraints aren't met.
+type GetConsultationBasicInfoResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetConsultationBasicInfoResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetConsultationBasicInfoResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetConsultationBasicInfoResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetConsultationBasicInfoResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetConsultationBasicInfoResponseValidationError) ErrorName() string {
+	return "GetConsultationBasicInfoResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetConsultationBasicInfoResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetConsultationBasicInfoResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetConsultationBasicInfoResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetConsultationBasicInfoResponseValidationError{}
+
+// Validate checks the field values on GetConsultationDetailRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetConsultationDetailRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetConsultationDetailRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetConsultationDetailRequestMultiError, or nil if none found.
+func (m *GetConsultationDetailRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetConsultationDetailRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ConsultationId
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return GetConsultationDetailRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetConsultationDetailRequestMultiError is an error wrapping multiple
+// validation errors returned by GetConsultationDetailRequest.ValidateAll() if
+// the designated constraints aren't met.
+type GetConsultationDetailRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetConsultationDetailRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetConsultationDetailRequestMultiError) AllErrors() []error { return m }
+
+// GetConsultationDetailRequestValidationError is the validation error returned
+// by GetConsultationDetailRequest.Validate if the designated constraints
+// aren't met.
+type GetConsultationDetailRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetConsultationDetailRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetConsultationDetailRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetConsultationDetailRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetConsultationDetailRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetConsultationDetailRequestValidationError) ErrorName() string {
+	return "GetConsultationDetailRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetConsultationDetailRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetConsultationDetailRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetConsultationDetailRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetConsultationDetailRequestValidationError{}
+
+// Validate checks the field values on GetConsultationDetailResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetConsultationDetailResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetConsultationDetailResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// GetConsultationDetailResponseMultiError, or nil if none found.
+func (m *GetConsultationDetailResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetConsultationDetailResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for ConsultationId
+
+	// no validation rules for ImGroupId
+
+	// no validation rules for Name
+
+	// no validation rules for Gender
+
+	// no validation rules for Birthday
+
+	// no validation rules for Age
+
+	// no validation rules for Height
+
+	// no validation rules for Weight
+
+	// no validation rules for Phone
+
+	// no validation rules for Temperature
+
+	// no validation rules for BloodSugar
+
+	// no validation rules for SystolicPressure
+
+	// no validation rules for DiastolicPressure
+
+	// no validation rules for Breath
+
+	// no validation rules for DiagnosisTreatmentSign
+
+	// no validation rules for OnsetSolarTerm
+
+	// no validation rules for TreatmentRecommendations
+
+	// no validation rules for Doctor
+
+	// no validation rules for ChiefComplaint
+
+	// no validation rules for CurrentMedicalHistory
+
+	// no validation rules for PastHistory
+
+	// no validation rules for PulseCondition
+
+	// no validation rules for TongueImage
+
+	// no validation rules for HeartRate
+
+	// no validation rules for PhysicalExamination
+
+	// no validation rules for WesternMedicineDiagnosis
+
+	// no validation rules for ChineseMedicineDiagnosis
+
+	// no validation rules for ChineseMedicineMainDiagnosis
+
+	// no validation rules for WesternMedicineMainDiagnosis
+
+	// no validation rules for AuxiliaryExamination
+
+	// no validation rules for SyndromeType
+
+	// no validation rules for TherapeuticMethod
+
+	// no validation rules for VisitTime
+
+	// no validation rules for Status
+
+	// no validation rules for CreateTime
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for UpdateTime
+
+	// no validation rules for OutpatientId
+
+	// no validation rules for InpatientId
+
+	// no validation rules for OutpatientNo
+
+	// no validation rules for MedicalRecordId
+
+	// no validation rules for MechanismName
+
+	// no validation rules for DoctorCode
+
+	// no validation rules for MainSuit
+
+	// no validation rules for OperationStatus
+
+	// no validation rules for QiboStatus
+
+	// no validation rules for DeptId
+
+	// no validation rules for DeptName
+
+	// no validation rules for Department
+
+	// no validation rules for ChiefComplaintKeyword
+
+	for idx, item := range m.GetPrescriptionList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetConsultationDetailResponseValidationError{
+						field:  fmt.Sprintf("PrescriptionList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetConsultationDetailResponseValidationError{
+						field:  fmt.Sprintf("PrescriptionList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetConsultationDetailResponseValidationError{
+					field:  fmt.Sprintf("PrescriptionList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetConsultationDetailResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetConsultationDetailResponseMultiError is an error wrapping multiple
+// validation errors returned by GetConsultationDetailResponse.ValidateAll()
+// if the designated constraints aren't met.
+type GetConsultationDetailResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetConsultationDetailResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetConsultationDetailResponseMultiError) AllErrors() []error { return m }
+
+// GetConsultationDetailResponseValidationError is the validation error
+// returned by GetConsultationDetailResponse.Validate if the designated
+// constraints aren't met.
+type GetConsultationDetailResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetConsultationDetailResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetConsultationDetailResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetConsultationDetailResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetConsultationDetailResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetConsultationDetailResponseValidationError) ErrorName() string {
+	return "GetConsultationDetailResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetConsultationDetailResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetConsultationDetailResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetConsultationDetailResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetConsultationDetailResponseValidationError{}
+
+// Validate checks the field values on PrescriptionInfo with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *PrescriptionInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PrescriptionInfo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// PrescriptionInfoMultiError, or nil if none found.
+func (m *PrescriptionInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PrescriptionInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for MedicalRecordId
+
+	// no validation rules for Name
+
+	// no validation rules for MachiningType
+
+	// no validation rules for DosageTotal
+
+	// no validation rules for DailyDosage
+
+	// no validation rules for DailyFrequency
+
+	// no validation rules for Desc
+
+	// no validation rules for PrescriptionNo
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for DepartmentName
+
+	// no validation rules for PrescriptionType
+
+	// no validation rules for PrescriptionDoctor
+
+	// no validation rules for PaymentTime
+
+	// no validation rules for PaymentState
+
+	// no validation rules for PaymentOrderNo
+
+	// no validation rules for PaymentMsg
+
+	// no validation rules for PrescriptionState
+
+	// no validation rules for IsAgent
+
+	// no validation rules for RejectReason
+
+	// no validation rules for RejectTime
+
+	// no validation rules for RejectUser
+
+	// no validation rules for CostType
+
+	// no validation rules for AuditUser
+
+	// no validation rules for AuditTime
+
+	// no validation rules for DispenseUser
+
+	// no validation rules for DispenseTime
+
+	// no validation rules for DeliverUser
+
+	// no validation rules for DeliverTime
+
+	// no validation rules for TotalPrice
+
+	for idx, item := range m.GetDrugs() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, PrescriptionInfoValidationError{
+						field:  fmt.Sprintf("Drugs[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, PrescriptionInfoValidationError{
+						field:  fmt.Sprintf("Drugs[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return PrescriptionInfoValidationError{
+					field:  fmt.Sprintf("Drugs[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return PrescriptionInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// PrescriptionInfoMultiError is an error wrapping multiple validation errors
+// returned by PrescriptionInfo.ValidateAll() if the designated constraints
+// aren't met.
+type PrescriptionInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PrescriptionInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PrescriptionInfoMultiError) AllErrors() []error { return m }
+
+// PrescriptionInfoValidationError is the validation error returned by
+// PrescriptionInfo.Validate if the designated constraints aren't met.
+type PrescriptionInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PrescriptionInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PrescriptionInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PrescriptionInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PrescriptionInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PrescriptionInfoValidationError) ErrorName() string { return "PrescriptionInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PrescriptionInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPrescriptionInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PrescriptionInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PrescriptionInfoValidationError{}
+
+// Validate checks the field values on DrugInfo with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *DrugInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DrugInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in DrugInfoMultiError, or nil
+// if none found.
+func (m *DrugInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DrugInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for PrescriptionId
+
+	// no validation rules for CenterDrugId
+
+	// no validation rules for CenterDrugName
+
+	// no validation rules for Unit
+
+	// no validation rules for Quantity
+
+	// no validation rules for MachiningType
+
+	// no validation rules for MaxLimitQuantity
+
+	// no validation rules for Toxicity
+
+	// no validation rules for HisDrugId
+
+	// no validation rules for HisDrugName
+
+	if len(errors) > 0 {
+		return DrugInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// DrugInfoMultiError is an error wrapping multiple validation errors returned
+// by DrugInfo.ValidateAll() if the designated constraints aren't met.
+type DrugInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DrugInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DrugInfoMultiError) AllErrors() []error { return m }
+
+// DrugInfoValidationError is the validation error returned by
+// DrugInfo.Validate if the designated constraints aren't met.
+type DrugInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DrugInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DrugInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DrugInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DrugInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DrugInfoValidationError) ErrorName() string { return "DrugInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e DrugInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDrugInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DrugInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DrugInfoValidationError{}
+
+// Validate checks the field values on
+// GetConsultationInvitationNotificationRequest with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *GetConsultationInvitationNotificationRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// GetConsultationInvitationNotificationRequest with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in
+// GetConsultationInvitationNotificationRequestMultiError, or nil if none found.
+func (m *GetConsultationInvitationNotificationRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetConsultationInvitationNotificationRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return GetConsultationInvitationNotificationRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetConsultationInvitationNotificationRequestMultiError is an error wrapping
+// multiple validation errors returned by
+// GetConsultationInvitationNotificationRequest.ValidateAll() if the
+// designated constraints aren't met.
+type GetConsultationInvitationNotificationRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetConsultationInvitationNotificationRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetConsultationInvitationNotificationRequestMultiError) AllErrors() []error { return m }
+
+// GetConsultationInvitationNotificationRequestValidationError is the
+// validation error returned by
+// GetConsultationInvitationNotificationRequest.Validate if the designated
+// constraints aren't met.
+type GetConsultationInvitationNotificationRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetConsultationInvitationNotificationRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetConsultationInvitationNotificationRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetConsultationInvitationNotificationRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetConsultationInvitationNotificationRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetConsultationInvitationNotificationRequestValidationError) ErrorName() string {
+	return "GetConsultationInvitationNotificationRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetConsultationInvitationNotificationRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetConsultationInvitationNotificationRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetConsultationInvitationNotificationRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetConsultationInvitationNotificationRequestValidationError{}
+
+// Validate checks the field values on
+// GetConsultationInvitationNotificationResponse with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *GetConsultationInvitationNotificationResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// GetConsultationInvitationNotificationResponse with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in
+// GetConsultationInvitationNotificationResponseMultiError, or nil if none found.
+func (m *GetConsultationInvitationNotificationResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetConsultationInvitationNotificationResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for ConsultationId
+
+	// no validation rules for ImGroupId
+
+	// no validation rules for ApplyMechanismCode
+
+	// no validation rules for ApplyMechanismName
+
+	// no validation rules for PatientName
+
+	// no validation rules for ApplyDoctorId
+
+	// no validation rules for PatientAddress
+
+	// no validation rules for IdCard
+
+	// no validation rules for ChiefComplaint
+
+	// no validation rules for Content
+
+	if len(errors) > 0 {
+		return GetConsultationInvitationNotificationResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetConsultationInvitationNotificationResponseMultiError is an error wrapping
+// multiple validation errors returned by
+// GetConsultationInvitationNotificationResponse.ValidateAll() if the
+// designated constraints aren't met.
+type GetConsultationInvitationNotificationResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetConsultationInvitationNotificationResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetConsultationInvitationNotificationResponseMultiError) AllErrors() []error { return m }
+
+// GetConsultationInvitationNotificationResponseValidationError is the
+// validation error returned by
+// GetConsultationInvitationNotificationResponse.Validate if the designated
+// constraints aren't met.
+type GetConsultationInvitationNotificationResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetConsultationInvitationNotificationResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetConsultationInvitationNotificationResponseValidationError) Reason() string {
+	return e.reason
+}
+
+// Cause function returns cause value.
+func (e GetConsultationInvitationNotificationResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetConsultationInvitationNotificationResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetConsultationInvitationNotificationResponseValidationError) ErrorName() string {
+	return "GetConsultationInvitationNotificationResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetConsultationInvitationNotificationResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetConsultationInvitationNotificationResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetConsultationInvitationNotificationResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetConsultationInvitationNotificationResponseValidationError{}
+
+// Validate checks the field values on GetConsultationRecordsNumberRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *GetConsultationRecordsNumberRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetConsultationRecordsNumberRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// GetConsultationRecordsNumberRequestMultiError, or nil if none found.
+func (m *GetConsultationRecordsNumberRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetConsultationRecordsNumberRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return GetConsultationRecordsNumberRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetConsultationRecordsNumberRequestMultiError is an error wrapping multiple
+// validation errors returned by
+// GetConsultationRecordsNumberRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetConsultationRecordsNumberRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetConsultationRecordsNumberRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetConsultationRecordsNumberRequestMultiError) AllErrors() []error { return m }
+
+// GetConsultationRecordsNumberRequestValidationError is the validation error
+// returned by GetConsultationRecordsNumberRequest.Validate if the designated
+// constraints aren't met.
+type GetConsultationRecordsNumberRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetConsultationRecordsNumberRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetConsultationRecordsNumberRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetConsultationRecordsNumberRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetConsultationRecordsNumberRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetConsultationRecordsNumberRequestValidationError) ErrorName() string {
+	return "GetConsultationRecordsNumberRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetConsultationRecordsNumberRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetConsultationRecordsNumberRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetConsultationRecordsNumberRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetConsultationRecordsNumberRequestValidationError{}
+
+// Validate checks the field values on GetConsultationRecordsNumberResponse
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the first error encountered is returned, or nil if
+// there are no violations.
+func (m *GetConsultationRecordsNumberResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetConsultationRecordsNumberResponse
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// GetConsultationRecordsNumberResponseMultiError, or nil if none found.
+func (m *GetConsultationRecordsNumberResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetConsultationRecordsNumberResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ConsultationCount
+
+	if len(errors) > 0 {
+		return GetConsultationRecordsNumberResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetConsultationRecordsNumberResponseMultiError is an error wrapping multiple
+// validation errors returned by
+// GetConsultationRecordsNumberResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetConsultationRecordsNumberResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetConsultationRecordsNumberResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetConsultationRecordsNumberResponseMultiError) AllErrors() []error { return m }
+
+// GetConsultationRecordsNumberResponseValidationError is the validation error
+// returned by GetConsultationRecordsNumberResponse.Validate if the designated
+// constraints aren't met.
+type GetConsultationRecordsNumberResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetConsultationRecordsNumberResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetConsultationRecordsNumberResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetConsultationRecordsNumberResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetConsultationRecordsNumberResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetConsultationRecordsNumberResponseValidationError) ErrorName() string {
+	return "GetConsultationRecordsNumberResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetConsultationRecordsNumberResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetConsultationRecordsNumberResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetConsultationRecordsNumberResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetConsultationRecordsNumberResponseValidationError{}
