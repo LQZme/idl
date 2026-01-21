@@ -43,14 +43,6 @@ service MedicalRecordService {
     };
   };
 
-  // 修改处方
-  rpc updatePrescription(UpdatePrescriptionRequest) returns(UpdatePrescriptionResponse) {
-    option (google.api.http) = {
-      post: "/v1/updatePrescription"
-      body: "*"
-    };
-  };
-
 }
 
 message SubmitReviewRequest {
@@ -170,41 +162,5 @@ message OperationUpstreamPrescriptionRequest {
 }
 
 message OperationUpstreamPrescriptionResponse {
-
-}
-
-message UpdatePrescriptionRequest {
-
-  // 病历ID
-  int64 id = 1;
-  // 主诉
-  string chief_complaint = 2;
-  // 现病史
-  string current_medical_history = 3;
-  // 既往史
-  string past_history = 4;
-  // 舌象
-  string tongue_image = 5;
-  // 脉象
-  string pulse_condition = 6;
-  // 中医四诊
-  string four_diagnosis = 7;
-  // 体格检查
-  string physical_examination = 8;
-  // 辅助检查
-  string auxiliary_examination = 9;
-  // 中医诊断
-  string chinese_medicine_diagnosis = 10;
-  // 证型
-  string syndrome_type = 11;
-  // 西医诊断
-  string western_medicine_diagnosis = 12;
-  // 治法
-  string therapeutic_method = 13;
-  // 处方列表
-  repeated Prescription prescription_list = 14;
-}
-
-message UpdatePrescriptionResponse {
 
 }
