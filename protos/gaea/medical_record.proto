@@ -36,7 +36,7 @@ service MedicalRecordService {
   };
 
   // 操作上游机构处方
-  rpc sendPrescription(OperationUpstreamPrescriptionRequest) returns(OperationUpstreamPrescriptionResponse) {
+  rpc operationUpstreamPrescription(OperationUpstreamPrescriptionRequest) returns(OperationUpstreamPrescriptionResponse) {
     option (google.api.http) = {
       post: "/v1/operationUpstreamPrescription"
       body: "*"
