@@ -10046,8 +10046,8 @@ public final class MedicalRecord {
 
   }
 
-  public interface MedicalSendPrescriptionRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:gaea.MedicalSendPrescriptionRequest)
+  public interface OperationUpstreamPrescriptionRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.OperationUpstreamPrescriptionRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -10059,40 +10059,50 @@ public final class MedicalRecord {
      * @return The id.
      */
     long getId();
+
+    /**
+     * <pre>
+     * 操作状态：1-创建处方，2-发送处方，3-引用处方
+     * </pre>
+     *
+     * <code>int64 operation_type = 2;</code>
+     * @return The operationType.
+     */
+    long getOperationType();
   }
   /**
-   * Protobuf type {@code gaea.MedicalSendPrescriptionRequest}
+   * Protobuf type {@code gaea.OperationUpstreamPrescriptionRequest}
    */
-  public static final class MedicalSendPrescriptionRequest extends
+  public static final class OperationUpstreamPrescriptionRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:gaea.MedicalSendPrescriptionRequest)
-      MedicalSendPrescriptionRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:gaea.OperationUpstreamPrescriptionRequest)
+      OperationUpstreamPrescriptionRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use MedicalSendPrescriptionRequest.newBuilder() to construct.
-    private MedicalSendPrescriptionRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use OperationUpstreamPrescriptionRequest.newBuilder() to construct.
+    private OperationUpstreamPrescriptionRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private MedicalSendPrescriptionRequest() {
+    private OperationUpstreamPrescriptionRequest() {
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new MedicalSendPrescriptionRequest();
+      return new OperationUpstreamPrescriptionRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return gaea.MedicalRecord.internal_static_gaea_MedicalSendPrescriptionRequest_descriptor;
+      return gaea.MedicalRecord.internal_static_gaea_OperationUpstreamPrescriptionRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return gaea.MedicalRecord.internal_static_gaea_MedicalSendPrescriptionRequest_fieldAccessorTable
+      return gaea.MedicalRecord.internal_static_gaea_OperationUpstreamPrescriptionRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              gaea.MedicalRecord.MedicalSendPrescriptionRequest.class, gaea.MedicalRecord.MedicalSendPrescriptionRequest.Builder.class);
+              gaea.MedicalRecord.OperationUpstreamPrescriptionRequest.class, gaea.MedicalRecord.OperationUpstreamPrescriptionRequest.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -10108,6 +10118,21 @@ public final class MedicalRecord {
     @java.lang.Override
     public long getId() {
       return id_;
+    }
+
+    public static final int OPERATION_TYPE_FIELD_NUMBER = 2;
+    private long operationType_ = 0L;
+    /**
+     * <pre>
+     * 操作状态：1-创建处方，2-发送处方，3-引用处方
+     * </pre>
+     *
+     * <code>int64 operation_type = 2;</code>
+     * @return The operationType.
+     */
+    @java.lang.Override
+    public long getOperationType() {
+      return operationType_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -10127,6 +10152,9 @@ public final class MedicalRecord {
       if (id_ != 0L) {
         output.writeInt64(1, id_);
       }
+      if (operationType_ != 0L) {
+        output.writeInt64(2, operationType_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -10140,6 +10168,10 @@ public final class MedicalRecord {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, id_);
       }
+      if (operationType_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, operationType_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -10150,13 +10182,15 @@ public final class MedicalRecord {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof gaea.MedicalRecord.MedicalSendPrescriptionRequest)) {
+      if (!(obj instanceof gaea.MedicalRecord.OperationUpstreamPrescriptionRequest)) {
         return super.equals(obj);
       }
-      gaea.MedicalRecord.MedicalSendPrescriptionRequest other = (gaea.MedicalRecord.MedicalSendPrescriptionRequest) obj;
+      gaea.MedicalRecord.OperationUpstreamPrescriptionRequest other = (gaea.MedicalRecord.OperationUpstreamPrescriptionRequest) obj;
 
       if (getId()
           != other.getId()) return false;
+      if (getOperationType()
+          != other.getOperationType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10171,49 +10205,52 @@ public final class MedicalRecord {
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
+      hash = (37 * hash) + OPERATION_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getOperationType());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
     }
 
-    public static gaea.MedicalRecord.MedicalSendPrescriptionRequest parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionRequest parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionRequest parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionRequest parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionRequest parseFrom(byte[] data)
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionRequest parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionRequest parseFrom(java.io.InputStream input)
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionRequest parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -10221,26 +10258,26 @@ public final class MedicalRecord {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static gaea.MedicalRecord.MedicalSendPrescriptionRequest parseDelimitedFrom(java.io.InputStream input)
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static gaea.MedicalRecord.MedicalSendPrescriptionRequest parseDelimitedFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionRequest parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionRequest parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -10253,7 +10290,7 @@ public final class MedicalRecord {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(gaea.MedicalRecord.MedicalSendPrescriptionRequest prototype) {
+    public static Builder newBuilder(gaea.MedicalRecord.OperationUpstreamPrescriptionRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -10269,26 +10306,26 @@ public final class MedicalRecord {
       return builder;
     }
     /**
-     * Protobuf type {@code gaea.MedicalSendPrescriptionRequest}
+     * Protobuf type {@code gaea.OperationUpstreamPrescriptionRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:gaea.MedicalSendPrescriptionRequest)
-        gaea.MedicalRecord.MedicalSendPrescriptionRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:gaea.OperationUpstreamPrescriptionRequest)
+        gaea.MedicalRecord.OperationUpstreamPrescriptionRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return gaea.MedicalRecord.internal_static_gaea_MedicalSendPrescriptionRequest_descriptor;
+        return gaea.MedicalRecord.internal_static_gaea_OperationUpstreamPrescriptionRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return gaea.MedicalRecord.internal_static_gaea_MedicalSendPrescriptionRequest_fieldAccessorTable
+        return gaea.MedicalRecord.internal_static_gaea_OperationUpstreamPrescriptionRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                gaea.MedicalRecord.MedicalSendPrescriptionRequest.class, gaea.MedicalRecord.MedicalSendPrescriptionRequest.Builder.class);
+                gaea.MedicalRecord.OperationUpstreamPrescriptionRequest.class, gaea.MedicalRecord.OperationUpstreamPrescriptionRequest.Builder.class);
       }
 
-      // Construct using gaea.MedicalRecord.MedicalSendPrescriptionRequest.newBuilder()
+      // Construct using gaea.MedicalRecord.OperationUpstreamPrescriptionRequest.newBuilder()
       private Builder() {
 
       }
@@ -10303,23 +10340,24 @@ public final class MedicalRecord {
         super.clear();
         bitField0_ = 0;
         id_ = 0L;
+        operationType_ = 0L;
         return this;
       }
 
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return gaea.MedicalRecord.internal_static_gaea_MedicalSendPrescriptionRequest_descriptor;
+        return gaea.MedicalRecord.internal_static_gaea_OperationUpstreamPrescriptionRequest_descriptor;
       }
 
       @java.lang.Override
-      public gaea.MedicalRecord.MedicalSendPrescriptionRequest getDefaultInstanceForType() {
-        return gaea.MedicalRecord.MedicalSendPrescriptionRequest.getDefaultInstance();
+      public gaea.MedicalRecord.OperationUpstreamPrescriptionRequest getDefaultInstanceForType() {
+        return gaea.MedicalRecord.OperationUpstreamPrescriptionRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public gaea.MedicalRecord.MedicalSendPrescriptionRequest build() {
-        gaea.MedicalRecord.MedicalSendPrescriptionRequest result = buildPartial();
+      public gaea.MedicalRecord.OperationUpstreamPrescriptionRequest build() {
+        gaea.MedicalRecord.OperationUpstreamPrescriptionRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -10327,17 +10365,20 @@ public final class MedicalRecord {
       }
 
       @java.lang.Override
-      public gaea.MedicalRecord.MedicalSendPrescriptionRequest buildPartial() {
-        gaea.MedicalRecord.MedicalSendPrescriptionRequest result = new gaea.MedicalRecord.MedicalSendPrescriptionRequest(this);
+      public gaea.MedicalRecord.OperationUpstreamPrescriptionRequest buildPartial() {
+        gaea.MedicalRecord.OperationUpstreamPrescriptionRequest result = new gaea.MedicalRecord.OperationUpstreamPrescriptionRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(gaea.MedicalRecord.MedicalSendPrescriptionRequest result) {
+      private void buildPartial0(gaea.MedicalRecord.OperationUpstreamPrescriptionRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.operationType_ = operationType_;
         }
       }
 
@@ -10375,18 +10416,21 @@ public final class MedicalRecord {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof gaea.MedicalRecord.MedicalSendPrescriptionRequest) {
-          return mergeFrom((gaea.MedicalRecord.MedicalSendPrescriptionRequest)other);
+        if (other instanceof gaea.MedicalRecord.OperationUpstreamPrescriptionRequest) {
+          return mergeFrom((gaea.MedicalRecord.OperationUpstreamPrescriptionRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(gaea.MedicalRecord.MedicalSendPrescriptionRequest other) {
-        if (other == gaea.MedicalRecord.MedicalSendPrescriptionRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(gaea.MedicalRecord.OperationUpstreamPrescriptionRequest other) {
+        if (other == gaea.MedicalRecord.OperationUpstreamPrescriptionRequest.getDefaultInstance()) return this;
         if (other.getId() != 0L) {
           setId(other.getId());
+        }
+        if (other.getOperationType() != 0L) {
+          setOperationType(other.getOperationType());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -10419,6 +10463,11 @@ public final class MedicalRecord {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
+              case 16: {
+                operationType_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -10479,6 +10528,50 @@ public final class MedicalRecord {
         onChanged();
         return this;
       }
+
+      private long operationType_ ;
+      /**
+       * <pre>
+       * 操作状态：1-创建处方，2-发送处方，3-引用处方
+       * </pre>
+       *
+       * <code>int64 operation_type = 2;</code>
+       * @return The operationType.
+       */
+      @java.lang.Override
+      public long getOperationType() {
+        return operationType_;
+      }
+      /**
+       * <pre>
+       * 操作状态：1-创建处方，2-发送处方，3-引用处方
+       * </pre>
+       *
+       * <code>int64 operation_type = 2;</code>
+       * @param value The operationType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperationType(long value) {
+
+        operationType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 操作状态：1-创建处方，2-发送处方，3-引用处方
+       * </pre>
+       *
+       * <code>int64 operation_type = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOperationType() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        operationType_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -10492,23 +10585,23 @@ public final class MedicalRecord {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:gaea.MedicalSendPrescriptionRequest)
+      // @@protoc_insertion_point(builder_scope:gaea.OperationUpstreamPrescriptionRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:gaea.MedicalSendPrescriptionRequest)
-    private static final gaea.MedicalRecord.MedicalSendPrescriptionRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:gaea.OperationUpstreamPrescriptionRequest)
+    private static final gaea.MedicalRecord.OperationUpstreamPrescriptionRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new gaea.MedicalRecord.MedicalSendPrescriptionRequest();
+      DEFAULT_INSTANCE = new gaea.MedicalRecord.OperationUpstreamPrescriptionRequest();
     }
 
-    public static gaea.MedicalRecord.MedicalSendPrescriptionRequest getDefaultInstance() {
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<MedicalSendPrescriptionRequest>
-        PARSER = new com.google.protobuf.AbstractParser<MedicalSendPrescriptionRequest>() {
+    private static final com.google.protobuf.Parser<OperationUpstreamPrescriptionRequest>
+        PARSER = new com.google.protobuf.AbstractParser<OperationUpstreamPrescriptionRequest>() {
       @java.lang.Override
-      public MedicalSendPrescriptionRequest parsePartialFrom(
+      public OperationUpstreamPrescriptionRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -10527,59 +10620,59 @@ public final class MedicalRecord {
       }
     };
 
-    public static com.google.protobuf.Parser<MedicalSendPrescriptionRequest> parser() {
+    public static com.google.protobuf.Parser<OperationUpstreamPrescriptionRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<MedicalSendPrescriptionRequest> getParserForType() {
+    public com.google.protobuf.Parser<OperationUpstreamPrescriptionRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public gaea.MedicalRecord.MedicalSendPrescriptionRequest getDefaultInstanceForType() {
+    public gaea.MedicalRecord.OperationUpstreamPrescriptionRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
-  public interface MedicalSendPrescriptionResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:gaea.MedicalSendPrescriptionResponse)
+  public interface OperationUpstreamPrescriptionResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.OperationUpstreamPrescriptionResponse)
       com.google.protobuf.MessageOrBuilder {
   }
   /**
-   * Protobuf type {@code gaea.MedicalSendPrescriptionResponse}
+   * Protobuf type {@code gaea.OperationUpstreamPrescriptionResponse}
    */
-  public static final class MedicalSendPrescriptionResponse extends
+  public static final class OperationUpstreamPrescriptionResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:gaea.MedicalSendPrescriptionResponse)
-      MedicalSendPrescriptionResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:gaea.OperationUpstreamPrescriptionResponse)
+      OperationUpstreamPrescriptionResponseOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use MedicalSendPrescriptionResponse.newBuilder() to construct.
-    private MedicalSendPrescriptionResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use OperationUpstreamPrescriptionResponse.newBuilder() to construct.
+    private OperationUpstreamPrescriptionResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private MedicalSendPrescriptionResponse() {
+    private OperationUpstreamPrescriptionResponse() {
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new MedicalSendPrescriptionResponse();
+      return new OperationUpstreamPrescriptionResponse();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return gaea.MedicalRecord.internal_static_gaea_MedicalSendPrescriptionResponse_descriptor;
+      return gaea.MedicalRecord.internal_static_gaea_OperationUpstreamPrescriptionResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return gaea.MedicalRecord.internal_static_gaea_MedicalSendPrescriptionResponse_fieldAccessorTable
+      return gaea.MedicalRecord.internal_static_gaea_OperationUpstreamPrescriptionResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              gaea.MedicalRecord.MedicalSendPrescriptionResponse.class, gaea.MedicalRecord.MedicalSendPrescriptionResponse.Builder.class);
+              gaea.MedicalRecord.OperationUpstreamPrescriptionResponse.class, gaea.MedicalRecord.OperationUpstreamPrescriptionResponse.Builder.class);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -10615,10 +10708,10 @@ public final class MedicalRecord {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof gaea.MedicalRecord.MedicalSendPrescriptionResponse)) {
+      if (!(obj instanceof gaea.MedicalRecord.OperationUpstreamPrescriptionResponse)) {
         return super.equals(obj);
       }
-      gaea.MedicalRecord.MedicalSendPrescriptionResponse other = (gaea.MedicalRecord.MedicalSendPrescriptionResponse) obj;
+      gaea.MedicalRecord.OperationUpstreamPrescriptionResponse other = (gaea.MedicalRecord.OperationUpstreamPrescriptionResponse) obj;
 
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -10636,44 +10729,44 @@ public final class MedicalRecord {
       return hash;
     }
 
-    public static gaea.MedicalRecord.MedicalSendPrescriptionResponse parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionResponse parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionResponse parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionResponse parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionResponse parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionResponse parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionResponse parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionResponse parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionResponse parseFrom(byte[] data)
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionResponse parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionResponse parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionResponse parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionResponse parseFrom(java.io.InputStream input)
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionResponse parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionResponse parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionResponse parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -10681,26 +10774,26 @@ public final class MedicalRecord {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static gaea.MedicalRecord.MedicalSendPrescriptionResponse parseDelimitedFrom(java.io.InputStream input)
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionResponse parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static gaea.MedicalRecord.MedicalSendPrescriptionResponse parseDelimitedFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionResponse parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionResponse parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionResponse parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.MedicalRecord.MedicalSendPrescriptionResponse parseFrom(
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionResponse parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -10713,7 +10806,7 @@ public final class MedicalRecord {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(gaea.MedicalRecord.MedicalSendPrescriptionResponse prototype) {
+    public static Builder newBuilder(gaea.MedicalRecord.OperationUpstreamPrescriptionResponse prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -10729,26 +10822,26 @@ public final class MedicalRecord {
       return builder;
     }
     /**
-     * Protobuf type {@code gaea.MedicalSendPrescriptionResponse}
+     * Protobuf type {@code gaea.OperationUpstreamPrescriptionResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:gaea.MedicalSendPrescriptionResponse)
-        gaea.MedicalRecord.MedicalSendPrescriptionResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:gaea.OperationUpstreamPrescriptionResponse)
+        gaea.MedicalRecord.OperationUpstreamPrescriptionResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return gaea.MedicalRecord.internal_static_gaea_MedicalSendPrescriptionResponse_descriptor;
+        return gaea.MedicalRecord.internal_static_gaea_OperationUpstreamPrescriptionResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return gaea.MedicalRecord.internal_static_gaea_MedicalSendPrescriptionResponse_fieldAccessorTable
+        return gaea.MedicalRecord.internal_static_gaea_OperationUpstreamPrescriptionResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                gaea.MedicalRecord.MedicalSendPrescriptionResponse.class, gaea.MedicalRecord.MedicalSendPrescriptionResponse.Builder.class);
+                gaea.MedicalRecord.OperationUpstreamPrescriptionResponse.class, gaea.MedicalRecord.OperationUpstreamPrescriptionResponse.Builder.class);
       }
 
-      // Construct using gaea.MedicalRecord.MedicalSendPrescriptionResponse.newBuilder()
+      // Construct using gaea.MedicalRecord.OperationUpstreamPrescriptionResponse.newBuilder()
       private Builder() {
 
       }
@@ -10767,17 +10860,17 @@ public final class MedicalRecord {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return gaea.MedicalRecord.internal_static_gaea_MedicalSendPrescriptionResponse_descriptor;
+        return gaea.MedicalRecord.internal_static_gaea_OperationUpstreamPrescriptionResponse_descriptor;
       }
 
       @java.lang.Override
-      public gaea.MedicalRecord.MedicalSendPrescriptionResponse getDefaultInstanceForType() {
-        return gaea.MedicalRecord.MedicalSendPrescriptionResponse.getDefaultInstance();
+      public gaea.MedicalRecord.OperationUpstreamPrescriptionResponse getDefaultInstanceForType() {
+        return gaea.MedicalRecord.OperationUpstreamPrescriptionResponse.getDefaultInstance();
       }
 
       @java.lang.Override
-      public gaea.MedicalRecord.MedicalSendPrescriptionResponse build() {
-        gaea.MedicalRecord.MedicalSendPrescriptionResponse result = buildPartial();
+      public gaea.MedicalRecord.OperationUpstreamPrescriptionResponse build() {
+        gaea.MedicalRecord.OperationUpstreamPrescriptionResponse result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -10785,8 +10878,8 @@ public final class MedicalRecord {
       }
 
       @java.lang.Override
-      public gaea.MedicalRecord.MedicalSendPrescriptionResponse buildPartial() {
-        gaea.MedicalRecord.MedicalSendPrescriptionResponse result = new gaea.MedicalRecord.MedicalSendPrescriptionResponse(this);
+      public gaea.MedicalRecord.OperationUpstreamPrescriptionResponse buildPartial() {
+        gaea.MedicalRecord.OperationUpstreamPrescriptionResponse result = new gaea.MedicalRecord.OperationUpstreamPrescriptionResponse(this);
         onBuilt();
         return result;
       }
@@ -10825,16 +10918,16 @@ public final class MedicalRecord {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof gaea.MedicalRecord.MedicalSendPrescriptionResponse) {
-          return mergeFrom((gaea.MedicalRecord.MedicalSendPrescriptionResponse)other);
+        if (other instanceof gaea.MedicalRecord.OperationUpstreamPrescriptionResponse) {
+          return mergeFrom((gaea.MedicalRecord.OperationUpstreamPrescriptionResponse)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(gaea.MedicalRecord.MedicalSendPrescriptionResponse other) {
-        if (other == gaea.MedicalRecord.MedicalSendPrescriptionResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(gaea.MedicalRecord.OperationUpstreamPrescriptionResponse other) {
+        if (other == gaea.MedicalRecord.OperationUpstreamPrescriptionResponse.getDefaultInstance()) return this;
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -10889,23 +10982,23 @@ public final class MedicalRecord {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:gaea.MedicalSendPrescriptionResponse)
+      // @@protoc_insertion_point(builder_scope:gaea.OperationUpstreamPrescriptionResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:gaea.MedicalSendPrescriptionResponse)
-    private static final gaea.MedicalRecord.MedicalSendPrescriptionResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:gaea.OperationUpstreamPrescriptionResponse)
+    private static final gaea.MedicalRecord.OperationUpstreamPrescriptionResponse DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new gaea.MedicalRecord.MedicalSendPrescriptionResponse();
+      DEFAULT_INSTANCE = new gaea.MedicalRecord.OperationUpstreamPrescriptionResponse();
     }
 
-    public static gaea.MedicalRecord.MedicalSendPrescriptionResponse getDefaultInstance() {
+    public static gaea.MedicalRecord.OperationUpstreamPrescriptionResponse getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<MedicalSendPrescriptionResponse>
-        PARSER = new com.google.protobuf.AbstractParser<MedicalSendPrescriptionResponse>() {
+    private static final com.google.protobuf.Parser<OperationUpstreamPrescriptionResponse>
+        PARSER = new com.google.protobuf.AbstractParser<OperationUpstreamPrescriptionResponse>() {
       @java.lang.Override
-      public MedicalSendPrescriptionResponse parsePartialFrom(
+      public OperationUpstreamPrescriptionResponse parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -10924,17 +11017,17 @@ public final class MedicalRecord {
       }
     };
 
-    public static com.google.protobuf.Parser<MedicalSendPrescriptionResponse> parser() {
+    public static com.google.protobuf.Parser<OperationUpstreamPrescriptionResponse> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<MedicalSendPrescriptionResponse> getParserForType() {
+    public com.google.protobuf.Parser<OperationUpstreamPrescriptionResponse> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public gaea.MedicalRecord.MedicalSendPrescriptionResponse getDefaultInstanceForType() {
+    public gaea.MedicalRecord.OperationUpstreamPrescriptionResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -10976,15 +11069,15 @@ public final class MedicalRecord {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_AuditMedicalRecordResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_gaea_MedicalSendPrescriptionRequest_descriptor;
+    internal_static_gaea_OperationUpstreamPrescriptionRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_gaea_MedicalSendPrescriptionRequest_fieldAccessorTable;
+      internal_static_gaea_OperationUpstreamPrescriptionRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_gaea_MedicalSendPrescriptionResponse_descriptor;
+    internal_static_gaea_OperationUpstreamPrescriptionResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_gaea_MedicalSendPrescriptionResponse_fieldAccessorTable;
+      internal_static_gaea_OperationUpstreamPrescriptionResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -11027,22 +11120,24 @@ public final class MedicalRecord {
       "sponse\"X\n\031AuditMedicalRecordRequest\022\n\n\002i" +
       "d\030\001 \001(\003\022\024\n\014audit_status\030\002 \001(\t\022\031\n\021audit_f" +
       "ail_reason\030\003 \001(\t\"\034\n\032AuditMedicalRecordRe" +
-      "sponse\",\n\036MedicalSendPrescriptionRequest" +
-      "\022\n\n\002id\030\001 \001(\003\"!\n\037MedicalSendPrescriptionR" +
-      "esponse2\331\003\n\024MedicalRecordService\022b\n\014Subm" +
-      "itReview\022\031.gaea.SubmitReviewRequest\032\032.ga" +
-      "ea.SubmitReviewResponse\"\033\202\323\344\223\002\025\"\020/v1/sub" +
-      "mitReview:\001*\022^\n\013RevokeAudit\022\030.gaea.Revok" +
-      "eAuditRequest\032\031.gaea.RevokeAuditResponse" +
-      "\"\032\202\323\344\223\002\024\"\017/v1/revokeAudit:\001*\022z\n\022AuditMed" +
-      "icalRecord\022\037.gaea.AuditMedicalRecordRequ" +
-      "est\032 .gaea.AuditMedicalRecordResponse\"!\202" +
-      "\323\344\223\002\033\"\026/v1/auditMedicalRecord:\001*\022\200\001\n\020sen" +
-      "dPrescription\022$.gaea.MedicalSendPrescrip" +
-      "tionRequest\032%.gaea.MedicalSendPrescripti" +
-      "onResponse\"\037\202\323\344\223\002\031\"\024/v1/sendPrescription" +
-      ":\001*B=\n\004gaeaB\rMedicalRecordZ&gitlab.yzygs" +
-      ".com/physician/idl/go/gaeab\006proto3"
+      "sponse\"J\n$OperationUpstreamPrescriptionR" +
+      "equest\022\n\n\002id\030\001 \001(\003\022\026\n\016operation_type\030\002 \001" +
+      "(\003\"\'\n%OperationUpstreamPrescriptionRespo" +
+      "nse2\377\003\n\024MedicalRecordService\022b\n\014SubmitRe" +
+      "view\022\031.gaea.SubmitReviewRequest\032\032.gaea.S" +
+      "ubmitReviewResponse\"\033\202\323\344\223\002\025\"\020/v1/submitR" +
+      "eview:\001*\022^\n\013RevokeAudit\022\030.gaea.RevokeAud" +
+      "itRequest\032\031.gaea.RevokeAuditResponse\"\032\202\323" +
+      "\344\223\002\024\"\017/v1/revokeAudit:\001*\022z\n\022AuditMedical" +
+      "Record\022\037.gaea.AuditMedicalRecordRequest\032" +
+      " .gaea.AuditMedicalRecordResponse\"!\202\323\344\223\002" +
+      "\033\"\026/v1/auditMedicalRecord:\001*\022\246\001\n\035operati" +
+      "onUpstreamPrescription\022*.gaea.OperationU" +
+      "pstreamPrescriptionRequest\032+.gaea.Operat" +
+      "ionUpstreamPrescriptionResponse\",\202\323\344\223\002&\"" +
+      "!/v1/operationUpstreamPrescription:\001*B=\n" +
+      "\004gaeaB\rMedicalRecordZ&gitlab.yzygs.com/p" +
+      "hysician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11093,17 +11188,17 @@ public final class MedicalRecord {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_AuditMedicalRecordResponse_descriptor,
         new java.lang.String[] { });
-    internal_static_gaea_MedicalSendPrescriptionRequest_descriptor =
+    internal_static_gaea_OperationUpstreamPrescriptionRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
-    internal_static_gaea_MedicalSendPrescriptionRequest_fieldAccessorTable = new
+    internal_static_gaea_OperationUpstreamPrescriptionRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_gaea_MedicalSendPrescriptionRequest_descriptor,
-        new java.lang.String[] { "Id", });
-    internal_static_gaea_MedicalSendPrescriptionResponse_descriptor =
+        internal_static_gaea_OperationUpstreamPrescriptionRequest_descriptor,
+        new java.lang.String[] { "Id", "OperationType", });
+    internal_static_gaea_OperationUpstreamPrescriptionResponse_descriptor =
       getDescriptor().getMessageTypes().get(8);
-    internal_static_gaea_MedicalSendPrescriptionResponse_fieldAccessorTable = new
+    internal_static_gaea_OperationUpstreamPrescriptionResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_gaea_MedicalSendPrescriptionResponse_descriptor,
+        internal_static_gaea_OperationUpstreamPrescriptionResponse_descriptor,
         new java.lang.String[] { });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();

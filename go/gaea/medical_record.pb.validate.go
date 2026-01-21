@@ -896,22 +896,23 @@ var _ interface {
 	ErrorName() string
 } = AuditMedicalRecordResponseValidationError{}
 
-// Validate checks the field values on MedicalSendPrescriptionRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *MedicalSendPrescriptionRequest) Validate() error {
+// Validate checks the field values on OperationUpstreamPrescriptionRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the first error encountered is returned, or nil if
+// there are no violations.
+func (m *OperationUpstreamPrescriptionRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on MedicalSendPrescriptionRequest with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the result is a list of violation errors wrapped in
-// MedicalSendPrescriptionRequestMultiError, or nil if none found.
-func (m *MedicalSendPrescriptionRequest) ValidateAll() error {
+// ValidateAll checks the field values on OperationUpstreamPrescriptionRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// OperationUpstreamPrescriptionRequestMultiError, or nil if none found.
+func (m *OperationUpstreamPrescriptionRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *MedicalSendPrescriptionRequest) validate(all bool) error {
+func (m *OperationUpstreamPrescriptionRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -920,20 +921,23 @@ func (m *MedicalSendPrescriptionRequest) validate(all bool) error {
 
 	// no validation rules for Id
 
+	// no validation rules for OperationType
+
 	if len(errors) > 0 {
-		return MedicalSendPrescriptionRequestMultiError(errors)
+		return OperationUpstreamPrescriptionRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// MedicalSendPrescriptionRequestMultiError is an error wrapping multiple
-// validation errors returned by MedicalSendPrescriptionRequest.ValidateAll()
-// if the designated constraints aren't met.
-type MedicalSendPrescriptionRequestMultiError []error
+// OperationUpstreamPrescriptionRequestMultiError is an error wrapping multiple
+// validation errors returned by
+// OperationUpstreamPrescriptionRequest.ValidateAll() if the designated
+// constraints aren't met.
+type OperationUpstreamPrescriptionRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m MedicalSendPrescriptionRequestMultiError) Error() string {
+func (m OperationUpstreamPrescriptionRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -942,12 +946,12 @@ func (m MedicalSendPrescriptionRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m MedicalSendPrescriptionRequestMultiError) AllErrors() []error { return m }
+func (m OperationUpstreamPrescriptionRequestMultiError) AllErrors() []error { return m }
 
-// MedicalSendPrescriptionRequestValidationError is the validation error
-// returned by MedicalSendPrescriptionRequest.Validate if the designated
+// OperationUpstreamPrescriptionRequestValidationError is the validation error
+// returned by OperationUpstreamPrescriptionRequest.Validate if the designated
 // constraints aren't met.
-type MedicalSendPrescriptionRequestValidationError struct {
+type OperationUpstreamPrescriptionRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -955,24 +959,24 @@ type MedicalSendPrescriptionRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e MedicalSendPrescriptionRequestValidationError) Field() string { return e.field }
+func (e OperationUpstreamPrescriptionRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e MedicalSendPrescriptionRequestValidationError) Reason() string { return e.reason }
+func (e OperationUpstreamPrescriptionRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e MedicalSendPrescriptionRequestValidationError) Cause() error { return e.cause }
+func (e OperationUpstreamPrescriptionRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e MedicalSendPrescriptionRequestValidationError) Key() bool { return e.key }
+func (e OperationUpstreamPrescriptionRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e MedicalSendPrescriptionRequestValidationError) ErrorName() string {
-	return "MedicalSendPrescriptionRequestValidationError"
+func (e OperationUpstreamPrescriptionRequestValidationError) ErrorName() string {
+	return "OperationUpstreamPrescriptionRequestValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e MedicalSendPrescriptionRequestValidationError) Error() string {
+func (e OperationUpstreamPrescriptionRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -984,14 +988,14 @@ func (e MedicalSendPrescriptionRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sMedicalSendPrescriptionRequest.%s: %s%s",
+		"invalid %sOperationUpstreamPrescriptionRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = MedicalSendPrescriptionRequestValidationError{}
+var _ error = OperationUpstreamPrescriptionRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -999,24 +1003,25 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = MedicalSendPrescriptionRequestValidationError{}
+} = OperationUpstreamPrescriptionRequestValidationError{}
 
-// Validate checks the field values on MedicalSendPrescriptionResponse with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *MedicalSendPrescriptionResponse) Validate() error {
+// Validate checks the field values on OperationUpstreamPrescriptionResponse
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the first error encountered is returned, or nil if
+// there are no violations.
+func (m *OperationUpstreamPrescriptionResponse) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on MedicalSendPrescriptionResponse with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the result is a list of violation errors wrapped in
-// MedicalSendPrescriptionResponseMultiError, or nil if none found.
-func (m *MedicalSendPrescriptionResponse) ValidateAll() error {
+// ValidateAll checks the field values on OperationUpstreamPrescriptionResponse
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// OperationUpstreamPrescriptionResponseMultiError, or nil if none found.
+func (m *OperationUpstreamPrescriptionResponse) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *MedicalSendPrescriptionResponse) validate(all bool) error {
+func (m *OperationUpstreamPrescriptionResponse) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -1024,19 +1029,20 @@ func (m *MedicalSendPrescriptionResponse) validate(all bool) error {
 	var errors []error
 
 	if len(errors) > 0 {
-		return MedicalSendPrescriptionResponseMultiError(errors)
+		return OperationUpstreamPrescriptionResponseMultiError(errors)
 	}
 
 	return nil
 }
 
-// MedicalSendPrescriptionResponseMultiError is an error wrapping multiple
-// validation errors returned by MedicalSendPrescriptionResponse.ValidateAll()
-// if the designated constraints aren't met.
-type MedicalSendPrescriptionResponseMultiError []error
+// OperationUpstreamPrescriptionResponseMultiError is an error wrapping
+// multiple validation errors returned by
+// OperationUpstreamPrescriptionResponse.ValidateAll() if the designated
+// constraints aren't met.
+type OperationUpstreamPrescriptionResponseMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m MedicalSendPrescriptionResponseMultiError) Error() string {
+func (m OperationUpstreamPrescriptionResponseMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1045,12 +1051,12 @@ func (m MedicalSendPrescriptionResponseMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m MedicalSendPrescriptionResponseMultiError) AllErrors() []error { return m }
+func (m OperationUpstreamPrescriptionResponseMultiError) AllErrors() []error { return m }
 
-// MedicalSendPrescriptionResponseValidationError is the validation error
-// returned by MedicalSendPrescriptionResponse.Validate if the designated
-// constraints aren't met.
-type MedicalSendPrescriptionResponseValidationError struct {
+// OperationUpstreamPrescriptionResponseValidationError is the validation error
+// returned by OperationUpstreamPrescriptionResponse.Validate if the
+// designated constraints aren't met.
+type OperationUpstreamPrescriptionResponseValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1058,24 +1064,24 @@ type MedicalSendPrescriptionResponseValidationError struct {
 }
 
 // Field function returns field value.
-func (e MedicalSendPrescriptionResponseValidationError) Field() string { return e.field }
+func (e OperationUpstreamPrescriptionResponseValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e MedicalSendPrescriptionResponseValidationError) Reason() string { return e.reason }
+func (e OperationUpstreamPrescriptionResponseValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e MedicalSendPrescriptionResponseValidationError) Cause() error { return e.cause }
+func (e OperationUpstreamPrescriptionResponseValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e MedicalSendPrescriptionResponseValidationError) Key() bool { return e.key }
+func (e OperationUpstreamPrescriptionResponseValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e MedicalSendPrescriptionResponseValidationError) ErrorName() string {
-	return "MedicalSendPrescriptionResponseValidationError"
+func (e OperationUpstreamPrescriptionResponseValidationError) ErrorName() string {
+	return "OperationUpstreamPrescriptionResponseValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e MedicalSendPrescriptionResponseValidationError) Error() string {
+func (e OperationUpstreamPrescriptionResponseValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1087,14 +1093,14 @@ func (e MedicalSendPrescriptionResponseValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sMedicalSendPrescriptionResponse.%s: %s%s",
+		"invalid %sOperationUpstreamPrescriptionResponse.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = MedicalSendPrescriptionResponseValidationError{}
+var _ error = OperationUpstreamPrescriptionResponseValidationError{}
 
 var _ interface {
 	Field() string
@@ -1102,4 +1108,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = MedicalSendPrescriptionResponseValidationError{}
+} = OperationUpstreamPrescriptionResponseValidationError{}
