@@ -49,39 +49,6 @@
         ]
       }
     },
-    "/v1/remoteConsultation/confirmConsultationSummary": {
-      "post": {
-        "summary": "会诊参与端 确认会诊小结",
-        "operationId": "RemoteConsultationService_ConfirmConsultationSummary",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/gaeaConfirmConsultationSummaryResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/gaeaConfirmConsultationSummaryRequest"
-            }
-          }
-        ],
-        "tags": [
-          "RemoteConsultationService"
-        ]
-      }
-    },
     "/v1/remoteConsultation/existUnfinishedConsultation/{outpatient_no}": {
       "get": {
         "summary": "检查是否存在未完成的会诊",
@@ -678,28 +645,6 @@
         }
       },
       "title": "会诊发起端分页响应"
-    },
-    "gaeaConfirmConsultationSummaryRequest": {
-      "type": "object",
-      "properties": {
-        "consultation_id": {
-          "type": "string",
-          "title": "会诊id"
-        },
-        "login_user_info": {
-          "$ref": "#/definitions/gaeaLoginUserInfo",
-          "title": "登录信息"
-        }
-      }
-    },
-    "gaeaConfirmConsultationSummaryResponse": {
-      "type": "object",
-      "properties": {
-        "success": {
-          "type": "boolean",
-          "title": "状态"
-        }
-      }
     },
     "gaeaConsultationMechanismList": {
       "type": "object",
