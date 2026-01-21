@@ -99,7 +99,11 @@ message GetImSignRequest {
 
 // 获取IM签名响应
 message GetImSignResponse {
-  string im_sign = 1;
+  string tim_user_id = 1;
+  string user_sig = 2;
+  string sdk_app_id = 3;
+  string user_code = 4;
+  string user_name = 5;
 }
 
 // 开始会诊请求
