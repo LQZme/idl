@@ -232,6 +232,37 @@ public final class RemoteConsultationImServiceGrpc {
     return getSendConsultationSummaryMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest,
+      gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse> getConfirmConsultationSummaryMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ConfirmConsultationSummary",
+      requestType = gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest.class,
+      responseType = gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest,
+      gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse> getConfirmConsultationSummaryMethod() {
+    io.grpc.MethodDescriptor<gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest, gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse> getConfirmConsultationSummaryMethod;
+    if ((getConfirmConsultationSummaryMethod = RemoteConsultationImServiceGrpc.getConfirmConsultationSummaryMethod) == null) {
+      synchronized (RemoteConsultationImServiceGrpc.class) {
+        if ((getConfirmConsultationSummaryMethod = RemoteConsultationImServiceGrpc.getConfirmConsultationSummaryMethod) == null) {
+          RemoteConsultationImServiceGrpc.getConfirmConsultationSummaryMethod = getConfirmConsultationSummaryMethod =
+              io.grpc.MethodDescriptor.<gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest, gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ConfirmConsultationSummary"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new RemoteConsultationImServiceMethodDescriptorSupplier("ConfirmConsultationSummary"))
+              .build();
+        }
+      }
+    }
+    return getConfirmConsultationSummaryMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -350,6 +381,16 @@ public final class RemoteConsultationImServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSendConsultationSummaryMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 确认会诊小结
+     * </pre>
+     */
+    public void confirmConsultationSummary(gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest request,
+        io.grpc.stub.StreamObserver<gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getConfirmConsultationSummaryMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -401,6 +442,13 @@ public final class RemoteConsultationImServiceGrpc {
                 gaea.RemoteConsultationIm.SendConsultationSummaryRequest,
                 gaea.RemoteConsultationIm.SendConsultationSummaryResponse>(
                   this, METHODID_SEND_CONSULTATION_SUMMARY)))
+          .addMethod(
+            getConfirmConsultationSummaryMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest,
+                gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse>(
+                  this, METHODID_CONFIRM_CONSULTATION_SUMMARY)))
           .build();
     }
   }
@@ -495,6 +543,17 @@ public final class RemoteConsultationImServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getSendConsultationSummaryMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 确认会诊小结
+     * </pre>
+     */
+    public void confirmConsultationSummary(gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest request,
+        io.grpc.stub.StreamObserver<gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getConfirmConsultationSummaryMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -579,6 +638,16 @@ public final class RemoteConsultationImServiceGrpc {
     public gaea.RemoteConsultationIm.SendConsultationSummaryResponse sendConsultationSummary(gaea.RemoteConsultationIm.SendConsultationSummaryRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getSendConsultationSummaryMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 确认会诊小结
+     * </pre>
+     */
+    public gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse confirmConsultationSummary(gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getConfirmConsultationSummaryMethod(), getCallOptions(), request);
     }
   }
 
@@ -672,6 +741,17 @@ public final class RemoteConsultationImServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getSendConsultationSummaryMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 确认会诊小结
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse> confirmConsultationSummary(
+        gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getConfirmConsultationSummaryMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_IM_SIGN = 0;
@@ -681,6 +761,7 @@ public final class RemoteConsultationImServiceGrpc {
   private static final int METHODID_GET_SUMMARY_CONFIRM_STATUS = 4;
   private static final int METHODID_GET_CONSULTATION_SUMMARY_INFO = 5;
   private static final int METHODID_SEND_CONSULTATION_SUMMARY = 6;
+  private static final int METHODID_CONFIRM_CONSULTATION_SUMMARY = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -726,6 +807,10 @@ public final class RemoteConsultationImServiceGrpc {
         case METHODID_SEND_CONSULTATION_SUMMARY:
           serviceImpl.sendConsultationSummary((gaea.RemoteConsultationIm.SendConsultationSummaryRequest) request,
               (io.grpc.stub.StreamObserver<gaea.RemoteConsultationIm.SendConsultationSummaryResponse>) responseObserver);
+          break;
+        case METHODID_CONFIRM_CONSULTATION_SUMMARY:
+          serviceImpl.confirmConsultationSummary((gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -795,6 +880,7 @@ public final class RemoteConsultationImServiceGrpc {
               .addMethod(getGetSummaryConfirmStatusMethod())
               .addMethod(getGetConsultationSummaryInfoMethod())
               .addMethod(getSendConsultationSummaryMethod())
+              .addMethod(getConfirmConsultationSummaryMethod())
               .build();
         }
       }

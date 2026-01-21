@@ -36,6 +36,8 @@ type RemoteConsultationImServiceClient interface {
 	GetConsultationSummaryInfo(ctx context.Context, in *GetConsultationSummaryInfoRequest, opts ...grpc.CallOption) (*GetConsultationSummaryInfoResponse, error)
 	// 发送会诊小结
 	SendConsultationSummary(ctx context.Context, in *SendConsultationSummaryRequest, opts ...grpc.CallOption) (*SendConsultationSummaryResponse, error)
+	// 确认会诊小结
+	ConfirmConsultationSummary(ctx context.Context, in *ConfirmConsultationSummaryRequest, opts ...grpc.CallOption) (*ConfirmConsultationSummaryResponse, error)
 }
 
 type remoteConsultationImServiceClient struct {
@@ -109,6 +111,15 @@ func (c *remoteConsultationImServiceClient) SendConsultationSummary(ctx context.
 	return out, nil
 }
 
+func (c *remoteConsultationImServiceClient) ConfirmConsultationSummary(ctx context.Context, in *ConfirmConsultationSummaryRequest, opts ...grpc.CallOption) (*ConfirmConsultationSummaryResponse, error) {
+	out := new(ConfirmConsultationSummaryResponse)
+	err := c.cc.Invoke(ctx, "/gaea.RemoteConsultationImService/ConfirmConsultationSummary", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // RemoteConsultationImServiceServer is the server API for RemoteConsultationImService service.
 // All implementations must embed UnimplementedRemoteConsultationImServiceServer
 // for forward compatibility
@@ -127,6 +138,8 @@ type RemoteConsultationImServiceServer interface {
 	GetConsultationSummaryInfo(context.Context, *GetConsultationSummaryInfoRequest) (*GetConsultationSummaryInfoResponse, error)
 	// 发送会诊小结
 	SendConsultationSummary(context.Context, *SendConsultationSummaryRequest) (*SendConsultationSummaryResponse, error)
+	// 确认会诊小结
+	ConfirmConsultationSummary(context.Context, *ConfirmConsultationSummaryRequest) (*ConfirmConsultationSummaryResponse, error)
 	mustEmbedUnimplementedRemoteConsultationImServiceServer()
 }
 
@@ -154,6 +167,9 @@ func (UnimplementedRemoteConsultationImServiceServer) GetConsultationSummaryInfo
 }
 func (UnimplementedRemoteConsultationImServiceServer) SendConsultationSummary(context.Context, *SendConsultationSummaryRequest) (*SendConsultationSummaryResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SendConsultationSummary not implemented")
+}
+func (UnimplementedRemoteConsultationImServiceServer) ConfirmConsultationSummary(context.Context, *ConfirmConsultationSummaryRequest) (*ConfirmConsultationSummaryResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ConfirmConsultationSummary not implemented")
 }
 func (UnimplementedRemoteConsultationImServiceServer) mustEmbedUnimplementedRemoteConsultationImServiceServer() {
 }
@@ -295,6 +311,24 @@ func _RemoteConsultationImService_SendConsultationSummary_Handler(srv interface{
 	return interceptor(ctx, in, info, handler)
 }
 
+func _RemoteConsultationImService_ConfirmConsultationSummary_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ConfirmConsultationSummaryRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(RemoteConsultationImServiceServer).ConfirmConsultationSummary(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/gaea.RemoteConsultationImService/ConfirmConsultationSummary",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(RemoteConsultationImServiceServer).ConfirmConsultationSummary(ctx, req.(*ConfirmConsultationSummaryRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // RemoteConsultationImService_ServiceDesc is the grpc.ServiceDesc for RemoteConsultationImService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -329,6 +363,10 @@ var RemoteConsultationImService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "SendConsultationSummary",
 			Handler:    _RemoteConsultationImService_SendConsultationSummary_Handler,
+		},
+		{
+			MethodName: "ConfirmConsultationSummary",
+			Handler:    _RemoteConsultationImService_ConfirmConsultationSummary_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
