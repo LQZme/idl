@@ -42,6 +42,8 @@ type RemoteConsultationServiceClient interface {
 	IsSentConsultationSummary(ctx context.Context, in *IsSentConsultationSummaryRequest, opts ...grpc.CallOption) (*IsSentConsultationSummaryResponse, error)
 	// 申请医生列表
 	GetApplyDoctors(ctx context.Context, in *GetApplyDoctorsRequest, opts ...grpc.CallOption) (*GetApplyDoctorsResponse, error)
+	// 会诊参与端 确认会诊小结
+	ConfirmConsultationSummary(ctx context.Context, in *ConfirmConsultationSummaryRequest, opts ...grpc.CallOption) (*ConfirmConsultationSummaryResponse, error)
 }
 
 type remoteConsultationServiceClient struct {
@@ -142,6 +144,15 @@ func (c *remoteConsultationServiceClient) GetApplyDoctors(ctx context.Context, i
 	return out, nil
 }
 
+func (c *remoteConsultationServiceClient) ConfirmConsultationSummary(ctx context.Context, in *ConfirmConsultationSummaryRequest, opts ...grpc.CallOption) (*ConfirmConsultationSummaryResponse, error) {
+	out := new(ConfirmConsultationSummaryResponse)
+	err := c.cc.Invoke(ctx, "/gaea.RemoteConsultationService/ConfirmConsultationSummary", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // RemoteConsultationServiceServer is the server API for RemoteConsultationService service.
 // All implementations must embed UnimplementedRemoteConsultationServiceServer
 // for forward compatibility
@@ -166,6 +177,8 @@ type RemoteConsultationServiceServer interface {
 	IsSentConsultationSummary(context.Context, *IsSentConsultationSummaryRequest) (*IsSentConsultationSummaryResponse, error)
 	// 申请医生列表
 	GetApplyDoctors(context.Context, *GetApplyDoctorsRequest) (*GetApplyDoctorsResponse, error)
+	// 会诊参与端 确认会诊小结
+	ConfirmConsultationSummary(context.Context, *ConfirmConsultationSummaryRequest) (*ConfirmConsultationSummaryResponse, error)
 	mustEmbedUnimplementedRemoteConsultationServiceServer()
 }
 
@@ -202,6 +215,9 @@ func (UnimplementedRemoteConsultationServiceServer) IsSentConsultationSummary(co
 }
 func (UnimplementedRemoteConsultationServiceServer) GetApplyDoctors(context.Context, *GetApplyDoctorsRequest) (*GetApplyDoctorsResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetApplyDoctors not implemented")
+}
+func (UnimplementedRemoteConsultationServiceServer) ConfirmConsultationSummary(context.Context, *ConfirmConsultationSummaryRequest) (*ConfirmConsultationSummaryResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ConfirmConsultationSummary not implemented")
 }
 func (UnimplementedRemoteConsultationServiceServer) mustEmbedUnimplementedRemoteConsultationServiceServer() {
 }
@@ -397,6 +413,24 @@ func _RemoteConsultationService_GetApplyDoctors_Handler(srv interface{}, ctx con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _RemoteConsultationService_ConfirmConsultationSummary_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ConfirmConsultationSummaryRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(RemoteConsultationServiceServer).ConfirmConsultationSummary(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/gaea.RemoteConsultationService/ConfirmConsultationSummary",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(RemoteConsultationServiceServer).ConfirmConsultationSummary(ctx, req.(*ConfirmConsultationSummaryRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // RemoteConsultationService_ServiceDesc is the grpc.ServiceDesc for RemoteConsultationService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -443,6 +477,10 @@ var RemoteConsultationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetApplyDoctors",
 			Handler:    _RemoteConsultationService_GetApplyDoctors_Handler,
+		},
+		{
+			MethodName: "ConfirmConsultationSummary",
+			Handler:    _RemoteConsultationService_ConfirmConsultationSummary_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
