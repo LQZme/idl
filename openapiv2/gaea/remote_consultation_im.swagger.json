@@ -385,19 +385,25 @@
       "type": "object",
       "properties": {
         "tim_user_id": {
-          "type": "string"
+          "type": "string",
+          "title": "tim的userId"
         },
         "user_sig": {
-          "type": "string"
+          "type": "string",
+          "title": "秘钥"
         },
         "sdk_app_id": {
-          "type": "string"
+          "type": "string",
+          "format": "int64",
+          "title": "腾讯sdkAppId"
         },
         "user_code": {
-          "type": "string"
+          "type": "string",
+          "title": "用户code"
         },
         "user_name": {
-          "type": "string"
+          "type": "string",
+          "title": "用户名称"
         }
       },
       "title": "获取IM签名响应"

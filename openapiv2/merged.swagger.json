@@ -21732,39 +21732,6 @@
 				]
 			}
 		},
-		"/v1/remoteConsultation/confirmConsultationSummary": {
-			"post": {
-				"operationId": "RemoteConsultationService_ConfirmConsultationSummary",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/gaeaConfirmConsultationSummaryRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/gaeaConfirmConsultationSummaryResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "会诊参与端 确认会诊小结",
-				"tags": [
-					"RemoteConsultationService"
-				]
-			}
-		},
 		"/v1/remoteConsultation/existUnfinishedConsultation/{outpatient_no}": {
 			"get": {
 				"operationId": "RemoteConsultationService_ExistUnfinishedConsultation",
@@ -21850,6 +21817,111 @@
 				]
 			}
 		},
+		"/v1/remoteConsultation/getConsultationBasicInfo": {
+			"get": {
+				"operationId": "RemoteConsultationService_GetConsultationBasicInfo",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "consultation_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaGetConsultationBasicInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "会诊基本信息",
+				"tags": [
+					"RemoteConsultationService"
+				]
+			}
+		},
+		"/v1/remoteConsultation/getConsultationDetail": {
+			"get": {
+				"operationId": "RemoteConsultationService_GetConsultationDetail",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "consultation_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaGetConsultationDetailResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "会诊明细详情",
+				"tags": [
+					"RemoteConsultationService"
+				]
+			}
+		},
+		"/v1/remoteConsultation/getConsultationInvitationNotification": {
+			"get": {
+				"operationId": "RemoteConsultationService_GetConsultationInvitationNotification",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaGetConsultationInvitationNotificationResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "会诊通知弹窗",
+				"tags": [
+					"RemoteConsultationService"
+				]
+			}
+		},
 		"/v1/remoteConsultation/getConsultationMechanisms": {
 			"get": {
 				"operationId": "RemoteConsultationService_GetConsultationMechanisms",
@@ -21897,7 +21969,38 @@
 						}
 					}
 				},
-				"summary": "获取机构列表（申请方查参会机构列表，参会方查申请机构列表）",
+				"summary": "获取会诊机构列表",
+				"tags": [
+					"RemoteConsultationService"
+				]
+			}
+		},
+		"/v1/remoteConsultation/getConsultationRecordsNumber": {
+			"get": {
+				"operationId": "RemoteConsultationService_GetConsultationRecordsNumber",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaGetConsultationRecordsNumberResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取会诊数",
 				"tags": [
 					"RemoteConsultationService"
 				]
@@ -35748,6 +35851,59 @@
 			},
 			"type": "object"
 		},
+		"gaeaDrugDetail": {
+			"properties": {
+				"center_drug_id": {
+					"title": "药材id(算法中台)",
+					"type": "string"
+				},
+				"center_drug_name": {
+					"title": "药材名称(算法中台)",
+					"type": "string"
+				},
+				"his_drug_id": {
+					"title": "药材id(his)",
+					"type": "string"
+				},
+				"his_drug_name": {
+					"title": "药材名称(his)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"machining_type": {
+					"title": "加工类型, 中药材煎法id",
+					"type": "string"
+				},
+				"max_limit_quantity": {
+					"format": "int64",
+					"title": "最高限制数量",
+					"type": "string"
+				},
+				"prescription_id": {
+					"format": "int64",
+					"title": "处方id",
+					"type": "string"
+				},
+				"quantity": {
+					"format": "int64",
+					"title": "数量",
+					"type": "string"
+				},
+				"toxicity": {
+					"format": "int64",
+					"title": "毒性 0无 1无毒 2小毒 3大毒 4有毒",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaDrugInfo": {
 			"properties": {
 				"center_drug_id": {
@@ -35971,6 +36127,365 @@
 			},
 			"type": "object"
 		},
+		"gaeaGetConsultationBasicInfoResponse": {
+			"properties": {
+				"apply_doctor_id": {
+					"title": "*\n申请医生",
+					"type": "string"
+				},
+				"apply_mechanism_code": {
+					"title": "*\n申请机构code",
+					"type": "string"
+				},
+				"apply_mechanism_name": {
+					"title": "*\n申请机构名称",
+					"type": "string"
+				},
+				"apply_time": {
+					"title": "*\n申请时间",
+					"type": "string"
+				},
+				"consultation_id": {
+					"description": "proto3 推荐 snake_case 命名",
+					"title": "*\n会诊id",
+					"type": "string"
+				},
+				"consultation_mechanism_code": {
+					"title": "*\n会诊机构code",
+					"type": "string"
+				},
+				"consultation_mechanism_names": {
+					"title": "*\n会诊机构名称",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "*\nid",
+					"type": "integer"
+				},
+				"im_group_id": {
+					"title": "*\n会议房间号",
+					"type": "string"
+				},
+				"is_initiator": {
+					"format": "int32",
+					"title": "*\n是否为发起方机构",
+					"type": "integer"
+				},
+				"revoke_doctor_id": {
+					"title": "*\n撤销医生",
+					"type": "string"
+				},
+				"revoke_reason": {
+					"title": "*\n撤销原因",
+					"type": "string"
+				},
+				"revoke_time": {
+					"title": "*\n撤销时间",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "*\n当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）",
+					"type": "integer"
+				},
+				"status_name": {
+					"title": "*\n当前状态名称",
+					"type": "string"
+				}
+			},
+			"title": "会诊基本信息相应",
+			"type": "object"
+		},
+		"gaeaGetConsultationDetailResponse": {
+			"properties": {
+				"age": {
+					"format": "int32",
+					"title": "*\n年龄",
+					"type": "integer"
+				},
+				"auxiliary_examination": {
+					"title": "*\n辅助检查",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "*\n生日",
+					"type": "string"
+				},
+				"blood_sugar": {
+					"format": "float",
+					"title": "*\n血糖(mmo/L)",
+					"type": "number"
+				},
+				"breath": {
+					"format": "int32",
+					"title": "*\n呼吸(次)",
+					"type": "integer"
+				},
+				"chief_complaint": {
+					"title": "*\n主诉",
+					"type": "string"
+				},
+				"chief_complaint_keyword": {
+					"title": "*\n分词主诉",
+					"type": "string"
+				},
+				"chinese_medicine_diagnosis": {
+					"title": "*\n中医诊断",
+					"type": "string"
+				},
+				"chinese_medicine_main_diagnosis": {
+					"title": "*\n中医主要诊断",
+					"type": "string"
+				},
+				"consultation_id": {
+					"title": "*\n会诊id",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "*\n创建时间",
+					"type": "string"
+				},
+				"current_medical_history": {
+					"title": "*\n现病史",
+					"type": "string"
+				},
+				"department": {
+					"title": "*\n科室",
+					"type": "string"
+				},
+				"dept_id": {
+					"title": "*\n科室ID",
+					"type": "string"
+				},
+				"dept_name": {
+					"title": "*\n科室名称",
+					"type": "string"
+				},
+				"diagnosis_treatment_sign": {
+					"format": "int32",
+					"title": "*\n诊疗标识 1初诊 2复诊",
+					"type": "integer"
+				},
+				"diastolic_pressure": {
+					"format": "int32",
+					"title": "*\n舒张压(mmHg)",
+					"type": "integer"
+				},
+				"doctor": {
+					"title": "*\n医生",
+					"type": "string"
+				},
+				"doctor_code": {
+					"title": "*\n接诊医生code",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int32",
+					"title": "*\n性别 1男 2女",
+					"type": "integer"
+				},
+				"heart_rate": {
+					"format": "int32",
+					"title": "*\n心率(次/分)",
+					"type": "integer"
+				},
+				"height": {
+					"format": "float",
+					"title": "*\n身高(cm)",
+					"type": "number"
+				},
+				"id": {
+					"format": "int32",
+					"title": "*\nid",
+					"type": "integer"
+				},
+				"im_group_id": {
+					"title": "*\n会议房间号",
+					"type": "string"
+				},
+				"inpatient_id": {
+					"title": "*\n住院ID",
+					"type": "string"
+				},
+				"main_suit": {
+					"title": "*\n主述",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "*\n机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "*\n机构名称",
+					"type": "string"
+				},
+				"medical_record_id": {
+					"title": "*\n病历ID",
+					"type": "string"
+				},
+				"name": {
+					"title": "*\n名字",
+					"type": "string"
+				},
+				"onset_solar_term": {
+					"title": "*\n发病节气",
+					"type": "string"
+				},
+				"operation_status": {
+					"title": "*\n手术状态",
+					"type": "string"
+				},
+				"outpatient_id": {
+					"title": "*\n门诊ID",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "*\n门诊流水号",
+					"type": "string"
+				},
+				"past_history": {
+					"title": "*\n既往史",
+					"type": "string"
+				},
+				"phone": {
+					"title": "*\n手机号",
+					"type": "string"
+				},
+				"physical_examination": {
+					"title": "*\n体格检查",
+					"type": "string"
+				},
+				"prescriptionList": {
+					"items": {
+						"$ref": "#/definitions/gaeaPrescriptionDetail",
+						"type": "object"
+					},
+					"title": "*\n处方列表",
+					"type": "array"
+				},
+				"pulse_condition": {
+					"title": "*\n脉象",
+					"type": "string"
+				},
+				"qibo_status": {
+					"title": "*\n七博状态",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "*\n状态  1待诊 2接诊中 3已完成",
+					"type": "integer"
+				},
+				"syndrome_type": {
+					"title": "*\n证型",
+					"type": "string"
+				},
+				"systolic_pressure": {
+					"format": "int32",
+					"title": "*\n收缩压(mmHg)",
+					"type": "integer"
+				},
+				"temperature": {
+					"format": "float",
+					"title": "*\n体温(°C)",
+					"type": "number"
+				},
+				"therapeutic_method": {
+					"title": "*\n治法",
+					"type": "string"
+				},
+				"tongue_image": {
+					"title": "*\n舌象",
+					"type": "string"
+				},
+				"treatment_recommendations": {
+					"title": "*\n治疗建议",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "*\n更新时间",
+					"type": "string"
+				},
+				"visit_time": {
+					"title": "*\n就诊时间",
+					"type": "string"
+				},
+				"weight": {
+					"format": "float",
+					"title": "*\n体重(kg)",
+					"type": "number"
+				},
+				"western_medicine_diagnosis": {
+					"title": "*\n西医诊断",
+					"type": "string"
+				},
+				"western_medicine_main_diagnosis": {
+					"title": "*\n西医主要诊断",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaGetConsultationInvitationNotificationResponse": {
+			"properties": {
+				"apply_doctor_id": {
+					"title": "*\n申请医生",
+					"type": "string"
+				},
+				"apply_mechanism_code": {
+					"title": "*\n申请机构code",
+					"type": "string"
+				},
+				"apply_mechanism_name": {
+					"title": "*\n申请机构名称",
+					"type": "string"
+				},
+				"chief_complaint": {
+					"title": "*\n主诉",
+					"type": "string"
+				},
+				"consultation_id": {
+					"title": "*\n会诊id",
+					"type": "string"
+				},
+				"content": {
+					"title": "*\n备注",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "*\nid",
+					"type": "integer"
+				},
+				"id_card": {
+					"title": "*\n身份证号",
+					"type": "string"
+				},
+				"im_group_id": {
+					"title": "*\n会议房间号",
+					"type": "string"
+				},
+				"patient_address": {
+					"title": "*\n地址",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "*\n患者姓名",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaGetConsultationRecordsNumberResponse": {
+			"properties": {
+				"consultation_count": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaGetConsultationSummaryInfoResponse": {
 			"properties": {
 				"consultation_id": {
@@ -35986,18 +36501,24 @@
 		"gaeaGetImSignResponse": {
 			"properties": {
 				"sdk_app_id": {
+					"format": "int64",
+					"title": "腾讯sdkAppId",
 					"type": "string"
 				},
 				"tim_user_id": {
+					"title": "tim的userId",
 					"type": "string"
 				},
 				"user_code": {
+					"title": "用户code",
 					"type": "string"
 				},
 				"user_name": {
+					"title": "用户名称",
 					"type": "string"
 				},
 				"user_sig": {
+					"title": "秘钥",
 					"type": "string"
 				}
 			},
@@ -37552,6 +38073,160 @@
 					"$ref": "#/definitions/gaeaPrescriptionInfo"
 				},
 				"update_time": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaPrescriptionDetail": {
+			"properties": {
+				"audit_time": {
+					"title": "审核时间",
+					"type": "string"
+				},
+				"audit_user": {
+					"title": "审核人",
+					"type": "string"
+				},
+				"cost_type": {
+					"format": "int32",
+					"title": "费用类型",
+					"type": "integer"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"daily_dosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"daily_frequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"deliver_time": {
+					"title": "发药时间",
+					"type": "string"
+				},
+				"deliver_user": {
+					"title": "发药人",
+					"type": "string"
+				},
+				"department_code": {
+					"title": "科室科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"dispense_time": {
+					"title": "调配时间",
+					"type": "string"
+				},
+				"dispense_user": {
+					"title": "调配人",
+					"type": "string"
+				},
+				"dosage_total": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaDrugDetail",
+						"type": "object"
+					},
+					"title": "药材信息列表",
+					"type": "array"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"is_agent": {
+					"format": "int32",
+					"title": "是否代煎",
+					"type": "integer"
+				},
+				"machining_type": {
+					"title": "加工类型，中药服法id",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"payment_msg": {
+					"title": "缴费信息",
+					"type": "string"
+				},
+				"payment_order_no": {
+					"title": "缴费单号",
+					"type": "string"
+				},
+				"payment_state": {
+					"format": "int32",
+					"title": "缴费状态",
+					"type": "integer"
+				},
+				"payment_time": {
+					"title": "缴费时间",
+					"type": "string"
+				},
+				"prescription_doctor": {
+					"title": "处方医生",
+					"type": "string"
+				},
+				"prescription_no": {
+					"title": "处方编号",
+					"type": "string"
+				},
+				"prescription_state": {
+					"format": "int32",
+					"title": "处方状态",
+					"type": "integer"
+				},
+				"prescription_type": {
+					"format": "int32",
+					"title": "处方类型",
+					"type": "integer"
+				},
+				"reject_reason": {
+					"title": "驳回原因",
+					"type": "string"
+				},
+				"reject_time": {
+					"title": "驳回时间",
+					"type": "string"
+				},
+				"reject_user": {
+					"title": "驳回人",
+					"type": "string"
+				},
+				"total_price": {
+					"title": "总价",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
 					"type": "string"
 				}
 			},
