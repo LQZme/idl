@@ -787,10 +787,10 @@ message PrescriptionDetail {
   // 总价
   string total_price = 33;
   // 药材信息列表
-  repeated DrugInfo drugs = 34;
+  repeated DrugDetail drugs = 34;
 }
 
-message DrugInfo {
+message DrugDetail {
   int64 id = 1;
   // 处方id
   int64 prescription_id = 2;
