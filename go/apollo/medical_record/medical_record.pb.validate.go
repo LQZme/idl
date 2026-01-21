@@ -1007,6 +1007,8 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for AuditFailReason
 
+	// no validation rules for AuditUpstreamPrescriptionStatus
+
 	if len(errors) > 0 {
 		return MedicalRecordMultiError(errors)
 	}

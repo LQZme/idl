@@ -55769,6 +55769,11 @@
 					"title": "审核状态：1-审核中，2-审核成功，3审核失败",
 					"type": "string"
 				},
+				"audit_upstream_prescription_status": {
+					"format": "int64",
+					"title": "审核上游机构处方状态：1-创建处方，2-发送处方，3-引用处方",
+					"type": "string"
+				},
 				"auxiliary_examination": {
 					"title": "辅助检查",
 					"type": "string"

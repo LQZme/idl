@@ -10415,6 +10415,16 @@ public final class MedicalRecordOuterClass {
      */
     com.google.protobuf.ByteString
         getAuditFailReasonBytes();
+
+    /**
+     * <pre>
+     * 审核上游机构处方状态：1-创建处方，2-发送处方，3-引用处方
+     * </pre>
+     *
+     * <code>int64 audit_upstream_prescription_status = 64;</code>
+     * @return The auditUpstreamPrescriptionStatus.
+     */
+    long getAuditUpstreamPrescriptionStatus();
   }
   /**
    * <pre>
@@ -12904,6 +12914,21 @@ public final class MedicalRecordOuterClass {
       }
     }
 
+    public static final int AUDIT_UPSTREAM_PRESCRIPTION_STATUS_FIELD_NUMBER = 64;
+    private long auditUpstreamPrescriptionStatus_ = 0L;
+    /**
+     * <pre>
+     * 审核上游机构处方状态：1-创建处方，2-发送处方，3-引用处方
+     * </pre>
+     *
+     * <code>int64 audit_upstream_prescription_status = 64;</code>
+     * @return The auditUpstreamPrescriptionStatus.
+     */
+    @java.lang.Override
+    public long getAuditUpstreamPrescriptionStatus() {
+      return auditUpstreamPrescriptionStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -13103,6 +13128,9 @@ public final class MedicalRecordOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditFailReason_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 63, auditFailReason_);
+      }
+      if (auditUpstreamPrescriptionStatus_ != 0L) {
+        output.writeInt64(64, auditUpstreamPrescriptionStatus_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -13314,6 +13342,10 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditFailReason_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(63, auditFailReason_);
       }
+      if (auditUpstreamPrescriptionStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(64, auditUpstreamPrescriptionStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -13457,6 +13489,8 @@ public final class MedicalRecordOuterClass {
           .equals(other.getAuditRemark())) return false;
       if (!getAuditFailReason()
           .equals(other.getAuditFailReason())) return false;
+      if (getAuditUpstreamPrescriptionStatus()
+          != other.getAuditUpstreamPrescriptionStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13607,6 +13641,9 @@ public final class MedicalRecordOuterClass {
       hash = (53 * hash) + getAuditRemark().hashCode();
       hash = (37 * hash) + AUDIT_FAIL_REASON_FIELD_NUMBER;
       hash = (53 * hash) + getAuditFailReason().hashCode();
+      hash = (37 * hash) + AUDIT_UPSTREAM_PRESCRIPTION_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAuditUpstreamPrescriptionStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -13805,6 +13842,7 @@ public final class MedicalRecordOuterClass {
         auditMechanismName_ = "";
         auditRemark_ = "";
         auditFailReason_ = "";
+        auditUpstreamPrescriptionStatus_ = 0L;
         return this;
       }
 
@@ -14028,6 +14066,9 @@ public final class MedicalRecordOuterClass {
         }
         if (((from_bitField1_ & 0x20000000) != 0)) {
           result.auditFailReason_ = auditFailReason_;
+        }
+        if (((from_bitField1_ & 0x40000000) != 0)) {
+          result.auditUpstreamPrescriptionStatus_ = auditUpstreamPrescriptionStatus_;
         }
       }
 
@@ -14354,6 +14395,9 @@ public final class MedicalRecordOuterClass {
           auditFailReason_ = other.auditFailReason_;
           bitField1_ |= 0x20000000;
           onChanged();
+        }
+        if (other.getAuditUpstreamPrescriptionStatus() != 0L) {
+          setAuditUpstreamPrescriptionStatus(other.getAuditUpstreamPrescriptionStatus());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -14691,6 +14735,11 @@ public final class MedicalRecordOuterClass {
                 bitField1_ |= 0x20000000;
                 break;
               } // case 506
+              case 512: {
+                auditUpstreamPrescriptionStatus_ = input.readInt64();
+                bitField1_ |= 0x40000000;
+                break;
+              } // case 512
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -19612,6 +19661,50 @@ public final class MedicalRecordOuterClass {
         onChanged();
         return this;
       }
+
+      private long auditUpstreamPrescriptionStatus_ ;
+      /**
+       * <pre>
+       * 审核上游机构处方状态：1-创建处方，2-发送处方，3-引用处方
+       * </pre>
+       *
+       * <code>int64 audit_upstream_prescription_status = 64;</code>
+       * @return The auditUpstreamPrescriptionStatus.
+       */
+      @java.lang.Override
+      public long getAuditUpstreamPrescriptionStatus() {
+        return auditUpstreamPrescriptionStatus_;
+      }
+      /**
+       * <pre>
+       * 审核上游机构处方状态：1-创建处方，2-发送处方，3-引用处方
+       * </pre>
+       *
+       * <code>int64 audit_upstream_prescription_status = 64;</code>
+       * @param value The auditUpstreamPrescriptionStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditUpstreamPrescriptionStatus(long value) {
+
+        auditUpstreamPrescriptionStatus_ = value;
+        bitField1_ |= 0x40000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 审核上游机构处方状态：1-创建处方，2-发送处方，3-引用处方
+       * </pre>
+       *
+       * <code>int64 audit_upstream_prescription_status = 64;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAuditUpstreamPrescriptionStatus() {
+        bitField1_ = (bitField1_ & ~0x40000000);
+        auditUpstreamPrescriptionStatus_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -20714,7 +20807,7 @@ public final class MedicalRecordOuterClass {
       "\030\013 \001(\003\"b\n\034GetMedicalRecordListResponse\022\r" +
       "\n\005total\030\001 \001(\003\0223\n\005items\030\002 \003(\0132$.apollo.me" +
       "dical_record.MedicalRecord\"(\n\032DeleteMedi" +
-      "calRecordRequest\022\n\n\002id\030\001 \001(\003\"\321\013\n\rMedical" +
+      "calRecordRequest\022\n\n\002id\030\001 \001(\003\"\375\013\n\rMedical" +
       "Record\022\n\n\002id\030\025 \001(\003\022\025\n\routpatient_id\030\026 \001(" +
       "\t\022\024\n\014inpatient_id\030\027 \001(\t\022\025\n\routpatient_no" +
       "\030\030 \001(\t\022\031\n\021medical_record_id\030\031 \001(\t\022\017\n\007dep" +
@@ -20752,34 +20845,35 @@ public final class MedicalRecordOuterClass {
       "tatus\030; \001(\003\022\034\n\024audit_mechanism_code\030< \001(" +
       "\t\022\034\n\024audit_mechanism_name\030= \001(\t\022\024\n\014audit" +
       "_remark\030> \001(\t\022\031\n\021audit_fail_reason\030? \001(\t" +
-      "\"7\n\nFieldLabel\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001" +
-      "(\t\022\r\n\005label\030\003 \001(\t2\214\007\n\024MedicalRecordServi" +
-      "ce\022p\n\023CreateMedicalRecord\0221.apollo.medic" +
-      "al_record.CreateMedicalRecordRequest\032$.a" +
-      "pollo.medical_record.MedicalRecord\"\000\022\201\001\n" +
-      "\024GetMedicalRecordList\0222.apollo.medical_r" +
-      "ecord.GetMedicalRecordListRequest\0323.apol" +
-      "lo.medical_record.GetMedicalRecordListRe" +
-      "sponse\"\000\022c\n\023UpdateMedicalRecord\022$.apollo" +
-      ".medical_record.MedicalRecord\032$.apollo.m" +
-      "edical_record.MedicalRecord\"\000\022S\n\021DailyUp" +
-      "dateStatus\022$.apollo.medical_record.Medic" +
-      "alRecord\032\026.google.protobuf.Empty\"\000\022\201\001\n\023D" +
-      "eleteMedicalRecord\0221.apollo.medical_reco" +
-      "rd.DeleteMedicalRecordRequest\032\026.google.p" +
-      "rotobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/medical_recor" +
-      "d/{id}\022j\n\020GetMedicalRecord\022..apollo.medi" +
-      "cal_record.GetMedicalRecordRequest\032$.apo" +
-      "llo.medical_record.MedicalRecord\"\000\022l\n\021Ge" +
-      "tByOutpatientNo\022/.apollo.medical_record." +
-      "GetByOutpatientNoRequest\032$.apollo.medica" +
-      "l_record.MedicalRecord\"\000\022f\n\016GetByPatient" +
-      "Id\022,.apollo.medical_record.GetByPatientI" +
-      "dRequest\032$.apollo.medical_record.Medical" +
-      "Record\"\000Bi\n\025apollo.medical_recordB\027Medic" +
-      "alRecordOuterClassZ7gitlab.yzygs.com/phy" +
-      "sician/idl/go/apollo/medical_recordb\006pro" +
-      "to3"
+      "\022*\n\"audit_upstream_prescription_status\030@" +
+      " \001(\003\"7\n\nFieldLabel\022\014\n\004code\030\001 \001(\t\022\014\n\004name" +
+      "\030\002 \001(\t\022\r\n\005label\030\003 \001(\t2\214\007\n\024MedicalRecordS" +
+      "ervice\022p\n\023CreateMedicalRecord\0221.apollo.m" +
+      "edical_record.CreateMedicalRecordRequest" +
+      "\032$.apollo.medical_record.MedicalRecord\"\000" +
+      "\022\201\001\n\024GetMedicalRecordList\0222.apollo.medic" +
+      "al_record.GetMedicalRecordListRequest\0323." +
+      "apollo.medical_record.GetMedicalRecordLi" +
+      "stResponse\"\000\022c\n\023UpdateMedicalRecord\022$.ap" +
+      "ollo.medical_record.MedicalRecord\032$.apol" +
+      "lo.medical_record.MedicalRecord\"\000\022S\n\021Dai" +
+      "lyUpdateStatus\022$.apollo.medical_record.M" +
+      "edicalRecord\032\026.google.protobuf.Empty\"\000\022\201" +
+      "\001\n\023DeleteMedicalRecord\0221.apollo.medical_" +
+      "record.DeleteMedicalRecordRequest\032\026.goog" +
+      "le.protobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/medical_r" +
+      "ecord/{id}\022j\n\020GetMedicalRecord\022..apollo." +
+      "medical_record.GetMedicalRecordRequest\032$" +
+      ".apollo.medical_record.MedicalRecord\"\000\022l" +
+      "\n\021GetByOutpatientNo\022/.apollo.medical_rec" +
+      "ord.GetByOutpatientNoRequest\032$.apollo.me" +
+      "dical_record.MedicalRecord\"\000\022f\n\016GetByPat" +
+      "ientId\022,.apollo.medical_record.GetByPati" +
+      "entIdRequest\032$.apollo.medical_record.Med" +
+      "icalRecord\"\000Bi\n\025apollo.medical_recordB\027M" +
+      "edicalRecordOuterClassZ7gitlab.yzygs.com" +
+      "/physician/idl/go/apollo/medical_recordb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -20834,7 +20928,7 @@ public final class MedicalRecordOuterClass {
     internal_static_apollo_medical_record_MedicalRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medical_record_MedicalRecord_descriptor,
-        new java.lang.String[] { "Id", "OutpatientId", "InpatientId", "OutpatientNo", "MedicalRecordId", "DeptId", "DeptName", "PatientId", "Name", "Phone", "Gender", "Birthday", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", "CreateTime", "MechanismCode", "UpdateTime", "MechanismName", "DoctorCode", "MainSuit", "OperationStatus", "QiboStatus", "Ward", "HospitalBed", "Department", "ChiefComplaintKeyword", "FourDiagnosis", "HuiyiStatus", "AuditStatus", "AuditMechanismCode", "AuditMechanismName", "AuditRemark", "AuditFailReason", });
+        new java.lang.String[] { "Id", "OutpatientId", "InpatientId", "OutpatientNo", "MedicalRecordId", "DeptId", "DeptName", "PatientId", "Name", "Phone", "Gender", "Birthday", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", "CreateTime", "MechanismCode", "UpdateTime", "MechanismName", "DoctorCode", "MainSuit", "OperationStatus", "QiboStatus", "Ward", "HospitalBed", "Department", "ChiefComplaintKeyword", "FourDiagnosis", "HuiyiStatus", "AuditStatus", "AuditMechanismCode", "AuditMechanismName", "AuditRemark", "AuditFailReason", "AuditUpstreamPrescriptionStatus", });
     internal_static_apollo_medical_record_FieldLabel_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_medical_record_FieldLabel_fieldAccessorTable = new

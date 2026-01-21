@@ -499,6 +499,11 @@
         "audit_fail_reason": {
           "type": "string",
           "title": "审核失败原因"
+        },
+        "audit_upstream_prescription_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "审核上游机构处方状态：1-创建处方，2-发送处方，3-引用处方"
         }
       },
       "title": "病历"
