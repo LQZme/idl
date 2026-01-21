@@ -80,6 +80,8 @@ message SubmitReviewRequest {
   repeated Prescription prescription_list = 16;
   // 审核机构名称
   string audit_mechanism_name = 17;
+  // 1-提交审核，2-重新提交审核
+  int32 operation_type = 18;
 }
 
 message SubmitReviewResponse {
