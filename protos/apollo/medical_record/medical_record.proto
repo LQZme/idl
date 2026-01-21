@@ -155,6 +155,7 @@ message MedicalRecord {
   string audit_mechanism_name = 61; // 审核机构名称
   string audit_remark = 62; // 审核备注
   string audit_fail_reason = 63; // 审核失败原因
+  int64 audit_upstream_prescription_status = 64; // 审核上游机构处方状态：1-创建处方，2-发送处方，3-引用处方
 }
 
 message FieldLabel {
