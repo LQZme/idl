@@ -106,7 +106,6 @@ message GetImSignResponse {
 message StartConsultationRequest {
    ImLoginUserInfo im_login_user_info = 1;
   string consultation_id = 2;
-  repeated string doctor_ids = 3;
 }
 
 // 开始会诊响应
@@ -118,7 +117,6 @@ message StartConsultationResponse {
 message JoinConsultationRequest {
    ImLoginUserInfo im_login_user_info = 1;
   string consultation_id = 2;
-  string doctor_id = 3;
 }
 
 // 加入会诊响应
