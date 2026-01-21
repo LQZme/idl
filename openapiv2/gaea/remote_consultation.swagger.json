@@ -1163,7 +1163,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/gaeaPrescriptionInfo"
+            "$ref": "#/definitions/gaeaPrescriptionDetail"
           },
           "title": "*\n处方列表"
         }
@@ -1385,7 +1385,7 @@
       },
       "title": "会诊参与端分页响应"
     },
-    "gaeaPrescriptionInfo": {
+    "gaeaPrescriptionDetail": {
       "type": "object",
       "properties": {
         "id": {

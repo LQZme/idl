@@ -31551,9 +31551,9 @@ public final class RemoteConsultation {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+     * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
      */
-    java.util.List<gaea.RemoteConsultation.PrescriptionInfo> 
+    java.util.List<gaea.RemoteConsultation.PrescriptionDetail> 
         getPrescriptionListList();
     /**
      * <pre>
@@ -31561,16 +31561,16 @@ public final class RemoteConsultation {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+     * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
      */
-    gaea.RemoteConsultation.PrescriptionInfo getPrescriptionList(int index);
+    gaea.RemoteConsultation.PrescriptionDetail getPrescriptionList(int index);
     /**
      * <pre>
      **
      * 处方列表
      * </pre>
      *
-     * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+     * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
      */
     int getPrescriptionListCount();
     /**
@@ -31579,9 +31579,9 @@ public final class RemoteConsultation {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+     * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
      */
-    java.util.List<? extends gaea.RemoteConsultation.PrescriptionInfoOrBuilder> 
+    java.util.List<? extends gaea.RemoteConsultation.PrescriptionDetailOrBuilder> 
         getPrescriptionListOrBuilderList();
     /**
      * <pre>
@@ -31589,9 +31589,9 @@ public final class RemoteConsultation {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+     * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
      */
-    gaea.RemoteConsultation.PrescriptionInfoOrBuilder getPrescriptionListOrBuilder(
+    gaea.RemoteConsultation.PrescriptionDetailOrBuilder getPrescriptionListOrBuilder(
         int index);
   }
   /**
@@ -33740,17 +33740,17 @@ public final class RemoteConsultation {
 
     public static final int PRESCRIPTIONLIST_FIELD_NUMBER = 52;
     @SuppressWarnings("serial")
-    private java.util.List<gaea.RemoteConsultation.PrescriptionInfo> prescriptionList_;
+    private java.util.List<gaea.RemoteConsultation.PrescriptionDetail> prescriptionList_;
     /**
      * <pre>
      **
      * 处方列表
      * </pre>
      *
-     * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+     * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
      */
     @java.lang.Override
-    public java.util.List<gaea.RemoteConsultation.PrescriptionInfo> getPrescriptionListList() {
+    public java.util.List<gaea.RemoteConsultation.PrescriptionDetail> getPrescriptionListList() {
       return prescriptionList_;
     }
     /**
@@ -33759,10 +33759,10 @@ public final class RemoteConsultation {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+     * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends gaea.RemoteConsultation.PrescriptionInfoOrBuilder> 
+    public java.util.List<? extends gaea.RemoteConsultation.PrescriptionDetailOrBuilder> 
         getPrescriptionListOrBuilderList() {
       return prescriptionList_;
     }
@@ -33772,7 +33772,7 @@ public final class RemoteConsultation {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+     * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
      */
     @java.lang.Override
     public int getPrescriptionListCount() {
@@ -33784,10 +33784,10 @@ public final class RemoteConsultation {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+     * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
      */
     @java.lang.Override
-    public gaea.RemoteConsultation.PrescriptionInfo getPrescriptionList(int index) {
+    public gaea.RemoteConsultation.PrescriptionDetail getPrescriptionList(int index) {
       return prescriptionList_.get(index);
     }
     /**
@@ -33796,10 +33796,10 @@ public final class RemoteConsultation {
      * 处方列表
      * </pre>
      *
-     * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+     * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
      */
     @java.lang.Override
-    public gaea.RemoteConsultation.PrescriptionInfoOrBuilder getPrescriptionListOrBuilder(
+    public gaea.RemoteConsultation.PrescriptionDetailOrBuilder getPrescriptionListOrBuilder(
         int index) {
       return prescriptionList_.get(index);
     }
@@ -35374,9 +35374,9 @@ public final class RemoteConsultation {
                 break;
               } // case 410
               case 418: {
-                gaea.RemoteConsultation.PrescriptionInfo m =
+                gaea.RemoteConsultation.PrescriptionDetail m =
                     input.readMessage(
-                        gaea.RemoteConsultation.PrescriptionInfo.parser(),
+                        gaea.RemoteConsultation.PrescriptionDetail.parser(),
                         extensionRegistry);
                 if (prescriptionListBuilder_ == null) {
                   ensurePrescriptionListIsMutable();
@@ -39701,17 +39701,17 @@ public final class RemoteConsultation {
         return this;
       }
 
-      private java.util.List<gaea.RemoteConsultation.PrescriptionInfo> prescriptionList_ =
+      private java.util.List<gaea.RemoteConsultation.PrescriptionDetail> prescriptionList_ =
         java.util.Collections.emptyList();
       private void ensurePrescriptionListIsMutable() {
         if (!((bitField1_ & 0x00080000) != 0)) {
-          prescriptionList_ = new java.util.ArrayList<gaea.RemoteConsultation.PrescriptionInfo>(prescriptionList_);
+          prescriptionList_ = new java.util.ArrayList<gaea.RemoteConsultation.PrescriptionDetail>(prescriptionList_);
           bitField1_ |= 0x00080000;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          gaea.RemoteConsultation.PrescriptionInfo, gaea.RemoteConsultation.PrescriptionInfo.Builder, gaea.RemoteConsultation.PrescriptionInfoOrBuilder> prescriptionListBuilder_;
+          gaea.RemoteConsultation.PrescriptionDetail, gaea.RemoteConsultation.PrescriptionDetail.Builder, gaea.RemoteConsultation.PrescriptionDetailOrBuilder> prescriptionListBuilder_;
 
       /**
        * <pre>
@@ -39719,9 +39719,9 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
-      public java.util.List<gaea.RemoteConsultation.PrescriptionInfo> getPrescriptionListList() {
+      public java.util.List<gaea.RemoteConsultation.PrescriptionDetail> getPrescriptionListList() {
         if (prescriptionListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(prescriptionList_);
         } else {
@@ -39734,7 +39734,7 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
       public int getPrescriptionListCount() {
         if (prescriptionListBuilder_ == null) {
@@ -39749,9 +39749,9 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
-      public gaea.RemoteConsultation.PrescriptionInfo getPrescriptionList(int index) {
+      public gaea.RemoteConsultation.PrescriptionDetail getPrescriptionList(int index) {
         if (prescriptionListBuilder_ == null) {
           return prescriptionList_.get(index);
         } else {
@@ -39764,10 +39764,10 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
       public Builder setPrescriptionList(
-          int index, gaea.RemoteConsultation.PrescriptionInfo value) {
+          int index, gaea.RemoteConsultation.PrescriptionDetail value) {
         if (prescriptionListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -39786,10 +39786,10 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
       public Builder setPrescriptionList(
-          int index, gaea.RemoteConsultation.PrescriptionInfo.Builder builderForValue) {
+          int index, gaea.RemoteConsultation.PrescriptionDetail.Builder builderForValue) {
         if (prescriptionListBuilder_ == null) {
           ensurePrescriptionListIsMutable();
           prescriptionList_.set(index, builderForValue.build());
@@ -39805,9 +39805,9 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
-      public Builder addPrescriptionList(gaea.RemoteConsultation.PrescriptionInfo value) {
+      public Builder addPrescriptionList(gaea.RemoteConsultation.PrescriptionDetail value) {
         if (prescriptionListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -39826,10 +39826,10 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
       public Builder addPrescriptionList(
-          int index, gaea.RemoteConsultation.PrescriptionInfo value) {
+          int index, gaea.RemoteConsultation.PrescriptionDetail value) {
         if (prescriptionListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -39848,10 +39848,10 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
       public Builder addPrescriptionList(
-          gaea.RemoteConsultation.PrescriptionInfo.Builder builderForValue) {
+          gaea.RemoteConsultation.PrescriptionDetail.Builder builderForValue) {
         if (prescriptionListBuilder_ == null) {
           ensurePrescriptionListIsMutable();
           prescriptionList_.add(builderForValue.build());
@@ -39867,10 +39867,10 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
       public Builder addPrescriptionList(
-          int index, gaea.RemoteConsultation.PrescriptionInfo.Builder builderForValue) {
+          int index, gaea.RemoteConsultation.PrescriptionDetail.Builder builderForValue) {
         if (prescriptionListBuilder_ == null) {
           ensurePrescriptionListIsMutable();
           prescriptionList_.add(index, builderForValue.build());
@@ -39886,10 +39886,10 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
       public Builder addAllPrescriptionList(
-          java.lang.Iterable<? extends gaea.RemoteConsultation.PrescriptionInfo> values) {
+          java.lang.Iterable<? extends gaea.RemoteConsultation.PrescriptionDetail> values) {
         if (prescriptionListBuilder_ == null) {
           ensurePrescriptionListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -39906,7 +39906,7 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
       public Builder clearPrescriptionList() {
         if (prescriptionListBuilder_ == null) {
@@ -39924,7 +39924,7 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
       public Builder removePrescriptionList(int index) {
         if (prescriptionListBuilder_ == null) {
@@ -39942,9 +39942,9 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
-      public gaea.RemoteConsultation.PrescriptionInfo.Builder getPrescriptionListBuilder(
+      public gaea.RemoteConsultation.PrescriptionDetail.Builder getPrescriptionListBuilder(
           int index) {
         return getPrescriptionListFieldBuilder().getBuilder(index);
       }
@@ -39954,9 +39954,9 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
-      public gaea.RemoteConsultation.PrescriptionInfoOrBuilder getPrescriptionListOrBuilder(
+      public gaea.RemoteConsultation.PrescriptionDetailOrBuilder getPrescriptionListOrBuilder(
           int index) {
         if (prescriptionListBuilder_ == null) {
           return prescriptionList_.get(index);  } else {
@@ -39969,9 +39969,9 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
-      public java.util.List<? extends gaea.RemoteConsultation.PrescriptionInfoOrBuilder> 
+      public java.util.List<? extends gaea.RemoteConsultation.PrescriptionDetailOrBuilder> 
            getPrescriptionListOrBuilderList() {
         if (prescriptionListBuilder_ != null) {
           return prescriptionListBuilder_.getMessageOrBuilderList();
@@ -39985,11 +39985,11 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
-      public gaea.RemoteConsultation.PrescriptionInfo.Builder addPrescriptionListBuilder() {
+      public gaea.RemoteConsultation.PrescriptionDetail.Builder addPrescriptionListBuilder() {
         return getPrescriptionListFieldBuilder().addBuilder(
-            gaea.RemoteConsultation.PrescriptionInfo.getDefaultInstance());
+            gaea.RemoteConsultation.PrescriptionDetail.getDefaultInstance());
       }
       /**
        * <pre>
@@ -39997,12 +39997,12 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
-      public gaea.RemoteConsultation.PrescriptionInfo.Builder addPrescriptionListBuilder(
+      public gaea.RemoteConsultation.PrescriptionDetail.Builder addPrescriptionListBuilder(
           int index) {
         return getPrescriptionListFieldBuilder().addBuilder(
-            index, gaea.RemoteConsultation.PrescriptionInfo.getDefaultInstance());
+            index, gaea.RemoteConsultation.PrescriptionDetail.getDefaultInstance());
       }
       /**
        * <pre>
@@ -40010,18 +40010,18 @@ public final class RemoteConsultation {
        * 处方列表
        * </pre>
        *
-       * <code>repeated .gaea.PrescriptionInfo prescriptionList = 52;</code>
+       * <code>repeated .gaea.PrescriptionDetail prescriptionList = 52;</code>
        */
-      public java.util.List<gaea.RemoteConsultation.PrescriptionInfo.Builder> 
+      public java.util.List<gaea.RemoteConsultation.PrescriptionDetail.Builder> 
            getPrescriptionListBuilderList() {
         return getPrescriptionListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          gaea.RemoteConsultation.PrescriptionInfo, gaea.RemoteConsultation.PrescriptionInfo.Builder, gaea.RemoteConsultation.PrescriptionInfoOrBuilder> 
+          gaea.RemoteConsultation.PrescriptionDetail, gaea.RemoteConsultation.PrescriptionDetail.Builder, gaea.RemoteConsultation.PrescriptionDetailOrBuilder> 
           getPrescriptionListFieldBuilder() {
         if (prescriptionListBuilder_ == null) {
           prescriptionListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              gaea.RemoteConsultation.PrescriptionInfo, gaea.RemoteConsultation.PrescriptionInfo.Builder, gaea.RemoteConsultation.PrescriptionInfoOrBuilder>(
+              gaea.RemoteConsultation.PrescriptionDetail, gaea.RemoteConsultation.PrescriptionDetail.Builder, gaea.RemoteConsultation.PrescriptionDetailOrBuilder>(
                   prescriptionList_,
                   ((bitField1_ & 0x00080000) != 0),
                   getParentForChildren(),
@@ -40094,8 +40094,8 @@ public final class RemoteConsultation {
 
   }
 
-  public interface PrescriptionInfoOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:gaea.PrescriptionInfo)
+  public interface PrescriptionDetailOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.PrescriptionDetail)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -40699,18 +40699,18 @@ public final class RemoteConsultation {
         int index);
   }
   /**
-   * Protobuf type {@code gaea.PrescriptionInfo}
+   * Protobuf type {@code gaea.PrescriptionDetail}
    */
-  public static final class PrescriptionInfo extends
+  public static final class PrescriptionDetail extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:gaea.PrescriptionInfo)
-      PrescriptionInfoOrBuilder {
+      // @@protoc_insertion_point(message_implements:gaea.PrescriptionDetail)
+      PrescriptionDetailOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use PrescriptionInfo.newBuilder() to construct.
-    private PrescriptionInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use PrescriptionDetail.newBuilder() to construct.
+    private PrescriptionDetail(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private PrescriptionInfo() {
+    private PrescriptionDetail() {
       name_ = "";
       machiningType_ = "";
       desc_ = "";
@@ -40741,20 +40741,20 @@ public final class RemoteConsultation {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new PrescriptionInfo();
+      return new PrescriptionDetail();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return gaea.RemoteConsultation.internal_static_gaea_PrescriptionInfo_descriptor;
+      return gaea.RemoteConsultation.internal_static_gaea_PrescriptionDetail_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return gaea.RemoteConsultation.internal_static_gaea_PrescriptionInfo_fieldAccessorTable
+      return gaea.RemoteConsultation.internal_static_gaea_PrescriptionDetail_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              gaea.RemoteConsultation.PrescriptionInfo.class, gaea.RemoteConsultation.PrescriptionInfo.Builder.class);
+              gaea.RemoteConsultation.PrescriptionDetail.class, gaea.RemoteConsultation.PrescriptionDetail.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -42293,10 +42293,10 @@ public final class RemoteConsultation {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof gaea.RemoteConsultation.PrescriptionInfo)) {
+      if (!(obj instanceof gaea.RemoteConsultation.PrescriptionDetail)) {
         return super.equals(obj);
       }
-      gaea.RemoteConsultation.PrescriptionInfo other = (gaea.RemoteConsultation.PrescriptionInfo) obj;
+      gaea.RemoteConsultation.PrescriptionDetail other = (gaea.RemoteConsultation.PrescriptionDetail) obj;
 
       if (getId()
           != other.getId()) return false;
@@ -42457,44 +42457,44 @@ public final class RemoteConsultation {
       return hash;
     }
 
-    public static gaea.RemoteConsultation.PrescriptionInfo parseFrom(
+    public static gaea.RemoteConsultation.PrescriptionDetail parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.RemoteConsultation.PrescriptionInfo parseFrom(
+    public static gaea.RemoteConsultation.PrescriptionDetail parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.RemoteConsultation.PrescriptionInfo parseFrom(
+    public static gaea.RemoteConsultation.PrescriptionDetail parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.RemoteConsultation.PrescriptionInfo parseFrom(
+    public static gaea.RemoteConsultation.PrescriptionDetail parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.RemoteConsultation.PrescriptionInfo parseFrom(byte[] data)
+    public static gaea.RemoteConsultation.PrescriptionDetail parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.RemoteConsultation.PrescriptionInfo parseFrom(
+    public static gaea.RemoteConsultation.PrescriptionDetail parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.RemoteConsultation.PrescriptionInfo parseFrom(java.io.InputStream input)
+    public static gaea.RemoteConsultation.PrescriptionDetail parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.RemoteConsultation.PrescriptionInfo parseFrom(
+    public static gaea.RemoteConsultation.PrescriptionDetail parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -42502,26 +42502,26 @@ public final class RemoteConsultation {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static gaea.RemoteConsultation.PrescriptionInfo parseDelimitedFrom(java.io.InputStream input)
+    public static gaea.RemoteConsultation.PrescriptionDetail parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static gaea.RemoteConsultation.PrescriptionInfo parseDelimitedFrom(
+    public static gaea.RemoteConsultation.PrescriptionDetail parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static gaea.RemoteConsultation.PrescriptionInfo parseFrom(
+    public static gaea.RemoteConsultation.PrescriptionDetail parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.RemoteConsultation.PrescriptionInfo parseFrom(
+    public static gaea.RemoteConsultation.PrescriptionDetail parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -42534,7 +42534,7 @@ public final class RemoteConsultation {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(gaea.RemoteConsultation.PrescriptionInfo prototype) {
+    public static Builder newBuilder(gaea.RemoteConsultation.PrescriptionDetail prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -42550,26 +42550,26 @@ public final class RemoteConsultation {
       return builder;
     }
     /**
-     * Protobuf type {@code gaea.PrescriptionInfo}
+     * Protobuf type {@code gaea.PrescriptionDetail}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:gaea.PrescriptionInfo)
-        gaea.RemoteConsultation.PrescriptionInfoOrBuilder {
+        // @@protoc_insertion_point(builder_implements:gaea.PrescriptionDetail)
+        gaea.RemoteConsultation.PrescriptionDetailOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return gaea.RemoteConsultation.internal_static_gaea_PrescriptionInfo_descriptor;
+        return gaea.RemoteConsultation.internal_static_gaea_PrescriptionDetail_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return gaea.RemoteConsultation.internal_static_gaea_PrescriptionInfo_fieldAccessorTable
+        return gaea.RemoteConsultation.internal_static_gaea_PrescriptionDetail_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                gaea.RemoteConsultation.PrescriptionInfo.class, gaea.RemoteConsultation.PrescriptionInfo.Builder.class);
+                gaea.RemoteConsultation.PrescriptionDetail.class, gaea.RemoteConsultation.PrescriptionDetail.Builder.class);
       }
 
-      // Construct using gaea.RemoteConsultation.PrescriptionInfo.newBuilder()
+      // Construct using gaea.RemoteConsultation.PrescriptionDetail.newBuilder()
       private Builder() {
 
       }
@@ -42630,17 +42630,17 @@ public final class RemoteConsultation {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return gaea.RemoteConsultation.internal_static_gaea_PrescriptionInfo_descriptor;
+        return gaea.RemoteConsultation.internal_static_gaea_PrescriptionDetail_descriptor;
       }
 
       @java.lang.Override
-      public gaea.RemoteConsultation.PrescriptionInfo getDefaultInstanceForType() {
-        return gaea.RemoteConsultation.PrescriptionInfo.getDefaultInstance();
+      public gaea.RemoteConsultation.PrescriptionDetail getDefaultInstanceForType() {
+        return gaea.RemoteConsultation.PrescriptionDetail.getDefaultInstance();
       }
 
       @java.lang.Override
-      public gaea.RemoteConsultation.PrescriptionInfo build() {
-        gaea.RemoteConsultation.PrescriptionInfo result = buildPartial();
+      public gaea.RemoteConsultation.PrescriptionDetail build() {
+        gaea.RemoteConsultation.PrescriptionDetail result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -42648,8 +42648,8 @@ public final class RemoteConsultation {
       }
 
       @java.lang.Override
-      public gaea.RemoteConsultation.PrescriptionInfo buildPartial() {
-        gaea.RemoteConsultation.PrescriptionInfo result = new gaea.RemoteConsultation.PrescriptionInfo(this);
+      public gaea.RemoteConsultation.PrescriptionDetail buildPartial() {
+        gaea.RemoteConsultation.PrescriptionDetail result = new gaea.RemoteConsultation.PrescriptionDetail(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         if (bitField1_ != 0) { buildPartial1(result); }
@@ -42657,7 +42657,7 @@ public final class RemoteConsultation {
         return result;
       }
 
-      private void buildPartialRepeatedFields(gaea.RemoteConsultation.PrescriptionInfo result) {
+      private void buildPartialRepeatedFields(gaea.RemoteConsultation.PrescriptionDetail result) {
         if (drugsBuilder_ == null) {
           if (((bitField1_ & 0x00000002) != 0)) {
             drugs_ = java.util.Collections.unmodifiableList(drugs_);
@@ -42669,7 +42669,7 @@ public final class RemoteConsultation {
         }
       }
 
-      private void buildPartial0(gaea.RemoteConsultation.PrescriptionInfo result) {
+      private void buildPartial0(gaea.RemoteConsultation.PrescriptionDetail result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
@@ -42769,7 +42769,7 @@ public final class RemoteConsultation {
         }
       }
 
-      private void buildPartial1(gaea.RemoteConsultation.PrescriptionInfo result) {
+      private void buildPartial1(gaea.RemoteConsultation.PrescriptionDetail result) {
         int from_bitField1_ = bitField1_;
         if (((from_bitField1_ & 0x00000001) != 0)) {
           result.totalPrice_ = totalPrice_;
@@ -42810,16 +42810,16 @@ public final class RemoteConsultation {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof gaea.RemoteConsultation.PrescriptionInfo) {
-          return mergeFrom((gaea.RemoteConsultation.PrescriptionInfo)other);
+        if (other instanceof gaea.RemoteConsultation.PrescriptionDetail) {
+          return mergeFrom((gaea.RemoteConsultation.PrescriptionDetail)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(gaea.RemoteConsultation.PrescriptionInfo other) {
-        if (other == gaea.RemoteConsultation.PrescriptionInfo.getDefaultInstance()) return this;
+      public Builder mergeFrom(gaea.RemoteConsultation.PrescriptionDetail other) {
+        if (other == gaea.RemoteConsultation.PrescriptionDetail.getDefaultInstance()) return this;
         if (other.getId() != 0L) {
           setId(other.getId());
         }
@@ -46081,23 +46081,23 @@ public final class RemoteConsultation {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:gaea.PrescriptionInfo)
+      // @@protoc_insertion_point(builder_scope:gaea.PrescriptionDetail)
     }
 
-    // @@protoc_insertion_point(class_scope:gaea.PrescriptionInfo)
-    private static final gaea.RemoteConsultation.PrescriptionInfo DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:gaea.PrescriptionDetail)
+    private static final gaea.RemoteConsultation.PrescriptionDetail DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new gaea.RemoteConsultation.PrescriptionInfo();
+      DEFAULT_INSTANCE = new gaea.RemoteConsultation.PrescriptionDetail();
     }
 
-    public static gaea.RemoteConsultation.PrescriptionInfo getDefaultInstance() {
+    public static gaea.RemoteConsultation.PrescriptionDetail getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<PrescriptionInfo>
-        PARSER = new com.google.protobuf.AbstractParser<PrescriptionInfo>() {
+    private static final com.google.protobuf.Parser<PrescriptionDetail>
+        PARSER = new com.google.protobuf.AbstractParser<PrescriptionDetail>() {
       @java.lang.Override
-      public PrescriptionInfo parsePartialFrom(
+      public PrescriptionDetail parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -46116,17 +46116,17 @@ public final class RemoteConsultation {
       }
     };
 
-    public static com.google.protobuf.Parser<PrescriptionInfo> parser() {
+    public static com.google.protobuf.Parser<PrescriptionDetail> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<PrescriptionInfo> getParserForType() {
+    public com.google.protobuf.Parser<PrescriptionDetail> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public gaea.RemoteConsultation.PrescriptionInfo getDefaultInstanceForType() {
+    public gaea.RemoteConsultation.PrescriptionDetail getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -52248,10 +52248,10 @@ public final class RemoteConsultation {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_GetConsultationDetailResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_gaea_PrescriptionInfo_descriptor;
+    internal_static_gaea_PrescriptionDetail_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_gaea_PrescriptionInfo_fieldAccessorTable;
+      internal_static_gaea_PrescriptionDetail_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_DrugInfo_descriptor;
   private static final 
@@ -52378,7 +52378,7 @@ public final class RemoteConsultation {
       "n\030\r \001(\t\022\023\n\013revoke_time\030\016 \001(\t\022\024\n\014is_initi" +
       "ator\030\017 \001(\005\"O\n\034GetConsultationDetailReque" +
       "st\022\027\n\017consultation_id\030\001 \001(\t\022\026\n\016mechanism" +
-      "_code\030\002 \001(\t\"\201\n\n\035GetConsultationDetailRes" +
+      "_code\030\002 \001(\t\"\203\n\n\035GetConsultationDetailRes" +
       "ponse\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id\030\002 \001" +
       "(\t\022\023\n\013im_group_id\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\016\n" +
       "\006gender\030\005 \001(\005\022\020\n\010birthday\030\006 \001(\t\022\013\n\003age\030\007" +
@@ -52409,108 +52409,108 @@ public final class RemoteConsultation {
       "on_status\030. \001(\t\022\023\n\013qibo_status\030/ \001(\t\022\017\n\007" +
       "dept_id\0300 \001(\t\022\021\n\tdept_name\0301 \001(\t\022\022\n\ndepa" +
       "rtment\0302 \001(\t\022\037\n\027chief_complaint_keyword\030" +
-      "3 \001(\t\0220\n\020prescriptionList\0304 \003(\0132\026.gaea.P" +
-      "rescriptionInfo\"\213\006\n\020PrescriptionInfo\022\n\n\002" +
-      "id\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004n" +
-      "ame\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\t\022\024\n\014dos" +
-      "age_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n" +
-      "\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017" +
-      "prescription_no\030\t \001(\t\022\026\n\016mechanism_code\030" +
-      "\n \001(\t\022\023\n\013create_time\030\013 \001(\t\022\023\n\013update_tim" +
-      "e\030\014 \001(\t\022\027\n\017department_code\030\r \001(\t\022\027\n\017depa" +
-      "rtment_name\030\016 \001(\t\022\031\n\021prescription_type\030\017" +
-      " \001(\005\022\033\n\023prescription_doctor\030\020 \001(\t\022\024\n\014pay" +
-      "ment_time\030\021 \001(\t\022\025\n\rpayment_state\030\022 \001(\005\022\030" +
-      "\n\020payment_order_no\030\023 \001(\t\022\023\n\013payment_msg\030" +
-      "\024 \001(\t\022\032\n\022prescription_state\030\025 \001(\005\022\020\n\010is_" +
-      "agent\030\026 \001(\005\022\025\n\rreject_reason\030\027 \001(\t\022\023\n\013re" +
-      "ject_time\030\030 \001(\t\022\023\n\013reject_user\030\031 \001(\t\022\021\n\t" +
-      "cost_type\030\032 \001(\005\022\022\n\naudit_user\030\033 \001(\t\022\022\n\na" +
-      "udit_time\030\034 \001(\t\022\025\n\rdispense_user\030\035 \001(\t\022\025" +
-      "\n\rdispense_time\030\036 \001(\t\022\024\n\014deliver_user\030\037 " +
-      "\001(\t\022\024\n\014deliver_time\030  \001(\t\022\023\n\013total_price" +
-      "\030! \001(\t\022\035\n\005drugs\030\" \003(\0132\016.gaea.DrugInfo\"\363\001" +
-      "\n\010DrugInfo\022\n\n\002id\030\001 \001(\003\022\027\n\017prescription_i" +
-      "d\030\002 \001(\003\022\026\n\016center_drug_id\030\003 \001(\t\022\030\n\020cente" +
-      "r_drug_name\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\022\020\n\010quant" +
-      "ity\030\006 \001(\003\022\026\n\016machining_type\030\007 \001(\t\022\032\n\022max" +
-      "_limit_quantity\030\010 \001(\003\022\020\n\010toxicity\030\t \001(\003\022" +
-      "\023\n\013his_drug_id\030\n \001(\t\022\025\n\rhis_drug_name\030\013 " +
-      "\001(\t\"F\n,GetConsultationInvitationNotifica" +
-      "tionRequest\022\026\n\016mechanism_code\030\001 \001(\t\"\250\002\n-" +
-      "GetConsultationInvitationNotificationRes" +
-      "ponse\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id\030\002 \001" +
-      "(\t\022\023\n\013im_group_id\030\003 \001(\t\022\034\n\024apply_mechani" +
-      "sm_code\030\004 \001(\t\022\034\n\024apply_mechanism_name\030\005 " +
-      "\001(\t\022\024\n\014patient_name\030\006 \001(\t\022\027\n\017apply_docto" +
-      "r_id\030\007 \001(\t\022\027\n\017patient_address\030\010 \001(\t\022\017\n\007i" +
-      "d_card\030\t \001(\t\022\027\n\017chief_complaint\030\n \001(\t\022\017\n" +
-      "\007content\030\013 \001(\t\"=\n#GetConsultationRecords" +
-      "NumberRequest\022\026\n\016mechanism_code\030\001 \001(\t\"B\n" +
-      "$GetConsultationRecordsNumberResponse\022\032\n" +
-      "\022consultation_count\030\001 \001(\0032\353\022\n\031RemoteCons" +
-      "ultationService\022\217\001\n\027ApplyRemoteConsultat" +
-      "ion\022$.gaea.RemoteConsultationApplyReques" +
-      "t\032%.gaea.RemoteConsultationApplyResponse" +
-      "\"\'\202\323\344\223\002!\"\034/v1/remoteConsultation/apply:\001" +
-      "*\022\246\001\n\031GetConsultationMechanisms\022&.gaea.G" +
-      "etConsultationMechanismsRequest\032\'.gaea.R" +
-      "emoteConsultationOrgListResponse\"8\202\323\344\223\0022" +
-      "\0220/v1/remoteConsultation/getConsultation" +
-      "Mechanisms\022\206\001\n\021GetMedicalRecords\022\036.gaea." +
-      "GetMedicalRecordsRequest\032\037.gaea.GetMedic" +
-      "alRecordsResponse\"0\202\323\344\223\002*\022(/v1/remoteCon" +
-      "sultation/getMedicalRecords\022\223\001\n\030RevokeRe" +
-      "moteConsultation\022%.gaea.RevokeRemoteCons" +
-      "ultationRequest\032&.gaea.RevokeRemoteConsu" +
-      "ltationResponse\"(\202\323\344\223\002\"\"\035/v1/remoteConsu" +
-      "ltation/revoke:\001*\022\251\001\n\026PageApplyConsultat" +
-      "ions\022-.gaea.ApplyRemoteConsultationPageQ" +
-      "ueryRequest\032).gaea.ApplyRemoteConsultati" +
-      "onPageResponse\"5\202\323\344\223\002/\022-/v1/remoteConsul" +
-      "tation/pageApplyConsultations\022\311\001\n\036PagePa" +
-      "rticipatingConsultations\0225.gaea.Particip" +
-      "atingRemoteConsultationPageQueryRequest\032" +
-      "1.gaea.ParticipatingRemoteConsultationPa" +
-      "geResponse\"=\202\323\344\223\0027\0225/v1/remoteConsultati" +
-      "on/pageParticipatingConsultations\022\263\001\n\027Sm" +
-      "sRemindApplyMechanism\022$.gaea.SmsRemindAp" +
-      "plyMechanismRequest\032%.gaea.SmsRemindAppl" +
-      "yMechanismResponse\"K\202\323\344\223\002E\"@/v1/remoteCo" +
-      "nsultation/smsRemindApplyMechanism/{cons" +
-      "ultation_id}:\001*\022\276\001\n\033ExistUnfinishedConsu" +
-      "ltation\022(.gaea.ExistUnfinishedConsultati" +
-      "onRequest\032).gaea.ExistUnfinishedConsulta" +
-      "tionResponse\"J\202\323\344\223\002D\022B/v1/remoteConsulta" +
-      "tion/existUnfinishedConsultation/{outpat" +
-      "ient_no}\022\270\001\n\031IsSentConsultationSummary\022&" +
-      ".gaea.IsSentConsultationSummaryRequest\032\'" +
-      ".gaea.IsSentConsultationSummaryResponse\"" +
-      "J\202\323\344\223\002D\022B/v1/remoteConsultation/isSentCo" +
-      "nsultationSummary/{consultation_id}\022~\n\017G" +
-      "etApplyDoctors\022\034.gaea.GetApplyDoctorsReq" +
-      "uest\032\035.gaea.GetApplyDoctorsResponse\".\202\323\344" +
-      "\223\002(\022&/v1/remoteConsultation/getApplyDoct" +
-      "ors\022\242\001\n\030GetConsultationBasicInfo\022%.gaea." +
-      "GetConsultationBasicInfoRequest\032&.gaea.G" +
-      "etConsultationBasicInfoResponse\"7\202\323\344\223\0021\022" +
-      "//v1/remoteConsultation/getConsultationB" +
-      "asicInfo\022\226\001\n\025GetConsultationDetail\022\".gae" +
-      "a.GetConsultationDetailRequest\032#.gaea.Ge" +
-      "tConsultationDetailResponse\"4\202\323\344\223\002.\022,/v1" +
-      "/remoteConsultation/getConsultationDetai" +
-      "l\022\326\001\n%GetConsultationInvitationNotificat" +
-      "ion\0222.gaea.GetConsultationInvitationNoti" +
-      "ficationRequest\0323.gaea.GetConsultationIn" +
-      "vitationNotificationResponse\"D\202\323\344\223\002>\022</v" +
-      "1/remoteConsultation/getConsultationInvi" +
-      "tationNotification\022\262\001\n\034GetConsultationRe" +
-      "cordsNumber\022).gaea.GetConsultationRecord" +
-      "sNumberRequest\032*.gaea.GetConsultationRec" +
-      "ordsNumberResponse\";\202\323\344\223\0025\0223/v1/remoteCo" +
-      "nsultation/getConsultationRecordsNumberB" +
-      "B\n\004gaeaB\022RemoteConsultationZ&gitlab.yzyg" +
-      "s.com/physician/idl/go/gaeab\006proto3"
+      "3 \001(\t\0222\n\020prescriptionList\0304 \003(\0132\030.gaea.P" +
+      "rescriptionDetail\"\215\006\n\022PrescriptionDetail" +
+      "\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022" +
+      "\014\n\004name\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\t\022\024\n" +
+      "\014dosage_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(" +
+      "\003\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t" +
+      "\022\027\n\017prescription_no\030\t \001(\t\022\026\n\016mechanism_c" +
+      "ode\030\n \001(\t\022\023\n\013create_time\030\013 \001(\t\022\023\n\013update" +
+      "_time\030\014 \001(\t\022\027\n\017department_code\030\r \001(\t\022\027\n\017" +
+      "department_name\030\016 \001(\t\022\031\n\021prescription_ty" +
+      "pe\030\017 \001(\005\022\033\n\023prescription_doctor\030\020 \001(\t\022\024\n" +
+      "\014payment_time\030\021 \001(\t\022\025\n\rpayment_state\030\022 \001" +
+      "(\005\022\030\n\020payment_order_no\030\023 \001(\t\022\023\n\013payment_" +
+      "msg\030\024 \001(\t\022\032\n\022prescription_state\030\025 \001(\005\022\020\n" +
+      "\010is_agent\030\026 \001(\005\022\025\n\rreject_reason\030\027 \001(\t\022\023" +
+      "\n\013reject_time\030\030 \001(\t\022\023\n\013reject_user\030\031 \001(\t" +
+      "\022\021\n\tcost_type\030\032 \001(\005\022\022\n\naudit_user\030\033 \001(\t\022" +
+      "\022\n\naudit_time\030\034 \001(\t\022\025\n\rdispense_user\030\035 \001" +
+      "(\t\022\025\n\rdispense_time\030\036 \001(\t\022\024\n\014deliver_use" +
+      "r\030\037 \001(\t\022\024\n\014deliver_time\030  \001(\t\022\023\n\013total_p" +
+      "rice\030! \001(\t\022\035\n\005drugs\030\" \003(\0132\016.gaea.DrugInf" +
+      "o\"\363\001\n\010DrugInfo\022\n\n\002id\030\001 \001(\003\022\027\n\017prescripti" +
+      "on_id\030\002 \001(\003\022\026\n\016center_drug_id\030\003 \001(\t\022\030\n\020c" +
+      "enter_drug_name\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\022\020\n\010q" +
+      "uantity\030\006 \001(\003\022\026\n\016machining_type\030\007 \001(\t\022\032\n" +
+      "\022max_limit_quantity\030\010 \001(\003\022\020\n\010toxicity\030\t " +
+      "\001(\003\022\023\n\013his_drug_id\030\n \001(\t\022\025\n\rhis_drug_nam" +
+      "e\030\013 \001(\t\"F\n,GetConsultationInvitationNoti" +
+      "ficationRequest\022\026\n\016mechanism_code\030\001 \001(\t\"" +
+      "\250\002\n-GetConsultationInvitationNotificatio" +
+      "nResponse\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id" +
+      "\030\002 \001(\t\022\023\n\013im_group_id\030\003 \001(\t\022\034\n\024apply_mec" +
+      "hanism_code\030\004 \001(\t\022\034\n\024apply_mechanism_nam" +
+      "e\030\005 \001(\t\022\024\n\014patient_name\030\006 \001(\t\022\027\n\017apply_d" +
+      "octor_id\030\007 \001(\t\022\027\n\017patient_address\030\010 \001(\t\022" +
+      "\017\n\007id_card\030\t \001(\t\022\027\n\017chief_complaint\030\n \001(" +
+      "\t\022\017\n\007content\030\013 \001(\t\"=\n#GetConsultationRec" +
+      "ordsNumberRequest\022\026\n\016mechanism_code\030\001 \001(" +
+      "\t\"B\n$GetConsultationRecordsNumberRespons" +
+      "e\022\032\n\022consultation_count\030\001 \001(\0032\353\022\n\031Remote" +
+      "ConsultationService\022\217\001\n\027ApplyRemoteConsu" +
+      "ltation\022$.gaea.RemoteConsultationApplyRe" +
+      "quest\032%.gaea.RemoteConsultationApplyResp" +
+      "onse\"\'\202\323\344\223\002!\"\034/v1/remoteConsultation/app" +
+      "ly:\001*\022\246\001\n\031GetConsultationMechanisms\022&.ga" +
+      "ea.GetConsultationMechanismsRequest\032\'.ga" +
+      "ea.RemoteConsultationOrgListResponse\"8\202\323" +
+      "\344\223\0022\0220/v1/remoteConsultation/getConsulta" +
+      "tionMechanisms\022\206\001\n\021GetMedicalRecords\022\036.g" +
+      "aea.GetMedicalRecordsRequest\032\037.gaea.GetM" +
+      "edicalRecordsResponse\"0\202\323\344\223\002*\022(/v1/remot" +
+      "eConsultation/getMedicalRecords\022\223\001\n\030Revo" +
+      "keRemoteConsultation\022%.gaea.RevokeRemote" +
+      "ConsultationRequest\032&.gaea.RevokeRemoteC" +
+      "onsultationResponse\"(\202\323\344\223\002\"\"\035/v1/remoteC" +
+      "onsultation/revoke:\001*\022\251\001\n\026PageApplyConsu" +
+      "ltations\022-.gaea.ApplyRemoteConsultationP" +
+      "ageQueryRequest\032).gaea.ApplyRemoteConsul" +
+      "tationPageResponse\"5\202\323\344\223\002/\022-/v1/remoteCo" +
+      "nsultation/pageApplyConsultations\022\311\001\n\036Pa" +
+      "geParticipatingConsultations\0225.gaea.Part" +
+      "icipatingRemoteConsultationPageQueryRequ" +
+      "est\0321.gaea.ParticipatingRemoteConsultati" +
+      "onPageResponse\"=\202\323\344\223\0027\0225/v1/remoteConsul" +
+      "tation/pageParticipatingConsultations\022\263\001" +
+      "\n\027SmsRemindApplyMechanism\022$.gaea.SmsRemi" +
+      "ndApplyMechanismRequest\032%.gaea.SmsRemind" +
+      "ApplyMechanismResponse\"K\202\323\344\223\002E\"@/v1/remo" +
+      "teConsultation/smsRemindApplyMechanism/{" +
+      "consultation_id}:\001*\022\276\001\n\033ExistUnfinishedC" +
+      "onsultation\022(.gaea.ExistUnfinishedConsul" +
+      "tationRequest\032).gaea.ExistUnfinishedCons" +
+      "ultationResponse\"J\202\323\344\223\002D\022B/v1/remoteCons" +
+      "ultation/existUnfinishedConsultation/{ou" +
+      "tpatient_no}\022\270\001\n\031IsSentConsultationSumma" +
+      "ry\022&.gaea.IsSentConsultationSummaryReque" +
+      "st\032\'.gaea.IsSentConsultationSummaryRespo" +
+      "nse\"J\202\323\344\223\002D\022B/v1/remoteConsultation/isSe" +
+      "ntConsultationSummary/{consultation_id}\022" +
+      "~\n\017GetApplyDoctors\022\034.gaea.GetApplyDoctor" +
+      "sRequest\032\035.gaea.GetApplyDoctorsResponse\"" +
+      ".\202\323\344\223\002(\022&/v1/remoteConsultation/getApply" +
+      "Doctors\022\242\001\n\030GetConsultationBasicInfo\022%.g" +
+      "aea.GetConsultationBasicInfoRequest\032&.ga" +
+      "ea.GetConsultationBasicInfoResponse\"7\202\323\344" +
+      "\223\0021\022//v1/remoteConsultation/getConsultat" +
+      "ionBasicInfo\022\226\001\n\025GetConsultationDetail\022\"" +
+      ".gaea.GetConsultationDetailRequest\032#.gae" +
+      "a.GetConsultationDetailResponse\"4\202\323\344\223\002.\022" +
+      ",/v1/remoteConsultation/getConsultationD" +
+      "etail\022\326\001\n%GetConsultationInvitationNotif" +
+      "ication\0222.gaea.GetConsultationInvitation" +
+      "NotificationRequest\0323.gaea.GetConsultati" +
+      "onInvitationNotificationResponse\"D\202\323\344\223\002>" +
+      "\022</v1/remoteConsultation/getConsultation" +
+      "InvitationNotification\022\262\001\n\034GetConsultati" +
+      "onRecordsNumber\022).gaea.GetConsultationRe" +
+      "cordsNumberRequest\032*.gaea.GetConsultatio" +
+      "nRecordsNumberResponse\";\202\323\344\223\0025\0223/v1/remo" +
+      "teConsultation/getConsultationRecordsNum" +
+      "berBB\n\004gaeaB\022RemoteConsultationZ&gitlab." +
+      "yzygs.com/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -52698,11 +52698,11 @@ public final class RemoteConsultation {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetConsultationDetailResponse_descriptor,
         new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "Name", "Gender", "Birthday", "Age", "Height", "Weight", "Phone", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "WesternMedicineMainDiagnosis", "AuxiliaryExamination", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "CreateTime", "MechanismCode", "UpdateTime", "OutpatientId", "InpatientId", "OutpatientNo", "MedicalRecordId", "MechanismName", "DoctorCode", "MainSuit", "OperationStatus", "QiboStatus", "DeptId", "DeptName", "Department", "ChiefComplaintKeyword", "PrescriptionList", });
-    internal_static_gaea_PrescriptionInfo_descriptor =
+    internal_static_gaea_PrescriptionDetail_descriptor =
       getDescriptor().getMessageTypes().get(30);
-    internal_static_gaea_PrescriptionInfo_fieldAccessorTable = new
+    internal_static_gaea_PrescriptionDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_gaea_PrescriptionInfo_descriptor,
+        internal_static_gaea_PrescriptionDetail_descriptor,
         new java.lang.String[] { "Id", "MedicalRecordId", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", "PrescriptionNo", "MechanismCode", "CreateTime", "UpdateTime", "DepartmentCode", "DepartmentName", "PrescriptionType", "PrescriptionDoctor", "PaymentTime", "PaymentState", "PaymentOrderNo", "PaymentMsg", "PrescriptionState", "IsAgent", "RejectReason", "RejectTime", "RejectUser", "CostType", "AuditUser", "AuditTime", "DispenseUser", "DispenseTime", "DeliverUser", "DeliverTime", "TotalPrice", "Drugs", });
     internal_static_gaea_DrugInfo_descriptor =
       getDescriptor().getMessageTypes().get(31);
