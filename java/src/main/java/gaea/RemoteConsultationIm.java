@@ -1775,11 +1775,19 @@ public final class RemoteConsultationIm {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * tim的userId
+     * </pre>
+     *
      * <code>string tim_user_id = 1;</code>
      * @return The timUserId.
      */
     java.lang.String getTimUserId();
     /**
+     * <pre>
+     * tim的userId
+     * </pre>
+     *
      * <code>string tim_user_id = 1;</code>
      * @return The bytes for timUserId.
      */
@@ -1787,11 +1795,19 @@ public final class RemoteConsultationIm {
         getTimUserIdBytes();
 
     /**
+     * <pre>
+     * 秘钥
+     * </pre>
+     *
      * <code>string user_sig = 2;</code>
      * @return The userSig.
      */
     java.lang.String getUserSig();
     /**
+     * <pre>
+     * 秘钥
+     * </pre>
+     *
      * <code>string user_sig = 2;</code>
      * @return The bytes for userSig.
      */
@@ -1799,23 +1815,29 @@ public final class RemoteConsultationIm {
         getUserSigBytes();
 
     /**
-     * <code>string sdk_app_id = 3;</code>
+     * <pre>
+     * 腾讯sdkAppId
+     * </pre>
+     *
+     * <code>int64 sdk_app_id = 3;</code>
      * @return The sdkAppId.
      */
-    java.lang.String getSdkAppId();
-    /**
-     * <code>string sdk_app_id = 3;</code>
-     * @return The bytes for sdkAppId.
-     */
-    com.google.protobuf.ByteString
-        getSdkAppIdBytes();
+    long getSdkAppId();
 
     /**
+     * <pre>
+     * 用户code
+     * </pre>
+     *
      * <code>string user_code = 4;</code>
      * @return The userCode.
      */
     java.lang.String getUserCode();
     /**
+     * <pre>
+     * 用户code
+     * </pre>
+     *
      * <code>string user_code = 4;</code>
      * @return The bytes for userCode.
      */
@@ -1823,11 +1845,19 @@ public final class RemoteConsultationIm {
         getUserCodeBytes();
 
     /**
+     * <pre>
+     * 用户名称
+     * </pre>
+     *
      * <code>string user_name = 5;</code>
      * @return The userName.
      */
     java.lang.String getUserName();
     /**
+     * <pre>
+     * 用户名称
+     * </pre>
+     *
      * <code>string user_name = 5;</code>
      * @return The bytes for userName.
      */
@@ -1853,7 +1883,6 @@ public final class RemoteConsultationIm {
     private GetImSignResponse() {
       timUserId_ = "";
       userSig_ = "";
-      sdkAppId_ = "";
       userCode_ = "";
       userName_ = "";
     }
@@ -1882,6 +1911,10 @@ public final class RemoteConsultationIm {
     @SuppressWarnings("serial")
     private volatile java.lang.Object timUserId_ = "";
     /**
+     * <pre>
+     * tim的userId
+     * </pre>
+     *
      * <code>string tim_user_id = 1;</code>
      * @return The timUserId.
      */
@@ -1899,6 +1932,10 @@ public final class RemoteConsultationIm {
       }
     }
     /**
+     * <pre>
+     * tim的userId
+     * </pre>
+     *
      * <code>string tim_user_id = 1;</code>
      * @return The bytes for timUserId.
      */
@@ -1921,6 +1958,10 @@ public final class RemoteConsultationIm {
     @SuppressWarnings("serial")
     private volatile java.lang.Object userSig_ = "";
     /**
+     * <pre>
+     * 秘钥
+     * </pre>
+     *
      * <code>string user_sig = 2;</code>
      * @return The userSig.
      */
@@ -1938,6 +1979,10 @@ public final class RemoteConsultationIm {
       }
     }
     /**
+     * <pre>
+     * 秘钥
+     * </pre>
+     *
      * <code>string user_sig = 2;</code>
      * @return The bytes for userSig.
      */
@@ -1957,48 +2002,28 @@ public final class RemoteConsultationIm {
     }
 
     public static final int SDK_APP_ID_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object sdkAppId_ = "";
+    private long sdkAppId_ = 0L;
     /**
-     * <code>string sdk_app_id = 3;</code>
+     * <pre>
+     * 腾讯sdkAppId
+     * </pre>
+     *
+     * <code>int64 sdk_app_id = 3;</code>
      * @return The sdkAppId.
      */
     @java.lang.Override
-    public java.lang.String getSdkAppId() {
-      java.lang.Object ref = sdkAppId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        sdkAppId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string sdk_app_id = 3;</code>
-     * @return The bytes for sdkAppId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getSdkAppIdBytes() {
-      java.lang.Object ref = sdkAppId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        sdkAppId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getSdkAppId() {
+      return sdkAppId_;
     }
 
     public static final int USER_CODE_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object userCode_ = "";
     /**
+     * <pre>
+     * 用户code
+     * </pre>
+     *
      * <code>string user_code = 4;</code>
      * @return The userCode.
      */
@@ -2016,6 +2041,10 @@ public final class RemoteConsultationIm {
       }
     }
     /**
+     * <pre>
+     * 用户code
+     * </pre>
+     *
      * <code>string user_code = 4;</code>
      * @return The bytes for userCode.
      */
@@ -2038,6 +2067,10 @@ public final class RemoteConsultationIm {
     @SuppressWarnings("serial")
     private volatile java.lang.Object userName_ = "";
     /**
+     * <pre>
+     * 用户名称
+     * </pre>
+     *
      * <code>string user_name = 5;</code>
      * @return The userName.
      */
@@ -2055,6 +2088,10 @@ public final class RemoteConsultationIm {
       }
     }
     /**
+     * <pre>
+     * 用户名称
+     * </pre>
+     *
      * <code>string user_name = 5;</code>
      * @return The bytes for userName.
      */
@@ -2093,8 +2130,8 @@ public final class RemoteConsultationIm {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userSig_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, userSig_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sdkAppId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, sdkAppId_);
+      if (sdkAppId_ != 0L) {
+        output.writeInt64(3, sdkAppId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, userCode_);
@@ -2117,8 +2154,9 @@ public final class RemoteConsultationIm {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userSig_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, userSig_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sdkAppId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, sdkAppId_);
+      if (sdkAppId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, sdkAppId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, userCode_);
@@ -2145,8 +2183,8 @@ public final class RemoteConsultationIm {
           .equals(other.getTimUserId())) return false;
       if (!getUserSig()
           .equals(other.getUserSig())) return false;
-      if (!getSdkAppId()
-          .equals(other.getSdkAppId())) return false;
+      if (getSdkAppId()
+          != other.getSdkAppId()) return false;
       if (!getUserCode()
           .equals(other.getUserCode())) return false;
       if (!getUserName()
@@ -2167,7 +2205,8 @@ public final class RemoteConsultationIm {
       hash = (37 * hash) + USER_SIG_FIELD_NUMBER;
       hash = (53 * hash) + getUserSig().hashCode();
       hash = (37 * hash) + SDK_APP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSdkAppId().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSdkAppId());
       hash = (37 * hash) + USER_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getUserCode().hashCode();
       hash = (37 * hash) + USER_NAME_FIELD_NUMBER;
@@ -2309,7 +2348,7 @@ public final class RemoteConsultationIm {
         bitField0_ = 0;
         timUserId_ = "";
         userSig_ = "";
-        sdkAppId_ = "";
+        sdkAppId_ = 0L;
         userCode_ = "";
         userName_ = "";
         return this;
@@ -2416,10 +2455,8 @@ public final class RemoteConsultationIm {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getSdkAppId().isEmpty()) {
-          sdkAppId_ = other.sdkAppId_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getSdkAppId() != 0L) {
+          setSdkAppId(other.getSdkAppId());
         }
         if (!other.getUserCode().isEmpty()) {
           userCode_ = other.userCode_;
@@ -2467,11 +2504,11 @@ public final class RemoteConsultationIm {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
-                sdkAppId_ = input.readStringRequireUtf8();
+              case 24: {
+                sdkAppId_ = input.readInt64();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
+              } // case 24
               case 34: {
                 userCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
@@ -2501,6 +2538,10 @@ public final class RemoteConsultationIm {
 
       private java.lang.Object timUserId_ = "";
       /**
+       * <pre>
+       * tim的userId
+       * </pre>
+       *
        * <code>string tim_user_id = 1;</code>
        * @return The timUserId.
        */
@@ -2517,6 +2558,10 @@ public final class RemoteConsultationIm {
         }
       }
       /**
+       * <pre>
+       * tim的userId
+       * </pre>
+       *
        * <code>string tim_user_id = 1;</code>
        * @return The bytes for timUserId.
        */
@@ -2534,6 +2579,10 @@ public final class RemoteConsultationIm {
         }
       }
       /**
+       * <pre>
+       * tim的userId
+       * </pre>
+       *
        * <code>string tim_user_id = 1;</code>
        * @param value The timUserId to set.
        * @return This builder for chaining.
@@ -2547,6 +2596,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * tim的userId
+       * </pre>
+       *
        * <code>string tim_user_id = 1;</code>
        * @return This builder for chaining.
        */
@@ -2557,6 +2610,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * tim的userId
+       * </pre>
+       *
        * <code>string tim_user_id = 1;</code>
        * @param value The bytes for timUserId to set.
        * @return This builder for chaining.
@@ -2573,6 +2630,10 @@ public final class RemoteConsultationIm {
 
       private java.lang.Object userSig_ = "";
       /**
+       * <pre>
+       * 秘钥
+       * </pre>
+       *
        * <code>string user_sig = 2;</code>
        * @return The userSig.
        */
@@ -2589,6 +2650,10 @@ public final class RemoteConsultationIm {
         }
       }
       /**
+       * <pre>
+       * 秘钥
+       * </pre>
+       *
        * <code>string user_sig = 2;</code>
        * @return The bytes for userSig.
        */
@@ -2606,6 +2671,10 @@ public final class RemoteConsultationIm {
         }
       }
       /**
+       * <pre>
+       * 秘钥
+       * </pre>
+       *
        * <code>string user_sig = 2;</code>
        * @param value The userSig to set.
        * @return This builder for chaining.
@@ -2619,6 +2688,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * 秘钥
+       * </pre>
+       *
        * <code>string user_sig = 2;</code>
        * @return This builder for chaining.
        */
@@ -2629,6 +2702,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * 秘钥
+       * </pre>
+       *
        * <code>string user_sig = 2;</code>
        * @param value The bytes for userSig to set.
        * @return This builder for chaining.
@@ -2643,80 +2720,56 @@ public final class RemoteConsultationIm {
         return this;
       }
 
-      private java.lang.Object sdkAppId_ = "";
+      private long sdkAppId_ ;
       /**
-       * <code>string sdk_app_id = 3;</code>
+       * <pre>
+       * 腾讯sdkAppId
+       * </pre>
+       *
+       * <code>int64 sdk_app_id = 3;</code>
        * @return The sdkAppId.
        */
-      public java.lang.String getSdkAppId() {
-        java.lang.Object ref = sdkAppId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          sdkAppId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getSdkAppId() {
+        return sdkAppId_;
       }
       /**
-       * <code>string sdk_app_id = 3;</code>
-       * @return The bytes for sdkAppId.
-       */
-      public com.google.protobuf.ByteString
-          getSdkAppIdBytes() {
-        java.lang.Object ref = sdkAppId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          sdkAppId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string sdk_app_id = 3;</code>
+       * <pre>
+       * 腾讯sdkAppId
+       * </pre>
+       *
+       * <code>int64 sdk_app_id = 3;</code>
        * @param value The sdkAppId to set.
        * @return This builder for chaining.
        */
-      public Builder setSdkAppId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setSdkAppId(long value) {
+
         sdkAppId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string sdk_app_id = 3;</code>
+       * <pre>
+       * 腾讯sdkAppId
+       * </pre>
+       *
+       * <code>int64 sdk_app_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearSdkAppId() {
-        sdkAppId_ = getDefaultInstance().getSdkAppId();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string sdk_app_id = 3;</code>
-       * @param value The bytes for sdkAppId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSdkAppIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        sdkAppId_ = value;
-        bitField0_ |= 0x00000004;
+        sdkAppId_ = 0L;
         onChanged();
         return this;
       }
 
       private java.lang.Object userCode_ = "";
       /**
+       * <pre>
+       * 用户code
+       * </pre>
+       *
        * <code>string user_code = 4;</code>
        * @return The userCode.
        */
@@ -2733,6 +2786,10 @@ public final class RemoteConsultationIm {
         }
       }
       /**
+       * <pre>
+       * 用户code
+       * </pre>
+       *
        * <code>string user_code = 4;</code>
        * @return The bytes for userCode.
        */
@@ -2750,6 +2807,10 @@ public final class RemoteConsultationIm {
         }
       }
       /**
+       * <pre>
+       * 用户code
+       * </pre>
+       *
        * <code>string user_code = 4;</code>
        * @param value The userCode to set.
        * @return This builder for chaining.
@@ -2763,6 +2824,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * 用户code
+       * </pre>
+       *
        * <code>string user_code = 4;</code>
        * @return This builder for chaining.
        */
@@ -2773,6 +2838,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * 用户code
+       * </pre>
+       *
        * <code>string user_code = 4;</code>
        * @param value The bytes for userCode to set.
        * @return This builder for chaining.
@@ -2789,6 +2858,10 @@ public final class RemoteConsultationIm {
 
       private java.lang.Object userName_ = "";
       /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
        * <code>string user_name = 5;</code>
        * @return The userName.
        */
@@ -2805,6 +2878,10 @@ public final class RemoteConsultationIm {
         }
       }
       /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
        * <code>string user_name = 5;</code>
        * @return The bytes for userName.
        */
@@ -2822,6 +2899,10 @@ public final class RemoteConsultationIm {
         }
       }
       /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
        * <code>string user_name = 5;</code>
        * @param value The userName to set.
        * @return This builder for chaining.
@@ -2835,6 +2916,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
        * <code>string user_name = 5;</code>
        * @return This builder for chaining.
        */
@@ -2845,6 +2930,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * 用户名称
+       * </pre>
+       *
        * <code>string user_name = 5;</code>
        * @param value The bytes for userName to set.
        * @return This builder for chaining.
@@ -12239,7 +12328,7 @@ public final class RemoteConsultationIm {
       "mSignRequest\0221\n\022im_login_user_info\030\001 \001(\013" +
       "2\025.gaea.ImLoginUserInfo\"t\n\021GetImSignResp" +
       "onse\022\023\n\013tim_user_id\030\001 \001(\t\022\020\n\010user_sig\030\002 " +
-      "\001(\t\022\022\n\nsdk_app_id\030\003 \001(\t\022\021\n\tuser_code\030\004 \001" +
+      "\001(\t\022\022\n\nsdk_app_id\030\003 \001(\003\022\021\n\tuser_code\030\004 \001" +
       "(\t\022\021\n\tuser_name\030\005 \001(\t\"f\n\030StartConsultati" +
       "onRequest\0221\n\022im_login_user_info\030\001 \001(\0132\025." +
       "gaea.ImLoginUserInfo\022\027\n\017consultation_id\030" +
