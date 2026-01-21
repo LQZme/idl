@@ -36171,9 +36171,6 @@
 				"consultation_id": {
 					"type": "string"
 				},
-				"doctor_id": {
-					"type": "string"
-				},
 				"im_login_user_info": {
 					"$ref": "#/definitions/gaeaImLoginUserInfo"
 				}
@@ -38831,12 +38828,6 @@
 			"properties": {
 				"consultation_id": {
 					"type": "string"
-				},
-				"doctor_ids": {
-					"items": {
-						"type": "string"
-					},
-					"type": "array"
 				},
 				"im_login_user_info": {
 					"$ref": "#/definitions/gaeaImLoginUserInfo"
