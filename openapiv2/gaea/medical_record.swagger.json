@@ -436,6 +436,11 @@
         "audit_mechanism_name": {
           "type": "string",
           "title": "审核机构名称"
+        },
+        "operation_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "1-提交审核，2-重新提交审核"
         }
       }
     },
