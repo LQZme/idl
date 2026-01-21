@@ -28,8 +28,8 @@ type MedicalRecordServiceClient interface {
 	RevokeAudit(ctx context.Context, in *RevokeAuditRequest, opts ...grpc.CallOption) (*RevokeAuditResponse, error)
 	// 审核病历处方
 	AuditMedicalRecord(ctx context.Context, in *AuditMedicalRecordRequest, opts ...grpc.CallOption) (*AuditMedicalRecordResponse, error)
-	// 发送处方
-	SendPrescription(ctx context.Context, in *MedicalSendPrescriptionRequest, opts ...grpc.CallOption) (*MedicalSendPrescriptionResponse, error)
+	// 操作上游机构处方
+	SendPrescription(ctx context.Context, in *OperationUpstreamPrescriptionRequest, opts ...grpc.CallOption) (*OperationUpstreamPrescriptionResponse, error)
 }
 
 type medicalRecordServiceClient struct {
@@ -67,8 +67,8 @@ func (c *medicalRecordServiceClient) AuditMedicalRecord(ctx context.Context, in 
 	return out, nil
 }
 
-func (c *medicalRecordServiceClient) SendPrescription(ctx context.Context, in *MedicalSendPrescriptionRequest, opts ...grpc.CallOption) (*MedicalSendPrescriptionResponse, error) {
-	out := new(MedicalSendPrescriptionResponse)
+func (c *medicalRecordServiceClient) SendPrescription(ctx context.Context, in *OperationUpstreamPrescriptionRequest, opts ...grpc.CallOption) (*OperationUpstreamPrescriptionResponse, error) {
+	out := new(OperationUpstreamPrescriptionResponse)
 	err := c.cc.Invoke(ctx, "/gaea.MedicalRecordService/sendPrescription", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -86,8 +86,8 @@ type MedicalRecordServiceServer interface {
 	RevokeAudit(context.Context, *RevokeAuditRequest) (*RevokeAuditResponse, error)
 	// 审核病历处方
 	AuditMedicalRecord(context.Context, *AuditMedicalRecordRequest) (*AuditMedicalRecordResponse, error)
-	// 发送处方
-	SendPrescription(context.Context, *MedicalSendPrescriptionRequest) (*MedicalSendPrescriptionResponse, error)
+	// 操作上游机构处方
+	SendPrescription(context.Context, *OperationUpstreamPrescriptionRequest) (*OperationUpstreamPrescriptionResponse, error)
 	mustEmbedUnimplementedMedicalRecordServiceServer()
 }
 
@@ -104,7 +104,7 @@ func (UnimplementedMedicalRecordServiceServer) RevokeAudit(context.Context, *Rev
 func (UnimplementedMedicalRecordServiceServer) AuditMedicalRecord(context.Context, *AuditMedicalRecordRequest) (*AuditMedicalRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method AuditMedicalRecord not implemented")
 }
-func (UnimplementedMedicalRecordServiceServer) SendPrescription(context.Context, *MedicalSendPrescriptionRequest) (*MedicalSendPrescriptionResponse, error) {
+func (UnimplementedMedicalRecordServiceServer) SendPrescription(context.Context, *OperationUpstreamPrescriptionRequest) (*OperationUpstreamPrescriptionResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SendPrescription not implemented")
 }
 func (UnimplementedMedicalRecordServiceServer) mustEmbedUnimplementedMedicalRecordServiceServer() {}
@@ -175,7 +175,7 @@ func _MedicalRecordService_AuditMedicalRecord_Handler(srv interface{}, ctx conte
 }
 
 func _MedicalRecordService_SendPrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(MedicalSendPrescriptionRequest)
+	in := new(OperationUpstreamPrescriptionRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -187,7 +187,7 @@ func _MedicalRecordService_SendPrescription_Handler(srv interface{}, ctx context
 		FullMethod: "/gaea.MedicalRecordService/sendPrescription",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MedicalRecordServiceServer).SendPrescription(ctx, req.(*MedicalSendPrescriptionRequest))
+		return srv.(MedicalRecordServiceServer).SendPrescription(ctx, req.(*OperationUpstreamPrescriptionRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

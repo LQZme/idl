@@ -19772,6 +19772,39 @@
 				]
 			}
 		},
+		"/v1/operationUpstreamPrescription": {
+			"post": {
+				"operationId": "MedicalRecordService_sendPrescription",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaOperationUpstreamPrescriptionRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaOperationUpstreamPrescriptionResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "操作上游机构处方",
+				"tags": [
+					"MedicalRecordService"
+				]
+			}
+		},
 		"/v1/outpatient/medical_record/{patient_id}": {
 			"get": {
 				"operationId": "PatientService_OutpatientMedicalRecordList",
@@ -22686,39 +22719,6 @@
 				"summary": "外治屏项目名称下拉选",
 				"tags": [
 					"OrderService"
-				]
-			}
-		},
-		"/v1/sendPrescription": {
-			"post": {
-				"operationId": "MedicalRecordService_sendPrescription",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/gaeaMedicalSendPrescriptionRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/gaeaMedicalSendPrescriptionResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "发送处方",
-				"tags": [
-					"MedicalRecordService"
 				]
 			}
 		},
@@ -35553,19 +35553,6 @@
 			},
 			"type": "object"
 		},
-		"gaeaMedicalSendPrescriptionRequest": {
-			"properties": {
-				"id": {
-					"format": "int64",
-					"title": "病历ID",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"gaeaMedicalSendPrescriptionResponse": {
-			"type": "object"
-		},
 		"gaeaMedicamentDetailInfo": {
 			"properties": {
 				"batchNo": {
@@ -36457,6 +36444,24 @@
 					"type": "boolean"
 				}
 			},
+			"type": "object"
+		},
+		"gaeaOperationUpstreamPrescriptionRequest": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "病历ID",
+					"type": "string"
+				},
+				"operation_type": {
+					"format": "int64",
+					"title": "操作状态：1-创建处方，2-发送处方，3-引用处方",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaOperationUpstreamPrescriptionResponse": {
 			"type": "object"
 		},
 		"gaeaOutboundListResponse": {

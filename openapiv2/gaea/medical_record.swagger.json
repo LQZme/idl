@@ -49,6 +49,39 @@
         ]
       }
     },
+    "/v1/operationUpstreamPrescription": {
+      "post": {
+        "summary": "操作上游机构处方",
+        "operationId": "MedicalRecordService_sendPrescription",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaOperationUpstreamPrescriptionResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaOperationUpstreamPrescriptionRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordService"
+        ]
+      }
+    },
     "/v1/revokeAudit": {
       "post": {
         "summary": "撤回审核",
@@ -74,39 +107,6 @@
             "required": true,
             "schema": {
               "$ref": "#/definitions/gaeaRevokeAuditRequest"
-            }
-          }
-        ],
-        "tags": [
-          "MedicalRecordService"
-        ]
-      }
-    },
-    "/v1/sendPrescription": {
-      "post": {
-        "summary": "发送处方",
-        "operationId": "MedicalRecordService_sendPrescription",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/gaeaMedicalSendPrescriptionResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/gaeaMedicalSendPrescriptionRequest"
             }
           }
         ],
@@ -224,17 +224,22 @@
         }
       }
     },
-    "gaeaMedicalSendPrescriptionRequest": {
+    "gaeaOperationUpstreamPrescriptionRequest": {
       "type": "object",
       "properties": {
         "id": {
           "type": "string",
           "format": "int64",
           "title": "病历ID"
+        },
+        "operation_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "操作状态：1-创建处方，2-发送处方，3-引用处方"
         }
       }
     },
-    "gaeaMedicalSendPrescriptionResponse": {
+    "gaeaOperationUpstreamPrescriptionResponse": {
       "type": "object"
     },
     "gaeaPrescription": {

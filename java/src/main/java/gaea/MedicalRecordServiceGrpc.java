@@ -108,29 +108,29 @@ public final class MedicalRecordServiceGrpc {
     return getAuditMedicalRecordMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<gaea.MedicalRecord.MedicalSendPrescriptionRequest,
-      gaea.MedicalRecord.MedicalSendPrescriptionResponse> getSendPrescriptionMethod;
+  private static volatile io.grpc.MethodDescriptor<gaea.MedicalRecord.OperationUpstreamPrescriptionRequest,
+      gaea.MedicalRecord.OperationUpstreamPrescriptionResponse> getSendPrescriptionMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "sendPrescription",
-      requestType = gaea.MedicalRecord.MedicalSendPrescriptionRequest.class,
-      responseType = gaea.MedicalRecord.MedicalSendPrescriptionResponse.class,
+      requestType = gaea.MedicalRecord.OperationUpstreamPrescriptionRequest.class,
+      responseType = gaea.MedicalRecord.OperationUpstreamPrescriptionResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<gaea.MedicalRecord.MedicalSendPrescriptionRequest,
-      gaea.MedicalRecord.MedicalSendPrescriptionResponse> getSendPrescriptionMethod() {
-    io.grpc.MethodDescriptor<gaea.MedicalRecord.MedicalSendPrescriptionRequest, gaea.MedicalRecord.MedicalSendPrescriptionResponse> getSendPrescriptionMethod;
+  public static io.grpc.MethodDescriptor<gaea.MedicalRecord.OperationUpstreamPrescriptionRequest,
+      gaea.MedicalRecord.OperationUpstreamPrescriptionResponse> getSendPrescriptionMethod() {
+    io.grpc.MethodDescriptor<gaea.MedicalRecord.OperationUpstreamPrescriptionRequest, gaea.MedicalRecord.OperationUpstreamPrescriptionResponse> getSendPrescriptionMethod;
     if ((getSendPrescriptionMethod = MedicalRecordServiceGrpc.getSendPrescriptionMethod) == null) {
       synchronized (MedicalRecordServiceGrpc.class) {
         if ((getSendPrescriptionMethod = MedicalRecordServiceGrpc.getSendPrescriptionMethod) == null) {
           MedicalRecordServiceGrpc.getSendPrescriptionMethod = getSendPrescriptionMethod =
-              io.grpc.MethodDescriptor.<gaea.MedicalRecord.MedicalSendPrescriptionRequest, gaea.MedicalRecord.MedicalSendPrescriptionResponse>newBuilder()
+              io.grpc.MethodDescriptor.<gaea.MedicalRecord.OperationUpstreamPrescriptionRequest, gaea.MedicalRecord.OperationUpstreamPrescriptionResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "sendPrescription"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  gaea.MedicalRecord.MedicalSendPrescriptionRequest.getDefaultInstance()))
+                  gaea.MedicalRecord.OperationUpstreamPrescriptionRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  gaea.MedicalRecord.MedicalSendPrescriptionResponse.getDefaultInstance()))
+                  gaea.MedicalRecord.OperationUpstreamPrescriptionResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicalRecordServiceMethodDescriptorSupplier("sendPrescription"))
               .build();
         }
@@ -219,11 +219,11 @@ public final class MedicalRecordServiceGrpc {
 
     /**
      * <pre>
-     *发送处方
+     * 操作上游机构处方
      * </pre>
      */
-    public void sendPrescription(gaea.MedicalRecord.MedicalSendPrescriptionRequest request,
-        io.grpc.stub.StreamObserver<gaea.MedicalRecord.MedicalSendPrescriptionResponse> responseObserver) {
+    public void sendPrescription(gaea.MedicalRecord.OperationUpstreamPrescriptionRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicalRecord.OperationUpstreamPrescriptionResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSendPrescriptionMethod(), responseObserver);
     }
 
@@ -254,8 +254,8 @@ public final class MedicalRecordServiceGrpc {
             getSendPrescriptionMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                gaea.MedicalRecord.MedicalSendPrescriptionRequest,
-                gaea.MedicalRecord.MedicalSendPrescriptionResponse>(
+                gaea.MedicalRecord.OperationUpstreamPrescriptionRequest,
+                gaea.MedicalRecord.OperationUpstreamPrescriptionResponse>(
                   this, METHODID_SEND_PRESCRIPTION)))
           .build();
     }
@@ -310,11 +310,11 @@ public final class MedicalRecordServiceGrpc {
 
     /**
      * <pre>
-     *发送处方
+     * 操作上游机构处方
      * </pre>
      */
-    public void sendPrescription(gaea.MedicalRecord.MedicalSendPrescriptionRequest request,
-        io.grpc.stub.StreamObserver<gaea.MedicalRecord.MedicalSendPrescriptionResponse> responseObserver) {
+    public void sendPrescription(gaea.MedicalRecord.OperationUpstreamPrescriptionRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicalRecord.OperationUpstreamPrescriptionResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getSendPrescriptionMethod(), getCallOptions()), request, responseObserver);
     }
@@ -366,10 +366,10 @@ public final class MedicalRecordServiceGrpc {
 
     /**
      * <pre>
-     *发送处方
+     * 操作上游机构处方
      * </pre>
      */
-    public gaea.MedicalRecord.MedicalSendPrescriptionResponse sendPrescription(gaea.MedicalRecord.MedicalSendPrescriptionRequest request) {
+    public gaea.MedicalRecord.OperationUpstreamPrescriptionResponse sendPrescription(gaea.MedicalRecord.OperationUpstreamPrescriptionRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getSendPrescriptionMethod(), getCallOptions(), request);
     }
@@ -424,11 +424,11 @@ public final class MedicalRecordServiceGrpc {
 
     /**
      * <pre>
-     *发送处方
+     * 操作上游机构处方
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<gaea.MedicalRecord.MedicalSendPrescriptionResponse> sendPrescription(
-        gaea.MedicalRecord.MedicalSendPrescriptionRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<gaea.MedicalRecord.OperationUpstreamPrescriptionResponse> sendPrescription(
+        gaea.MedicalRecord.OperationUpstreamPrescriptionRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getSendPrescriptionMethod(), getCallOptions()), request);
     }
@@ -469,8 +469,8 @@ public final class MedicalRecordServiceGrpc {
               (io.grpc.stub.StreamObserver<gaea.MedicalRecord.AuditMedicalRecordResponse>) responseObserver);
           break;
         case METHODID_SEND_PRESCRIPTION:
-          serviceImpl.sendPrescription((gaea.MedicalRecord.MedicalSendPrescriptionRequest) request,
-              (io.grpc.stub.StreamObserver<gaea.MedicalRecord.MedicalSendPrescriptionResponse>) responseObserver);
+          serviceImpl.sendPrescription((gaea.MedicalRecord.OperationUpstreamPrescriptionRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.MedicalRecord.OperationUpstreamPrescriptionResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();

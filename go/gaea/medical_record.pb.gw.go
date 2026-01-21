@@ -134,7 +134,7 @@ func local_request_MedicalRecordService_AuditMedicalRecord_0(ctx context.Context
 }
 
 func request_MedicalRecordService_SendPrescription_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq MedicalSendPrescriptionRequest
+	var protoReq OperationUpstreamPrescriptionRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -151,7 +151,7 @@ func request_MedicalRecordService_SendPrescription_0(ctx context.Context, marsha
 }
 
 func local_request_MedicalRecordService_SendPrescription_0(ctx context.Context, marshaler runtime.Marshaler, server MedicalRecordServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq MedicalSendPrescriptionRequest
+	var protoReq OperationUpstreamPrescriptionRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -256,7 +256,7 @@ func RegisterMedicalRecordServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/gaea.MedicalRecordService/SendPrescription", runtime.WithHTTPPathPattern("/v1/sendPrescription"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/gaea.MedicalRecordService/SendPrescription", runtime.WithHTTPPathPattern("/v1/operationUpstreamPrescription"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -386,7 +386,7 @@ func RegisterMedicalRecordServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/gaea.MedicalRecordService/SendPrescription", runtime.WithHTTPPathPattern("/v1/sendPrescription"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/gaea.MedicalRecordService/SendPrescription", runtime.WithHTTPPathPattern("/v1/operationUpstreamPrescription"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -412,7 +412,7 @@ var (
 
 	pattern_MedicalRecordService_AuditMedicalRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "auditMedicalRecord"}, ""))
 
-	pattern_MedicalRecordService_SendPrescription_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "sendPrescription"}, ""))
+	pattern_MedicalRecordService_SendPrescription_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "operationUpstreamPrescription"}, ""))
 )
 
 var (
