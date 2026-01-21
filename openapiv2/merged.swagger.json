@@ -19774,7 +19774,7 @@
 		},
 		"/v1/operationUpstreamPrescription": {
 			"post": {
-				"operationId": "MedicalRecordService_sendPrescription",
+				"operationId": "MedicalRecordService_operationUpstreamPrescription",
 				"parameters": [
 					{
 						"in": "body",

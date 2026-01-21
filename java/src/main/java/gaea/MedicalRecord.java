@@ -11123,7 +11123,7 @@ public final class MedicalRecord {
       "sponse\"J\n$OperationUpstreamPrescriptionR" +
       "equest\022\n\n\002id\030\001 \001(\003\022\026\n\016operation_type\030\002 \001" +
       "(\003\"\'\n%OperationUpstreamPrescriptionRespo" +
-      "nse2\362\003\n\024MedicalRecordService\022b\n\014SubmitRe" +
+      "nse2\377\003\n\024MedicalRecordService\022b\n\014SubmitRe" +
       "view\022\031.gaea.SubmitReviewRequest\032\032.gaea.S" +
       "ubmitReviewResponse\"\033\202\323\344\223\002\025\"\020/v1/submitR" +
       "eview:\001*\022^\n\013RevokeAudit\022\030.gaea.RevokeAud" +
@@ -11131,13 +11131,13 @@ public final class MedicalRecord {
       "\344\223\002\024\"\017/v1/revokeAudit:\001*\022z\n\022AuditMedical" +
       "Record\022\037.gaea.AuditMedicalRecordRequest\032" +
       " .gaea.AuditMedicalRecordResponse\"!\202\323\344\223\002" +
-      "\033\"\026/v1/auditMedicalRecord:\001*\022\231\001\n\020sendPre" +
-      "scription\022*.gaea.OperationUpstreamPrescr" +
-      "iptionRequest\032+.gaea.OperationUpstreamPr" +
-      "escriptionResponse\",\202\323\344\223\002&\"!/v1/operatio" +
-      "nUpstreamPrescription:\001*B=\n\004gaeaB\rMedica" +
-      "lRecordZ&gitlab.yzygs.com/physician/idl/" +
-      "go/gaeab\006proto3"
+      "\033\"\026/v1/auditMedicalRecord:\001*\022\246\001\n\035operati" +
+      "onUpstreamPrescription\022*.gaea.OperationU" +
+      "pstreamPrescriptionRequest\032+.gaea.Operat" +
+      "ionUpstreamPrescriptionResponse\",\202\323\344\223\002&\"" +
+      "!/v1/operationUpstreamPrescription:\001*B=\n" +
+      "\004gaeaB\rMedicalRecordZ&gitlab.yzygs.com/p" +
+      "hysician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

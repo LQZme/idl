@@ -52,7 +52,7 @@
     "/v1/operationUpstreamPrescription": {
       "post": {
         "summary": "操作上游机构处方",
-        "operationId": "MedicalRecordService_sendPrescription",
+        "operationId": "MedicalRecordService_operationUpstreamPrescription",
         "responses": {
           "200": {
             "description": "A successful response.",
