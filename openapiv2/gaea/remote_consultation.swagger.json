@@ -793,7 +793,7 @@
         }
       }
     },
-    "gaeaDrugInfo": {
+    "gaeaDrugDetail": {
       "type": "object",
       "properties": {
         "id": {
@@ -1533,7 +1533,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/gaeaDrugInfo"
+            "$ref": "#/definitions/gaeaDrugDetail"
           },
           "title": "药材信息列表"
         }
