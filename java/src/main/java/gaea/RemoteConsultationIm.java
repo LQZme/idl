@@ -1775,16 +1775,64 @@ public final class RemoteConsultationIm {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string im_sign = 1;</code>
-     * @return The imSign.
+     * <code>string tim_user_id = 1;</code>
+     * @return The timUserId.
      */
-    java.lang.String getImSign();
+    java.lang.String getTimUserId();
     /**
-     * <code>string im_sign = 1;</code>
-     * @return The bytes for imSign.
+     * <code>string tim_user_id = 1;</code>
+     * @return The bytes for timUserId.
      */
     com.google.protobuf.ByteString
-        getImSignBytes();
+        getTimUserIdBytes();
+
+    /**
+     * <code>string user_sig = 2;</code>
+     * @return The userSig.
+     */
+    java.lang.String getUserSig();
+    /**
+     * <code>string user_sig = 2;</code>
+     * @return The bytes for userSig.
+     */
+    com.google.protobuf.ByteString
+        getUserSigBytes();
+
+    /**
+     * <code>string sdk_app_id = 3;</code>
+     * @return The sdkAppId.
+     */
+    java.lang.String getSdkAppId();
+    /**
+     * <code>string sdk_app_id = 3;</code>
+     * @return The bytes for sdkAppId.
+     */
+    com.google.protobuf.ByteString
+        getSdkAppIdBytes();
+
+    /**
+     * <code>string user_code = 4;</code>
+     * @return The userCode.
+     */
+    java.lang.String getUserCode();
+    /**
+     * <code>string user_code = 4;</code>
+     * @return The bytes for userCode.
+     */
+    com.google.protobuf.ByteString
+        getUserCodeBytes();
+
+    /**
+     * <code>string user_name = 5;</code>
+     * @return The userName.
+     */
+    java.lang.String getUserName();
+    /**
+     * <code>string user_name = 5;</code>
+     * @return The bytes for userName.
+     */
+    com.google.protobuf.ByteString
+        getUserNameBytes();
   }
   /**
    * <pre>
@@ -1803,7 +1851,11 @@ public final class RemoteConsultationIm {
       super(builder);
     }
     private GetImSignResponse() {
-      imSign_ = "";
+      timUserId_ = "";
+      userSig_ = "";
+      sdkAppId_ = "";
+      userCode_ = "";
+      userName_ = "";
     }
 
     @java.lang.Override
@@ -1826,39 +1878,195 @@ public final class RemoteConsultationIm {
               gaea.RemoteConsultationIm.GetImSignResponse.class, gaea.RemoteConsultationIm.GetImSignResponse.Builder.class);
     }
 
-    public static final int IM_SIGN_FIELD_NUMBER = 1;
+    public static final int TIM_USER_ID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object imSign_ = "";
+    private volatile java.lang.Object timUserId_ = "";
     /**
-     * <code>string im_sign = 1;</code>
-     * @return The imSign.
+     * <code>string tim_user_id = 1;</code>
+     * @return The timUserId.
      */
     @java.lang.Override
-    public java.lang.String getImSign() {
-      java.lang.Object ref = imSign_;
+    public java.lang.String getTimUserId() {
+      java.lang.Object ref = timUserId_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        imSign_ = s;
+        timUserId_ = s;
         return s;
       }
     }
     /**
-     * <code>string im_sign = 1;</code>
-     * @return The bytes for imSign.
+     * <code>string tim_user_id = 1;</code>
+     * @return The bytes for timUserId.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getImSignBytes() {
-      java.lang.Object ref = imSign_;
+        getTimUserIdBytes() {
+      java.lang.Object ref = timUserId_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        imSign_ = b;
+        timUserId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int USER_SIG_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userSig_ = "";
+    /**
+     * <code>string user_sig = 2;</code>
+     * @return The userSig.
+     */
+    @java.lang.Override
+    public java.lang.String getUserSig() {
+      java.lang.Object ref = userSig_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userSig_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string user_sig = 2;</code>
+     * @return The bytes for userSig.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserSigBytes() {
+      java.lang.Object ref = userSig_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userSig_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SDK_APP_ID_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object sdkAppId_ = "";
+    /**
+     * <code>string sdk_app_id = 3;</code>
+     * @return The sdkAppId.
+     */
+    @java.lang.Override
+    public java.lang.String getSdkAppId() {
+      java.lang.Object ref = sdkAppId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        sdkAppId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string sdk_app_id = 3;</code>
+     * @return The bytes for sdkAppId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSdkAppIdBytes() {
+      java.lang.Object ref = sdkAppId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        sdkAppId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int USER_CODE_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userCode_ = "";
+    /**
+     * <code>string user_code = 4;</code>
+     * @return The userCode.
+     */
+    @java.lang.Override
+    public java.lang.String getUserCode() {
+      java.lang.Object ref = userCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string user_code = 4;</code>
+     * @return The bytes for userCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserCodeBytes() {
+      java.lang.Object ref = userCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int USER_NAME_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userName_ = "";
+    /**
+     * <code>string user_name = 5;</code>
+     * @return The userName.
+     */
+    @java.lang.Override
+    public java.lang.String getUserName() {
+      java.lang.Object ref = userName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string user_name = 5;</code>
+     * @return The bytes for userName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserNameBytes() {
+      java.lang.Object ref = userName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -1879,8 +2087,20 @@ public final class RemoteConsultationIm {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imSign_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, imSign_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(timUserId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, timUserId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userSig_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, userSig_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sdkAppId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, sdkAppId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, userCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, userName_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1891,8 +2111,20 @@ public final class RemoteConsultationIm {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imSign_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, imSign_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(timUserId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, timUserId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userSig_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, userSig_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sdkAppId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, sdkAppId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, userCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, userName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1909,8 +2141,16 @@ public final class RemoteConsultationIm {
       }
       gaea.RemoteConsultationIm.GetImSignResponse other = (gaea.RemoteConsultationIm.GetImSignResponse) obj;
 
-      if (!getImSign()
-          .equals(other.getImSign())) return false;
+      if (!getTimUserId()
+          .equals(other.getTimUserId())) return false;
+      if (!getUserSig()
+          .equals(other.getUserSig())) return false;
+      if (!getSdkAppId()
+          .equals(other.getSdkAppId())) return false;
+      if (!getUserCode()
+          .equals(other.getUserCode())) return false;
+      if (!getUserName()
+          .equals(other.getUserName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1922,8 +2162,16 @@ public final class RemoteConsultationIm {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + IM_SIGN_FIELD_NUMBER;
-      hash = (53 * hash) + getImSign().hashCode();
+      hash = (37 * hash) + TIM_USER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTimUserId().hashCode();
+      hash = (37 * hash) + USER_SIG_FIELD_NUMBER;
+      hash = (53 * hash) + getUserSig().hashCode();
+      hash = (37 * hash) + SDK_APP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSdkAppId().hashCode();
+      hash = (37 * hash) + USER_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getUserCode().hashCode();
+      hash = (37 * hash) + USER_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getUserName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2059,7 +2307,11 @@ public final class RemoteConsultationIm {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        imSign_ = "";
+        timUserId_ = "";
+        userSig_ = "";
+        sdkAppId_ = "";
+        userCode_ = "";
+        userName_ = "";
         return this;
       }
 
@@ -2094,7 +2346,19 @@ public final class RemoteConsultationIm {
       private void buildPartial0(gaea.RemoteConsultationIm.GetImSignResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.imSign_ = imSign_;
+          result.timUserId_ = timUserId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.userSig_ = userSig_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.sdkAppId_ = sdkAppId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.userCode_ = userCode_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.userName_ = userName_;
         }
       }
 
@@ -2142,9 +2406,29 @@ public final class RemoteConsultationIm {
 
       public Builder mergeFrom(gaea.RemoteConsultationIm.GetImSignResponse other) {
         if (other == gaea.RemoteConsultationIm.GetImSignResponse.getDefaultInstance()) return this;
-        if (!other.getImSign().isEmpty()) {
-          imSign_ = other.imSign_;
+        if (!other.getTimUserId().isEmpty()) {
+          timUserId_ = other.timUserId_;
           bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getUserSig().isEmpty()) {
+          userSig_ = other.userSig_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getSdkAppId().isEmpty()) {
+          sdkAppId_ = other.sdkAppId_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getUserCode().isEmpty()) {
+          userCode_ = other.userCode_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getUserName().isEmpty()) {
+          userName_ = other.userName_;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -2174,10 +2458,30 @@ public final class RemoteConsultationIm {
                 done = true;
                 break;
               case 10: {
-                imSign_ = input.readStringRequireUtf8();
+                timUserId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 18: {
+                userSig_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                sdkAppId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                userCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                userName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2195,74 +2499,362 @@ public final class RemoteConsultationIm {
       }
       private int bitField0_;
 
-      private java.lang.Object imSign_ = "";
+      private java.lang.Object timUserId_ = "";
       /**
-       * <code>string im_sign = 1;</code>
-       * @return The imSign.
+       * <code>string tim_user_id = 1;</code>
+       * @return The timUserId.
        */
-      public java.lang.String getImSign() {
-        java.lang.Object ref = imSign_;
+      public java.lang.String getTimUserId() {
+        java.lang.Object ref = timUserId_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          imSign_ = s;
+          timUserId_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string im_sign = 1;</code>
-       * @return The bytes for imSign.
+       * <code>string tim_user_id = 1;</code>
+       * @return The bytes for timUserId.
        */
       public com.google.protobuf.ByteString
-          getImSignBytes() {
-        java.lang.Object ref = imSign_;
+          getTimUserIdBytes() {
+        java.lang.Object ref = timUserId_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          imSign_ = b;
+          timUserId_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string im_sign = 1;</code>
-       * @param value The imSign to set.
+       * <code>string tim_user_id = 1;</code>
+       * @param value The timUserId to set.
        * @return This builder for chaining.
        */
-      public Builder setImSign(
+      public Builder setTimUserId(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        imSign_ = value;
+        timUserId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string im_sign = 1;</code>
+       * <code>string tim_user_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearImSign() {
-        imSign_ = getDefaultInstance().getImSign();
+      public Builder clearTimUserId() {
+        timUserId_ = getDefaultInstance().getTimUserId();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
-       * <code>string im_sign = 1;</code>
-       * @param value The bytes for imSign to set.
+       * <code>string tim_user_id = 1;</code>
+       * @param value The bytes for timUserId to set.
        * @return This builder for chaining.
        */
-      public Builder setImSignBytes(
+      public Builder setTimUserIdBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        imSign_ = value;
+        timUserId_ = value;
         bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object userSig_ = "";
+      /**
+       * <code>string user_sig = 2;</code>
+       * @return The userSig.
+       */
+      public java.lang.String getUserSig() {
+        java.lang.Object ref = userSig_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userSig_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string user_sig = 2;</code>
+       * @return The bytes for userSig.
+       */
+      public com.google.protobuf.ByteString
+          getUserSigBytes() {
+        java.lang.Object ref = userSig_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userSig_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string user_sig = 2;</code>
+       * @param value The userSig to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserSig(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        userSig_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string user_sig = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserSig() {
+        userSig_ = getDefaultInstance().getUserSig();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string user_sig = 2;</code>
+       * @param value The bytes for userSig to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserSigBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userSig_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object sdkAppId_ = "";
+      /**
+       * <code>string sdk_app_id = 3;</code>
+       * @return The sdkAppId.
+       */
+      public java.lang.String getSdkAppId() {
+        java.lang.Object ref = sdkAppId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          sdkAppId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string sdk_app_id = 3;</code>
+       * @return The bytes for sdkAppId.
+       */
+      public com.google.protobuf.ByteString
+          getSdkAppIdBytes() {
+        java.lang.Object ref = sdkAppId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          sdkAppId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string sdk_app_id = 3;</code>
+       * @param value The sdkAppId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSdkAppId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        sdkAppId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string sdk_app_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSdkAppId() {
+        sdkAppId_ = getDefaultInstance().getSdkAppId();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string sdk_app_id = 3;</code>
+       * @param value The bytes for sdkAppId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSdkAppIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        sdkAppId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object userCode_ = "";
+      /**
+       * <code>string user_code = 4;</code>
+       * @return The userCode.
+       */
+      public java.lang.String getUserCode() {
+        java.lang.Object ref = userCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string user_code = 4;</code>
+       * @return The bytes for userCode.
+       */
+      public com.google.protobuf.ByteString
+          getUserCodeBytes() {
+        java.lang.Object ref = userCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string user_code = 4;</code>
+       * @param value The userCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        userCode_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string user_code = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserCode() {
+        userCode_ = getDefaultInstance().getUserCode();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string user_code = 4;</code>
+       * @param value The bytes for userCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userCode_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object userName_ = "";
+      /**
+       * <code>string user_name = 5;</code>
+       * @return The userName.
+       */
+      public java.lang.String getUserName() {
+        java.lang.Object ref = userName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string user_name = 5;</code>
+       * @return The bytes for userName.
+       */
+      public com.google.protobuf.ByteString
+          getUserNameBytes() {
+        java.lang.Object ref = userName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string user_name = 5;</code>
+       * @param value The userName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        userName_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string user_name = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserName() {
+        userName_ = getDefaultInstance().getUserName();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string user_name = 5;</code>
+       * @param value The bytes for userName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userName_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -11645,8 +12237,10 @@ public final class RemoteConsultationIm {
       "r_name\030\002 \001(\t\022\034\n\024login_mechanism_code\030\003 \001" +
       "(\t\022\034\n\024login_mechanism_name\030\004 \001(\t\"E\n\020GetI" +
       "mSignRequest\0221\n\022im_login_user_info\030\001 \001(\013" +
-      "2\025.gaea.ImLoginUserInfo\"$\n\021GetImSignResp" +
-      "onse\022\017\n\007im_sign\030\001 \001(\t\"f\n\030StartConsultati" +
+      "2\025.gaea.ImLoginUserInfo\"t\n\021GetImSignResp" +
+      "onse\022\023\n\013tim_user_id\030\001 \001(\t\022\020\n\010user_sig\030\002 " +
+      "\001(\t\022\022\n\nsdk_app_id\030\003 \001(\t\022\021\n\tuser_code\030\004 \001" +
+      "(\t\022\021\n\tuser_name\030\005 \001(\t\"f\n\030StartConsultati" +
       "onRequest\0221\n\022im_login_user_info\030\001 \001(\0132\025." +
       "gaea.ImLoginUserInfo\022\027\n\017consultation_id\030" +
       "\002 \001(\t\"+\n\031StartConsultationResponse\022\016\n\006re" +
@@ -11732,7 +12326,7 @@ public final class RemoteConsultationIm {
     internal_static_gaea_GetImSignResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetImSignResponse_descriptor,
-        new java.lang.String[] { "ImSign", });
+        new java.lang.String[] { "TimUserId", "UserSig", "SdkAppId", "UserCode", "UserName", });
     internal_static_gaea_StartConsultationRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_gaea_StartConsultationRequest_fieldAccessorTable = new

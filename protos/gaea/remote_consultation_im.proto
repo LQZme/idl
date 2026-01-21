@@ -99,7 +99,16 @@ message GetImSignRequest {
 
 // 获取IM签名响应
 message GetImSignResponse {
-  string im_sign = 1;
+  // tim的userId
+  string tim_user_id = 1;
+  // 秘钥
+  string user_sig = 2;
+  // 腾讯sdkAppId
+  int64 sdk_app_id = 3;
+  // 用户code
+  string user_code = 4;
+  // 用户名称
+  string user_name = 5;
 }
 
 // 开始会诊请求
