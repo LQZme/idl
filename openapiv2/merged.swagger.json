@@ -21732,6 +21732,39 @@
 				]
 			}
 		},
+		"/v1/remoteConsultation/confirmConsultationSummary": {
+			"post": {
+				"operationId": "RemoteConsultationService_ConfirmConsultationSummary",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaConfirmConsultationSummaryRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaConfirmConsultationSummaryResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "会诊参与端 确认会诊小结",
+				"tags": [
+					"RemoteConsultationService"
+				]
+			}
+		},
 		"/v1/remoteConsultation/existUnfinishedConsultation/{outpatient_no}": {
 			"get": {
 				"operationId": "RemoteConsultationService_ExistUnfinishedConsultation",
