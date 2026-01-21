@@ -666,8 +666,6 @@ func (m *JoinConsultationRequest) validate(all bool) error {
 
 	// no validation rules for ConsultationId
 
-	// no validation rules for DoctorId
-
 	if len(errors) > 0 {
 		return JoinConsultationRequestMultiError(errors)
 	}

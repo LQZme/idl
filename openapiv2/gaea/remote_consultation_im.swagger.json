@@ -431,9 +431,6 @@
         },
         "consultation_id": {
           "type": "string"
-        },
-        "doctor_id": {
-          "type": "string"
         }
       },
       "title": "加入会诊请求"
@@ -481,12 +478,6 @@
         },
         "consultation_id": {
           "type": "string"
-        },
-        "doctor_ids": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
         }
       },
       "title": "开始会诊请求"
