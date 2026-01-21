@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/v1/remoteConsultationIm/confirmConsultationSummary": {
+      "post": {
+        "summary": "确认会诊小结",
+        "operationId": "RemoteConsultationImService_ConfirmConsultationSummary",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaConfirmConsultationSummaryResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaConfirmConsultationSummaryRequest"
+            }
+          }
+        ],
+        "tags": [
+          "RemoteConsultationImService"
+        ]
+      }
+    },
     "/v1/remoteConsultationIm/endConsultation": {
       "post": {
         "summary": "结束会诊",
@@ -182,6 +215,7 @@
           },
           {
             "name": "consultation_id",
+            "description": "会诊ID",
             "in": "query",
             "required": false,
             "type": "string"
@@ -293,6 +327,27 @@
     }
   },
   "definitions": {
+    "gaeaConfirmConsultationSummaryRequest": {
+      "type": "object",
+      "properties": {
+        "im_login_user_info": {
+          "$ref": "#/definitions/gaeaImLoginUserInfo"
+        },
+        "consultation_id": {
+          "type": "string"
+        }
+      },
+      "title": "确认会诊小结请求"
+    },
+    "gaeaConfirmConsultationSummaryResponse": {
+      "type": "object",
+      "properties": {
+        "success": {
+          "type": "boolean"
+        }
+      },
+      "title": "确认会诊小结响应"
+    },
     "gaeaEndConsultationRequest": {
       "type": "object",
       "properties": {
@@ -340,7 +395,8 @@
       "properties": {
         "status": {
           "type": "integer",
-          "format": "int32"
+          "format": "int32",
+          "title": "会诊小结确认状态(1:未确认,2:已确认)"
         }
       },
       "title": "获取会诊小结确认状态响应"
@@ -398,10 +454,12 @@
           "$ref": "#/definitions/gaeaImLoginUserInfo"
         },
         "consultation_id": {
-          "type": "string"
+          "type": "string",
+          "title": "会诊id"
         },
         "consultation_summary": {
-          "type": "string"
+          "type": "string",
+          "title": "会诊小结内容"
         }
       },
       "title": "发送会诊小结请求"

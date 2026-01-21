@@ -22767,6 +22767,39 @@
 				]
 			}
 		},
+		"/v1/remoteConsultationIm/confirmConsultationSummary": {
+			"post": {
+				"operationId": "RemoteConsultationImService_ConfirmConsultationSummary",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaConfirmConsultationSummaryRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaConfirmConsultationSummaryResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "确认会诊小结",
+				"tags": [
+					"RemoteConsultationImService"
+				]
+			}
+		},
 		"/v1/remoteConsultationIm/endConsultation": {
 			"post": {
 				"operationId": "RemoteConsultationImService_EndConsultation",
@@ -22917,6 +22950,7 @@
 						"type": "string"
 					},
 					{
+						"description": "会诊ID",
 						"in": "query",
 						"name": "consultation_id",
 						"required": false,
@@ -37177,6 +37211,27 @@
 			},
 			"type": "object"
 		},
+		"gaeaConfirmConsultationSummaryRequest": {
+			"properties": {
+				"consultation_id": {
+					"type": "string"
+				},
+				"im_login_user_info": {
+					"$ref": "#/definitions/gaeaImLoginUserInfo"
+				}
+			},
+			"title": "确认会诊小结请求",
+			"type": "object"
+		},
+		"gaeaConfirmConsultationSummaryResponse": {
+			"properties": {
+				"success": {
+					"type": "boolean"
+				}
+			},
+			"title": "确认会诊小结响应",
+			"type": "object"
+		},
 		"gaeaConsultationMechanismList": {
 			"properties": {
 				"mechanism_code": {
@@ -37499,6 +37554,7 @@
 			"properties": {
 				"status": {
 					"format": "int32",
+					"title": "会诊小结确认状态(1:未确认,2:已确认)",
 					"type": "integer"
 				}
 			},
@@ -40494,9 +40550,11 @@
 		"gaeaSendConsultationSummaryRequest": {
 			"properties": {
 				"consultation_id": {
+					"title": "会诊id",
 					"type": "string"
 				},
 				"consultation_summary": {
+					"title": "会诊小结内容",
 					"type": "string"
 				},
 				"im_login_user_info": {

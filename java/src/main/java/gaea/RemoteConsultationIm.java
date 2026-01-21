@@ -6660,11 +6660,19 @@ public final class RemoteConsultationIm {
     gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder();
 
     /**
+     * <pre>
+     * 会诊ID
+     * </pre>
+     *
      * <code>string consultation_id = 2;</code>
      * @return The consultationId.
      */
     java.lang.String getConsultationId();
     /**
+     * <pre>
+     * 会诊ID
+     * </pre>
+     *
      * <code>string consultation_id = 2;</code>
      * @return The bytes for consultationId.
      */
@@ -6741,6 +6749,10 @@ public final class RemoteConsultationIm {
     @SuppressWarnings("serial")
     private volatile java.lang.Object consultationId_ = "";
     /**
+     * <pre>
+     * 会诊ID
+     * </pre>
+     *
      * <code>string consultation_id = 2;</code>
      * @return The consultationId.
      */
@@ -6758,6 +6770,10 @@ public final class RemoteConsultationIm {
       }
     }
     /**
+     * <pre>
+     * 会诊ID
+     * </pre>
+     *
      * <code>string consultation_id = 2;</code>
      * @return The bytes for consultationId.
      */
@@ -7263,6 +7279,10 @@ public final class RemoteConsultationIm {
 
       private java.lang.Object consultationId_ = "";
       /**
+       * <pre>
+       * 会诊ID
+       * </pre>
+       *
        * <code>string consultation_id = 2;</code>
        * @return The consultationId.
        */
@@ -7279,6 +7299,10 @@ public final class RemoteConsultationIm {
         }
       }
       /**
+       * <pre>
+       * 会诊ID
+       * </pre>
+       *
        * <code>string consultation_id = 2;</code>
        * @return The bytes for consultationId.
        */
@@ -7296,6 +7320,10 @@ public final class RemoteConsultationIm {
         }
       }
       /**
+       * <pre>
+       * 会诊ID
+       * </pre>
+       *
        * <code>string consultation_id = 2;</code>
        * @param value The consultationId to set.
        * @return This builder for chaining.
@@ -7309,6 +7337,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * 会诊ID
+       * </pre>
+       *
        * <code>string consultation_id = 2;</code>
        * @return This builder for chaining.
        */
@@ -7319,6 +7351,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * 会诊ID
+       * </pre>
+       *
        * <code>string consultation_id = 2;</code>
        * @param value The bytes for consultationId to set.
        * @return This builder for chaining.
@@ -7401,6 +7437,10 @@ public final class RemoteConsultationIm {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * 会诊小结确认状态(1:未确认,2:已确认)
+     * </pre>
+     *
      * <code>int32 status = 1;</code>
      * @return The status.
      */
@@ -7448,6 +7488,10 @@ public final class RemoteConsultationIm {
     public static final int STATUS_FIELD_NUMBER = 1;
     private int status_ = 0;
     /**
+     * <pre>
+     * 会诊小结确认状态(1:未确认,2:已确认)
+     * </pre>
+     *
      * <code>int32 status = 1;</code>
      * @return The status.
      */
@@ -7787,6 +7831,10 @@ public final class RemoteConsultationIm {
 
       private int status_ ;
       /**
+       * <pre>
+       * 会诊小结确认状态(1:未确认,2:已确认)
+       * </pre>
+       *
        * <code>int32 status = 1;</code>
        * @return The status.
        */
@@ -7795,6 +7843,10 @@ public final class RemoteConsultationIm {
         return status_;
       }
       /**
+       * <pre>
+       * 会诊小结确认状态(1:未确认,2:已确认)
+       * </pre>
+       *
        * <code>int32 status = 1;</code>
        * @param value The status to set.
        * @return This builder for chaining.
@@ -7807,6 +7859,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * 会诊小结确认状态(1:未确认,2:已确认)
+       * </pre>
+       *
        * <code>int32 status = 1;</code>
        * @return This builder for chaining.
        */
@@ -9168,11 +9224,19 @@ public final class RemoteConsultationIm {
     gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder();
 
     /**
+     * <pre>
+     * 会诊id
+     * </pre>
+     *
      * <code>string consultation_id = 2;</code>
      * @return The consultationId.
      */
     java.lang.String getConsultationId();
     /**
+     * <pre>
+     * 会诊id
+     * </pre>
+     *
      * <code>string consultation_id = 2;</code>
      * @return The bytes for consultationId.
      */
@@ -9180,11 +9244,19 @@ public final class RemoteConsultationIm {
         getConsultationIdBytes();
 
     /**
+     * <pre>
+     * 会诊小结内容
+     * </pre>
+     *
      * <code>string consultation_summary = 3;</code>
      * @return The consultationSummary.
      */
     java.lang.String getConsultationSummary();
     /**
+     * <pre>
+     * 会诊小结内容
+     * </pre>
+     *
      * <code>string consultation_summary = 3;</code>
      * @return The bytes for consultationSummary.
      */
@@ -9262,6 +9334,10 @@ public final class RemoteConsultationIm {
     @SuppressWarnings("serial")
     private volatile java.lang.Object consultationId_ = "";
     /**
+     * <pre>
+     * 会诊id
+     * </pre>
+     *
      * <code>string consultation_id = 2;</code>
      * @return The consultationId.
      */
@@ -9279,6 +9355,10 @@ public final class RemoteConsultationIm {
       }
     }
     /**
+     * <pre>
+     * 会诊id
+     * </pre>
+     *
      * <code>string consultation_id = 2;</code>
      * @return The bytes for consultationId.
      */
@@ -9301,6 +9381,10 @@ public final class RemoteConsultationIm {
     @SuppressWarnings("serial")
     private volatile java.lang.Object consultationSummary_ = "";
     /**
+     * <pre>
+     * 会诊小结内容
+     * </pre>
+     *
      * <code>string consultation_summary = 3;</code>
      * @return The consultationSummary.
      */
@@ -9318,6 +9402,10 @@ public final class RemoteConsultationIm {
       }
     }
     /**
+     * <pre>
+     * 会诊小结内容
+     * </pre>
+     *
      * <code>string consultation_summary = 3;</code>
      * @return The bytes for consultationSummary.
      */
@@ -9847,6 +9935,10 @@ public final class RemoteConsultationIm {
 
       private java.lang.Object consultationId_ = "";
       /**
+       * <pre>
+       * 会诊id
+       * </pre>
+       *
        * <code>string consultation_id = 2;</code>
        * @return The consultationId.
        */
@@ -9863,6 +9955,10 @@ public final class RemoteConsultationIm {
         }
       }
       /**
+       * <pre>
+       * 会诊id
+       * </pre>
+       *
        * <code>string consultation_id = 2;</code>
        * @return The bytes for consultationId.
        */
@@ -9880,6 +9976,10 @@ public final class RemoteConsultationIm {
         }
       }
       /**
+       * <pre>
+       * 会诊id
+       * </pre>
+       *
        * <code>string consultation_id = 2;</code>
        * @param value The consultationId to set.
        * @return This builder for chaining.
@@ -9893,6 +9993,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * 会诊id
+       * </pre>
+       *
        * <code>string consultation_id = 2;</code>
        * @return This builder for chaining.
        */
@@ -9903,6 +10007,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * 会诊id
+       * </pre>
+       *
        * <code>string consultation_id = 2;</code>
        * @param value The bytes for consultationId to set.
        * @return This builder for chaining.
@@ -9919,6 +10027,10 @@ public final class RemoteConsultationIm {
 
       private java.lang.Object consultationSummary_ = "";
       /**
+       * <pre>
+       * 会诊小结内容
+       * </pre>
+       *
        * <code>string consultation_summary = 3;</code>
        * @return The consultationSummary.
        */
@@ -9935,6 +10047,10 @@ public final class RemoteConsultationIm {
         }
       }
       /**
+       * <pre>
+       * 会诊小结内容
+       * </pre>
+       *
        * <code>string consultation_summary = 3;</code>
        * @return The bytes for consultationSummary.
        */
@@ -9952,6 +10068,10 @@ public final class RemoteConsultationIm {
         }
       }
       /**
+       * <pre>
+       * 会诊小结内容
+       * </pre>
+       *
        * <code>string consultation_summary = 3;</code>
        * @param value The consultationSummary to set.
        * @return This builder for chaining.
@@ -9965,6 +10085,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * 会诊小结内容
+       * </pre>
+       *
        * <code>string consultation_summary = 3;</code>
        * @return This builder for chaining.
        */
@@ -9975,6 +10099,10 @@ public final class RemoteConsultationIm {
         return this;
       }
       /**
+       * <pre>
+       * 会诊小结内容
+       * </pre>
+       *
        * <code>string consultation_summary = 3;</code>
        * @param value The bytes for consultationSummary to set.
        * @return This builder for chaining.
@@ -10537,6 +10665,1247 @@ public final class RemoteConsultationIm {
 
   }
 
+  public interface ConfirmConsultationSummaryRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.ConfirmConsultationSummaryRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return Whether the imLoginUserInfo field is set.
+     */
+    boolean hasImLoginUserInfo();
+    /**
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return The imLoginUserInfo.
+     */
+    gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo();
+    /**
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     */
+    gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder();
+
+    /**
+     * <code>string consultation_id = 2;</code>
+     * @return The consultationId.
+     */
+    java.lang.String getConsultationId();
+    /**
+     * <code>string consultation_id = 2;</code>
+     * @return The bytes for consultationId.
+     */
+    com.google.protobuf.ByteString
+        getConsultationIdBytes();
+  }
+  /**
+   * <pre>
+   * 确认会诊小结请求
+   * </pre>
+   *
+   * Protobuf type {@code gaea.ConfirmConsultationSummaryRequest}
+   */
+  public static final class ConfirmConsultationSummaryRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.ConfirmConsultationSummaryRequest)
+      ConfirmConsultationSummaryRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ConfirmConsultationSummaryRequest.newBuilder() to construct.
+    private ConfirmConsultationSummaryRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ConfirmConsultationSummaryRequest() {
+      consultationId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ConfirmConsultationSummaryRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.RemoteConsultationIm.internal_static_gaea_ConfirmConsultationSummaryRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.RemoteConsultationIm.internal_static_gaea_ConfirmConsultationSummaryRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest.class, gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest.Builder.class);
+    }
+
+    public static final int IM_LOGIN_USER_INFO_FIELD_NUMBER = 1;
+    private gaea.RemoteConsultationIm.ImLoginUserInfo imLoginUserInfo_;
+    /**
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return Whether the imLoginUserInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasImLoginUserInfo() {
+      return imLoginUserInfo_ != null;
+    }
+    /**
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     * @return The imLoginUserInfo.
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo() {
+      return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
+    }
+    /**
+     * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder() {
+      return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
+    }
+
+    public static final int CONSULTATION_ID_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object consultationId_ = "";
+    /**
+     * <code>string consultation_id = 2;</code>
+     * @return The consultationId.
+     */
+    @java.lang.Override
+    public java.lang.String getConsultationId() {
+      java.lang.Object ref = consultationId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        consultationId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string consultation_id = 2;</code>
+     * @return The bytes for consultationId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getConsultationIdBytes() {
+      java.lang.Object ref = consultationId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        consultationId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (imLoginUserInfo_ != null) {
+        output.writeMessage(1, getImLoginUserInfo());
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(consultationId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, consultationId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (imLoginUserInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getImLoginUserInfo());
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(consultationId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, consultationId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest)) {
+        return super.equals(obj);
+      }
+      gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest other = (gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest) obj;
+
+      if (hasImLoginUserInfo() != other.hasImLoginUserInfo()) return false;
+      if (hasImLoginUserInfo()) {
+        if (!getImLoginUserInfo()
+            .equals(other.getImLoginUserInfo())) return false;
+      }
+      if (!getConsultationId()
+          .equals(other.getConsultationId())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasImLoginUserInfo()) {
+        hash = (37 * hash) + IM_LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getImLoginUserInfo().hashCode();
+      }
+      hash = (37 * hash) + CONSULTATION_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getConsultationId().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 确认会诊小结请求
+     * </pre>
+     *
+     * Protobuf type {@code gaea.ConfirmConsultationSummaryRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.ConfirmConsultationSummaryRequest)
+        gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.RemoteConsultationIm.internal_static_gaea_ConfirmConsultationSummaryRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.RemoteConsultationIm.internal_static_gaea_ConfirmConsultationSummaryRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest.class, gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest.Builder.class);
+      }
+
+      // Construct using gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        imLoginUserInfo_ = null;
+        if (imLoginUserInfoBuilder_ != null) {
+          imLoginUserInfoBuilder_.dispose();
+          imLoginUserInfoBuilder_ = null;
+        }
+        consultationId_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.RemoteConsultationIm.internal_static_gaea_ConfirmConsultationSummaryRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest getDefaultInstanceForType() {
+        return gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest build() {
+        gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest buildPartial() {
+        gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest result = new gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.imLoginUserInfo_ = imLoginUserInfoBuilder_ == null
+              ? imLoginUserInfo_
+              : imLoginUserInfoBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.consultationId_ = consultationId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest) {
+          return mergeFrom((gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest other) {
+        if (other == gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest.getDefaultInstance()) return this;
+        if (other.hasImLoginUserInfo()) {
+          mergeImLoginUserInfo(other.getImLoginUserInfo());
+        }
+        if (!other.getConsultationId().isEmpty()) {
+          consultationId_ = other.consultationId_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getImLoginUserInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                consultationId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private gaea.RemoteConsultationIm.ImLoginUserInfo imLoginUserInfo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder> imLoginUserInfoBuilder_;
+      /**
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       * @return Whether the imLoginUserInfo field is set.
+       */
+      public boolean hasImLoginUserInfo() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       * @return The imLoginUserInfo.
+       */
+      public gaea.RemoteConsultationIm.ImLoginUserInfo getImLoginUserInfo() {
+        if (imLoginUserInfoBuilder_ == null) {
+          return imLoginUserInfo_ == null ? gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
+        } else {
+          return imLoginUserInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       */
+      public Builder setImLoginUserInfo(gaea.RemoteConsultationIm.ImLoginUserInfo value) {
+        if (imLoginUserInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          imLoginUserInfo_ = value;
+        } else {
+          imLoginUserInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       */
+      public Builder setImLoginUserInfo(
+          gaea.RemoteConsultationIm.ImLoginUserInfo.Builder builderForValue) {
+        if (imLoginUserInfoBuilder_ == null) {
+          imLoginUserInfo_ = builderForValue.build();
+        } else {
+          imLoginUserInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       */
+      public Builder mergeImLoginUserInfo(gaea.RemoteConsultationIm.ImLoginUserInfo value) {
+        if (imLoginUserInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            imLoginUserInfo_ != null &&
+            imLoginUserInfo_ != gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance()) {
+            getImLoginUserInfoBuilder().mergeFrom(value);
+          } else {
+            imLoginUserInfo_ = value;
+          }
+        } else {
+          imLoginUserInfoBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       */
+      public Builder clearImLoginUserInfo() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        imLoginUserInfo_ = null;
+        if (imLoginUserInfoBuilder_ != null) {
+          imLoginUserInfoBuilder_.dispose();
+          imLoginUserInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       */
+      public gaea.RemoteConsultationIm.ImLoginUserInfo.Builder getImLoginUserInfoBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getImLoginUserInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       */
+      public gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder getImLoginUserInfoOrBuilder() {
+        if (imLoginUserInfoBuilder_ != null) {
+          return imLoginUserInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return imLoginUserInfo_ == null ?
+              gaea.RemoteConsultationIm.ImLoginUserInfo.getDefaultInstance() : imLoginUserInfo_;
+        }
+      }
+      /**
+       * <code>.gaea.ImLoginUserInfo im_login_user_info = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder> 
+          getImLoginUserInfoFieldBuilder() {
+        if (imLoginUserInfoBuilder_ == null) {
+          imLoginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultationIm.ImLoginUserInfo, gaea.RemoteConsultationIm.ImLoginUserInfo.Builder, gaea.RemoteConsultationIm.ImLoginUserInfoOrBuilder>(
+                  getImLoginUserInfo(),
+                  getParentForChildren(),
+                  isClean());
+          imLoginUserInfo_ = null;
+        }
+        return imLoginUserInfoBuilder_;
+      }
+
+      private java.lang.Object consultationId_ = "";
+      /**
+       * <code>string consultation_id = 2;</code>
+       * @return The consultationId.
+       */
+      public java.lang.String getConsultationId() {
+        java.lang.Object ref = consultationId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          consultationId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string consultation_id = 2;</code>
+       * @return The bytes for consultationId.
+       */
+      public com.google.protobuf.ByteString
+          getConsultationIdBytes() {
+        java.lang.Object ref = consultationId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          consultationId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string consultation_id = 2;</code>
+       * @param value The consultationId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConsultationId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        consultationId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string consultation_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearConsultationId() {
+        consultationId_ = getDefaultInstance().getConsultationId();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string consultation_id = 2;</code>
+       * @param value The bytes for consultationId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConsultationIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        consultationId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.ConfirmConsultationSummaryRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.ConfirmConsultationSummaryRequest)
+    private static final gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest();
+    }
+
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ConfirmConsultationSummaryRequest>
+        PARSER = new com.google.protobuf.AbstractParser<ConfirmConsultationSummaryRequest>() {
+      @java.lang.Override
+      public ConfirmConsultationSummaryRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ConfirmConsultationSummaryRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ConfirmConsultationSummaryRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ConfirmConsultationSummaryResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.ConfirmConsultationSummaryResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>bool success = 1;</code>
+     * @return The success.
+     */
+    boolean getSuccess();
+  }
+  /**
+   * <pre>
+   * 确认会诊小结响应
+   * </pre>
+   *
+   * Protobuf type {@code gaea.ConfirmConsultationSummaryResponse}
+   */
+  public static final class ConfirmConsultationSummaryResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.ConfirmConsultationSummaryResponse)
+      ConfirmConsultationSummaryResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ConfirmConsultationSummaryResponse.newBuilder() to construct.
+    private ConfirmConsultationSummaryResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ConfirmConsultationSummaryResponse() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ConfirmConsultationSummaryResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.RemoteConsultationIm.internal_static_gaea_ConfirmConsultationSummaryResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.RemoteConsultationIm.internal_static_gaea_ConfirmConsultationSummaryResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse.class, gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse.Builder.class);
+    }
+
+    public static final int SUCCESS_FIELD_NUMBER = 1;
+    private boolean success_ = false;
+    /**
+     * <code>bool success = 1;</code>
+     * @return The success.
+     */
+    @java.lang.Override
+    public boolean getSuccess() {
+      return success_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (success_ != false) {
+        output.writeBool(1, success_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (success_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, success_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse)) {
+        return super.equals(obj);
+      }
+      gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse other = (gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse) obj;
+
+      if (getSuccess()
+          != other.getSuccess()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SUCCESS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getSuccess());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 确认会诊小结响应
+     * </pre>
+     *
+     * Protobuf type {@code gaea.ConfirmConsultationSummaryResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.ConfirmConsultationSummaryResponse)
+        gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.RemoteConsultationIm.internal_static_gaea_ConfirmConsultationSummaryResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.RemoteConsultationIm.internal_static_gaea_ConfirmConsultationSummaryResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse.class, gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse.Builder.class);
+      }
+
+      // Construct using gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        success_ = false;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.RemoteConsultationIm.internal_static_gaea_ConfirmConsultationSummaryResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse getDefaultInstanceForType() {
+        return gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse build() {
+        gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse buildPartial() {
+        gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse result = new gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.success_ = success_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse) {
+          return mergeFrom((gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse other) {
+        if (other == gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse.getDefaultInstance()) return this;
+        if (other.getSuccess() != false) {
+          setSuccess(other.getSuccess());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                success_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private boolean success_ ;
+      /**
+       * <code>bool success = 1;</code>
+       * @return The success.
+       */
+      @java.lang.Override
+      public boolean getSuccess() {
+        return success_;
+      }
+      /**
+       * <code>bool success = 1;</code>
+       * @param value The success to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuccess(boolean value) {
+
+        success_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool success = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSuccess() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        success_ = false;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.ConfirmConsultationSummaryResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.ConfirmConsultationSummaryResponse)
+    private static final gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse();
+    }
+
+    public static gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ConfirmConsultationSummaryResponse>
+        PARSER = new com.google.protobuf.AbstractParser<ConfirmConsultationSummaryResponse>() {
+      @java.lang.Override
+      public ConfirmConsultationSummaryResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ConfirmConsultationSummaryResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ConfirmConsultationSummaryResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_ImLoginUserInfo_descriptor;
   private static final 
@@ -10612,6 +11981,16 @@ public final class RemoteConsultationIm {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_SendConsultationSummaryResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_ConfirmConsultationSummaryRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_ConfirmConsultationSummaryRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_ConfirmConsultationSummaryResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_ConfirmConsultationSummaryResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -10654,35 +12033,44 @@ public final class RemoteConsultationIm {
       ".ImLoginUserInfo\022\027\n\017consultation_id\030\002 \001(" +
       "\t\022\034\n\024consultation_summary\030\003 \001(\t\"2\n\037SendC" +
       "onsultationSummaryResponse\022\017\n\007success\030\001 " +
-      "\001(\0102\257\010\n\033RemoteConsultationImService\022h\n\tG" +
-      "etImSign\022\026.gaea.GetImSignRequest\032\027.gaea." +
-      "GetImSignResponse\"*\202\323\344\223\002$\022\"/v1/remoteCon" +
-      "sultationIm/getImSign\022\213\001\n\021StartConsultat" +
-      "ion\022\036.gaea.StartConsultationRequest\032\037.ga" +
-      "ea.StartConsultationResponse\"5\202\323\344\223\002/\"*/v" +
-      "1/remoteConsultationIm/startConsultation" +
-      ":\001*\022\207\001\n\020JoinConsultation\022\035.gaea.JoinCons" +
-      "ultationRequest\032\036.gaea.JoinConsultationR" +
-      "esponse\"4\202\323\344\223\002.\")/v1/remoteConsultationI" +
-      "m/joinConsultation:\001*\022\203\001\n\017EndConsultatio" +
-      "n\022\034.gaea.EndConsultationRequest\032\035.gaea.E" +
-      "ndConsultationResponse\"3\202\323\344\223\002-\"(/v1/remo" +
-      "teConsultationIm/endConsultation:\001*\022\240\001\n\027" +
-      "GetSummaryConfirmStatus\022$.gaea.GetSummar" +
-      "yConfirmStatusRequest\032%.gaea.GetSummaryC" +
-      "onfirmStatusResponse\"8\202\323\344\223\0022\0220/v1/remote" +
-      "ConsultationIm/getSummaryConfirmStatus\022\276" +
-      "\001\n\032GetConsultationSummaryInfo\022\'.gaea.Get" +
-      "ConsultationSummaryInfoRequest\032(.gaea.Ge" +
-      "tConsultationSummaryInfoResponse\"M\202\323\344\223\002G" +
-      "\022E/v1/remoteConsultationIm/getConsultati" +
-      "onSummaryInfo/{consultation_id}\022\243\001\n\027Send" +
-      "ConsultationSummary\022$.gaea.SendConsultat" +
-      "ionSummaryRequest\032%.gaea.SendConsultatio" +
-      "nSummaryResponse\";\202\323\344\223\0025\"0/v1/remoteCons" +
-      "ultationIm/sendConsultationSummary:\001*BD\n" +
-      "\004gaeaB\024RemoteConsultationImZ&gitlab.yzyg" +
-      "s.com/physician/idl/go/gaeab\006proto3"
+      "\001(\010\"o\n!ConfirmConsultationSummaryRequest" +
+      "\0221\n\022im_login_user_info\030\001 \001(\0132\025.gaea.ImLo" +
+      "ginUserInfo\022\027\n\017consultation_id\030\002 \001(\t\"5\n\"" +
+      "ConfirmConsultationSummaryResponse\022\017\n\007su" +
+      "ccess\030\001 \001(\0102\341\t\n\033RemoteConsultationImServ" +
+      "ice\022h\n\tGetImSign\022\026.gaea.GetImSignRequest" +
+      "\032\027.gaea.GetImSignResponse\"*\202\323\344\223\002$\022\"/v1/r" +
+      "emoteConsultationIm/getImSign\022\213\001\n\021StartC" +
+      "onsultation\022\036.gaea.StartConsultationRequ" +
+      "est\032\037.gaea.StartConsultationResponse\"5\202\323" +
+      "\344\223\002/\"*/v1/remoteConsultationIm/startCons" +
+      "ultation:\001*\022\207\001\n\020JoinConsultation\022\035.gaea." +
+      "JoinConsultationRequest\032\036.gaea.JoinConsu" +
+      "ltationResponse\"4\202\323\344\223\002.\")/v1/remoteConsu" +
+      "ltationIm/joinConsultation:\001*\022\203\001\n\017EndCon" +
+      "sultation\022\034.gaea.EndConsultationRequest\032" +
+      "\035.gaea.EndConsultationResponse\"3\202\323\344\223\002-\"(" +
+      "/v1/remoteConsultationIm/endConsultation" +
+      ":\001*\022\240\001\n\027GetSummaryConfirmStatus\022$.gaea.G" +
+      "etSummaryConfirmStatusRequest\032%.gaea.Get" +
+      "SummaryConfirmStatusResponse\"8\202\323\344\223\0022\0220/v" +
+      "1/remoteConsultationIm/getSummaryConfirm" +
+      "Status\022\276\001\n\032GetConsultationSummaryInfo\022\'." +
+      "gaea.GetConsultationSummaryInfoRequest\032(" +
+      ".gaea.GetConsultationSummaryInfoResponse" +
+      "\"M\202\323\344\223\002G\022E/v1/remoteConsultationIm/getCo" +
+      "nsultationSummaryInfo/{consultation_id}\022" +
+      "\243\001\n\027SendConsultationSummary\022$.gaea.SendC" +
+      "onsultationSummaryRequest\032%.gaea.SendCon" +
+      "sultationSummaryResponse\";\202\323\344\223\0025\"0/v1/re" +
+      "moteConsultationIm/sendConsultationSumma" +
+      "ry:\001*\022\257\001\n\032ConfirmConsultationSummary\022\'.g" +
+      "aea.ConfirmConsultationSummaryRequest\032(." +
+      "gaea.ConfirmConsultationSummaryResponse\"" +
+      ">\202\323\344\223\0028\"3/v1/remoteConsultationIm/confir" +
+      "mConsultationSummary:\001*BD\n\004gaeaB\024RemoteC" +
+      "onsultationImZ&gitlab.yzygs.com/physicia" +
+      "n/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10779,6 +12167,18 @@ public final class RemoteConsultationIm {
     internal_static_gaea_SendConsultationSummaryResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_SendConsultationSummaryResponse_descriptor,
+        new java.lang.String[] { "Success", });
+    internal_static_gaea_ConfirmConsultationSummaryRequest_descriptor =
+      getDescriptor().getMessageTypes().get(15);
+    internal_static_gaea_ConfirmConsultationSummaryRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_ConfirmConsultationSummaryRequest_descriptor,
+        new java.lang.String[] { "ImLoginUserInfo", "ConsultationId", });
+    internal_static_gaea_ConfirmConsultationSummaryResponse_descriptor =
+      getDescriptor().getMessageTypes().get(16);
+    internal_static_gaea_ConfirmConsultationSummaryResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_ConfirmConsultationSummaryResponse_descriptor,
         new java.lang.String[] { "Success", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
