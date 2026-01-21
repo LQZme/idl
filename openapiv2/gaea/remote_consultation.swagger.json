@@ -136,7 +136,7 @@
     },
     "/v1/remoteConsultation/getConsultationMechanisms": {
       "get": {
-        "summary": "获取机构列表（申请方查参会机构列表，参会方查申请机构列表）",
+        "summary": "获取会诊机构列表",
         "operationId": "RemoteConsultationService_GetConsultationMechanisms",
         "responses": {
           "200": {

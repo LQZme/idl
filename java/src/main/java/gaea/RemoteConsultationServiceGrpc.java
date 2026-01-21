@@ -385,7 +385,7 @@ public final class RemoteConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 获取机构列表（申请方查参会机构列表，参会方查申请机构列表）
+     * 获取会诊机构列表
      * </pre>
      */
     public void getConsultationMechanisms(gaea.RemoteConsultation.GetConsultationMechanismsRequest request,
@@ -576,7 +576,7 @@ public final class RemoteConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 获取机构列表（申请方查参会机构列表，参会方查申请机构列表）
+     * 获取会诊机构列表
      * </pre>
      */
     public void getConsultationMechanisms(gaea.RemoteConsultation.GetConsultationMechanismsRequest request,
@@ -700,7 +700,7 @@ public final class RemoteConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 获取机构列表（申请方查参会机构列表，参会方查申请机构列表）
+     * 获取会诊机构列表
      * </pre>
      */
     public gaea.RemoteConsultation.RemoteConsultationOrgListResponse getConsultationMechanisms(gaea.RemoteConsultation.GetConsultationMechanismsRequest request) {
@@ -816,7 +816,7 @@ public final class RemoteConsultationServiceGrpc {
 
     /**
      * <pre>
-     * 获取机构列表（申请方查参会机构列表，参会方查申请机构列表）
+     * 获取会诊机构列表
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<gaea.RemoteConsultation.RemoteConsultationOrgListResponse> getConsultationMechanisms(

@@ -18,7 +18,7 @@ service RemoteConsultationService {
     };
   };
 
-  // 获取机构列表（申请方查参会机构列表，参会方查申请机构列表）
+  // 获取会诊机构列表
   rpc GetConsultationMechanisms(GetConsultationMechanismsRequest) returns (RemoteConsultationOrgListResponse) {
     option (google.api.http) = {
       get: "/v1/remoteConsultation/getConsultationMechanisms"
@@ -497,7 +497,7 @@ message GetConsultationDetailResponse {
   /**
    * 身高(cm)
    */
-  float height = 8; 
+  float height = 8;
 
   /**
    * 体重(kg)

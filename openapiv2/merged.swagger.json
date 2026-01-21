@@ -21864,7 +21864,7 @@
 						}
 					}
 				},
-				"summary": "获取机构列表（申请方查参会机构列表，参会方查申请机构列表）",
+				"summary": "获取会诊机构列表",
 				"tags": [
 					"RemoteConsultationService"
 				]
@@ -35952,7 +35952,25 @@
 		},
 		"gaeaGetImSignResponse": {
 			"properties": {
-				"im_sign": {
+				"sdk_app_id": {
+					"format": "int64",
+					"title": "腾讯sdkAppId",
+					"type": "string"
+				},
+				"tim_user_id": {
+					"title": "tim的userId",
+					"type": "string"
+				},
+				"user_code": {
+					"title": "用户code",
+					"type": "string"
+				},
+				"user_name": {
+					"title": "用户名称",
+					"type": "string"
+				},
+				"user_sig": {
+					"title": "秘钥",
 					"type": "string"
 				}
 			},
@@ -36169,9 +36187,6 @@
 		"gaeaJoinConsultationRequest": {
 			"properties": {
 				"consultation_id": {
-					"type": "string"
-				},
-				"doctor_id": {
 					"type": "string"
 				},
 				"im_login_user_info": {
@@ -38831,12 +38846,6 @@
 			"properties": {
 				"consultation_id": {
 					"type": "string"
-				},
-				"doctor_ids": {
-					"items": {
-						"type": "string"
-					},
-					"type": "array"
 				},
 				"im_login_user_info": {
 					"$ref": "#/definitions/gaeaImLoginUserInfo"

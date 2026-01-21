@@ -24,7 +24,7 @@ const _ = grpc.SupportPackageIsVersion7
 type RemoteConsultationServiceClient interface {
 	// 申请会诊
 	ApplyRemoteConsultation(ctx context.Context, in *RemoteConsultationApplyRequest, opts ...grpc.CallOption) (*RemoteConsultationApplyResponse, error)
-	// 获取机构列表（申请方查参会机构列表，参会方查申请机构列表）
+	// 获取会诊机构列表
 	GetConsultationMechanisms(ctx context.Context, in *GetConsultationMechanismsRequest, opts ...grpc.CallOption) (*RemoteConsultationOrgListResponse, error)
 	// 就诊记录列表
 	GetMedicalRecords(ctx context.Context, in *GetMedicalRecordsRequest, opts ...grpc.CallOption) (*GetMedicalRecordsResponse, error)
@@ -148,7 +148,7 @@ func (c *remoteConsultationServiceClient) GetApplyDoctors(ctx context.Context, i
 type RemoteConsultationServiceServer interface {
 	// 申请会诊
 	ApplyRemoteConsultation(context.Context, *RemoteConsultationApplyRequest) (*RemoteConsultationApplyResponse, error)
-	// 获取机构列表（申请方查参会机构列表，参会方查申请机构列表）
+	// 获取会诊机构列表
 	GetConsultationMechanisms(context.Context, *GetConsultationMechanismsRequest) (*RemoteConsultationOrgListResponse, error)
 	// 就诊记录列表
 	GetMedicalRecords(context.Context, *GetMedicalRecordsRequest) (*GetMedicalRecordsResponse, error)
