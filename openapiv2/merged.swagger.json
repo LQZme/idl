@@ -36918,7 +36918,7 @@
 					"title": "就诊人名字",
 					"type": "string"
 				},
-				"outpatient_id": {
+				"outpatient_no": {
 					"title": "就诊号",
 					"type": "string"
 				},

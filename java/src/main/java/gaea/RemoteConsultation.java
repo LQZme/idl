@@ -6978,20 +6978,20 @@ public final class RemoteConsultation {
      * 就诊号
      * </pre>
      *
-     * <code>string outpatient_id = 1;</code>
-     * @return The outpatientId.
+     * <code>string outpatient_no = 1;</code>
+     * @return The outpatientNo.
      */
-    java.lang.String getOutpatientId();
+    java.lang.String getOutpatientNo();
     /**
      * <pre>
      * 就诊号
      * </pre>
      *
-     * <code>string outpatient_id = 1;</code>
-     * @return The bytes for outpatientId.
+     * <code>string outpatient_no = 1;</code>
+     * @return The bytes for outpatientNo.
      */
     com.google.protobuf.ByteString
-        getOutpatientIdBytes();
+        getOutpatientNoBytes();
 
     /**
      * <pre>
@@ -7050,7 +7050,7 @@ public final class RemoteConsultation {
       super(builder);
     }
     private MedicalRecordRespVo() {
-      outpatientId_ = "";
+      outpatientNo_ = "";
       patientId_ = "";
       name_ = "";
     }
@@ -7075,27 +7075,27 @@ public final class RemoteConsultation {
               gaea.RemoteConsultation.MedicalRecordRespVo.class, gaea.RemoteConsultation.MedicalRecordRespVo.Builder.class);
     }
 
-    public static final int OUTPATIENT_ID_FIELD_NUMBER = 1;
+    public static final int OUTPATIENT_NO_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object outpatientId_ = "";
+    private volatile java.lang.Object outpatientNo_ = "";
     /**
      * <pre>
      * 就诊号
      * </pre>
      *
-     * <code>string outpatient_id = 1;</code>
-     * @return The outpatientId.
+     * <code>string outpatient_no = 1;</code>
+     * @return The outpatientNo.
      */
     @java.lang.Override
-    public java.lang.String getOutpatientId() {
-      java.lang.Object ref = outpatientId_;
+    public java.lang.String getOutpatientNo() {
+      java.lang.Object ref = outpatientNo_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        outpatientId_ = s;
+        outpatientNo_ = s;
         return s;
       }
     }
@@ -7104,18 +7104,18 @@ public final class RemoteConsultation {
      * 就诊号
      * </pre>
      *
-     * <code>string outpatient_id = 1;</code>
-     * @return The bytes for outpatientId.
+     * <code>string outpatient_no = 1;</code>
+     * @return The bytes for outpatientNo.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getOutpatientIdBytes() {
-      java.lang.Object ref = outpatientId_;
+        getOutpatientNoBytes() {
+      java.lang.Object ref = outpatientNo_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        outpatientId_ = b;
+        outpatientNo_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -7230,8 +7230,8 @@ public final class RemoteConsultation {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, outpatientId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, outpatientNo_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, patientId_);
@@ -7248,8 +7248,8 @@ public final class RemoteConsultation {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, outpatientId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, outpatientNo_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, patientId_);
@@ -7272,8 +7272,8 @@ public final class RemoteConsultation {
       }
       gaea.RemoteConsultation.MedicalRecordRespVo other = (gaea.RemoteConsultation.MedicalRecordRespVo) obj;
 
-      if (!getOutpatientId()
-          .equals(other.getOutpatientId())) return false;
+      if (!getOutpatientNo()
+          .equals(other.getOutpatientNo())) return false;
       if (!getPatientId()
           .equals(other.getPatientId())) return false;
       if (!getName()
@@ -7289,8 +7289,8 @@ public final class RemoteConsultation {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + OUTPATIENT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getOutpatientId().hashCode();
+      hash = (37 * hash) + OUTPATIENT_NO_FIELD_NUMBER;
+      hash = (53 * hash) + getOutpatientNo().hashCode();
       hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPatientId().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
@@ -7430,7 +7430,7 @@ public final class RemoteConsultation {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        outpatientId_ = "";
+        outpatientNo_ = "";
         patientId_ = "";
         name_ = "";
         return this;
@@ -7467,7 +7467,7 @@ public final class RemoteConsultation {
       private void buildPartial0(gaea.RemoteConsultation.MedicalRecordRespVo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.outpatientId_ = outpatientId_;
+          result.outpatientNo_ = outpatientNo_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.patientId_ = patientId_;
@@ -7521,8 +7521,8 @@ public final class RemoteConsultation {
 
       public Builder mergeFrom(gaea.RemoteConsultation.MedicalRecordRespVo other) {
         if (other == gaea.RemoteConsultation.MedicalRecordRespVo.getDefaultInstance()) return this;
-        if (!other.getOutpatientId().isEmpty()) {
-          outpatientId_ = other.outpatientId_;
+        if (!other.getOutpatientNo().isEmpty()) {
+          outpatientNo_ = other.outpatientNo_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
@@ -7563,7 +7563,7 @@ public final class RemoteConsultation {
                 done = true;
                 break;
               case 10: {
-                outpatientId_ = input.readStringRequireUtf8();
+                outpatientNo_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
@@ -7594,22 +7594,22 @@ public final class RemoteConsultation {
       }
       private int bitField0_;
 
-      private java.lang.Object outpatientId_ = "";
+      private java.lang.Object outpatientNo_ = "";
       /**
        * <pre>
        * 就诊号
        * </pre>
        *
-       * <code>string outpatient_id = 1;</code>
-       * @return The outpatientId.
+       * <code>string outpatient_no = 1;</code>
+       * @return The outpatientNo.
        */
-      public java.lang.String getOutpatientId() {
-        java.lang.Object ref = outpatientId_;
+      public java.lang.String getOutpatientNo() {
+        java.lang.Object ref = outpatientNo_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          outpatientId_ = s;
+          outpatientNo_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -7620,17 +7620,17 @@ public final class RemoteConsultation {
        * 就诊号
        * </pre>
        *
-       * <code>string outpatient_id = 1;</code>
-       * @return The bytes for outpatientId.
+       * <code>string outpatient_no = 1;</code>
+       * @return The bytes for outpatientNo.
        */
       public com.google.protobuf.ByteString
-          getOutpatientIdBytes() {
-        java.lang.Object ref = outpatientId_;
+          getOutpatientNoBytes() {
+        java.lang.Object ref = outpatientNo_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          outpatientId_ = b;
+          outpatientNo_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -7641,14 +7641,14 @@ public final class RemoteConsultation {
        * 就诊号
        * </pre>
        *
-       * <code>string outpatient_id = 1;</code>
-       * @param value The outpatientId to set.
+       * <code>string outpatient_no = 1;</code>
+       * @param value The outpatientNo to set.
        * @return This builder for chaining.
        */
-      public Builder setOutpatientId(
+      public Builder setOutpatientNo(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        outpatientId_ = value;
+        outpatientNo_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -7658,11 +7658,11 @@ public final class RemoteConsultation {
        * 就诊号
        * </pre>
        *
-       * <code>string outpatient_id = 1;</code>
+       * <code>string outpatient_no = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOutpatientId() {
-        outpatientId_ = getDefaultInstance().getOutpatientId();
+      public Builder clearOutpatientNo() {
+        outpatientNo_ = getDefaultInstance().getOutpatientNo();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -7672,15 +7672,15 @@ public final class RemoteConsultation {
        * 就诊号
        * </pre>
        *
-       * <code>string outpatient_id = 1;</code>
-       * @param value The bytes for outpatientId to set.
+       * <code>string outpatient_no = 1;</code>
+       * @param value The bytes for outpatientNo to set.
        * @return This builder for chaining.
        */
-      public Builder setOutpatientIdBytes(
+      public Builder setOutpatientNoBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        outpatientId_ = value;
+        outpatientNo_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -52308,7 +52308,7 @@ public final class RemoteConsultation {
       ",\n\017login_user_info\030\001 \001(\0132\023.gaea.LoginUse" +
       "rInfo\"E\n\031GetMedicalRecordsResponse\022(\n\005it" +
       "ems\030\001 \003(\0132\031.gaea.MedicalRecordRespVo\"N\n\023" +
-      "MedicalRecordRespVo\022\025\n\routpatient_id\030\001 \001" +
+      "MedicalRecordRespVo\022\025\n\routpatient_no\030\001 \001" +
       "(\t\022\022\n\npatient_id\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"\177\n\037" +
       "RevokeRemoteConsultationRequest\022\027\n\017consu" +
       "ltation_id\030\001 \001(\t\022\025\n\rrevoke_reason\030\002 \001(\t\022" +
@@ -52572,7 +52572,7 @@ public final class RemoteConsultation {
     internal_static_gaea_MedicalRecordRespVo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_MedicalRecordRespVo_descriptor,
-        new java.lang.String[] { "OutpatientId", "PatientId", "Name", });
+        new java.lang.String[] { "OutpatientNo", "PatientId", "Name", });
     internal_static_gaea_RevokeRemoteConsultationRequest_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_gaea_RevokeRemoteConsultationRequest_fieldAccessorTable = new
