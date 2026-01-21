@@ -147,6 +147,39 @@
           "MedicalRecordService"
         ]
       }
+    },
+    "/v1/updatePrescription": {
+      "post": {
+        "summary": "修改处方",
+        "operationId": "MedicalRecordService_updatePrescription",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaUpdatePrescriptionResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaUpdatePrescriptionRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordService"
+        ]
+      }
     }
   },
   "definitions": {
@@ -440,6 +473,75 @@
       }
     },
     "gaeaSubmitReviewResponse": {
+      "type": "object"
+    },
+    "gaeaUpdatePrescriptionRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历ID"
+        },
+        "chief_complaint": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "current_medical_history": {
+          "type": "string",
+          "title": "现病史"
+        },
+        "past_history": {
+          "type": "string",
+          "title": "既往史"
+        },
+        "tongue_image": {
+          "type": "string",
+          "title": "舌象"
+        },
+        "pulse_condition": {
+          "type": "string",
+          "title": "脉象"
+        },
+        "four_diagnosis": {
+          "type": "string",
+          "title": "中医四诊"
+        },
+        "physical_examination": {
+          "type": "string",
+          "title": "体格检查"
+        },
+        "auxiliary_examination": {
+          "type": "string",
+          "title": "辅助检查"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "syndrome_type": {
+          "type": "string",
+          "title": "证型"
+        },
+        "western_medicine_diagnosis": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "therapeutic_method": {
+          "type": "string",
+          "title": "治法"
+        },
+        "prescription_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaPrescription"
+          },
+          "title": "处方列表"
+        }
+      }
+    },
+    "gaeaUpdatePrescriptionResponse": {
       "type": "object"
     },
     "protobufAny": {
