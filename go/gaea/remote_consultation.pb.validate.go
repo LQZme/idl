@@ -4043,22 +4043,22 @@ var _ interface {
 	ErrorName() string
 } = PrescriptionDetailValidationError{}
 
-// Validate checks the field values on DrugInfo with the rules defined in the
+// Validate checks the field values on DrugDetail with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
-func (m *DrugInfo) Validate() error {
+func (m *DrugDetail) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on DrugInfo with the rules defined in
+// ValidateAll checks the field values on DrugDetail with the rules defined in
 // the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in DrugInfoMultiError, or nil
-// if none found.
-func (m *DrugInfo) ValidateAll() error {
+// result is a list of violation errors wrapped in DrugDetailMultiError, or
+// nil if none found.
+func (m *DrugDetail) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *DrugInfo) validate(all bool) error {
+func (m *DrugDetail) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -4088,18 +4088,18 @@ func (m *DrugInfo) validate(all bool) error {
 	// no validation rules for HisDrugName
 
 	if len(errors) > 0 {
-		return DrugInfoMultiError(errors)
+		return DrugDetailMultiError(errors)
 	}
 
 	return nil
 }
 
-// DrugInfoMultiError is an error wrapping multiple validation errors returned
-// by DrugInfo.ValidateAll() if the designated constraints aren't met.
-type DrugInfoMultiError []error
+// DrugDetailMultiError is an error wrapping multiple validation errors
+// returned by DrugDetail.ValidateAll() if the designated constraints aren't met.
+type DrugDetailMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m DrugInfoMultiError) Error() string {
+func (m DrugDetailMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -4108,11 +4108,11 @@ func (m DrugInfoMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m DrugInfoMultiError) AllErrors() []error { return m }
+func (m DrugDetailMultiError) AllErrors() []error { return m }
 
-// DrugInfoValidationError is the validation error returned by
-// DrugInfo.Validate if the designated constraints aren't met.
-type DrugInfoValidationError struct {
+// DrugDetailValidationError is the validation error returned by
+// DrugDetail.Validate if the designated constraints aren't met.
+type DrugDetailValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -4120,22 +4120,22 @@ type DrugInfoValidationError struct {
 }
 
 // Field function returns field value.
-func (e DrugInfoValidationError) Field() string { return e.field }
+func (e DrugDetailValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e DrugInfoValidationError) Reason() string { return e.reason }
+func (e DrugDetailValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e DrugInfoValidationError) Cause() error { return e.cause }
+func (e DrugDetailValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e DrugInfoValidationError) Key() bool { return e.key }
+func (e DrugDetailValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e DrugInfoValidationError) ErrorName() string { return "DrugInfoValidationError" }
+func (e DrugDetailValidationError) ErrorName() string { return "DrugDetailValidationError" }
 
 // Error satisfies the builtin error interface
-func (e DrugInfoValidationError) Error() string {
+func (e DrugDetailValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -4147,14 +4147,14 @@ func (e DrugInfoValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sDrugInfo.%s: %s%s",
+		"invalid %sDrugDetail.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = DrugInfoValidationError{}
+var _ error = DrugDetailValidationError{}
 
 var _ interface {
 	Field() string
@@ -4162,7 +4162,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = DrugInfoValidationError{}
+} = DrugDetailValidationError{}
 
 // Validate checks the field values on
 // GetConsultationInvitationNotificationRequest with the rules defined in the
