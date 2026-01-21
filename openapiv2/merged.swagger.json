@@ -38544,7 +38544,7 @@
 					"title": "就诊人名字",
 					"type": "string"
 				},
-				"outpatient_id": {
+				"outpatient_no": {
 					"title": "就诊号",
 					"type": "string"
 				},
@@ -39823,6 +39823,160 @@
 					"$ref": "#/definitions/gaeaPrescriptionInfo"
 				},
 				"update_time": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaPrescriptionDetail": {
+			"properties": {
+				"audit_time": {
+					"title": "审核时间",
+					"type": "string"
+				},
+				"audit_user": {
+					"title": "审核人",
+					"type": "string"
+				},
+				"cost_type": {
+					"format": "int32",
+					"title": "费用类型",
+					"type": "integer"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"daily_dosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"daily_frequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"deliver_time": {
+					"title": "发药时间",
+					"type": "string"
+				},
+				"deliver_user": {
+					"title": "发药人",
+					"type": "string"
+				},
+				"department_code": {
+					"title": "科室科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"dispense_time": {
+					"title": "调配时间",
+					"type": "string"
+				},
+				"dispense_user": {
+					"title": "调配人",
+					"type": "string"
+				},
+				"dosage_total": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaDrugDetail",
+						"type": "object"
+					},
+					"title": "药材信息列表",
+					"type": "array"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"is_agent": {
+					"format": "int32",
+					"title": "是否代煎",
+					"type": "integer"
+				},
+				"machining_type": {
+					"title": "加工类型，中药服法id",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"payment_msg": {
+					"title": "缴费信息",
+					"type": "string"
+				},
+				"payment_order_no": {
+					"title": "缴费单号",
+					"type": "string"
+				},
+				"payment_state": {
+					"format": "int32",
+					"title": "缴费状态",
+					"type": "integer"
+				},
+				"payment_time": {
+					"title": "缴费时间",
+					"type": "string"
+				},
+				"prescription_doctor": {
+					"title": "处方医生",
+					"type": "string"
+				},
+				"prescription_no": {
+					"title": "处方编号",
+					"type": "string"
+				},
+				"prescription_state": {
+					"format": "int32",
+					"title": "处方状态",
+					"type": "integer"
+				},
+				"prescription_type": {
+					"format": "int32",
+					"title": "处方类型",
+					"type": "integer"
+				},
+				"reject_reason": {
+					"title": "驳回原因",
+					"type": "string"
+				},
+				"reject_time": {
+					"title": "驳回时间",
+					"type": "string"
+				},
+				"reject_user": {
+					"title": "驳回人",
+					"type": "string"
+				},
+				"total_price": {
+					"title": "总价",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
 					"type": "string"
 				}
 			},

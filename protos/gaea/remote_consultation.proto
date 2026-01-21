@@ -180,7 +180,7 @@ message GetMedicalRecordsResponse {
 // 就诊记录返回对象
 message MedicalRecordRespVo {
   // 就诊号
-  string outpatient_id = 1;
+  string outpatient_no = 1;
   // 就诊人id
   string patient_id = 2;
   // 就诊人名字

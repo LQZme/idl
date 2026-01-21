@@ -1276,7 +1276,7 @@
     "gaeaMedicalRecordRespVo": {
       "type": "object",
       "properties": {
-        "outpatient_id": {
+        "outpatient_no": {
           "type": "string",
           "title": "就诊号"
         },

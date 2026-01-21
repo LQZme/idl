@@ -1058,7 +1058,7 @@ func (m *MedicalRecordRespVo) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for OutpatientId
+	// no validation rules for OutpatientNo
 
 	// no validation rules for PatientId
 
