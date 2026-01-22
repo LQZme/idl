@@ -21817,6 +21817,59 @@
 				]
 			}
 		},
+		"/v1/remoteConsultation/getApplyMechanisms": {
+			"get": {
+				"operationId": "RemoteConsultationService_GetApplyMechanisms",
+				"parameters": [
+					{
+						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+						"in": "query",
+						"name": "login_user_info.login_doctor_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户的医生姓名",
+						"in": "query",
+						"name": "login_user_info.login_doctor_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构代码",
+						"in": "query",
+						"name": "login_user_info.login_mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构名称",
+						"in": "query",
+						"name": "login_user_info.login_mechanism_name",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaGetApplyMechanismsResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取申请机构列表",
+				"tags": [
+					"RemoteConsultationService"
+				]
+			}
+		},
 		"/v1/remoteConsultation/getConsultationBasicInfo": {
 			"get": {
 				"operationId": "RemoteConsultationService_GetConsultationBasicInfo",
@@ -35449,6 +35502,20 @@
 			"title": "申请医生列表响应消息",
 			"type": "object"
 		},
+		"gaeaApplyMechanismRespVO": {
+			"properties": {
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				}
+			},
+			"title": "申请机构列表返回参数",
+			"type": "object"
+		},
 		"gaeaApplyRemoteConsultationPageResp": {
 			"properties": {
 				"apply_doctor_id": {
@@ -35814,6 +35881,20 @@
 			},
 			"type": "object"
 		},
+		"gaeaConsultationMechanismReqDTO": {
+			"properties": {
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				}
+			},
+			"title": "会诊机构请求DTO",
+			"type": "object"
+		},
 		"gaeaDefaultConfigResponse": {
 			"properties": {
 				"totalQuantityWarn": {
@@ -36112,6 +36193,19 @@
 				}
 			},
 			"title": "申请医生列表响应",
+			"type": "object"
+		},
+		"gaeaGetApplyMechanismsResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaApplyMechanismRespVO",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"title": "获取申请机构列表响应",
 			"type": "object"
 		},
 		"gaeaGetCollectedPrescriptionResponse": {
@@ -39292,11 +39386,12 @@
 					"$ref": "#/definitions/gaeaLoginUserInfo",
 					"title": "当前登录用户信息"
 				},
-				"mechanism_codes": {
+				"mechanisms": {
 					"items": {
-						"type": "string"
+						"$ref": "#/definitions/gaeaConsultationMechanismReqDTO",
+						"type": "object"
 					},
-					"title": "会诊机构codes",
+					"title": "会诊机构列表",
 					"type": "array"
 				},
 				"outpatient_no": {

@@ -171,6 +171,40 @@ func (m *RemoteConsultationApplyRequest) validate(all bool) error {
 
 	// no validation rules for Content
 
+	for idx, item := range m.GetMechanisms() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, RemoteConsultationApplyRequestValidationError{
+						field:  fmt.Sprintf("Mechanisms[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, RemoteConsultationApplyRequestValidationError{
+						field:  fmt.Sprintf("Mechanisms[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return RemoteConsultationApplyRequestValidationError{
+					field:  fmt.Sprintf("Mechanisms[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
 	if all {
 		switch v := interface{}(m.GetLoginUserInfo()).(type) {
 		case interface{ ValidateAll() error }:
@@ -280,6 +314,113 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = RemoteConsultationApplyRequestValidationError{}
+
+// Validate checks the field values on ConsultationMechanismReqDTO with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ConsultationMechanismReqDTO) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ConsultationMechanismReqDTO with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ConsultationMechanismReqDTOMultiError, or nil if none found.
+func (m *ConsultationMechanismReqDTO) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ConsultationMechanismReqDTO) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
+
+	if len(errors) > 0 {
+		return ConsultationMechanismReqDTOMultiError(errors)
+	}
+
+	return nil
+}
+
+// ConsultationMechanismReqDTOMultiError is an error wrapping multiple
+// validation errors returned by ConsultationMechanismReqDTO.ValidateAll() if
+// the designated constraints aren't met.
+type ConsultationMechanismReqDTOMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ConsultationMechanismReqDTOMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ConsultationMechanismReqDTOMultiError) AllErrors() []error { return m }
+
+// ConsultationMechanismReqDTOValidationError is the validation error returned
+// by ConsultationMechanismReqDTO.Validate if the designated constraints
+// aren't met.
+type ConsultationMechanismReqDTOValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ConsultationMechanismReqDTOValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ConsultationMechanismReqDTOValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ConsultationMechanismReqDTOValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ConsultationMechanismReqDTOValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ConsultationMechanismReqDTOValidationError) ErrorName() string {
+	return "ConsultationMechanismReqDTOValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ConsultationMechanismReqDTOValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sConsultationMechanismReqDTO.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ConsultationMechanismReqDTOValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ConsultationMechanismReqDTOValidationError{}
 
 // Validate checks the field values on RemoteConsultationApplyResponse with the
 // rules defined in the proto definition for this message. If any rules are
@@ -768,6 +909,379 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ConsultationMechanismListValidationError{}
+
+// Validate checks the field values on ApplyMechanismRespVO with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ApplyMechanismRespVO) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ApplyMechanismRespVO with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ApplyMechanismRespVOMultiError, or nil if none found.
+func (m *ApplyMechanismRespVO) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ApplyMechanismRespVO) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
+
+	if len(errors) > 0 {
+		return ApplyMechanismRespVOMultiError(errors)
+	}
+
+	return nil
+}
+
+// ApplyMechanismRespVOMultiError is an error wrapping multiple validation
+// errors returned by ApplyMechanismRespVO.ValidateAll() if the designated
+// constraints aren't met.
+type ApplyMechanismRespVOMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ApplyMechanismRespVOMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ApplyMechanismRespVOMultiError) AllErrors() []error { return m }
+
+// ApplyMechanismRespVOValidationError is the validation error returned by
+// ApplyMechanismRespVO.Validate if the designated constraints aren't met.
+type ApplyMechanismRespVOValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ApplyMechanismRespVOValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ApplyMechanismRespVOValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ApplyMechanismRespVOValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ApplyMechanismRespVOValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ApplyMechanismRespVOValidationError) ErrorName() string {
+	return "ApplyMechanismRespVOValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ApplyMechanismRespVOValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sApplyMechanismRespVO.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ApplyMechanismRespVOValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ApplyMechanismRespVOValidationError{}
+
+// Validate checks the field values on GetApplyMechanismsRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetApplyMechanismsRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetApplyMechanismsRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetApplyMechanismsRequestMultiError, or nil if none found.
+func (m *GetApplyMechanismsRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetApplyMechanismsRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if all {
+		switch v := interface{}(m.GetLoginUserInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, GetApplyMechanismsRequestValidationError{
+					field:  "LoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, GetApplyMechanismsRequestValidationError{
+					field:  "LoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetLoginUserInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return GetApplyMechanismsRequestValidationError{
+				field:  "LoginUserInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if len(errors) > 0 {
+		return GetApplyMechanismsRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetApplyMechanismsRequestMultiError is an error wrapping multiple validation
+// errors returned by GetApplyMechanismsRequest.ValidateAll() if the
+// designated constraints aren't met.
+type GetApplyMechanismsRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetApplyMechanismsRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetApplyMechanismsRequestMultiError) AllErrors() []error { return m }
+
+// GetApplyMechanismsRequestValidationError is the validation error returned by
+// GetApplyMechanismsRequest.Validate if the designated constraints aren't met.
+type GetApplyMechanismsRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetApplyMechanismsRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetApplyMechanismsRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetApplyMechanismsRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetApplyMechanismsRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetApplyMechanismsRequestValidationError) ErrorName() string {
+	return "GetApplyMechanismsRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetApplyMechanismsRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetApplyMechanismsRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetApplyMechanismsRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetApplyMechanismsRequestValidationError{}
+
+// Validate checks the field values on GetApplyMechanismsResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetApplyMechanismsResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetApplyMechanismsResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetApplyMechanismsResponseMultiError, or nil if none found.
+func (m *GetApplyMechanismsResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetApplyMechanismsResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetApplyMechanismsResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetApplyMechanismsResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetApplyMechanismsResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetApplyMechanismsResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetApplyMechanismsResponseMultiError is an error wrapping multiple
+// validation errors returned by GetApplyMechanismsResponse.ValidateAll() if
+// the designated constraints aren't met.
+type GetApplyMechanismsResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetApplyMechanismsResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetApplyMechanismsResponseMultiError) AllErrors() []error { return m }
+
+// GetApplyMechanismsResponseValidationError is the validation error returned
+// by GetApplyMechanismsResponse.Validate if the designated constraints aren't met.
+type GetApplyMechanismsResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetApplyMechanismsResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetApplyMechanismsResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetApplyMechanismsResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetApplyMechanismsResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetApplyMechanismsResponseValidationError) ErrorName() string {
+	return "GetApplyMechanismsResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetApplyMechanismsResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetApplyMechanismsResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetApplyMechanismsResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetApplyMechanismsResponseValidationError{}
 
 // Validate checks the field values on GetMedicalRecordsRequest with the rules
 // defined in the proto definition for this message. If any rules are
