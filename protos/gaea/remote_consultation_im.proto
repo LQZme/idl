@@ -119,7 +119,10 @@ message StartConsultationRequest {
 
 // 开始会诊响应
 message StartConsultationResponse {
+  // 群聊房间号
   string result = 1;
+  // 未进群标志
+  string flag = 2;
 }
 
 // 加入会诊请求
