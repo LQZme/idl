@@ -134,6 +134,59 @@
         ]
       }
     },
+    "/v1/remoteConsultation/getApplyMechanisms": {
+      "get": {
+        "summary": "获取申请机构列表",
+        "operationId": "RemoteConsultationService_GetApplyMechanisms",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaGetApplyMechanismsResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "login_user_info.login_doctor_id",
+            "description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "login_user_info.login_doctor_name",
+            "description": "当前登录用户的医生姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "login_user_info.login_mechanism_code",
+            "description": "当前登录用户所属机构代码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "login_user_info.login_mechanism_name",
+            "description": "当前登录用户所属机构名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "RemoteConsultationService"
+        ]
+      }
+    },
     "/v1/remoteConsultation/getConsultationBasicInfo": {
       "get": {
         "summary": "会诊基本信息",
@@ -688,6 +741,20 @@
       },
       "title": "申请医生列表响应消息"
     },
+    "gaeaApplyMechanismRespVO": {
+      "type": "object",
+      "properties": {
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        }
+      },
+      "title": "申请机构列表返回参数"
+    },
     "gaeaApplyRemoteConsultationPageResp": {
       "type": "object",
       "properties": {
@@ -793,6 +860,20 @@
         }
       }
     },
+    "gaeaConsultationMechanismReqDTO": {
+      "type": "object",
+      "properties": {
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        }
+      },
+      "title": "会诊机构请求DTO"
+    },
     "gaeaDrugDetail": {
       "type": "object",
       "properties": {
@@ -868,6 +949,19 @@
         }
       },
       "title": "申请医生列表响应"
+    },
+    "gaeaGetApplyMechanismsResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaApplyMechanismRespVO"
+          }
+        }
+      },
+      "title": "获取申请机构列表响应"
     },
     "gaeaGetConsultationBasicInfoResponse": {
       "type": "object",
@@ -1566,12 +1660,13 @@
           "type": "string",
           "title": "备注"
         },
-        "mechanism_codes": {
+        "mechanisms": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "object",
+            "$ref": "#/definitions/gaeaConsultationMechanismReqDTO"
           },
-          "title": "会诊机构codes"
+          "title": "会诊机构列表"
         },
         "login_user_info": {
           "$ref": "#/definitions/gaeaLoginUserInfo",

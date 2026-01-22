@@ -26,6 +26,8 @@ type RemoteConsultationServiceClient interface {
 	ApplyRemoteConsultation(ctx context.Context, in *RemoteConsultationApplyRequest, opts ...grpc.CallOption) (*RemoteConsultationApplyResponse, error)
 	// 获取会诊机构列表
 	GetConsultationMechanisms(ctx context.Context, in *GetConsultationMechanismsRequest, opts ...grpc.CallOption) (*RemoteConsultationOrgListResponse, error)
+	// 获取申请机构列表
+	GetApplyMechanisms(ctx context.Context, in *GetApplyMechanismsRequest, opts ...grpc.CallOption) (*GetApplyMechanismsResponse, error)
 	// 就诊记录列表
 	GetMedicalRecords(ctx context.Context, in *GetMedicalRecordsRequest, opts ...grpc.CallOption) (*GetMedicalRecordsResponse, error)
 	// 撤销会诊
@@ -72,6 +74,15 @@ func (c *remoteConsultationServiceClient) ApplyRemoteConsultation(ctx context.Co
 func (c *remoteConsultationServiceClient) GetConsultationMechanisms(ctx context.Context, in *GetConsultationMechanismsRequest, opts ...grpc.CallOption) (*RemoteConsultationOrgListResponse, error) {
 	out := new(RemoteConsultationOrgListResponse)
 	err := c.cc.Invoke(ctx, "/gaea.RemoteConsultationService/GetConsultationMechanisms", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *remoteConsultationServiceClient) GetApplyMechanisms(ctx context.Context, in *GetApplyMechanismsRequest, opts ...grpc.CallOption) (*GetApplyMechanismsResponse, error) {
+	out := new(GetApplyMechanismsResponse)
+	err := c.cc.Invoke(ctx, "/gaea.RemoteConsultationService/GetApplyMechanisms", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -194,6 +205,8 @@ type RemoteConsultationServiceServer interface {
 	ApplyRemoteConsultation(context.Context, *RemoteConsultationApplyRequest) (*RemoteConsultationApplyResponse, error)
 	// 获取会诊机构列表
 	GetConsultationMechanisms(context.Context, *GetConsultationMechanismsRequest) (*RemoteConsultationOrgListResponse, error)
+	// 获取申请机构列表
+	GetApplyMechanisms(context.Context, *GetApplyMechanismsRequest) (*GetApplyMechanismsResponse, error)
 	// 就诊记录列表
 	GetMedicalRecords(context.Context, *GetMedicalRecordsRequest) (*GetMedicalRecordsResponse, error)
 	// 撤销会诊
@@ -230,6 +243,9 @@ func (UnimplementedRemoteConsultationServiceServer) ApplyRemoteConsultation(cont
 }
 func (UnimplementedRemoteConsultationServiceServer) GetConsultationMechanisms(context.Context, *GetConsultationMechanismsRequest) (*RemoteConsultationOrgListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetConsultationMechanisms not implemented")
+}
+func (UnimplementedRemoteConsultationServiceServer) GetApplyMechanisms(context.Context, *GetApplyMechanismsRequest) (*GetApplyMechanismsResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetApplyMechanisms not implemented")
 }
 func (UnimplementedRemoteConsultationServiceServer) GetMedicalRecords(context.Context, *GetMedicalRecordsRequest) (*GetMedicalRecordsResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetMedicalRecords not implemented")
@@ -313,6 +329,24 @@ func _RemoteConsultationService_GetConsultationMechanisms_Handler(srv interface{
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(RemoteConsultationServiceServer).GetConsultationMechanisms(ctx, req.(*GetConsultationMechanismsRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _RemoteConsultationService_GetApplyMechanisms_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetApplyMechanismsRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(RemoteConsultationServiceServer).GetApplyMechanisms(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/gaea.RemoteConsultationService/GetApplyMechanisms",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(RemoteConsultationServiceServer).GetApplyMechanisms(ctx, req.(*GetApplyMechanismsRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -547,6 +581,10 @@ var RemoteConsultationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetConsultationMechanisms",
 			Handler:    _RemoteConsultationService_GetConsultationMechanisms_Handler,
+		},
+		{
+			MethodName: "GetApplyMechanisms",
+			Handler:    _RemoteConsultationService_GetApplyMechanisms_Handler,
 		},
 		{
 			MethodName: "GetMedicalRecords",

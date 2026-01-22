@@ -77,6 +77,37 @@ public final class RemoteConsultationServiceGrpc {
     return getGetConsultationMechanismsMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<gaea.RemoteConsultation.GetApplyMechanismsRequest,
+      gaea.RemoteConsultation.GetApplyMechanismsResponse> getGetApplyMechanismsMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetApplyMechanisms",
+      requestType = gaea.RemoteConsultation.GetApplyMechanismsRequest.class,
+      responseType = gaea.RemoteConsultation.GetApplyMechanismsResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.RemoteConsultation.GetApplyMechanismsRequest,
+      gaea.RemoteConsultation.GetApplyMechanismsResponse> getGetApplyMechanismsMethod() {
+    io.grpc.MethodDescriptor<gaea.RemoteConsultation.GetApplyMechanismsRequest, gaea.RemoteConsultation.GetApplyMechanismsResponse> getGetApplyMechanismsMethod;
+    if ((getGetApplyMechanismsMethod = RemoteConsultationServiceGrpc.getGetApplyMechanismsMethod) == null) {
+      synchronized (RemoteConsultationServiceGrpc.class) {
+        if ((getGetApplyMechanismsMethod = RemoteConsultationServiceGrpc.getGetApplyMechanismsMethod) == null) {
+          RemoteConsultationServiceGrpc.getGetApplyMechanismsMethod = getGetApplyMechanismsMethod =
+              io.grpc.MethodDescriptor.<gaea.RemoteConsultation.GetApplyMechanismsRequest, gaea.RemoteConsultation.GetApplyMechanismsResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetApplyMechanisms"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.RemoteConsultation.GetApplyMechanismsRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.RemoteConsultation.GetApplyMechanismsResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new RemoteConsultationServiceMethodDescriptorSupplier("GetApplyMechanisms"))
+              .build();
+        }
+      }
+    }
+    return getGetApplyMechanismsMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<gaea.RemoteConsultation.GetMedicalRecordsRequest,
       gaea.RemoteConsultation.GetMedicalRecordsResponse> getGetMedicalRecordsMethod;
 
@@ -519,6 +550,16 @@ public final class RemoteConsultationServiceGrpc {
 
     /**
      * <pre>
+     * 获取申请机构列表
+     * </pre>
+     */
+    public void getApplyMechanisms(gaea.RemoteConsultation.GetApplyMechanismsRequest request,
+        io.grpc.stub.StreamObserver<gaea.RemoteConsultation.GetApplyMechanismsResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetApplyMechanismsMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 就诊记录列表
      * </pre>
      */
@@ -654,6 +695,13 @@ public final class RemoteConsultationServiceGrpc {
                 gaea.RemoteConsultation.RemoteConsultationOrgListResponse>(
                   this, METHODID_GET_CONSULTATION_MECHANISMS)))
           .addMethod(
+            getGetApplyMechanismsMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.RemoteConsultation.GetApplyMechanismsRequest,
+                gaea.RemoteConsultation.GetApplyMechanismsResponse>(
+                  this, METHODID_GET_APPLY_MECHANISMS)))
+          .addMethod(
             getGetMedicalRecordsMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -775,6 +823,17 @@ public final class RemoteConsultationServiceGrpc {
         io.grpc.stub.StreamObserver<gaea.RemoteConsultation.RemoteConsultationOrgListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetConsultationMechanismsMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取申请机构列表
+     * </pre>
+     */
+    public void getApplyMechanisms(gaea.RemoteConsultation.GetApplyMechanismsRequest request,
+        io.grpc.stub.StreamObserver<gaea.RemoteConsultation.GetApplyMechanismsResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetApplyMechanismsMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -946,6 +1005,16 @@ public final class RemoteConsultationServiceGrpc {
 
     /**
      * <pre>
+     * 获取申请机构列表
+     * </pre>
+     */
+    public gaea.RemoteConsultation.GetApplyMechanismsResponse getApplyMechanisms(gaea.RemoteConsultation.GetApplyMechanismsRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetApplyMechanismsMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 就诊记录列表
      * </pre>
      */
@@ -1103,6 +1172,17 @@ public final class RemoteConsultationServiceGrpc {
 
     /**
      * <pre>
+     * 获取申请机构列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.RemoteConsultation.GetApplyMechanismsResponse> getApplyMechanisms(
+        gaea.RemoteConsultation.GetApplyMechanismsRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetApplyMechanismsMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 就诊记录列表
      * </pre>
      */
@@ -1236,18 +1316,19 @@ public final class RemoteConsultationServiceGrpc {
 
   private static final int METHODID_APPLY_REMOTE_CONSULTATION = 0;
   private static final int METHODID_GET_CONSULTATION_MECHANISMS = 1;
-  private static final int METHODID_GET_MEDICAL_RECORDS = 2;
-  private static final int METHODID_REVOKE_REMOTE_CONSULTATION = 3;
-  private static final int METHODID_PAGE_APPLY_CONSULTATIONS = 4;
-  private static final int METHODID_PAGE_PARTICIPATING_CONSULTATIONS = 5;
-  private static final int METHODID_SMS_REMIND_APPLY_MECHANISM = 6;
-  private static final int METHODID_EXIST_UNFINISHED_CONSULTATION = 7;
-  private static final int METHODID_IS_SENT_CONSULTATION_SUMMARY = 8;
-  private static final int METHODID_GET_APPLY_DOCTORS = 9;
-  private static final int METHODID_GET_CONSULTATION_BASIC_INFO = 10;
-  private static final int METHODID_GET_CONSULTATION_DETAIL = 11;
-  private static final int METHODID_GET_CONSULTATION_INVITATION_NOTIFICATION = 12;
-  private static final int METHODID_GET_CONSULTATION_RECORDS_NUMBER = 13;
+  private static final int METHODID_GET_APPLY_MECHANISMS = 2;
+  private static final int METHODID_GET_MEDICAL_RECORDS = 3;
+  private static final int METHODID_REVOKE_REMOTE_CONSULTATION = 4;
+  private static final int METHODID_PAGE_APPLY_CONSULTATIONS = 5;
+  private static final int METHODID_PAGE_PARTICIPATING_CONSULTATIONS = 6;
+  private static final int METHODID_SMS_REMIND_APPLY_MECHANISM = 7;
+  private static final int METHODID_EXIST_UNFINISHED_CONSULTATION = 8;
+  private static final int METHODID_IS_SENT_CONSULTATION_SUMMARY = 9;
+  private static final int METHODID_GET_APPLY_DOCTORS = 10;
+  private static final int METHODID_GET_CONSULTATION_BASIC_INFO = 11;
+  private static final int METHODID_GET_CONSULTATION_DETAIL = 12;
+  private static final int METHODID_GET_CONSULTATION_INVITATION_NOTIFICATION = 13;
+  private static final int METHODID_GET_CONSULTATION_RECORDS_NUMBER = 14;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1273,6 +1354,10 @@ public final class RemoteConsultationServiceGrpc {
         case METHODID_GET_CONSULTATION_MECHANISMS:
           serviceImpl.getConsultationMechanisms((gaea.RemoteConsultation.GetConsultationMechanismsRequest) request,
               (io.grpc.stub.StreamObserver<gaea.RemoteConsultation.RemoteConsultationOrgListResponse>) responseObserver);
+          break;
+        case METHODID_GET_APPLY_MECHANISMS:
+          serviceImpl.getApplyMechanisms((gaea.RemoteConsultation.GetApplyMechanismsRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.RemoteConsultation.GetApplyMechanismsResponse>) responseObserver);
           break;
         case METHODID_GET_MEDICAL_RECORDS:
           serviceImpl.getMedicalRecords((gaea.RemoteConsultation.GetMedicalRecordsRequest) request,
@@ -1385,6 +1470,7 @@ public final class RemoteConsultationServiceGrpc {
               .setSchemaDescriptor(new RemoteConsultationServiceFileDescriptorSupplier())
               .addMethod(getApplyRemoteConsultationMethod())
               .addMethod(getGetConsultationMechanismsMethod())
+              .addMethod(getGetApplyMechanismsMethod())
               .addMethod(getGetMedicalRecordsMethod())
               .addMethod(getRevokeRemoteConsultationMethod())
               .addMethod(getPageApplyConsultationsMethod())

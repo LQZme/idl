@@ -1218,44 +1218,47 @@ public final class RemoteConsultation {
 
     /**
      * <pre>
-     * 会诊机构codes
+     * 会诊机构列表
      * </pre>
      *
-     * <code>repeated string mechanism_codes = 4;</code>
-     * @return A list containing the mechanismCodes.
+     * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
      */
-    java.util.List<java.lang.String>
-        getMechanismCodesList();
+    java.util.List<gaea.RemoteConsultation.ConsultationMechanismReqDTO> 
+        getMechanismsList();
     /**
      * <pre>
-     * 会诊机构codes
+     * 会诊机构列表
      * </pre>
      *
-     * <code>repeated string mechanism_codes = 4;</code>
-     * @return The count of mechanismCodes.
+     * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
      */
-    int getMechanismCodesCount();
+    gaea.RemoteConsultation.ConsultationMechanismReqDTO getMechanisms(int index);
     /**
      * <pre>
-     * 会诊机构codes
+     * 会诊机构列表
      * </pre>
      *
-     * <code>repeated string mechanism_codes = 4;</code>
-     * @param index The index of the element to return.
-     * @return The mechanismCodes at the given index.
+     * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
      */
-    java.lang.String getMechanismCodes(int index);
+    int getMechanismsCount();
     /**
      * <pre>
-     * 会诊机构codes
+     * 会诊机构列表
      * </pre>
      *
-     * <code>repeated string mechanism_codes = 4;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the mechanismCodes at the given index.
+     * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
      */
-    com.google.protobuf.ByteString
-        getMechanismCodesBytes(int index);
+    java.util.List<? extends gaea.RemoteConsultation.ConsultationMechanismReqDTOOrBuilder> 
+        getMechanismsOrBuilderList();
+    /**
+     * <pre>
+     * 会诊机构列表
+     * </pre>
+     *
+     * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
+     */
+    gaea.RemoteConsultation.ConsultationMechanismReqDTOOrBuilder getMechanismsOrBuilder(
+        int index);
 
     /**
      * <pre>
@@ -1303,8 +1306,7 @@ public final class RemoteConsultation {
     private RemoteConsultationApplyRequest() {
       outpatientNo_ = "";
       content_ = "";
-      mechanismCodes_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      mechanisms_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -1436,57 +1438,65 @@ public final class RemoteConsultation {
       }
     }
 
-    public static final int MECHANISM_CODES_FIELD_NUMBER = 4;
+    public static final int MECHANISMS_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList mechanismCodes_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+    private java.util.List<gaea.RemoteConsultation.ConsultationMechanismReqDTO> mechanisms_;
     /**
      * <pre>
-     * 会诊机构codes
+     * 会诊机构列表
      * </pre>
      *
-     * <code>repeated string mechanism_codes = 4;</code>
-     * @return A list containing the mechanismCodes.
+     * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
      */
-    public com.google.protobuf.ProtocolStringList
-        getMechanismCodesList() {
-      return mechanismCodes_;
+    @java.lang.Override
+    public java.util.List<gaea.RemoteConsultation.ConsultationMechanismReqDTO> getMechanismsList() {
+      return mechanisms_;
     }
     /**
      * <pre>
-     * 会诊机构codes
+     * 会诊机构列表
      * </pre>
      *
-     * <code>repeated string mechanism_codes = 4;</code>
-     * @return The count of mechanismCodes.
+     * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
      */
-    public int getMechanismCodesCount() {
-      return mechanismCodes_.size();
+    @java.lang.Override
+    public java.util.List<? extends gaea.RemoteConsultation.ConsultationMechanismReqDTOOrBuilder> 
+        getMechanismsOrBuilderList() {
+      return mechanisms_;
     }
     /**
      * <pre>
-     * 会诊机构codes
+     * 会诊机构列表
      * </pre>
      *
-     * <code>repeated string mechanism_codes = 4;</code>
-     * @param index The index of the element to return.
-     * @return The mechanismCodes at the given index.
+     * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
      */
-    public java.lang.String getMechanismCodes(int index) {
-      return mechanismCodes_.get(index);
+    @java.lang.Override
+    public int getMechanismsCount() {
+      return mechanisms_.size();
     }
     /**
      * <pre>
-     * 会诊机构codes
+     * 会诊机构列表
      * </pre>
      *
-     * <code>repeated string mechanism_codes = 4;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the mechanismCodes at the given index.
+     * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
      */
-    public com.google.protobuf.ByteString
-        getMechanismCodesBytes(int index) {
-      return mechanismCodes_.getByteString(index);
+    @java.lang.Override
+    public gaea.RemoteConsultation.ConsultationMechanismReqDTO getMechanisms(int index) {
+      return mechanisms_.get(index);
+    }
+    /**
+     * <pre>
+     * 会诊机构列表
+     * </pre>
+     *
+     * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.ConsultationMechanismReqDTOOrBuilder getMechanismsOrBuilder(
+        int index) {
+      return mechanisms_.get(index);
     }
 
     public static final int LOGIN_USER_INFO_FIELD_NUMBER = 5;
@@ -1550,8 +1560,8 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, content_);
       }
-      for (int i = 0; i < mechanismCodes_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, mechanismCodes_.getRaw(i));
+      for (int i = 0; i < mechanisms_.size(); i++) {
+        output.writeMessage(4, mechanisms_.get(i));
       }
       if (loginUserInfo_ != null) {
         output.writeMessage(5, getLoginUserInfo());
@@ -1575,13 +1585,9 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, content_);
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < mechanismCodes_.size(); i++) {
-          dataSize += computeStringSizeNoTag(mechanismCodes_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getMechanismCodesList().size();
+      for (int i = 0; i < mechanisms_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, mechanisms_.get(i));
       }
       if (loginUserInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
@@ -1608,8 +1614,8 @@ public final class RemoteConsultation {
           != other.getPushNotice()) return false;
       if (!getContent()
           .equals(other.getContent())) return false;
-      if (!getMechanismCodesList()
-          .equals(other.getMechanismCodesList())) return false;
+      if (!getMechanismsList()
+          .equals(other.getMechanismsList())) return false;
       if (hasLoginUserInfo() != other.hasLoginUserInfo()) return false;
       if (hasLoginUserInfo()) {
         if (!getLoginUserInfo()
@@ -1632,9 +1638,9 @@ public final class RemoteConsultation {
       hash = (53 * hash) + getPushNotice();
       hash = (37 * hash) + CONTENT_FIELD_NUMBER;
       hash = (53 * hash) + getContent().hashCode();
-      if (getMechanismCodesCount() > 0) {
-        hash = (37 * hash) + MECHANISM_CODES_FIELD_NUMBER;
-        hash = (53 * hash) + getMechanismCodesList().hashCode();
+      if (getMechanismsCount() > 0) {
+        hash = (37 * hash) + MECHANISMS_FIELD_NUMBER;
+        hash = (53 * hash) + getMechanismsList().hashCode();
       }
       if (hasLoginUserInfo()) {
         hash = (37 * hash) + LOGIN_USER_INFO_FIELD_NUMBER;
@@ -1778,8 +1784,13 @@ public final class RemoteConsultation {
         outpatientNo_ = "";
         pushNotice_ = 0;
         content_ = "";
-        mechanismCodes_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+        if (mechanismsBuilder_ == null) {
+          mechanisms_ = java.util.Collections.emptyList();
+        } else {
+          mechanisms_ = null;
+          mechanismsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
         loginUserInfo_ = null;
         if (loginUserInfoBuilder_ != null) {
           loginUserInfoBuilder_.dispose();
@@ -1811,9 +1822,22 @@ public final class RemoteConsultation {
       @java.lang.Override
       public gaea.RemoteConsultation.RemoteConsultationApplyRequest buildPartial() {
         gaea.RemoteConsultation.RemoteConsultationApplyRequest result = new gaea.RemoteConsultation.RemoteConsultationApplyRequest(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(gaea.RemoteConsultation.RemoteConsultationApplyRequest result) {
+        if (mechanismsBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            mechanisms_ = java.util.Collections.unmodifiableList(mechanisms_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.mechanisms_ = mechanisms_;
+        } else {
+          result.mechanisms_ = mechanismsBuilder_.build();
+        }
       }
 
       private void buildPartial0(gaea.RemoteConsultation.RemoteConsultationApplyRequest result) {
@@ -1826,10 +1850,6 @@ public final class RemoteConsultation {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.content_ = content_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          mechanismCodes_.makeImmutable();
-          result.mechanismCodes_ = mechanismCodes_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.loginUserInfo_ = loginUserInfoBuilder_ == null
@@ -1895,15 +1915,31 @@ public final class RemoteConsultation {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (!other.mechanismCodes_.isEmpty()) {
-          if (mechanismCodes_.isEmpty()) {
-            mechanismCodes_ = other.mechanismCodes_;
-            bitField0_ |= 0x00000008;
-          } else {
-            ensureMechanismCodesIsMutable();
-            mechanismCodes_.addAll(other.mechanismCodes_);
+        if (mechanismsBuilder_ == null) {
+          if (!other.mechanisms_.isEmpty()) {
+            if (mechanisms_.isEmpty()) {
+              mechanisms_ = other.mechanisms_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureMechanismsIsMutable();
+              mechanisms_.addAll(other.mechanisms_);
+            }
+            onChanged();
           }
-          onChanged();
+        } else {
+          if (!other.mechanisms_.isEmpty()) {
+            if (mechanismsBuilder_.isEmpty()) {
+              mechanismsBuilder_.dispose();
+              mechanismsBuilder_ = null;
+              mechanisms_ = other.mechanisms_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              mechanismsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getMechanismsFieldBuilder() : null;
+            } else {
+              mechanismsBuilder_.addAllMessages(other.mechanisms_);
+            }
+          }
         }
         if (other.hasLoginUserInfo()) {
           mergeLoginUserInfo(other.getLoginUserInfo());
@@ -1950,9 +1986,16 @@ public final class RemoteConsultation {
                 break;
               } // case 26
               case 34: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensureMechanismCodesIsMutable();
-                mechanismCodes_.add(s);
+                gaea.RemoteConsultation.ConsultationMechanismReqDTO m =
+                    input.readMessage(
+                        gaea.RemoteConsultation.ConsultationMechanismReqDTO.parser(),
+                        extensionRegistry);
+                if (mechanismsBuilder_ == null) {
+                  ensureMechanismsIsMutable();
+                  mechanisms_.add(m);
+                } else {
+                  mechanismsBuilder_.addMessage(m);
+                }
                 break;
               } // case 34
               case 42: {
@@ -2207,151 +2250,316 @@ public final class RemoteConsultation {
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList mechanismCodes_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureMechanismCodesIsMutable() {
-        if (!mechanismCodes_.isModifiable()) {
-          mechanismCodes_ = new com.google.protobuf.LazyStringArrayList(mechanismCodes_);
+      private java.util.List<gaea.RemoteConsultation.ConsultationMechanismReqDTO> mechanisms_ =
+        java.util.Collections.emptyList();
+      private void ensureMechanismsIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          mechanisms_ = new java.util.ArrayList<gaea.RemoteConsultation.ConsultationMechanismReqDTO>(mechanisms_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.RemoteConsultation.ConsultationMechanismReqDTO, gaea.RemoteConsultation.ConsultationMechanismReqDTO.Builder, gaea.RemoteConsultation.ConsultationMechanismReqDTOOrBuilder> mechanismsBuilder_;
+
+      /**
+       * <pre>
+       * 会诊机构列表
+       * </pre>
+       *
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
+       */
+      public java.util.List<gaea.RemoteConsultation.ConsultationMechanismReqDTO> getMechanismsList() {
+        if (mechanismsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(mechanisms_);
+        } else {
+          return mechanismsBuilder_.getMessageList();
         }
-        bitField0_ |= 0x00000008;
       }
       /**
        * <pre>
-       * 会诊机构codes
+       * 会诊机构列表
        * </pre>
        *
-       * <code>repeated string mechanism_codes = 4;</code>
-       * @return A list containing the mechanismCodes.
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
        */
-      public com.google.protobuf.ProtocolStringList
-          getMechanismCodesList() {
-        mechanismCodes_.makeImmutable();
-        return mechanismCodes_;
+      public int getMechanismsCount() {
+        if (mechanismsBuilder_ == null) {
+          return mechanisms_.size();
+        } else {
+          return mechanismsBuilder_.getCount();
+        }
       }
       /**
        * <pre>
-       * 会诊机构codes
+       * 会诊机构列表
        * </pre>
        *
-       * <code>repeated string mechanism_codes = 4;</code>
-       * @return The count of mechanismCodes.
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
        */
-      public int getMechanismCodesCount() {
-        return mechanismCodes_.size();
+      public gaea.RemoteConsultation.ConsultationMechanismReqDTO getMechanisms(int index) {
+        if (mechanismsBuilder_ == null) {
+          return mechanisms_.get(index);
+        } else {
+          return mechanismsBuilder_.getMessage(index);
+        }
       }
       /**
        * <pre>
-       * 会诊机构codes
+       * 会诊机构列表
        * </pre>
        *
-       * <code>repeated string mechanism_codes = 4;</code>
-       * @param index The index of the element to return.
-       * @return The mechanismCodes at the given index.
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
        */
-      public java.lang.String getMechanismCodes(int index) {
-        return mechanismCodes_.get(index);
-      }
-      /**
-       * <pre>
-       * 会诊机构codes
-       * </pre>
-       *
-       * <code>repeated string mechanism_codes = 4;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the mechanismCodes at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getMechanismCodesBytes(int index) {
-        return mechanismCodes_.getByteString(index);
-      }
-      /**
-       * <pre>
-       * 会诊机构codes
-       * </pre>
-       *
-       * <code>repeated string mechanism_codes = 4;</code>
-       * @param index The index to set the value at.
-       * @param value The mechanismCodes to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMechanismCodes(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureMechanismCodesIsMutable();
-        mechanismCodes_.set(index, value);
-        bitField0_ |= 0x00000008;
-        onChanged();
+      public Builder setMechanisms(
+          int index, gaea.RemoteConsultation.ConsultationMechanismReqDTO value) {
+        if (mechanismsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMechanismsIsMutable();
+          mechanisms_.set(index, value);
+          onChanged();
+        } else {
+          mechanismsBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
        * <pre>
-       * 会诊机构codes
+       * 会诊机构列表
        * </pre>
        *
-       * <code>repeated string mechanism_codes = 4;</code>
-       * @param value The mechanismCodes to add.
-       * @return This builder for chaining.
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
        */
-      public Builder addMechanismCodes(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureMechanismCodesIsMutable();
-        mechanismCodes_.add(value);
-        bitField0_ |= 0x00000008;
-        onChanged();
+      public Builder setMechanisms(
+          int index, gaea.RemoteConsultation.ConsultationMechanismReqDTO.Builder builderForValue) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          mechanisms_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          mechanismsBuilder_.setMessage(index, builderForValue.build());
+        }
         return this;
       }
       /**
        * <pre>
-       * 会诊机构codes
+       * 会诊机构列表
        * </pre>
        *
-       * <code>repeated string mechanism_codes = 4;</code>
-       * @param values The mechanismCodes to add.
-       * @return This builder for chaining.
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
        */
-      public Builder addAllMechanismCodes(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureMechanismCodesIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, mechanismCodes_);
-        bitField0_ |= 0x00000008;
-        onChanged();
+      public Builder addMechanisms(gaea.RemoteConsultation.ConsultationMechanismReqDTO value) {
+        if (mechanismsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMechanismsIsMutable();
+          mechanisms_.add(value);
+          onChanged();
+        } else {
+          mechanismsBuilder_.addMessage(value);
+        }
         return this;
       }
       /**
        * <pre>
-       * 会诊机构codes
+       * 会诊机构列表
        * </pre>
        *
-       * <code>repeated string mechanism_codes = 4;</code>
-       * @return This builder for chaining.
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
        */
-      public Builder clearMechanismCodes() {
-        mechanismCodes_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000008);;
-        onChanged();
+      public Builder addMechanisms(
+          int index, gaea.RemoteConsultation.ConsultationMechanismReqDTO value) {
+        if (mechanismsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMechanismsIsMutable();
+          mechanisms_.add(index, value);
+          onChanged();
+        } else {
+          mechanismsBuilder_.addMessage(index, value);
+        }
         return this;
       }
       /**
        * <pre>
-       * 会诊机构codes
+       * 会诊机构列表
        * </pre>
        *
-       * <code>repeated string mechanism_codes = 4;</code>
-       * @param value The bytes of the mechanismCodes to add.
-       * @return This builder for chaining.
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
        */
-      public Builder addMechanismCodesBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureMechanismCodesIsMutable();
-        mechanismCodes_.add(value);
-        bitField0_ |= 0x00000008;
-        onChanged();
+      public Builder addMechanisms(
+          gaea.RemoteConsultation.ConsultationMechanismReqDTO.Builder builderForValue) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          mechanisms_.add(builderForValue.build());
+          onChanged();
+        } else {
+          mechanismsBuilder_.addMessage(builderForValue.build());
+        }
         return this;
+      }
+      /**
+       * <pre>
+       * 会诊机构列表
+       * </pre>
+       *
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
+       */
+      public Builder addMechanisms(
+          int index, gaea.RemoteConsultation.ConsultationMechanismReqDTO.Builder builderForValue) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          mechanisms_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          mechanismsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 会诊机构列表
+       * </pre>
+       *
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
+       */
+      public Builder addAllMechanisms(
+          java.lang.Iterable<? extends gaea.RemoteConsultation.ConsultationMechanismReqDTO> values) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, mechanisms_);
+          onChanged();
+        } else {
+          mechanismsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 会诊机构列表
+       * </pre>
+       *
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
+       */
+      public Builder clearMechanisms() {
+        if (mechanismsBuilder_ == null) {
+          mechanisms_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          mechanismsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 会诊机构列表
+       * </pre>
+       *
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
+       */
+      public Builder removeMechanisms(int index) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          mechanisms_.remove(index);
+          onChanged();
+        } else {
+          mechanismsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 会诊机构列表
+       * </pre>
+       *
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
+       */
+      public gaea.RemoteConsultation.ConsultationMechanismReqDTO.Builder getMechanismsBuilder(
+          int index) {
+        return getMechanismsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 会诊机构列表
+       * </pre>
+       *
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
+       */
+      public gaea.RemoteConsultation.ConsultationMechanismReqDTOOrBuilder getMechanismsOrBuilder(
+          int index) {
+        if (mechanismsBuilder_ == null) {
+          return mechanisms_.get(index);  } else {
+          return mechanismsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 会诊机构列表
+       * </pre>
+       *
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
+       */
+      public java.util.List<? extends gaea.RemoteConsultation.ConsultationMechanismReqDTOOrBuilder> 
+           getMechanismsOrBuilderList() {
+        if (mechanismsBuilder_ != null) {
+          return mechanismsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(mechanisms_);
+        }
+      }
+      /**
+       * <pre>
+       * 会诊机构列表
+       * </pre>
+       *
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
+       */
+      public gaea.RemoteConsultation.ConsultationMechanismReqDTO.Builder addMechanismsBuilder() {
+        return getMechanismsFieldBuilder().addBuilder(
+            gaea.RemoteConsultation.ConsultationMechanismReqDTO.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 会诊机构列表
+       * </pre>
+       *
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
+       */
+      public gaea.RemoteConsultation.ConsultationMechanismReqDTO.Builder addMechanismsBuilder(
+          int index) {
+        return getMechanismsFieldBuilder().addBuilder(
+            index, gaea.RemoteConsultation.ConsultationMechanismReqDTO.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 会诊机构列表
+       * </pre>
+       *
+       * <code>repeated .gaea.ConsultationMechanismReqDTO mechanisms = 4;</code>
+       */
+      public java.util.List<gaea.RemoteConsultation.ConsultationMechanismReqDTO.Builder> 
+           getMechanismsBuilderList() {
+        return getMechanismsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.RemoteConsultation.ConsultationMechanismReqDTO, gaea.RemoteConsultation.ConsultationMechanismReqDTO.Builder, gaea.RemoteConsultation.ConsultationMechanismReqDTOOrBuilder> 
+          getMechanismsFieldBuilder() {
+        if (mechanismsBuilder_ == null) {
+          mechanismsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              gaea.RemoteConsultation.ConsultationMechanismReqDTO, gaea.RemoteConsultation.ConsultationMechanismReqDTO.Builder, gaea.RemoteConsultation.ConsultationMechanismReqDTOOrBuilder>(
+                  mechanisms_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          mechanisms_ = null;
+        }
+        return mechanismsBuilder_;
       }
 
       private gaea.RemoteConsultation.LoginUserInfo loginUserInfo_;
@@ -2567,6 +2775,786 @@ public final class RemoteConsultation {
 
     @java.lang.Override
     public gaea.RemoteConsultation.RemoteConsultationApplyRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ConsultationMechanismReqDTOOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.ConsultationMechanismReqDTO)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The mechanismName.
+     */
+    java.lang.String getMechanismName();
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The bytes for mechanismName.
+     */
+    com.google.protobuf.ByteString
+        getMechanismNameBytes();
+  }
+  /**
+   * <pre>
+   * 会诊机构请求DTO
+   * </pre>
+   *
+   * Protobuf type {@code gaea.ConsultationMechanismReqDTO}
+   */
+  public static final class ConsultationMechanismReqDTO extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.ConsultationMechanismReqDTO)
+      ConsultationMechanismReqDTOOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ConsultationMechanismReqDTO.newBuilder() to construct.
+    private ConsultationMechanismReqDTO(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ConsultationMechanismReqDTO() {
+      mechanismCode_ = "";
+      mechanismName_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ConsultationMechanismReqDTO();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.RemoteConsultation.internal_static_gaea_ConsultationMechanismReqDTO_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.RemoteConsultation.internal_static_gaea_ConsultationMechanismReqDTO_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.RemoteConsultation.ConsultationMechanismReqDTO.class, gaea.RemoteConsultation.ConsultationMechanismReqDTO.Builder.class);
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismName_ = "";
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The mechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismName() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The bytes for mechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismNameBytes() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismName_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismName_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.RemoteConsultation.ConsultationMechanismReqDTO)) {
+        return super.equals(obj);
+      }
+      gaea.RemoteConsultation.ConsultationMechanismReqDTO other = (gaea.RemoteConsultation.ConsultationMechanismReqDTO) obj;
+
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getMechanismName()
+          .equals(other.getMechanismName())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + MECHANISM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismName().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.RemoteConsultation.ConsultationMechanismReqDTO parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.ConsultationMechanismReqDTO parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.ConsultationMechanismReqDTO parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.ConsultationMechanismReqDTO parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.ConsultationMechanismReqDTO parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.ConsultationMechanismReqDTO parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.ConsultationMechanismReqDTO parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.ConsultationMechanismReqDTO parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.RemoteConsultation.ConsultationMechanismReqDTO parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.RemoteConsultation.ConsultationMechanismReqDTO parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.ConsultationMechanismReqDTO parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.ConsultationMechanismReqDTO parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.RemoteConsultation.ConsultationMechanismReqDTO prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 会诊机构请求DTO
+     * </pre>
+     *
+     * Protobuf type {@code gaea.ConsultationMechanismReqDTO}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.ConsultationMechanismReqDTO)
+        gaea.RemoteConsultation.ConsultationMechanismReqDTOOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.RemoteConsultation.internal_static_gaea_ConsultationMechanismReqDTO_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.RemoteConsultation.internal_static_gaea_ConsultationMechanismReqDTO_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.RemoteConsultation.ConsultationMechanismReqDTO.class, gaea.RemoteConsultation.ConsultationMechanismReqDTO.Builder.class);
+      }
+
+      // Construct using gaea.RemoteConsultation.ConsultationMechanismReqDTO.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismCode_ = "";
+        mechanismName_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.RemoteConsultation.internal_static_gaea_ConsultationMechanismReqDTO_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.ConsultationMechanismReqDTO getDefaultInstanceForType() {
+        return gaea.RemoteConsultation.ConsultationMechanismReqDTO.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.ConsultationMechanismReqDTO build() {
+        gaea.RemoteConsultation.ConsultationMechanismReqDTO result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.ConsultationMechanismReqDTO buildPartial() {
+        gaea.RemoteConsultation.ConsultationMechanismReqDTO result = new gaea.RemoteConsultation.ConsultationMechanismReqDTO(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.RemoteConsultation.ConsultationMechanismReqDTO result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.mechanismName_ = mechanismName_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.RemoteConsultation.ConsultationMechanismReqDTO) {
+          return mergeFrom((gaea.RemoteConsultation.ConsultationMechanismReqDTO)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.RemoteConsultation.ConsultationMechanismReqDTO other) {
+        if (other == gaea.RemoteConsultation.ConsultationMechanismReqDTO.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getMechanismName().isEmpty()) {
+          mechanismName_ = other.mechanismName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                mechanismName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismName_ = "";
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return The mechanismName.
+       */
+      public java.lang.String getMechanismName() {
+        java.lang.Object ref = mechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return The bytes for mechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismNameBytes() {
+        java.lang.Object ref = mechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @param value The mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismName() {
+        mechanismName_ = getDefaultInstance().getMechanismName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @param value The bytes for mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.ConsultationMechanismReqDTO)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.ConsultationMechanismReqDTO)
+    private static final gaea.RemoteConsultation.ConsultationMechanismReqDTO DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.RemoteConsultation.ConsultationMechanismReqDTO();
+    }
+
+    public static gaea.RemoteConsultation.ConsultationMechanismReqDTO getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ConsultationMechanismReqDTO>
+        PARSER = new com.google.protobuf.AbstractParser<ConsultationMechanismReqDTO>() {
+      @java.lang.Override
+      public ConsultationMechanismReqDTO parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ConsultationMechanismReqDTO> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ConsultationMechanismReqDTO> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.RemoteConsultation.ConsultationMechanismReqDTO getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -5506,6 +6494,2184 @@ public final class RemoteConsultation {
 
     @java.lang.Override
     public gaea.RemoteConsultation.ConsultationMechanismList getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ApplyMechanismRespVOOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.ApplyMechanismRespVO)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The mechanismName.
+     */
+    java.lang.String getMechanismName();
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The bytes for mechanismName.
+     */
+    com.google.protobuf.ByteString
+        getMechanismNameBytes();
+  }
+  /**
+   * <pre>
+   * 申请机构列表返回参数
+   * </pre>
+   *
+   * Protobuf type {@code gaea.ApplyMechanismRespVO}
+   */
+  public static final class ApplyMechanismRespVO extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.ApplyMechanismRespVO)
+      ApplyMechanismRespVOOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ApplyMechanismRespVO.newBuilder() to construct.
+    private ApplyMechanismRespVO(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ApplyMechanismRespVO() {
+      mechanismCode_ = "";
+      mechanismName_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ApplyMechanismRespVO();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.RemoteConsultation.internal_static_gaea_ApplyMechanismRespVO_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.RemoteConsultation.internal_static_gaea_ApplyMechanismRespVO_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.RemoteConsultation.ApplyMechanismRespVO.class, gaea.RemoteConsultation.ApplyMechanismRespVO.Builder.class);
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismName_ = "";
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The mechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismName() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The bytes for mechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismNameBytes() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismName_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismName_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.RemoteConsultation.ApplyMechanismRespVO)) {
+        return super.equals(obj);
+      }
+      gaea.RemoteConsultation.ApplyMechanismRespVO other = (gaea.RemoteConsultation.ApplyMechanismRespVO) obj;
+
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getMechanismName()
+          .equals(other.getMechanismName())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + MECHANISM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismName().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.RemoteConsultation.ApplyMechanismRespVO parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.ApplyMechanismRespVO parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.ApplyMechanismRespVO parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.ApplyMechanismRespVO parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.ApplyMechanismRespVO parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.ApplyMechanismRespVO parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.ApplyMechanismRespVO parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.ApplyMechanismRespVO parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.RemoteConsultation.ApplyMechanismRespVO parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.RemoteConsultation.ApplyMechanismRespVO parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.ApplyMechanismRespVO parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.ApplyMechanismRespVO parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.RemoteConsultation.ApplyMechanismRespVO prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 申请机构列表返回参数
+     * </pre>
+     *
+     * Protobuf type {@code gaea.ApplyMechanismRespVO}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.ApplyMechanismRespVO)
+        gaea.RemoteConsultation.ApplyMechanismRespVOOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.RemoteConsultation.internal_static_gaea_ApplyMechanismRespVO_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.RemoteConsultation.internal_static_gaea_ApplyMechanismRespVO_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.RemoteConsultation.ApplyMechanismRespVO.class, gaea.RemoteConsultation.ApplyMechanismRespVO.Builder.class);
+      }
+
+      // Construct using gaea.RemoteConsultation.ApplyMechanismRespVO.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismCode_ = "";
+        mechanismName_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.RemoteConsultation.internal_static_gaea_ApplyMechanismRespVO_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.ApplyMechanismRespVO getDefaultInstanceForType() {
+        return gaea.RemoteConsultation.ApplyMechanismRespVO.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.ApplyMechanismRespVO build() {
+        gaea.RemoteConsultation.ApplyMechanismRespVO result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.ApplyMechanismRespVO buildPartial() {
+        gaea.RemoteConsultation.ApplyMechanismRespVO result = new gaea.RemoteConsultation.ApplyMechanismRespVO(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.RemoteConsultation.ApplyMechanismRespVO result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.mechanismName_ = mechanismName_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.RemoteConsultation.ApplyMechanismRespVO) {
+          return mergeFrom((gaea.RemoteConsultation.ApplyMechanismRespVO)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.RemoteConsultation.ApplyMechanismRespVO other) {
+        if (other == gaea.RemoteConsultation.ApplyMechanismRespVO.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getMechanismName().isEmpty()) {
+          mechanismName_ = other.mechanismName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                mechanismName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismName_ = "";
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return The mechanismName.
+       */
+      public java.lang.String getMechanismName() {
+        java.lang.Object ref = mechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return The bytes for mechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismNameBytes() {
+        java.lang.Object ref = mechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @param value The mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismName() {
+        mechanismName_ = getDefaultInstance().getMechanismName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @param value The bytes for mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.ApplyMechanismRespVO)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.ApplyMechanismRespVO)
+    private static final gaea.RemoteConsultation.ApplyMechanismRespVO DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.RemoteConsultation.ApplyMechanismRespVO();
+    }
+
+    public static gaea.RemoteConsultation.ApplyMechanismRespVO getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ApplyMechanismRespVO>
+        PARSER = new com.google.protobuf.AbstractParser<ApplyMechanismRespVO>() {
+      @java.lang.Override
+      public ApplyMechanismRespVO parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ApplyMechanismRespVO> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ApplyMechanismRespVO> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.RemoteConsultation.ApplyMechanismRespVO getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetApplyMechanismsRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.GetApplyMechanismsRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * @return Whether the loginUserInfo field is set.
+     */
+    boolean hasLoginUserInfo();
+    /**
+     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * @return The loginUserInfo.
+     */
+    gaea.RemoteConsultation.LoginUserInfo getLoginUserInfo();
+    /**
+     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     */
+    gaea.RemoteConsultation.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder();
+  }
+  /**
+   * <pre>
+   * 获取申请机构列表请求
+   * </pre>
+   *
+   * Protobuf type {@code gaea.GetApplyMechanismsRequest}
+   */
+  public static final class GetApplyMechanismsRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.GetApplyMechanismsRequest)
+      GetApplyMechanismsRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetApplyMechanismsRequest.newBuilder() to construct.
+    private GetApplyMechanismsRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetApplyMechanismsRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetApplyMechanismsRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.RemoteConsultation.internal_static_gaea_GetApplyMechanismsRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.RemoteConsultation.internal_static_gaea_GetApplyMechanismsRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.RemoteConsultation.GetApplyMechanismsRequest.class, gaea.RemoteConsultation.GetApplyMechanismsRequest.Builder.class);
+    }
+
+    public static final int LOGIN_USER_INFO_FIELD_NUMBER = 1;
+    private gaea.RemoteConsultation.LoginUserInfo loginUserInfo_;
+    /**
+     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * @return Whether the loginUserInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasLoginUserInfo() {
+      return loginUserInfo_ != null;
+    }
+    /**
+     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     * @return The loginUserInfo.
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.LoginUserInfo getLoginUserInfo() {
+      return loginUserInfo_ == null ? gaea.RemoteConsultation.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+    }
+    /**
+     * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
+      return loginUserInfo_ == null ? gaea.RemoteConsultation.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (loginUserInfo_ != null) {
+        output.writeMessage(1, getLoginUserInfo());
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (loginUserInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getLoginUserInfo());
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.RemoteConsultation.GetApplyMechanismsRequest)) {
+        return super.equals(obj);
+      }
+      gaea.RemoteConsultation.GetApplyMechanismsRequest other = (gaea.RemoteConsultation.GetApplyMechanismsRequest) obj;
+
+      if (hasLoginUserInfo() != other.hasLoginUserInfo()) return false;
+      if (hasLoginUserInfo()) {
+        if (!getLoginUserInfo()
+            .equals(other.getLoginUserInfo())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasLoginUserInfo()) {
+        hash = (37 * hash) + LOGIN_USER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getLoginUserInfo().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.RemoteConsultation.GetApplyMechanismsRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.RemoteConsultation.GetApplyMechanismsRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.RemoteConsultation.GetApplyMechanismsRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.RemoteConsultation.GetApplyMechanismsRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 获取申请机构列表请求
+     * </pre>
+     *
+     * Protobuf type {@code gaea.GetApplyMechanismsRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.GetApplyMechanismsRequest)
+        gaea.RemoteConsultation.GetApplyMechanismsRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetApplyMechanismsRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetApplyMechanismsRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.RemoteConsultation.GetApplyMechanismsRequest.class, gaea.RemoteConsultation.GetApplyMechanismsRequest.Builder.class);
+      }
+
+      // Construct using gaea.RemoteConsultation.GetApplyMechanismsRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        loginUserInfo_ = null;
+        if (loginUserInfoBuilder_ != null) {
+          loginUserInfoBuilder_.dispose();
+          loginUserInfoBuilder_ = null;
+        }
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetApplyMechanismsRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetApplyMechanismsRequest getDefaultInstanceForType() {
+        return gaea.RemoteConsultation.GetApplyMechanismsRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetApplyMechanismsRequest build() {
+        gaea.RemoteConsultation.GetApplyMechanismsRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetApplyMechanismsRequest buildPartial() {
+        gaea.RemoteConsultation.GetApplyMechanismsRequest result = new gaea.RemoteConsultation.GetApplyMechanismsRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.RemoteConsultation.GetApplyMechanismsRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.loginUserInfo_ = loginUserInfoBuilder_ == null
+              ? loginUserInfo_
+              : loginUserInfoBuilder_.build();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.RemoteConsultation.GetApplyMechanismsRequest) {
+          return mergeFrom((gaea.RemoteConsultation.GetApplyMechanismsRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.RemoteConsultation.GetApplyMechanismsRequest other) {
+        if (other == gaea.RemoteConsultation.GetApplyMechanismsRequest.getDefaultInstance()) return this;
+        if (other.hasLoginUserInfo()) {
+          mergeLoginUserInfo(other.getLoginUserInfo());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getLoginUserInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private gaea.RemoteConsultation.LoginUserInfo loginUserInfo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.LoginUserInfo, gaea.RemoteConsultation.LoginUserInfo.Builder, gaea.RemoteConsultation.LoginUserInfoOrBuilder> loginUserInfoBuilder_;
+      /**
+       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * @return Whether the loginUserInfo field is set.
+       */
+      public boolean hasLoginUserInfo() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       * @return The loginUserInfo.
+       */
+      public gaea.RemoteConsultation.LoginUserInfo getLoginUserInfo() {
+        if (loginUserInfoBuilder_ == null) {
+          return loginUserInfo_ == null ? gaea.RemoteConsultation.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+        } else {
+          return loginUserInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       */
+      public Builder setLoginUserInfo(gaea.RemoteConsultation.LoginUserInfo value) {
+        if (loginUserInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          loginUserInfo_ = value;
+        } else {
+          loginUserInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       */
+      public Builder setLoginUserInfo(
+          gaea.RemoteConsultation.LoginUserInfo.Builder builderForValue) {
+        if (loginUserInfoBuilder_ == null) {
+          loginUserInfo_ = builderForValue.build();
+        } else {
+          loginUserInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       */
+      public Builder mergeLoginUserInfo(gaea.RemoteConsultation.LoginUserInfo value) {
+        if (loginUserInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            loginUserInfo_ != null &&
+            loginUserInfo_ != gaea.RemoteConsultation.LoginUserInfo.getDefaultInstance()) {
+            getLoginUserInfoBuilder().mergeFrom(value);
+          } else {
+            loginUserInfo_ = value;
+          }
+        } else {
+          loginUserInfoBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       */
+      public Builder clearLoginUserInfo() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        loginUserInfo_ = null;
+        if (loginUserInfoBuilder_ != null) {
+          loginUserInfoBuilder_.dispose();
+          loginUserInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       */
+      public gaea.RemoteConsultation.LoginUserInfo.Builder getLoginUserInfoBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getLoginUserInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       */
+      public gaea.RemoteConsultation.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
+        if (loginUserInfoBuilder_ != null) {
+          return loginUserInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return loginUserInfo_ == null ?
+              gaea.RemoteConsultation.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
+        }
+      }
+      /**
+       * <code>.gaea.LoginUserInfo login_user_info = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          gaea.RemoteConsultation.LoginUserInfo, gaea.RemoteConsultation.LoginUserInfo.Builder, gaea.RemoteConsultation.LoginUserInfoOrBuilder> 
+          getLoginUserInfoFieldBuilder() {
+        if (loginUserInfoBuilder_ == null) {
+          loginUserInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              gaea.RemoteConsultation.LoginUserInfo, gaea.RemoteConsultation.LoginUserInfo.Builder, gaea.RemoteConsultation.LoginUserInfoOrBuilder>(
+                  getLoginUserInfo(),
+                  getParentForChildren(),
+                  isClean());
+          loginUserInfo_ = null;
+        }
+        return loginUserInfoBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.GetApplyMechanismsRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.GetApplyMechanismsRequest)
+    private static final gaea.RemoteConsultation.GetApplyMechanismsRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.RemoteConsultation.GetApplyMechanismsRequest();
+    }
+
+    public static gaea.RemoteConsultation.GetApplyMechanismsRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetApplyMechanismsRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetApplyMechanismsRequest>() {
+      @java.lang.Override
+      public GetApplyMechanismsRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetApplyMechanismsRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetApplyMechanismsRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.RemoteConsultation.GetApplyMechanismsRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetApplyMechanismsResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.GetApplyMechanismsResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+     */
+    java.util.List<gaea.RemoteConsultation.ApplyMechanismRespVO> 
+        getItemsList();
+    /**
+     * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+     */
+    gaea.RemoteConsultation.ApplyMechanismRespVO getItems(int index);
+    /**
+     * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+     */
+    int getItemsCount();
+    /**
+     * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+     */
+    java.util.List<? extends gaea.RemoteConsultation.ApplyMechanismRespVOOrBuilder> 
+        getItemsOrBuilderList();
+    /**
+     * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+     */
+    gaea.RemoteConsultation.ApplyMechanismRespVOOrBuilder getItemsOrBuilder(
+        int index);
+  }
+  /**
+   * <pre>
+   * 获取申请机构列表响应
+   * </pre>
+   *
+   * Protobuf type {@code gaea.GetApplyMechanismsResponse}
+   */
+  public static final class GetApplyMechanismsResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.GetApplyMechanismsResponse)
+      GetApplyMechanismsResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetApplyMechanismsResponse.newBuilder() to construct.
+    private GetApplyMechanismsResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetApplyMechanismsResponse() {
+      items_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetApplyMechanismsResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.RemoteConsultation.internal_static_gaea_GetApplyMechanismsResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.RemoteConsultation.internal_static_gaea_GetApplyMechanismsResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.RemoteConsultation.GetApplyMechanismsResponse.class, gaea.RemoteConsultation.GetApplyMechanismsResponse.Builder.class);
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<gaea.RemoteConsultation.ApplyMechanismRespVO> items_;
+    /**
+     * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<gaea.RemoteConsultation.ApplyMechanismRespVO> getItemsList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends gaea.RemoteConsultation.ApplyMechanismRespVOOrBuilder> 
+        getItemsOrBuilderList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+     */
+    @java.lang.Override
+    public int getItemsCount() {
+      return items_.size();
+    }
+    /**
+     * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.ApplyMechanismRespVO getItems(int index) {
+      return items_.get(index);
+    }
+    /**
+     * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+     */
+    @java.lang.Override
+    public gaea.RemoteConsultation.ApplyMechanismRespVOOrBuilder getItemsOrBuilder(
+        int index) {
+      return items_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < items_.size(); i++) {
+        output.writeMessage(1, items_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < items_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, items_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.RemoteConsultation.GetApplyMechanismsResponse)) {
+        return super.equals(obj);
+      }
+      gaea.RemoteConsultation.GetApplyMechanismsResponse other = (gaea.RemoteConsultation.GetApplyMechanismsResponse) obj;
+
+      if (!getItemsList()
+          .equals(other.getItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getItemsCount() > 0) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.RemoteConsultation.GetApplyMechanismsResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.RemoteConsultation.GetApplyMechanismsResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.RemoteConsultation.GetApplyMechanismsResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.RemoteConsultation.GetApplyMechanismsResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.RemoteConsultation.GetApplyMechanismsResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 获取申请机构列表响应
+     * </pre>
+     *
+     * Protobuf type {@code gaea.GetApplyMechanismsResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.GetApplyMechanismsResponse)
+        gaea.RemoteConsultation.GetApplyMechanismsResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetApplyMechanismsResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetApplyMechanismsResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.RemoteConsultation.GetApplyMechanismsResponse.class, gaea.RemoteConsultation.GetApplyMechanismsResponse.Builder.class);
+      }
+
+      // Construct using gaea.RemoteConsultation.GetApplyMechanismsResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+        } else {
+          items_ = null;
+          itemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.RemoteConsultation.internal_static_gaea_GetApplyMechanismsResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetApplyMechanismsResponse getDefaultInstanceForType() {
+        return gaea.RemoteConsultation.GetApplyMechanismsResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetApplyMechanismsResponse build() {
+        gaea.RemoteConsultation.GetApplyMechanismsResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.RemoteConsultation.GetApplyMechanismsResponse buildPartial() {
+        gaea.RemoteConsultation.GetApplyMechanismsResponse result = new gaea.RemoteConsultation.GetApplyMechanismsResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(gaea.RemoteConsultation.GetApplyMechanismsResponse result) {
+        if (itemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            items_ = java.util.Collections.unmodifiableList(items_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.items_ = items_;
+        } else {
+          result.items_ = itemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(gaea.RemoteConsultation.GetApplyMechanismsResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.RemoteConsultation.GetApplyMechanismsResponse) {
+          return mergeFrom((gaea.RemoteConsultation.GetApplyMechanismsResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.RemoteConsultation.GetApplyMechanismsResponse other) {
+        if (other == gaea.RemoteConsultation.GetApplyMechanismsResponse.getDefaultInstance()) return this;
+        if (itemsBuilder_ == null) {
+          if (!other.items_.isEmpty()) {
+            if (items_.isEmpty()) {
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureItemsIsMutable();
+              items_.addAll(other.items_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.items_.isEmpty()) {
+            if (itemsBuilder_.isEmpty()) {
+              itemsBuilder_.dispose();
+              itemsBuilder_ = null;
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              itemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getItemsFieldBuilder() : null;
+            } else {
+              itemsBuilder_.addAllMessages(other.items_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                gaea.RemoteConsultation.ApplyMechanismRespVO m =
+                    input.readMessage(
+                        gaea.RemoteConsultation.ApplyMechanismRespVO.parser(),
+                        extensionRegistry);
+                if (itemsBuilder_ == null) {
+                  ensureItemsIsMutable();
+                  items_.add(m);
+                } else {
+                  itemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<gaea.RemoteConsultation.ApplyMechanismRespVO> items_ =
+        java.util.Collections.emptyList();
+      private void ensureItemsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          items_ = new java.util.ArrayList<gaea.RemoteConsultation.ApplyMechanismRespVO>(items_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.RemoteConsultation.ApplyMechanismRespVO, gaea.RemoteConsultation.ApplyMechanismRespVO.Builder, gaea.RemoteConsultation.ApplyMechanismRespVOOrBuilder> itemsBuilder_;
+
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public java.util.List<gaea.RemoteConsultation.ApplyMechanismRespVO> getItemsList() {
+        if (itemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(items_);
+        } else {
+          return itemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public int getItemsCount() {
+        if (itemsBuilder_ == null) {
+          return items_.size();
+        } else {
+          return itemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public gaea.RemoteConsultation.ApplyMechanismRespVO getItems(int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);
+        } else {
+          return itemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public Builder setItems(
+          int index, gaea.RemoteConsultation.ApplyMechanismRespVO value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.set(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public Builder setItems(
+          int index, gaea.RemoteConsultation.ApplyMechanismRespVO.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public Builder addItems(gaea.RemoteConsultation.ApplyMechanismRespVO value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public Builder addItems(
+          int index, gaea.RemoteConsultation.ApplyMechanismRespVO value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public Builder addItems(
+          gaea.RemoteConsultation.ApplyMechanismRespVO.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public Builder addItems(
+          int index, gaea.RemoteConsultation.ApplyMechanismRespVO.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public Builder addAllItems(
+          java.lang.Iterable<? extends gaea.RemoteConsultation.ApplyMechanismRespVO> values) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, items_);
+          onChanged();
+        } else {
+          itemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public Builder clearItems() {
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          itemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public Builder removeItems(int index) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.remove(index);
+          onChanged();
+        } else {
+          itemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public gaea.RemoteConsultation.ApplyMechanismRespVO.Builder getItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public gaea.RemoteConsultation.ApplyMechanismRespVOOrBuilder getItemsOrBuilder(
+          int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);  } else {
+          return itemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public java.util.List<? extends gaea.RemoteConsultation.ApplyMechanismRespVOOrBuilder> 
+           getItemsOrBuilderList() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(items_);
+        }
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public gaea.RemoteConsultation.ApplyMechanismRespVO.Builder addItemsBuilder() {
+        return getItemsFieldBuilder().addBuilder(
+            gaea.RemoteConsultation.ApplyMechanismRespVO.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public gaea.RemoteConsultation.ApplyMechanismRespVO.Builder addItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().addBuilder(
+            index, gaea.RemoteConsultation.ApplyMechanismRespVO.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .gaea.ApplyMechanismRespVO items = 1;</code>
+       */
+      public java.util.List<gaea.RemoteConsultation.ApplyMechanismRespVO.Builder> 
+           getItemsBuilderList() {
+        return getItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.RemoteConsultation.ApplyMechanismRespVO, gaea.RemoteConsultation.ApplyMechanismRespVO.Builder, gaea.RemoteConsultation.ApplyMechanismRespVOOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              gaea.RemoteConsultation.ApplyMechanismRespVO, gaea.RemoteConsultation.ApplyMechanismRespVO.Builder, gaea.RemoteConsultation.ApplyMechanismRespVOOrBuilder>(
+                  items_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          items_ = null;
+        }
+        return itemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.GetApplyMechanismsResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.GetApplyMechanismsResponse)
+    private static final gaea.RemoteConsultation.GetApplyMechanismsResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.RemoteConsultation.GetApplyMechanismsResponse();
+    }
+
+    public static gaea.RemoteConsultation.GetApplyMechanismsResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetApplyMechanismsResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetApplyMechanismsResponse>() {
+      @java.lang.Override
+      public GetApplyMechanismsResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetApplyMechanismsResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetApplyMechanismsResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.RemoteConsultation.GetApplyMechanismsResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -52687,6 +55853,11 @@ public final class RemoteConsultation {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_RemoteConsultationApplyRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_ConsultationMechanismReqDTO_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_ConsultationMechanismReqDTO_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_RemoteConsultationApplyResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -52706,6 +55877,21 @@ public final class RemoteConsultation {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_ConsultationMechanismList_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_ApplyMechanismRespVO_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_ApplyMechanismRespVO_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_GetApplyMechanismsRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_GetApplyMechanismsRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_GetApplyMechanismsResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_GetApplyMechanismsResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_GetMedicalRecordsRequest_descriptor;
   private static final 
@@ -52870,229 +56056,241 @@ public final class RemoteConsultation {
       "annotations.proto\"\177\n\rLoginUserInfo\022\027\n\017lo" +
       "gin_doctor_id\030\001 \001(\t\022\031\n\021login_doctor_name" +
       "\030\002 \001(\t\022\034\n\024login_mechanism_code\030\003 \001(\t\022\034\n\024" +
-      "login_mechanism_name\030\004 \001(\t\"\244\001\n\036RemoteCon" +
+      "login_mechanism_name\030\004 \001(\t\"\302\001\n\036RemoteCon" +
       "sultationApplyRequest\022\025\n\routpatient_no\030\001" +
       " \001(\t\022\023\n\013push_notice\030\002 \001(\005\022\017\n\007content\030\003 \001" +
-      "(\t\022\027\n\017mechanism_codes\030\004 \003(\t\022,\n\017login_use" +
-      "r_info\030\005 \001(\0132\023.gaea.LoginUserInfo\"\\\n\037Rem" +
-      "oteConsultationApplyResponse\022\017\n\007success\030" +
-      "\001 \001(\010\022\017\n\007message\030\002 \001(\t\022\027\n\017consultation_i" +
-      "d\030\003 \001(\t\"P\n GetConsultationMechanismsRequ" +
-      "est\022,\n\017login_user_info\030\001 \001(\0132\023.gaea.Logi" +
-      "nUserInfo\"S\n!RemoteConsultationOrgListRe" +
-      "sponse\022.\n\005items\030\001 \003(\0132\037.gaea.Consultatio" +
-      "nMechanismList\"K\n\031ConsultationMechanismL" +
-      "ist\022\026\n\016mechanism_code\030\001 \001(\t\022\026\n\016mechanism" +
-      "_name\030\002 \001(\t\"H\n\030GetMedicalRecordsRequest\022" +
-      ",\n\017login_user_info\030\001 \001(\0132\023.gaea.LoginUse" +
-      "rInfo\"E\n\031GetMedicalRecordsResponse\022(\n\005it" +
-      "ems\030\001 \003(\0132\031.gaea.MedicalRecordRespVo\"N\n\023" +
-      "MedicalRecordRespVo\022\025\n\routpatient_no\030\001 \001" +
-      "(\t\022\022\n\npatient_id\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"\177\n\037" +
-      "RevokeRemoteConsultationRequest\022\027\n\017consu" +
-      "ltation_id\030\001 \001(\t\022\025\n\rrevoke_reason\030\002 \001(\t\022" +
-      ",\n\017login_user_info\030\003 \001(\0132\023.gaea.LoginUse" +
-      "rInfo\"D\n RevokeRemoteConsultationRespons" +
-      "e\022\017\n\007success\030\001 \001(\010\022\017\n\007message\030\002 \001(\t\"\320\001\n\'" +
-      "ApplyRemoteConsultationPageQueryRequest\022" +
-      "\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\024\n\014pati" +
-      "ent_name\030\003 \001(\t\022\027\n\017consultation_id\030\004 \001(\t\022" +
-      "\027\n\017apply_doctor_id\030\005 \001(\t\022\016\n\006status\030\006 \001(\005" +
-      "\022,\n\017login_user_info\030\007 \001(\0132\023.gaea.LoginUs" +
-      "erInfo\"\367\002\n\037ApplyRemoteConsultationPageRe" +
-      "sp\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id\030\002 \001(\t\022" +
-      "\023\n\013im_group_id\030\003 \001(\t\022\025\n\routpatient_no\030\004 " +
-      "\001(\t\022\022\n\npatient_id\030\005 \001(\t\022\014\n\004name\030\006 \001(\t\022\027\n" +
-      "\017chief_complaint\030\007 \001(\t\022\026\n\016mechanism_code" +
-      "\030\010 \001(\t\022\026\n\016mechanism_name\030\t \001(\t\022\027\n\017apply_" +
-      "doctor_id\030\n \001(\t\022\022\n\napply_time\030\013 \001(\003\022\027\n\017m" +
-      "echanism_names\030\014 \003(\t\022\017\n\007content\030\r \001(\t\022\016\n" +
-      "\006status\030\016 \001(\005\022\023\n\013status_desc\030\017 \001(\t\022\034\n\024re" +
-      "voke_reason_concat\030\020 \001(\t\"\327\001\n/Participati" +
-      "ngRemoteConsultationPageQueryRequest\022\014\n\004" +
-      "page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\024\n\014patient" +
-      "_name\030\003 \001(\t\022\027\n\017consultation_id\030\004 \001(\t\022\026\n\016" +
-      "mechanism_code\030\005 \001(\t\022\016\n\006status\030\006 \001(\005\022,\n\017" +
-      "login_user_info\030\007 \001(\0132\023.gaea.LoginUserIn" +
-      "fo\"\377\002\n\'ParticipatingRemoteConsultationPa" +
-      "geResp\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id\030\002 " +
-      "\001(\t\022\023\n\013im_group_id\030\003 \001(\t\022\025\n\routpatient_n" +
-      "o\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022\014\n\004name\030\006 \001(" +
-      "\t\022\027\n\017chief_complaint\030\007 \001(\t\022\026\n\016mechanism_" +
-      "code\030\010 \001(\t\022\026\n\016mechanism_name\030\t \001(\t\022\027\n\017ap" +
-      "ply_doctor_id\030\n \001(\t\022\022\n\napply_time\030\013 \001(\003\022" +
-      "\027\n\017mechanism_names\030\014 \003(\t\022\017\n\007content\030\r \001(" +
-      "\t\022\016\n\006status\030\016 \001(\005\022\023\n\013status_desc\030\017 \001(\t\022\034" +
-      "\n\024revoke_reason_concat\030\020 \001(\t\"j\n#ApplyRem" +
-      "oteConsultationPageResponse\022\r\n\005total\030\001 \001" +
-      "(\003\0224\n\005items\030\002 \003(\0132%.gaea.ApplyRemoteCons" +
-      "ultationPageResp\"z\n+ParticipatingRemoteC" +
-      "onsultationPageResponse\022\r\n\005total\030\001 \001(\003\022<" +
-      "\n\005items\030\002 \003(\0132-.gaea.ParticipatingRemote" +
-      "ConsultationPageResp\"9\n\036SmsRemindApplyMe" +
-      "chanismRequest\022\027\n\017consultation_id\030\001 \001(\t\"" +
-      "C\n\037SmsRemindApplyMechanismResponse\022\017\n\007su" +
-      "ccess\030\001 \001(\010\022\017\n\007message\030\002 \001(\t\";\n\"ExistUnf" +
-      "inishedConsultationRequest\022\025\n\routpatient" +
-      "_no\030\001 \001(\t\"5\n#ExistUnfinishedConsultation" +
-      "Response\022\016\n\006exists\030\001 \001(\010\";\n IsSentConsul" +
-      "tationSummaryRequest\022\027\n\017consultation_id\030" +
-      "\001 \001(\t\"1\n!IsSentConsultationSummaryRespon" +
-      "se\022\014\n\004sent\030\001 \001(\010\";\n\021ApplyDoctorRespVO\022\021\n" +
-      "\tdoctor_id\030\001 \001(\t\022\023\n\013doctor_name\030\002 \001(\t\"F\n" +
-      "\026GetApplyDoctorsRequest\022,\n\017login_user_in" +
-      "fo\030\001 \001(\0132\023.gaea.LoginUserInfo\"A\n\027GetAppl" +
-      "yDoctorsResponse\022&\n\005items\030\001 \003(\0132\027.gaea.A" +
-      "pplyDoctorRespVO\"P\n\037GetConsultationBasic" +
-      "InfoRequest\022\025\n\routpatient_no\030\001 \001(\t\022\026\n\016me" +
-      "chanism_code\030\002 \001(\t\"\310\003\n GetConsultationBa" +
-      "sicInfoResponse\022\n\n\002id\030\001 \001(\005\022\027\n\017consultat" +
-      "ion_id\030\002 \001(\t\022\023\n\013im_group_id\030\003 \001(\t\022\034\n\024app" +
-      "ly_mechanism_code\030\004 \001(\t\022\034\n\024apply_mechani" +
-      "sm_name\030\005 \001(\t\022#\n\033consultation_mechanism_" +
-      "code\030\006 \001(\t\022$\n\034consultation_mechanism_nam" +
-      "es\030\007 \001(\t\022\027\n\017apply_doctor_id\030\010 \001(\t\022\031\n\021app" +
-      "ly_doctor_name\030\t \001(\t\022\022\n\napply_time\030\n \001(\t" +
-      "\022\016\n\006status\030\013 \001(\005\022\023\n\013status_name\030\014 \001(\t\022\030\n" +
-      "\020revoke_doctor_id\030\r \001(\t\022\032\n\022revoke_doctor" +
-      "_name\030\016 \001(\t\022\025\n\rrevoke_reason\030\017 \001(\t\022\023\n\013re" +
-      "voke_time\030\020 \001(\t\022\024\n\014is_initiator\030\021 \001(\005\"O\n" +
-      "\034GetConsultationDetailRequest\022\027\n\017consult" +
-      "ation_id\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t\"\203" +
-      "\n\n\035GetConsultationDetailResponse\022\n\n\002id\030\001" +
-      " \001(\005\022\027\n\017consultation_id\030\002 \001(\t\022\023\n\013im_grou" +
-      "p_id\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\016\n\006gender\030\005 \001(\005" +
-      "\022\020\n\010birthday\030\006 \001(\t\022\013\n\003age\030\007 \001(\005\022\016\n\006heigh" +
-      "t\030\010 \001(\002\022\016\n\006weight\030\t \001(\002\022\r\n\005phone\030\n \001(\t\022\023" +
-      "\n\013temperature\030\013 \001(\002\022\023\n\013blood_sugar\030\014 \001(\002" +
-      "\022\031\n\021systolic_pressure\030\r \001(\005\022\032\n\022diastolic" +
-      "_pressure\030\016 \001(\005\022\016\n\006breath\030\017 \001(\005\022 \n\030diagn" +
-      "osis_treatment_sign\030\020 \001(\005\022\030\n\020onset_solar" +
-      "_term\030\021 \001(\t\022!\n\031treatment_recommendations" +
-      "\030\022 \001(\t\022\016\n\006doctor\030\023 \001(\t\022\027\n\017chief_complain" +
-      "t\030\024 \001(\t\022\037\n\027current_medical_history\030\025 \001(\t" +
-      "\022\024\n\014past_history\030\026 \001(\t\022\027\n\017pulse_conditio" +
-      "n\030\027 \001(\t\022\024\n\014tongue_image\030\030 \001(\t\022\022\n\nheart_r" +
-      "ate\030\031 \001(\005\022\034\n\024physical_examination\030\032 \001(\t\022" +
-      "\"\n\032western_medicine_diagnosis\030\033 \001(\t\022\"\n\032c" +
-      "hinese_medicine_diagnosis\030\034 \001(\t\022\'\n\037chine" +
-      "se_medicine_main_diagnosis\030\035 \001(\t\022\'\n\037west" +
-      "ern_medicine_main_diagnosis\030\036 \001(\t\022\035\n\025aux" +
-      "iliary_examination\030\037 \001(\t\022\025\n\rsyndrome_typ" +
-      "e\030  \001(\t\022\032\n\022therapeutic_method\030! \001(\t\022\022\n\nv" +
-      "isit_time\030\" \001(\t\022\016\n\006status\030# \001(\005\022\023\n\013creat" +
-      "e_time\030$ \001(\t\022\026\n\016mechanism_code\030% \001(\t\022\023\n\013" +
-      "update_time\030& \001(\t\022\025\n\routpatient_id\030\' \001(\t" +
-      "\022\024\n\014inpatient_id\030( \001(\t\022\025\n\routpatient_no\030" +
-      ") \001(\t\022\031\n\021medical_record_id\030* \001(\t\022\026\n\016mech" +
-      "anism_name\030+ \001(\t\022\023\n\013doctor_code\030, \001(\t\022\021\n" +
-      "\tmain_suit\030- \001(\t\022\030\n\020operation_status\030. \001" +
-      "(\t\022\023\n\013qibo_status\030/ \001(\t\022\017\n\007dept_id\0300 \001(\t" +
-      "\022\021\n\tdept_name\0301 \001(\t\022\022\n\ndepartment\0302 \001(\t\022" +
-      "\037\n\027chief_complaint_keyword\0303 \001(\t\0222\n\020pres" +
-      "criptionList\0304 \003(\0132\030.gaea.PrescriptionDe" +
-      "tail\"\217\006\n\022PrescriptionDetail\022\n\n\002id\030\001 \001(\003\022" +
-      "\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t" +
-      "\022\026\n\016machining_type\030\004 \001(\t\022\024\n\014dosage_total" +
-      "\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_fr" +
-      "equency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017prescript" +
-      "ion_no\030\t \001(\t\022\026\n\016mechanism_code\030\n \001(\t\022\023\n\013" +
-      "create_time\030\013 \001(\t\022\023\n\013update_time\030\014 \001(\t\022\027" +
-      "\n\017department_code\030\r \001(\t\022\027\n\017department_na" +
-      "me\030\016 \001(\t\022\031\n\021prescription_type\030\017 \001(\005\022\033\n\023p" +
-      "rescription_doctor\030\020 \001(\t\022\024\n\014payment_time" +
-      "\030\021 \001(\t\022\025\n\rpayment_state\030\022 \001(\005\022\030\n\020payment" +
-      "_order_no\030\023 \001(\t\022\023\n\013payment_msg\030\024 \001(\t\022\032\n\022" +
-      "prescription_state\030\025 \001(\005\022\020\n\010is_agent\030\026 \001" +
-      "(\005\022\025\n\rreject_reason\030\027 \001(\t\022\023\n\013reject_time" +
-      "\030\030 \001(\t\022\023\n\013reject_user\030\031 \001(\t\022\021\n\tcost_type" +
-      "\030\032 \001(\005\022\022\n\naudit_user\030\033 \001(\t\022\022\n\naudit_time" +
-      "\030\034 \001(\t\022\025\n\rdispense_user\030\035 \001(\t\022\025\n\rdispens" +
-      "e_time\030\036 \001(\t\022\024\n\014deliver_user\030\037 \001(\t\022\024\n\014de" +
-      "liver_time\030  \001(\t\022\023\n\013total_price\030! \001(\t\022\037\n" +
-      "\005drugs\030\" \003(\0132\020.gaea.DrugDetail\"\365\001\n\nDrugD" +
-      "etail\022\n\n\002id\030\001 \001(\003\022\027\n\017prescription_id\030\002 \001" +
-      "(\003\022\026\n\016center_drug_id\030\003 \001(\t\022\030\n\020center_dru" +
-      "g_name\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\022\020\n\010quantity\030\006" +
-      " \001(\003\022\026\n\016machining_type\030\007 \001(\t\022\032\n\022max_limi" +
-      "t_quantity\030\010 \001(\003\022\020\n\010toxicity\030\t \001(\003\022\023\n\013hi" +
-      "s_drug_id\030\n \001(\t\022\025\n\rhis_drug_name\030\013 \001(\t\"F" +
-      "\n,GetConsultationInvitationNotificationR" +
-      "equest\022\026\n\016mechanism_code\030\001 \001(\t\"\303\002\n-GetCo" +
+      "(\t\0225\n\nmechanisms\030\004 \003(\0132!.gaea.Consultati" +
+      "onMechanismReqDTO\022,\n\017login_user_info\030\005 \001" +
+      "(\0132\023.gaea.LoginUserInfo\"M\n\033ConsultationM" +
+      "echanismReqDTO\022\026\n\016mechanism_code\030\001 \001(\t\022\026" +
+      "\n\016mechanism_name\030\002 \001(\t\"\\\n\037RemoteConsulta" +
+      "tionApplyResponse\022\017\n\007success\030\001 \001(\010\022\017\n\007me" +
+      "ssage\030\002 \001(\t\022\027\n\017consultation_id\030\003 \001(\t\"P\n " +
+      "GetConsultationMechanismsRequest\022,\n\017logi" +
+      "n_user_info\030\001 \001(\0132\023.gaea.LoginUserInfo\"S" +
+      "\n!RemoteConsultationOrgListResponse\022.\n\005i" +
+      "tems\030\001 \003(\0132\037.gaea.ConsultationMechanismL" +
+      "ist\"K\n\031ConsultationMechanismList\022\026\n\016mech" +
+      "anism_code\030\001 \001(\t\022\026\n\016mechanism_name\030\002 \001(\t" +
+      "\"F\n\024ApplyMechanismRespVO\022\026\n\016mechanism_co" +
+      "de\030\001 \001(\t\022\026\n\016mechanism_name\030\002 \001(\t\"I\n\031GetA" +
+      "pplyMechanismsRequest\022,\n\017login_user_info" +
+      "\030\001 \001(\0132\023.gaea.LoginUserInfo\"G\n\032GetApplyM" +
+      "echanismsResponse\022)\n\005items\030\001 \003(\0132\032.gaea." +
+      "ApplyMechanismRespVO\"H\n\030GetMedicalRecord" +
+      "sRequest\022,\n\017login_user_info\030\001 \001(\0132\023.gaea" +
+      ".LoginUserInfo\"E\n\031GetMedicalRecordsRespo" +
+      "nse\022(\n\005items\030\001 \003(\0132\031.gaea.MedicalRecordR" +
+      "espVo\"N\n\023MedicalRecordRespVo\022\025\n\routpatie" +
+      "nt_no\030\001 \001(\t\022\022\n\npatient_id\030\002 \001(\t\022\014\n\004name\030" +
+      "\003 \001(\t\"\177\n\037RevokeRemoteConsultationRequest" +
+      "\022\027\n\017consultation_id\030\001 \001(\t\022\025\n\rrevoke_reas" +
+      "on\030\002 \001(\t\022,\n\017login_user_info\030\003 \001(\0132\023.gaea" +
+      ".LoginUserInfo\"D\n RevokeRemoteConsultati" +
+      "onResponse\022\017\n\007success\030\001 \001(\010\022\017\n\007message\030\002" +
+      " \001(\t\"\320\001\n\'ApplyRemoteConsultationPageQuer" +
+      "yRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(" +
+      "\005\022\024\n\014patient_name\030\003 \001(\t\022\027\n\017consultation_" +
+      "id\030\004 \001(\t\022\027\n\017apply_doctor_id\030\005 \001(\t\022\016\n\006sta" +
+      "tus\030\006 \001(\005\022,\n\017login_user_info\030\007 \001(\0132\023.gae" +
+      "a.LoginUserInfo\"\367\002\n\037ApplyRemoteConsultat" +
+      "ionPageResp\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_" +
+      "id\030\002 \001(\t\022\023\n\013im_group_id\030\003 \001(\t\022\025\n\routpati" +
+      "ent_no\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022\014\n\004name" +
+      "\030\006 \001(\t\022\027\n\017chief_complaint\030\007 \001(\t\022\026\n\016mecha" +
+      "nism_code\030\010 \001(\t\022\026\n\016mechanism_name\030\t \001(\t\022" +
+      "\027\n\017apply_doctor_id\030\n \001(\t\022\022\n\napply_time\030\013" +
+      " \001(\003\022\027\n\017mechanism_names\030\014 \003(\t\022\017\n\007content" +
+      "\030\r \001(\t\022\016\n\006status\030\016 \001(\005\022\023\n\013status_desc\030\017 " +
+      "\001(\t\022\034\n\024revoke_reason_concat\030\020 \001(\t\"\327\001\n/Pa" +
+      "rticipatingRemoteConsultationPageQueryRe" +
+      "quest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\024" +
+      "\n\014patient_name\030\003 \001(\t\022\027\n\017consultation_id\030" +
+      "\004 \001(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\016\n\006status\030" +
+      "\006 \001(\005\022,\n\017login_user_info\030\007 \001(\0132\023.gaea.Lo" +
+      "ginUserInfo\"\377\002\n\'ParticipatingRemoteConsu" +
+      "ltationPageResp\022\n\n\002id\030\001 \001(\005\022\027\n\017consultat" +
+      "ion_id\030\002 \001(\t\022\023\n\013im_group_id\030\003 \001(\t\022\025\n\rout" +
+      "patient_no\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022\014\n\004" +
+      "name\030\006 \001(\t\022\027\n\017chief_complaint\030\007 \001(\t\022\026\n\016m" +
+      "echanism_code\030\010 \001(\t\022\026\n\016mechanism_name\030\t " +
+      "\001(\t\022\027\n\017apply_doctor_id\030\n \001(\t\022\022\n\napply_ti" +
+      "me\030\013 \001(\003\022\027\n\017mechanism_names\030\014 \003(\t\022\017\n\007con" +
+      "tent\030\r \001(\t\022\016\n\006status\030\016 \001(\005\022\023\n\013status_des" +
+      "c\030\017 \001(\t\022\034\n\024revoke_reason_concat\030\020 \001(\t\"j\n" +
+      "#ApplyRemoteConsultationPageResponse\022\r\n\005" +
+      "total\030\001 \001(\003\0224\n\005items\030\002 \003(\0132%.gaea.ApplyR" +
+      "emoteConsultationPageResp\"z\n+Participati" +
+      "ngRemoteConsultationPageResponse\022\r\n\005tota" +
+      "l\030\001 \001(\003\022<\n\005items\030\002 \003(\0132-.gaea.Participat" +
+      "ingRemoteConsultationPageResp\"9\n\036SmsRemi" +
+      "ndApplyMechanismRequest\022\027\n\017consultation_" +
+      "id\030\001 \001(\t\"C\n\037SmsRemindApplyMechanismRespo" +
+      "nse\022\017\n\007success\030\001 \001(\010\022\017\n\007message\030\002 \001(\t\";\n" +
+      "\"ExistUnfinishedConsultationRequest\022\025\n\ro" +
+      "utpatient_no\030\001 \001(\t\"5\n#ExistUnfinishedCon" +
+      "sultationResponse\022\016\n\006exists\030\001 \001(\010\";\n IsS" +
+      "entConsultationSummaryRequest\022\027\n\017consult" +
+      "ation_id\030\001 \001(\t\"1\n!IsSentConsultationSumm" +
+      "aryResponse\022\014\n\004sent\030\001 \001(\010\";\n\021ApplyDoctor" +
+      "RespVO\022\021\n\tdoctor_id\030\001 \001(\t\022\023\n\013doctor_name" +
+      "\030\002 \001(\t\"F\n\026GetApplyDoctorsRequest\022,\n\017logi" +
+      "n_user_info\030\001 \001(\0132\023.gaea.LoginUserInfo\"A" +
+      "\n\027GetApplyDoctorsResponse\022&\n\005items\030\001 \003(\013" +
+      "2\027.gaea.ApplyDoctorRespVO\"P\n\037GetConsulta" +
+      "tionBasicInfoRequest\022\025\n\routpatient_no\030\001 " +
+      "\001(\t\022\026\n\016mechanism_code\030\002 \001(\t\"\310\003\n GetConsu" +
+      "ltationBasicInfoResponse\022\n\n\002id\030\001 \001(\005\022\027\n\017" +
+      "consultation_id\030\002 \001(\t\022\023\n\013im_group_id\030\003 \001" +
+      "(\t\022\034\n\024apply_mechanism_code\030\004 \001(\t\022\034\n\024appl" +
+      "y_mechanism_name\030\005 \001(\t\022#\n\033consultation_m" +
+      "echanism_code\030\006 \001(\t\022$\n\034consultation_mech" +
+      "anism_names\030\007 \001(\t\022\027\n\017apply_doctor_id\030\010 \001" +
+      "(\t\022\031\n\021apply_doctor_name\030\t \001(\t\022\022\n\napply_t" +
+      "ime\030\n \001(\t\022\016\n\006status\030\013 \001(\005\022\023\n\013status_name" +
+      "\030\014 \001(\t\022\030\n\020revoke_doctor_id\030\r \001(\t\022\032\n\022revo" +
+      "ke_doctor_name\030\016 \001(\t\022\025\n\rrevoke_reason\030\017 " +
+      "\001(\t\022\023\n\013revoke_time\030\020 \001(\t\022\024\n\014is_initiator" +
+      "\030\021 \001(\005\"O\n\034GetConsultationDetailRequest\022\027" +
+      "\n\017consultation_id\030\001 \001(\t\022\026\n\016mechanism_cod" +
+      "e\030\002 \001(\t\"\203\n\n\035GetConsultationDetailRespons" +
+      "e\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id\030\002 \001(\t\022\023" +
+      "\n\013im_group_id\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\016\n\006gen" +
+      "der\030\005 \001(\005\022\020\n\010birthday\030\006 \001(\t\022\013\n\003age\030\007 \001(\005" +
+      "\022\016\n\006height\030\010 \001(\002\022\016\n\006weight\030\t \001(\002\022\r\n\005phon" +
+      "e\030\n \001(\t\022\023\n\013temperature\030\013 \001(\002\022\023\n\013blood_su" +
+      "gar\030\014 \001(\002\022\031\n\021systolic_pressure\030\r \001(\005\022\032\n\022" +
+      "diastolic_pressure\030\016 \001(\005\022\016\n\006breath\030\017 \001(\005" +
+      "\022 \n\030diagnosis_treatment_sign\030\020 \001(\005\022\030\n\020on" +
+      "set_solar_term\030\021 \001(\t\022!\n\031treatment_recomm" +
+      "endations\030\022 \001(\t\022\016\n\006doctor\030\023 \001(\t\022\027\n\017chief" +
+      "_complaint\030\024 \001(\t\022\037\n\027current_medical_hist" +
+      "ory\030\025 \001(\t\022\024\n\014past_history\030\026 \001(\t\022\027\n\017pulse" +
+      "_condition\030\027 \001(\t\022\024\n\014tongue_image\030\030 \001(\t\022\022" +
+      "\n\nheart_rate\030\031 \001(\005\022\034\n\024physical_examinati" +
+      "on\030\032 \001(\t\022\"\n\032western_medicine_diagnosis\030\033" +
+      " \001(\t\022\"\n\032chinese_medicine_diagnosis\030\034 \001(\t" +
+      "\022\'\n\037chinese_medicine_main_diagnosis\030\035 \001(" +
+      "\t\022\'\n\037western_medicine_main_diagnosis\030\036 \001" +
+      "(\t\022\035\n\025auxiliary_examination\030\037 \001(\t\022\025\n\rsyn" +
+      "drome_type\030  \001(\t\022\032\n\022therapeutic_method\030!" +
+      " \001(\t\022\022\n\nvisit_time\030\" \001(\t\022\016\n\006status\030# \001(\005" +
+      "\022\023\n\013create_time\030$ \001(\t\022\026\n\016mechanism_code\030" +
+      "% \001(\t\022\023\n\013update_time\030& \001(\t\022\025\n\routpatient" +
+      "_id\030\' \001(\t\022\024\n\014inpatient_id\030( \001(\t\022\025\n\routpa" +
+      "tient_no\030) \001(\t\022\031\n\021medical_record_id\030* \001(" +
+      "\t\022\026\n\016mechanism_name\030+ \001(\t\022\023\n\013doctor_code" +
+      "\030, \001(\t\022\021\n\tmain_suit\030- \001(\t\022\030\n\020operation_s" +
+      "tatus\030. \001(\t\022\023\n\013qibo_status\030/ \001(\t\022\017\n\007dept" +
+      "_id\0300 \001(\t\022\021\n\tdept_name\0301 \001(\t\022\022\n\ndepartme" +
+      "nt\0302 \001(\t\022\037\n\027chief_complaint_keyword\0303 \001(" +
+      "\t\0222\n\020prescriptionList\0304 \003(\0132\030.gaea.Presc" +
+      "riptionDetail\"\217\006\n\022PrescriptionDetail\022\n\n\002" +
+      "id\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004n" +
+      "ame\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\t\022\024\n\014dos" +
+      "age_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n" +
+      "\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017" +
+      "prescription_no\030\t \001(\t\022\026\n\016mechanism_code\030" +
+      "\n \001(\t\022\023\n\013create_time\030\013 \001(\t\022\023\n\013update_tim" +
+      "e\030\014 \001(\t\022\027\n\017department_code\030\r \001(\t\022\027\n\017depa" +
+      "rtment_name\030\016 \001(\t\022\031\n\021prescription_type\030\017" +
+      " \001(\005\022\033\n\023prescription_doctor\030\020 \001(\t\022\024\n\014pay" +
+      "ment_time\030\021 \001(\t\022\025\n\rpayment_state\030\022 \001(\005\022\030" +
+      "\n\020payment_order_no\030\023 \001(\t\022\023\n\013payment_msg\030" +
+      "\024 \001(\t\022\032\n\022prescription_state\030\025 \001(\005\022\020\n\010is_" +
+      "agent\030\026 \001(\005\022\025\n\rreject_reason\030\027 \001(\t\022\023\n\013re" +
+      "ject_time\030\030 \001(\t\022\023\n\013reject_user\030\031 \001(\t\022\021\n\t" +
+      "cost_type\030\032 \001(\005\022\022\n\naudit_user\030\033 \001(\t\022\022\n\na" +
+      "udit_time\030\034 \001(\t\022\025\n\rdispense_user\030\035 \001(\t\022\025" +
+      "\n\rdispense_time\030\036 \001(\t\022\024\n\014deliver_user\030\037 " +
+      "\001(\t\022\024\n\014deliver_time\030  \001(\t\022\023\n\013total_price" +
+      "\030! \001(\t\022\037\n\005drugs\030\" \003(\0132\020.gaea.DrugDetail\"" +
+      "\365\001\n\nDrugDetail\022\n\n\002id\030\001 \001(\003\022\027\n\017prescripti" +
+      "on_id\030\002 \001(\003\022\026\n\016center_drug_id\030\003 \001(\t\022\030\n\020c" +
+      "enter_drug_name\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\022\020\n\010q" +
+      "uantity\030\006 \001(\003\022\026\n\016machining_type\030\007 \001(\t\022\032\n" +
+      "\022max_limit_quantity\030\010 \001(\003\022\020\n\010toxicity\030\t " +
+      "\001(\003\022\023\n\013his_drug_id\030\n \001(\t\022\025\n\rhis_drug_nam" +
+      "e\030\013 \001(\t\"F\n,GetConsultationInvitationNoti" +
+      "ficationRequest\022\026\n\016mechanism_code\030\001 \001(\t\"" +
+      "\303\002\n-GetConsultationInvitationNotificatio" +
+      "nResponse\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id" +
+      "\030\002 \001(\t\022\023\n\013im_group_id\030\003 \001(\t\022\034\n\024apply_mec" +
+      "hanism_code\030\004 \001(\t\022\034\n\024apply_mechanism_nam" +
+      "e\030\005 \001(\t\022\024\n\014patient_name\030\006 \001(\t\022\027\n\017apply_d" +
+      "octor_id\030\007 \001(\t\022\031\n\021apply_doctor_name\030\010 \001(" +
+      "\t\022\027\n\017patient_address\030\t \001(\t\022\017\n\007id_card\030\n " +
+      "\001(\t\022\027\n\017chief_complaint\030\013 \001(\t\022\017\n\007content\030" +
+      "\014 \001(\t\"=\n#GetConsultationRecordsNumberReq" +
+      "uest\022\026\n\016mechanism_code\030\001 \001(\t\"B\n$GetConsu" +
+      "ltationRecordsNumberResponse\022\032\n\022consulta" +
+      "tion_count\030\001 \001(\0032\370\023\n\031RemoteConsultationS" +
+      "ervice\022\217\001\n\027ApplyRemoteConsultation\022$.gae" +
+      "a.RemoteConsultationApplyRequest\032%.gaea." +
+      "RemoteConsultationApplyResponse\"\'\202\323\344\223\002!\"" +
+      "\034/v1/remoteConsultation/apply:\001*\022\246\001\n\031Get" +
+      "ConsultationMechanisms\022&.gaea.GetConsult" +
+      "ationMechanismsRequest\032\'.gaea.RemoteCons" +
+      "ultationOrgListResponse\"8\202\323\344\223\0022\0220/v1/rem" +
+      "oteConsultation/getConsultationMechanism" +
+      "s\022\212\001\n\022GetApplyMechanisms\022\037.gaea.GetApply" +
+      "MechanismsRequest\032 .gaea.GetApplyMechani" +
+      "smsResponse\"1\202\323\344\223\002+\022)/v1/remoteConsultat" +
+      "ion/getApplyMechanisms\022\206\001\n\021GetMedicalRec" +
+      "ords\022\036.gaea.GetMedicalRecordsRequest\032\037.g" +
+      "aea.GetMedicalRecordsResponse\"0\202\323\344\223\002*\022(/" +
+      "v1/remoteConsultation/getMedicalRecords\022" +
+      "\223\001\n\030RevokeRemoteConsultation\022%.gaea.Revo" +
+      "keRemoteConsultationRequest\032&.gaea.Revok" +
+      "eRemoteConsultationResponse\"(\202\323\344\223\002\"\"\035/v1" +
+      "/remoteConsultation/revoke:\001*\022\251\001\n\026PageAp" +
+      "plyConsultations\022-.gaea.ApplyRemoteConsu" +
+      "ltationPageQueryRequest\032).gaea.ApplyRemo" +
+      "teConsultationPageResponse\"5\202\323\344\223\002/\022-/v1/" +
+      "remoteConsultation/pageApplyConsultation" +
+      "s\022\311\001\n\036PageParticipatingConsultations\0225.g" +
+      "aea.ParticipatingRemoteConsultationPageQ" +
+      "ueryRequest\0321.gaea.ParticipatingRemoteCo" +
+      "nsultationPageResponse\"=\202\323\344\223\0027\0225/v1/remo" +
+      "teConsultation/pageParticipatingConsulta" +
+      "tions\022\263\001\n\027SmsRemindApplyMechanism\022$.gaea" +
+      ".SmsRemindApplyMechanismRequest\032%.gaea.S" +
+      "msRemindApplyMechanismResponse\"K\202\323\344\223\002E\"@" +
+      "/v1/remoteConsultation/smsRemindApplyMec" +
+      "hanism/{consultation_id}:\001*\022\276\001\n\033ExistUnf" +
+      "inishedConsultation\022(.gaea.ExistUnfinish" +
+      "edConsultationRequest\032).gaea.ExistUnfini" +
+      "shedConsultationResponse\"J\202\323\344\223\002D\022B/v1/re" +
+      "moteConsultation/existUnfinishedConsulta" +
+      "tion/{outpatient_no}\022\270\001\n\031IsSentConsultat" +
+      "ionSummary\022&.gaea.IsSentConsultationSumm" +
+      "aryRequest\032\'.gaea.IsSentConsultationSumm" +
+      "aryResponse\"J\202\323\344\223\002D\022B/v1/remoteConsultat" +
+      "ion/isSentConsultationSummary/{consultat" +
+      "ion_id}\022~\n\017GetApplyDoctors\022\034.gaea.GetApp" +
+      "lyDoctorsRequest\032\035.gaea.GetApplyDoctorsR" +
+      "esponse\".\202\323\344\223\002(\022&/v1/remoteConsultation/" +
+      "getApplyDoctors\022\242\001\n\030GetConsultationBasic" +
+      "Info\022%.gaea.GetConsultationBasicInfoRequ" +
+      "est\032&.gaea.GetConsultationBasicInfoRespo" +
+      "nse\"7\202\323\344\223\0021\022//v1/remoteConsultation/getC" +
+      "onsultationBasicInfo\022\226\001\n\025GetConsultation" +
+      "Detail\022\".gaea.GetConsultationDetailReque" +
+      "st\032#.gaea.GetConsultationDetailResponse\"" +
+      "4\202\323\344\223\002.\022,/v1/remoteConsultation/getConsu" +
+      "ltationDetail\022\326\001\n%GetConsultationInvitat" +
+      "ionNotification\0222.gaea.GetConsultationIn" +
+      "vitationNotificationRequest\0323.gaea.GetCo" +
       "nsultationInvitationNotificationResponse" +
-      "\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id\030\002 \001(\t\022\023\n" +
-      "\013im_group_id\030\003 \001(\t\022\034\n\024apply_mechanism_co" +
-      "de\030\004 \001(\t\022\034\n\024apply_mechanism_name\030\005 \001(\t\022\024" +
-      "\n\014patient_name\030\006 \001(\t\022\027\n\017apply_doctor_id\030" +
-      "\007 \001(\t\022\031\n\021apply_doctor_name\030\010 \001(\t\022\027\n\017pati" +
-      "ent_address\030\t \001(\t\022\017\n\007id_card\030\n \001(\t\022\027\n\017ch" +
-      "ief_complaint\030\013 \001(\t\022\017\n\007content\030\014 \001(\t\"=\n#" +
-      "GetConsultationRecordsNumberRequest\022\026\n\016m" +
-      "echanism_code\030\001 \001(\t\"B\n$GetConsultationRe" +
-      "cordsNumberResponse\022\032\n\022consultation_coun" +
-      "t\030\001 \001(\0032\353\022\n\031RemoteConsultationService\022\217\001" +
-      "\n\027ApplyRemoteConsultation\022$.gaea.RemoteC" +
-      "onsultationApplyRequest\032%.gaea.RemoteCon" +
-      "sultationApplyResponse\"\'\202\323\344\223\002!\"\034/v1/remo" +
-      "teConsultation/apply:\001*\022\246\001\n\031GetConsultat" +
-      "ionMechanisms\022&.gaea.GetConsultationMech" +
-      "anismsRequest\032\'.gaea.RemoteConsultationO" +
-      "rgListResponse\"8\202\323\344\223\0022\0220/v1/remoteConsul" +
-      "tation/getConsultationMechanisms\022\206\001\n\021Get" +
-      "MedicalRecords\022\036.gaea.GetMedicalRecordsR" +
-      "equest\032\037.gaea.GetMedicalRecordsResponse\"" +
-      "0\202\323\344\223\002*\022(/v1/remoteConsultation/getMedic" +
-      "alRecords\022\223\001\n\030RevokeRemoteConsultation\022%" +
-      ".gaea.RevokeRemoteConsultationRequest\032&." +
-      "gaea.RevokeRemoteConsultationResponse\"(\202" +
-      "\323\344\223\002\"\"\035/v1/remoteConsultation/revoke:\001*\022" +
-      "\251\001\n\026PageApplyConsultations\022-.gaea.ApplyR" +
-      "emoteConsultationPageQueryRequest\032).gaea" +
-      ".ApplyRemoteConsultationPageResponse\"5\202\323" +
-      "\344\223\002/\022-/v1/remoteConsultation/pageApplyCo" +
-      "nsultations\022\311\001\n\036PageParticipatingConsult" +
-      "ations\0225.gaea.ParticipatingRemoteConsult" +
-      "ationPageQueryRequest\0321.gaea.Participati" +
-      "ngRemoteConsultationPageResponse\"=\202\323\344\223\0027" +
-      "\0225/v1/remoteConsultation/pageParticipati" +
-      "ngConsultations\022\263\001\n\027SmsRemindApplyMechan" +
-      "ism\022$.gaea.SmsRemindApplyMechanismReques" +
-      "t\032%.gaea.SmsRemindApplyMechanismResponse" +
-      "\"K\202\323\344\223\002E\"@/v1/remoteConsultation/smsRemi" +
-      "ndApplyMechanism/{consultation_id}:\001*\022\276\001" +
-      "\n\033ExistUnfinishedConsultation\022(.gaea.Exi" +
-      "stUnfinishedConsultationRequest\032).gaea.E" +
-      "xistUnfinishedConsultationResponse\"J\202\323\344\223" +
-      "\002D\022B/v1/remoteConsultation/existUnfinish" +
-      "edConsultation/{outpatient_no}\022\270\001\n\031IsSen" +
-      "tConsultationSummary\022&.gaea.IsSentConsul" +
-      "tationSummaryRequest\032\'.gaea.IsSentConsul" +
-      "tationSummaryResponse\"J\202\323\344\223\002D\022B/v1/remot" +
-      "eConsultation/isSentConsultationSummary/" +
-      "{consultation_id}\022~\n\017GetApplyDoctors\022\034.g" +
-      "aea.GetApplyDoctorsRequest\032\035.gaea.GetApp" +
-      "lyDoctorsResponse\".\202\323\344\223\002(\022&/v1/remoteCon" +
-      "sultation/getApplyDoctors\022\242\001\n\030GetConsult" +
-      "ationBasicInfo\022%.gaea.GetConsultationBas" +
-      "icInfoRequest\032&.gaea.GetConsultationBasi" +
-      "cInfoResponse\"7\202\323\344\223\0021\022//v1/remoteConsult" +
-      "ation/getConsultationBasicInfo\022\226\001\n\025GetCo" +
-      "nsultationDetail\022\".gaea.GetConsultationD" +
-      "etailRequest\032#.gaea.GetConsultationDetai" +
-      "lResponse\"4\202\323\344\223\002.\022,/v1/remoteConsultatio" +
-      "n/getConsultationDetail\022\326\001\n%GetConsultat" +
-      "ionInvitationNotification\0222.gaea.GetCons" +
-      "ultationInvitationNotificationRequest\0323." +
-      "gaea.GetConsultationInvitationNotificati" +
-      "onResponse\"D\202\323\344\223\002>\022</v1/remoteConsultati" +
-      "on/getConsultationInvitationNotification" +
-      "\022\262\001\n\034GetConsultationRecordsNumber\022).gaea" +
-      ".GetConsultationRecordsNumberRequest\032*.g" +
-      "aea.GetConsultationRecordsNumberResponse" +
-      "\";\202\323\344\223\0025\0223/v1/remoteConsultation/getCons" +
-      "ultationRecordsNumberBB\n\004gaeaB\022RemoteCon" +
-      "sultationZ&gitlab.yzygs.com/physician/id" +
-      "l/go/gaeab\006proto3"
+      "\"D\202\323\344\223\002>\022</v1/remoteConsultation/getCons" +
+      "ultationInvitationNotification\022\262\001\n\034GetCo" +
+      "nsultationRecordsNumber\022).gaea.GetConsul" +
+      "tationRecordsNumberRequest\032*.gaea.GetCon" +
+      "sultationRecordsNumberResponse\";\202\323\344\223\0025\0223" +
+      "/v1/remoteConsultation/getConsultationRe" +
+      "cordsNumberBB\n\004gaeaB\022RemoteConsultationZ" +
+      "&gitlab.yzygs.com/physician/idl/go/gaeab" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -53111,207 +56309,231 @@ public final class RemoteConsultation {
     internal_static_gaea_RemoteConsultationApplyRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_RemoteConsultationApplyRequest_descriptor,
-        new java.lang.String[] { "OutpatientNo", "PushNotice", "Content", "MechanismCodes", "LoginUserInfo", });
-    internal_static_gaea_RemoteConsultationApplyResponse_descriptor =
+        new java.lang.String[] { "OutpatientNo", "PushNotice", "Content", "Mechanisms", "LoginUserInfo", });
+    internal_static_gaea_ConsultationMechanismReqDTO_descriptor =
       getDescriptor().getMessageTypes().get(2);
+    internal_static_gaea_ConsultationMechanismReqDTO_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_ConsultationMechanismReqDTO_descriptor,
+        new java.lang.String[] { "MechanismCode", "MechanismName", });
+    internal_static_gaea_RemoteConsultationApplyResponse_descriptor =
+      getDescriptor().getMessageTypes().get(3);
     internal_static_gaea_RemoteConsultationApplyResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_RemoteConsultationApplyResponse_descriptor,
         new java.lang.String[] { "Success", "Message", "ConsultationId", });
     internal_static_gaea_GetConsultationMechanismsRequest_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_gaea_GetConsultationMechanismsRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetConsultationMechanismsRequest_descriptor,
         new java.lang.String[] { "LoginUserInfo", });
     internal_static_gaea_RemoteConsultationOrgListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_gaea_RemoteConsultationOrgListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_RemoteConsultationOrgListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_gaea_ConsultationMechanismList_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_gaea_ConsultationMechanismList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ConsultationMechanismList_descriptor,
         new java.lang.String[] { "MechanismCode", "MechanismName", });
+    internal_static_gaea_ApplyMechanismRespVO_descriptor =
+      getDescriptor().getMessageTypes().get(7);
+    internal_static_gaea_ApplyMechanismRespVO_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_ApplyMechanismRespVO_descriptor,
+        new java.lang.String[] { "MechanismCode", "MechanismName", });
+    internal_static_gaea_GetApplyMechanismsRequest_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_gaea_GetApplyMechanismsRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_GetApplyMechanismsRequest_descriptor,
+        new java.lang.String[] { "LoginUserInfo", });
+    internal_static_gaea_GetApplyMechanismsResponse_descriptor =
+      getDescriptor().getMessageTypes().get(9);
+    internal_static_gaea_GetApplyMechanismsResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_GetApplyMechanismsResponse_descriptor,
+        new java.lang.String[] { "Items", });
     internal_static_gaea_GetMedicalRecordsRequest_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_gaea_GetMedicalRecordsRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetMedicalRecordsRequest_descriptor,
         new java.lang.String[] { "LoginUserInfo", });
     internal_static_gaea_GetMedicalRecordsResponse_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_gaea_GetMedicalRecordsResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetMedicalRecordsResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_gaea_MedicalRecordRespVo_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_gaea_MedicalRecordRespVo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_MedicalRecordRespVo_descriptor,
         new java.lang.String[] { "OutpatientNo", "PatientId", "Name", });
     internal_static_gaea_RevokeRemoteConsultationRequest_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_gaea_RevokeRemoteConsultationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_RevokeRemoteConsultationRequest_descriptor,
         new java.lang.String[] { "ConsultationId", "RevokeReason", "LoginUserInfo", });
     internal_static_gaea_RevokeRemoteConsultationResponse_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_gaea_RevokeRemoteConsultationResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_RevokeRemoteConsultationResponse_descriptor,
         new java.lang.String[] { "Success", "Message", });
     internal_static_gaea_ApplyRemoteConsultationPageQueryRequest_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_gaea_ApplyRemoteConsultationPageQueryRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ApplyRemoteConsultationPageQueryRequest_descriptor,
         new java.lang.String[] { "Page", "PageSize", "PatientName", "ConsultationId", "ApplyDoctorId", "Status", "LoginUserInfo", });
     internal_static_gaea_ApplyRemoteConsultationPageResp_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_gaea_ApplyRemoteConsultationPageResp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ApplyRemoteConsultationPageResp_descriptor,
         new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "OutpatientNo", "PatientId", "Name", "ChiefComplaint", "MechanismCode", "MechanismName", "ApplyDoctorId", "ApplyTime", "MechanismNames", "Content", "Status", "StatusDesc", "RevokeReasonConcat", });
     internal_static_gaea_ParticipatingRemoteConsultationPageQueryRequest_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_gaea_ParticipatingRemoteConsultationPageQueryRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ParticipatingRemoteConsultationPageQueryRequest_descriptor,
         new java.lang.String[] { "Page", "PageSize", "PatientName", "ConsultationId", "MechanismCode", "Status", "LoginUserInfo", });
     internal_static_gaea_ParticipatingRemoteConsultationPageResp_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_gaea_ParticipatingRemoteConsultationPageResp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ParticipatingRemoteConsultationPageResp_descriptor,
         new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "OutpatientNo", "PatientId", "Name", "ChiefComplaint", "MechanismCode", "MechanismName", "ApplyDoctorId", "ApplyTime", "MechanismNames", "Content", "Status", "StatusDesc", "RevokeReasonConcat", });
     internal_static_gaea_ApplyRemoteConsultationPageResponse_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(19);
     internal_static_gaea_ApplyRemoteConsultationPageResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ApplyRemoteConsultationPageResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
     internal_static_gaea_ParticipatingRemoteConsultationPageResponse_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(20);
     internal_static_gaea_ParticipatingRemoteConsultationPageResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ParticipatingRemoteConsultationPageResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
     internal_static_gaea_SmsRemindApplyMechanismRequest_descriptor =
-      getDescriptor().getMessageTypes().get(17);
+      getDescriptor().getMessageTypes().get(21);
     internal_static_gaea_SmsRemindApplyMechanismRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_SmsRemindApplyMechanismRequest_descriptor,
         new java.lang.String[] { "ConsultationId", });
     internal_static_gaea_SmsRemindApplyMechanismResponse_descriptor =
-      getDescriptor().getMessageTypes().get(18);
+      getDescriptor().getMessageTypes().get(22);
     internal_static_gaea_SmsRemindApplyMechanismResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_SmsRemindApplyMechanismResponse_descriptor,
         new java.lang.String[] { "Success", "Message", });
     internal_static_gaea_ExistUnfinishedConsultationRequest_descriptor =
-      getDescriptor().getMessageTypes().get(19);
+      getDescriptor().getMessageTypes().get(23);
     internal_static_gaea_ExistUnfinishedConsultationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ExistUnfinishedConsultationRequest_descriptor,
         new java.lang.String[] { "OutpatientNo", });
     internal_static_gaea_ExistUnfinishedConsultationResponse_descriptor =
-      getDescriptor().getMessageTypes().get(20);
+      getDescriptor().getMessageTypes().get(24);
     internal_static_gaea_ExistUnfinishedConsultationResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ExistUnfinishedConsultationResponse_descriptor,
         new java.lang.String[] { "Exists", });
     internal_static_gaea_IsSentConsultationSummaryRequest_descriptor =
-      getDescriptor().getMessageTypes().get(21);
+      getDescriptor().getMessageTypes().get(25);
     internal_static_gaea_IsSentConsultationSummaryRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_IsSentConsultationSummaryRequest_descriptor,
         new java.lang.String[] { "ConsultationId", });
     internal_static_gaea_IsSentConsultationSummaryResponse_descriptor =
-      getDescriptor().getMessageTypes().get(22);
+      getDescriptor().getMessageTypes().get(26);
     internal_static_gaea_IsSentConsultationSummaryResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_IsSentConsultationSummaryResponse_descriptor,
         new java.lang.String[] { "Sent", });
     internal_static_gaea_ApplyDoctorRespVO_descriptor =
-      getDescriptor().getMessageTypes().get(23);
+      getDescriptor().getMessageTypes().get(27);
     internal_static_gaea_ApplyDoctorRespVO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ApplyDoctorRespVO_descriptor,
         new java.lang.String[] { "DoctorId", "DoctorName", });
     internal_static_gaea_GetApplyDoctorsRequest_descriptor =
-      getDescriptor().getMessageTypes().get(24);
+      getDescriptor().getMessageTypes().get(28);
     internal_static_gaea_GetApplyDoctorsRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetApplyDoctorsRequest_descriptor,
         new java.lang.String[] { "LoginUserInfo", });
     internal_static_gaea_GetApplyDoctorsResponse_descriptor =
-      getDescriptor().getMessageTypes().get(25);
+      getDescriptor().getMessageTypes().get(29);
     internal_static_gaea_GetApplyDoctorsResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetApplyDoctorsResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_gaea_GetConsultationBasicInfoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(26);
+      getDescriptor().getMessageTypes().get(30);
     internal_static_gaea_GetConsultationBasicInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetConsultationBasicInfoRequest_descriptor,
         new java.lang.String[] { "OutpatientNo", "MechanismCode", });
     internal_static_gaea_GetConsultationBasicInfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(27);
+      getDescriptor().getMessageTypes().get(31);
     internal_static_gaea_GetConsultationBasicInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetConsultationBasicInfoResponse_descriptor,
         new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "ApplyMechanismCode", "ApplyMechanismName", "ConsultationMechanismCode", "ConsultationMechanismNames", "ApplyDoctorId", "ApplyDoctorName", "ApplyTime", "Status", "StatusName", "RevokeDoctorId", "RevokeDoctorName", "RevokeReason", "RevokeTime", "IsInitiator", });
     internal_static_gaea_GetConsultationDetailRequest_descriptor =
-      getDescriptor().getMessageTypes().get(28);
+      getDescriptor().getMessageTypes().get(32);
     internal_static_gaea_GetConsultationDetailRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetConsultationDetailRequest_descriptor,
         new java.lang.String[] { "ConsultationId", "MechanismCode", });
     internal_static_gaea_GetConsultationDetailResponse_descriptor =
-      getDescriptor().getMessageTypes().get(29);
+      getDescriptor().getMessageTypes().get(33);
     internal_static_gaea_GetConsultationDetailResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetConsultationDetailResponse_descriptor,
         new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "Name", "Gender", "Birthday", "Age", "Height", "Weight", "Phone", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "WesternMedicineMainDiagnosis", "AuxiliaryExamination", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "CreateTime", "MechanismCode", "UpdateTime", "OutpatientId", "InpatientId", "OutpatientNo", "MedicalRecordId", "MechanismName", "DoctorCode", "MainSuit", "OperationStatus", "QiboStatus", "DeptId", "DeptName", "Department", "ChiefComplaintKeyword", "PrescriptionList", });
     internal_static_gaea_PrescriptionDetail_descriptor =
-      getDescriptor().getMessageTypes().get(30);
+      getDescriptor().getMessageTypes().get(34);
     internal_static_gaea_PrescriptionDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_PrescriptionDetail_descriptor,
         new java.lang.String[] { "Id", "MedicalRecordId", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", "PrescriptionNo", "MechanismCode", "CreateTime", "UpdateTime", "DepartmentCode", "DepartmentName", "PrescriptionType", "PrescriptionDoctor", "PaymentTime", "PaymentState", "PaymentOrderNo", "PaymentMsg", "PrescriptionState", "IsAgent", "RejectReason", "RejectTime", "RejectUser", "CostType", "AuditUser", "AuditTime", "DispenseUser", "DispenseTime", "DeliverUser", "DeliverTime", "TotalPrice", "Drugs", });
     internal_static_gaea_DrugDetail_descriptor =
-      getDescriptor().getMessageTypes().get(31);
+      getDescriptor().getMessageTypes().get(35);
     internal_static_gaea_DrugDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_DrugDetail_descriptor,
         new java.lang.String[] { "Id", "PrescriptionId", "CenterDrugId", "CenterDrugName", "Unit", "Quantity", "MachiningType", "MaxLimitQuantity", "Toxicity", "HisDrugId", "HisDrugName", });
     internal_static_gaea_GetConsultationInvitationNotificationRequest_descriptor =
-      getDescriptor().getMessageTypes().get(32);
+      getDescriptor().getMessageTypes().get(36);
     internal_static_gaea_GetConsultationInvitationNotificationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetConsultationInvitationNotificationRequest_descriptor,
         new java.lang.String[] { "MechanismCode", });
     internal_static_gaea_GetConsultationInvitationNotificationResponse_descriptor =
-      getDescriptor().getMessageTypes().get(33);
+      getDescriptor().getMessageTypes().get(37);
     internal_static_gaea_GetConsultationInvitationNotificationResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetConsultationInvitationNotificationResponse_descriptor,
         new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "ApplyMechanismCode", "ApplyMechanismName", "PatientName", "ApplyDoctorId", "ApplyDoctorName", "PatientAddress", "IdCard", "ChiefComplaint", "Content", });
     internal_static_gaea_GetConsultationRecordsNumberRequest_descriptor =
-      getDescriptor().getMessageTypes().get(34);
+      getDescriptor().getMessageTypes().get(38);
     internal_static_gaea_GetConsultationRecordsNumberRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetConsultationRecordsNumberRequest_descriptor,
         new java.lang.String[] { "MechanismCode", });
     internal_static_gaea_GetConsultationRecordsNumberResponse_descriptor =
-      getDescriptor().getMessageTypes().get(35);
+      getDescriptor().getMessageTypes().get(39);
     internal_static_gaea_GetConsultationRecordsNumberResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetConsultationRecordsNumberResponse_descriptor,
