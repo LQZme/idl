@@ -23055,6 +23055,74 @@
 				]
 			}
 		},
+		"/v1/remoteConsultationIm/getConsultationHistoryMessage": {
+			"get": {
+				"operationId": "RemoteConsultationImService_GetConsultationHistoryMessage",
+				"parameters": [
+					{
+						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+						"in": "query",
+						"name": "im_login_user_info.login_doctor_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户的医生姓名",
+						"in": "query",
+						"name": "im_login_user_info.login_doctor_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构代码",
+						"in": "query",
+						"name": "im_login_user_info.login_mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构名称",
+						"in": "query",
+						"name": "im_login_user_info.login_mechanism_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "会诊id",
+						"in": "query",
+						"name": "consultation_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "发送时间\n秒级时间戳，查询小于此时间戳，或等于此时间戳小于msg的消息",
+						"format": "int64",
+						"in": "query",
+						"name": "msg_time",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaGetConsultationHistoryMessageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "查询会诊历史消息",
+				"tags": [
+					"RemoteConsultationImService"
+				]
+			}
+		},
 		"/v1/remoteConsultationIm/getConsultationSummaryInfo/{consultation_id}": {
 			"get": {
 				"operationId": "RemoteConsultationImService_GetConsultationSummaryInfo",
@@ -37435,6 +37503,56 @@
 			"title": "确认会诊小结响应",
 			"type": "object"
 		},
+		"gaeaConsultationHistoryMessage": {
+			"properties": {
+				"from_account": {
+					"title": "消息发送方,  医生： 医生code  患者：患者code",
+					"type": "string"
+				},
+				"group_code": {
+					"title": "群组code",
+					"type": "string"
+				},
+				"msg_content": {
+					"title": "消息内容",
+					"type": "string"
+				},
+				"msg_key": {
+					"title": "消息唯一标识",
+					"type": "string"
+				},
+				"msg_retraction": {
+					"format": "int32",
+					"title": "0：不撤回，1：撤回",
+					"type": "integer"
+				},
+				"msg_seq": {
+					"format": "int64",
+					"title": "消息序列号，一条消息的唯一标示\n群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值",
+					"type": "string"
+				},
+				"msg_time": {
+					"format": "int64",
+					"title": "发送时间",
+					"type": "string"
+				},
+				"msg_trigger_type": {
+					"format": "int32",
+					"title": "消息触发类型 1：系统触发 2：用户触发",
+					"type": "integer"
+				},
+				"msg_type": {
+					"format": "int32",
+					"title": "消息类型 0 ：文本 1：图片 2：视频3：文件 等",
+					"type": "integer"
+				},
+				"sender_code": {
+					"title": "发送人code",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaConsultationMechanismList": {
 			"properties": {
 				"mechanism_code": {
@@ -38089,6 +38207,19 @@
 				"western_medicine_main_diagnosis": {
 					"title": "*\n西医主要诊断",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaGetConsultationHistoryMessageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaConsultationHistoryMessage",
+						"type": "object"
+					},
+					"title": "消息列表",
+					"type": "array"
 				}
 			},
 			"type": "object"
