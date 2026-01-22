@@ -493,6 +493,11 @@ message GetConsultationBasicInfoResponse {
    * 是否为发起方机构
    */
   int32 is_initiator = 17;
+
+  /**
+   * 当前医生是否加入
+   */
+  int32 is_join = 18;
 }
 
 message GetConsultationDetailRequest {
