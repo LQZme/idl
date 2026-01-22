@@ -49,6 +49,39 @@
         ]
       }
     },
+    "/v1/remoteConsultation/checkConsultationOnline": {
+      "post": {
+        "summary": "校验是否在线",
+        "operationId": "RemoteConsultationService_CheckConsultationOnline",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaCheckConsultationOnlineResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaCheckConsultationOnlineRequest"
+            }
+          }
+        ],
+        "tags": [
+          "RemoteConsultationService"
+        ]
+      }
+    },
     "/v1/remoteConsultation/existUnfinishedConsultation/{outpatient_no}": {
       "get": {
         "summary": "检查是否存在未完成的会诊",
@@ -848,6 +881,23 @@
         }
       },
       "title": "会诊发起端分页响应"
+    },
+    "gaeaCheckConsultationOnlineRequest": {
+      "type": "object",
+      "properties": {
+        "consultation_id": {
+          "type": "string"
+        },
+        "mechanism_code": {
+          "type": "string"
+        },
+        "mechanism_name": {
+          "type": "string"
+        }
+      }
+    },
+    "gaeaCheckConsultationOnlineResponse": {
+      "type": "object"
     },
     "gaeaConsultationMechanismList": {
       "type": "object",

@@ -5139,3 +5139,215 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = GetConsultationRecordsNumberResponseValidationError{}
+
+// Validate checks the field values on CheckConsultationOnlineRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CheckConsultationOnlineRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckConsultationOnlineRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// CheckConsultationOnlineRequestMultiError, or nil if none found.
+func (m *CheckConsultationOnlineRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckConsultationOnlineRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ConsultationId
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
+
+	if len(errors) > 0 {
+		return CheckConsultationOnlineRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckConsultationOnlineRequestMultiError is an error wrapping multiple
+// validation errors returned by CheckConsultationOnlineRequest.ValidateAll()
+// if the designated constraints aren't met.
+type CheckConsultationOnlineRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckConsultationOnlineRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckConsultationOnlineRequestMultiError) AllErrors() []error { return m }
+
+// CheckConsultationOnlineRequestValidationError is the validation error
+// returned by CheckConsultationOnlineRequest.Validate if the designated
+// constraints aren't met.
+type CheckConsultationOnlineRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckConsultationOnlineRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckConsultationOnlineRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckConsultationOnlineRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckConsultationOnlineRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckConsultationOnlineRequestValidationError) ErrorName() string {
+	return "CheckConsultationOnlineRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CheckConsultationOnlineRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckConsultationOnlineRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckConsultationOnlineRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckConsultationOnlineRequestValidationError{}
+
+// Validate checks the field values on CheckConsultationOnlineResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CheckConsultationOnlineResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckConsultationOnlineResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// CheckConsultationOnlineResponseMultiError, or nil if none found.
+func (m *CheckConsultationOnlineResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckConsultationOnlineResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if len(errors) > 0 {
+		return CheckConsultationOnlineResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckConsultationOnlineResponseMultiError is an error wrapping multiple
+// validation errors returned by CheckConsultationOnlineResponse.ValidateAll()
+// if the designated constraints aren't met.
+type CheckConsultationOnlineResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckConsultationOnlineResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckConsultationOnlineResponseMultiError) AllErrors() []error { return m }
+
+// CheckConsultationOnlineResponseValidationError is the validation error
+// returned by CheckConsultationOnlineResponse.Validate if the designated
+// constraints aren't met.
+type CheckConsultationOnlineResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckConsultationOnlineResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckConsultationOnlineResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckConsultationOnlineResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckConsultationOnlineResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckConsultationOnlineResponseValidationError) ErrorName() string {
+	return "CheckConsultationOnlineResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CheckConsultationOnlineResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckConsultationOnlineResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckConsultationOnlineResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckConsultationOnlineResponseValidationError{}

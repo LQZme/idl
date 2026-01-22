@@ -52,6 +52,8 @@ type RemoteConsultationServiceClient interface {
 	GetConsultationInvitationNotification(ctx context.Context, in *GetConsultationInvitationNotificationRequest, opts ...grpc.CallOption) (*GetConsultationInvitationNotificationResponse, error)
 	// 获取会诊数
 	GetConsultationRecordsNumber(ctx context.Context, in *GetConsultationRecordsNumberRequest, opts ...grpc.CallOption) (*GetConsultationRecordsNumberResponse, error)
+	// 校验是否在线
+	CheckConsultationOnline(ctx context.Context, in *CheckConsultationOnlineRequest, opts ...grpc.CallOption) (*CheckConsultationOnlineResponse, error)
 }
 
 type remoteConsultationServiceClient struct {
@@ -197,6 +199,15 @@ func (c *remoteConsultationServiceClient) GetConsultationRecordsNumber(ctx conte
 	return out, nil
 }
 
+func (c *remoteConsultationServiceClient) CheckConsultationOnline(ctx context.Context, in *CheckConsultationOnlineRequest, opts ...grpc.CallOption) (*CheckConsultationOnlineResponse, error) {
+	out := new(CheckConsultationOnlineResponse)
+	err := c.cc.Invoke(ctx, "/gaea.RemoteConsultationService/CheckConsultationOnline", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // RemoteConsultationServiceServer is the server API for RemoteConsultationService service.
 // All implementations must embed UnimplementedRemoteConsultationServiceServer
 // for forward compatibility
@@ -231,6 +242,8 @@ type RemoteConsultationServiceServer interface {
 	GetConsultationInvitationNotification(context.Context, *GetConsultationInvitationNotificationRequest) (*GetConsultationInvitationNotificationResponse, error)
 	// 获取会诊数
 	GetConsultationRecordsNumber(context.Context, *GetConsultationRecordsNumberRequest) (*GetConsultationRecordsNumberResponse, error)
+	// 校验是否在线
+	CheckConsultationOnline(context.Context, *CheckConsultationOnlineRequest) (*CheckConsultationOnlineResponse, error)
 	mustEmbedUnimplementedRemoteConsultationServiceServer()
 }
 
@@ -282,6 +295,9 @@ func (UnimplementedRemoteConsultationServiceServer) GetConsultationInvitationNot
 }
 func (UnimplementedRemoteConsultationServiceServer) GetConsultationRecordsNumber(context.Context, *GetConsultationRecordsNumberRequest) (*GetConsultationRecordsNumberResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetConsultationRecordsNumber not implemented")
+}
+func (UnimplementedRemoteConsultationServiceServer) CheckConsultationOnline(context.Context, *CheckConsultationOnlineRequest) (*CheckConsultationOnlineResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CheckConsultationOnline not implemented")
 }
 func (UnimplementedRemoteConsultationServiceServer) mustEmbedUnimplementedRemoteConsultationServiceServer() {
 }
@@ -567,6 +583,24 @@ func _RemoteConsultationService_GetConsultationRecordsNumber_Handler(srv interfa
 	return interceptor(ctx, in, info, handler)
 }
 
+func _RemoteConsultationService_CheckConsultationOnline_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CheckConsultationOnlineRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(RemoteConsultationServiceServer).CheckConsultationOnline(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/gaea.RemoteConsultationService/CheckConsultationOnline",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(RemoteConsultationServiceServer).CheckConsultationOnline(ctx, req.(*CheckConsultationOnlineRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // RemoteConsultationService_ServiceDesc is the grpc.ServiceDesc for RemoteConsultationService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -633,6 +667,10 @@ var RemoteConsultationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetConsultationRecordsNumber",
 			Handler:    _RemoteConsultationService_GetConsultationRecordsNumber_Handler,
+		},
+		{
+			MethodName: "CheckConsultationOnline",
+			Handler:    _RemoteConsultationService_CheckConsultationOnline_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
