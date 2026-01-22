@@ -37195,8 +37195,11 @@
 					"title": "申请医生",
 					"type": "string"
 				},
+				"apply_doctor_name": {
+					"title": "申请医生名字",
+					"type": "string"
+				},
 				"apply_time": {
-					"description": "使用时间戳",
 					"format": "int64",
 					"title": "申请时间",
 					"type": "string"
@@ -37221,6 +37224,11 @@
 				"im_group_id": {
 					"title": "会议房间号",
 					"type": "string"
+				},
+				"join_status": {
+					"format": "int32",
+					"title": "当前医生加入状态（1:未加入,2:已加入）",
+					"type": "integer"
 				},
 				"mechanism_code": {
 					"title": "申请机构code",
@@ -37578,7 +37586,7 @@
 		"gaeaConfirmConsultationSummaryResponse": {
 			"properties": {
 				"success": {
-					"type": "boolean"
+					"type": "string"
 				}
 			},
 			"title": "确认会诊小结响应",
@@ -37851,7 +37859,7 @@
 			"properties": {
 				"exists": {
 					"title": "是否存在未完成的会诊",
-					"type": "boolean"
+					"type": "string"
 				}
 			},
 			"title": "检查是否存在未完成的会诊响应",
@@ -38626,7 +38634,7 @@
 			"properties": {
 				"sent": {
 					"title": "是否已发送会诊小结",
-					"type": "boolean"
+					"type": "string"
 				}
 			},
 			"title": "检查是否已发送会诊小结响应",
@@ -39813,8 +39821,11 @@
 					"title": "申请医生",
 					"type": "string"
 				},
+				"apply_doctor_name": {
+					"title": "申请医生名称",
+					"type": "string"
+				},
 				"apply_time": {
-					"description": "使用时间戳",
 					"format": "int64",
 					"title": "申请时间",
 					"type": "string"
@@ -39839,6 +39850,11 @@
 				"im_group_id": {
 					"title": "会议房间号",
 					"type": "string"
+				},
+				"join_status": {
+					"format": "int32",
+					"title": "当前医生加入状态（1:未加入,2:已加入）",
+					"type": "integer"
 				},
 				"mechanism_code": {
 					"title": "申请机构code",
@@ -41383,7 +41399,7 @@
 					"type": "string"
 				},
 				"success": {
-					"type": "boolean"
+					"type": "string"
 				}
 			},
 			"title": "申请会诊--响应dto",
@@ -41456,7 +41472,7 @@
 					"type": "string"
 				},
 				"success": {
-					"type": "boolean"
+					"type": "string"
 				}
 			},
 			"title": "撤销远程会诊响应",
@@ -41612,7 +41628,7 @@
 		"gaeaSendConsultationSummaryResponse": {
 			"properties": {
 				"success": {
-					"type": "boolean"
+					"type": "string"
 				}
 			},
 			"title": "发送会诊小结响应",
@@ -41624,7 +41640,7 @@
 					"type": "string"
 				},
 				"success": {
-					"type": "boolean"
+					"type": "string"
 				}
 			},
 			"title": "短信提醒申请机构响应",

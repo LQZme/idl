@@ -860,10 +860,13 @@
           "type": "string",
           "title": "申请医生"
         },
+        "apply_doctor_name": {
+          "type": "string",
+          "title": "申请医生名字"
+        },
         "apply_time": {
           "type": "string",
           "format": "int64",
-          "description": "使用时间戳",
           "title": "申请时间"
         },
         "mechanism_names": {
@@ -889,6 +892,11 @@
         "revoke_reason_concat": {
           "type": "string",
           "title": "撤销原因拼接"
+        },
+        "join_status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "当前医生加入状态（1:未加入,2:已加入）"
         }
       },
       "title": "会诊发起端--会诊信息列表分页查询返回"
@@ -1012,7 +1020,7 @@
       "type": "object",
       "properties": {
         "exists": {
-          "type": "boolean",
+          "type": "string",
           "title": "是否存在未完成的会诊"
         }
       },
@@ -1436,7 +1444,7 @@
       "type": "object",
       "properties": {
         "sent": {
-          "type": "boolean",
+          "type": "string",
           "title": "是否已发送会诊小结"
         }
       },
@@ -1526,10 +1534,13 @@
           "type": "string",
           "title": "申请医生"
         },
+        "apply_doctor_name": {
+          "type": "string",
+          "title": "申请医生名称"
+        },
         "apply_time": {
           "type": "string",
           "format": "int64",
-          "description": "使用时间戳",
           "title": "申请时间"
         },
         "mechanism_names": {
@@ -1555,6 +1566,11 @@
         "revoke_reason_concat": {
           "type": "string",
           "title": "撤销原因拼接"
+        },
+        "join_status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "当前医生加入状态（1:未加入,2:已加入）"
         }
       },
       "title": "会诊参与端--会诊信息列表分页查询返回"
@@ -1765,7 +1781,7 @@
       "type": "object",
       "properties": {
         "success": {
-          "type": "boolean"
+          "type": "string"
         },
         "message": {
           "type": "string"
@@ -1811,7 +1827,7 @@
       "type": "object",
       "properties": {
         "success": {
-          "type": "boolean"
+          "type": "string"
         },
         "message": {
           "type": "string"
@@ -1823,7 +1839,7 @@
       "type": "object",
       "properties": {
         "success": {
-          "type": "boolean"
+          "type": "string"
         },
         "message": {
           "type": "string"

@@ -10724,10 +10724,16 @@ public final class RemoteConsultationIm {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool success = 1;</code>
+     * <code>string success = 1;</code>
      * @return The success.
      */
-    boolean getSuccess();
+    java.lang.String getSuccess();
+    /**
+     * <code>string success = 1;</code>
+     * @return The bytes for success.
+     */
+    com.google.protobuf.ByteString
+        getSuccessBytes();
   }
   /**
    * <pre>
@@ -10746,6 +10752,7 @@ public final class RemoteConsultationIm {
       super(builder);
     }
     private SendConsultationSummaryResponse() {
+      success_ = "";
     }
 
     @java.lang.Override
@@ -10769,14 +10776,42 @@ public final class RemoteConsultationIm {
     }
 
     public static final int SUCCESS_FIELD_NUMBER = 1;
-    private boolean success_ = false;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object success_ = "";
     /**
-     * <code>bool success = 1;</code>
+     * <code>string success = 1;</code>
      * @return The success.
      */
     @java.lang.Override
-    public boolean getSuccess() {
-      return success_;
+    public java.lang.String getSuccess() {
+      java.lang.Object ref = success_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        success_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string success = 1;</code>
+     * @return The bytes for success.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSuccessBytes() {
+      java.lang.Object ref = success_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        success_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -10793,8 +10828,8 @@ public final class RemoteConsultationIm {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (success_ != false) {
-        output.writeBool(1, success_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(success_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, success_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -10805,9 +10840,8 @@ public final class RemoteConsultationIm {
       if (size != -1) return size;
 
       size = 0;
-      if (success_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, success_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(success_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, success_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -10824,8 +10858,8 @@ public final class RemoteConsultationIm {
       }
       gaea.RemoteConsultationIm.SendConsultationSummaryResponse other = (gaea.RemoteConsultationIm.SendConsultationSummaryResponse) obj;
 
-      if (getSuccess()
-          != other.getSuccess()) return false;
+      if (!getSuccess()
+          .equals(other.getSuccess())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10838,8 +10872,7 @@ public final class RemoteConsultationIm {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SUCCESS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getSuccess());
+      hash = (53 * hash) + getSuccess().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -10975,7 +11008,7 @@ public final class RemoteConsultationIm {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        success_ = false;
+        success_ = "";
         return this;
       }
 
@@ -11058,8 +11091,10 @@ public final class RemoteConsultationIm {
 
       public Builder mergeFrom(gaea.RemoteConsultationIm.SendConsultationSummaryResponse other) {
         if (other == gaea.RemoteConsultationIm.SendConsultationSummaryResponse.getDefaultInstance()) return this;
-        if (other.getSuccess() != false) {
-          setSuccess(other.getSuccess());
+        if (!other.getSuccess().isEmpty()) {
+          success_ = other.success_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -11087,11 +11122,11 @@ public final class RemoteConsultationIm {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                success_ = input.readBool();
+              case 10: {
+                success_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11109,34 +11144,74 @@ public final class RemoteConsultationIm {
       }
       private int bitField0_;
 
-      private boolean success_ ;
+      private java.lang.Object success_ = "";
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
        * @return The success.
        */
-      @java.lang.Override
-      public boolean getSuccess() {
-        return success_;
+      public java.lang.String getSuccess() {
+        java.lang.Object ref = success_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          success_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
+       * @return The bytes for success.
+       */
+      public com.google.protobuf.ByteString
+          getSuccessBytes() {
+        java.lang.Object ref = success_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          success_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string success = 1;</code>
        * @param value The success to set.
        * @return This builder for chaining.
        */
-      public Builder setSuccess(boolean value) {
-
+      public Builder setSuccess(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         success_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearSuccess() {
+        success_ = getDefaultInstance().getSuccess();
         bitField0_ = (bitField0_ & ~0x00000001);
-        success_ = false;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string success = 1;</code>
+       * @param value The bytes for success to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuccessBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        success_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -11965,10 +12040,16 @@ public final class RemoteConsultationIm {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool success = 1;</code>
+     * <code>string success = 1;</code>
      * @return The success.
      */
-    boolean getSuccess();
+    java.lang.String getSuccess();
+    /**
+     * <code>string success = 1;</code>
+     * @return The bytes for success.
+     */
+    com.google.protobuf.ByteString
+        getSuccessBytes();
   }
   /**
    * <pre>
@@ -11987,6 +12068,7 @@ public final class RemoteConsultationIm {
       super(builder);
     }
     private ConfirmConsultationSummaryResponse() {
+      success_ = "";
     }
 
     @java.lang.Override
@@ -12010,14 +12092,42 @@ public final class RemoteConsultationIm {
     }
 
     public static final int SUCCESS_FIELD_NUMBER = 1;
-    private boolean success_ = false;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object success_ = "";
     /**
-     * <code>bool success = 1;</code>
+     * <code>string success = 1;</code>
      * @return The success.
      */
     @java.lang.Override
-    public boolean getSuccess() {
-      return success_;
+    public java.lang.String getSuccess() {
+      java.lang.Object ref = success_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        success_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string success = 1;</code>
+     * @return The bytes for success.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSuccessBytes() {
+      java.lang.Object ref = success_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        success_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -12034,8 +12144,8 @@ public final class RemoteConsultationIm {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (success_ != false) {
-        output.writeBool(1, success_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(success_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, success_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -12046,9 +12156,8 @@ public final class RemoteConsultationIm {
       if (size != -1) return size;
 
       size = 0;
-      if (success_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, success_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(success_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, success_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -12065,8 +12174,8 @@ public final class RemoteConsultationIm {
       }
       gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse other = (gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse) obj;
 
-      if (getSuccess()
-          != other.getSuccess()) return false;
+      if (!getSuccess()
+          .equals(other.getSuccess())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12079,8 +12188,7 @@ public final class RemoteConsultationIm {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SUCCESS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getSuccess());
+      hash = (53 * hash) + getSuccess().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12216,7 +12324,7 @@ public final class RemoteConsultationIm {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        success_ = false;
+        success_ = "";
         return this;
       }
 
@@ -12299,8 +12407,10 @@ public final class RemoteConsultationIm {
 
       public Builder mergeFrom(gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse other) {
         if (other == gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse.getDefaultInstance()) return this;
-        if (other.getSuccess() != false) {
-          setSuccess(other.getSuccess());
+        if (!other.getSuccess().isEmpty()) {
+          success_ = other.success_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -12328,11 +12438,11 @@ public final class RemoteConsultationIm {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                success_ = input.readBool();
+              case 10: {
+                success_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -12350,34 +12460,74 @@ public final class RemoteConsultationIm {
       }
       private int bitField0_;
 
-      private boolean success_ ;
+      private java.lang.Object success_ = "";
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
        * @return The success.
        */
-      @java.lang.Override
-      public boolean getSuccess() {
-        return success_;
+      public java.lang.String getSuccess() {
+        java.lang.Object ref = success_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          success_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
+       * @return The bytes for success.
+       */
+      public com.google.protobuf.ByteString
+          getSuccessBytes() {
+        java.lang.Object ref = success_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          success_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string success = 1;</code>
        * @param value The success to set.
        * @return This builder for chaining.
        */
-      public Builder setSuccess(boolean value) {
-
+      public Builder setSuccess(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         success_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearSuccess() {
+        success_ = getDefaultInstance().getSuccess();
         bitField0_ = (bitField0_ & ~0x00000001);
-        success_ = false;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string success = 1;</code>
+       * @param value The bytes for success to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuccessBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        success_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -16223,11 +16373,11 @@ public final class RemoteConsultationIm {
       "fo\030\001 \001(\0132\025.gaea.ImLoginUserInfo\022\027\n\017consu" +
       "ltation_id\030\002 \001(\t\022\034\n\024consultation_summary" +
       "\030\003 \001(\t\"2\n\037SendConsultationSummaryRespons" +
-      "e\022\017\n\007success\030\001 \001(\010\"o\n!ConfirmConsultatio" +
+      "e\022\017\n\007success\030\001 \001(\t\"o\n!ConfirmConsultatio" +
       "nSummaryRequest\0221\n\022im_login_user_info\030\001 " +
       "\001(\0132\025.gaea.ImLoginUserInfo\022\027\n\017consultati" +
       "on_id\030\002 \001(\t\"5\n\"ConfirmConsultationSummar" +
-      "yResponse\022\017\n\007success\030\001 \001(\010\"\204\001\n$GetConsul" +
+      "yResponse\022\017\n\007success\030\001 \001(\t\"\204\001\n$GetConsul" +
       "tationHistoryMessageRequest\0221\n\022im_login_" +
       "user_info\030\001 \001(\0132\025.gaea.ImLoginUserInfo\022\027" +
       "\n\017consultation_id\030\002 \001(\t\022\020\n\010msg_time\030\003 \001(" +
