@@ -541,6 +541,8 @@ func (m *StartConsultationResponse) validate(all bool) error {
 
 	// no validation rules for Result
 
+	// no validation rules for Flag
+
 	if len(errors) > 0 {
 		return StartConsultationResponseMultiError(errors)
 	}

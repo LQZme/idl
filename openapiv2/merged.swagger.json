@@ -41558,7 +41558,12 @@
 		},
 		"gaeaStartConsultationResponse": {
 			"properties": {
+				"flag": {
+					"title": "未进群标志",
+					"type": "string"
+				},
 				"result": {
+					"title": "群聊房间号",
 					"type": "string"
 				}
 			},
