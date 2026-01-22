@@ -38,6 +38,8 @@ type RemoteConsultationImServiceClient interface {
 	SendConsultationSummary(ctx context.Context, in *SendConsultationSummaryRequest, opts ...grpc.CallOption) (*SendConsultationSummaryResponse, error)
 	// 确认会诊小结
 	ConfirmConsultationSummary(ctx context.Context, in *ConfirmConsultationSummaryRequest, opts ...grpc.CallOption) (*ConfirmConsultationSummaryResponse, error)
+	// 查询会诊历史消息
+	GetConsultationHistoryMessage(ctx context.Context, in *GetConsultationHistoryMessageRequest, opts ...grpc.CallOption) (*GetConsultationHistoryMessageResponse, error)
 }
 
 type remoteConsultationImServiceClient struct {
@@ -120,6 +122,15 @@ func (c *remoteConsultationImServiceClient) ConfirmConsultationSummary(ctx conte
 	return out, nil
 }
 
+func (c *remoteConsultationImServiceClient) GetConsultationHistoryMessage(ctx context.Context, in *GetConsultationHistoryMessageRequest, opts ...grpc.CallOption) (*GetConsultationHistoryMessageResponse, error) {
+	out := new(GetConsultationHistoryMessageResponse)
+	err := c.cc.Invoke(ctx, "/gaea.RemoteConsultationImService/GetConsultationHistoryMessage", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // RemoteConsultationImServiceServer is the server API for RemoteConsultationImService service.
 // All implementations must embed UnimplementedRemoteConsultationImServiceServer
 // for forward compatibility
@@ -140,6 +151,8 @@ type RemoteConsultationImServiceServer interface {
 	SendConsultationSummary(context.Context, *SendConsultationSummaryRequest) (*SendConsultationSummaryResponse, error)
 	// 确认会诊小结
 	ConfirmConsultationSummary(context.Context, *ConfirmConsultationSummaryRequest) (*ConfirmConsultationSummaryResponse, error)
+	// 查询会诊历史消息
+	GetConsultationHistoryMessage(context.Context, *GetConsultationHistoryMessageRequest) (*GetConsultationHistoryMessageResponse, error)
 	mustEmbedUnimplementedRemoteConsultationImServiceServer()
 }
 
@@ -170,6 +183,9 @@ func (UnimplementedRemoteConsultationImServiceServer) SendConsultationSummary(co
 }
 func (UnimplementedRemoteConsultationImServiceServer) ConfirmConsultationSummary(context.Context, *ConfirmConsultationSummaryRequest) (*ConfirmConsultationSummaryResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ConfirmConsultationSummary not implemented")
+}
+func (UnimplementedRemoteConsultationImServiceServer) GetConsultationHistoryMessage(context.Context, *GetConsultationHistoryMessageRequest) (*GetConsultationHistoryMessageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetConsultationHistoryMessage not implemented")
 }
 func (UnimplementedRemoteConsultationImServiceServer) mustEmbedUnimplementedRemoteConsultationImServiceServer() {
 }
@@ -329,6 +345,24 @@ func _RemoteConsultationImService_ConfirmConsultationSummary_Handler(srv interfa
 	return interceptor(ctx, in, info, handler)
 }
 
+func _RemoteConsultationImService_GetConsultationHistoryMessage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetConsultationHistoryMessageRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(RemoteConsultationImServiceServer).GetConsultationHistoryMessage(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/gaea.RemoteConsultationImService/GetConsultationHistoryMessage",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(RemoteConsultationImServiceServer).GetConsultationHistoryMessage(ctx, req.(*GetConsultationHistoryMessageRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // RemoteConsultationImService_ServiceDesc is the grpc.ServiceDesc for RemoteConsultationImService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -367,6 +401,10 @@ var RemoteConsultationImService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ConfirmConsultationSummary",
 			Handler:    _RemoteConsultationImService_ConfirmConsultationSummary_Handler,
+		},
+		{
+			MethodName: "GetConsultationHistoryMessage",
+			Handler:    _RemoteConsultationImService_GetConsultationHistoryMessage_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

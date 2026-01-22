@@ -263,6 +263,37 @@ public final class RemoteConsultationImServiceGrpc {
     return getConfirmConsultationSummaryMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<gaea.RemoteConsultationIm.GetConsultationHistoryMessageRequest,
+      gaea.RemoteConsultationIm.GetConsultationHistoryMessageResponse> getGetConsultationHistoryMessageMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetConsultationHistoryMessage",
+      requestType = gaea.RemoteConsultationIm.GetConsultationHistoryMessageRequest.class,
+      responseType = gaea.RemoteConsultationIm.GetConsultationHistoryMessageResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.RemoteConsultationIm.GetConsultationHistoryMessageRequest,
+      gaea.RemoteConsultationIm.GetConsultationHistoryMessageResponse> getGetConsultationHistoryMessageMethod() {
+    io.grpc.MethodDescriptor<gaea.RemoteConsultationIm.GetConsultationHistoryMessageRequest, gaea.RemoteConsultationIm.GetConsultationHistoryMessageResponse> getGetConsultationHistoryMessageMethod;
+    if ((getGetConsultationHistoryMessageMethod = RemoteConsultationImServiceGrpc.getGetConsultationHistoryMessageMethod) == null) {
+      synchronized (RemoteConsultationImServiceGrpc.class) {
+        if ((getGetConsultationHistoryMessageMethod = RemoteConsultationImServiceGrpc.getGetConsultationHistoryMessageMethod) == null) {
+          RemoteConsultationImServiceGrpc.getGetConsultationHistoryMessageMethod = getGetConsultationHistoryMessageMethod =
+              io.grpc.MethodDescriptor.<gaea.RemoteConsultationIm.GetConsultationHistoryMessageRequest, gaea.RemoteConsultationIm.GetConsultationHistoryMessageResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetConsultationHistoryMessage"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.RemoteConsultationIm.GetConsultationHistoryMessageRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.RemoteConsultationIm.GetConsultationHistoryMessageResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new RemoteConsultationImServiceMethodDescriptorSupplier("GetConsultationHistoryMessage"))
+              .build();
+        }
+      }
+    }
+    return getGetConsultationHistoryMessageMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -391,6 +422,16 @@ public final class RemoteConsultationImServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getConfirmConsultationSummaryMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 查询会诊历史消息
+     * </pre>
+     */
+    public void getConsultationHistoryMessage(gaea.RemoteConsultationIm.GetConsultationHistoryMessageRequest request,
+        io.grpc.stub.StreamObserver<gaea.RemoteConsultationIm.GetConsultationHistoryMessageResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetConsultationHistoryMessageMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -449,6 +490,13 @@ public final class RemoteConsultationImServiceGrpc {
                 gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest,
                 gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse>(
                   this, METHODID_CONFIRM_CONSULTATION_SUMMARY)))
+          .addMethod(
+            getGetConsultationHistoryMessageMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.RemoteConsultationIm.GetConsultationHistoryMessageRequest,
+                gaea.RemoteConsultationIm.GetConsultationHistoryMessageResponse>(
+                  this, METHODID_GET_CONSULTATION_HISTORY_MESSAGE)))
           .build();
     }
   }
@@ -554,6 +602,17 @@ public final class RemoteConsultationImServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getConfirmConsultationSummaryMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 查询会诊历史消息
+     * </pre>
+     */
+    public void getConsultationHistoryMessage(gaea.RemoteConsultationIm.GetConsultationHistoryMessageRequest request,
+        io.grpc.stub.StreamObserver<gaea.RemoteConsultationIm.GetConsultationHistoryMessageResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetConsultationHistoryMessageMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -648,6 +707,16 @@ public final class RemoteConsultationImServiceGrpc {
     public gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse confirmConsultationSummary(gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getConfirmConsultationSummaryMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 查询会诊历史消息
+     * </pre>
+     */
+    public gaea.RemoteConsultationIm.GetConsultationHistoryMessageResponse getConsultationHistoryMessage(gaea.RemoteConsultationIm.GetConsultationHistoryMessageRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetConsultationHistoryMessageMethod(), getCallOptions(), request);
     }
   }
 
@@ -752,6 +821,17 @@ public final class RemoteConsultationImServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getConfirmConsultationSummaryMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 查询会诊历史消息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.RemoteConsultationIm.GetConsultationHistoryMessageResponse> getConsultationHistoryMessage(
+        gaea.RemoteConsultationIm.GetConsultationHistoryMessageRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetConsultationHistoryMessageMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_IM_SIGN = 0;
@@ -762,6 +842,7 @@ public final class RemoteConsultationImServiceGrpc {
   private static final int METHODID_GET_CONSULTATION_SUMMARY_INFO = 5;
   private static final int METHODID_SEND_CONSULTATION_SUMMARY = 6;
   private static final int METHODID_CONFIRM_CONSULTATION_SUMMARY = 7;
+  private static final int METHODID_GET_CONSULTATION_HISTORY_MESSAGE = 8;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -811,6 +892,10 @@ public final class RemoteConsultationImServiceGrpc {
         case METHODID_CONFIRM_CONSULTATION_SUMMARY:
           serviceImpl.confirmConsultationSummary((gaea.RemoteConsultationIm.ConfirmConsultationSummaryRequest) request,
               (io.grpc.stub.StreamObserver<gaea.RemoteConsultationIm.ConfirmConsultationSummaryResponse>) responseObserver);
+          break;
+        case METHODID_GET_CONSULTATION_HISTORY_MESSAGE:
+          serviceImpl.getConsultationHistoryMessage((gaea.RemoteConsultationIm.GetConsultationHistoryMessageRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.RemoteConsultationIm.GetConsultationHistoryMessageResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -881,6 +966,7 @@ public final class RemoteConsultationImServiceGrpc {
               .addMethod(getGetConsultationSummaryInfoMethod())
               .addMethod(getSendConsultationSummaryMethod())
               .addMethod(getConfirmConsultationSummaryMethod())
+              .addMethod(getGetConsultationHistoryMessageMethod())
               .build();
         }
       }
