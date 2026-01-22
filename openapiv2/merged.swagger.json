@@ -38361,6 +38361,10 @@
 					"title": "*\n会议房间号",
 					"type": "string"
 				},
+				"outpatient_no": {
+					"title": "*\n就诊号",
+					"type": "string"
+				},
 				"patient_address": {
 					"title": "*\n地址",
 					"type": "string"
