@@ -4878,6 +4878,8 @@ func (m *GetConsultationInvitationNotificationResponse) validate(all bool) error
 
 	// no validation rules for Content
 
+	// no validation rules for OutpatientNo
+
 	if len(errors) > 0 {
 		return GetConsultationInvitationNotificationResponseMultiError(errors)
 	}
