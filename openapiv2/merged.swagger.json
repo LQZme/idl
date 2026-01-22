@@ -37952,6 +37952,11 @@
 					"title": "*\n是否为发起方机构",
 					"type": "integer"
 				},
+				"is_join": {
+					"format": "int32",
+					"title": "*\n当前医生是否加入",
+					"type": "integer"
+				},
 				"revoke_doctor_id": {
 					"title": "*\n撤销医生",
 					"type": "string"

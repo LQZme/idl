@@ -3931,6 +3931,8 @@ func (m *GetConsultationBasicInfoResponse) validate(all bool) error {
 
 	// no validation rules for IsInitiator
 
+	// no validation rules for IsJoin
+
 	if len(errors) > 0 {
 		return GetConsultationBasicInfoResponseMultiError(errors)
 	}

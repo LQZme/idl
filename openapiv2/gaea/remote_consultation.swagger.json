@@ -1036,6 +1036,11 @@
           "type": "integer",
           "format": "int32",
           "title": "*\n是否为发起方机构"
+        },
+        "is_join": {
+          "type": "integer",
+          "format": "int32",
+          "title": "*\n当前医生是否加入"
         }
       },
       "title": "会诊基本信息相应"
