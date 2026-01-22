@@ -22806,7 +22806,7 @@
 						"type": "string"
 					},
 					{
-						"description": "状态(0:未开始,1:进行中,2:已撤销,3:已结束)",
+						"description": "状态1:未开始,2:进行中,3:已撤销,4:已结束)",
 						"format": "int32",
 						"in": "query",
 						"name": "status",
@@ -37053,8 +37053,8 @@
 					"title": "患者id",
 					"type": "string"
 				},
-				"revoke_reason": {
-					"title": "撤销原因",
+				"revoke_reason_concat": {
+					"title": "撤销原因拼接",
 					"type": "string"
 				},
 				"status": {
@@ -39544,8 +39544,8 @@
 					"title": "患者id",
 					"type": "string"
 				},
-				"revoke_reason": {
-					"title": "撤销原因",
+				"revoke_reason_concat": {
+					"title": "撤销原因拼接",
 					"type": "string"
 				},
 				"status": {

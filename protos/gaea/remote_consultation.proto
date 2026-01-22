@@ -251,8 +251,8 @@ message ApplyRemoteConsultationPageResp {
   int32 status = 14;
   // 当前状态描述
   string status_desc = 15;
-  // 撤销原因
-  string revoke_reason = 16;
+  // 撤销原因拼接
+  string revoke_reason_concat = 16;
 }
 
 // 会诊参与端--会诊信息列表分页查询请求
@@ -265,7 +265,7 @@ message ParticipatingRemoteConsultationPageQueryRequest {
   string consultation_id = 4;
   // 申请机构code
   string mechanism_code = 5;
-  // 状态(0:未开始,1:进行中,2:已撤销,3:已结束)
+  // 状态1:未开始,2:进行中,3:已撤销,4:已结束)
   int32 status = 6;
   // 当前登录用户信息
    LoginUserInfo  login_user_info = 7;
@@ -303,8 +303,8 @@ message ParticipatingRemoteConsultationPageResp {
   int32 status = 14;
   // 当前状态描述
   string status_desc = 15;
-  // 撤销原因
-  string revoke_reason = 16;
+  // 撤销原因拼接
+  string revoke_reason_concat = 16;
 }
 
 // 会诊发起端分页响应
@@ -417,39 +417,49 @@ message GetConsultationBasicInfoResponse {
   string apply_doctor_id = 8;
 
   /**
+   * 申请医生名称
+   */
+  string apply_doctor_name = 9;
+
+  /**
    * 申请时间
    */
-  string apply_time = 9;
+  string apply_time = 10;
 
   /**
    * 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
    */
-  int32 status = 10;
+  int32 status = 11;
 
   /**
    * 当前状态名称
    */
-  string status_name = 11;
+  string status_name = 12;
 
   /**
    * 撤销医生
    */
-  string revoke_doctor_id = 12;
+  string revoke_doctor_id = 13;
+
+  /**
+   * 撤销医生名称
+   */
+  string revoke_doctor_name = 14;
 
   /**
    * 撤销原因
    */
-  string revoke_reason = 13;
+  string revoke_reason = 15;
 
   /**
    * 撤销时间
    */
-  string revoke_time = 14;
+  string revoke_time = 16;
 
   /**
    * 是否为发起方机构
    */
-  int32 is_initiator = 15;
+  int32 is_initiator = 17;
 }
 
 message GetConsultationDetailRequest {
@@ -857,24 +867,29 @@ message GetConsultationInvitationNotificationResponse {
   string apply_doctor_id = 7;
 
   /**
+   * 申请医生名称
+   */
+  string apply_doctor_name = 8;
+
+  /**
    * 地址
    */
-  string patient_address = 8;
+  string patient_address = 9;
 
   /**
    * 身份证号
    */
-  string id_card = 9;
+  string id_card = 10;
 
   /**
    * 主诉
    */
-  string chief_complaint = 10;
+  string chief_complaint = 11;
 
   /**
    * 备注
    */
-  string content = 11;
+  string content = 12;
 }
 
 message GetConsultationRecordsNumberRequest {
