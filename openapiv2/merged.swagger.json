@@ -21918,6 +21918,34 @@
 						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+						"in": "query",
+						"name": "login_user_info.login_doctor_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户的医生姓名",
+						"in": "query",
+						"name": "login_user_info.login_doctor_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构代码",
+						"in": "query",
+						"name": "login_user_info.login_mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构名称",
+						"in": "query",
+						"name": "login_user_info.login_mechanism_name",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -35755,6 +35783,9 @@
 			"properties": {
 				"consultation_id": {
 					"type": "string"
+				},
+				"login_user_info": {
+					"$ref": "#/definitions/gaeaLoginUserInfo"
 				},
 				"mechanism_code": {
 					"type": "string"
