@@ -411,6 +411,7 @@ message GetApplyDoctorsResponse {
 message GetConsultationBasicInfoRequest {
   string outpatient_no = 1;
   string mechanism_code = 2;
+  LoginUserInfo login_user_info = 3;
 }
 
 // 会诊基本信息相应
@@ -948,6 +949,7 @@ message CheckConsultationOnlineRequest {
   string consultation_id = 1;
   string mechanism_code = 2;
   string mechanism_name = 3;
+  LoginUserInfo  login_user_info = 4;
 }
 message CheckConsultationOnlineResponse {
 }
