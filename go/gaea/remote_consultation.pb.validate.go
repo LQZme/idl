@@ -3793,6 +3793,35 @@ func (m *GetConsultationBasicInfoRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	if all {
+		switch v := interface{}(m.GetLoginUserInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, GetConsultationBasicInfoRequestValidationError{
+					field:  "LoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, GetConsultationBasicInfoRequestValidationError{
+					field:  "LoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetLoginUserInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return GetConsultationBasicInfoRequestValidationError{
+				field:  "LoginUserInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
 	if len(errors) > 0 {
 		return GetConsultationBasicInfoRequestMultiError(errors)
 	}
@@ -5167,6 +5196,35 @@ func (m *CheckConsultationOnlineRequest) validate(all bool) error {
 	// no validation rules for MechanismCode
 
 	// no validation rules for MechanismName
+
+	if all {
+		switch v := interface{}(m.GetLoginUserInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, CheckConsultationOnlineRequestValidationError{
+					field:  "LoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, CheckConsultationOnlineRequestValidationError{
+					field:  "LoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetLoginUserInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return CheckConsultationOnlineRequestValidationError{
+				field:  "LoginUserInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
 
 	if len(errors) > 0 {
 		return CheckConsultationOnlineRequestMultiError(errors)
