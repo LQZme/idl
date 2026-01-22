@@ -25,6 +25,13 @@ service RemoteConsultationService {
     };
   };
 
+  // 获取申请机构列表
+  rpc GetApplyMechanisms(GetApplyMechanismsRequest) returns (GetApplyMechanismsResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/getApplyMechanisms"
+    };
+  }
+
   // 就诊记录列表
   rpc GetMedicalRecords(GetMedicalRecordsRequest) returns (GetMedicalRecordsResponse) {
     option (google.api.http) = {
@@ -137,10 +144,18 @@ message RemoteConsultationApplyRequest {
   int32 push_notice = 2;
   // 备注
   string content = 3;
-  // 会诊机构codes
-  repeated string mechanism_codes = 4;
+  // 会诊机构列表
+  repeated ConsultationMechanismReqDTO mechanisms = 4;
   // 当前登录用户信息
    LoginUserInfo  login_user_info = 5;
+}
+
+// 会诊机构请求DTO
+message ConsultationMechanismReqDTO {
+  // 机构code
+  string mechanism_code = 1;
+  // 机构名称
+  string mechanism_name = 2;
 }
 
 // 申请会诊--响应dto
@@ -164,6 +179,24 @@ message RemoteConsultationOrgListResponse {
 message ConsultationMechanismList {
   string mechanism_code = 1;
   string mechanism_name = 2;
+}
+
+// 申请机构列表返回参数
+message ApplyMechanismRespVO {
+  // 机构code
+  string mechanism_code = 1;
+  // 机构名称
+  string mechanism_name = 2;
+}
+
+// 获取申请机构列表请求
+message GetApplyMechanismsRequest {
+  LoginUserInfo login_user_info = 1;
+}
+
+// 获取申请机构列表响应
+message GetApplyMechanismsResponse {
+  repeated ApplyMechanismRespVO items = 1;
 }
 
 // 就诊记录列表--请求dto
