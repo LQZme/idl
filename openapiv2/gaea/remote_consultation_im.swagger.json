@@ -635,7 +635,12 @@
       "type": "object",
       "properties": {
         "result": {
-          "type": "string"
+          "type": "string",
+          "title": "群聊房间号"
+        },
+        "flag": {
+          "type": "string",
+          "title": "未进群标志"
         }
       },
       "title": "开始会诊响应"

@@ -480,6 +480,37 @@ public final class RemoteConsultationServiceGrpc {
     return getGetConsultationRecordsNumberMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<gaea.RemoteConsultation.CheckConsultationOnlineRequest,
+      gaea.RemoteConsultation.CheckConsultationOnlineResponse> getCheckConsultationOnlineMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CheckConsultationOnline",
+      requestType = gaea.RemoteConsultation.CheckConsultationOnlineRequest.class,
+      responseType = gaea.RemoteConsultation.CheckConsultationOnlineResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.RemoteConsultation.CheckConsultationOnlineRequest,
+      gaea.RemoteConsultation.CheckConsultationOnlineResponse> getCheckConsultationOnlineMethod() {
+    io.grpc.MethodDescriptor<gaea.RemoteConsultation.CheckConsultationOnlineRequest, gaea.RemoteConsultation.CheckConsultationOnlineResponse> getCheckConsultationOnlineMethod;
+    if ((getCheckConsultationOnlineMethod = RemoteConsultationServiceGrpc.getCheckConsultationOnlineMethod) == null) {
+      synchronized (RemoteConsultationServiceGrpc.class) {
+        if ((getCheckConsultationOnlineMethod = RemoteConsultationServiceGrpc.getCheckConsultationOnlineMethod) == null) {
+          RemoteConsultationServiceGrpc.getCheckConsultationOnlineMethod = getCheckConsultationOnlineMethod =
+              io.grpc.MethodDescriptor.<gaea.RemoteConsultation.CheckConsultationOnlineRequest, gaea.RemoteConsultation.CheckConsultationOnlineResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CheckConsultationOnline"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.RemoteConsultation.CheckConsultationOnlineRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.RemoteConsultation.CheckConsultationOnlineResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new RemoteConsultationServiceMethodDescriptorSupplier("CheckConsultationOnline"))
+              .build();
+        }
+      }
+    }
+    return getCheckConsultationOnlineMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -678,6 +709,16 @@ public final class RemoteConsultationServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetConsultationRecordsNumberMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 校验是否在线
+     * </pre>
+     */
+    public void checkConsultationOnline(gaea.RemoteConsultation.CheckConsultationOnlineRequest request,
+        io.grpc.stub.StreamObserver<gaea.RemoteConsultation.CheckConsultationOnlineResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCheckConsultationOnlineMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -785,6 +826,13 @@ public final class RemoteConsultationServiceGrpc {
                 gaea.RemoteConsultation.GetConsultationRecordsNumberRequest,
                 gaea.RemoteConsultation.GetConsultationRecordsNumberResponse>(
                   this, METHODID_GET_CONSULTATION_RECORDS_NUMBER)))
+          .addMethod(
+            getCheckConsultationOnlineMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.RemoteConsultation.CheckConsultationOnlineRequest,
+                gaea.RemoteConsultation.CheckConsultationOnlineResponse>(
+                  this, METHODID_CHECK_CONSULTATION_ONLINE)))
           .build();
     }
   }
@@ -967,6 +1015,17 @@ public final class RemoteConsultationServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetConsultationRecordsNumberMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 校验是否在线
+     * </pre>
+     */
+    public void checkConsultationOnline(gaea.RemoteConsultation.CheckConsultationOnlineRequest request,
+        io.grpc.stub.StreamObserver<gaea.RemoteConsultation.CheckConsultationOnlineResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCheckConsultationOnlineMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -1131,6 +1190,16 @@ public final class RemoteConsultationServiceGrpc {
     public gaea.RemoteConsultation.GetConsultationRecordsNumberResponse getConsultationRecordsNumber(gaea.RemoteConsultation.GetConsultationRecordsNumberRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetConsultationRecordsNumberMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 校验是否在线
+     * </pre>
+     */
+    public gaea.RemoteConsultation.CheckConsultationOnlineResponse checkConsultationOnline(gaea.RemoteConsultation.CheckConsultationOnlineRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCheckConsultationOnlineMethod(), getCallOptions(), request);
     }
   }
 
@@ -1312,6 +1381,17 @@ public final class RemoteConsultationServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetConsultationRecordsNumberMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 校验是否在线
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.RemoteConsultation.CheckConsultationOnlineResponse> checkConsultationOnline(
+        gaea.RemoteConsultation.CheckConsultationOnlineRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCheckConsultationOnlineMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_APPLY_REMOTE_CONSULTATION = 0;
@@ -1329,6 +1409,7 @@ public final class RemoteConsultationServiceGrpc {
   private static final int METHODID_GET_CONSULTATION_DETAIL = 12;
   private static final int METHODID_GET_CONSULTATION_INVITATION_NOTIFICATION = 13;
   private static final int METHODID_GET_CONSULTATION_RECORDS_NUMBER = 14;
+  private static final int METHODID_CHECK_CONSULTATION_ONLINE = 15;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1407,6 +1488,10 @@ public final class RemoteConsultationServiceGrpc {
           serviceImpl.getConsultationRecordsNumber((gaea.RemoteConsultation.GetConsultationRecordsNumberRequest) request,
               (io.grpc.stub.StreamObserver<gaea.RemoteConsultation.GetConsultationRecordsNumberResponse>) responseObserver);
           break;
+        case METHODID_CHECK_CONSULTATION_ONLINE:
+          serviceImpl.checkConsultationOnline((gaea.RemoteConsultation.CheckConsultationOnlineRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.RemoteConsultation.CheckConsultationOnlineResponse>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -1483,6 +1568,7 @@ public final class RemoteConsultationServiceGrpc {
               .addMethod(getGetConsultationDetailMethod())
               .addMethod(getGetConsultationInvitationNotificationMethod())
               .addMethod(getGetConsultationRecordsNumberMethod())
+              .addMethod(getCheckConsultationOnlineMethod())
               .build();
         }
       }

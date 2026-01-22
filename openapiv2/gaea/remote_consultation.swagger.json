@@ -49,6 +49,39 @@
         ]
       }
     },
+    "/v1/remoteConsultation/checkConsultationOnline": {
+      "post": {
+        "summary": "校验是否在线",
+        "operationId": "RemoteConsultationService_CheckConsultationOnline",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaCheckConsultationOnlineResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaCheckConsultationOnlineRequest"
+            }
+          }
+        ],
+        "tags": [
+          "RemoteConsultationService"
+        ]
+      }
+    },
     "/v1/remoteConsultation/existUnfinishedConsultation/{outpatient_no}": {
       "get": {
         "summary": "检查是否存在未完成的会诊",
@@ -214,6 +247,34 @@
           },
           {
             "name": "mechanism_code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "login_user_info.login_doctor_id",
+            "description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "login_user_info.login_doctor_name",
+            "description": "当前登录用户的医生姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "login_user_info.login_mechanism_code",
+            "description": "当前登录用户所属机构代码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "login_user_info.login_mechanism_name",
+            "description": "当前登录用户所属机构名称",
             "in": "query",
             "required": false,
             "type": "string"
@@ -849,6 +910,26 @@
       },
       "title": "会诊发起端分页响应"
     },
+    "gaeaCheckConsultationOnlineRequest": {
+      "type": "object",
+      "properties": {
+        "consultation_id": {
+          "type": "string"
+        },
+        "mechanism_code": {
+          "type": "string"
+        },
+        "mechanism_name": {
+          "type": "string"
+        },
+        "login_user_info": {
+          "$ref": "#/definitions/gaeaLoginUserInfo"
+        }
+      }
+    },
+    "gaeaCheckConsultationOnlineResponse": {
+      "type": "object"
+    },
     "gaeaConsultationMechanismList": {
       "type": "object",
       "properties": {
@@ -1036,6 +1117,11 @@
           "type": "integer",
           "format": "int32",
           "title": "*\n是否为发起方机构"
+        },
+        "is_join": {
+          "type": "integer",
+          "format": "int32",
+          "title": "*\n当前医生是否加入"
         }
       },
       "title": "会诊基本信息相应"

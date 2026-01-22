@@ -21732,6 +21732,39 @@
 				]
 			}
 		},
+		"/v1/remoteConsultation/checkConsultationOnline": {
+			"post": {
+				"operationId": "RemoteConsultationService_CheckConsultationOnline",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaCheckConsultationOnlineRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaCheckConsultationOnlineResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "校验是否在线",
+				"tags": [
+					"RemoteConsultationService"
+				]
+			}
+		},
 		"/v1/remoteConsultation/existUnfinishedConsultation/{outpatient_no}": {
 			"get": {
 				"operationId": "RemoteConsultationService_ExistUnfinishedConsultation",
@@ -21883,6 +21916,34 @@
 					{
 						"in": "query",
 						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+						"in": "query",
+						"name": "login_user_info.login_doctor_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户的医生姓名",
+						"in": "query",
+						"name": "login_user_info.login_doctor_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构代码",
+						"in": "query",
+						"name": "login_user_info.login_mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前登录用户所属机构名称",
+						"in": "query",
+						"name": "login_user_info.login_mechanism_name",
 						"required": false,
 						"type": "string"
 					}
@@ -35718,6 +35779,26 @@
 			},
 			"type": "object"
 		},
+		"gaeaCheckConsultationOnlineRequest": {
+			"properties": {
+				"consultation_id": {
+					"type": "string"
+				},
+				"login_user_info": {
+					"$ref": "#/definitions/gaeaLoginUserInfo"
+				},
+				"mechanism_code": {
+					"type": "string"
+				},
+				"mechanism_name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaCheckConsultationOnlineResponse": {
+			"type": "object"
+		},
 		"gaeaCheckStockItem": {
 			"properties": {
 				"availableQuantity": {
@@ -36385,6 +36466,11 @@
 				"is_initiator": {
 					"format": "int32",
 					"title": "*\n是否为发起方机构",
+					"type": "integer"
+				},
+				"is_join": {
+					"format": "int32",
+					"title": "*\n当前医生是否加入",
 					"type": "integer"
 				},
 				"revoke_doctor_id": {
@@ -39795,7 +39881,12 @@
 		},
 		"gaeaStartConsultationResponse": {
 			"properties": {
+				"flag": {
+					"title": "未进群标志",
+					"type": "string"
+				},
 				"result": {
+					"title": "群聊房间号",
 					"type": "string"
 				}
 			},

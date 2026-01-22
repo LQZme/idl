@@ -116,6 +116,13 @@ service RemoteConsultationService {
     };
   }
 
+  // 校验是否在线
+  rpc CheckConsultationOnline(CheckConsultationOnlineRequest) returns (CheckConsultationOnlineResponse) {
+    option (google.api.http) = {
+      post: "/v1/remoteConsultation/checkConsultationOnline"
+      body: "*"
+    };
+  }
 
 
 }
@@ -412,6 +419,7 @@ message GetApplyDoctorsResponse {
 message GetConsultationBasicInfoRequest {
   string outpatient_no = 1;
   string mechanism_code = 2;
+  LoginUserInfo login_user_info = 3;
 }
 
 // 会诊基本信息相应
@@ -501,6 +509,11 @@ message GetConsultationBasicInfoResponse {
    * 是否为发起方机构
    */
   int32 is_initiator = 17;
+
+  /**
+   * 当前医生是否加入
+   */
+  int32 is_join = 18;
 }
 
 message GetConsultationDetailRequest {
@@ -938,4 +951,13 @@ message GetConsultationRecordsNumberRequest {
 }
 message GetConsultationRecordsNumberResponse {
   int64 consultation_count = 1;
+}
+
+message CheckConsultationOnlineRequest {
+  string consultation_id = 1;
+  string mechanism_code = 2;
+  string mechanism_name = 3;
+  LoginUserInfo  login_user_info = 4;
+}
+message CheckConsultationOnlineResponse {
 }
