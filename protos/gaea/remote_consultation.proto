@@ -116,6 +116,13 @@ service RemoteConsultationService {
     };
   }
 
+  // 校验是否在线
+  rpc CheckConsultationOnline(CheckConsultationOnlineRequest) returns (CheckConsultationOnlineResponse) {
+    option (google.api.http) = {
+      post: "/v1/remoteConsultation/checkConsultationOnline"
+      body: "*"
+    };
+  }
 
 
 }
@@ -935,4 +942,12 @@ message GetConsultationRecordsNumberRequest {
 }
 message GetConsultationRecordsNumberResponse {
   int64 consultation_count = 1;
+}
+
+message CheckConsultationOnlineRequest {
+  string consultation_id = 1;
+  string mechanism_code = 2;
+  string mechanism_name = 3;
+}
+message CheckConsultationOnlineResponse {
 }
