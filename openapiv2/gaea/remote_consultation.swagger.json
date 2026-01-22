@@ -905,6 +905,10 @@
           "type": "string",
           "title": "*\n申请医生"
         },
+        "apply_doctor_name": {
+          "type": "string",
+          "title": "*\n申请医生名称"
+        },
         "apply_time": {
           "type": "string",
           "title": "*\n申请时间"
@@ -921,6 +925,10 @@
         "revoke_doctor_id": {
           "type": "string",
           "title": "*\n撤销医生"
+        },
+        "revoke_doctor_name": {
+          "type": "string",
+          "title": "*\n撤销医生名称"
         },
         "revoke_reason": {
           "type": "string",
@@ -1199,6 +1207,10 @@
         "apply_doctor_id": {
           "type": "string",
           "title": "*\n申请医生"
+        },
+        "apply_doctor_name": {
+          "type": "string",
+          "title": "*\n申请医生名称"
         },
         "patient_address": {
           "type": "string",

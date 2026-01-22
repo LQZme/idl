@@ -3399,6 +3399,8 @@ func (m *GetConsultationBasicInfoResponse) validate(all bool) error {
 
 	// no validation rules for ApplyDoctorId
 
+	// no validation rules for ApplyDoctorName
+
 	// no validation rules for ApplyTime
 
 	// no validation rules for Status
@@ -3406,6 +3408,8 @@ func (m *GetConsultationBasicInfoResponse) validate(all bool) error {
 	// no validation rules for StatusName
 
 	// no validation rules for RevokeDoctorId
+
+	// no validation rules for RevokeDoctorName
 
 	// no validation rules for RevokeReason
 
@@ -4310,6 +4314,8 @@ func (m *GetConsultationInvitationNotificationResponse) validate(all bool) error
 	// no validation rules for PatientName
 
 	// no validation rules for ApplyDoctorId
+
+	// no validation rules for ApplyDoctorName
 
 	// no validation rules for PatientAddress
 

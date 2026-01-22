@@ -37698,6 +37698,10 @@
 					"title": "*\n申请医生",
 					"type": "string"
 				},
+				"apply_doctor_name": {
+					"title": "*\n申请医生名称",
+					"type": "string"
+				},
 				"apply_mechanism_code": {
 					"title": "*\n申请机构code",
 					"type": "string"
@@ -37738,6 +37742,10 @@
 				},
 				"revoke_doctor_id": {
 					"title": "*\n撤销医生",
+					"type": "string"
+				},
+				"revoke_doctor_name": {
+					"title": "*\n撤销医生名称",
 					"type": "string"
 				},
 				"revoke_reason": {
@@ -37995,6 +38003,10 @@
 			"properties": {
 				"apply_doctor_id": {
 					"title": "*\n申请医生",
+					"type": "string"
+				},
+				"apply_doctor_name": {
+					"title": "*\n申请医生名称",
 					"type": "string"
 				},
 				"apply_mechanism_code": {
