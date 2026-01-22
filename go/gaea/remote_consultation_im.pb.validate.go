@@ -2033,3 +2033,402 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ConfirmConsultationSummaryResponseValidationError{}
+
+// Validate checks the field values on GetConsultationHistoryMessageRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the first error encountered is returned, or nil if
+// there are no violations.
+func (m *GetConsultationHistoryMessageRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetConsultationHistoryMessageRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// GetConsultationHistoryMessageRequestMultiError, or nil if none found.
+func (m *GetConsultationHistoryMessageRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetConsultationHistoryMessageRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if all {
+		switch v := interface{}(m.GetImLoginUserInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, GetConsultationHistoryMessageRequestValidationError{
+					field:  "ImLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, GetConsultationHistoryMessageRequestValidationError{
+					field:  "ImLoginUserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetImLoginUserInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return GetConsultationHistoryMessageRequestValidationError{
+				field:  "ImLoginUserInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	// no validation rules for ConsultationId
+
+	// no validation rules for MsgTime
+
+	if len(errors) > 0 {
+		return GetConsultationHistoryMessageRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetConsultationHistoryMessageRequestMultiError is an error wrapping multiple
+// validation errors returned by
+// GetConsultationHistoryMessageRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetConsultationHistoryMessageRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetConsultationHistoryMessageRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetConsultationHistoryMessageRequestMultiError) AllErrors() []error { return m }
+
+// GetConsultationHistoryMessageRequestValidationError is the validation error
+// returned by GetConsultationHistoryMessageRequest.Validate if the designated
+// constraints aren't met.
+type GetConsultationHistoryMessageRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetConsultationHistoryMessageRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetConsultationHistoryMessageRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetConsultationHistoryMessageRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetConsultationHistoryMessageRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetConsultationHistoryMessageRequestValidationError) ErrorName() string {
+	return "GetConsultationHistoryMessageRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetConsultationHistoryMessageRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetConsultationHistoryMessageRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetConsultationHistoryMessageRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetConsultationHistoryMessageRequestValidationError{}
+
+// Validate checks the field values on GetConsultationHistoryMessageResponse
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the first error encountered is returned, or nil if
+// there are no violations.
+func (m *GetConsultationHistoryMessageResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetConsultationHistoryMessageResponse
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// GetConsultationHistoryMessageResponseMultiError, or nil if none found.
+func (m *GetConsultationHistoryMessageResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetConsultationHistoryMessageResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetConsultationHistoryMessageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetConsultationHistoryMessageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetConsultationHistoryMessageResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetConsultationHistoryMessageResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetConsultationHistoryMessageResponseMultiError is an error wrapping
+// multiple validation errors returned by
+// GetConsultationHistoryMessageResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetConsultationHistoryMessageResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetConsultationHistoryMessageResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetConsultationHistoryMessageResponseMultiError) AllErrors() []error { return m }
+
+// GetConsultationHistoryMessageResponseValidationError is the validation error
+// returned by GetConsultationHistoryMessageResponse.Validate if the
+// designated constraints aren't met.
+type GetConsultationHistoryMessageResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetConsultationHistoryMessageResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetConsultationHistoryMessageResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetConsultationHistoryMessageResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetConsultationHistoryMessageResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetConsultationHistoryMessageResponseValidationError) ErrorName() string {
+	return "GetConsultationHistoryMessageResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetConsultationHistoryMessageResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetConsultationHistoryMessageResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetConsultationHistoryMessageResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetConsultationHistoryMessageResponseValidationError{}
+
+// Validate checks the field values on ConsultationHistoryMessage with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ConsultationHistoryMessage) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ConsultationHistoryMessage with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ConsultationHistoryMessageMultiError, or nil if none found.
+func (m *ConsultationHistoryMessage) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ConsultationHistoryMessage) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for GroupCode
+
+	// no validation rules for SenderCode
+
+	// no validation rules for MsgKey
+
+	// no validation rules for MsgSeq
+
+	// no validation rules for MsgType
+
+	// no validation rules for MsgContent
+
+	// no validation rules for MsgTime
+
+	// no validation rules for MsgRetraction
+
+	// no validation rules for MsgTriggerType
+
+	// no validation rules for FromAccount
+
+	if len(errors) > 0 {
+		return ConsultationHistoryMessageMultiError(errors)
+	}
+
+	return nil
+}
+
+// ConsultationHistoryMessageMultiError is an error wrapping multiple
+// validation errors returned by ConsultationHistoryMessage.ValidateAll() if
+// the designated constraints aren't met.
+type ConsultationHistoryMessageMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ConsultationHistoryMessageMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ConsultationHistoryMessageMultiError) AllErrors() []error { return m }
+
+// ConsultationHistoryMessageValidationError is the validation error returned
+// by ConsultationHistoryMessage.Validate if the designated constraints aren't met.
+type ConsultationHistoryMessageValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ConsultationHistoryMessageValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ConsultationHistoryMessageValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ConsultationHistoryMessageValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ConsultationHistoryMessageValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ConsultationHistoryMessageValidationError) ErrorName() string {
+	return "ConsultationHistoryMessageValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ConsultationHistoryMessageValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sConsultationHistoryMessage.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ConsultationHistoryMessageValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ConsultationHistoryMessageValidationError{}

@@ -82,6 +82,74 @@
         ]
       }
     },
+    "/v1/remoteConsultationIm/getConsultationHistoryMessage": {
+      "get": {
+        "summary": "查询会诊历史消息",
+        "operationId": "RemoteConsultationImService_GetConsultationHistoryMessage",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaGetConsultationHistoryMessageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "im_login_user_info.login_doctor_id",
+            "description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "im_login_user_info.login_doctor_name",
+            "description": "当前登录用户的医生姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "im_login_user_info.login_mechanism_code",
+            "description": "当前登录用户所属机构代码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "im_login_user_info.login_mechanism_name",
+            "description": "当前登录用户所属机构名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "consultation_id",
+            "description": "会诊id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "msg_time",
+            "description": "发送时间\n秒级时间戳，查询小于此时间戳，或等于此时间戳小于msg的消息",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "RemoteConsultationImService"
+        ]
+      }
+    },
     "/v1/remoteConsultationIm/getConsultationSummaryInfo/{consultation_id}": {
       "get": {
         "summary": "获取会诊小结相关信息",
@@ -348,6 +416,56 @@
       },
       "title": "确认会诊小结响应"
     },
+    "gaeaConsultationHistoryMessage": {
+      "type": "object",
+      "properties": {
+        "group_code": {
+          "type": "string",
+          "title": "群组code"
+        },
+        "sender_code": {
+          "type": "string",
+          "title": "发送人code"
+        },
+        "msg_key": {
+          "type": "string",
+          "title": "消息唯一标识"
+        },
+        "msg_seq": {
+          "type": "string",
+          "format": "int64",
+          "title": "消息序列号，一条消息的唯一标示\n群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值"
+        },
+        "msg_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "消息类型 0 ：文本 1：图片 2：视频3：文件 等"
+        },
+        "msg_content": {
+          "type": "string",
+          "title": "消息内容"
+        },
+        "msg_time": {
+          "type": "string",
+          "format": "int64",
+          "title": "发送时间"
+        },
+        "msg_retraction": {
+          "type": "integer",
+          "format": "int32",
+          "title": "0：不撤回，1：撤回"
+        },
+        "msg_trigger_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "消息触发类型 1：系统触发 2：用户触发"
+        },
+        "from_account": {
+          "type": "string",
+          "title": "消息发送方,  医生： 医生code  患者：患者code"
+        }
+      }
+    },
     "gaeaEndConsultationRequest": {
       "type": "object",
       "properties": {
@@ -368,6 +486,19 @@
         }
       },
       "title": "结束会诊响应"
+    },
+    "gaeaGetConsultationHistoryMessageResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaConsultationHistoryMessage"
+          },
+          "title": "消息列表"
+        }
+      }
     },
     "gaeaGetConsultationSummaryInfoResponse": {
       "type": "object",
