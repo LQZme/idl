@@ -1586,7 +1586,7 @@ func (m *ApplyRemoteConsultationPageResp) validate(all bool) error {
 
 	// no validation rules for StatusDesc
 
-	// no validation rules for RevokeReason
+	// no validation rules for RevokeReasonConcat
 
 	if len(errors) > 0 {
 		return ApplyRemoteConsultationPageRespMultiError(errors)
@@ -1873,7 +1873,7 @@ func (m *ParticipatingRemoteConsultationPageResp) validate(all bool) error {
 
 	// no validation rules for StatusDesc
 
-	// no validation rules for RevokeReason
+	// no validation rules for RevokeReasonConcat
 
 	if len(errors) > 0 {
 		return ParticipatingRemoteConsultationPageRespMultiError(errors)

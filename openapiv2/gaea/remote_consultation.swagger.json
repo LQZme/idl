@@ -560,7 +560,7 @@
           },
           {
             "name": "status",
-            "description": "状态(0:未开始,1:进行中,2:已撤销,3:已结束)",
+            "description": "状态1:未开始,2:进行中,3:已撤销,4:已结束)",
             "in": "query",
             "required": false,
             "type": "integer",
@@ -758,9 +758,9 @@
           "type": "string",
           "title": "当前状态描述"
         },
-        "revoke_reason": {
+        "revoke_reason_concat": {
           "type": "string",
-          "title": "撤销原因"
+          "title": "撤销原因拼接"
         }
       },
       "title": "会诊发起端--会诊信息列表分页查询返回"
@@ -1360,9 +1360,9 @@
           "type": "string",
           "title": "当前状态描述"
         },
-        "revoke_reason": {
+        "revoke_reason_concat": {
           "type": "string",
-          "title": "撤销原因"
+          "title": "撤销原因拼接"
         }
       },
       "title": "会诊参与端--会诊信息列表分页查询返回"
