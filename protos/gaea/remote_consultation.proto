@@ -160,7 +160,7 @@ message ConsultationMechanismReqDTO {
 
 // 申请会诊--响应dto
 message RemoteConsultationApplyResponse {
-  bool success = 1;
+  string success = 1;
   string message = 2;
   string consultation_id = 3;
 }
@@ -232,7 +232,7 @@ message RevokeRemoteConsultationRequest {
 
 // 撤销远程会诊响应
 message RevokeRemoteConsultationResponse {
-  bool success = 1;
+  string success = 1;
   string message = 2;
 }
 
@@ -274,18 +274,22 @@ message ApplyRemoteConsultationPageResp {
   string mechanism_name = 9;
   // 申请医生
   string apply_doctor_id = 10;
+  // 申请医生名字
+  string apply_doctor_name = 11;
   // 申请时间
-  int64 apply_time = 11; // 使用时间戳
+  int64 apply_time = 12;
   // 会诊机构名字列表
-  repeated string mechanism_names = 12;
+  repeated string mechanism_names = 13;
   // 备注
-  string content = 13;
+  string content = 14;
   // 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
-  int32 status = 14;
+  int32 status = 15;
   // 当前状态描述
-  string status_desc = 15;
+  string status_desc = 16;
   // 撤销原因拼接
-  string revoke_reason_concat = 16;
+  string revoke_reason_concat = 17;
+  // 当前医生加入状态（1:未加入,2:已加入）
+  int32 join_status = 18;
 }
 
 // 会诊参与端--会诊信息列表分页查询请求
@@ -326,18 +330,22 @@ message ParticipatingRemoteConsultationPageResp {
   string mechanism_name = 9;
   // 申请医生
   string apply_doctor_id = 10;
+  // 申请医生名称
+  string apply_doctor_name = 11;
   // 申请时间
-  int64 apply_time = 11; // 使用时间戳
+  int64 apply_time = 12;
   // 会诊机构名字列表
-  repeated string mechanism_names = 12;
+  repeated string mechanism_names = 13;
   // 备注
-  string content = 13;
+  string content = 14;
   // 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
-  int32 status = 14;
+  int32 status = 15;
   // 当前状态描述
-  string status_desc = 15;
+  string status_desc = 16;
   // 撤销原因拼接
-  string revoke_reason_concat = 16;
+  string revoke_reason_concat = 17;
+  // 当前医生加入状态（1:未加入,2:已加入）
+  int32 join_status = 18;
 }
 
 // 会诊发起端分页响应
@@ -360,7 +368,7 @@ message SmsRemindApplyMechanismRequest {
 
 // 短信提醒申请机构响应
 message SmsRemindApplyMechanismResponse {
-  bool success = 1;
+  string success = 1;
   string message = 2;
 }
 
@@ -371,7 +379,7 @@ message ExistUnfinishedConsultationRequest {
 
 // 检查是否存在未完成的会诊响应
 message ExistUnfinishedConsultationResponse {
-  bool exists = 1;  // 是否存在未完成的会诊
+  string exists = 1;  // 是否存在未完成的会诊
 }
 
 // 检查是否已发送会诊小结请求
@@ -381,7 +389,7 @@ message IsSentConsultationSummaryRequest {
 
 // 检查是否已发送会诊小结响应
 message IsSentConsultationSummaryResponse {
-  bool sent = 1;  // 是否已发送会诊小结
+  string sent = 1;  // 是否已发送会诊小结
 }
 
 // 申请医生列表响应消息
