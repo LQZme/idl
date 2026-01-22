@@ -3565,10 +3565,16 @@ public final class RemoteConsultation {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool success = 1;</code>
+     * <code>string success = 1;</code>
      * @return The success.
      */
-    boolean getSuccess();
+    java.lang.String getSuccess();
+    /**
+     * <code>string success = 1;</code>
+     * @return The bytes for success.
+     */
+    com.google.protobuf.ByteString
+        getSuccessBytes();
 
     /**
      * <code>string message = 2;</code>
@@ -3611,6 +3617,7 @@ public final class RemoteConsultation {
       super(builder);
     }
     private RemoteConsultationApplyResponse() {
+      success_ = "";
       message_ = "";
       consultationId_ = "";
     }
@@ -3636,14 +3643,42 @@ public final class RemoteConsultation {
     }
 
     public static final int SUCCESS_FIELD_NUMBER = 1;
-    private boolean success_ = false;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object success_ = "";
     /**
-     * <code>bool success = 1;</code>
+     * <code>string success = 1;</code>
      * @return The success.
      */
     @java.lang.Override
-    public boolean getSuccess() {
-      return success_;
+    public java.lang.String getSuccess() {
+      java.lang.Object ref = success_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        success_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string success = 1;</code>
+     * @return The bytes for success.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSuccessBytes() {
+      java.lang.Object ref = success_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        success_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int MESSAGE_FIELD_NUMBER = 2;
@@ -3738,8 +3773,8 @@ public final class RemoteConsultation {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (success_ != false) {
-        output.writeBool(1, success_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(success_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, success_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(message_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, message_);
@@ -3756,9 +3791,8 @@ public final class RemoteConsultation {
       if (size != -1) return size;
 
       size = 0;
-      if (success_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, success_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(success_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, success_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(message_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, message_);
@@ -3781,8 +3815,8 @@ public final class RemoteConsultation {
       }
       gaea.RemoteConsultation.RemoteConsultationApplyResponse other = (gaea.RemoteConsultation.RemoteConsultationApplyResponse) obj;
 
-      if (getSuccess()
-          != other.getSuccess()) return false;
+      if (!getSuccess()
+          .equals(other.getSuccess())) return false;
       if (!getMessage()
           .equals(other.getMessage())) return false;
       if (!getConsultationId()
@@ -3799,8 +3833,7 @@ public final class RemoteConsultation {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SUCCESS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getSuccess());
+      hash = (53 * hash) + getSuccess().hashCode();
       hash = (37 * hash) + MESSAGE_FIELD_NUMBER;
       hash = (53 * hash) + getMessage().hashCode();
       hash = (37 * hash) + CONSULTATION_ID_FIELD_NUMBER;
@@ -3940,7 +3973,7 @@ public final class RemoteConsultation {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        success_ = false;
+        success_ = "";
         message_ = "";
         consultationId_ = "";
         return this;
@@ -4031,8 +4064,10 @@ public final class RemoteConsultation {
 
       public Builder mergeFrom(gaea.RemoteConsultation.RemoteConsultationApplyResponse other) {
         if (other == gaea.RemoteConsultation.RemoteConsultationApplyResponse.getDefaultInstance()) return this;
-        if (other.getSuccess() != false) {
-          setSuccess(other.getSuccess());
+        if (!other.getSuccess().isEmpty()) {
+          success_ = other.success_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         if (!other.getMessage().isEmpty()) {
           message_ = other.message_;
@@ -4070,11 +4105,11 @@ public final class RemoteConsultation {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                success_ = input.readBool();
+              case 10: {
+                success_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               case 18: {
                 message_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -4102,34 +4137,74 @@ public final class RemoteConsultation {
       }
       private int bitField0_;
 
-      private boolean success_ ;
+      private java.lang.Object success_ = "";
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
        * @return The success.
        */
-      @java.lang.Override
-      public boolean getSuccess() {
-        return success_;
+      public java.lang.String getSuccess() {
+        java.lang.Object ref = success_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          success_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
+       * @return The bytes for success.
+       */
+      public com.google.protobuf.ByteString
+          getSuccessBytes() {
+        java.lang.Object ref = success_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          success_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string success = 1;</code>
        * @param value The success to set.
        * @return This builder for chaining.
        */
-      public Builder setSuccess(boolean value) {
-
+      public Builder setSuccess(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         success_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearSuccess() {
+        success_ = getDefaultInstance().getSuccess();
         bitField0_ = (bitField0_ & ~0x00000001);
-        success_ = false;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string success = 1;</code>
+       * @param value The bytes for success to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuccessBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        success_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -12140,10 +12215,16 @@ public final class RemoteConsultation {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool success = 1;</code>
+     * <code>string success = 1;</code>
      * @return The success.
      */
-    boolean getSuccess();
+    java.lang.String getSuccess();
+    /**
+     * <code>string success = 1;</code>
+     * @return The bytes for success.
+     */
+    com.google.protobuf.ByteString
+        getSuccessBytes();
 
     /**
      * <code>string message = 2;</code>
@@ -12174,6 +12255,7 @@ public final class RemoteConsultation {
       super(builder);
     }
     private RevokeRemoteConsultationResponse() {
+      success_ = "";
       message_ = "";
     }
 
@@ -12198,14 +12280,42 @@ public final class RemoteConsultation {
     }
 
     public static final int SUCCESS_FIELD_NUMBER = 1;
-    private boolean success_ = false;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object success_ = "";
     /**
-     * <code>bool success = 1;</code>
+     * <code>string success = 1;</code>
      * @return The success.
      */
     @java.lang.Override
-    public boolean getSuccess() {
-      return success_;
+    public java.lang.String getSuccess() {
+      java.lang.Object ref = success_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        success_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string success = 1;</code>
+     * @return The bytes for success.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSuccessBytes() {
+      java.lang.Object ref = success_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        success_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int MESSAGE_FIELD_NUMBER = 2;
@@ -12261,8 +12371,8 @@ public final class RemoteConsultation {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (success_ != false) {
-        output.writeBool(1, success_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(success_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, success_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(message_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, message_);
@@ -12276,9 +12386,8 @@ public final class RemoteConsultation {
       if (size != -1) return size;
 
       size = 0;
-      if (success_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, success_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(success_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, success_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(message_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, message_);
@@ -12298,8 +12407,8 @@ public final class RemoteConsultation {
       }
       gaea.RemoteConsultation.RevokeRemoteConsultationResponse other = (gaea.RemoteConsultation.RevokeRemoteConsultationResponse) obj;
 
-      if (getSuccess()
-          != other.getSuccess()) return false;
+      if (!getSuccess()
+          .equals(other.getSuccess())) return false;
       if (!getMessage()
           .equals(other.getMessage())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -12314,8 +12423,7 @@ public final class RemoteConsultation {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SUCCESS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getSuccess());
+      hash = (53 * hash) + getSuccess().hashCode();
       hash = (37 * hash) + MESSAGE_FIELD_NUMBER;
       hash = (53 * hash) + getMessage().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -12453,7 +12561,7 @@ public final class RemoteConsultation {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        success_ = false;
+        success_ = "";
         message_ = "";
         return this;
       }
@@ -12540,8 +12648,10 @@ public final class RemoteConsultation {
 
       public Builder mergeFrom(gaea.RemoteConsultation.RevokeRemoteConsultationResponse other) {
         if (other == gaea.RemoteConsultation.RevokeRemoteConsultationResponse.getDefaultInstance()) return this;
-        if (other.getSuccess() != false) {
-          setSuccess(other.getSuccess());
+        if (!other.getSuccess().isEmpty()) {
+          success_ = other.success_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         if (!other.getMessage().isEmpty()) {
           message_ = other.message_;
@@ -12574,11 +12684,11 @@ public final class RemoteConsultation {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                success_ = input.readBool();
+              case 10: {
+                success_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               case 18: {
                 message_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -12601,34 +12711,74 @@ public final class RemoteConsultation {
       }
       private int bitField0_;
 
-      private boolean success_ ;
+      private java.lang.Object success_ = "";
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
        * @return The success.
        */
-      @java.lang.Override
-      public boolean getSuccess() {
-        return success_;
+      public java.lang.String getSuccess() {
+        java.lang.Object ref = success_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          success_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
+       * @return The bytes for success.
+       */
+      public com.google.protobuf.ByteString
+          getSuccessBytes() {
+        java.lang.Object ref = success_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          success_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string success = 1;</code>
        * @param value The success to set.
        * @return This builder for chaining.
        */
-      public Builder setSuccess(boolean value) {
-
+      public Builder setSuccess(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         success_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearSuccess() {
+        success_ = getDefaultInstance().getSuccess();
         bitField0_ = (bitField0_ & ~0x00000001);
-        success_ = false;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string success = 1;</code>
+       * @param value The bytes for success to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuccessBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        success_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -14420,10 +14570,30 @@ public final class RemoteConsultation {
 
     /**
      * <pre>
+     * 申请医生名字
+     * </pre>
+     *
+     * <code>string apply_doctor_name = 11;</code>
+     * @return The applyDoctorName.
+     */
+    java.lang.String getApplyDoctorName();
+    /**
+     * <pre>
+     * 申请医生名字
+     * </pre>
+     *
+     * <code>string apply_doctor_name = 11;</code>
+     * @return The bytes for applyDoctorName.
+     */
+    com.google.protobuf.ByteString
+        getApplyDoctorNameBytes();
+
+    /**
+     * <pre>
      * 申请时间
      * </pre>
      *
-     * <code>int64 apply_time = 11;</code>
+     * <code>int64 apply_time = 12;</code>
      * @return The applyTime.
      */
     long getApplyTime();
@@ -14433,7 +14603,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @return A list containing the mechanismNames.
      */
     java.util.List<java.lang.String>
@@ -14443,7 +14613,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @return The count of mechanismNames.
      */
     int getMechanismNamesCount();
@@ -14452,7 +14622,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @param index The index of the element to return.
      * @return The mechanismNames at the given index.
      */
@@ -14462,7 +14632,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @param index The index of the value to return.
      * @return The bytes of the mechanismNames at the given index.
      */
@@ -14474,7 +14644,7 @@ public final class RemoteConsultation {
      * 备注
      * </pre>
      *
-     * <code>string content = 13;</code>
+     * <code>string content = 14;</code>
      * @return The content.
      */
     java.lang.String getContent();
@@ -14483,7 +14653,7 @@ public final class RemoteConsultation {
      * 备注
      * </pre>
      *
-     * <code>string content = 13;</code>
+     * <code>string content = 14;</code>
      * @return The bytes for content.
      */
     com.google.protobuf.ByteString
@@ -14494,7 +14664,7 @@ public final class RemoteConsultation {
      * 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
      * </pre>
      *
-     * <code>int32 status = 14;</code>
+     * <code>int32 status = 15;</code>
      * @return The status.
      */
     int getStatus();
@@ -14504,7 +14674,7 @@ public final class RemoteConsultation {
      * 当前状态描述
      * </pre>
      *
-     * <code>string status_desc = 15;</code>
+     * <code>string status_desc = 16;</code>
      * @return The statusDesc.
      */
     java.lang.String getStatusDesc();
@@ -14513,7 +14683,7 @@ public final class RemoteConsultation {
      * 当前状态描述
      * </pre>
      *
-     * <code>string status_desc = 15;</code>
+     * <code>string status_desc = 16;</code>
      * @return The bytes for statusDesc.
      */
     com.google.protobuf.ByteString
@@ -14524,7 +14694,7 @@ public final class RemoteConsultation {
      * 撤销原因拼接
      * </pre>
      *
-     * <code>string revoke_reason_concat = 16;</code>
+     * <code>string revoke_reason_concat = 17;</code>
      * @return The revokeReasonConcat.
      */
     java.lang.String getRevokeReasonConcat();
@@ -14533,11 +14703,21 @@ public final class RemoteConsultation {
      * 撤销原因拼接
      * </pre>
      *
-     * <code>string revoke_reason_concat = 16;</code>
+     * <code>string revoke_reason_concat = 17;</code>
      * @return The bytes for revokeReasonConcat.
      */
     com.google.protobuf.ByteString
         getRevokeReasonConcatBytes();
+
+    /**
+     * <pre>
+     * 当前医生加入状态（1:未加入,2:已加入）
+     * </pre>
+     *
+     * <code>int32 join_status = 18;</code>
+     * @return The joinStatus.
+     */
+    int getJoinStatus();
   }
   /**
    * <pre>
@@ -14565,6 +14745,7 @@ public final class RemoteConsultation {
       mechanismCode_ = "";
       mechanismName_ = "";
       applyDoctorId_ = "";
+      applyDoctorName_ = "";
       mechanismNames_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       content_ = "";
@@ -15030,14 +15211,61 @@ public final class RemoteConsultation {
       }
     }
 
-    public static final int APPLY_TIME_FIELD_NUMBER = 11;
+    public static final int APPLY_DOCTOR_NAME_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object applyDoctorName_ = "";
+    /**
+     * <pre>
+     * 申请医生名字
+     * </pre>
+     *
+     * <code>string apply_doctor_name = 11;</code>
+     * @return The applyDoctorName.
+     */
+    @java.lang.Override
+    public java.lang.String getApplyDoctorName() {
+      java.lang.Object ref = applyDoctorName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        applyDoctorName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 申请医生名字
+     * </pre>
+     *
+     * <code>string apply_doctor_name = 11;</code>
+     * @return The bytes for applyDoctorName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getApplyDoctorNameBytes() {
+      java.lang.Object ref = applyDoctorName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        applyDoctorName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int APPLY_TIME_FIELD_NUMBER = 12;
     private long applyTime_ = 0L;
     /**
      * <pre>
      * 申请时间
      * </pre>
      *
-     * <code>int64 apply_time = 11;</code>
+     * <code>int64 apply_time = 12;</code>
      * @return The applyTime.
      */
     @java.lang.Override
@@ -15045,7 +15273,7 @@ public final class RemoteConsultation {
       return applyTime_;
     }
 
-    public static final int MECHANISM_NAMES_FIELD_NUMBER = 12;
+    public static final int MECHANISM_NAMES_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList mechanismNames_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
@@ -15054,7 +15282,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @return A list containing the mechanismNames.
      */
     public com.google.protobuf.ProtocolStringList
@@ -15066,7 +15294,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @return The count of mechanismNames.
      */
     public int getMechanismNamesCount() {
@@ -15077,7 +15305,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @param index The index of the element to return.
      * @return The mechanismNames at the given index.
      */
@@ -15089,7 +15317,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @param index The index of the value to return.
      * @return The bytes of the mechanismNames at the given index.
      */
@@ -15098,7 +15326,7 @@ public final class RemoteConsultation {
       return mechanismNames_.getByteString(index);
     }
 
-    public static final int CONTENT_FIELD_NUMBER = 13;
+    public static final int CONTENT_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private volatile java.lang.Object content_ = "";
     /**
@@ -15106,7 +15334,7 @@ public final class RemoteConsultation {
      * 备注
      * </pre>
      *
-     * <code>string content = 13;</code>
+     * <code>string content = 14;</code>
      * @return The content.
      */
     @java.lang.Override
@@ -15127,7 +15355,7 @@ public final class RemoteConsultation {
      * 备注
      * </pre>
      *
-     * <code>string content = 13;</code>
+     * <code>string content = 14;</code>
      * @return The bytes for content.
      */
     @java.lang.Override
@@ -15145,14 +15373,14 @@ public final class RemoteConsultation {
       }
     }
 
-    public static final int STATUS_FIELD_NUMBER = 14;
+    public static final int STATUS_FIELD_NUMBER = 15;
     private int status_ = 0;
     /**
      * <pre>
      * 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
      * </pre>
      *
-     * <code>int32 status = 14;</code>
+     * <code>int32 status = 15;</code>
      * @return The status.
      */
     @java.lang.Override
@@ -15160,7 +15388,7 @@ public final class RemoteConsultation {
       return status_;
     }
 
-    public static final int STATUS_DESC_FIELD_NUMBER = 15;
+    public static final int STATUS_DESC_FIELD_NUMBER = 16;
     @SuppressWarnings("serial")
     private volatile java.lang.Object statusDesc_ = "";
     /**
@@ -15168,7 +15396,7 @@ public final class RemoteConsultation {
      * 当前状态描述
      * </pre>
      *
-     * <code>string status_desc = 15;</code>
+     * <code>string status_desc = 16;</code>
      * @return The statusDesc.
      */
     @java.lang.Override
@@ -15189,7 +15417,7 @@ public final class RemoteConsultation {
      * 当前状态描述
      * </pre>
      *
-     * <code>string status_desc = 15;</code>
+     * <code>string status_desc = 16;</code>
      * @return The bytes for statusDesc.
      */
     @java.lang.Override
@@ -15207,7 +15435,7 @@ public final class RemoteConsultation {
       }
     }
 
-    public static final int REVOKE_REASON_CONCAT_FIELD_NUMBER = 16;
+    public static final int REVOKE_REASON_CONCAT_FIELD_NUMBER = 17;
     @SuppressWarnings("serial")
     private volatile java.lang.Object revokeReasonConcat_ = "";
     /**
@@ -15215,7 +15443,7 @@ public final class RemoteConsultation {
      * 撤销原因拼接
      * </pre>
      *
-     * <code>string revoke_reason_concat = 16;</code>
+     * <code>string revoke_reason_concat = 17;</code>
      * @return The revokeReasonConcat.
      */
     @java.lang.Override
@@ -15236,7 +15464,7 @@ public final class RemoteConsultation {
      * 撤销原因拼接
      * </pre>
      *
-     * <code>string revoke_reason_concat = 16;</code>
+     * <code>string revoke_reason_concat = 17;</code>
      * @return The bytes for revokeReasonConcat.
      */
     @java.lang.Override
@@ -15252,6 +15480,21 @@ public final class RemoteConsultation {
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
+    }
+
+    public static final int JOIN_STATUS_FIELD_NUMBER = 18;
+    private int joinStatus_ = 0;
+    /**
+     * <pre>
+     * 当前医生加入状态（1:未加入,2:已加入）
+     * </pre>
+     *
+     * <code>int32 join_status = 18;</code>
+     * @return The joinStatus.
+     */
+    @java.lang.Override
+    public int getJoinStatus() {
+      return joinStatus_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -15298,23 +15541,29 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDoctorId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, applyDoctorId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDoctorName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, applyDoctorName_);
+      }
       if (applyTime_ != 0L) {
-        output.writeInt64(11, applyTime_);
+        output.writeInt64(12, applyTime_);
       }
       for (int i = 0; i < mechanismNames_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, mechanismNames_.getRaw(i));
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, mechanismNames_.getRaw(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, content_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, content_);
       }
       if (status_ != 0) {
-        output.writeInt32(14, status_);
+        output.writeInt32(15, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(statusDesc_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, statusDesc_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, statusDesc_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(revokeReasonConcat_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, revokeReasonConcat_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 17, revokeReasonConcat_);
+      }
+      if (joinStatus_ != 0) {
+        output.writeInt32(18, joinStatus_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -15356,9 +15605,12 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDoctorId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, applyDoctorId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDoctorName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, applyDoctorName_);
+      }
       if (applyTime_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(11, applyTime_);
+          .computeInt64Size(12, applyTime_);
       }
       {
         int dataSize = 0;
@@ -15369,17 +15621,21 @@ public final class RemoteConsultation {
         size += 1 * getMechanismNamesList().size();
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, content_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, content_);
       }
       if (status_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, status_);
+          .computeInt32Size(15, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(statusDesc_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, statusDesc_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, statusDesc_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(revokeReasonConcat_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, revokeReasonConcat_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, revokeReasonConcat_);
+      }
+      if (joinStatus_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(18, joinStatus_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -15416,6 +15672,8 @@ public final class RemoteConsultation {
           .equals(other.getMechanismName())) return false;
       if (!getApplyDoctorId()
           .equals(other.getApplyDoctorId())) return false;
+      if (!getApplyDoctorName()
+          .equals(other.getApplyDoctorName())) return false;
       if (getApplyTime()
           != other.getApplyTime()) return false;
       if (!getMechanismNamesList()
@@ -15428,6 +15686,8 @@ public final class RemoteConsultation {
           .equals(other.getStatusDesc())) return false;
       if (!getRevokeReasonConcat()
           .equals(other.getRevokeReasonConcat())) return false;
+      if (getJoinStatus()
+          != other.getJoinStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -15459,6 +15719,8 @@ public final class RemoteConsultation {
       hash = (53 * hash) + getMechanismName().hashCode();
       hash = (37 * hash) + APPLY_DOCTOR_ID_FIELD_NUMBER;
       hash = (53 * hash) + getApplyDoctorId().hashCode();
+      hash = (37 * hash) + APPLY_DOCTOR_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getApplyDoctorName().hashCode();
       hash = (37 * hash) + APPLY_TIME_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getApplyTime());
@@ -15474,6 +15736,8 @@ public final class RemoteConsultation {
       hash = (53 * hash) + getStatusDesc().hashCode();
       hash = (37 * hash) + REVOKE_REASON_CONCAT_FIELD_NUMBER;
       hash = (53 * hash) + getRevokeReasonConcat().hashCode();
+      hash = (37 * hash) + JOIN_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + getJoinStatus();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -15619,6 +15883,7 @@ public final class RemoteConsultation {
         mechanismCode_ = "";
         mechanismName_ = "";
         applyDoctorId_ = "";
+        applyDoctorName_ = "";
         applyTime_ = 0L;
         mechanismNames_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
@@ -15626,6 +15891,7 @@ public final class RemoteConsultation {
         status_ = 0;
         statusDesc_ = "";
         revokeReasonConcat_ = "";
+        joinStatus_ = 0;
         return this;
       }
 
@@ -15690,23 +15956,29 @@ public final class RemoteConsultation {
           result.applyDoctorId_ = applyDoctorId_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.applyTime_ = applyTime_;
+          result.applyDoctorName_ = applyDoctorName_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.applyTime_ = applyTime_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
           mechanismNames_.makeImmutable();
           result.mechanismNames_ = mechanismNames_;
         }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
+        if (((from_bitField0_ & 0x00002000) != 0)) {
           result.content_ = content_;
         }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
+        if (((from_bitField0_ & 0x00004000) != 0)) {
           result.status_ = status_;
         }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
+        if (((from_bitField0_ & 0x00008000) != 0)) {
           result.statusDesc_ = statusDesc_;
         }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
+        if (((from_bitField0_ & 0x00010000) != 0)) {
           result.revokeReasonConcat_ = revokeReasonConcat_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          result.joinStatus_ = joinStatus_;
         }
       }
 
@@ -15802,13 +16074,18 @@ public final class RemoteConsultation {
           bitField0_ |= 0x00000200;
           onChanged();
         }
+        if (!other.getApplyDoctorName().isEmpty()) {
+          applyDoctorName_ = other.applyDoctorName_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
         if (other.getApplyTime() != 0L) {
           setApplyTime(other.getApplyTime());
         }
         if (!other.mechanismNames_.isEmpty()) {
           if (mechanismNames_.isEmpty()) {
             mechanismNames_ = other.mechanismNames_;
-            bitField0_ |= 0x00000800;
+            bitField0_ |= 0x00001000;
           } else {
             ensureMechanismNamesIsMutable();
             mechanismNames_.addAll(other.mechanismNames_);
@@ -15817,7 +16094,7 @@ public final class RemoteConsultation {
         }
         if (!other.getContent().isEmpty()) {
           content_ = other.content_;
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00002000;
           onChanged();
         }
         if (other.getStatus() != 0) {
@@ -15825,13 +16102,16 @@ public final class RemoteConsultation {
         }
         if (!other.getStatusDesc().isEmpty()) {
           statusDesc_ = other.statusDesc_;
-          bitField0_ |= 0x00004000;
+          bitField0_ |= 0x00008000;
           onChanged();
         }
         if (!other.getRevokeReasonConcat().isEmpty()) {
           revokeReasonConcat_ = other.revokeReasonConcat_;
-          bitField0_ |= 0x00008000;
+          bitField0_ |= 0x00010000;
           onChanged();
+        }
+        if (other.getJoinStatus() != 0) {
+          setJoinStatus(other.getJoinStatus());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -15909,37 +16189,47 @@ public final class RemoteConsultation {
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
-              case 88: {
-                applyTime_ = input.readInt64();
+              case 90: {
+                applyDoctorName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000400;
                 break;
-              } // case 88
-              case 98: {
+              } // case 90
+              case 96: {
+                applyTime_ = input.readInt64();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 96
+              case 106: {
                 java.lang.String s = input.readStringRequireUtf8();
                 ensureMechanismNamesIsMutable();
                 mechanismNames_.add(s);
                 break;
-              } // case 98
-              case 106: {
-                content_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
-                break;
               } // case 106
-              case 112: {
-                status_ = input.readInt32();
+              case 114: {
+                content_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00002000;
                 break;
-              } // case 112
-              case 122: {
-                statusDesc_ = input.readStringRequireUtf8();
+              } // case 114
+              case 120: {
+                status_ = input.readInt32();
                 bitField0_ |= 0x00004000;
                 break;
-              } // case 122
+              } // case 120
               case 130: {
-                revokeReasonConcat_ = input.readStringRequireUtf8();
+                statusDesc_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00008000;
                 break;
               } // case 130
+              case 138: {
+                revokeReasonConcat_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 138
+              case 144: {
+                joinStatus_ = input.readInt32();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 144
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -16829,13 +17119,105 @@ public final class RemoteConsultation {
         return this;
       }
 
+      private java.lang.Object applyDoctorName_ = "";
+      /**
+       * <pre>
+       * 申请医生名字
+       * </pre>
+       *
+       * <code>string apply_doctor_name = 11;</code>
+       * @return The applyDoctorName.
+       */
+      public java.lang.String getApplyDoctorName() {
+        java.lang.Object ref = applyDoctorName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          applyDoctorName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 申请医生名字
+       * </pre>
+       *
+       * <code>string apply_doctor_name = 11;</code>
+       * @return The bytes for applyDoctorName.
+       */
+      public com.google.protobuf.ByteString
+          getApplyDoctorNameBytes() {
+        java.lang.Object ref = applyDoctorName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          applyDoctorName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 申请医生名字
+       * </pre>
+       *
+       * <code>string apply_doctor_name = 11;</code>
+       * @param value The applyDoctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setApplyDoctorName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        applyDoctorName_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 申请医生名字
+       * </pre>
+       *
+       * <code>string apply_doctor_name = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearApplyDoctorName() {
+        applyDoctorName_ = getDefaultInstance().getApplyDoctorName();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 申请医生名字
+       * </pre>
+       *
+       * <code>string apply_doctor_name = 11;</code>
+       * @param value The bytes for applyDoctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setApplyDoctorNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        applyDoctorName_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
       private long applyTime_ ;
       /**
        * <pre>
        * 申请时间
        * </pre>
        *
-       * <code>int64 apply_time = 11;</code>
+       * <code>int64 apply_time = 12;</code>
        * @return The applyTime.
        */
       @java.lang.Override
@@ -16847,14 +17229,14 @@ public final class RemoteConsultation {
        * 申请时间
        * </pre>
        *
-       * <code>int64 apply_time = 11;</code>
+       * <code>int64 apply_time = 12;</code>
        * @param value The applyTime to set.
        * @return This builder for chaining.
        */
       public Builder setApplyTime(long value) {
 
         applyTime_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -16863,11 +17245,11 @@ public final class RemoteConsultation {
        * 申请时间
        * </pre>
        *
-       * <code>int64 apply_time = 11;</code>
+       * <code>int64 apply_time = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearApplyTime() {
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000800);
         applyTime_ = 0L;
         onChanged();
         return this;
@@ -16879,14 +17261,14 @@ public final class RemoteConsultation {
         if (!mechanismNames_.isModifiable()) {
           mechanismNames_ = new com.google.protobuf.LazyStringArrayList(mechanismNames_);
         }
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
       }
       /**
        * <pre>
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @return A list containing the mechanismNames.
        */
       public com.google.protobuf.ProtocolStringList
@@ -16899,7 +17281,7 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @return The count of mechanismNames.
        */
       public int getMechanismNamesCount() {
@@ -16910,7 +17292,7 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @param index The index of the element to return.
        * @return The mechanismNames at the given index.
        */
@@ -16922,7 +17304,7 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @param index The index of the value to return.
        * @return The bytes of the mechanismNames at the given index.
        */
@@ -16935,7 +17317,7 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @param index The index to set the value at.
        * @param value The mechanismNames to set.
        * @return This builder for chaining.
@@ -16945,7 +17327,7 @@ public final class RemoteConsultation {
         if (value == null) { throw new NullPointerException(); }
         ensureMechanismNamesIsMutable();
         mechanismNames_.set(index, value);
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -16954,7 +17336,7 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @param value The mechanismNames to add.
        * @return This builder for chaining.
        */
@@ -16963,7 +17345,7 @@ public final class RemoteConsultation {
         if (value == null) { throw new NullPointerException(); }
         ensureMechanismNamesIsMutable();
         mechanismNames_.add(value);
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -16972,7 +17354,7 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @param values The mechanismNames to add.
        * @return This builder for chaining.
        */
@@ -16981,7 +17363,7 @@ public final class RemoteConsultation {
         ensureMechanismNamesIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, mechanismNames_);
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -16990,13 +17372,13 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearMechanismNames() {
         mechanismNames_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000800);;
+        bitField0_ = (bitField0_ & ~0x00001000);;
         onChanged();
         return this;
       }
@@ -17005,7 +17387,7 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @param value The bytes of the mechanismNames to add.
        * @return This builder for chaining.
        */
@@ -17015,7 +17397,7 @@ public final class RemoteConsultation {
         checkByteStringIsUtf8(value);
         ensureMechanismNamesIsMutable();
         mechanismNames_.add(value);
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -17026,7 +17408,7 @@ public final class RemoteConsultation {
        * 备注
        * </pre>
        *
-       * <code>string content = 13;</code>
+       * <code>string content = 14;</code>
        * @return The content.
        */
       public java.lang.String getContent() {
@@ -17046,7 +17428,7 @@ public final class RemoteConsultation {
        * 备注
        * </pre>
        *
-       * <code>string content = 13;</code>
+       * <code>string content = 14;</code>
        * @return The bytes for content.
        */
       public com.google.protobuf.ByteString
@@ -17067,7 +17449,7 @@ public final class RemoteConsultation {
        * 备注
        * </pre>
        *
-       * <code>string content = 13;</code>
+       * <code>string content = 14;</code>
        * @param value The content to set.
        * @return This builder for chaining.
        */
@@ -17075,7 +17457,7 @@ public final class RemoteConsultation {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         content_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -17084,12 +17466,12 @@ public final class RemoteConsultation {
        * 备注
        * </pre>
        *
-       * <code>string content = 13;</code>
+       * <code>string content = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearContent() {
         content_ = getDefaultInstance().getContent();
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         onChanged();
         return this;
       }
@@ -17098,7 +17480,7 @@ public final class RemoteConsultation {
        * 备注
        * </pre>
        *
-       * <code>string content = 13;</code>
+       * <code>string content = 14;</code>
        * @param value The bytes for content to set.
        * @return This builder for chaining.
        */
@@ -17107,7 +17489,7 @@ public final class RemoteConsultation {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         content_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -17118,7 +17500,7 @@ public final class RemoteConsultation {
        * 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
        * </pre>
        *
-       * <code>int32 status = 14;</code>
+       * <code>int32 status = 15;</code>
        * @return The status.
        */
       @java.lang.Override
@@ -17130,14 +17512,14 @@ public final class RemoteConsultation {
        * 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
        * </pre>
        *
-       * <code>int32 status = 14;</code>
+       * <code>int32 status = 15;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
       public Builder setStatus(int value) {
 
         status_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -17146,11 +17528,11 @@ public final class RemoteConsultation {
        * 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
        * </pre>
        *
-       * <code>int32 status = 14;</code>
+       * <code>int32 status = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00004000);
         status_ = 0;
         onChanged();
         return this;
@@ -17162,7 +17544,7 @@ public final class RemoteConsultation {
        * 当前状态描述
        * </pre>
        *
-       * <code>string status_desc = 15;</code>
+       * <code>string status_desc = 16;</code>
        * @return The statusDesc.
        */
       public java.lang.String getStatusDesc() {
@@ -17182,7 +17564,7 @@ public final class RemoteConsultation {
        * 当前状态描述
        * </pre>
        *
-       * <code>string status_desc = 15;</code>
+       * <code>string status_desc = 16;</code>
        * @return The bytes for statusDesc.
        */
       public com.google.protobuf.ByteString
@@ -17203,7 +17585,7 @@ public final class RemoteConsultation {
        * 当前状态描述
        * </pre>
        *
-       * <code>string status_desc = 15;</code>
+       * <code>string status_desc = 16;</code>
        * @param value The statusDesc to set.
        * @return This builder for chaining.
        */
@@ -17211,7 +17593,7 @@ public final class RemoteConsultation {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         statusDesc_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -17220,12 +17602,12 @@ public final class RemoteConsultation {
        * 当前状态描述
        * </pre>
        *
-       * <code>string status_desc = 15;</code>
+       * <code>string status_desc = 16;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatusDesc() {
         statusDesc_ = getDefaultInstance().getStatusDesc();
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;
       }
@@ -17234,7 +17616,7 @@ public final class RemoteConsultation {
        * 当前状态描述
        * </pre>
        *
-       * <code>string status_desc = 15;</code>
+       * <code>string status_desc = 16;</code>
        * @param value The bytes for statusDesc to set.
        * @return This builder for chaining.
        */
@@ -17243,7 +17625,7 @@ public final class RemoteConsultation {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         statusDesc_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -17254,7 +17636,7 @@ public final class RemoteConsultation {
        * 撤销原因拼接
        * </pre>
        *
-       * <code>string revoke_reason_concat = 16;</code>
+       * <code>string revoke_reason_concat = 17;</code>
        * @return The revokeReasonConcat.
        */
       public java.lang.String getRevokeReasonConcat() {
@@ -17274,7 +17656,7 @@ public final class RemoteConsultation {
        * 撤销原因拼接
        * </pre>
        *
-       * <code>string revoke_reason_concat = 16;</code>
+       * <code>string revoke_reason_concat = 17;</code>
        * @return The bytes for revokeReasonConcat.
        */
       public com.google.protobuf.ByteString
@@ -17295,7 +17677,7 @@ public final class RemoteConsultation {
        * 撤销原因拼接
        * </pre>
        *
-       * <code>string revoke_reason_concat = 16;</code>
+       * <code>string revoke_reason_concat = 17;</code>
        * @param value The revokeReasonConcat to set.
        * @return This builder for chaining.
        */
@@ -17303,7 +17685,7 @@ public final class RemoteConsultation {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         revokeReasonConcat_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -17312,12 +17694,12 @@ public final class RemoteConsultation {
        * 撤销原因拼接
        * </pre>
        *
-       * <code>string revoke_reason_concat = 16;</code>
+       * <code>string revoke_reason_concat = 17;</code>
        * @return This builder for chaining.
        */
       public Builder clearRevokeReasonConcat() {
         revokeReasonConcat_ = getDefaultInstance().getRevokeReasonConcat();
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00010000);
         onChanged();
         return this;
       }
@@ -17326,7 +17708,7 @@ public final class RemoteConsultation {
        * 撤销原因拼接
        * </pre>
        *
-       * <code>string revoke_reason_concat = 16;</code>
+       * <code>string revoke_reason_concat = 17;</code>
        * @param value The bytes for revokeReasonConcat to set.
        * @return This builder for chaining.
        */
@@ -17335,7 +17717,51 @@ public final class RemoteConsultation {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         revokeReasonConcat_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+
+      private int joinStatus_ ;
+      /**
+       * <pre>
+       * 当前医生加入状态（1:未加入,2:已加入）
+       * </pre>
+       *
+       * <code>int32 join_status = 18;</code>
+       * @return The joinStatus.
+       */
+      @java.lang.Override
+      public int getJoinStatus() {
+        return joinStatus_;
+      }
+      /**
+       * <pre>
+       * 当前医生加入状态（1:未加入,2:已加入）
+       * </pre>
+       *
+       * <code>int32 join_status = 18;</code>
+       * @param value The joinStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJoinStatus(int value) {
+
+        joinStatus_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前医生加入状态（1:未加入,2:已加入）
+       * </pre>
+       *
+       * <code>int32 join_status = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJoinStatus() {
+        bitField0_ = (bitField0_ & ~0x00020000);
+        joinStatus_ = 0;
         onChanged();
         return this;
       }
@@ -19055,10 +19481,30 @@ public final class RemoteConsultation {
 
     /**
      * <pre>
+     * 申请医生名称
+     * </pre>
+     *
+     * <code>string apply_doctor_name = 11;</code>
+     * @return The applyDoctorName.
+     */
+    java.lang.String getApplyDoctorName();
+    /**
+     * <pre>
+     * 申请医生名称
+     * </pre>
+     *
+     * <code>string apply_doctor_name = 11;</code>
+     * @return The bytes for applyDoctorName.
+     */
+    com.google.protobuf.ByteString
+        getApplyDoctorNameBytes();
+
+    /**
+     * <pre>
      * 申请时间
      * </pre>
      *
-     * <code>int64 apply_time = 11;</code>
+     * <code>int64 apply_time = 12;</code>
      * @return The applyTime.
      */
     long getApplyTime();
@@ -19068,7 +19514,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @return A list containing the mechanismNames.
      */
     java.util.List<java.lang.String>
@@ -19078,7 +19524,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @return The count of mechanismNames.
      */
     int getMechanismNamesCount();
@@ -19087,7 +19533,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @param index The index of the element to return.
      * @return The mechanismNames at the given index.
      */
@@ -19097,7 +19543,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @param index The index of the value to return.
      * @return The bytes of the mechanismNames at the given index.
      */
@@ -19109,7 +19555,7 @@ public final class RemoteConsultation {
      * 备注
      * </pre>
      *
-     * <code>string content = 13;</code>
+     * <code>string content = 14;</code>
      * @return The content.
      */
     java.lang.String getContent();
@@ -19118,7 +19564,7 @@ public final class RemoteConsultation {
      * 备注
      * </pre>
      *
-     * <code>string content = 13;</code>
+     * <code>string content = 14;</code>
      * @return The bytes for content.
      */
     com.google.protobuf.ByteString
@@ -19129,7 +19575,7 @@ public final class RemoteConsultation {
      * 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
      * </pre>
      *
-     * <code>int32 status = 14;</code>
+     * <code>int32 status = 15;</code>
      * @return The status.
      */
     int getStatus();
@@ -19139,7 +19585,7 @@ public final class RemoteConsultation {
      * 当前状态描述
      * </pre>
      *
-     * <code>string status_desc = 15;</code>
+     * <code>string status_desc = 16;</code>
      * @return The statusDesc.
      */
     java.lang.String getStatusDesc();
@@ -19148,7 +19594,7 @@ public final class RemoteConsultation {
      * 当前状态描述
      * </pre>
      *
-     * <code>string status_desc = 15;</code>
+     * <code>string status_desc = 16;</code>
      * @return The bytes for statusDesc.
      */
     com.google.protobuf.ByteString
@@ -19159,7 +19605,7 @@ public final class RemoteConsultation {
      * 撤销原因拼接
      * </pre>
      *
-     * <code>string revoke_reason_concat = 16;</code>
+     * <code>string revoke_reason_concat = 17;</code>
      * @return The revokeReasonConcat.
      */
     java.lang.String getRevokeReasonConcat();
@@ -19168,11 +19614,21 @@ public final class RemoteConsultation {
      * 撤销原因拼接
      * </pre>
      *
-     * <code>string revoke_reason_concat = 16;</code>
+     * <code>string revoke_reason_concat = 17;</code>
      * @return The bytes for revokeReasonConcat.
      */
     com.google.protobuf.ByteString
         getRevokeReasonConcatBytes();
+
+    /**
+     * <pre>
+     * 当前医生加入状态（1:未加入,2:已加入）
+     * </pre>
+     *
+     * <code>int32 join_status = 18;</code>
+     * @return The joinStatus.
+     */
+    int getJoinStatus();
   }
   /**
    * <pre>
@@ -19200,6 +19656,7 @@ public final class RemoteConsultation {
       mechanismCode_ = "";
       mechanismName_ = "";
       applyDoctorId_ = "";
+      applyDoctorName_ = "";
       mechanismNames_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       content_ = "";
@@ -19665,14 +20122,61 @@ public final class RemoteConsultation {
       }
     }
 
-    public static final int APPLY_TIME_FIELD_NUMBER = 11;
+    public static final int APPLY_DOCTOR_NAME_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object applyDoctorName_ = "";
+    /**
+     * <pre>
+     * 申请医生名称
+     * </pre>
+     *
+     * <code>string apply_doctor_name = 11;</code>
+     * @return The applyDoctorName.
+     */
+    @java.lang.Override
+    public java.lang.String getApplyDoctorName() {
+      java.lang.Object ref = applyDoctorName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        applyDoctorName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 申请医生名称
+     * </pre>
+     *
+     * <code>string apply_doctor_name = 11;</code>
+     * @return The bytes for applyDoctorName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getApplyDoctorNameBytes() {
+      java.lang.Object ref = applyDoctorName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        applyDoctorName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int APPLY_TIME_FIELD_NUMBER = 12;
     private long applyTime_ = 0L;
     /**
      * <pre>
      * 申请时间
      * </pre>
      *
-     * <code>int64 apply_time = 11;</code>
+     * <code>int64 apply_time = 12;</code>
      * @return The applyTime.
      */
     @java.lang.Override
@@ -19680,7 +20184,7 @@ public final class RemoteConsultation {
       return applyTime_;
     }
 
-    public static final int MECHANISM_NAMES_FIELD_NUMBER = 12;
+    public static final int MECHANISM_NAMES_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList mechanismNames_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
@@ -19689,7 +20193,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @return A list containing the mechanismNames.
      */
     public com.google.protobuf.ProtocolStringList
@@ -19701,7 +20205,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @return The count of mechanismNames.
      */
     public int getMechanismNamesCount() {
@@ -19712,7 +20216,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @param index The index of the element to return.
      * @return The mechanismNames at the given index.
      */
@@ -19724,7 +20228,7 @@ public final class RemoteConsultation {
      * 会诊机构名字列表
      * </pre>
      *
-     * <code>repeated string mechanism_names = 12;</code>
+     * <code>repeated string mechanism_names = 13;</code>
      * @param index The index of the value to return.
      * @return The bytes of the mechanismNames at the given index.
      */
@@ -19733,7 +20237,7 @@ public final class RemoteConsultation {
       return mechanismNames_.getByteString(index);
     }
 
-    public static final int CONTENT_FIELD_NUMBER = 13;
+    public static final int CONTENT_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private volatile java.lang.Object content_ = "";
     /**
@@ -19741,7 +20245,7 @@ public final class RemoteConsultation {
      * 备注
      * </pre>
      *
-     * <code>string content = 13;</code>
+     * <code>string content = 14;</code>
      * @return The content.
      */
     @java.lang.Override
@@ -19762,7 +20266,7 @@ public final class RemoteConsultation {
      * 备注
      * </pre>
      *
-     * <code>string content = 13;</code>
+     * <code>string content = 14;</code>
      * @return The bytes for content.
      */
     @java.lang.Override
@@ -19780,14 +20284,14 @@ public final class RemoteConsultation {
       }
     }
 
-    public static final int STATUS_FIELD_NUMBER = 14;
+    public static final int STATUS_FIELD_NUMBER = 15;
     private int status_ = 0;
     /**
      * <pre>
      * 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
      * </pre>
      *
-     * <code>int32 status = 14;</code>
+     * <code>int32 status = 15;</code>
      * @return The status.
      */
     @java.lang.Override
@@ -19795,7 +20299,7 @@ public final class RemoteConsultation {
       return status_;
     }
 
-    public static final int STATUS_DESC_FIELD_NUMBER = 15;
+    public static final int STATUS_DESC_FIELD_NUMBER = 16;
     @SuppressWarnings("serial")
     private volatile java.lang.Object statusDesc_ = "";
     /**
@@ -19803,7 +20307,7 @@ public final class RemoteConsultation {
      * 当前状态描述
      * </pre>
      *
-     * <code>string status_desc = 15;</code>
+     * <code>string status_desc = 16;</code>
      * @return The statusDesc.
      */
     @java.lang.Override
@@ -19824,7 +20328,7 @@ public final class RemoteConsultation {
      * 当前状态描述
      * </pre>
      *
-     * <code>string status_desc = 15;</code>
+     * <code>string status_desc = 16;</code>
      * @return The bytes for statusDesc.
      */
     @java.lang.Override
@@ -19842,7 +20346,7 @@ public final class RemoteConsultation {
       }
     }
 
-    public static final int REVOKE_REASON_CONCAT_FIELD_NUMBER = 16;
+    public static final int REVOKE_REASON_CONCAT_FIELD_NUMBER = 17;
     @SuppressWarnings("serial")
     private volatile java.lang.Object revokeReasonConcat_ = "";
     /**
@@ -19850,7 +20354,7 @@ public final class RemoteConsultation {
      * 撤销原因拼接
      * </pre>
      *
-     * <code>string revoke_reason_concat = 16;</code>
+     * <code>string revoke_reason_concat = 17;</code>
      * @return The revokeReasonConcat.
      */
     @java.lang.Override
@@ -19871,7 +20375,7 @@ public final class RemoteConsultation {
      * 撤销原因拼接
      * </pre>
      *
-     * <code>string revoke_reason_concat = 16;</code>
+     * <code>string revoke_reason_concat = 17;</code>
      * @return The bytes for revokeReasonConcat.
      */
     @java.lang.Override
@@ -19887,6 +20391,21 @@ public final class RemoteConsultation {
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
+    }
+
+    public static final int JOIN_STATUS_FIELD_NUMBER = 18;
+    private int joinStatus_ = 0;
+    /**
+     * <pre>
+     * 当前医生加入状态（1:未加入,2:已加入）
+     * </pre>
+     *
+     * <code>int32 join_status = 18;</code>
+     * @return The joinStatus.
+     */
+    @java.lang.Override
+    public int getJoinStatus() {
+      return joinStatus_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -19933,23 +20452,29 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDoctorId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, applyDoctorId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDoctorName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, applyDoctorName_);
+      }
       if (applyTime_ != 0L) {
-        output.writeInt64(11, applyTime_);
+        output.writeInt64(12, applyTime_);
       }
       for (int i = 0; i < mechanismNames_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, mechanismNames_.getRaw(i));
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, mechanismNames_.getRaw(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, content_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, content_);
       }
       if (status_ != 0) {
-        output.writeInt32(14, status_);
+        output.writeInt32(15, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(statusDesc_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, statusDesc_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, statusDesc_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(revokeReasonConcat_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, revokeReasonConcat_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 17, revokeReasonConcat_);
+      }
+      if (joinStatus_ != 0) {
+        output.writeInt32(18, joinStatus_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -19991,9 +20516,12 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDoctorId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, applyDoctorId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDoctorName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, applyDoctorName_);
+      }
       if (applyTime_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(11, applyTime_);
+          .computeInt64Size(12, applyTime_);
       }
       {
         int dataSize = 0;
@@ -20004,17 +20532,21 @@ public final class RemoteConsultation {
         size += 1 * getMechanismNamesList().size();
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, content_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, content_);
       }
       if (status_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, status_);
+          .computeInt32Size(15, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(statusDesc_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, statusDesc_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, statusDesc_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(revokeReasonConcat_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, revokeReasonConcat_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, revokeReasonConcat_);
+      }
+      if (joinStatus_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(18, joinStatus_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -20051,6 +20583,8 @@ public final class RemoteConsultation {
           .equals(other.getMechanismName())) return false;
       if (!getApplyDoctorId()
           .equals(other.getApplyDoctorId())) return false;
+      if (!getApplyDoctorName()
+          .equals(other.getApplyDoctorName())) return false;
       if (getApplyTime()
           != other.getApplyTime()) return false;
       if (!getMechanismNamesList()
@@ -20063,6 +20597,8 @@ public final class RemoteConsultation {
           .equals(other.getStatusDesc())) return false;
       if (!getRevokeReasonConcat()
           .equals(other.getRevokeReasonConcat())) return false;
+      if (getJoinStatus()
+          != other.getJoinStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -20094,6 +20630,8 @@ public final class RemoteConsultation {
       hash = (53 * hash) + getMechanismName().hashCode();
       hash = (37 * hash) + APPLY_DOCTOR_ID_FIELD_NUMBER;
       hash = (53 * hash) + getApplyDoctorId().hashCode();
+      hash = (37 * hash) + APPLY_DOCTOR_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getApplyDoctorName().hashCode();
       hash = (37 * hash) + APPLY_TIME_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getApplyTime());
@@ -20109,6 +20647,8 @@ public final class RemoteConsultation {
       hash = (53 * hash) + getStatusDesc().hashCode();
       hash = (37 * hash) + REVOKE_REASON_CONCAT_FIELD_NUMBER;
       hash = (53 * hash) + getRevokeReasonConcat().hashCode();
+      hash = (37 * hash) + JOIN_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + getJoinStatus();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -20254,6 +20794,7 @@ public final class RemoteConsultation {
         mechanismCode_ = "";
         mechanismName_ = "";
         applyDoctorId_ = "";
+        applyDoctorName_ = "";
         applyTime_ = 0L;
         mechanismNames_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
@@ -20261,6 +20802,7 @@ public final class RemoteConsultation {
         status_ = 0;
         statusDesc_ = "";
         revokeReasonConcat_ = "";
+        joinStatus_ = 0;
         return this;
       }
 
@@ -20325,23 +20867,29 @@ public final class RemoteConsultation {
           result.applyDoctorId_ = applyDoctorId_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.applyTime_ = applyTime_;
+          result.applyDoctorName_ = applyDoctorName_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.applyTime_ = applyTime_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
           mechanismNames_.makeImmutable();
           result.mechanismNames_ = mechanismNames_;
         }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
+        if (((from_bitField0_ & 0x00002000) != 0)) {
           result.content_ = content_;
         }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
+        if (((from_bitField0_ & 0x00004000) != 0)) {
           result.status_ = status_;
         }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
+        if (((from_bitField0_ & 0x00008000) != 0)) {
           result.statusDesc_ = statusDesc_;
         }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
+        if (((from_bitField0_ & 0x00010000) != 0)) {
           result.revokeReasonConcat_ = revokeReasonConcat_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          result.joinStatus_ = joinStatus_;
         }
       }
 
@@ -20437,13 +20985,18 @@ public final class RemoteConsultation {
           bitField0_ |= 0x00000200;
           onChanged();
         }
+        if (!other.getApplyDoctorName().isEmpty()) {
+          applyDoctorName_ = other.applyDoctorName_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
         if (other.getApplyTime() != 0L) {
           setApplyTime(other.getApplyTime());
         }
         if (!other.mechanismNames_.isEmpty()) {
           if (mechanismNames_.isEmpty()) {
             mechanismNames_ = other.mechanismNames_;
-            bitField0_ |= 0x00000800;
+            bitField0_ |= 0x00001000;
           } else {
             ensureMechanismNamesIsMutable();
             mechanismNames_.addAll(other.mechanismNames_);
@@ -20452,7 +21005,7 @@ public final class RemoteConsultation {
         }
         if (!other.getContent().isEmpty()) {
           content_ = other.content_;
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00002000;
           onChanged();
         }
         if (other.getStatus() != 0) {
@@ -20460,13 +21013,16 @@ public final class RemoteConsultation {
         }
         if (!other.getStatusDesc().isEmpty()) {
           statusDesc_ = other.statusDesc_;
-          bitField0_ |= 0x00004000;
+          bitField0_ |= 0x00008000;
           onChanged();
         }
         if (!other.getRevokeReasonConcat().isEmpty()) {
           revokeReasonConcat_ = other.revokeReasonConcat_;
-          bitField0_ |= 0x00008000;
+          bitField0_ |= 0x00010000;
           onChanged();
+        }
+        if (other.getJoinStatus() != 0) {
+          setJoinStatus(other.getJoinStatus());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -20544,37 +21100,47 @@ public final class RemoteConsultation {
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
-              case 88: {
-                applyTime_ = input.readInt64();
+              case 90: {
+                applyDoctorName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000400;
                 break;
-              } // case 88
-              case 98: {
+              } // case 90
+              case 96: {
+                applyTime_ = input.readInt64();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 96
+              case 106: {
                 java.lang.String s = input.readStringRequireUtf8();
                 ensureMechanismNamesIsMutable();
                 mechanismNames_.add(s);
                 break;
-              } // case 98
-              case 106: {
-                content_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
-                break;
               } // case 106
-              case 112: {
-                status_ = input.readInt32();
+              case 114: {
+                content_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00002000;
                 break;
-              } // case 112
-              case 122: {
-                statusDesc_ = input.readStringRequireUtf8();
+              } // case 114
+              case 120: {
+                status_ = input.readInt32();
                 bitField0_ |= 0x00004000;
                 break;
-              } // case 122
+              } // case 120
               case 130: {
-                revokeReasonConcat_ = input.readStringRequireUtf8();
+                statusDesc_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00008000;
                 break;
               } // case 130
+              case 138: {
+                revokeReasonConcat_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 138
+              case 144: {
+                joinStatus_ = input.readInt32();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 144
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -21464,13 +22030,105 @@ public final class RemoteConsultation {
         return this;
       }
 
+      private java.lang.Object applyDoctorName_ = "";
+      /**
+       * <pre>
+       * 申请医生名称
+       * </pre>
+       *
+       * <code>string apply_doctor_name = 11;</code>
+       * @return The applyDoctorName.
+       */
+      public java.lang.String getApplyDoctorName() {
+        java.lang.Object ref = applyDoctorName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          applyDoctorName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 申请医生名称
+       * </pre>
+       *
+       * <code>string apply_doctor_name = 11;</code>
+       * @return The bytes for applyDoctorName.
+       */
+      public com.google.protobuf.ByteString
+          getApplyDoctorNameBytes() {
+        java.lang.Object ref = applyDoctorName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          applyDoctorName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 申请医生名称
+       * </pre>
+       *
+       * <code>string apply_doctor_name = 11;</code>
+       * @param value The applyDoctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setApplyDoctorName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        applyDoctorName_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 申请医生名称
+       * </pre>
+       *
+       * <code>string apply_doctor_name = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearApplyDoctorName() {
+        applyDoctorName_ = getDefaultInstance().getApplyDoctorName();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 申请医生名称
+       * </pre>
+       *
+       * <code>string apply_doctor_name = 11;</code>
+       * @param value The bytes for applyDoctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setApplyDoctorNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        applyDoctorName_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
       private long applyTime_ ;
       /**
        * <pre>
        * 申请时间
        * </pre>
        *
-       * <code>int64 apply_time = 11;</code>
+       * <code>int64 apply_time = 12;</code>
        * @return The applyTime.
        */
       @java.lang.Override
@@ -21482,14 +22140,14 @@ public final class RemoteConsultation {
        * 申请时间
        * </pre>
        *
-       * <code>int64 apply_time = 11;</code>
+       * <code>int64 apply_time = 12;</code>
        * @param value The applyTime to set.
        * @return This builder for chaining.
        */
       public Builder setApplyTime(long value) {
 
         applyTime_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -21498,11 +22156,11 @@ public final class RemoteConsultation {
        * 申请时间
        * </pre>
        *
-       * <code>int64 apply_time = 11;</code>
+       * <code>int64 apply_time = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearApplyTime() {
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000800);
         applyTime_ = 0L;
         onChanged();
         return this;
@@ -21514,14 +22172,14 @@ public final class RemoteConsultation {
         if (!mechanismNames_.isModifiable()) {
           mechanismNames_ = new com.google.protobuf.LazyStringArrayList(mechanismNames_);
         }
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
       }
       /**
        * <pre>
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @return A list containing the mechanismNames.
        */
       public com.google.protobuf.ProtocolStringList
@@ -21534,7 +22192,7 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @return The count of mechanismNames.
        */
       public int getMechanismNamesCount() {
@@ -21545,7 +22203,7 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @param index The index of the element to return.
        * @return The mechanismNames at the given index.
        */
@@ -21557,7 +22215,7 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @param index The index of the value to return.
        * @return The bytes of the mechanismNames at the given index.
        */
@@ -21570,7 +22228,7 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @param index The index to set the value at.
        * @param value The mechanismNames to set.
        * @return This builder for chaining.
@@ -21580,7 +22238,7 @@ public final class RemoteConsultation {
         if (value == null) { throw new NullPointerException(); }
         ensureMechanismNamesIsMutable();
         mechanismNames_.set(index, value);
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -21589,7 +22247,7 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @param value The mechanismNames to add.
        * @return This builder for chaining.
        */
@@ -21598,7 +22256,7 @@ public final class RemoteConsultation {
         if (value == null) { throw new NullPointerException(); }
         ensureMechanismNamesIsMutable();
         mechanismNames_.add(value);
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -21607,7 +22265,7 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @param values The mechanismNames to add.
        * @return This builder for chaining.
        */
@@ -21616,7 +22274,7 @@ public final class RemoteConsultation {
         ensureMechanismNamesIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, mechanismNames_);
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -21625,13 +22283,13 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearMechanismNames() {
         mechanismNames_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000800);;
+        bitField0_ = (bitField0_ & ~0x00001000);;
         onChanged();
         return this;
       }
@@ -21640,7 +22298,7 @@ public final class RemoteConsultation {
        * 会诊机构名字列表
        * </pre>
        *
-       * <code>repeated string mechanism_names = 12;</code>
+       * <code>repeated string mechanism_names = 13;</code>
        * @param value The bytes of the mechanismNames to add.
        * @return This builder for chaining.
        */
@@ -21650,7 +22308,7 @@ public final class RemoteConsultation {
         checkByteStringIsUtf8(value);
         ensureMechanismNamesIsMutable();
         mechanismNames_.add(value);
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -21661,7 +22319,7 @@ public final class RemoteConsultation {
        * 备注
        * </pre>
        *
-       * <code>string content = 13;</code>
+       * <code>string content = 14;</code>
        * @return The content.
        */
       public java.lang.String getContent() {
@@ -21681,7 +22339,7 @@ public final class RemoteConsultation {
        * 备注
        * </pre>
        *
-       * <code>string content = 13;</code>
+       * <code>string content = 14;</code>
        * @return The bytes for content.
        */
       public com.google.protobuf.ByteString
@@ -21702,7 +22360,7 @@ public final class RemoteConsultation {
        * 备注
        * </pre>
        *
-       * <code>string content = 13;</code>
+       * <code>string content = 14;</code>
        * @param value The content to set.
        * @return This builder for chaining.
        */
@@ -21710,7 +22368,7 @@ public final class RemoteConsultation {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         content_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -21719,12 +22377,12 @@ public final class RemoteConsultation {
        * 备注
        * </pre>
        *
-       * <code>string content = 13;</code>
+       * <code>string content = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearContent() {
         content_ = getDefaultInstance().getContent();
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         onChanged();
         return this;
       }
@@ -21733,7 +22391,7 @@ public final class RemoteConsultation {
        * 备注
        * </pre>
        *
-       * <code>string content = 13;</code>
+       * <code>string content = 14;</code>
        * @param value The bytes for content to set.
        * @return This builder for chaining.
        */
@@ -21742,7 +22400,7 @@ public final class RemoteConsultation {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         content_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -21753,7 +22411,7 @@ public final class RemoteConsultation {
        * 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
        * </pre>
        *
-       * <code>int32 status = 14;</code>
+       * <code>int32 status = 15;</code>
        * @return The status.
        */
       @java.lang.Override
@@ -21765,14 +22423,14 @@ public final class RemoteConsultation {
        * 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
        * </pre>
        *
-       * <code>int32 status = 14;</code>
+       * <code>int32 status = 15;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
       public Builder setStatus(int value) {
 
         status_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -21781,11 +22439,11 @@ public final class RemoteConsultation {
        * 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
        * </pre>
        *
-       * <code>int32 status = 14;</code>
+       * <code>int32 status = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00004000);
         status_ = 0;
         onChanged();
         return this;
@@ -21797,7 +22455,7 @@ public final class RemoteConsultation {
        * 当前状态描述
        * </pre>
        *
-       * <code>string status_desc = 15;</code>
+       * <code>string status_desc = 16;</code>
        * @return The statusDesc.
        */
       public java.lang.String getStatusDesc() {
@@ -21817,7 +22475,7 @@ public final class RemoteConsultation {
        * 当前状态描述
        * </pre>
        *
-       * <code>string status_desc = 15;</code>
+       * <code>string status_desc = 16;</code>
        * @return The bytes for statusDesc.
        */
       public com.google.protobuf.ByteString
@@ -21838,7 +22496,7 @@ public final class RemoteConsultation {
        * 当前状态描述
        * </pre>
        *
-       * <code>string status_desc = 15;</code>
+       * <code>string status_desc = 16;</code>
        * @param value The statusDesc to set.
        * @return This builder for chaining.
        */
@@ -21846,7 +22504,7 @@ public final class RemoteConsultation {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         statusDesc_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -21855,12 +22513,12 @@ public final class RemoteConsultation {
        * 当前状态描述
        * </pre>
        *
-       * <code>string status_desc = 15;</code>
+       * <code>string status_desc = 16;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatusDesc() {
         statusDesc_ = getDefaultInstance().getStatusDesc();
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;
       }
@@ -21869,7 +22527,7 @@ public final class RemoteConsultation {
        * 当前状态描述
        * </pre>
        *
-       * <code>string status_desc = 15;</code>
+       * <code>string status_desc = 16;</code>
        * @param value The bytes for statusDesc to set.
        * @return This builder for chaining.
        */
@@ -21878,7 +22536,7 @@ public final class RemoteConsultation {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         statusDesc_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -21889,7 +22547,7 @@ public final class RemoteConsultation {
        * 撤销原因拼接
        * </pre>
        *
-       * <code>string revoke_reason_concat = 16;</code>
+       * <code>string revoke_reason_concat = 17;</code>
        * @return The revokeReasonConcat.
        */
       public java.lang.String getRevokeReasonConcat() {
@@ -21909,7 +22567,7 @@ public final class RemoteConsultation {
        * 撤销原因拼接
        * </pre>
        *
-       * <code>string revoke_reason_concat = 16;</code>
+       * <code>string revoke_reason_concat = 17;</code>
        * @return The bytes for revokeReasonConcat.
        */
       public com.google.protobuf.ByteString
@@ -21930,7 +22588,7 @@ public final class RemoteConsultation {
        * 撤销原因拼接
        * </pre>
        *
-       * <code>string revoke_reason_concat = 16;</code>
+       * <code>string revoke_reason_concat = 17;</code>
        * @param value The revokeReasonConcat to set.
        * @return This builder for chaining.
        */
@@ -21938,7 +22596,7 @@ public final class RemoteConsultation {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         revokeReasonConcat_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -21947,12 +22605,12 @@ public final class RemoteConsultation {
        * 撤销原因拼接
        * </pre>
        *
-       * <code>string revoke_reason_concat = 16;</code>
+       * <code>string revoke_reason_concat = 17;</code>
        * @return This builder for chaining.
        */
       public Builder clearRevokeReasonConcat() {
         revokeReasonConcat_ = getDefaultInstance().getRevokeReasonConcat();
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00010000);
         onChanged();
         return this;
       }
@@ -21961,7 +22619,7 @@ public final class RemoteConsultation {
        * 撤销原因拼接
        * </pre>
        *
-       * <code>string revoke_reason_concat = 16;</code>
+       * <code>string revoke_reason_concat = 17;</code>
        * @param value The bytes for revokeReasonConcat to set.
        * @return This builder for chaining.
        */
@@ -21970,7 +22628,51 @@ public final class RemoteConsultation {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         revokeReasonConcat_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+
+      private int joinStatus_ ;
+      /**
+       * <pre>
+       * 当前医生加入状态（1:未加入,2:已加入）
+       * </pre>
+       *
+       * <code>int32 join_status = 18;</code>
+       * @return The joinStatus.
+       */
+      @java.lang.Override
+      public int getJoinStatus() {
+        return joinStatus_;
+      }
+      /**
+       * <pre>
+       * 当前医生加入状态（1:未加入,2:已加入）
+       * </pre>
+       *
+       * <code>int32 join_status = 18;</code>
+       * @param value The joinStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJoinStatus(int value) {
+
+        joinStatus_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 当前医生加入状态（1:未加入,2:已加入）
+       * </pre>
+       *
+       * <code>int32 join_status = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJoinStatus() {
+        bitField0_ = (bitField0_ & ~0x00020000);
+        joinStatus_ = 0;
         onChanged();
         return this;
       }
@@ -24365,10 +25067,16 @@ public final class RemoteConsultation {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool success = 1;</code>
+     * <code>string success = 1;</code>
      * @return The success.
      */
-    boolean getSuccess();
+    java.lang.String getSuccess();
+    /**
+     * <code>string success = 1;</code>
+     * @return The bytes for success.
+     */
+    com.google.protobuf.ByteString
+        getSuccessBytes();
 
     /**
      * <code>string message = 2;</code>
@@ -24399,6 +25107,7 @@ public final class RemoteConsultation {
       super(builder);
     }
     private SmsRemindApplyMechanismResponse() {
+      success_ = "";
       message_ = "";
     }
 
@@ -24423,14 +25132,42 @@ public final class RemoteConsultation {
     }
 
     public static final int SUCCESS_FIELD_NUMBER = 1;
-    private boolean success_ = false;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object success_ = "";
     /**
-     * <code>bool success = 1;</code>
+     * <code>string success = 1;</code>
      * @return The success.
      */
     @java.lang.Override
-    public boolean getSuccess() {
-      return success_;
+    public java.lang.String getSuccess() {
+      java.lang.Object ref = success_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        success_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string success = 1;</code>
+     * @return The bytes for success.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSuccessBytes() {
+      java.lang.Object ref = success_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        success_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int MESSAGE_FIELD_NUMBER = 2;
@@ -24486,8 +25223,8 @@ public final class RemoteConsultation {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (success_ != false) {
-        output.writeBool(1, success_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(success_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, success_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(message_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, message_);
@@ -24501,9 +25238,8 @@ public final class RemoteConsultation {
       if (size != -1) return size;
 
       size = 0;
-      if (success_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, success_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(success_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, success_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(message_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, message_);
@@ -24523,8 +25259,8 @@ public final class RemoteConsultation {
       }
       gaea.RemoteConsultation.SmsRemindApplyMechanismResponse other = (gaea.RemoteConsultation.SmsRemindApplyMechanismResponse) obj;
 
-      if (getSuccess()
-          != other.getSuccess()) return false;
+      if (!getSuccess()
+          .equals(other.getSuccess())) return false;
       if (!getMessage()
           .equals(other.getMessage())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -24539,8 +25275,7 @@ public final class RemoteConsultation {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SUCCESS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getSuccess());
+      hash = (53 * hash) + getSuccess().hashCode();
       hash = (37 * hash) + MESSAGE_FIELD_NUMBER;
       hash = (53 * hash) + getMessage().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -24678,7 +25413,7 @@ public final class RemoteConsultation {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        success_ = false;
+        success_ = "";
         message_ = "";
         return this;
       }
@@ -24765,8 +25500,10 @@ public final class RemoteConsultation {
 
       public Builder mergeFrom(gaea.RemoteConsultation.SmsRemindApplyMechanismResponse other) {
         if (other == gaea.RemoteConsultation.SmsRemindApplyMechanismResponse.getDefaultInstance()) return this;
-        if (other.getSuccess() != false) {
-          setSuccess(other.getSuccess());
+        if (!other.getSuccess().isEmpty()) {
+          success_ = other.success_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         if (!other.getMessage().isEmpty()) {
           message_ = other.message_;
@@ -24799,11 +25536,11 @@ public final class RemoteConsultation {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                success_ = input.readBool();
+              case 10: {
+                success_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               case 18: {
                 message_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -24826,34 +25563,74 @@ public final class RemoteConsultation {
       }
       private int bitField0_;
 
-      private boolean success_ ;
+      private java.lang.Object success_ = "";
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
        * @return The success.
        */
-      @java.lang.Override
-      public boolean getSuccess() {
-        return success_;
+      public java.lang.String getSuccess() {
+        java.lang.Object ref = success_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          success_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
+       * @return The bytes for success.
+       */
+      public com.google.protobuf.ByteString
+          getSuccessBytes() {
+        java.lang.Object ref = success_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          success_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string success = 1;</code>
        * @param value The success to set.
        * @return This builder for chaining.
        */
-      public Builder setSuccess(boolean value) {
-
+      public Builder setSuccess(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         success_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool success = 1;</code>
+       * <code>string success = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearSuccess() {
+        success_ = getDefaultInstance().getSuccess();
         bitField0_ = (bitField0_ & ~0x00000001);
-        success_ = false;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string success = 1;</code>
+       * @param value The bytes for success to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuccessBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        success_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -25598,10 +26375,20 @@ public final class RemoteConsultation {
      * 是否存在未完成的会诊
      * </pre>
      *
-     * <code>bool exists = 1;</code>
+     * <code>string exists = 1;</code>
      * @return The exists.
      */
-    boolean getExists();
+    java.lang.String getExists();
+    /**
+     * <pre>
+     * 是否存在未完成的会诊
+     * </pre>
+     *
+     * <code>string exists = 1;</code>
+     * @return The bytes for exists.
+     */
+    com.google.protobuf.ByteString
+        getExistsBytes();
   }
   /**
    * <pre>
@@ -25620,6 +26407,7 @@ public final class RemoteConsultation {
       super(builder);
     }
     private ExistUnfinishedConsultationResponse() {
+      exists_ = "";
     }
 
     @java.lang.Override
@@ -25643,18 +26431,50 @@ public final class RemoteConsultation {
     }
 
     public static final int EXISTS_FIELD_NUMBER = 1;
-    private boolean exists_ = false;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object exists_ = "";
     /**
      * <pre>
      * 是否存在未完成的会诊
      * </pre>
      *
-     * <code>bool exists = 1;</code>
+     * <code>string exists = 1;</code>
      * @return The exists.
      */
     @java.lang.Override
-    public boolean getExists() {
-      return exists_;
+    public java.lang.String getExists() {
+      java.lang.Object ref = exists_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        exists_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 是否存在未完成的会诊
+     * </pre>
+     *
+     * <code>string exists = 1;</code>
+     * @return The bytes for exists.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getExistsBytes() {
+      java.lang.Object ref = exists_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        exists_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -25671,8 +26491,8 @@ public final class RemoteConsultation {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (exists_ != false) {
-        output.writeBool(1, exists_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(exists_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, exists_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -25683,9 +26503,8 @@ public final class RemoteConsultation {
       if (size != -1) return size;
 
       size = 0;
-      if (exists_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, exists_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(exists_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, exists_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -25702,8 +26521,8 @@ public final class RemoteConsultation {
       }
       gaea.RemoteConsultation.ExistUnfinishedConsultationResponse other = (gaea.RemoteConsultation.ExistUnfinishedConsultationResponse) obj;
 
-      if (getExists()
-          != other.getExists()) return false;
+      if (!getExists()
+          .equals(other.getExists())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -25716,8 +26535,7 @@ public final class RemoteConsultation {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + EXISTS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getExists());
+      hash = (53 * hash) + getExists().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -25853,7 +26671,7 @@ public final class RemoteConsultation {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        exists_ = false;
+        exists_ = "";
         return this;
       }
 
@@ -25936,8 +26754,10 @@ public final class RemoteConsultation {
 
       public Builder mergeFrom(gaea.RemoteConsultation.ExistUnfinishedConsultationResponse other) {
         if (other == gaea.RemoteConsultation.ExistUnfinishedConsultationResponse.getDefaultInstance()) return this;
-        if (other.getExists() != false) {
-          setExists(other.getExists());
+        if (!other.getExists().isEmpty()) {
+          exists_ = other.exists_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -25965,11 +26785,11 @@ public final class RemoteConsultation {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                exists_ = input.readBool();
+              case 10: {
+                exists_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -25987,30 +26807,60 @@ public final class RemoteConsultation {
       }
       private int bitField0_;
 
-      private boolean exists_ ;
+      private java.lang.Object exists_ = "";
       /**
        * <pre>
        * 是否存在未完成的会诊
        * </pre>
        *
-       * <code>bool exists = 1;</code>
+       * <code>string exists = 1;</code>
        * @return The exists.
        */
-      @java.lang.Override
-      public boolean getExists() {
-        return exists_;
+      public java.lang.String getExists() {
+        java.lang.Object ref = exists_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          exists_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 是否存在未完成的会诊
        * </pre>
        *
-       * <code>bool exists = 1;</code>
+       * <code>string exists = 1;</code>
+       * @return The bytes for exists.
+       */
+      public com.google.protobuf.ByteString
+          getExistsBytes() {
+        java.lang.Object ref = exists_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          exists_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 是否存在未完成的会诊
+       * </pre>
+       *
+       * <code>string exists = 1;</code>
        * @param value The exists to set.
        * @return This builder for chaining.
        */
-      public Builder setExists(boolean value) {
-
+      public Builder setExists(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         exists_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -26021,12 +26871,30 @@ public final class RemoteConsultation {
        * 是否存在未完成的会诊
        * </pre>
        *
-       * <code>bool exists = 1;</code>
+       * <code>string exists = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearExists() {
+        exists_ = getDefaultInstance().getExists();
         bitField0_ = (bitField0_ & ~0x00000001);
-        exists_ = false;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 是否存在未完成的会诊
+       * </pre>
+       *
+       * <code>string exists = 1;</code>
+       * @param value The bytes for exists to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExistsBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        exists_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -26699,10 +27567,20 @@ public final class RemoteConsultation {
      * 是否已发送会诊小结
      * </pre>
      *
-     * <code>bool sent = 1;</code>
+     * <code>string sent = 1;</code>
      * @return The sent.
      */
-    boolean getSent();
+    java.lang.String getSent();
+    /**
+     * <pre>
+     * 是否已发送会诊小结
+     * </pre>
+     *
+     * <code>string sent = 1;</code>
+     * @return The bytes for sent.
+     */
+    com.google.protobuf.ByteString
+        getSentBytes();
   }
   /**
    * <pre>
@@ -26721,6 +27599,7 @@ public final class RemoteConsultation {
       super(builder);
     }
     private IsSentConsultationSummaryResponse() {
+      sent_ = "";
     }
 
     @java.lang.Override
@@ -26744,18 +27623,50 @@ public final class RemoteConsultation {
     }
 
     public static final int SENT_FIELD_NUMBER = 1;
-    private boolean sent_ = false;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object sent_ = "";
     /**
      * <pre>
      * 是否已发送会诊小结
      * </pre>
      *
-     * <code>bool sent = 1;</code>
+     * <code>string sent = 1;</code>
      * @return The sent.
      */
     @java.lang.Override
-    public boolean getSent() {
-      return sent_;
+    public java.lang.String getSent() {
+      java.lang.Object ref = sent_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        sent_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 是否已发送会诊小结
+     * </pre>
+     *
+     * <code>string sent = 1;</code>
+     * @return The bytes for sent.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSentBytes() {
+      java.lang.Object ref = sent_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        sent_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -26772,8 +27683,8 @@ public final class RemoteConsultation {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (sent_ != false) {
-        output.writeBool(1, sent_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sent_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, sent_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -26784,9 +27695,8 @@ public final class RemoteConsultation {
       if (size != -1) return size;
 
       size = 0;
-      if (sent_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, sent_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sent_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, sent_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -26803,8 +27713,8 @@ public final class RemoteConsultation {
       }
       gaea.RemoteConsultation.IsSentConsultationSummaryResponse other = (gaea.RemoteConsultation.IsSentConsultationSummaryResponse) obj;
 
-      if (getSent()
-          != other.getSent()) return false;
+      if (!getSent()
+          .equals(other.getSent())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -26817,8 +27727,7 @@ public final class RemoteConsultation {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SENT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getSent());
+      hash = (53 * hash) + getSent().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -26954,7 +27863,7 @@ public final class RemoteConsultation {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        sent_ = false;
+        sent_ = "";
         return this;
       }
 
@@ -27037,8 +27946,10 @@ public final class RemoteConsultation {
 
       public Builder mergeFrom(gaea.RemoteConsultation.IsSentConsultationSummaryResponse other) {
         if (other == gaea.RemoteConsultation.IsSentConsultationSummaryResponse.getDefaultInstance()) return this;
-        if (other.getSent() != false) {
-          setSent(other.getSent());
+        if (!other.getSent().isEmpty()) {
+          sent_ = other.sent_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -27066,11 +27977,11 @@ public final class RemoteConsultation {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                sent_ = input.readBool();
+              case 10: {
+                sent_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -27088,30 +27999,60 @@ public final class RemoteConsultation {
       }
       private int bitField0_;
 
-      private boolean sent_ ;
+      private java.lang.Object sent_ = "";
       /**
        * <pre>
        * 是否已发送会诊小结
        * </pre>
        *
-       * <code>bool sent = 1;</code>
+       * <code>string sent = 1;</code>
        * @return The sent.
        */
-      @java.lang.Override
-      public boolean getSent() {
-        return sent_;
+      public java.lang.String getSent() {
+        java.lang.Object ref = sent_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          sent_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 是否已发送会诊小结
        * </pre>
        *
-       * <code>bool sent = 1;</code>
+       * <code>string sent = 1;</code>
+       * @return The bytes for sent.
+       */
+      public com.google.protobuf.ByteString
+          getSentBytes() {
+        java.lang.Object ref = sent_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          sent_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 是否已发送会诊小结
+       * </pre>
+       *
+       * <code>string sent = 1;</code>
        * @param value The sent to set.
        * @return This builder for chaining.
        */
-      public Builder setSent(boolean value) {
-
+      public Builder setSent(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         sent_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -27122,12 +28063,30 @@ public final class RemoteConsultation {
        * 是否已发送会诊小结
        * </pre>
        *
-       * <code>bool sent = 1;</code>
+       * <code>string sent = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearSent() {
+        sent_ = getDefaultInstance().getSent();
         bitField0_ = (bitField0_ & ~0x00000001);
-        sent_ = false;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 是否已发送会诊小结
+       * </pre>
+       *
+       * <code>string sent = 1;</code>
+       * @param value The bytes for sent to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSentBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        sent_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -57808,7 +58767,7 @@ public final class RemoteConsultation {
       "(\0132\023.gaea.LoginUserInfo\"M\n\033ConsultationM" +
       "echanismReqDTO\022\026\n\016mechanism_code\030\001 \001(\t\022\026" +
       "\n\016mechanism_name\030\002 \001(\t\"\\\n\037RemoteConsulta" +
-      "tionApplyResponse\022\017\n\007success\030\001 \001(\010\022\017\n\007me" +
+      "tionApplyResponse\022\017\n\007success\030\001 \001(\t\022\017\n\007me" +
       "ssage\030\002 \001(\t\022\027\n\017consultation_id\030\003 \001(\t\"P\n " +
       "GetConsultationMechanismsRequest\022,\n\017logi" +
       "n_user_info\030\001 \001(\0132\023.gaea.LoginUserInfo\"S" +
@@ -57831,220 +58790,222 @@ public final class RemoteConsultation {
       "\022\027\n\017consultation_id\030\001 \001(\t\022\025\n\rrevoke_reas" +
       "on\030\002 \001(\t\022,\n\017login_user_info\030\003 \001(\0132\023.gaea" +
       ".LoginUserInfo\"D\n RevokeRemoteConsultati" +
-      "onResponse\022\017\n\007success\030\001 \001(\010\022\017\n\007message\030\002" +
+      "onResponse\022\017\n\007success\030\001 \001(\t\022\017\n\007message\030\002" +
       " \001(\t\"\320\001\n\'ApplyRemoteConsultationPageQuer" +
       "yRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(" +
       "\005\022\024\n\014patient_name\030\003 \001(\t\022\027\n\017consultation_" +
       "id\030\004 \001(\t\022\027\n\017apply_doctor_id\030\005 \001(\t\022\016\n\006sta" +
       "tus\030\006 \001(\005\022,\n\017login_user_info\030\007 \001(\0132\023.gae" +
-      "a.LoginUserInfo\"\367\002\n\037ApplyRemoteConsultat" +
+      "a.LoginUserInfo\"\247\003\n\037ApplyRemoteConsultat" +
       "ionPageResp\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_" +
       "id\030\002 \001(\t\022\023\n\013im_group_id\030\003 \001(\t\022\025\n\routpati" +
       "ent_no\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022\014\n\004name" +
       "\030\006 \001(\t\022\027\n\017chief_complaint\030\007 \001(\t\022\026\n\016mecha" +
       "nism_code\030\010 \001(\t\022\026\n\016mechanism_name\030\t \001(\t\022" +
-      "\027\n\017apply_doctor_id\030\n \001(\t\022\022\n\napply_time\030\013" +
-      " \001(\003\022\027\n\017mechanism_names\030\014 \003(\t\022\017\n\007content" +
-      "\030\r \001(\t\022\016\n\006status\030\016 \001(\005\022\023\n\013status_desc\030\017 " +
-      "\001(\t\022\034\n\024revoke_reason_concat\030\020 \001(\t\"\327\001\n/Pa" +
-      "rticipatingRemoteConsultationPageQueryRe" +
-      "quest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\024" +
-      "\n\014patient_name\030\003 \001(\t\022\027\n\017consultation_id\030" +
-      "\004 \001(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\016\n\006status\030" +
-      "\006 \001(\005\022,\n\017login_user_info\030\007 \001(\0132\023.gaea.Lo" +
-      "ginUserInfo\"\377\002\n\'ParticipatingRemoteConsu" +
-      "ltationPageResp\022\n\n\002id\030\001 \001(\005\022\027\n\017consultat" +
-      "ion_id\030\002 \001(\t\022\023\n\013im_group_id\030\003 \001(\t\022\025\n\rout" +
-      "patient_no\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022\014\n\004" +
-      "name\030\006 \001(\t\022\027\n\017chief_complaint\030\007 \001(\t\022\026\n\016m" +
-      "echanism_code\030\010 \001(\t\022\026\n\016mechanism_name\030\t " +
-      "\001(\t\022\027\n\017apply_doctor_id\030\n \001(\t\022\022\n\napply_ti" +
-      "me\030\013 \001(\003\022\027\n\017mechanism_names\030\014 \003(\t\022\017\n\007con" +
-      "tent\030\r \001(\t\022\016\n\006status\030\016 \001(\005\022\023\n\013status_des" +
-      "c\030\017 \001(\t\022\034\n\024revoke_reason_concat\030\020 \001(\t\"j\n" +
-      "#ApplyRemoteConsultationPageResponse\022\r\n\005" +
-      "total\030\001 \001(\003\0224\n\005items\030\002 \003(\0132%.gaea.ApplyR" +
-      "emoteConsultationPageResp\"z\n+Participati" +
-      "ngRemoteConsultationPageResponse\022\r\n\005tota" +
-      "l\030\001 \001(\003\022<\n\005items\030\002 \003(\0132-.gaea.Participat" +
-      "ingRemoteConsultationPageResp\"9\n\036SmsRemi" +
-      "ndApplyMechanismRequest\022\027\n\017consultation_" +
-      "id\030\001 \001(\t\"C\n\037SmsRemindApplyMechanismRespo" +
-      "nse\022\017\n\007success\030\001 \001(\010\022\017\n\007message\030\002 \001(\t\";\n" +
-      "\"ExistUnfinishedConsultationRequest\022\025\n\ro" +
-      "utpatient_no\030\001 \001(\t\"5\n#ExistUnfinishedCon" +
-      "sultationResponse\022\016\n\006exists\030\001 \001(\010\";\n IsS" +
-      "entConsultationSummaryRequest\022\027\n\017consult" +
-      "ation_id\030\001 \001(\t\"1\n!IsSentConsultationSumm" +
-      "aryResponse\022\014\n\004sent\030\001 \001(\010\";\n\021ApplyDoctor" +
-      "RespVO\022\021\n\tdoctor_id\030\001 \001(\t\022\023\n\013doctor_name" +
-      "\030\002 \001(\t\"F\n\026GetApplyDoctorsRequest\022,\n\017logi" +
-      "n_user_info\030\001 \001(\0132\023.gaea.LoginUserInfo\"A" +
-      "\n\027GetApplyDoctorsResponse\022&\n\005items\030\001 \003(\013" +
-      "2\027.gaea.ApplyDoctorRespVO\"~\n\037GetConsulta" +
-      "tionBasicInfoRequest\022\025\n\routpatient_no\030\001 " +
-      "\001(\t\022\026\n\016mechanism_code\030\002 \001(\t\022,\n\017login_use" +
-      "r_info\030\003 \001(\0132\023.gaea.LoginUserInfo\"\331\003\n Ge" +
-      "tConsultationBasicInfoResponse\022\n\n\002id\030\001 \001" +
-      "(\005\022\027\n\017consultation_id\030\002 \001(\t\022\023\n\013im_group_" +
-      "id\030\003 \001(\t\022\034\n\024apply_mechanism_code\030\004 \001(\t\022\034" +
-      "\n\024apply_mechanism_name\030\005 \001(\t\022#\n\033consulta" +
-      "tion_mechanism_code\030\006 \001(\t\022$\n\034consultatio" +
-      "n_mechanism_names\030\007 \001(\t\022\027\n\017apply_doctor_" +
-      "id\030\010 \001(\t\022\031\n\021apply_doctor_name\030\t \001(\t\022\022\n\na" +
-      "pply_time\030\n \001(\t\022\016\n\006status\030\013 \001(\005\022\023\n\013statu" +
-      "s_name\030\014 \001(\t\022\030\n\020revoke_doctor_id\030\r \001(\t\022\032" +
-      "\n\022revoke_doctor_name\030\016 \001(\t\022\025\n\rrevoke_rea" +
-      "son\030\017 \001(\t\022\023\n\013revoke_time\030\020 \001(\t\022\024\n\014is_ini" +
-      "tiator\030\021 \001(\005\022\017\n\007is_join\030\022 \001(\005\"O\n\034GetCons" +
-      "ultationDetailRequest\022\027\n\017consultation_id" +
-      "\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t\"\203\n\n\035GetCo" +
-      "nsultationDetailResponse\022\n\n\002id\030\001 \001(\005\022\027\n\017" +
-      "consultation_id\030\002 \001(\t\022\023\n\013im_group_id\030\003 \001" +
-      "(\t\022\014\n\004name\030\004 \001(\t\022\016\n\006gender\030\005 \001(\005\022\020\n\010birt" +
-      "hday\030\006 \001(\t\022\013\n\003age\030\007 \001(\005\022\016\n\006height\030\010 \001(\002\022" +
-      "\016\n\006weight\030\t \001(\002\022\r\n\005phone\030\n \001(\t\022\023\n\013temper" +
-      "ature\030\013 \001(\002\022\023\n\013blood_sugar\030\014 \001(\002\022\031\n\021syst" +
-      "olic_pressure\030\r \001(\005\022\032\n\022diastolic_pressur" +
-      "e\030\016 \001(\005\022\016\n\006breath\030\017 \001(\005\022 \n\030diagnosis_tre" +
-      "atment_sign\030\020 \001(\005\022\030\n\020onset_solar_term\030\021 " +
-      "\001(\t\022!\n\031treatment_recommendations\030\022 \001(\t\022\016" +
-      "\n\006doctor\030\023 \001(\t\022\027\n\017chief_complaint\030\024 \001(\t\022" +
-      "\037\n\027current_medical_history\030\025 \001(\t\022\024\n\014past" +
-      "_history\030\026 \001(\t\022\027\n\017pulse_condition\030\027 \001(\t\022" +
-      "\024\n\014tongue_image\030\030 \001(\t\022\022\n\nheart_rate\030\031 \001(" +
-      "\005\022\034\n\024physical_examination\030\032 \001(\t\022\"\n\032weste" +
-      "rn_medicine_diagnosis\030\033 \001(\t\022\"\n\032chinese_m" +
-      "edicine_diagnosis\030\034 \001(\t\022\'\n\037chinese_medic" +
-      "ine_main_diagnosis\030\035 \001(\t\022\'\n\037western_medi" +
-      "cine_main_diagnosis\030\036 \001(\t\022\035\n\025auxiliary_e" +
-      "xamination\030\037 \001(\t\022\025\n\rsyndrome_type\030  \001(\t\022" +
-      "\032\n\022therapeutic_method\030! \001(\t\022\022\n\nvisit_tim" +
-      "e\030\" \001(\t\022\016\n\006status\030# \001(\005\022\023\n\013create_time\030$" +
-      " \001(\t\022\026\n\016mechanism_code\030% \001(\t\022\023\n\013update_t" +
-      "ime\030& \001(\t\022\025\n\routpatient_id\030\' \001(\t\022\024\n\014inpa" +
-      "tient_id\030( \001(\t\022\025\n\routpatient_no\030) \001(\t\022\031\n" +
-      "\021medical_record_id\030* \001(\t\022\026\n\016mechanism_na" +
-      "me\030+ \001(\t\022\023\n\013doctor_code\030, \001(\t\022\021\n\tmain_su" +
-      "it\030- \001(\t\022\030\n\020operation_status\030. \001(\t\022\023\n\013qi" +
-      "bo_status\030/ \001(\t\022\017\n\007dept_id\0300 \001(\t\022\021\n\tdept" +
-      "_name\0301 \001(\t\022\022\n\ndepartment\0302 \001(\t\022\037\n\027chief" +
-      "_complaint_keyword\0303 \001(\t\0222\n\020prescription" +
-      "List\0304 \003(\0132\030.gaea.PrescriptionDetail\"\217\006\n" +
-      "\022PrescriptionDetail\022\n\n\002id\030\001 \001(\003\022\031\n\021medic" +
-      "al_record_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\026\n\016mach" +
-      "ining_type\030\004 \001(\t\022\024\n\014dosage_total\030\005 \001(\003\022\024" +
-      "\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_frequency\030" +
-      "\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017prescription_no\030\t" +
-      " \001(\t\022\026\n\016mechanism_code\030\n \001(\t\022\023\n\013create_t" +
-      "ime\030\013 \001(\t\022\023\n\013update_time\030\014 \001(\t\022\027\n\017depart" +
-      "ment_code\030\r \001(\t\022\027\n\017department_name\030\016 \001(\t" +
-      "\022\031\n\021prescription_type\030\017 \001(\005\022\033\n\023prescript" +
-      "ion_doctor\030\020 \001(\t\022\024\n\014payment_time\030\021 \001(\t\022\025" +
-      "\n\rpayment_state\030\022 \001(\005\022\030\n\020payment_order_n" +
-      "o\030\023 \001(\t\022\023\n\013payment_msg\030\024 \001(\t\022\032\n\022prescrip" +
-      "tion_state\030\025 \001(\005\022\020\n\010is_agent\030\026 \001(\005\022\025\n\rre" +
-      "ject_reason\030\027 \001(\t\022\023\n\013reject_time\030\030 \001(\t\022\023" +
-      "\n\013reject_user\030\031 \001(\t\022\021\n\tcost_type\030\032 \001(\005\022\022" +
-      "\n\naudit_user\030\033 \001(\t\022\022\n\naudit_time\030\034 \001(\t\022\025" +
-      "\n\rdispense_user\030\035 \001(\t\022\025\n\rdispense_time\030\036" +
-      " \001(\t\022\024\n\014deliver_user\030\037 \001(\t\022\024\n\014deliver_ti" +
-      "me\030  \001(\t\022\023\n\013total_price\030! \001(\t\022\037\n\005drugs\030\"" +
-      " \003(\0132\020.gaea.DrugDetail\"\365\001\n\nDrugDetail\022\n\n" +
-      "\002id\030\001 \001(\003\022\027\n\017prescription_id\030\002 \001(\003\022\026\n\016ce" +
-      "nter_drug_id\030\003 \001(\t\022\030\n\020center_drug_name\030\004" +
-      " \001(\t\022\014\n\004unit\030\005 \001(\t\022\020\n\010quantity\030\006 \001(\003\022\026\n\016" +
-      "machining_type\030\007 \001(\t\022\032\n\022max_limit_quanti" +
-      "ty\030\010 \001(\003\022\020\n\010toxicity\030\t \001(\003\022\023\n\013his_drug_i" +
-      "d\030\n \001(\t\022\025\n\rhis_drug_name\030\013 \001(\t\"F\n,GetCon" +
-      "sultationInvitationNotificationRequest\022\026" +
-      "\n\016mechanism_code\030\001 \001(\t\"\303\002\n-GetConsultati" +
-      "onInvitationNotificationResponse\022\n\n\002id\030\001" +
-      " \001(\005\022\027\n\017consultation_id\030\002 \001(\t\022\023\n\013im_grou" +
-      "p_id\030\003 \001(\t\022\034\n\024apply_mechanism_code\030\004 \001(\t" +
-      "\022\034\n\024apply_mechanism_name\030\005 \001(\t\022\024\n\014patien" +
-      "t_name\030\006 \001(\t\022\027\n\017apply_doctor_id\030\007 \001(\t\022\031\n" +
-      "\021apply_doctor_name\030\010 \001(\t\022\027\n\017patient_addr" +
-      "ess\030\t \001(\t\022\017\n\007id_card\030\n \001(\t\022\027\n\017chief_comp" +
-      "laint\030\013 \001(\t\022\017\n\007content\030\014 \001(\t\"=\n#GetConsu" +
-      "ltationRecordsNumberRequest\022\026\n\016mechanism" +
-      "_code\030\001 \001(\t\"B\n$GetConsultationRecordsNum" +
-      "berResponse\022\032\n\022consultation_count\030\001 \001(\003\"" +
-      "\227\001\n\036CheckConsultationOnlineRequest\022\027\n\017co" +
-      "nsultation_id\030\001 \001(\t\022\026\n\016mechanism_code\030\002 " +
-      "\001(\t\022\026\n\016mechanism_name\030\003 \001(\t\022,\n\017login_use" +
-      "r_info\030\004 \001(\0132\023.gaea.LoginUserInfo\"!\n\037Che" +
-      "ckConsultationOnlineResponse2\234\025\n\031RemoteC" +
-      "onsultationService\022\217\001\n\027ApplyRemoteConsul" +
-      "tation\022$.gaea.RemoteConsultationApplyReq" +
-      "uest\032%.gaea.RemoteConsultationApplyRespo" +
-      "nse\"\'\202\323\344\223\002!\"\034/v1/remoteConsultation/appl" +
-      "y:\001*\022\246\001\n\031GetConsultationMechanisms\022&.gae" +
-      "a.GetConsultationMechanismsRequest\032\'.gae" +
-      "a.RemoteConsultationOrgListResponse\"8\202\323\344" +
-      "\223\0022\0220/v1/remoteConsultation/getConsultat" +
-      "ionMechanisms\022\212\001\n\022GetApplyMechanisms\022\037.g" +
-      "aea.GetApplyMechanismsRequest\032 .gaea.Get" +
-      "ApplyMechanismsResponse\"1\202\323\344\223\002+\022)/v1/rem" +
-      "oteConsultation/getApplyMechanisms\022\206\001\n\021G" +
-      "etMedicalRecords\022\036.gaea.GetMedicalRecord" +
-      "sRequest\032\037.gaea.GetMedicalRecordsRespons" +
-      "e\"0\202\323\344\223\002*\022(/v1/remoteConsultation/getMed" +
-      "icalRecords\022\223\001\n\030RevokeRemoteConsultation" +
-      "\022%.gaea.RevokeRemoteConsultationRequest\032" +
-      "&.gaea.RevokeRemoteConsultationResponse\"" +
-      "(\202\323\344\223\002\"\"\035/v1/remoteConsultation/revoke:\001" +
-      "*\022\251\001\n\026PageApplyConsultations\022-.gaea.Appl" +
-      "yRemoteConsultationPageQueryRequest\032).ga" +
-      "ea.ApplyRemoteConsultationPageResponse\"5" +
-      "\202\323\344\223\002/\022-/v1/remoteConsultation/pageApply" +
-      "Consultations\022\311\001\n\036PageParticipatingConsu" +
-      "ltations\0225.gaea.ParticipatingRemoteConsu" +
-      "ltationPageQueryRequest\0321.gaea.Participa" +
-      "tingRemoteConsultationPageResponse\"=\202\323\344\223" +
-      "\0027\0225/v1/remoteConsultation/pageParticipa" +
-      "tingConsultations\022\263\001\n\027SmsRemindApplyMech" +
-      "anism\022$.gaea.SmsRemindApplyMechanismRequ" +
-      "est\032%.gaea.SmsRemindApplyMechanismRespon" +
-      "se\"K\202\323\344\223\002E\"@/v1/remoteConsultation/smsRe" +
-      "mindApplyMechanism/{consultation_id}:\001*\022" +
-      "\276\001\n\033ExistUnfinishedConsultation\022(.gaea.E" +
-      "xistUnfinishedConsultationRequest\032).gaea" +
-      ".ExistUnfinishedConsultationResponse\"J\202\323" +
-      "\344\223\002D\022B/v1/remoteConsultation/existUnfini" +
-      "shedConsultation/{outpatient_no}\022\270\001\n\031IsS" +
-      "entConsultationSummary\022&.gaea.IsSentCons" +
-      "ultationSummaryRequest\032\'.gaea.IsSentCons" +
-      "ultationSummaryResponse\"J\202\323\344\223\002D\022B/v1/rem" +
-      "oteConsultation/isSentConsultationSummar" +
-      "y/{consultation_id}\022~\n\017GetApplyDoctors\022\034" +
-      ".gaea.GetApplyDoctorsRequest\032\035.gaea.GetA" +
-      "pplyDoctorsResponse\".\202\323\344\223\002(\022&/v1/remoteC" +
-      "onsultation/getApplyDoctors\022\242\001\n\030GetConsu" +
-      "ltationBasicInfo\022%.gaea.GetConsultationB" +
-      "asicInfoRequest\032&.gaea.GetConsultationBa" +
-      "sicInfoResponse\"7\202\323\344\223\0021\022//v1/remoteConsu" +
-      "ltation/getConsultationBasicInfo\022\226\001\n\025Get" +
-      "ConsultationDetail\022\".gaea.GetConsultatio" +
-      "nDetailRequest\032#.gaea.GetConsultationDet" +
-      "ailResponse\"4\202\323\344\223\002.\022,/v1/remoteConsultat" +
-      "ion/getConsultationDetail\022\326\001\n%GetConsult" +
-      "ationInvitationNotification\0222.gaea.GetCo" +
-      "nsultationInvitationNotificationRequest\032" +
-      "3.gaea.GetConsultationInvitationNotifica" +
-      "tionResponse\"D\202\323\344\223\002>\022</v1/remoteConsulta" +
-      "tion/getConsultationInvitationNotificati" +
-      "on\022\262\001\n\034GetConsultationRecordsNumber\022).ga" +
-      "ea.GetConsultationRecordsNumberRequest\032*" +
-      ".gaea.GetConsultationRecordsNumberRespon" +
-      "se\";\202\323\344\223\0025\0223/v1/remoteConsultation/getCo" +
-      "nsultationRecordsNumber\022\241\001\n\027CheckConsult" +
-      "ationOnline\022$.gaea.CheckConsultationOnli" +
-      "neRequest\032%.gaea.CheckConsultationOnline" +
-      "Response\"9\202\323\344\223\0023\"./v1/remoteConsultation" +
-      "/checkConsultationOnline:\001*BB\n\004gaeaB\022Rem" +
-      "oteConsultationZ&gitlab.yzygs.com/physic" +
-      "ian/idl/go/gaeab\006proto3"
+      "\027\n\017apply_doctor_id\030\n \001(\t\022\031\n\021apply_doctor" +
+      "_name\030\013 \001(\t\022\022\n\napply_time\030\014 \001(\003\022\027\n\017mecha" +
+      "nism_names\030\r \003(\t\022\017\n\007content\030\016 \001(\t\022\016\n\006sta" +
+      "tus\030\017 \001(\005\022\023\n\013status_desc\030\020 \001(\t\022\034\n\024revoke" +
+      "_reason_concat\030\021 \001(\t\022\023\n\013join_status\030\022 \001(" +
+      "\005\"\327\001\n/ParticipatingRemoteConsultationPag" +
+      "eQueryRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size" +
+      "\030\002 \001(\005\022\024\n\014patient_name\030\003 \001(\t\022\027\n\017consulta" +
+      "tion_id\030\004 \001(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\016\n" +
+      "\006status\030\006 \001(\005\022,\n\017login_user_info\030\007 \001(\0132\023" +
+      ".gaea.LoginUserInfo\"\257\003\n\'ParticipatingRem" +
+      "oteConsultationPageResp\022\n\n\002id\030\001 \001(\005\022\027\n\017c" +
+      "onsultation_id\030\002 \001(\t\022\023\n\013im_group_id\030\003 \001(" +
+      "\t\022\025\n\routpatient_no\030\004 \001(\t\022\022\n\npatient_id\030\005" +
+      " \001(\t\022\014\n\004name\030\006 \001(\t\022\027\n\017chief_complaint\030\007 " +
+      "\001(\t\022\026\n\016mechanism_code\030\010 \001(\t\022\026\n\016mechanism" +
+      "_name\030\t \001(\t\022\027\n\017apply_doctor_id\030\n \001(\t\022\031\n\021" +
+      "apply_doctor_name\030\013 \001(\t\022\022\n\napply_time\030\014 " +
+      "\001(\003\022\027\n\017mechanism_names\030\r \003(\t\022\017\n\007content\030" +
+      "\016 \001(\t\022\016\n\006status\030\017 \001(\005\022\023\n\013status_desc\030\020 \001" +
+      "(\t\022\034\n\024revoke_reason_concat\030\021 \001(\t\022\023\n\013join" +
+      "_status\030\022 \001(\005\"j\n#ApplyRemoteConsultation" +
+      "PageResponse\022\r\n\005total\030\001 \001(\003\0224\n\005items\030\002 \003" +
+      "(\0132%.gaea.ApplyRemoteConsultationPageRes" +
+      "p\"z\n+ParticipatingRemoteConsultationPage" +
+      "Response\022\r\n\005total\030\001 \001(\003\022<\n\005items\030\002 \003(\0132-" +
+      ".gaea.ParticipatingRemoteConsultationPag" +
+      "eResp\"9\n\036SmsRemindApplyMechanismRequest\022" +
+      "\027\n\017consultation_id\030\001 \001(\t\"C\n\037SmsRemindApp" +
+      "lyMechanismResponse\022\017\n\007success\030\001 \001(\t\022\017\n\007" +
+      "message\030\002 \001(\t\";\n\"ExistUnfinishedConsulta" +
+      "tionRequest\022\025\n\routpatient_no\030\001 \001(\t\"5\n#Ex" +
+      "istUnfinishedConsultationResponse\022\016\n\006exi" +
+      "sts\030\001 \001(\t\";\n IsSentConsultationSummaryRe" +
+      "quest\022\027\n\017consultation_id\030\001 \001(\t\"1\n!IsSent" +
+      "ConsultationSummaryResponse\022\014\n\004sent\030\001 \001(" +
+      "\t\";\n\021ApplyDoctorRespVO\022\021\n\tdoctor_id\030\001 \001(" +
+      "\t\022\023\n\013doctor_name\030\002 \001(\t\"F\n\026GetApplyDoctor" +
+      "sRequest\022,\n\017login_user_info\030\001 \001(\0132\023.gaea" +
+      ".LoginUserInfo\"A\n\027GetApplyDoctorsRespons" +
+      "e\022&\n\005items\030\001 \003(\0132\027.gaea.ApplyDoctorRespV" +
+      "O\"~\n\037GetConsultationBasicInfoRequest\022\025\n\r" +
+      "outpatient_no\030\001 \001(\t\022\026\n\016mechanism_code\030\002 " +
+      "\001(\t\022,\n\017login_user_info\030\003 \001(\0132\023.gaea.Logi" +
+      "nUserInfo\"\331\003\n GetConsultationBasicInfoRe" +
+      "sponse\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id\030\002 " +
+      "\001(\t\022\023\n\013im_group_id\030\003 \001(\t\022\034\n\024apply_mechan" +
+      "ism_code\030\004 \001(\t\022\034\n\024apply_mechanism_name\030\005" +
+      " \001(\t\022#\n\033consultation_mechanism_code\030\006 \001(" +
+      "\t\022$\n\034consultation_mechanism_names\030\007 \001(\t\022" +
+      "\027\n\017apply_doctor_id\030\010 \001(\t\022\031\n\021apply_doctor" +
+      "_name\030\t \001(\t\022\022\n\napply_time\030\n \001(\t\022\016\n\006statu" +
+      "s\030\013 \001(\005\022\023\n\013status_name\030\014 \001(\t\022\030\n\020revoke_d" +
+      "octor_id\030\r \001(\t\022\032\n\022revoke_doctor_name\030\016 \001" +
+      "(\t\022\025\n\rrevoke_reason\030\017 \001(\t\022\023\n\013revoke_time" +
+      "\030\020 \001(\t\022\024\n\014is_initiator\030\021 \001(\005\022\017\n\007is_join\030" +
+      "\022 \001(\005\"O\n\034GetConsultationDetailRequest\022\027\n" +
+      "\017consultation_id\030\001 \001(\t\022\026\n\016mechanism_code" +
+      "\030\002 \001(\t\"\203\n\n\035GetConsultationDetailResponse" +
+      "\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id\030\002 \001(\t\022\023\n" +
+      "\013im_group_id\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\016\n\006gend" +
+      "er\030\005 \001(\005\022\020\n\010birthday\030\006 \001(\t\022\013\n\003age\030\007 \001(\005\022" +
+      "\016\n\006height\030\010 \001(\002\022\016\n\006weight\030\t \001(\002\022\r\n\005phone" +
+      "\030\n \001(\t\022\023\n\013temperature\030\013 \001(\002\022\023\n\013blood_sug" +
+      "ar\030\014 \001(\002\022\031\n\021systolic_pressure\030\r \001(\005\022\032\n\022d" +
+      "iastolic_pressure\030\016 \001(\005\022\016\n\006breath\030\017 \001(\005\022" +
+      " \n\030diagnosis_treatment_sign\030\020 \001(\005\022\030\n\020ons" +
+      "et_solar_term\030\021 \001(\t\022!\n\031treatment_recomme" +
+      "ndations\030\022 \001(\t\022\016\n\006doctor\030\023 \001(\t\022\027\n\017chief_" +
+      "complaint\030\024 \001(\t\022\037\n\027current_medical_histo" +
+      "ry\030\025 \001(\t\022\024\n\014past_history\030\026 \001(\t\022\027\n\017pulse_" +
+      "condition\030\027 \001(\t\022\024\n\014tongue_image\030\030 \001(\t\022\022\n" +
+      "\nheart_rate\030\031 \001(\005\022\034\n\024physical_examinatio" +
+      "n\030\032 \001(\t\022\"\n\032western_medicine_diagnosis\030\033 " +
+      "\001(\t\022\"\n\032chinese_medicine_diagnosis\030\034 \001(\t\022" +
+      "\'\n\037chinese_medicine_main_diagnosis\030\035 \001(\t" +
+      "\022\'\n\037western_medicine_main_diagnosis\030\036 \001(" +
+      "\t\022\035\n\025auxiliary_examination\030\037 \001(\t\022\025\n\rsynd" +
+      "rome_type\030  \001(\t\022\032\n\022therapeutic_method\030! " +
+      "\001(\t\022\022\n\nvisit_time\030\" \001(\t\022\016\n\006status\030# \001(\005\022" +
+      "\023\n\013create_time\030$ \001(\t\022\026\n\016mechanism_code\030%" +
+      " \001(\t\022\023\n\013update_time\030& \001(\t\022\025\n\routpatient_" +
+      "id\030\' \001(\t\022\024\n\014inpatient_id\030( \001(\t\022\025\n\routpat" +
+      "ient_no\030) \001(\t\022\031\n\021medical_record_id\030* \001(\t" +
+      "\022\026\n\016mechanism_name\030+ \001(\t\022\023\n\013doctor_code\030" +
+      ", \001(\t\022\021\n\tmain_suit\030- \001(\t\022\030\n\020operation_st" +
+      "atus\030. \001(\t\022\023\n\013qibo_status\030/ \001(\t\022\017\n\007dept_" +
+      "id\0300 \001(\t\022\021\n\tdept_name\0301 \001(\t\022\022\n\ndepartmen" +
+      "t\0302 \001(\t\022\037\n\027chief_complaint_keyword\0303 \001(\t" +
+      "\0222\n\020prescriptionList\0304 \003(\0132\030.gaea.Prescr" +
+      "iptionDetail\"\217\006\n\022PrescriptionDetail\022\n\n\002i" +
+      "d\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004na" +
+      "me\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\t\022\024\n\014dosa" +
+      "ge_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017" +
+      "daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017p" +
+      "rescription_no\030\t \001(\t\022\026\n\016mechanism_code\030\n" +
+      " \001(\t\022\023\n\013create_time\030\013 \001(\t\022\023\n\013update_time" +
+      "\030\014 \001(\t\022\027\n\017department_code\030\r \001(\t\022\027\n\017depar" +
+      "tment_name\030\016 \001(\t\022\031\n\021prescription_type\030\017 " +
+      "\001(\005\022\033\n\023prescription_doctor\030\020 \001(\t\022\024\n\014paym" +
+      "ent_time\030\021 \001(\t\022\025\n\rpayment_state\030\022 \001(\005\022\030\n" +
+      "\020payment_order_no\030\023 \001(\t\022\023\n\013payment_msg\030\024" +
+      " \001(\t\022\032\n\022prescription_state\030\025 \001(\005\022\020\n\010is_a" +
+      "gent\030\026 \001(\005\022\025\n\rreject_reason\030\027 \001(\t\022\023\n\013rej" +
+      "ect_time\030\030 \001(\t\022\023\n\013reject_user\030\031 \001(\t\022\021\n\tc" +
+      "ost_type\030\032 \001(\005\022\022\n\naudit_user\030\033 \001(\t\022\022\n\nau" +
+      "dit_time\030\034 \001(\t\022\025\n\rdispense_user\030\035 \001(\t\022\025\n" +
+      "\rdispense_time\030\036 \001(\t\022\024\n\014deliver_user\030\037 \001" +
+      "(\t\022\024\n\014deliver_time\030  \001(\t\022\023\n\013total_price\030" +
+      "! \001(\t\022\037\n\005drugs\030\" \003(\0132\020.gaea.DrugDetail\"\365" +
+      "\001\n\nDrugDetail\022\n\n\002id\030\001 \001(\003\022\027\n\017prescriptio" +
+      "n_id\030\002 \001(\003\022\026\n\016center_drug_id\030\003 \001(\t\022\030\n\020ce" +
+      "nter_drug_name\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\022\020\n\010qu" +
+      "antity\030\006 \001(\003\022\026\n\016machining_type\030\007 \001(\t\022\032\n\022" +
+      "max_limit_quantity\030\010 \001(\003\022\020\n\010toxicity\030\t \001" +
+      "(\003\022\023\n\013his_drug_id\030\n \001(\t\022\025\n\rhis_drug_name" +
+      "\030\013 \001(\t\"F\n,GetConsultationInvitationNotif" +
+      "icationRequest\022\026\n\016mechanism_code\030\001 \001(\t\"\303" +
+      "\002\n-GetConsultationInvitationNotification" +
+      "Response\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id\030" +
+      "\002 \001(\t\022\023\n\013im_group_id\030\003 \001(\t\022\034\n\024apply_mech" +
+      "anism_code\030\004 \001(\t\022\034\n\024apply_mechanism_name" +
+      "\030\005 \001(\t\022\024\n\014patient_name\030\006 \001(\t\022\027\n\017apply_do" +
+      "ctor_id\030\007 \001(\t\022\031\n\021apply_doctor_name\030\010 \001(\t" +
+      "\022\027\n\017patient_address\030\t \001(\t\022\017\n\007id_card\030\n \001" +
+      "(\t\022\027\n\017chief_complaint\030\013 \001(\t\022\017\n\007content\030\014" +
+      " \001(\t\"=\n#GetConsultationRecordsNumberRequ" +
+      "est\022\026\n\016mechanism_code\030\001 \001(\t\"B\n$GetConsul" +
+      "tationRecordsNumberResponse\022\032\n\022consultat" +
+      "ion_count\030\001 \001(\003\"\227\001\n\036CheckConsultationOnl" +
+      "ineRequest\022\027\n\017consultation_id\030\001 \001(\t\022\026\n\016m" +
+      "echanism_code\030\002 \001(\t\022\026\n\016mechanism_name\030\003 " +
+      "\001(\t\022,\n\017login_user_info\030\004 \001(\0132\023.gaea.Logi" +
+      "nUserInfo\"!\n\037CheckConsultationOnlineResp" +
+      "onse2\234\025\n\031RemoteConsultationService\022\217\001\n\027A" +
+      "pplyRemoteConsultation\022$.gaea.RemoteCons" +
+      "ultationApplyRequest\032%.gaea.RemoteConsul" +
+      "tationApplyResponse\"\'\202\323\344\223\002!\"\034/v1/remoteC" +
+      "onsultation/apply:\001*\022\246\001\n\031GetConsultation" +
+      "Mechanisms\022&.gaea.GetConsultationMechani" +
+      "smsRequest\032\'.gaea.RemoteConsultationOrgL" +
+      "istResponse\"8\202\323\344\223\0022\0220/v1/remoteConsultat" +
+      "ion/getConsultationMechanisms\022\212\001\n\022GetApp" +
+      "lyMechanisms\022\037.gaea.GetApplyMechanismsRe" +
+      "quest\032 .gaea.GetApplyMechanismsResponse\"" +
+      "1\202\323\344\223\002+\022)/v1/remoteConsultation/getApply" +
+      "Mechanisms\022\206\001\n\021GetMedicalRecords\022\036.gaea." +
+      "GetMedicalRecordsRequest\032\037.gaea.GetMedic" +
+      "alRecordsResponse\"0\202\323\344\223\002*\022(/v1/remoteCon" +
+      "sultation/getMedicalRecords\022\223\001\n\030RevokeRe" +
+      "moteConsultation\022%.gaea.RevokeRemoteCons" +
+      "ultationRequest\032&.gaea.RevokeRemoteConsu" +
+      "ltationResponse\"(\202\323\344\223\002\"\"\035/v1/remoteConsu" +
+      "ltation/revoke:\001*\022\251\001\n\026PageApplyConsultat" +
+      "ions\022-.gaea.ApplyRemoteConsultationPageQ" +
+      "ueryRequest\032).gaea.ApplyRemoteConsultati" +
+      "onPageResponse\"5\202\323\344\223\002/\022-/v1/remoteConsul" +
+      "tation/pageApplyConsultations\022\311\001\n\036PagePa" +
+      "rticipatingConsultations\0225.gaea.Particip" +
+      "atingRemoteConsultationPageQueryRequest\032" +
+      "1.gaea.ParticipatingRemoteConsultationPa" +
+      "geResponse\"=\202\323\344\223\0027\0225/v1/remoteConsultati" +
+      "on/pageParticipatingConsultations\022\263\001\n\027Sm" +
+      "sRemindApplyMechanism\022$.gaea.SmsRemindAp" +
+      "plyMechanismRequest\032%.gaea.SmsRemindAppl" +
+      "yMechanismResponse\"K\202\323\344\223\002E\"@/v1/remoteCo" +
+      "nsultation/smsRemindApplyMechanism/{cons" +
+      "ultation_id}:\001*\022\276\001\n\033ExistUnfinishedConsu" +
+      "ltation\022(.gaea.ExistUnfinishedConsultati" +
+      "onRequest\032).gaea.ExistUnfinishedConsulta" +
+      "tionResponse\"J\202\323\344\223\002D\022B/v1/remoteConsulta" +
+      "tion/existUnfinishedConsultation/{outpat" +
+      "ient_no}\022\270\001\n\031IsSentConsultationSummary\022&" +
+      ".gaea.IsSentConsultationSummaryRequest\032\'" +
+      ".gaea.IsSentConsultationSummaryResponse\"" +
+      "J\202\323\344\223\002D\022B/v1/remoteConsultation/isSentCo" +
+      "nsultationSummary/{consultation_id}\022~\n\017G" +
+      "etApplyDoctors\022\034.gaea.GetApplyDoctorsReq" +
+      "uest\032\035.gaea.GetApplyDoctorsResponse\".\202\323\344" +
+      "\223\002(\022&/v1/remoteConsultation/getApplyDoct" +
+      "ors\022\242\001\n\030GetConsultationBasicInfo\022%.gaea." +
+      "GetConsultationBasicInfoRequest\032&.gaea.G" +
+      "etConsultationBasicInfoResponse\"7\202\323\344\223\0021\022" +
+      "//v1/remoteConsultation/getConsultationB" +
+      "asicInfo\022\226\001\n\025GetConsultationDetail\022\".gae" +
+      "a.GetConsultationDetailRequest\032#.gaea.Ge" +
+      "tConsultationDetailResponse\"4\202\323\344\223\002.\022,/v1" +
+      "/remoteConsultation/getConsultationDetai" +
+      "l\022\326\001\n%GetConsultationInvitationNotificat" +
+      "ion\0222.gaea.GetConsultationInvitationNoti" +
+      "ficationRequest\0323.gaea.GetConsultationIn" +
+      "vitationNotificationResponse\"D\202\323\344\223\002>\022</v" +
+      "1/remoteConsultation/getConsultationInvi" +
+      "tationNotification\022\262\001\n\034GetConsultationRe" +
+      "cordsNumber\022).gaea.GetConsultationRecord" +
+      "sNumberRequest\032*.gaea.GetConsultationRec" +
+      "ordsNumberResponse\";\202\323\344\223\0025\0223/v1/remoteCo" +
+      "nsultation/getConsultationRecordsNumber\022" +
+      "\241\001\n\027CheckConsultationOnline\022$.gaea.Check" +
+      "ConsultationOnlineRequest\032%.gaea.CheckCo" +
+      "nsultationOnlineResponse\"9\202\323\344\223\0023\"./v1/re" +
+      "moteConsultation/checkConsultationOnline" +
+      ":\001*BB\n\004gaeaB\022RemoteConsultationZ&gitlab." +
+      "yzygs.com/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -58153,7 +59114,7 @@ public final class RemoteConsultation {
     internal_static_gaea_ApplyRemoteConsultationPageResp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ApplyRemoteConsultationPageResp_descriptor,
-        new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "OutpatientNo", "PatientId", "Name", "ChiefComplaint", "MechanismCode", "MechanismName", "ApplyDoctorId", "ApplyTime", "MechanismNames", "Content", "Status", "StatusDesc", "RevokeReasonConcat", });
+        new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "OutpatientNo", "PatientId", "Name", "ChiefComplaint", "MechanismCode", "MechanismName", "ApplyDoctorId", "ApplyDoctorName", "ApplyTime", "MechanismNames", "Content", "Status", "StatusDesc", "RevokeReasonConcat", "JoinStatus", });
     internal_static_gaea_ParticipatingRemoteConsultationPageQueryRequest_descriptor =
       getDescriptor().getMessageTypes().get(17);
     internal_static_gaea_ParticipatingRemoteConsultationPageQueryRequest_fieldAccessorTable = new
@@ -58165,7 +59126,7 @@ public final class RemoteConsultation {
     internal_static_gaea_ParticipatingRemoteConsultationPageResp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ParticipatingRemoteConsultationPageResp_descriptor,
-        new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "OutpatientNo", "PatientId", "Name", "ChiefComplaint", "MechanismCode", "MechanismName", "ApplyDoctorId", "ApplyTime", "MechanismNames", "Content", "Status", "StatusDesc", "RevokeReasonConcat", });
+        new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "OutpatientNo", "PatientId", "Name", "ChiefComplaint", "MechanismCode", "MechanismName", "ApplyDoctorId", "ApplyDoctorName", "ApplyTime", "MechanismNames", "Content", "Status", "StatusDesc", "RevokeReasonConcat", "JoinStatus", });
     internal_static_gaea_ApplyRemoteConsultationPageResponse_descriptor =
       getDescriptor().getMessageTypes().get(19);
     internal_static_gaea_ApplyRemoteConsultationPageResponse_fieldAccessorTable = new

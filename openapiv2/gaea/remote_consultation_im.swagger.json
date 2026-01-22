@@ -411,7 +411,7 @@
       "type": "object",
       "properties": {
         "success": {
-          "type": "boolean"
+          "type": "string"
         }
       },
       "title": "确认会诊小结响应"
@@ -614,7 +614,7 @@
       "type": "object",
       "properties": {
         "success": {
-          "type": "boolean"
+          "type": "string"
         }
       },
       "title": "发送会诊小结响应"
