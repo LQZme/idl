@@ -251,8 +251,8 @@ message ApplyRemoteConsultationPageResp {
   int32 status = 14;
   // 当前状态描述
   string status_desc = 15;
-  // 撤销原因
-  string revoke_reason = 16;
+  // 撤销原因拼接
+  string revoke_reason_concat = 16;
 }
 
 // 会诊参与端--会诊信息列表分页查询请求
@@ -265,7 +265,7 @@ message ParticipatingRemoteConsultationPageQueryRequest {
   string consultation_id = 4;
   // 申请机构code
   string mechanism_code = 5;
-  // 状态(0:未开始,1:进行中,2:已撤销,3:已结束)
+  // 状态1:未开始,2:进行中,3:已撤销,4:已结束)
   int32 status = 6;
   // 当前登录用户信息
    LoginUserInfo  login_user_info = 7;
@@ -303,8 +303,8 @@ message ParticipatingRemoteConsultationPageResp {
   int32 status = 14;
   // 当前状态描述
   string status_desc = 15;
-  // 撤销原因
-  string revoke_reason = 16;
+  // 撤销原因拼接
+  string revoke_reason_concat = 16;
 }
 
 // 会诊发起端分页响应
