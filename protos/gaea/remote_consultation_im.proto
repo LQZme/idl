@@ -188,7 +188,7 @@ message SendConsultationSummaryRequest {
 
 // 发送会诊小结响应
 message SendConsultationSummaryResponse {
-  bool success = 1;
+  string success = 1;
 }
 
 // 确认会诊小结请求
@@ -199,7 +199,7 @@ message ConfirmConsultationSummaryRequest {
 
 // 确认会诊小结响应
 message ConfirmConsultationSummaryResponse {
-  bool success = 1;
+  string success = 1;
 }
 
 // 查询会诊历史消息请求
