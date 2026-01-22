@@ -154,7 +154,7 @@
         },
         "parameters": [
           {
-            "name": "consultation_id",
+            "name": "outpatient_no",
             "in": "query",
             "required": false,
             "type": "string"
@@ -879,7 +879,6 @@
         },
         "consultation_id": {
           "type": "string",
-          "description": "proto3 推荐 snake_case 命名",
           "title": "*\n会诊id"
         },
         "im_group_id": {

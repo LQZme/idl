@@ -21823,7 +21823,7 @@
 				"parameters": [
 					{
 						"in": "query",
-						"name": "consultation_id",
+						"name": "outpatient_no",
 						"required": false,
 						"type": "string"
 					},
@@ -36146,7 +36146,6 @@
 					"type": "string"
 				},
 				"consultation_id": {
-					"description": "proto3 推荐 snake_case 命名",
 					"title": "*\n会诊id",
 					"type": "string"
 				},

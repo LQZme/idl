@@ -3275,7 +3275,7 @@ func (m *GetConsultationBasicInfoRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for ConsultationId
+	// no validation rules for OutpatientNo
 
 	// no validation rules for MechanismCode
 
