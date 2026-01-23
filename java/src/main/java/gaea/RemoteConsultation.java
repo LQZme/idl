@@ -14711,7 +14711,7 @@ public final class RemoteConsultation {
 
     /**
      * <pre>
-     * 当前医生加入状态（1:未加入,2:已加入）
+     * 当前医生加入状态（1:已加入,2:未加入)
      * </pre>
      *
      * <code>int32 join_status = 18;</code>
@@ -15486,7 +15486,7 @@ public final class RemoteConsultation {
     private int joinStatus_ = 0;
     /**
      * <pre>
-     * 当前医生加入状态（1:未加入,2:已加入）
+     * 当前医生加入状态（1:已加入,2:未加入)
      * </pre>
      *
      * <code>int32 join_status = 18;</code>
@@ -17725,7 +17725,7 @@ public final class RemoteConsultation {
       private int joinStatus_ ;
       /**
        * <pre>
-       * 当前医生加入状态（1:未加入,2:已加入）
+       * 当前医生加入状态（1:已加入,2:未加入)
        * </pre>
        *
        * <code>int32 join_status = 18;</code>
@@ -17737,7 +17737,7 @@ public final class RemoteConsultation {
       }
       /**
        * <pre>
-       * 当前医生加入状态（1:未加入,2:已加入）
+       * 当前医生加入状态（1:已加入,2:未加入)
        * </pre>
        *
        * <code>int32 join_status = 18;</code>
@@ -17753,7 +17753,7 @@ public final class RemoteConsultation {
       }
       /**
        * <pre>
-       * 当前医生加入状态（1:未加入,2:已加入）
+       * 当前医生加入状态（1:已加入,2:未加入)
        * </pre>
        *
        * <code>int32 join_status = 18;</code>
@@ -19622,7 +19622,7 @@ public final class RemoteConsultation {
 
     /**
      * <pre>
-     * 当前医生加入状态（1:未加入,2:已加入）
+     * 当前医生加入状态（1:已加入,2:未加入)
      * </pre>
      *
      * <code>int32 join_status = 18;</code>
@@ -20397,7 +20397,7 @@ public final class RemoteConsultation {
     private int joinStatus_ = 0;
     /**
      * <pre>
-     * 当前医生加入状态（1:未加入,2:已加入）
+     * 当前医生加入状态（1:已加入,2:未加入)
      * </pre>
      *
      * <code>int32 join_status = 18;</code>
@@ -22636,7 +22636,7 @@ public final class RemoteConsultation {
       private int joinStatus_ ;
       /**
        * <pre>
-       * 当前医生加入状态（1:未加入,2:已加入）
+       * 当前医生加入状态（1:已加入,2:未加入)
        * </pre>
        *
        * <code>int32 join_status = 18;</code>
@@ -22648,7 +22648,7 @@ public final class RemoteConsultation {
       }
       /**
        * <pre>
-       * 当前医生加入状态（1:未加入,2:已加入）
+       * 当前医生加入状态（1:已加入,2:未加入)
        * </pre>
        *
        * <code>int32 join_status = 18;</code>
@@ -22664,7 +22664,7 @@ public final class RemoteConsultation {
       }
       /**
        * <pre>
-       * 当前医生加入状态（1:未加入,2:已加入）
+       * 当前医生加入状态（1:已加入,2:未加入)
        * </pre>
        *
        * <code>int32 join_status = 18;</code>

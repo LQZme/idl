@@ -1039,7 +1039,7 @@ type ApplyRemoteConsultationPageResp struct {
 	StatusDesc string `protobuf:"bytes,16,opt,name=status_desc,json=statusDesc,proto3" json:"status_desc,omitempty"`
 	// 撤销原因拼接
 	RevokeReasonConcat string `protobuf:"bytes,17,opt,name=revoke_reason_concat,json=revokeReasonConcat,proto3" json:"revoke_reason_concat,omitempty"`
-	// 当前医生加入状态（1:未加入,2:已加入）
+	// 当前医生加入状态（1:已加入,2:未加入)
 	JoinStatus int32 `protobuf:"varint,18,opt,name=join_status,json=joinStatus,proto3" json:"join_status,omitempty"`
 }
 
@@ -1342,7 +1342,7 @@ type ParticipatingRemoteConsultationPageResp struct {
 	StatusDesc string `protobuf:"bytes,16,opt,name=status_desc,json=statusDesc,proto3" json:"status_desc,omitempty"`
 	// 撤销原因拼接
 	RevokeReasonConcat string `protobuf:"bytes,17,opt,name=revoke_reason_concat,json=revokeReasonConcat,proto3" json:"revoke_reason_concat,omitempty"`
-	// 当前医生加入状态（1:未加入,2:已加入）
+	// 当前医生加入状态（1:已加入,2:未加入)
 	JoinStatus int32 `protobuf:"varint,18,opt,name=join_status,json=joinStatus,proto3" json:"join_status,omitempty"`
 }
 
