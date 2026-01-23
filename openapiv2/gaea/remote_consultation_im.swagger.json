@@ -151,6 +151,13 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "im_group_id",
+            "description": "房间id",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
