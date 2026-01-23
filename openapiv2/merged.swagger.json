@@ -23162,6 +23162,14 @@
 						"name": "msg_time",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "消息序列号，一条消息的唯一标示\n群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值",
+						"format": "int64",
+						"in": "query",
+						"name": "msg_seq",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {

@@ -211,6 +211,9 @@ message GetConsultationHistoryMessageRequest {
   // 发送时间
   // 秒级时间戳，查询小于此时间戳，或等于此时间戳小于msg的消息
   int64 msg_time = 3;
+  // 消息序列号，一条消息的唯一标示
+  // 群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值
+  int64 msg_seq = 4;
 }
 
 message GetConsultationHistoryMessageResponse {
