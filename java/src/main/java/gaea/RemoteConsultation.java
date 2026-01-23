@@ -53719,6 +53719,30 @@ public final class RemoteConsultation {
      */
     com.google.protobuf.ByteString
         getOutpatientNoBytes();
+
+    /**
+     * <code>string patient_id = 14;</code>
+     * @return The patientId.
+     */
+    java.lang.String getPatientId();
+    /**
+     * <code>string patient_id = 14;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
+
+    /**
+     * <code>string medical_record_id = 15;</code>
+     * @return The medicalRecordId.
+     */
+    java.lang.String getMedicalRecordId();
+    /**
+     * <code>string medical_record_id = 15;</code>
+     * @return The bytes for medicalRecordId.
+     */
+    com.google.protobuf.ByteString
+        getMedicalRecordIdBytes();
   }
   /**
    * Protobuf type {@code gaea.GetConsultationInvitationNotificationResponse}
@@ -53745,6 +53769,8 @@ public final class RemoteConsultation {
       chiefComplaint_ = "";
       content_ = "";
       outpatientNo_ = "";
+      patientId_ = "";
+      medicalRecordId_ = "";
     }
 
     @java.lang.Override
@@ -54371,6 +54397,84 @@ public final class RemoteConsultation {
       }
     }
 
+    public static final int PATIENT_ID_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
+    /**
+     * <code>string patient_id = 14;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string patient_id = 14;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MEDICAL_RECORD_ID_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object medicalRecordId_ = "";
+    /**
+     * <code>string medical_record_id = 15;</code>
+     * @return The medicalRecordId.
+     */
+    @java.lang.Override
+    public java.lang.String getMedicalRecordId() {
+      java.lang.Object ref = medicalRecordId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        medicalRecordId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string medical_record_id = 15;</code>
+     * @return The bytes for medicalRecordId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMedicalRecordIdBytes() {
+      java.lang.Object ref = medicalRecordId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        medicalRecordId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -54424,6 +54528,12 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, outpatientNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalRecordId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, medicalRecordId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -54473,6 +54583,12 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, outpatientNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalRecordId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, medicalRecordId_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -54514,6 +54630,10 @@ public final class RemoteConsultation {
           .equals(other.getContent())) return false;
       if (!getOutpatientNo()
           .equals(other.getOutpatientNo())) return false;
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
+      if (!getMedicalRecordId()
+          .equals(other.getMedicalRecordId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -54551,6 +54671,10 @@ public final class RemoteConsultation {
       hash = (53 * hash) + getContent().hashCode();
       hash = (37 * hash) + OUTPATIENT_NO_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientNo().hashCode();
+      hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientId().hashCode();
+      hash = (37 * hash) + MEDICAL_RECORD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicalRecordId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -54695,6 +54819,8 @@ public final class RemoteConsultation {
         chiefComplaint_ = "";
         content_ = "";
         outpatientNo_ = "";
+        patientId_ = "";
+        medicalRecordId_ = "";
         return this;
       }
 
@@ -54766,6 +54892,12 @@ public final class RemoteConsultation {
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
           result.outpatientNo_ = outpatientNo_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.patientId_ = patientId_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.medicalRecordId_ = medicalRecordId_;
         }
       }
 
@@ -54876,6 +55008,16 @@ public final class RemoteConsultation {
           bitField0_ |= 0x00001000;
           onChanged();
         }
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00002000;
+          onChanged();
+        }
+        if (!other.getMedicalRecordId().isEmpty()) {
+          medicalRecordId_ = other.medicalRecordId_;
+          bitField0_ |= 0x00004000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -54967,6 +55109,16 @@ public final class RemoteConsultation {
                 bitField0_ |= 0x00001000;
                 break;
               } // case 106
+              case 114: {
+                patientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 114
+              case 122: {
+                medicalRecordId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -56191,6 +56343,150 @@ public final class RemoteConsultation {
         checkByteStringIsUtf8(value);
         outpatientNo_ = value;
         bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object patientId_ = "";
+      /**
+       * <code>string patient_id = 14;</code>
+       * @return The patientId.
+       */
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string patient_id = 14;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string patient_id = 14;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientId_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string patient_id = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
+        bitField0_ = (bitField0_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string patient_id = 14;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object medicalRecordId_ = "";
+      /**
+       * <code>string medical_record_id = 15;</code>
+       * @return The medicalRecordId.
+       */
+      public java.lang.String getMedicalRecordId() {
+        java.lang.Object ref = medicalRecordId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          medicalRecordId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string medical_record_id = 15;</code>
+       * @return The bytes for medicalRecordId.
+       */
+      public com.google.protobuf.ByteString
+          getMedicalRecordIdBytes() {
+        java.lang.Object ref = medicalRecordId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          medicalRecordId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string medical_record_id = 15;</code>
+       * @param value The medicalRecordId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalRecordId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        medicalRecordId_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string medical_record_id = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicalRecordId() {
+        medicalRecordId_ = getDefaultInstance().getMedicalRecordId();
+        bitField0_ = (bitField0_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string medical_record_id = 15;</code>
+       * @param value The bytes for medicalRecordId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalRecordIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        medicalRecordId_ = value;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -59112,8 +59408,8 @@ public final class RemoteConsultation {
       "max_limit_quantity\030\010 \001(\003\022\020\n\010toxicity\030\t \001" +
       "(\003\022\023\n\013his_drug_id\030\n \001(\t\022\025\n\rhis_drug_name" +
       "\030\013 \001(\t\"F\n,GetConsultationInvitationNotif" +
-      "icationRequest\022\026\n\016mechanism_code\030\001 \001(\t\"\332" +
-      "\002\n-GetConsultationInvitationNotification" +
+      "icationRequest\022\026\n\016mechanism_code\030\001 \001(\t\"\211" +
+      "\003\n-GetConsultationInvitationNotification" +
       "Response\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id\030" +
       "\002 \001(\t\022\023\n\013im_group_id\030\003 \001(\t\022\034\n\024apply_mech" +
       "anism_code\030\004 \001(\t\022\034\n\024apply_mechanism_name" +
@@ -59121,85 +59417,86 @@ public final class RemoteConsultation {
       "ctor_id\030\007 \001(\t\022\031\n\021apply_doctor_name\030\010 \001(\t" +
       "\022\027\n\017patient_address\030\t \001(\t\022\017\n\007id_card\030\n \001" +
       "(\t\022\027\n\017chief_complaint\030\013 \001(\t\022\017\n\007content\030\014" +
-      " \001(\t\022\025\n\routpatient_no\030\r \001(\t\"=\n#GetConsul" +
-      "tationRecordsNumberRequest\022\026\n\016mechanism_" +
-      "code\030\001 \001(\t\"B\n$GetConsultationRecordsNumb" +
-      "erResponse\022\032\n\022consultation_count\030\001 \001(\003\"\227" +
-      "\001\n\036CheckConsultationOnlineRequest\022\027\n\017con" +
-      "sultation_id\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001" +
-      "(\t\022\026\n\016mechanism_name\030\003 \001(\t\022,\n\017login_user" +
-      "_info\030\004 \001(\0132\023.gaea.LoginUserInfo\"!\n\037Chec" +
-      "kConsultationOnlineResponse2\234\025\n\031RemoteCo" +
-      "nsultationService\022\217\001\n\027ApplyRemoteConsult" +
-      "ation\022$.gaea.RemoteConsultationApplyRequ" +
-      "est\032%.gaea.RemoteConsultationApplyRespon" +
-      "se\"\'\202\323\344\223\002!\"\034/v1/remoteConsultation/apply" +
-      ":\001*\022\246\001\n\031GetConsultationMechanisms\022&.gaea" +
-      ".GetConsultationMechanismsRequest\032\'.gaea" +
-      ".RemoteConsultationOrgListResponse\"8\202\323\344\223" +
-      "\0022\0220/v1/remoteConsultation/getConsultati" +
-      "onMechanisms\022\212\001\n\022GetApplyMechanisms\022\037.ga" +
-      "ea.GetApplyMechanismsRequest\032 .gaea.GetA" +
-      "pplyMechanismsResponse\"1\202\323\344\223\002+\022)/v1/remo" +
-      "teConsultation/getApplyMechanisms\022\206\001\n\021Ge" +
-      "tMedicalRecords\022\036.gaea.GetMedicalRecords" +
-      "Request\032\037.gaea.GetMedicalRecordsResponse" +
-      "\"0\202\323\344\223\002*\022(/v1/remoteConsultation/getMedi" +
-      "calRecords\022\223\001\n\030RevokeRemoteConsultation\022" +
-      "%.gaea.RevokeRemoteConsultationRequest\032&" +
-      ".gaea.RevokeRemoteConsultationResponse\"(" +
-      "\202\323\344\223\002\"\"\035/v1/remoteConsultation/revoke:\001*" +
-      "\022\251\001\n\026PageApplyConsultations\022-.gaea.Apply" +
-      "RemoteConsultationPageQueryRequest\032).gae" +
-      "a.ApplyRemoteConsultationPageResponse\"5\202" +
-      "\323\344\223\002/\022-/v1/remoteConsultation/pageApplyC" +
-      "onsultations\022\311\001\n\036PageParticipatingConsul" +
-      "tations\0225.gaea.ParticipatingRemoteConsul" +
-      "tationPageQueryRequest\0321.gaea.Participat" +
-      "ingRemoteConsultationPageResponse\"=\202\323\344\223\002" +
-      "7\0225/v1/remoteConsultation/pageParticipat" +
-      "ingConsultations\022\263\001\n\027SmsRemindApplyMecha" +
-      "nism\022$.gaea.SmsRemindApplyMechanismReque" +
-      "st\032%.gaea.SmsRemindApplyMechanismRespons" +
-      "e\"K\202\323\344\223\002E\"@/v1/remoteConsultation/smsRem" +
-      "indApplyMechanism/{consultation_id}:\001*\022\276" +
-      "\001\n\033ExistUnfinishedConsultation\022(.gaea.Ex" +
-      "istUnfinishedConsultationRequest\032).gaea." +
-      "ExistUnfinishedConsultationResponse\"J\202\323\344" +
-      "\223\002D\022B/v1/remoteConsultation/existUnfinis" +
-      "hedConsultation/{outpatient_no}\022\270\001\n\031IsSe" +
-      "ntConsultationSummary\022&.gaea.IsSentConsu" +
-      "ltationSummaryRequest\032\'.gaea.IsSentConsu" +
-      "ltationSummaryResponse\"J\202\323\344\223\002D\022B/v1/remo" +
-      "teConsultation/isSentConsultationSummary" +
-      "/{consultation_id}\022~\n\017GetApplyDoctors\022\034." +
-      "gaea.GetApplyDoctorsRequest\032\035.gaea.GetAp" +
-      "plyDoctorsResponse\".\202\323\344\223\002(\022&/v1/remoteCo" +
-      "nsultation/getApplyDoctors\022\242\001\n\030GetConsul" +
-      "tationBasicInfo\022%.gaea.GetConsultationBa" +
-      "sicInfoRequest\032&.gaea.GetConsultationBas" +
-      "icInfoResponse\"7\202\323\344\223\0021\022//v1/remoteConsul" +
-      "tation/getConsultationBasicInfo\022\226\001\n\025GetC" +
-      "onsultationDetail\022\".gaea.GetConsultation" +
-      "DetailRequest\032#.gaea.GetConsultationDeta" +
-      "ilResponse\"4\202\323\344\223\002.\022,/v1/remoteConsultati" +
-      "on/getConsultationDetail\022\326\001\n%GetConsulta" +
-      "tionInvitationNotification\0222.gaea.GetCon" +
-      "sultationInvitationNotificationRequest\0323" +
-      ".gaea.GetConsultationInvitationNotificat" +
-      "ionResponse\"D\202\323\344\223\002>\022</v1/remoteConsultat" +
-      "ion/getConsultationInvitationNotificatio" +
-      "n\022\262\001\n\034GetConsultationRecordsNumber\022).gae" +
-      "a.GetConsultationRecordsNumberRequest\032*." +
-      "gaea.GetConsultationRecordsNumberRespons" +
-      "e\";\202\323\344\223\0025\0223/v1/remoteConsultation/getCon" +
-      "sultationRecordsNumber\022\241\001\n\027CheckConsulta" +
-      "tionOnline\022$.gaea.CheckConsultationOnlin" +
-      "eRequest\032%.gaea.CheckConsultationOnlineR" +
-      "esponse\"9\202\323\344\223\0023\"./v1/remoteConsultation/" +
-      "checkConsultationOnline:\001*BB\n\004gaeaB\022Remo" +
-      "teConsultationZ&gitlab.yzygs.com/physici" +
-      "an/idl/go/gaeab\006proto3"
+      " \001(\t\022\025\n\routpatient_no\030\r \001(\t\022\022\n\npatient_i" +
+      "d\030\016 \001(\t\022\031\n\021medical_record_id\030\017 \001(\t\"=\n#Ge" +
+      "tConsultationRecordsNumberRequest\022\026\n\016mec" +
+      "hanism_code\030\001 \001(\t\"B\n$GetConsultationReco" +
+      "rdsNumberResponse\022\032\n\022consultation_count\030" +
+      "\001 \001(\003\"\227\001\n\036CheckConsultationOnlineRequest" +
+      "\022\027\n\017consultation_id\030\001 \001(\t\022\026\n\016mechanism_c" +
+      "ode\030\002 \001(\t\022\026\n\016mechanism_name\030\003 \001(\t\022,\n\017log" +
+      "in_user_info\030\004 \001(\0132\023.gaea.LoginUserInfo\"" +
+      "!\n\037CheckConsultationOnlineResponse2\234\025\n\031R" +
+      "emoteConsultationService\022\217\001\n\027ApplyRemote" +
+      "Consultation\022$.gaea.RemoteConsultationAp" +
+      "plyRequest\032%.gaea.RemoteConsultationAppl" +
+      "yResponse\"\'\202\323\344\223\002!\"\034/v1/remoteConsultatio" +
+      "n/apply:\001*\022\246\001\n\031GetConsultationMechanisms" +
+      "\022&.gaea.GetConsultationMechanismsRequest" +
+      "\032\'.gaea.RemoteConsultationOrgListRespons" +
+      "e\"8\202\323\344\223\0022\0220/v1/remoteConsultation/getCon" +
+      "sultationMechanisms\022\212\001\n\022GetApplyMechanis" +
+      "ms\022\037.gaea.GetApplyMechanismsRequest\032 .ga" +
+      "ea.GetApplyMechanismsResponse\"1\202\323\344\223\002+\022)/" +
+      "v1/remoteConsultation/getApplyMechanisms" +
+      "\022\206\001\n\021GetMedicalRecords\022\036.gaea.GetMedical" +
+      "RecordsRequest\032\037.gaea.GetMedicalRecordsR" +
+      "esponse\"0\202\323\344\223\002*\022(/v1/remoteConsultation/" +
+      "getMedicalRecords\022\223\001\n\030RevokeRemoteConsul" +
+      "tation\022%.gaea.RevokeRemoteConsultationRe" +
+      "quest\032&.gaea.RevokeRemoteConsultationRes" +
+      "ponse\"(\202\323\344\223\002\"\"\035/v1/remoteConsultation/re" +
+      "voke:\001*\022\251\001\n\026PageApplyConsultations\022-.gae" +
+      "a.ApplyRemoteConsultationPageQueryReques" +
+      "t\032).gaea.ApplyRemoteConsultationPageResp" +
+      "onse\"5\202\323\344\223\002/\022-/v1/remoteConsultation/pag" +
+      "eApplyConsultations\022\311\001\n\036PageParticipatin" +
+      "gConsultations\0225.gaea.ParticipatingRemot" +
+      "eConsultationPageQueryRequest\0321.gaea.Par" +
+      "ticipatingRemoteConsultationPageResponse" +
+      "\"=\202\323\344\223\0027\0225/v1/remoteConsultation/pagePar" +
+      "ticipatingConsultations\022\263\001\n\027SmsRemindApp" +
+      "lyMechanism\022$.gaea.SmsRemindApplyMechani" +
+      "smRequest\032%.gaea.SmsRemindApplyMechanism" +
+      "Response\"K\202\323\344\223\002E\"@/v1/remoteConsultation" +
+      "/smsRemindApplyMechanism/{consultation_i" +
+      "d}:\001*\022\276\001\n\033ExistUnfinishedConsultation\022(." +
+      "gaea.ExistUnfinishedConsultationRequest\032" +
+      ").gaea.ExistUnfinishedConsultationRespon" +
+      "se\"J\202\323\344\223\002D\022B/v1/remoteConsultation/exist" +
+      "UnfinishedConsultation/{outpatient_no}\022\270" +
+      "\001\n\031IsSentConsultationSummary\022&.gaea.IsSe" +
+      "ntConsultationSummaryRequest\032\'.gaea.IsSe" +
+      "ntConsultationSummaryResponse\"J\202\323\344\223\002D\022B/" +
+      "v1/remoteConsultation/isSentConsultation" +
+      "Summary/{consultation_id}\022~\n\017GetApplyDoc" +
+      "tors\022\034.gaea.GetApplyDoctorsRequest\032\035.gae" +
+      "a.GetApplyDoctorsResponse\".\202\323\344\223\002(\022&/v1/r" +
+      "emoteConsultation/getApplyDoctors\022\242\001\n\030Ge" +
+      "tConsultationBasicInfo\022%.gaea.GetConsult" +
+      "ationBasicInfoRequest\032&.gaea.GetConsulta" +
+      "tionBasicInfoResponse\"7\202\323\344\223\0021\022//v1/remot" +
+      "eConsultation/getConsultationBasicInfo\022\226" +
+      "\001\n\025GetConsultationDetail\022\".gaea.GetConsu" +
+      "ltationDetailRequest\032#.gaea.GetConsultat" +
+      "ionDetailResponse\"4\202\323\344\223\002.\022,/v1/remoteCon" +
+      "sultation/getConsultationDetail\022\326\001\n%GetC" +
+      "onsultationInvitationNotification\0222.gaea" +
+      ".GetConsultationInvitationNotificationRe" +
+      "quest\0323.gaea.GetConsultationInvitationNo" +
+      "tificationResponse\"D\202\323\344\223\002>\022</v1/remoteCo" +
+      "nsultation/getConsultationInvitationNoti" +
+      "fication\022\262\001\n\034GetConsultationRecordsNumbe" +
+      "r\022).gaea.GetConsultationRecordsNumberReq" +
+      "uest\032*.gaea.GetConsultationRecordsNumber" +
+      "Response\";\202\323\344\223\0025\0223/v1/remoteConsultation" +
+      "/getConsultationRecordsNumber\022\241\001\n\027CheckC" +
+      "onsultationOnline\022$.gaea.CheckConsultati" +
+      "onOnlineRequest\032%.gaea.CheckConsultation" +
+      "OnlineResponse\"9\202\323\344\223\0023\"./v1/remoteConsul" +
+      "tation/checkConsultationOnline:\001*BB\n\004gae" +
+      "aB\022RemoteConsultationZ&gitlab.yzygs.com/" +
+      "physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -59434,7 +59731,7 @@ public final class RemoteConsultation {
     internal_static_gaea_GetConsultationInvitationNotificationResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetConsultationInvitationNotificationResponse_descriptor,
-        new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "ApplyMechanismCode", "ApplyMechanismName", "PatientName", "ApplyDoctorId", "ApplyDoctorName", "PatientAddress", "IdCard", "ChiefComplaint", "Content", "OutpatientNo", });
+        new java.lang.String[] { "Id", "ConsultationId", "ImGroupId", "ApplyMechanismCode", "ApplyMechanismName", "PatientName", "ApplyDoctorId", "ApplyDoctorName", "PatientAddress", "IdCard", "ChiefComplaint", "Content", "OutpatientNo", "PatientId", "MedicalRecordId", });
     internal_static_gaea_GetConsultationRecordsNumberRequest_descriptor =
       getDescriptor().getMessageTypes().get(38);
     internal_static_gaea_GetConsultationRecordsNumberRequest_fieldAccessorTable = new
