@@ -932,11 +932,22 @@
         },
         "login_user_info": {
           "$ref": "#/definitions/gaeaLoginUserInfo"
+        },
+        "apply_mechanism_code": {
+          "type": "string"
+        },
+        "consultation_mechanism_code": {
+          "type": "string"
         }
       }
     },
     "gaeaCheckConsultationOnlineResponse": {
-      "type": "object"
+      "type": "object",
+      "properties": {
+        "is_online": {
+          "type": "string"
+        }
+      }
     },
     "gaeaConsultationMechanismList": {
       "type": "object",

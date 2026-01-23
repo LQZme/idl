@@ -37377,7 +37377,13 @@
 		},
 		"gaeaCheckConsultationOnlineRequest": {
 			"properties": {
+				"apply_mechanism_code": {
+					"type": "string"
+				},
 				"consultation_id": {
+					"type": "string"
+				},
+				"consultation_mechanism_code": {
 					"type": "string"
 				},
 				"login_user_info": {
@@ -37393,6 +37399,11 @@
 			"type": "object"
 		},
 		"gaeaCheckConsultationOnlineResponse": {
+			"properties": {
+				"is_online": {
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"gaeaCheckStockItem": {
