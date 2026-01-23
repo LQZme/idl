@@ -22598,6 +22598,14 @@
 						"name": "im_group_id",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "查询数量",
+						"format": "int32",
+						"in": "query",
+						"name": "query_count",
+						"required": false,
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -36044,48 +36052,48 @@
 		},
 		"gaeaConsultationHistoryMessage": {
 			"properties": {
-				"from_account": {
+				"fromAccount": {
 					"title": "消息发送方,  医生： 医生code  患者：患者code",
 					"type": "string"
 				},
-				"group_code": {
+				"groupCode": {
 					"title": "群组code",
 					"type": "string"
 				},
-				"msg_content": {
+				"msgContent": {
 					"title": "消息内容",
 					"type": "string"
 				},
-				"msg_key": {
+				"msgKey": {
 					"title": "消息唯一标识",
 					"type": "string"
 				},
-				"msg_retraction": {
+				"msgRetraction": {
 					"format": "int32",
 					"title": "0：不撤回，1：撤回",
 					"type": "integer"
 				},
-				"msg_seq": {
+				"msgSeq": {
 					"format": "int64",
 					"title": "消息序列号，一条消息的唯一标示\n群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值",
 					"type": "string"
 				},
-				"msg_time": {
+				"msgTime": {
 					"format": "int64",
 					"title": "发送时间",
 					"type": "string"
 				},
-				"msg_trigger_type": {
+				"msgTriggerType": {
 					"format": "int32",
 					"title": "消息触发类型 1：系统触发 2：用户触发",
 					"type": "integer"
 				},
-				"msg_type": {
+				"msgType": {
 					"format": "int32",
 					"title": "消息类型 0 ：文本 1：图片 2：视频3：文件 等",
 					"type": "integer"
 				},
-				"sender_code": {
+				"senderCode": {
 					"title": "发送人code",
 					"type": "string"
 				}

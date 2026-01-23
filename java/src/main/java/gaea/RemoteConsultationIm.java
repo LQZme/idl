@@ -12687,6 +12687,16 @@ public final class RemoteConsultationIm {
      */
     com.google.protobuf.ByteString
         getImGroupIdBytes();
+
+    /**
+     * <pre>
+     * 查询数量
+     * </pre>
+     *
+     * <code>int32 query_count = 7;</code>
+     * @return The queryCount.
+     */
+    int getQueryCount();
   }
   /**
    * <pre>
@@ -12893,6 +12903,21 @@ public final class RemoteConsultationIm {
       }
     }
 
+    public static final int QUERY_COUNT_FIELD_NUMBER = 7;
+    private int queryCount_ = 0;
+    /**
+     * <pre>
+     * 查询数量
+     * </pre>
+     *
+     * <code>int32 query_count = 7;</code>
+     * @return The queryCount.
+     */
+    @java.lang.Override
+    public int getQueryCount() {
+      return queryCount_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -12922,6 +12947,9 @@ public final class RemoteConsultationIm {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imGroupId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, imGroupId_);
       }
+      if (queryCount_ != 0) {
+        output.writeInt32(7, queryCount_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -12948,6 +12976,10 @@ public final class RemoteConsultationIm {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imGroupId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, imGroupId_);
+      }
+      if (queryCount_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(7, queryCount_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -12977,6 +13009,8 @@ public final class RemoteConsultationIm {
           != other.getMsgSeq()) return false;
       if (!getImGroupId()
           .equals(other.getImGroupId())) return false;
+      if (getQueryCount()
+          != other.getQueryCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13002,6 +13036,8 @@ public final class RemoteConsultationIm {
           getMsgSeq());
       hash = (37 * hash) + IM_GROUP_ID_FIELD_NUMBER;
       hash = (53 * hash) + getImGroupId().hashCode();
+      hash = (37 * hash) + QUERY_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getQueryCount();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -13146,6 +13182,7 @@ public final class RemoteConsultationIm {
         msgTime_ = 0L;
         msgSeq_ = 0L;
         imGroupId_ = "";
+        queryCount_ = 0;
         return this;
       }
 
@@ -13195,6 +13232,9 @@ public final class RemoteConsultationIm {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.imGroupId_ = imGroupId_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.queryCount_ = queryCount_;
         }
       }
 
@@ -13261,6 +13301,9 @@ public final class RemoteConsultationIm {
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (other.getQueryCount() != 0) {
+          setQueryCount(other.getQueryCount());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -13314,6 +13357,11 @@ public final class RemoteConsultationIm {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
+              case 56: {
+                queryCount_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13760,6 +13808,50 @@ public final class RemoteConsultationIm {
         checkByteStringIsUtf8(value);
         imGroupId_ = value;
         bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private int queryCount_ ;
+      /**
+       * <pre>
+       * 查询数量
+       * </pre>
+       *
+       * <code>int32 query_count = 7;</code>
+       * @return The queryCount.
+       */
+      @java.lang.Override
+      public int getQueryCount() {
+        return queryCount_;
+      }
+      /**
+       * <pre>
+       * 查询数量
+       * </pre>
+       *
+       * <code>int32 query_count = 7;</code>
+       * @param value The queryCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQueryCount(int value) {
+
+        queryCount_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 查询数量
+       * </pre>
+       *
+       * <code>int32 query_count = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQueryCount() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        queryCount_ = 0;
         onChanged();
         return this;
       }
@@ -14730,7 +14822,7 @@ public final class RemoteConsultationIm {
      * 群组code
      * </pre>
      *
-     * <code>string group_code = 1;</code>
+     * <code>string groupCode = 1;</code>
      * @return The groupCode.
      */
     java.lang.String getGroupCode();
@@ -14739,7 +14831,7 @@ public final class RemoteConsultationIm {
      * 群组code
      * </pre>
      *
-     * <code>string group_code = 1;</code>
+     * <code>string groupCode = 1;</code>
      * @return The bytes for groupCode.
      */
     com.google.protobuf.ByteString
@@ -14750,7 +14842,7 @@ public final class RemoteConsultationIm {
      * 发送人code
      * </pre>
      *
-     * <code>string sender_code = 2;</code>
+     * <code>string senderCode = 2;</code>
      * @return The senderCode.
      */
     java.lang.String getSenderCode();
@@ -14759,7 +14851,7 @@ public final class RemoteConsultationIm {
      * 发送人code
      * </pre>
      *
-     * <code>string sender_code = 2;</code>
+     * <code>string senderCode = 2;</code>
      * @return The bytes for senderCode.
      */
     com.google.protobuf.ByteString
@@ -14770,7 +14862,7 @@ public final class RemoteConsultationIm {
      * 消息唯一标识
      * </pre>
      *
-     * <code>string msg_key = 3;</code>
+     * <code>string msgKey = 3;</code>
      * @return The msgKey.
      */
     java.lang.String getMsgKey();
@@ -14779,7 +14871,7 @@ public final class RemoteConsultationIm {
      * 消息唯一标识
      * </pre>
      *
-     * <code>string msg_key = 3;</code>
+     * <code>string msgKey = 3;</code>
      * @return The bytes for msgKey.
      */
     com.google.protobuf.ByteString
@@ -14791,7 +14883,7 @@ public final class RemoteConsultationIm {
      * 群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值
      * </pre>
      *
-     * <code>int64 msg_seq = 4;</code>
+     * <code>int64 msgSeq = 4;</code>
      * @return The msgSeq.
      */
     long getMsgSeq();
@@ -14801,7 +14893,7 @@ public final class RemoteConsultationIm {
      * 消息类型 0 ：文本 1：图片 2：视频3：文件 等
      * </pre>
      *
-     * <code>int32 msg_type = 5;</code>
+     * <code>int32 msgType = 5;</code>
      * @return The msgType.
      */
     int getMsgType();
@@ -14811,7 +14903,7 @@ public final class RemoteConsultationIm {
      * 消息内容
      * </pre>
      *
-     * <code>string msg_content = 6;</code>
+     * <code>string msgContent = 6;</code>
      * @return The msgContent.
      */
     java.lang.String getMsgContent();
@@ -14820,7 +14912,7 @@ public final class RemoteConsultationIm {
      * 消息内容
      * </pre>
      *
-     * <code>string msg_content = 6;</code>
+     * <code>string msgContent = 6;</code>
      * @return The bytes for msgContent.
      */
     com.google.protobuf.ByteString
@@ -14831,7 +14923,7 @@ public final class RemoteConsultationIm {
      * 发送时间
      * </pre>
      *
-     * <code>int64 msg_time = 7;</code>
+     * <code>int64 msgTime = 7;</code>
      * @return The msgTime.
      */
     long getMsgTime();
@@ -14841,7 +14933,7 @@ public final class RemoteConsultationIm {
      * 0：不撤回，1：撤回
      * </pre>
      *
-     * <code>int32 msg_retraction = 8;</code>
+     * <code>int32 msgRetraction = 8;</code>
      * @return The msgRetraction.
      */
     int getMsgRetraction();
@@ -14851,7 +14943,7 @@ public final class RemoteConsultationIm {
      * 消息触发类型 1：系统触发 2：用户触发
      * </pre>
      *
-     * <code>int32 msg_trigger_type = 9;</code>
+     * <code>int32 msgTriggerType = 9;</code>
      * @return The msgTriggerType.
      */
     int getMsgTriggerType();
@@ -14861,7 +14953,7 @@ public final class RemoteConsultationIm {
      * 消息发送方,  医生： 医生code  患者：患者code
      * </pre>
      *
-     * <code>string from_account = 10;</code>
+     * <code>string fromAccount = 10;</code>
      * @return The fromAccount.
      */
     java.lang.String getFromAccount();
@@ -14870,7 +14962,7 @@ public final class RemoteConsultationIm {
      * 消息发送方,  医生： 医生code  患者：患者code
      * </pre>
      *
-     * <code>string from_account = 10;</code>
+     * <code>string fromAccount = 10;</code>
      * @return The bytes for fromAccount.
      */
     com.google.protobuf.ByteString
@@ -14916,7 +15008,7 @@ public final class RemoteConsultationIm {
               gaea.RemoteConsultationIm.ConsultationHistoryMessage.class, gaea.RemoteConsultationIm.ConsultationHistoryMessage.Builder.class);
     }
 
-    public static final int GROUP_CODE_FIELD_NUMBER = 1;
+    public static final int GROUPCODE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object groupCode_ = "";
     /**
@@ -14924,7 +15016,7 @@ public final class RemoteConsultationIm {
      * 群组code
      * </pre>
      *
-     * <code>string group_code = 1;</code>
+     * <code>string groupCode = 1;</code>
      * @return The groupCode.
      */
     @java.lang.Override
@@ -14945,7 +15037,7 @@ public final class RemoteConsultationIm {
      * 群组code
      * </pre>
      *
-     * <code>string group_code = 1;</code>
+     * <code>string groupCode = 1;</code>
      * @return The bytes for groupCode.
      */
     @java.lang.Override
@@ -14963,7 +15055,7 @@ public final class RemoteConsultationIm {
       }
     }
 
-    public static final int SENDER_CODE_FIELD_NUMBER = 2;
+    public static final int SENDERCODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object senderCode_ = "";
     /**
@@ -14971,7 +15063,7 @@ public final class RemoteConsultationIm {
      * 发送人code
      * </pre>
      *
-     * <code>string sender_code = 2;</code>
+     * <code>string senderCode = 2;</code>
      * @return The senderCode.
      */
     @java.lang.Override
@@ -14992,7 +15084,7 @@ public final class RemoteConsultationIm {
      * 发送人code
      * </pre>
      *
-     * <code>string sender_code = 2;</code>
+     * <code>string senderCode = 2;</code>
      * @return The bytes for senderCode.
      */
     @java.lang.Override
@@ -15010,7 +15102,7 @@ public final class RemoteConsultationIm {
       }
     }
 
-    public static final int MSG_KEY_FIELD_NUMBER = 3;
+    public static final int MSGKEY_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object msgKey_ = "";
     /**
@@ -15018,7 +15110,7 @@ public final class RemoteConsultationIm {
      * 消息唯一标识
      * </pre>
      *
-     * <code>string msg_key = 3;</code>
+     * <code>string msgKey = 3;</code>
      * @return The msgKey.
      */
     @java.lang.Override
@@ -15039,7 +15131,7 @@ public final class RemoteConsultationIm {
      * 消息唯一标识
      * </pre>
      *
-     * <code>string msg_key = 3;</code>
+     * <code>string msgKey = 3;</code>
      * @return The bytes for msgKey.
      */
     @java.lang.Override
@@ -15057,7 +15149,7 @@ public final class RemoteConsultationIm {
       }
     }
 
-    public static final int MSG_SEQ_FIELD_NUMBER = 4;
+    public static final int MSGSEQ_FIELD_NUMBER = 4;
     private long msgSeq_ = 0L;
     /**
      * <pre>
@@ -15065,7 +15157,7 @@ public final class RemoteConsultationIm {
      * 群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值
      * </pre>
      *
-     * <code>int64 msg_seq = 4;</code>
+     * <code>int64 msgSeq = 4;</code>
      * @return The msgSeq.
      */
     @java.lang.Override
@@ -15073,14 +15165,14 @@ public final class RemoteConsultationIm {
       return msgSeq_;
     }
 
-    public static final int MSG_TYPE_FIELD_NUMBER = 5;
+    public static final int MSGTYPE_FIELD_NUMBER = 5;
     private int msgType_ = 0;
     /**
      * <pre>
      * 消息类型 0 ：文本 1：图片 2：视频3：文件 等
      * </pre>
      *
-     * <code>int32 msg_type = 5;</code>
+     * <code>int32 msgType = 5;</code>
      * @return The msgType.
      */
     @java.lang.Override
@@ -15088,7 +15180,7 @@ public final class RemoteConsultationIm {
       return msgType_;
     }
 
-    public static final int MSG_CONTENT_FIELD_NUMBER = 6;
+    public static final int MSGCONTENT_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object msgContent_ = "";
     /**
@@ -15096,7 +15188,7 @@ public final class RemoteConsultationIm {
      * 消息内容
      * </pre>
      *
-     * <code>string msg_content = 6;</code>
+     * <code>string msgContent = 6;</code>
      * @return The msgContent.
      */
     @java.lang.Override
@@ -15117,7 +15209,7 @@ public final class RemoteConsultationIm {
      * 消息内容
      * </pre>
      *
-     * <code>string msg_content = 6;</code>
+     * <code>string msgContent = 6;</code>
      * @return The bytes for msgContent.
      */
     @java.lang.Override
@@ -15135,14 +15227,14 @@ public final class RemoteConsultationIm {
       }
     }
 
-    public static final int MSG_TIME_FIELD_NUMBER = 7;
+    public static final int MSGTIME_FIELD_NUMBER = 7;
     private long msgTime_ = 0L;
     /**
      * <pre>
      * 发送时间
      * </pre>
      *
-     * <code>int64 msg_time = 7;</code>
+     * <code>int64 msgTime = 7;</code>
      * @return The msgTime.
      */
     @java.lang.Override
@@ -15150,14 +15242,14 @@ public final class RemoteConsultationIm {
       return msgTime_;
     }
 
-    public static final int MSG_RETRACTION_FIELD_NUMBER = 8;
+    public static final int MSGRETRACTION_FIELD_NUMBER = 8;
     private int msgRetraction_ = 0;
     /**
      * <pre>
      * 0：不撤回，1：撤回
      * </pre>
      *
-     * <code>int32 msg_retraction = 8;</code>
+     * <code>int32 msgRetraction = 8;</code>
      * @return The msgRetraction.
      */
     @java.lang.Override
@@ -15165,14 +15257,14 @@ public final class RemoteConsultationIm {
       return msgRetraction_;
     }
 
-    public static final int MSG_TRIGGER_TYPE_FIELD_NUMBER = 9;
+    public static final int MSGTRIGGERTYPE_FIELD_NUMBER = 9;
     private int msgTriggerType_ = 0;
     /**
      * <pre>
      * 消息触发类型 1：系统触发 2：用户触发
      * </pre>
      *
-     * <code>int32 msg_trigger_type = 9;</code>
+     * <code>int32 msgTriggerType = 9;</code>
      * @return The msgTriggerType.
      */
     @java.lang.Override
@@ -15180,7 +15272,7 @@ public final class RemoteConsultationIm {
       return msgTriggerType_;
     }
 
-    public static final int FROM_ACCOUNT_FIELD_NUMBER = 10;
+    public static final int FROMACCOUNT_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object fromAccount_ = "";
     /**
@@ -15188,7 +15280,7 @@ public final class RemoteConsultationIm {
      * 消息发送方,  医生： 医生code  患者：患者code
      * </pre>
      *
-     * <code>string from_account = 10;</code>
+     * <code>string fromAccount = 10;</code>
      * @return The fromAccount.
      */
     @java.lang.Override
@@ -15209,7 +15301,7 @@ public final class RemoteConsultationIm {
      * 消息发送方,  医生： 医生code  患者：患者code
      * </pre>
      *
-     * <code>string from_account = 10;</code>
+     * <code>string fromAccount = 10;</code>
      * @return The bytes for fromAccount.
      */
     @java.lang.Override
@@ -15361,27 +15453,27 @@ public final class RemoteConsultationIm {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + GROUP_CODE_FIELD_NUMBER;
+      hash = (37 * hash) + GROUPCODE_FIELD_NUMBER;
       hash = (53 * hash) + getGroupCode().hashCode();
-      hash = (37 * hash) + SENDER_CODE_FIELD_NUMBER;
+      hash = (37 * hash) + SENDERCODE_FIELD_NUMBER;
       hash = (53 * hash) + getSenderCode().hashCode();
-      hash = (37 * hash) + MSG_KEY_FIELD_NUMBER;
+      hash = (37 * hash) + MSGKEY_FIELD_NUMBER;
       hash = (53 * hash) + getMsgKey().hashCode();
-      hash = (37 * hash) + MSG_SEQ_FIELD_NUMBER;
+      hash = (37 * hash) + MSGSEQ_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getMsgSeq());
-      hash = (37 * hash) + MSG_TYPE_FIELD_NUMBER;
+      hash = (37 * hash) + MSGTYPE_FIELD_NUMBER;
       hash = (53 * hash) + getMsgType();
-      hash = (37 * hash) + MSG_CONTENT_FIELD_NUMBER;
+      hash = (37 * hash) + MSGCONTENT_FIELD_NUMBER;
       hash = (53 * hash) + getMsgContent().hashCode();
-      hash = (37 * hash) + MSG_TIME_FIELD_NUMBER;
+      hash = (37 * hash) + MSGTIME_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getMsgTime());
-      hash = (37 * hash) + MSG_RETRACTION_FIELD_NUMBER;
+      hash = (37 * hash) + MSGRETRACTION_FIELD_NUMBER;
       hash = (53 * hash) + getMsgRetraction();
-      hash = (37 * hash) + MSG_TRIGGER_TYPE_FIELD_NUMBER;
+      hash = (37 * hash) + MSGTRIGGERTYPE_FIELD_NUMBER;
       hash = (53 * hash) + getMsgTriggerType();
-      hash = (37 * hash) + FROM_ACCOUNT_FIELD_NUMBER;
+      hash = (37 * hash) + FROMACCOUNT_FIELD_NUMBER;
       hash = (53 * hash) + getFromAccount().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -15772,7 +15864,7 @@ public final class RemoteConsultationIm {
        * 群组code
        * </pre>
        *
-       * <code>string group_code = 1;</code>
+       * <code>string groupCode = 1;</code>
        * @return The groupCode.
        */
       public java.lang.String getGroupCode() {
@@ -15792,7 +15884,7 @@ public final class RemoteConsultationIm {
        * 群组code
        * </pre>
        *
-       * <code>string group_code = 1;</code>
+       * <code>string groupCode = 1;</code>
        * @return The bytes for groupCode.
        */
       public com.google.protobuf.ByteString
@@ -15813,7 +15905,7 @@ public final class RemoteConsultationIm {
        * 群组code
        * </pre>
        *
-       * <code>string group_code = 1;</code>
+       * <code>string groupCode = 1;</code>
        * @param value The groupCode to set.
        * @return This builder for chaining.
        */
@@ -15830,7 +15922,7 @@ public final class RemoteConsultationIm {
        * 群组code
        * </pre>
        *
-       * <code>string group_code = 1;</code>
+       * <code>string groupCode = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearGroupCode() {
@@ -15844,7 +15936,7 @@ public final class RemoteConsultationIm {
        * 群组code
        * </pre>
        *
-       * <code>string group_code = 1;</code>
+       * <code>string groupCode = 1;</code>
        * @param value The bytes for groupCode to set.
        * @return This builder for chaining.
        */
@@ -15864,7 +15956,7 @@ public final class RemoteConsultationIm {
        * 发送人code
        * </pre>
        *
-       * <code>string sender_code = 2;</code>
+       * <code>string senderCode = 2;</code>
        * @return The senderCode.
        */
       public java.lang.String getSenderCode() {
@@ -15884,7 +15976,7 @@ public final class RemoteConsultationIm {
        * 发送人code
        * </pre>
        *
-       * <code>string sender_code = 2;</code>
+       * <code>string senderCode = 2;</code>
        * @return The bytes for senderCode.
        */
       public com.google.protobuf.ByteString
@@ -15905,7 +15997,7 @@ public final class RemoteConsultationIm {
        * 发送人code
        * </pre>
        *
-       * <code>string sender_code = 2;</code>
+       * <code>string senderCode = 2;</code>
        * @param value The senderCode to set.
        * @return This builder for chaining.
        */
@@ -15922,7 +16014,7 @@ public final class RemoteConsultationIm {
        * 发送人code
        * </pre>
        *
-       * <code>string sender_code = 2;</code>
+       * <code>string senderCode = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearSenderCode() {
@@ -15936,7 +16028,7 @@ public final class RemoteConsultationIm {
        * 发送人code
        * </pre>
        *
-       * <code>string sender_code = 2;</code>
+       * <code>string senderCode = 2;</code>
        * @param value The bytes for senderCode to set.
        * @return This builder for chaining.
        */
@@ -15956,7 +16048,7 @@ public final class RemoteConsultationIm {
        * 消息唯一标识
        * </pre>
        *
-       * <code>string msg_key = 3;</code>
+       * <code>string msgKey = 3;</code>
        * @return The msgKey.
        */
       public java.lang.String getMsgKey() {
@@ -15976,7 +16068,7 @@ public final class RemoteConsultationIm {
        * 消息唯一标识
        * </pre>
        *
-       * <code>string msg_key = 3;</code>
+       * <code>string msgKey = 3;</code>
        * @return The bytes for msgKey.
        */
       public com.google.protobuf.ByteString
@@ -15997,7 +16089,7 @@ public final class RemoteConsultationIm {
        * 消息唯一标识
        * </pre>
        *
-       * <code>string msg_key = 3;</code>
+       * <code>string msgKey = 3;</code>
        * @param value The msgKey to set.
        * @return This builder for chaining.
        */
@@ -16014,7 +16106,7 @@ public final class RemoteConsultationIm {
        * 消息唯一标识
        * </pre>
        *
-       * <code>string msg_key = 3;</code>
+       * <code>string msgKey = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearMsgKey() {
@@ -16028,7 +16120,7 @@ public final class RemoteConsultationIm {
        * 消息唯一标识
        * </pre>
        *
-       * <code>string msg_key = 3;</code>
+       * <code>string msgKey = 3;</code>
        * @param value The bytes for msgKey to set.
        * @return This builder for chaining.
        */
@@ -16049,7 +16141,7 @@ public final class RemoteConsultationIm {
        * 群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值
        * </pre>
        *
-       * <code>int64 msg_seq = 4;</code>
+       * <code>int64 msgSeq = 4;</code>
        * @return The msgSeq.
        */
       @java.lang.Override
@@ -16062,7 +16154,7 @@ public final class RemoteConsultationIm {
        * 群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值
        * </pre>
        *
-       * <code>int64 msg_seq = 4;</code>
+       * <code>int64 msgSeq = 4;</code>
        * @param value The msgSeq to set.
        * @return This builder for chaining.
        */
@@ -16079,7 +16171,7 @@ public final class RemoteConsultationIm {
        * 群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值
        * </pre>
        *
-       * <code>int64 msg_seq = 4;</code>
+       * <code>int64 msgSeq = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMsgSeq() {
@@ -16095,7 +16187,7 @@ public final class RemoteConsultationIm {
        * 消息类型 0 ：文本 1：图片 2：视频3：文件 等
        * </pre>
        *
-       * <code>int32 msg_type = 5;</code>
+       * <code>int32 msgType = 5;</code>
        * @return The msgType.
        */
       @java.lang.Override
@@ -16107,7 +16199,7 @@ public final class RemoteConsultationIm {
        * 消息类型 0 ：文本 1：图片 2：视频3：文件 等
        * </pre>
        *
-       * <code>int32 msg_type = 5;</code>
+       * <code>int32 msgType = 5;</code>
        * @param value The msgType to set.
        * @return This builder for chaining.
        */
@@ -16123,7 +16215,7 @@ public final class RemoteConsultationIm {
        * 消息类型 0 ：文本 1：图片 2：视频3：文件 等
        * </pre>
        *
-       * <code>int32 msg_type = 5;</code>
+       * <code>int32 msgType = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearMsgType() {
@@ -16139,7 +16231,7 @@ public final class RemoteConsultationIm {
        * 消息内容
        * </pre>
        *
-       * <code>string msg_content = 6;</code>
+       * <code>string msgContent = 6;</code>
        * @return The msgContent.
        */
       public java.lang.String getMsgContent() {
@@ -16159,7 +16251,7 @@ public final class RemoteConsultationIm {
        * 消息内容
        * </pre>
        *
-       * <code>string msg_content = 6;</code>
+       * <code>string msgContent = 6;</code>
        * @return The bytes for msgContent.
        */
       public com.google.protobuf.ByteString
@@ -16180,7 +16272,7 @@ public final class RemoteConsultationIm {
        * 消息内容
        * </pre>
        *
-       * <code>string msg_content = 6;</code>
+       * <code>string msgContent = 6;</code>
        * @param value The msgContent to set.
        * @return This builder for chaining.
        */
@@ -16197,7 +16289,7 @@ public final class RemoteConsultationIm {
        * 消息内容
        * </pre>
        *
-       * <code>string msg_content = 6;</code>
+       * <code>string msgContent = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearMsgContent() {
@@ -16211,7 +16303,7 @@ public final class RemoteConsultationIm {
        * 消息内容
        * </pre>
        *
-       * <code>string msg_content = 6;</code>
+       * <code>string msgContent = 6;</code>
        * @param value The bytes for msgContent to set.
        * @return This builder for chaining.
        */
@@ -16231,7 +16323,7 @@ public final class RemoteConsultationIm {
        * 发送时间
        * </pre>
        *
-       * <code>int64 msg_time = 7;</code>
+       * <code>int64 msgTime = 7;</code>
        * @return The msgTime.
        */
       @java.lang.Override
@@ -16243,7 +16335,7 @@ public final class RemoteConsultationIm {
        * 发送时间
        * </pre>
        *
-       * <code>int64 msg_time = 7;</code>
+       * <code>int64 msgTime = 7;</code>
        * @param value The msgTime to set.
        * @return This builder for chaining.
        */
@@ -16259,7 +16351,7 @@ public final class RemoteConsultationIm {
        * 发送时间
        * </pre>
        *
-       * <code>int64 msg_time = 7;</code>
+       * <code>int64 msgTime = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearMsgTime() {
@@ -16275,7 +16367,7 @@ public final class RemoteConsultationIm {
        * 0：不撤回，1：撤回
        * </pre>
        *
-       * <code>int32 msg_retraction = 8;</code>
+       * <code>int32 msgRetraction = 8;</code>
        * @return The msgRetraction.
        */
       @java.lang.Override
@@ -16287,7 +16379,7 @@ public final class RemoteConsultationIm {
        * 0：不撤回，1：撤回
        * </pre>
        *
-       * <code>int32 msg_retraction = 8;</code>
+       * <code>int32 msgRetraction = 8;</code>
        * @param value The msgRetraction to set.
        * @return This builder for chaining.
        */
@@ -16303,7 +16395,7 @@ public final class RemoteConsultationIm {
        * 0：不撤回，1：撤回
        * </pre>
        *
-       * <code>int32 msg_retraction = 8;</code>
+       * <code>int32 msgRetraction = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearMsgRetraction() {
@@ -16319,7 +16411,7 @@ public final class RemoteConsultationIm {
        * 消息触发类型 1：系统触发 2：用户触发
        * </pre>
        *
-       * <code>int32 msg_trigger_type = 9;</code>
+       * <code>int32 msgTriggerType = 9;</code>
        * @return The msgTriggerType.
        */
       @java.lang.Override
@@ -16331,7 +16423,7 @@ public final class RemoteConsultationIm {
        * 消息触发类型 1：系统触发 2：用户触发
        * </pre>
        *
-       * <code>int32 msg_trigger_type = 9;</code>
+       * <code>int32 msgTriggerType = 9;</code>
        * @param value The msgTriggerType to set.
        * @return This builder for chaining.
        */
@@ -16347,7 +16439,7 @@ public final class RemoteConsultationIm {
        * 消息触发类型 1：系统触发 2：用户触发
        * </pre>
        *
-       * <code>int32 msg_trigger_type = 9;</code>
+       * <code>int32 msgTriggerType = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearMsgTriggerType() {
@@ -16363,7 +16455,7 @@ public final class RemoteConsultationIm {
        * 消息发送方,  医生： 医生code  患者：患者code
        * </pre>
        *
-       * <code>string from_account = 10;</code>
+       * <code>string fromAccount = 10;</code>
        * @return The fromAccount.
        */
       public java.lang.String getFromAccount() {
@@ -16383,7 +16475,7 @@ public final class RemoteConsultationIm {
        * 消息发送方,  医生： 医生code  患者：患者code
        * </pre>
        *
-       * <code>string from_account = 10;</code>
+       * <code>string fromAccount = 10;</code>
        * @return The bytes for fromAccount.
        */
       public com.google.protobuf.ByteString
@@ -16404,7 +16496,7 @@ public final class RemoteConsultationIm {
        * 消息发送方,  医生： 医生code  患者：患者code
        * </pre>
        *
-       * <code>string from_account = 10;</code>
+       * <code>string fromAccount = 10;</code>
        * @param value The fromAccount to set.
        * @return This builder for chaining.
        */
@@ -16421,7 +16513,7 @@ public final class RemoteConsultationIm {
        * 消息发送方,  医生： 医生code  患者：患者code
        * </pre>
        *
-       * <code>string from_account = 10;</code>
+       * <code>string fromAccount = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearFromAccount() {
@@ -16435,7 +16527,7 @@ public final class RemoteConsultationIm {
        * 消息发送方,  医生： 医生code  患者：患者code
        * </pre>
        *
-       * <code>string from_account = 10;</code>
+       * <code>string fromAccount = 10;</code>
        * @param value The bytes for fromAccount to set.
        * @return This builder for chaining.
        */
@@ -16659,58 +16751,58 @@ public final class RemoteConsultationIm {
       "nSummaryRequest\0221\n\022im_login_user_info\030\001 " +
       "\001(\0132\025.gaea.ImLoginUserInfo\022\027\n\017consultati" +
       "on_id\030\002 \001(\t\"5\n\"ConfirmConsultationSummar" +
-      "yResponse\022\017\n\007success\030\001 \001(\t\"\252\001\n$GetConsul" +
+      "yResponse\022\017\n\007success\030\001 \001(\t\"\277\001\n$GetConsul" +
       "tationHistoryMessageRequest\0221\n\022im_login_" +
       "user_info\030\001 \001(\0132\025.gaea.ImLoginUserInfo\022\027" +
       "\n\017consultation_id\030\002 \001(\t\022\020\n\010msg_time\030\003 \001(" +
-      "\003\022\017\n\007msg_seq\030\004 \001(\003\022\023\n\013im_group_id\030\005 \001(\t\"" +
-      "X\n%GetConsultationHistoryMessageResponse" +
-      "\022/\n\005items\030\001 \003(\0132 .gaea.ConsultationHisto" +
-      "ryMessage\"\350\001\n\032ConsultationHistoryMessage" +
-      "\022\022\n\ngroup_code\030\001 \001(\t\022\023\n\013sender_code\030\002 \001(" +
-      "\t\022\017\n\007msg_key\030\003 \001(\t\022\017\n\007msg_seq\030\004 \001(\003\022\020\n\010m" +
-      "sg_type\030\005 \001(\005\022\023\n\013msg_content\030\006 \001(\t\022\020\n\010ms" +
-      "g_time\030\007 \001(\003\022\026\n\016msg_retraction\030\010 \001(\005\022\030\n\020" +
-      "msg_trigger_type\030\t \001(\005\022\024\n\014from_account\030\n" +
-      " \001(\t2\234\013\n\033RemoteConsultationImService\022h\n\t" +
-      "GetImSign\022\026.gaea.GetImSignRequest\032\027.gaea" +
-      ".GetImSignResponse\"*\202\323\344\223\002$\022\"/v1/remoteCo" +
-      "nsultationIm/getImSign\022\213\001\n\021StartConsulta" +
-      "tion\022\036.gaea.StartConsultationRequest\032\037.g" +
-      "aea.StartConsultationResponse\"5\202\323\344\223\002/\"*/" +
-      "v1/remoteConsultationIm/startConsultatio" +
-      "n:\001*\022\207\001\n\020JoinConsultation\022\035.gaea.JoinCon" +
-      "sultationRequest\032\036.gaea.JoinConsultation" +
-      "Response\"4\202\323\344\223\002.\")/v1/remoteConsultation" +
-      "Im/joinConsultation:\001*\022\203\001\n\017EndConsultati" +
-      "on\022\034.gaea.EndConsultationRequest\032\035.gaea." +
-      "EndConsultationResponse\"3\202\323\344\223\002-\"(/v1/rem" +
-      "oteConsultationIm/endConsultation:\001*\022\240\001\n" +
-      "\027GetSummaryConfirmStatus\022$.gaea.GetSumma" +
-      "ryConfirmStatusRequest\032%.gaea.GetSummary" +
-      "ConfirmStatusResponse\"8\202\323\344\223\0022\0220/v1/remot" +
-      "eConsultationIm/getSummaryConfirmStatus\022" +
-      "\276\001\n\032GetConsultationSummaryInfo\022\'.gaea.Ge" +
-      "tConsultationSummaryInfoRequest\032(.gaea.G" +
-      "etConsultationSummaryInfoResponse\"M\202\323\344\223\002" +
-      "G\022E/v1/remoteConsultationIm/getConsultat" +
-      "ionSummaryInfo/{consultation_id}\022\243\001\n\027Sen" +
-      "dConsultationSummary\022$.gaea.SendConsulta" +
-      "tionSummaryRequest\032%.gaea.SendConsultati" +
-      "onSummaryResponse\";\202\323\344\223\0025\"0/v1/remoteCon" +
-      "sultationIm/sendConsultationSummary:\001*\022\257" +
-      "\001\n\032ConfirmConsultationSummary\022\'.gaea.Con" +
-      "firmConsultationSummaryRequest\032(.gaea.Co" +
-      "nfirmConsultationSummaryResponse\">\202\323\344\223\0028" +
-      "\"3/v1/remoteConsultationIm/confirmConsul" +
-      "tationSummary:\001*\022\270\001\n\035GetConsultationHist" +
-      "oryMessage\022*.gaea.GetConsultationHistory" +
-      "MessageRequest\032+.gaea.GetConsultationHis" +
-      "toryMessageResponse\">\202\323\344\223\0028\0226/v1/remoteC" +
-      "onsultationIm/getConsultationHistoryMess" +
-      "ageBD\n\004gaeaB\024RemoteConsultationImZ&gitla" +
-      "b.yzygs.com/physician/idl/go/gaeab\006proto" +
-      "3"
+      "\003\022\017\n\007msg_seq\030\004 \001(\003\022\023\n\013im_group_id\030\005 \001(\t\022" +
+      "\023\n\013query_count\030\007 \001(\005\"X\n%GetConsultationH" +
+      "istoryMessageResponse\022/\n\005items\030\001 \003(\0132 .g" +
+      "aea.ConsultationHistoryMessage\"\335\001\n\032Consu" +
+      "ltationHistoryMessage\022\021\n\tgroupCode\030\001 \001(\t" +
+      "\022\022\n\nsenderCode\030\002 \001(\t\022\016\n\006msgKey\030\003 \001(\t\022\016\n\006" +
+      "msgSeq\030\004 \001(\003\022\017\n\007msgType\030\005 \001(\005\022\022\n\nmsgCont" +
+      "ent\030\006 \001(\t\022\017\n\007msgTime\030\007 \001(\003\022\025\n\rmsgRetract" +
+      "ion\030\010 \001(\005\022\026\n\016msgTriggerType\030\t \001(\005\022\023\n\013fro" +
+      "mAccount\030\n \001(\t2\234\013\n\033RemoteConsultationImS" +
+      "ervice\022h\n\tGetImSign\022\026.gaea.GetImSignRequ" +
+      "est\032\027.gaea.GetImSignResponse\"*\202\323\344\223\002$\022\"/v" +
+      "1/remoteConsultationIm/getImSign\022\213\001\n\021Sta" +
+      "rtConsultation\022\036.gaea.StartConsultationR" +
+      "equest\032\037.gaea.StartConsultationResponse\"" +
+      "5\202\323\344\223\002/\"*/v1/remoteConsultationIm/startC" +
+      "onsultation:\001*\022\207\001\n\020JoinConsultation\022\035.ga" +
+      "ea.JoinConsultationRequest\032\036.gaea.JoinCo" +
+      "nsultationResponse\"4\202\323\344\223\002.\")/v1/remoteCo" +
+      "nsultationIm/joinConsultation:\001*\022\203\001\n\017End" +
+      "Consultation\022\034.gaea.EndConsultationReque" +
+      "st\032\035.gaea.EndConsultationResponse\"3\202\323\344\223\002" +
+      "-\"(/v1/remoteConsultationIm/endConsultat" +
+      "ion:\001*\022\240\001\n\027GetSummaryConfirmStatus\022$.gae" +
+      "a.GetSummaryConfirmStatusRequest\032%.gaea." +
+      "GetSummaryConfirmStatusResponse\"8\202\323\344\223\0022\022" +
+      "0/v1/remoteConsultationIm/getSummaryConf" +
+      "irmStatus\022\276\001\n\032GetConsultationSummaryInfo" +
+      "\022\'.gaea.GetConsultationSummaryInfoReques" +
+      "t\032(.gaea.GetConsultationSummaryInfoRespo" +
+      "nse\"M\202\323\344\223\002G\022E/v1/remoteConsultationIm/ge" +
+      "tConsultationSummaryInfo/{consultation_i" +
+      "d}\022\243\001\n\027SendConsultationSummary\022$.gaea.Se" +
+      "ndConsultationSummaryRequest\032%.gaea.Send" +
+      "ConsultationSummaryResponse\";\202\323\344\223\0025\"0/v1" +
+      "/remoteConsultationIm/sendConsultationSu" +
+      "mmary:\001*\022\257\001\n\032ConfirmConsultationSummary\022" +
+      "\'.gaea.ConfirmConsultationSummaryRequest" +
+      "\032(.gaea.ConfirmConsultationSummaryRespon" +
+      "se\">\202\323\344\223\0028\"3/v1/remoteConsultationIm/con" +
+      "firmConsultationSummary:\001*\022\270\001\n\035GetConsul" +
+      "tationHistoryMessage\022*.gaea.GetConsultat" +
+      "ionHistoryMessageRequest\032+.gaea.GetConsu" +
+      "ltationHistoryMessageResponse\">\202\323\344\223\0028\0226/" +
+      "v1/remoteConsultationIm/getConsultationH" +
+      "istoryMessageBD\n\004gaeaB\024RemoteConsultatio" +
+      "nImZ&gitlab.yzygs.com/physician/idl/go/g" +
+      "aeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -16825,7 +16917,7 @@ public final class RemoteConsultationIm {
     internal_static_gaea_GetConsultationHistoryMessageRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetConsultationHistoryMessageRequest_descriptor,
-        new java.lang.String[] { "ImLoginUserInfo", "ConsultationId", "MsgTime", "MsgSeq", "ImGroupId", });
+        new java.lang.String[] { "ImLoginUserInfo", "ConsultationId", "MsgTime", "MsgSeq", "ImGroupId", "QueryCount", });
     internal_static_gaea_GetConsultationHistoryMessageResponse_descriptor =
       getDescriptor().getMessageTypes().get(18);
     internal_static_gaea_GetConsultationHistoryMessageResponse_fieldAccessorTable = new

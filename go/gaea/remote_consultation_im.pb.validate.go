@@ -2096,6 +2096,8 @@ func (m *GetConsultationHistoryMessageRequest) validate(all bool) error {
 
 	// no validation rules for ImGroupId
 
+	// no validation rules for QueryCount
+
 	if len(errors) > 0 {
 		return GetConsultationHistoryMessageRequestMultiError(errors)
 	}
