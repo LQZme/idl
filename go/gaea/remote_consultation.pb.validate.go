@@ -5240,6 +5240,10 @@ func (m *CheckConsultationOnlineRequest) validate(all bool) error {
 		}
 	}
 
+	// no validation rules for ApplyMechanismCode
+
+	// no validation rules for ConsultationMechanismCode
+
 	if len(errors) > 0 {
 		return CheckConsultationOnlineRequestMultiError(errors)
 	}
@@ -5342,6 +5346,8 @@ func (m *CheckConsultationOnlineResponse) validate(all bool) error {
 	}
 
 	var errors []error
+
+	// no validation rules for IsOnline
 
 	if len(errors) > 0 {
 		return CheckConsultationOnlineResponseMultiError(errors)
