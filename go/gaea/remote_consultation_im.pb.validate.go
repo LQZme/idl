@@ -2092,6 +2092,8 @@ func (m *GetConsultationHistoryMessageRequest) validate(all bool) error {
 
 	// no validation rules for MsgTime
 
+	// no validation rules for MsgSeq
+
 	if len(errors) > 0 {
 		return GetConsultationHistoryMessageRequestMultiError(errors)
 	}
