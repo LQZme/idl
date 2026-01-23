@@ -967,6 +967,9 @@ message CheckConsultationOnlineRequest {
   string mechanism_code = 2;
   string mechanism_name = 3;
   LoginUserInfo  login_user_info = 4;
+  string apply_mechanism_code = 5;
+  string consultation_mechanism_code = 6;
 }
 message CheckConsultationOnlineResponse {
+  string is_online = 1;
 }
