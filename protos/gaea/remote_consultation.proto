@@ -949,6 +949,10 @@ message GetConsultationInvitationNotificationResponse {
    * 就诊号
    */
   string outpatient_no = 13;
+
+  string patient_id = 14;
+
+  string medical_record_id = 15;
 }
 
 message GetConsultationRecordsNumberRequest {
