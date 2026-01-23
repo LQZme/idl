@@ -1415,6 +1415,10 @@
         "content": {
           "type": "string",
           "title": "*\n备注"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "*\n就诊号"
         }
       }
     },
