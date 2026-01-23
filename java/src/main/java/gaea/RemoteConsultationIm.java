@@ -12667,6 +12667,26 @@ public final class RemoteConsultationIm {
      * @return The msgSeq.
      */
     long getMsgSeq();
+
+    /**
+     * <pre>
+     * 房间id
+     * </pre>
+     *
+     * <code>string im_group_id = 5;</code>
+     * @return The imGroupId.
+     */
+    java.lang.String getImGroupId();
+    /**
+     * <pre>
+     * 房间id
+     * </pre>
+     *
+     * <code>string im_group_id = 5;</code>
+     * @return The bytes for imGroupId.
+     */
+    com.google.protobuf.ByteString
+        getImGroupIdBytes();
   }
   /**
    * <pre>
@@ -12686,6 +12706,7 @@ public final class RemoteConsultationIm {
     }
     private GetConsultationHistoryMessageRequest() {
       consultationId_ = "";
+      imGroupId_ = "";
     }
 
     @java.lang.Override
@@ -12825,6 +12846,53 @@ public final class RemoteConsultationIm {
       return msgSeq_;
     }
 
+    public static final int IM_GROUP_ID_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object imGroupId_ = "";
+    /**
+     * <pre>
+     * 房间id
+     * </pre>
+     *
+     * <code>string im_group_id = 5;</code>
+     * @return The imGroupId.
+     */
+    @java.lang.Override
+    public java.lang.String getImGroupId() {
+      java.lang.Object ref = imGroupId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        imGroupId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 房间id
+     * </pre>
+     *
+     * <code>string im_group_id = 5;</code>
+     * @return The bytes for imGroupId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getImGroupIdBytes() {
+      java.lang.Object ref = imGroupId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        imGroupId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -12851,6 +12919,9 @@ public final class RemoteConsultationIm {
       if (msgSeq_ != 0L) {
         output.writeInt64(4, msgSeq_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imGroupId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, imGroupId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -12874,6 +12945,9 @@ public final class RemoteConsultationIm {
       if (msgSeq_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(4, msgSeq_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imGroupId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, imGroupId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -12901,6 +12975,8 @@ public final class RemoteConsultationIm {
           != other.getMsgTime()) return false;
       if (getMsgSeq()
           != other.getMsgSeq()) return false;
+      if (!getImGroupId()
+          .equals(other.getImGroupId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12924,6 +13000,8 @@ public final class RemoteConsultationIm {
       hash = (37 * hash) + MSG_SEQ_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getMsgSeq());
+      hash = (37 * hash) + IM_GROUP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getImGroupId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -13067,6 +13145,7 @@ public final class RemoteConsultationIm {
         consultationId_ = "";
         msgTime_ = 0L;
         msgSeq_ = 0L;
+        imGroupId_ = "";
         return this;
       }
 
@@ -13113,6 +13192,9 @@ public final class RemoteConsultationIm {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.msgSeq_ = msgSeq_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.imGroupId_ = imGroupId_;
         }
       }
 
@@ -13174,6 +13256,11 @@ public final class RemoteConsultationIm {
         if (other.getMsgSeq() != 0L) {
           setMsgSeq(other.getMsgSeq());
         }
+        if (!other.getImGroupId().isEmpty()) {
+          imGroupId_ = other.imGroupId_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -13222,6 +13309,11 @@ public final class RemoteConsultationIm {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
+              case 42: {
+                imGroupId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13576,6 +13668,98 @@ public final class RemoteConsultationIm {
       public Builder clearMsgSeq() {
         bitField0_ = (bitField0_ & ~0x00000008);
         msgSeq_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object imGroupId_ = "";
+      /**
+       * <pre>
+       * 房间id
+       * </pre>
+       *
+       * <code>string im_group_id = 5;</code>
+       * @return The imGroupId.
+       */
+      public java.lang.String getImGroupId() {
+        java.lang.Object ref = imGroupId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          imGroupId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 房间id
+       * </pre>
+       *
+       * <code>string im_group_id = 5;</code>
+       * @return The bytes for imGroupId.
+       */
+      public com.google.protobuf.ByteString
+          getImGroupIdBytes() {
+        java.lang.Object ref = imGroupId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          imGroupId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 房间id
+       * </pre>
+       *
+       * <code>string im_group_id = 5;</code>
+       * @param value The imGroupId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImGroupId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        imGroupId_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 房间id
+       * </pre>
+       *
+       * <code>string im_group_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearImGroupId() {
+        imGroupId_ = getDefaultInstance().getImGroupId();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 房间id
+       * </pre>
+       *
+       * <code>string im_group_id = 5;</code>
+       * @param value The bytes for imGroupId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImGroupIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        imGroupId_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -16475,57 +16659,58 @@ public final class RemoteConsultationIm {
       "nSummaryRequest\0221\n\022im_login_user_info\030\001 " +
       "\001(\0132\025.gaea.ImLoginUserInfo\022\027\n\017consultati" +
       "on_id\030\002 \001(\t\"5\n\"ConfirmConsultationSummar" +
-      "yResponse\022\017\n\007success\030\001 \001(\t\"\225\001\n$GetConsul" +
+      "yResponse\022\017\n\007success\030\001 \001(\t\"\252\001\n$GetConsul" +
       "tationHistoryMessageRequest\0221\n\022im_login_" +
       "user_info\030\001 \001(\0132\025.gaea.ImLoginUserInfo\022\027" +
       "\n\017consultation_id\030\002 \001(\t\022\020\n\010msg_time\030\003 \001(" +
-      "\003\022\017\n\007msg_seq\030\004 \001(\003\"X\n%GetConsultationHis" +
-      "toryMessageResponse\022/\n\005items\030\001 \003(\0132 .gae" +
-      "a.ConsultationHistoryMessage\"\350\001\n\032Consult" +
-      "ationHistoryMessage\022\022\n\ngroup_code\030\001 \001(\t\022" +
-      "\023\n\013sender_code\030\002 \001(\t\022\017\n\007msg_key\030\003 \001(\t\022\017\n" +
-      "\007msg_seq\030\004 \001(\003\022\020\n\010msg_type\030\005 \001(\005\022\023\n\013msg_" +
-      "content\030\006 \001(\t\022\020\n\010msg_time\030\007 \001(\003\022\026\n\016msg_r" +
-      "etraction\030\010 \001(\005\022\030\n\020msg_trigger_type\030\t \001(" +
-      "\005\022\024\n\014from_account\030\n \001(\t2\234\013\n\033RemoteConsul" +
-      "tationImService\022h\n\tGetImSign\022\026.gaea.GetI" +
-      "mSignRequest\032\027.gaea.GetImSignResponse\"*\202" +
-      "\323\344\223\002$\022\"/v1/remoteConsultationIm/getImSig" +
-      "n\022\213\001\n\021StartConsultation\022\036.gaea.StartCons" +
-      "ultationRequest\032\037.gaea.StartConsultation" +
-      "Response\"5\202\323\344\223\002/\"*/v1/remoteConsultation" +
-      "Im/startConsultation:\001*\022\207\001\n\020JoinConsulta" +
-      "tion\022\035.gaea.JoinConsultationRequest\032\036.ga" +
-      "ea.JoinConsultationResponse\"4\202\323\344\223\002.\")/v1" +
-      "/remoteConsultationIm/joinConsultation:\001" +
-      "*\022\203\001\n\017EndConsultation\022\034.gaea.EndConsulta" +
-      "tionRequest\032\035.gaea.EndConsultationRespon" +
-      "se\"3\202\323\344\223\002-\"(/v1/remoteConsultationIm/end" +
-      "Consultation:\001*\022\240\001\n\027GetSummaryConfirmSta" +
-      "tus\022$.gaea.GetSummaryConfirmStatusReques" +
-      "t\032%.gaea.GetSummaryConfirmStatusResponse" +
-      "\"8\202\323\344\223\0022\0220/v1/remoteConsultationIm/getSu" +
-      "mmaryConfirmStatus\022\276\001\n\032GetConsultationSu" +
-      "mmaryInfo\022\'.gaea.GetConsultationSummaryI" +
-      "nfoRequest\032(.gaea.GetConsultationSummary" +
-      "InfoResponse\"M\202\323\344\223\002G\022E/v1/remoteConsulta" +
-      "tionIm/getConsultationSummaryInfo/{consu" +
-      "ltation_id}\022\243\001\n\027SendConsultationSummary\022" +
-      "$.gaea.SendConsultationSummaryRequest\032%." +
-      "gaea.SendConsultationSummaryResponse\";\202\323" +
-      "\344\223\0025\"0/v1/remoteConsultationIm/sendConsu" +
-      "ltationSummary:\001*\022\257\001\n\032ConfirmConsultatio" +
-      "nSummary\022\'.gaea.ConfirmConsultationSumma" +
-      "ryRequest\032(.gaea.ConfirmConsultationSumm" +
-      "aryResponse\">\202\323\344\223\0028\"3/v1/remoteConsultat" +
-      "ionIm/confirmConsultationSummary:\001*\022\270\001\n\035" +
-      "GetConsultationHistoryMessage\022*.gaea.Get" +
-      "ConsultationHistoryMessageRequest\032+.gaea" +
-      ".GetConsultationHistoryMessageResponse\">" +
-      "\202\323\344\223\0028\0226/v1/remoteConsultationIm/getCons" +
-      "ultationHistoryMessageBD\n\004gaeaB\024RemoteCo" +
-      "nsultationImZ&gitlab.yzygs.com/physician" +
-      "/idl/go/gaeab\006proto3"
+      "\003\022\017\n\007msg_seq\030\004 \001(\003\022\023\n\013im_group_id\030\005 \001(\t\"" +
+      "X\n%GetConsultationHistoryMessageResponse" +
+      "\022/\n\005items\030\001 \003(\0132 .gaea.ConsultationHisto" +
+      "ryMessage\"\350\001\n\032ConsultationHistoryMessage" +
+      "\022\022\n\ngroup_code\030\001 \001(\t\022\023\n\013sender_code\030\002 \001(" +
+      "\t\022\017\n\007msg_key\030\003 \001(\t\022\017\n\007msg_seq\030\004 \001(\003\022\020\n\010m" +
+      "sg_type\030\005 \001(\005\022\023\n\013msg_content\030\006 \001(\t\022\020\n\010ms" +
+      "g_time\030\007 \001(\003\022\026\n\016msg_retraction\030\010 \001(\005\022\030\n\020" +
+      "msg_trigger_type\030\t \001(\005\022\024\n\014from_account\030\n" +
+      " \001(\t2\234\013\n\033RemoteConsultationImService\022h\n\t" +
+      "GetImSign\022\026.gaea.GetImSignRequest\032\027.gaea" +
+      ".GetImSignResponse\"*\202\323\344\223\002$\022\"/v1/remoteCo" +
+      "nsultationIm/getImSign\022\213\001\n\021StartConsulta" +
+      "tion\022\036.gaea.StartConsultationRequest\032\037.g" +
+      "aea.StartConsultationResponse\"5\202\323\344\223\002/\"*/" +
+      "v1/remoteConsultationIm/startConsultatio" +
+      "n:\001*\022\207\001\n\020JoinConsultation\022\035.gaea.JoinCon" +
+      "sultationRequest\032\036.gaea.JoinConsultation" +
+      "Response\"4\202\323\344\223\002.\")/v1/remoteConsultation" +
+      "Im/joinConsultation:\001*\022\203\001\n\017EndConsultati" +
+      "on\022\034.gaea.EndConsultationRequest\032\035.gaea." +
+      "EndConsultationResponse\"3\202\323\344\223\002-\"(/v1/rem" +
+      "oteConsultationIm/endConsultation:\001*\022\240\001\n" +
+      "\027GetSummaryConfirmStatus\022$.gaea.GetSumma" +
+      "ryConfirmStatusRequest\032%.gaea.GetSummary" +
+      "ConfirmStatusResponse\"8\202\323\344\223\0022\0220/v1/remot" +
+      "eConsultationIm/getSummaryConfirmStatus\022" +
+      "\276\001\n\032GetConsultationSummaryInfo\022\'.gaea.Ge" +
+      "tConsultationSummaryInfoRequest\032(.gaea.G" +
+      "etConsultationSummaryInfoResponse\"M\202\323\344\223\002" +
+      "G\022E/v1/remoteConsultationIm/getConsultat" +
+      "ionSummaryInfo/{consultation_id}\022\243\001\n\027Sen" +
+      "dConsultationSummary\022$.gaea.SendConsulta" +
+      "tionSummaryRequest\032%.gaea.SendConsultati" +
+      "onSummaryResponse\";\202\323\344\223\0025\"0/v1/remoteCon" +
+      "sultationIm/sendConsultationSummary:\001*\022\257" +
+      "\001\n\032ConfirmConsultationSummary\022\'.gaea.Con" +
+      "firmConsultationSummaryRequest\032(.gaea.Co" +
+      "nfirmConsultationSummaryResponse\">\202\323\344\223\0028" +
+      "\"3/v1/remoteConsultationIm/confirmConsul" +
+      "tationSummary:\001*\022\270\001\n\035GetConsultationHist" +
+      "oryMessage\022*.gaea.GetConsultationHistory" +
+      "MessageRequest\032+.gaea.GetConsultationHis" +
+      "toryMessageResponse\">\202\323\344\223\0028\0226/v1/remoteC" +
+      "onsultationIm/getConsultationHistoryMess" +
+      "ageBD\n\004gaeaB\024RemoteConsultationImZ&gitla" +
+      "b.yzygs.com/physician/idl/go/gaeab\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -16640,7 +16825,7 @@ public final class RemoteConsultationIm {
     internal_static_gaea_GetConsultationHistoryMessageRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetConsultationHistoryMessageRequest_descriptor,
-        new java.lang.String[] { "ImLoginUserInfo", "ConsultationId", "MsgTime", "MsgSeq", });
+        new java.lang.String[] { "ImLoginUserInfo", "ConsultationId", "MsgTime", "MsgSeq", "ImGroupId", });
     internal_static_gaea_GetConsultationHistoryMessageResponse_descriptor =
       getDescriptor().getMessageTypes().get(18);
     internal_static_gaea_GetConsultationHistoryMessageResponse_fieldAccessorTable = new

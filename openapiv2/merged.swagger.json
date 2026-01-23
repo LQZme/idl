@@ -22591,6 +22591,13 @@
 						"name": "msg_seq",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "房间id",
+						"in": "query",
+						"name": "im_group_id",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
