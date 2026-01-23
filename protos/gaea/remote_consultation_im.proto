@@ -216,6 +216,8 @@ message GetConsultationHistoryMessageRequest {
   int64 msg_seq = 4;
   // 房间id
   string im_group_id = 5;
+  // 查询数量
+  int32 query_count = 7;
 }
 
 message GetConsultationHistoryMessageResponse {
@@ -225,24 +227,24 @@ message GetConsultationHistoryMessageResponse {
 
 message ConsultationHistoryMessage {
   // 群组code
-  string group_code = 1;
+  string groupCode = 1;
   // 发送人code
-  string sender_code = 2;
+  string senderCode = 2;
   // 消息唯一标识
-  string msg_key = 3;
+  string msgKey = 3;
   // 消息序列号，一条消息的唯一标示
   // 群聊消息使用 MsgSeq 进行排序，MsgSeq 值越大消息越靠后，如果是在线消息，该 MsgSeq 则为随机值
-  int64 msg_seq = 4;
+  int64 msgSeq = 4;
   // 消息类型 0 ：文本 1：图片 2：视频3：文件 等
-  int32 msg_type = 5;
+  int32 msgType = 5;
   // 消息内容
-  string msg_content = 6;
+  string msgContent = 6;
   // 发送时间
-  int64 msg_time = 7;
+  int64 msgTime = 7;
   // 0：不撤回，1：撤回
-  int32 msg_retraction = 8;
+  int32 msgRetraction = 8;
   // 消息触发类型 1：系统触发 2：用户触发
-  int32 msg_trigger_type = 9;
+  int32 msgTriggerType = 9;
   // 消息发送方,  医生： 医生code  患者：患者code
-  string from_account = 10;
+  string fromAccount = 10;
 }
