@@ -37400,7 +37400,13 @@
 		},
 		"gaeaCheckConsultationOnlineResponse": {
 			"properties": {
+				"im_group_id": {
+					"type": "string"
+				},
 				"is_online": {
+					"type": "string"
+				},
+				"status": {
 					"type": "string"
 				}
 			},
