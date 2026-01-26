@@ -59088,16 +59088,10 @@ public final class RemoteConsultation {
         getIsOnlineBytes();
 
     /**
-     * <code>string status = 2;</code>
+     * <code>int32 status = 2;</code>
      * @return The status.
      */
-    java.lang.String getStatus();
-    /**
-     * <code>string status = 2;</code>
-     * @return The bytes for status.
-     */
-    com.google.protobuf.ByteString
-        getStatusBytes();
+    int getStatus();
 
     /**
      * <code>string im_group_id = 3;</code>
@@ -59125,7 +59119,6 @@ public final class RemoteConsultation {
     }
     private CheckConsultationOnlineResponse() {
       isOnline_ = "";
-      status_ = "";
       imGroupId_ = "";
     }
 
@@ -59189,42 +59182,14 @@ public final class RemoteConsultation {
     }
 
     public static final int STATUS_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object status_ = "";
+    private int status_ = 0;
     /**
-     * <code>string status = 2;</code>
+     * <code>int32 status = 2;</code>
      * @return The status.
      */
     @java.lang.Override
-    public java.lang.String getStatus() {
-      java.lang.Object ref = status_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        status_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string status = 2;</code>
-     * @return The bytes for status.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getStatusBytes() {
-      java.lang.Object ref = status_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        status_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getStatus() {
+      return status_;
     }
 
     public static final int IM_GROUP_ID_FIELD_NUMBER = 3;
@@ -59283,8 +59248,8 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(isOnline_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, isOnline_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(status_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, status_);
+      if (status_ != 0) {
+        output.writeInt32(2, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imGroupId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, imGroupId_);
@@ -59301,8 +59266,9 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(isOnline_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, isOnline_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(status_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, status_);
+      if (status_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imGroupId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, imGroupId_);
@@ -59324,8 +59290,8 @@ public final class RemoteConsultation {
 
       if (!getIsOnline()
           .equals(other.getIsOnline())) return false;
-      if (!getStatus()
-          .equals(other.getStatus())) return false;
+      if (getStatus()
+          != other.getStatus()) return false;
       if (!getImGroupId()
           .equals(other.getImGroupId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -59342,7 +59308,7 @@ public final class RemoteConsultation {
       hash = (37 * hash) + IS_ONLINE_FIELD_NUMBER;
       hash = (53 * hash) + getIsOnline().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getStatus().hashCode();
+      hash = (53 * hash) + getStatus();
       hash = (37 * hash) + IM_GROUP_ID_FIELD_NUMBER;
       hash = (53 * hash) + getImGroupId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -59477,7 +59443,7 @@ public final class RemoteConsultation {
         super.clear();
         bitField0_ = 0;
         isOnline_ = "";
-        status_ = "";
+        status_ = 0;
         imGroupId_ = "";
         return this;
       }
@@ -59572,10 +59538,8 @@ public final class RemoteConsultation {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getStatus().isEmpty()) {
-          status_ = other.status_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getStatus() != 0) {
+          setStatus(other.getStatus());
         }
         if (!other.getImGroupId().isEmpty()) {
           imGroupId_ = other.imGroupId_;
@@ -59613,11 +59577,11 @@ public final class RemoteConsultation {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
-                status_ = input.readStringRequireUtf8();
+              case 16: {
+                status_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 16
               case 26: {
                 imGroupId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
@@ -59712,74 +59676,34 @@ public final class RemoteConsultation {
         return this;
       }
 
-      private java.lang.Object status_ = "";
+      private int status_ ;
       /**
-       * <code>string status = 2;</code>
+       * <code>int32 status = 2;</code>
        * @return The status.
        */
-      public java.lang.String getStatus() {
-        java.lang.Object ref = status_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          status_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getStatus() {
+        return status_;
       }
       /**
-       * <code>string status = 2;</code>
-       * @return The bytes for status.
-       */
-      public com.google.protobuf.ByteString
-          getStatusBytes() {
-        java.lang.Object ref = status_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          status_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string status = 2;</code>
+       * <code>int32 status = 2;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setStatus(int value) {
+
         status_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string status = 2;</code>
+       * <code>int32 status = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        status_ = getDefaultInstance().getStatus();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string status = 2;</code>
-       * @param value The bytes for status to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStatusBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        status_ = value;
-        bitField0_ |= 0x00000002;
+        status_ = 0;
         onChanged();
         return this;
       }
@@ -60325,7 +60249,7 @@ public final class RemoteConsultation {
       "nism_code\030\005 \001(\t\022#\n\033consultation_mechanis" +
       "m_code\030\006 \001(\t\"Y\n\037CheckConsultationOnlineR" +
       "esponse\022\021\n\tis_online\030\001 \001(\t\022\016\n\006status\030\002 \001" +
-      "(\t\022\023\n\013im_group_id\030\003 \001(\t2\234\025\n\031RemoteConsul" +
+      "(\005\022\023\n\013im_group_id\030\003 \001(\t2\234\025\n\031RemoteConsul" +
       "tationService\022\217\001\n\027ApplyRemoteConsultatio" +
       "n\022$.gaea.RemoteConsultationApplyRequest\032" +
       "%.gaea.RemoteConsultationApplyResponse\"\'" +

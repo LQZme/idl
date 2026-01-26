@@ -37413,7 +37413,8 @@
 					"type": "string"
 				},
 				"status": {
-					"type": "string"
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"

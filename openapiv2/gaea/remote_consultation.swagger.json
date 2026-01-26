@@ -954,7 +954,8 @@
           "type": "string"
         },
         "status": {
-          "type": "string"
+          "type": "integer",
+          "format": "int32"
         },
         "im_group_id": {
           "type": "string"
