@@ -946,6 +946,12 @@
       "properties": {
         "is_online": {
           "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "im_group_id": {
+          "type": "string"
         }
       }
     },
