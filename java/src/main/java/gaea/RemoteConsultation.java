@@ -30289,17 +30289,29 @@ public final class RemoteConsultation {
         getMechanismCodeBytes();
 
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+     * <code>string consultation_id = 3;</code>
+     * @return The consultationId.
+     */
+    java.lang.String getConsultationId();
+    /**
+     * <code>string consultation_id = 3;</code>
+     * @return The bytes for consultationId.
+     */
+    com.google.protobuf.ByteString
+        getConsultationIdBytes();
+
+    /**
+     * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
      * @return Whether the loginUserInfo field is set.
      */
     boolean hasLoginUserInfo();
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+     * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
      * @return The loginUserInfo.
      */
     gaea.RemoteConsultation.LoginUserInfo getLoginUserInfo();
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+     * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
      */
     gaea.RemoteConsultation.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder();
   }
@@ -30322,6 +30334,7 @@ public final class RemoteConsultation {
     private GetConsultationBasicInfoRequest() {
       outpatientNo_ = "";
       mechanismCode_ = "";
+      consultationId_ = "";
     }
 
     @java.lang.Override
@@ -30422,10 +30435,49 @@ public final class RemoteConsultation {
       }
     }
 
-    public static final int LOGIN_USER_INFO_FIELD_NUMBER = 3;
+    public static final int CONSULTATION_ID_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object consultationId_ = "";
+    /**
+     * <code>string consultation_id = 3;</code>
+     * @return The consultationId.
+     */
+    @java.lang.Override
+    public java.lang.String getConsultationId() {
+      java.lang.Object ref = consultationId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        consultationId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string consultation_id = 3;</code>
+     * @return The bytes for consultationId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getConsultationIdBytes() {
+      java.lang.Object ref = consultationId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        consultationId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int LOGIN_USER_INFO_FIELD_NUMBER = 4;
     private gaea.RemoteConsultation.LoginUserInfo loginUserInfo_;
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+     * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
      * @return Whether the loginUserInfo field is set.
      */
     @java.lang.Override
@@ -30433,7 +30485,7 @@ public final class RemoteConsultation {
       return loginUserInfo_ != null;
     }
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+     * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
      * @return The loginUserInfo.
      */
     @java.lang.Override
@@ -30441,7 +30493,7 @@ public final class RemoteConsultation {
       return loginUserInfo_ == null ? gaea.RemoteConsultation.LoginUserInfo.getDefaultInstance() : loginUserInfo_;
     }
     /**
-     * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+     * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
      */
     @java.lang.Override
     public gaea.RemoteConsultation.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
@@ -30468,8 +30520,11 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(consultationId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, consultationId_);
+      }
       if (loginUserInfo_ != null) {
-        output.writeMessage(3, getLoginUserInfo());
+        output.writeMessage(4, getLoginUserInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -30486,9 +30541,12 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(consultationId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, consultationId_);
+      }
       if (loginUserInfo_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getLoginUserInfo());
+          .computeMessageSize(4, getLoginUserInfo());
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -30509,6 +30567,8 @@ public final class RemoteConsultation {
           .equals(other.getOutpatientNo())) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
+      if (!getConsultationId()
+          .equals(other.getConsultationId())) return false;
       if (hasLoginUserInfo() != other.hasLoginUserInfo()) return false;
       if (hasLoginUserInfo()) {
         if (!getLoginUserInfo()
@@ -30529,6 +30589,8 @@ public final class RemoteConsultation {
       hash = (53 * hash) + getOutpatientNo().hashCode();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + CONSULTATION_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getConsultationId().hashCode();
       if (hasLoginUserInfo()) {
         hash = (37 * hash) + LOGIN_USER_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getLoginUserInfo().hashCode();
@@ -30670,6 +30732,7 @@ public final class RemoteConsultation {
         bitField0_ = 0;
         outpatientNo_ = "";
         mechanismCode_ = "";
+        consultationId_ = "";
         loginUserInfo_ = null;
         if (loginUserInfoBuilder_ != null) {
           loginUserInfoBuilder_.dispose();
@@ -30715,6 +30778,9 @@ public final class RemoteConsultation {
           result.mechanismCode_ = mechanismCode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.consultationId_ = consultationId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.loginUserInfo_ = loginUserInfoBuilder_ == null
               ? loginUserInfo_
               : loginUserInfoBuilder_.build();
@@ -30775,6 +30841,11 @@ public final class RemoteConsultation {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getConsultationId().isEmpty()) {
+          consultationId_ = other.consultationId_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         if (other.hasLoginUserInfo()) {
           mergeLoginUserInfo(other.getLoginUserInfo());
         }
@@ -30815,12 +30886,17 @@ public final class RemoteConsultation {
                 break;
               } // case 18
               case 26: {
-                input.readMessage(
-                    getLoginUserInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
+                consultationId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                input.readMessage(
+                    getLoginUserInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -30982,18 +31058,90 @@ public final class RemoteConsultation {
         return this;
       }
 
+      private java.lang.Object consultationId_ = "";
+      /**
+       * <code>string consultation_id = 3;</code>
+       * @return The consultationId.
+       */
+      public java.lang.String getConsultationId() {
+        java.lang.Object ref = consultationId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          consultationId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string consultation_id = 3;</code>
+       * @return The bytes for consultationId.
+       */
+      public com.google.protobuf.ByteString
+          getConsultationIdBytes() {
+        java.lang.Object ref = consultationId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          consultationId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string consultation_id = 3;</code>
+       * @param value The consultationId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConsultationId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        consultationId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string consultation_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearConsultationId() {
+        consultationId_ = getDefaultInstance().getConsultationId();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string consultation_id = 3;</code>
+       * @param value The bytes for consultationId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConsultationIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        consultationId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
       private gaea.RemoteConsultation.LoginUserInfo loginUserInfo_;
       private com.google.protobuf.SingleFieldBuilderV3<
           gaea.RemoteConsultation.LoginUserInfo, gaea.RemoteConsultation.LoginUserInfo.Builder, gaea.RemoteConsultation.LoginUserInfoOrBuilder> loginUserInfoBuilder_;
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+       * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
        * @return Whether the loginUserInfo field is set.
        */
       public boolean hasLoginUserInfo() {
-        return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+       * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
        * @return The loginUserInfo.
        */
       public gaea.RemoteConsultation.LoginUserInfo getLoginUserInfo() {
@@ -31004,7 +31152,7 @@ public final class RemoteConsultation {
         }
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+       * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
        */
       public Builder setLoginUserInfo(gaea.RemoteConsultation.LoginUserInfo value) {
         if (loginUserInfoBuilder_ == null) {
@@ -31015,12 +31163,12 @@ public final class RemoteConsultation {
         } else {
           loginUserInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+       * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
        */
       public Builder setLoginUserInfo(
           gaea.RemoteConsultation.LoginUserInfo.Builder builderForValue) {
@@ -31029,16 +31177,16 @@ public final class RemoteConsultation {
         } else {
           loginUserInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+       * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
        */
       public Builder mergeLoginUserInfo(gaea.RemoteConsultation.LoginUserInfo value) {
         if (loginUserInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             loginUserInfo_ != null &&
             loginUserInfo_ != gaea.RemoteConsultation.LoginUserInfo.getDefaultInstance()) {
             getLoginUserInfoBuilder().mergeFrom(value);
@@ -31048,15 +31196,15 @@ public final class RemoteConsultation {
         } else {
           loginUserInfoBuilder_.mergeFrom(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+       * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
        */
       public Builder clearLoginUserInfo() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         loginUserInfo_ = null;
         if (loginUserInfoBuilder_ != null) {
           loginUserInfoBuilder_.dispose();
@@ -31066,15 +31214,15 @@ public final class RemoteConsultation {
         return this;
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+       * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
        */
       public gaea.RemoteConsultation.LoginUserInfo.Builder getLoginUserInfoBuilder() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return getLoginUserInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+       * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
        */
       public gaea.RemoteConsultation.LoginUserInfoOrBuilder getLoginUserInfoOrBuilder() {
         if (loginUserInfoBuilder_ != null) {
@@ -31085,7 +31233,7 @@ public final class RemoteConsultation {
         }
       }
       /**
-       * <code>.gaea.LoginUserInfo login_user_info = 3;</code>
+       * <code>.gaea.LoginUserInfo login_user_info = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           gaea.RemoteConsultation.LoginUserInfo, gaea.RemoteConsultation.LoginUserInfo.Builder, gaea.RemoteConsultation.LoginUserInfoOrBuilder> 
@@ -60079,174 +60227,175 @@ public final class RemoteConsultation {
       "sRequest\022,\n\017login_user_info\030\001 \001(\0132\023.gaea" +
       ".LoginUserInfo\"A\n\027GetApplyDoctorsRespons" +
       "e\022&\n\005items\030\001 \003(\0132\027.gaea.ApplyDoctorRespV" +
-      "O\"~\n\037GetConsultationBasicInfoRequest\022\025\n\r" +
-      "outpatient_no\030\001 \001(\t\022\026\n\016mechanism_code\030\002 " +
-      "\001(\t\022,\n\017login_user_info\030\003 \001(\0132\023.gaea.Logi" +
-      "nUserInfo\"\331\003\n GetConsultationBasicInfoRe" +
-      "sponse\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id\030\002 " +
-      "\001(\t\022\023\n\013im_group_id\030\003 \001(\t\022\034\n\024apply_mechan" +
-      "ism_code\030\004 \001(\t\022\034\n\024apply_mechanism_name\030\005" +
-      " \001(\t\022#\n\033consultation_mechanism_code\030\006 \001(" +
-      "\t\022$\n\034consultation_mechanism_names\030\007 \001(\t\022" +
-      "\027\n\017apply_doctor_id\030\010 \001(\t\022\031\n\021apply_doctor" +
-      "_name\030\t \001(\t\022\022\n\napply_time\030\n \001(\t\022\016\n\006statu" +
-      "s\030\013 \001(\005\022\023\n\013status_name\030\014 \001(\t\022\030\n\020revoke_d" +
-      "octor_id\030\r \001(\t\022\032\n\022revoke_doctor_name\030\016 \001" +
-      "(\t\022\025\n\rrevoke_reason\030\017 \001(\t\022\023\n\013revoke_time" +
-      "\030\020 \001(\t\022\024\n\014is_initiator\030\021 \001(\005\022\017\n\007is_join\030" +
-      "\022 \001(\005\"O\n\034GetConsultationDetailRequest\022\027\n" +
-      "\017consultation_id\030\001 \001(\t\022\026\n\016mechanism_code" +
-      "\030\002 \001(\t\"\203\n\n\035GetConsultationDetailResponse" +
-      "\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id\030\002 \001(\t\022\023\n" +
-      "\013im_group_id\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\016\n\006gend" +
-      "er\030\005 \001(\005\022\020\n\010birthday\030\006 \001(\t\022\013\n\003age\030\007 \001(\005\022" +
-      "\016\n\006height\030\010 \001(\002\022\016\n\006weight\030\t \001(\002\022\r\n\005phone" +
-      "\030\n \001(\t\022\023\n\013temperature\030\013 \001(\002\022\023\n\013blood_sug" +
-      "ar\030\014 \001(\002\022\031\n\021systolic_pressure\030\r \001(\005\022\032\n\022d" +
-      "iastolic_pressure\030\016 \001(\005\022\016\n\006breath\030\017 \001(\005\022" +
-      " \n\030diagnosis_treatment_sign\030\020 \001(\005\022\030\n\020ons" +
-      "et_solar_term\030\021 \001(\t\022!\n\031treatment_recomme" +
-      "ndations\030\022 \001(\t\022\016\n\006doctor\030\023 \001(\t\022\027\n\017chief_" +
-      "complaint\030\024 \001(\t\022\037\n\027current_medical_histo" +
-      "ry\030\025 \001(\t\022\024\n\014past_history\030\026 \001(\t\022\027\n\017pulse_" +
-      "condition\030\027 \001(\t\022\024\n\014tongue_image\030\030 \001(\t\022\022\n" +
-      "\nheart_rate\030\031 \001(\005\022\034\n\024physical_examinatio" +
-      "n\030\032 \001(\t\022\"\n\032western_medicine_diagnosis\030\033 " +
-      "\001(\t\022\"\n\032chinese_medicine_diagnosis\030\034 \001(\t\022" +
-      "\'\n\037chinese_medicine_main_diagnosis\030\035 \001(\t" +
-      "\022\'\n\037western_medicine_main_diagnosis\030\036 \001(" +
-      "\t\022\035\n\025auxiliary_examination\030\037 \001(\t\022\025\n\rsynd" +
-      "rome_type\030  \001(\t\022\032\n\022therapeutic_method\030! " +
-      "\001(\t\022\022\n\nvisit_time\030\" \001(\t\022\016\n\006status\030# \001(\005\022" +
-      "\023\n\013create_time\030$ \001(\t\022\026\n\016mechanism_code\030%" +
-      " \001(\t\022\023\n\013update_time\030& \001(\t\022\025\n\routpatient_" +
-      "id\030\' \001(\t\022\024\n\014inpatient_id\030( \001(\t\022\025\n\routpat" +
-      "ient_no\030) \001(\t\022\031\n\021medical_record_id\030* \001(\t" +
-      "\022\026\n\016mechanism_name\030+ \001(\t\022\023\n\013doctor_code\030" +
-      ", \001(\t\022\021\n\tmain_suit\030- \001(\t\022\030\n\020operation_st" +
-      "atus\030. \001(\t\022\023\n\013qibo_status\030/ \001(\t\022\017\n\007dept_" +
-      "id\0300 \001(\t\022\021\n\tdept_name\0301 \001(\t\022\022\n\ndepartmen" +
-      "t\0302 \001(\t\022\037\n\027chief_complaint_keyword\0303 \001(\t" +
-      "\0222\n\020prescriptionList\0304 \003(\0132\030.gaea.Prescr" +
-      "iptionDetail\"\217\006\n\022PrescriptionDetail\022\n\n\002i" +
-      "d\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004na" +
-      "me\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\t\022\024\n\014dosa" +
-      "ge_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017" +
-      "daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017p" +
-      "rescription_no\030\t \001(\t\022\026\n\016mechanism_code\030\n" +
-      " \001(\t\022\023\n\013create_time\030\013 \001(\t\022\023\n\013update_time" +
-      "\030\014 \001(\t\022\027\n\017department_code\030\r \001(\t\022\027\n\017depar" +
-      "tment_name\030\016 \001(\t\022\031\n\021prescription_type\030\017 " +
-      "\001(\005\022\033\n\023prescription_doctor\030\020 \001(\t\022\024\n\014paym" +
-      "ent_time\030\021 \001(\t\022\025\n\rpayment_state\030\022 \001(\005\022\030\n" +
-      "\020payment_order_no\030\023 \001(\t\022\023\n\013payment_msg\030\024" +
-      " \001(\t\022\032\n\022prescription_state\030\025 \001(\005\022\020\n\010is_a" +
-      "gent\030\026 \001(\005\022\025\n\rreject_reason\030\027 \001(\t\022\023\n\013rej" +
-      "ect_time\030\030 \001(\t\022\023\n\013reject_user\030\031 \001(\t\022\021\n\tc" +
-      "ost_type\030\032 \001(\005\022\022\n\naudit_user\030\033 \001(\t\022\022\n\nau" +
-      "dit_time\030\034 \001(\t\022\025\n\rdispense_user\030\035 \001(\t\022\025\n" +
-      "\rdispense_time\030\036 \001(\t\022\024\n\014deliver_user\030\037 \001" +
-      "(\t\022\024\n\014deliver_time\030  \001(\t\022\023\n\013total_price\030" +
-      "! \001(\t\022\037\n\005drugs\030\" \003(\0132\020.gaea.DrugDetail\"\365" +
-      "\001\n\nDrugDetail\022\n\n\002id\030\001 \001(\003\022\027\n\017prescriptio" +
-      "n_id\030\002 \001(\003\022\026\n\016center_drug_id\030\003 \001(\t\022\030\n\020ce" +
-      "nter_drug_name\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\022\020\n\010qu" +
-      "antity\030\006 \001(\003\022\026\n\016machining_type\030\007 \001(\t\022\032\n\022" +
-      "max_limit_quantity\030\010 \001(\003\022\020\n\010toxicity\030\t \001" +
-      "(\003\022\023\n\013his_drug_id\030\n \001(\t\022\025\n\rhis_drug_name" +
-      "\030\013 \001(\t\"F\n,GetConsultationInvitationNotif" +
-      "icationRequest\022\026\n\016mechanism_code\030\001 \001(\t\"\211" +
-      "\003\n-GetConsultationInvitationNotification" +
-      "Response\022\n\n\002id\030\001 \001(\005\022\027\n\017consultation_id\030" +
-      "\002 \001(\t\022\023\n\013im_group_id\030\003 \001(\t\022\034\n\024apply_mech" +
-      "anism_code\030\004 \001(\t\022\034\n\024apply_mechanism_name" +
-      "\030\005 \001(\t\022\024\n\014patient_name\030\006 \001(\t\022\027\n\017apply_do" +
-      "ctor_id\030\007 \001(\t\022\031\n\021apply_doctor_name\030\010 \001(\t" +
-      "\022\027\n\017patient_address\030\t \001(\t\022\017\n\007id_card\030\n \001" +
-      "(\t\022\027\n\017chief_complaint\030\013 \001(\t\022\017\n\007content\030\014" +
-      " \001(\t\022\025\n\routpatient_no\030\r \001(\t\022\022\n\npatient_i" +
-      "d\030\016 \001(\t\022\031\n\021medical_record_id\030\017 \001(\t\"=\n#Ge" +
-      "tConsultationRecordsNumberRequest\022\026\n\016mec" +
-      "hanism_code\030\001 \001(\t\"B\n$GetConsultationReco" +
-      "rdsNumberResponse\022\032\n\022consultation_count\030" +
-      "\001 \001(\003\"\332\001\n\036CheckConsultationOnlineRequest" +
-      "\022\027\n\017consultation_id\030\001 \001(\t\022\026\n\016mechanism_c" +
-      "ode\030\002 \001(\t\022\026\n\016mechanism_name\030\003 \001(\t\022,\n\017log" +
-      "in_user_info\030\004 \001(\0132\023.gaea.LoginUserInfo\022" +
-      "\034\n\024apply_mechanism_code\030\005 \001(\t\022#\n\033consult" +
-      "ation_mechanism_code\030\006 \001(\t\"Y\n\037CheckConsu" +
-      "ltationOnlineResponse\022\021\n\tis_online\030\001 \001(\t" +
-      "\022\016\n\006status\030\002 \001(\t\022\023\n\013im_group_id\030\003 \001(\t2\234\025" +
-      "\n\031RemoteConsultationService\022\217\001\n\027ApplyRem" +
-      "oteConsultation\022$.gaea.RemoteConsultatio" +
-      "nApplyRequest\032%.gaea.RemoteConsultationA" +
-      "pplyResponse\"\'\202\323\344\223\002!\"\034/v1/remoteConsulta" +
-      "tion/apply:\001*\022\246\001\n\031GetConsultationMechani" +
-      "sms\022&.gaea.GetConsultationMechanismsRequ" +
-      "est\032\'.gaea.RemoteConsultationOrgListResp" +
-      "onse\"8\202\323\344\223\0022\0220/v1/remoteConsultation/get" +
-      "ConsultationMechanisms\022\212\001\n\022GetApplyMecha" +
-      "nisms\022\037.gaea.GetApplyMechanismsRequest\032 " +
-      ".gaea.GetApplyMechanismsResponse\"1\202\323\344\223\002+" +
-      "\022)/v1/remoteConsultation/getApplyMechani" +
-      "sms\022\206\001\n\021GetMedicalRecords\022\036.gaea.GetMedi" +
-      "calRecordsRequest\032\037.gaea.GetMedicalRecor" +
-      "dsResponse\"0\202\323\344\223\002*\022(/v1/remoteConsultati" +
-      "on/getMedicalRecords\022\223\001\n\030RevokeRemoteCon" +
-      "sultation\022%.gaea.RevokeRemoteConsultatio" +
-      "nRequest\032&.gaea.RevokeRemoteConsultation" +
-      "Response\"(\202\323\344\223\002\"\"\035/v1/remoteConsultation" +
-      "/revoke:\001*\022\251\001\n\026PageApplyConsultations\022-." +
-      "gaea.ApplyRemoteConsultationPageQueryReq" +
-      "uest\032).gaea.ApplyRemoteConsultationPageR" +
-      "esponse\"5\202\323\344\223\002/\022-/v1/remoteConsultation/" +
-      "pageApplyConsultations\022\311\001\n\036PageParticipa" +
-      "tingConsultations\0225.gaea.ParticipatingRe" +
-      "moteConsultationPageQueryRequest\0321.gaea." +
-      "ParticipatingRemoteConsultationPageRespo" +
-      "nse\"=\202\323\344\223\0027\0225/v1/remoteConsultation/page" +
-      "ParticipatingConsultations\022\263\001\n\027SmsRemind" +
-      "ApplyMechanism\022$.gaea.SmsRemindApplyMech" +
-      "anismRequest\032%.gaea.SmsRemindApplyMechan" +
-      "ismResponse\"K\202\323\344\223\002E\"@/v1/remoteConsultat" +
-      "ion/smsRemindApplyMechanism/{consultatio" +
-      "n_id}:\001*\022\276\001\n\033ExistUnfinishedConsultation" +
-      "\022(.gaea.ExistUnfinishedConsultationReque" +
-      "st\032).gaea.ExistUnfinishedConsultationRes" +
-      "ponse\"J\202\323\344\223\002D\022B/v1/remoteConsultation/ex" +
-      "istUnfinishedConsultation/{outpatient_no" +
-      "}\022\270\001\n\031IsSentConsultationSummary\022&.gaea.I" +
-      "sSentConsultationSummaryRequest\032\'.gaea.I" +
-      "sSentConsultationSummaryResponse\"J\202\323\344\223\002D" +
-      "\022B/v1/remoteConsultation/isSentConsultat" +
-      "ionSummary/{consultation_id}\022~\n\017GetApply" +
-      "Doctors\022\034.gaea.GetApplyDoctorsRequest\032\035." +
-      "gaea.GetApplyDoctorsResponse\".\202\323\344\223\002(\022&/v" +
-      "1/remoteConsultation/getApplyDoctors\022\242\001\n" +
-      "\030GetConsultationBasicInfo\022%.gaea.GetCons" +
-      "ultationBasicInfoRequest\032&.gaea.GetConsu" +
-      "ltationBasicInfoResponse\"7\202\323\344\223\0021\022//v1/re" +
-      "moteConsultation/getConsultationBasicInf" +
-      "o\022\226\001\n\025GetConsultationDetail\022\".gaea.GetCo" +
-      "nsultationDetailRequest\032#.gaea.GetConsul" +
-      "tationDetailResponse\"4\202\323\344\223\002.\022,/v1/remote" +
-      "Consultation/getConsultationDetail\022\326\001\n%G" +
-      "etConsultationInvitationNotification\0222.g" +
-      "aea.GetConsultationInvitationNotificatio" +
-      "nRequest\0323.gaea.GetConsultationInvitatio" +
-      "nNotificationResponse\"D\202\323\344\223\002>\022</v1/remot" +
-      "eConsultation/getConsultationInvitationN" +
-      "otification\022\262\001\n\034GetConsultationRecordsNu" +
-      "mber\022).gaea.GetConsultationRecordsNumber" +
-      "Request\032*.gaea.GetConsultationRecordsNum" +
-      "berResponse\";\202\323\344\223\0025\0223/v1/remoteConsultat" +
-      "ion/getConsultationRecordsNumber\022\241\001\n\027Che" +
-      "ckConsultationOnline\022$.gaea.CheckConsult" +
-      "ationOnlineRequest\032%.gaea.CheckConsultat" +
-      "ionOnlineResponse\"9\202\323\344\223\0023\"./v1/remoteCon" +
-      "sultation/checkConsultationOnline:\001*BB\n\004" +
-      "gaeaB\022RemoteConsultationZ&gitlab.yzygs.c" +
-      "om/physician/idl/go/gaeab\006proto3"
+      "O\"\227\001\n\037GetConsultationBasicInfoRequest\022\025\n" +
+      "\routpatient_no\030\001 \001(\t\022\026\n\016mechanism_code\030\002" +
+      " \001(\t\022\027\n\017consultation_id\030\003 \001(\t\022,\n\017login_u" +
+      "ser_info\030\004 \001(\0132\023.gaea.LoginUserInfo\"\331\003\n " +
+      "GetConsultationBasicInfoResponse\022\n\n\002id\030\001" +
+      " \001(\005\022\027\n\017consultation_id\030\002 \001(\t\022\023\n\013im_grou" +
+      "p_id\030\003 \001(\t\022\034\n\024apply_mechanism_code\030\004 \001(\t" +
+      "\022\034\n\024apply_mechanism_name\030\005 \001(\t\022#\n\033consul" +
+      "tation_mechanism_code\030\006 \001(\t\022$\n\034consultat" +
+      "ion_mechanism_names\030\007 \001(\t\022\027\n\017apply_docto" +
+      "r_id\030\010 \001(\t\022\031\n\021apply_doctor_name\030\t \001(\t\022\022\n" +
+      "\napply_time\030\n \001(\t\022\016\n\006status\030\013 \001(\005\022\023\n\013sta" +
+      "tus_name\030\014 \001(\t\022\030\n\020revoke_doctor_id\030\r \001(\t" +
+      "\022\032\n\022revoke_doctor_name\030\016 \001(\t\022\025\n\rrevoke_r" +
+      "eason\030\017 \001(\t\022\023\n\013revoke_time\030\020 \001(\t\022\024\n\014is_i" +
+      "nitiator\030\021 \001(\005\022\017\n\007is_join\030\022 \001(\005\"O\n\034GetCo" +
+      "nsultationDetailRequest\022\027\n\017consultation_" +
+      "id\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t\"\203\n\n\035Get" +
+      "ConsultationDetailResponse\022\n\n\002id\030\001 \001(\005\022\027" +
+      "\n\017consultation_id\030\002 \001(\t\022\023\n\013im_group_id\030\003" +
+      " \001(\t\022\014\n\004name\030\004 \001(\t\022\016\n\006gender\030\005 \001(\005\022\020\n\010bi" +
+      "rthday\030\006 \001(\t\022\013\n\003age\030\007 \001(\005\022\016\n\006height\030\010 \001(" +
+      "\002\022\016\n\006weight\030\t \001(\002\022\r\n\005phone\030\n \001(\t\022\023\n\013temp" +
+      "erature\030\013 \001(\002\022\023\n\013blood_sugar\030\014 \001(\002\022\031\n\021sy" +
+      "stolic_pressure\030\r \001(\005\022\032\n\022diastolic_press" +
+      "ure\030\016 \001(\005\022\016\n\006breath\030\017 \001(\005\022 \n\030diagnosis_t" +
+      "reatment_sign\030\020 \001(\005\022\030\n\020onset_solar_term\030" +
+      "\021 \001(\t\022!\n\031treatment_recommendations\030\022 \001(\t" +
+      "\022\016\n\006doctor\030\023 \001(\t\022\027\n\017chief_complaint\030\024 \001(" +
+      "\t\022\037\n\027current_medical_history\030\025 \001(\t\022\024\n\014pa" +
+      "st_history\030\026 \001(\t\022\027\n\017pulse_condition\030\027 \001(" +
+      "\t\022\024\n\014tongue_image\030\030 \001(\t\022\022\n\nheart_rate\030\031 " +
+      "\001(\005\022\034\n\024physical_examination\030\032 \001(\t\022\"\n\032wes" +
+      "tern_medicine_diagnosis\030\033 \001(\t\022\"\n\032chinese" +
+      "_medicine_diagnosis\030\034 \001(\t\022\'\n\037chinese_med" +
+      "icine_main_diagnosis\030\035 \001(\t\022\'\n\037western_me" +
+      "dicine_main_diagnosis\030\036 \001(\t\022\035\n\025auxiliary" +
+      "_examination\030\037 \001(\t\022\025\n\rsyndrome_type\030  \001(" +
+      "\t\022\032\n\022therapeutic_method\030! \001(\t\022\022\n\nvisit_t" +
+      "ime\030\" \001(\t\022\016\n\006status\030# \001(\005\022\023\n\013create_time" +
+      "\030$ \001(\t\022\026\n\016mechanism_code\030% \001(\t\022\023\n\013update" +
+      "_time\030& \001(\t\022\025\n\routpatient_id\030\' \001(\t\022\024\n\014in" +
+      "patient_id\030( \001(\t\022\025\n\routpatient_no\030) \001(\t\022" +
+      "\031\n\021medical_record_id\030* \001(\t\022\026\n\016mechanism_" +
+      "name\030+ \001(\t\022\023\n\013doctor_code\030, \001(\t\022\021\n\tmain_" +
+      "suit\030- \001(\t\022\030\n\020operation_status\030. \001(\t\022\023\n\013" +
+      "qibo_status\030/ \001(\t\022\017\n\007dept_id\0300 \001(\t\022\021\n\tde" +
+      "pt_name\0301 \001(\t\022\022\n\ndepartment\0302 \001(\t\022\037\n\027chi" +
+      "ef_complaint_keyword\0303 \001(\t\0222\n\020prescripti" +
+      "onList\0304 \003(\0132\030.gaea.PrescriptionDetail\"\217" +
+      "\006\n\022PrescriptionDetail\022\n\n\002id\030\001 \001(\003\022\031\n\021med" +
+      "ical_record_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\026\n\016ma" +
+      "chining_type\030\004 \001(\t\022\024\n\014dosage_total\030\005 \001(\003" +
+      "\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_frequenc" +
+      "y\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017prescription_no" +
+      "\030\t \001(\t\022\026\n\016mechanism_code\030\n \001(\t\022\023\n\013create" +
+      "_time\030\013 \001(\t\022\023\n\013update_time\030\014 \001(\t\022\027\n\017depa" +
+      "rtment_code\030\r \001(\t\022\027\n\017department_name\030\016 \001" +
+      "(\t\022\031\n\021prescription_type\030\017 \001(\005\022\033\n\023prescri" +
+      "ption_doctor\030\020 \001(\t\022\024\n\014payment_time\030\021 \001(\t" +
+      "\022\025\n\rpayment_state\030\022 \001(\005\022\030\n\020payment_order" +
+      "_no\030\023 \001(\t\022\023\n\013payment_msg\030\024 \001(\t\022\032\n\022prescr" +
+      "iption_state\030\025 \001(\005\022\020\n\010is_agent\030\026 \001(\005\022\025\n\r" +
+      "reject_reason\030\027 \001(\t\022\023\n\013reject_time\030\030 \001(\t" +
+      "\022\023\n\013reject_user\030\031 \001(\t\022\021\n\tcost_type\030\032 \001(\005" +
+      "\022\022\n\naudit_user\030\033 \001(\t\022\022\n\naudit_time\030\034 \001(\t" +
+      "\022\025\n\rdispense_user\030\035 \001(\t\022\025\n\rdispense_time" +
+      "\030\036 \001(\t\022\024\n\014deliver_user\030\037 \001(\t\022\024\n\014deliver_" +
+      "time\030  \001(\t\022\023\n\013total_price\030! \001(\t\022\037\n\005drugs" +
+      "\030\" \003(\0132\020.gaea.DrugDetail\"\365\001\n\nDrugDetail\022" +
+      "\n\n\002id\030\001 \001(\003\022\027\n\017prescription_id\030\002 \001(\003\022\026\n\016" +
+      "center_drug_id\030\003 \001(\t\022\030\n\020center_drug_name" +
+      "\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\022\020\n\010quantity\030\006 \001(\003\022\026" +
+      "\n\016machining_type\030\007 \001(\t\022\032\n\022max_limit_quan" +
+      "tity\030\010 \001(\003\022\020\n\010toxicity\030\t \001(\003\022\023\n\013his_drug" +
+      "_id\030\n \001(\t\022\025\n\rhis_drug_name\030\013 \001(\t\"F\n,GetC" +
+      "onsultationInvitationNotificationRequest" +
+      "\022\026\n\016mechanism_code\030\001 \001(\t\"\211\003\n-GetConsulta" +
+      "tionInvitationNotificationResponse\022\n\n\002id" +
+      "\030\001 \001(\005\022\027\n\017consultation_id\030\002 \001(\t\022\023\n\013im_gr" +
+      "oup_id\030\003 \001(\t\022\034\n\024apply_mechanism_code\030\004 \001" +
+      "(\t\022\034\n\024apply_mechanism_name\030\005 \001(\t\022\024\n\014pati" +
+      "ent_name\030\006 \001(\t\022\027\n\017apply_doctor_id\030\007 \001(\t\022" +
+      "\031\n\021apply_doctor_name\030\010 \001(\t\022\027\n\017patient_ad" +
+      "dress\030\t \001(\t\022\017\n\007id_card\030\n \001(\t\022\027\n\017chief_co" +
+      "mplaint\030\013 \001(\t\022\017\n\007content\030\014 \001(\t\022\025\n\routpat" +
+      "ient_no\030\r \001(\t\022\022\n\npatient_id\030\016 \001(\t\022\031\n\021med" +
+      "ical_record_id\030\017 \001(\t\"=\n#GetConsultationR" +
+      "ecordsNumberRequest\022\026\n\016mechanism_code\030\001 " +
+      "\001(\t\"B\n$GetConsultationRecordsNumberRespo" +
+      "nse\022\032\n\022consultation_count\030\001 \001(\003\"\332\001\n\036Chec" +
+      "kConsultationOnlineRequest\022\027\n\017consultati" +
+      "on_id\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t\022\026\n\016m" +
+      "echanism_name\030\003 \001(\t\022,\n\017login_user_info\030\004" +
+      " \001(\0132\023.gaea.LoginUserInfo\022\034\n\024apply_mecha" +
+      "nism_code\030\005 \001(\t\022#\n\033consultation_mechanis" +
+      "m_code\030\006 \001(\t\"Y\n\037CheckConsultationOnlineR" +
+      "esponse\022\021\n\tis_online\030\001 \001(\t\022\016\n\006status\030\002 \001" +
+      "(\t\022\023\n\013im_group_id\030\003 \001(\t2\234\025\n\031RemoteConsul" +
+      "tationService\022\217\001\n\027ApplyRemoteConsultatio" +
+      "n\022$.gaea.RemoteConsultationApplyRequest\032" +
+      "%.gaea.RemoteConsultationApplyResponse\"\'" +
+      "\202\323\344\223\002!\"\034/v1/remoteConsultation/apply:\001*\022" +
+      "\246\001\n\031GetConsultationMechanisms\022&.gaea.Get" +
+      "ConsultationMechanismsRequest\032\'.gaea.Rem" +
+      "oteConsultationOrgListResponse\"8\202\323\344\223\0022\0220" +
+      "/v1/remoteConsultation/getConsultationMe" +
+      "chanisms\022\212\001\n\022GetApplyMechanisms\022\037.gaea.G" +
+      "etApplyMechanismsRequest\032 .gaea.GetApply" +
+      "MechanismsResponse\"1\202\323\344\223\002+\022)/v1/remoteCo" +
+      "nsultation/getApplyMechanisms\022\206\001\n\021GetMed" +
+      "icalRecords\022\036.gaea.GetMedicalRecordsRequ" +
+      "est\032\037.gaea.GetMedicalRecordsResponse\"0\202\323" +
+      "\344\223\002*\022(/v1/remoteConsultation/getMedicalR" +
+      "ecords\022\223\001\n\030RevokeRemoteConsultation\022%.ga" +
+      "ea.RevokeRemoteConsultationRequest\032&.gae" +
+      "a.RevokeRemoteConsultationResponse\"(\202\323\344\223" +
+      "\002\"\"\035/v1/remoteConsultation/revoke:\001*\022\251\001\n" +
+      "\026PageApplyConsultations\022-.gaea.ApplyRemo" +
+      "teConsultationPageQueryRequest\032).gaea.Ap" +
+      "plyRemoteConsultationPageResponse\"5\202\323\344\223\002" +
+      "/\022-/v1/remoteConsultation/pageApplyConsu" +
+      "ltations\022\311\001\n\036PageParticipatingConsultati" +
+      "ons\0225.gaea.ParticipatingRemoteConsultati" +
+      "onPageQueryRequest\0321.gaea.ParticipatingR" +
+      "emoteConsultationPageResponse\"=\202\323\344\223\0027\0225/" +
+      "v1/remoteConsultation/pageParticipatingC" +
+      "onsultations\022\263\001\n\027SmsRemindApplyMechanism" +
+      "\022$.gaea.SmsRemindApplyMechanismRequest\032%" +
+      ".gaea.SmsRemindApplyMechanismResponse\"K\202" +
+      "\323\344\223\002E\"@/v1/remoteConsultation/smsRemindA" +
+      "pplyMechanism/{consultation_id}:\001*\022\276\001\n\033E" +
+      "xistUnfinishedConsultation\022(.gaea.ExistU" +
+      "nfinishedConsultationRequest\032).gaea.Exis" +
+      "tUnfinishedConsultationResponse\"J\202\323\344\223\002D\022" +
+      "B/v1/remoteConsultation/existUnfinishedC" +
+      "onsultation/{outpatient_no}\022\270\001\n\031IsSentCo" +
+      "nsultationSummary\022&.gaea.IsSentConsultat" +
+      "ionSummaryRequest\032\'.gaea.IsSentConsultat" +
+      "ionSummaryResponse\"J\202\323\344\223\002D\022B/v1/remoteCo" +
+      "nsultation/isSentConsultationSummary/{co" +
+      "nsultation_id}\022~\n\017GetApplyDoctors\022\034.gaea" +
+      ".GetApplyDoctorsRequest\032\035.gaea.GetApplyD" +
+      "octorsResponse\".\202\323\344\223\002(\022&/v1/remoteConsul" +
+      "tation/getApplyDoctors\022\242\001\n\030GetConsultati" +
+      "onBasicInfo\022%.gaea.GetConsultationBasicI" +
+      "nfoRequest\032&.gaea.GetConsultationBasicIn" +
+      "foResponse\"7\202\323\344\223\0021\022//v1/remoteConsultati" +
+      "on/getConsultationBasicInfo\022\226\001\n\025GetConsu" +
+      "ltationDetail\022\".gaea.GetConsultationDeta" +
+      "ilRequest\032#.gaea.GetConsultationDetailRe" +
+      "sponse\"4\202\323\344\223\002.\022,/v1/remoteConsultation/g" +
+      "etConsultationDetail\022\326\001\n%GetConsultation" +
+      "InvitationNotification\0222.gaea.GetConsult" +
+      "ationInvitationNotificationRequest\0323.gae" +
+      "a.GetConsultationInvitationNotificationR" +
+      "esponse\"D\202\323\344\223\002>\022</v1/remoteConsultation/" +
+      "getConsultationInvitationNotification\022\262\001" +
+      "\n\034GetConsultationRecordsNumber\022).gaea.Ge" +
+      "tConsultationRecordsNumberRequest\032*.gaea" +
+      ".GetConsultationRecordsNumberResponse\";\202" +
+      "\323\344\223\0025\0223/v1/remoteConsultation/getConsult" +
+      "ationRecordsNumber\022\241\001\n\027CheckConsultation" +
+      "Online\022$.gaea.CheckConsultationOnlineReq" +
+      "uest\032%.gaea.CheckConsultationOnlineRespo" +
+      "nse\"9\202\323\344\223\0023\"./v1/remoteConsultation/chec" +
+      "kConsultationOnline:\001*BB\n\004gaeaB\022RemoteCo" +
+      "nsultationZ&gitlab.yzygs.com/physician/i" +
+      "dl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -60439,7 +60588,7 @@ public final class RemoteConsultation {
     internal_static_gaea_GetConsultationBasicInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_GetConsultationBasicInfoRequest_descriptor,
-        new java.lang.String[] { "OutpatientNo", "MechanismCode", "LoginUserInfo", });
+        new java.lang.String[] { "OutpatientNo", "MechanismCode", "ConsultationId", "LoginUserInfo", });
     internal_static_gaea_GetConsultationBasicInfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(31);
     internal_static_gaea_GetConsultationBasicInfoResponse_fieldAccessorTable = new
