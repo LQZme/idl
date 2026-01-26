@@ -959,6 +959,9 @@
         },
         "im_group_id": {
           "type": "string"
+        },
+        "status_name": {
+          "type": "string"
         }
       }
     },

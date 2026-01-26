@@ -37415,6 +37415,9 @@
 				"status": {
 					"format": "int32",
 					"type": "integer"
+				},
+				"status_name": {
+					"type": "string"
 				}
 			},
 			"type": "object"
