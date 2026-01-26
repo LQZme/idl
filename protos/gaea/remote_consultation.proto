@@ -295,7 +295,7 @@ message ApplyRemoteConsultationPageResp {
   string status_desc = 16;
   // 撤销原因拼接
   string revoke_reason_concat = 17;
-  // 当前医生加入状态（1:未加入,2:已加入）
+  // 当前医生加入状态（1:已加入,2:未加入)
   int32 join_status = 18;
 }
 
@@ -351,7 +351,7 @@ message ParticipatingRemoteConsultationPageResp {
   string status_desc = 16;
   // 撤销原因拼接
   string revoke_reason_concat = 17;
-  // 当前医生加入状态（1:未加入,2:已加入）
+  // 当前医生加入状态（1:已加入,2:未加入)
   int32 join_status = 18;
 }
 
@@ -419,7 +419,8 @@ message GetApplyDoctorsResponse {
 message GetConsultationBasicInfoRequest {
   string outpatient_no = 1;
   string mechanism_code = 2;
-  LoginUserInfo login_user_info = 3;
+  string consultation_id = 3;
+  LoginUserInfo login_user_info = 4;
 }
 
 // 会诊基本信息相应

@@ -37250,7 +37250,7 @@
 				},
 				"join_status": {
 					"format": "int32",
-					"title": "当前医生加入状态（1:未加入,2:已加入）",
+					"title": "当前医生加入状态（1:已加入,2:未加入)",
 					"type": "integer"
 				},
 				"mechanism_code": {
@@ -39903,7 +39903,7 @@
 				},
 				"join_status": {
 					"format": "int32",
-					"title": "当前医生加入状态（1:未加入,2:已加入）",
+					"title": "当前医生加入状态（1:已加入,2:未加入)",
 					"type": "integer"
 				},
 				"mechanism_code": {
