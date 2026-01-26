@@ -973,6 +973,6 @@ message CheckConsultationOnlineRequest {
 }
 message CheckConsultationOnlineResponse {
   string is_online = 1;
-  string status = 2;
+  int32 status = 2;
   string im_group_id = 3;
 }
