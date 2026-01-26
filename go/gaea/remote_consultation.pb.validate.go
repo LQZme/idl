@@ -3801,6 +3801,8 @@ func (m *GetConsultationBasicInfoRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for ConsultationId
+
 	if all {
 		switch v := interface{}(m.GetLoginUserInfo()).(type) {
 		case interface{ ValidateAll() error }:

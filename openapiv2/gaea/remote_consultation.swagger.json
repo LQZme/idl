@@ -252,6 +252,12 @@
             "type": "string"
           },
           {
+            "name": "consultation_id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
             "name": "login_user_info.login_doctor_id",
             "description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
             "in": "query",

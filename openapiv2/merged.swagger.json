@@ -22499,6 +22499,12 @@
 						"type": "string"
 					},
 					{
+						"in": "query",
+						"name": "consultation_id",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "当前登录用户的医生ID（区别于前端传入的医生ID）",
 						"in": "query",
 						"name": "login_user_info.login_doctor_id",
