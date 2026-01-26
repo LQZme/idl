@@ -419,7 +419,8 @@ message GetApplyDoctorsResponse {
 message GetConsultationBasicInfoRequest {
   string outpatient_no = 1;
   string mechanism_code = 2;
-  LoginUserInfo login_user_info = 3;
+  string consultation_id = 3;
+  LoginUserInfo login_user_info = 4;
 }
 
 // 会诊基本信息相应
