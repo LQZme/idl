@@ -405,6 +405,8 @@ func (m *Prescription) validate(all bool) error {
 
 	// no validation rules for OutpatientNo
 
+	// no validation rules for MechanismType
+
 	if len(errors) > 0 {
 		return PrescriptionMultiError(errors)
 	}

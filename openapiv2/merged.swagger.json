@@ -12988,6 +12988,39 @@
 				]
 			}
 		},
+		"/v1/getPharmacyDepartmentList": {
+			"post": {
+				"operationId": "DepartmentService_GetPharmacyDepartmentList",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaPharmacyDepartmentRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaPharmacyDepartmentResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "提交审核",
+				"tags": [
+					"DepartmentService"
+				]
+			}
+		},
 		"/v1/get_check_config": {
 			"get": {
 				"operationId": "MechanismModelConfigService_GetCheckConfig",
@@ -36496,6 +36529,76 @@
 			},
 			"type": "object"
 		},
+		"gaeaPharmacyDepartment": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"department_code": {
+					"title": "科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "科室ID",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态， 1启用  -1停用",
+					"type": "integer"
+				},
+				"update_time": {
+					"title": "修改时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaPharmacyDepartmentRequest": {
+			"properties": {
+				"attributes_code": {
+					"title": "科室属性code",
+					"type": "string"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历ID",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaPharmacyDepartmentResponse": {
+			"properties": {
+				"departmentVOList": {
+					"items": {
+						"$ref": "#/definitions/gaeaPharmacyDepartment",
+						"type": "object"
+					},
+					"title": "药房科室信息",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaPrescription": {
 			"properties": {
 				"cost_type": {
@@ -36563,6 +36666,11 @@
 				"mechanism_code": {
 					"title": "机构代码",
 					"type": "string"
+				},
+				"mechanism_type": {
+					"format": "int32",
+					"title": "机构类型：1-下游机构，2-上游机构",
+					"type": "integer"
 				},
 				"medical_record_id": {
 					"format": "int64",
@@ -36678,6 +36786,11 @@
 				"mechanism_code": {
 					"title": "机构代码",
 					"type": "string"
+				},
+				"mechanism_type": {
+					"format": "int32",
+					"title": "机构类型：1-下游机构，2-上游机构",
+					"type": "integer"
 				},
 				"medical_record_id": {
 					"format": "int64",

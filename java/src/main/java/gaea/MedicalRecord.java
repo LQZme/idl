@@ -4603,6 +4603,16 @@ public final class MedicalRecord {
      */
     com.google.protobuf.ByteString
         getOutpatientNoBytes();
+
+    /**
+     * <pre>
+     * 机构类型：1-下游机构，2-上游机构
+     * </pre>
+     *
+     * <code>int32 mechanism_type = 23;</code>
+     * @return The mechanismType.
+     */
+    int getMechanismType();
   }
   /**
    * Protobuf type {@code gaea.Prescription}
@@ -5342,6 +5352,21 @@ public final class MedicalRecord {
       }
     }
 
+    public static final int MECHANISM_TYPE_FIELD_NUMBER = 23;
+    private int mechanismType_ = 0;
+    /**
+     * <pre>
+     * 机构类型：1-下游机构，2-上游机构
+     * </pre>
+     *
+     * <code>int32 mechanism_type = 23;</code>
+     * @return The mechanismType.
+     */
+    @java.lang.Override
+    public int getMechanismType() {
+      return mechanismType_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5421,6 +5446,9 @@ public final class MedicalRecord {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 22, outpatientNo_);
+      }
+      if (mechanismType_ != 0) {
+        output.writeInt32(23, mechanismType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -5509,6 +5537,10 @@ public final class MedicalRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(22, outpatientNo_);
       }
+      if (mechanismType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(23, mechanismType_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5568,6 +5600,8 @@ public final class MedicalRecord {
           .equals(other.getPrescriptionNo())) return false;
       if (!getOutpatientNo()
           .equals(other.getOutpatientNo())) return false;
+      if (getMechanismType()
+          != other.getMechanismType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5631,6 +5665,8 @@ public final class MedicalRecord {
       hash = (53 * hash) + getPrescriptionNo().hashCode();
       hash = (37 * hash) + OUTPATIENTNO_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientNo().hashCode();
+      hash = (37 * hash) + MECHANISM_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5790,6 +5826,7 @@ public final class MedicalRecord {
         isEndConsult_ = false;
         prescriptionNo_ = "";
         outpatientNo_ = "";
+        mechanismType_ = 0;
         return this;
       }
 
@@ -5898,6 +5935,9 @@ public final class MedicalRecord {
         }
         if (((from_bitField0_ & 0x00200000) != 0)) {
           result.outpatientNo_ = outpatientNo_;
+        }
+        if (((from_bitField0_ & 0x00400000) != 0)) {
+          result.mechanismType_ = mechanismType_;
         }
       }
 
@@ -6054,6 +6094,9 @@ public final class MedicalRecord {
           bitField0_ |= 0x00200000;
           onChanged();
         }
+        if (other.getMechanismType() != 0) {
+          setMechanismType(other.getMechanismType());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -6198,6 +6241,11 @@ public final class MedicalRecord {
                 bitField0_ |= 0x00200000;
                 break;
               } // case 178
+              case 184: {
+                mechanismType_ = input.readInt32();
+                bitField0_ |= 0x00400000;
+                break;
+              } // case 184
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7915,6 +7963,50 @@ public final class MedicalRecord {
         checkByteStringIsUtf8(value);
         outpatientNo_ = value;
         bitField0_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+
+      private int mechanismType_ ;
+      /**
+       * <pre>
+       * 机构类型：1-下游机构，2-上游机构
+       * </pre>
+       *
+       * <code>int32 mechanism_type = 23;</code>
+       * @return The mechanismType.
+       */
+      @java.lang.Override
+      public int getMechanismType() {
+        return mechanismType_;
+      }
+      /**
+       * <pre>
+       * 机构类型：1-下游机构，2-上游机构
+       * </pre>
+       *
+       * <code>int32 mechanism_type = 23;</code>
+       * @param value The mechanismType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismType(int value) {
+
+        mechanismType_ = value;
+        bitField0_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构类型：1-下游机构，2-上游机构
+       * </pre>
+       *
+       * <code>int32 mechanism_type = 23;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismType() {
+        bitField0_ = (bitField0_ & ~0x00400000);
+        mechanismType_ = 0;
         onChanged();
         return this;
       }
@@ -11195,7 +11287,7 @@ public final class MedicalRecord {
       "\n\014audit_remark\030\017 \001(\t\022-\n\021prescription_lis" +
       "t\030\020 \003(\0132\022.gaea.Prescription\022\034\n\024audit_mec" +
       "hanism_name\030\021 \001(\t\022\026\n\016operation_type\030\022 \001(" +
-      "\005\"\026\n\024SubmitReviewResponse\"\371\003\n\014Prescripti" +
+      "\005\"\026\n\024SubmitReviewResponse\"\221\004\n\014Prescripti" +
       "on\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(" +
       "\003\022\014\n\004name\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\005\022" +
       "\024\n\014dosage_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 " +
@@ -11208,29 +11300,29 @@ public final class MedicalRecord {
       "pdater\030\021 \001(\t\022\021\n\tcost_type\030\022 \001(\005\022\035\n\005drugs" +
       "\030\023 \003(\0132\016.gaea.DrugInfo\022\026\n\016is_end_consult" +
       "\030\024 \001(\010\022\027\n\017prescription_no\030\025 \001(\t\022\024\n\014outpa" +
-      "tientNo\030\026 \001(\t\" \n\022RevokeAuditRequest\022\n\n\002i" +
-      "d\030\001 \001(\003\"\025\n\023RevokeAuditResponse\"X\n\031AuditM" +
-      "edicalRecordRequest\022\n\n\002id\030\001 \001(\003\022\024\n\014audit" +
-      "_status\030\002 \001(\t\022\031\n\021audit_fail_reason\030\003 \001(\t" +
-      "\"\034\n\032AuditMedicalRecordResponse\"J\n$Operat" +
-      "ionUpstreamPrescriptionRequest\022\n\n\002id\030\001 \001" +
-      "(\003\022\026\n\016operation_type\030\002 \001(\003\"\'\n%OperationU" +
-      "pstreamPrescriptionResponse2\377\003\n\024MedicalR" +
-      "ecordService\022b\n\014SubmitReview\022\031.gaea.Subm" +
-      "itReviewRequest\032\032.gaea.SubmitReviewRespo" +
-      "nse\"\033\202\323\344\223\002\025\"\020/v1/submitReview:\001*\022^\n\013Revo" +
-      "keAudit\022\030.gaea.RevokeAuditRequest\032\031.gaea" +
-      ".RevokeAuditResponse\"\032\202\323\344\223\002\024\"\017/v1/revoke" +
-      "Audit:\001*\022z\n\022AuditMedicalRecord\022\037.gaea.Au" +
-      "ditMedicalRecordRequest\032 .gaea.AuditMedi" +
-      "calRecordResponse\"!\202\323\344\223\002\033\"\026/v1/auditMedi" +
-      "calRecord:\001*\022\246\001\n\035operationUpstreamPrescr" +
-      "iption\022*.gaea.OperationUpstreamPrescript" +
-      "ionRequest\032+.gaea.OperationUpstreamPresc" +
-      "riptionResponse\",\202\323\344\223\002&\"!/v1/operationUp" +
-      "streamPrescription:\001*B=\n\004gaeaB\rMedicalRe" +
-      "cordZ&gitlab.yzygs.com/physician/idl/go/" +
-      "gaeab\006proto3"
+      "tientNo\030\026 \001(\t\022\026\n\016mechanism_type\030\027 \001(\005\" \n" +
+      "\022RevokeAuditRequest\022\n\n\002id\030\001 \001(\003\"\025\n\023Revok" +
+      "eAuditResponse\"X\n\031AuditMedicalRecordRequ" +
+      "est\022\n\n\002id\030\001 \001(\003\022\024\n\014audit_status\030\002 \001(\t\022\031\n" +
+      "\021audit_fail_reason\030\003 \001(\t\"\034\n\032AuditMedical" +
+      "RecordResponse\"J\n$OperationUpstreamPresc" +
+      "riptionRequest\022\n\n\002id\030\001 \001(\003\022\026\n\016operation_" +
+      "type\030\002 \001(\003\"\'\n%OperationUpstreamPrescript" +
+      "ionResponse2\377\003\n\024MedicalRecordService\022b\n\014" +
+      "SubmitReview\022\031.gaea.SubmitReviewRequest\032" +
+      "\032.gaea.SubmitReviewResponse\"\033\202\323\344\223\002\025\"\020/v1" +
+      "/submitReview:\001*\022^\n\013RevokeAudit\022\030.gaea.R" +
+      "evokeAuditRequest\032\031.gaea.RevokeAuditResp" +
+      "onse\"\032\202\323\344\223\002\024\"\017/v1/revokeAudit:\001*\022z\n\022Audi" +
+      "tMedicalRecord\022\037.gaea.AuditMedicalRecord" +
+      "Request\032 .gaea.AuditMedicalRecordRespons" +
+      "e\"!\202\323\344\223\002\033\"\026/v1/auditMedicalRecord:\001*\022\246\001\n" +
+      "\035operationUpstreamPrescription\022*.gaea.Op" +
+      "erationUpstreamPrescriptionRequest\032+.gae" +
+      "a.OperationUpstreamPrescriptionResponse\"" +
+      ",\202\323\344\223\002&\"!/v1/operationUpstreamPrescripti" +
+      "on:\001*B=\n\004gaeaB\rMedicalRecordZ&gitlab.yzy" +
+      "gs.com/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11256,7 +11348,7 @@ public final class MedicalRecord {
     internal_static_gaea_Prescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_Prescription_descriptor,
-        new java.lang.String[] { "Id", "MedicalRecordId", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", "DepartmentCode", "DepartmentName", "PrescriptionType", "PrescriptionDoctor", "PrescriptionState", "IsAgent", "MechanismCode", "Creator", "Updater", "CostType", "Drugs", "IsEndConsult", "PrescriptionNo", "OutpatientNo", });
+        new java.lang.String[] { "Id", "MedicalRecordId", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", "DepartmentCode", "DepartmentName", "PrescriptionType", "PrescriptionDoctor", "PrescriptionState", "IsAgent", "MechanismCode", "Creator", "Updater", "CostType", "Drugs", "IsEndConsult", "PrescriptionNo", "OutpatientNo", "MechanismType", });
     internal_static_gaea_RevokeAuditRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_gaea_RevokeAuditRequest_fieldAccessorTable = new
