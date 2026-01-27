@@ -132,6 +132,8 @@ message Prescription {
   string prescription_no = 21;
   // 门诊流水号
   string outpatientNo = 22;
+  // 机构类型：1-下游机构，2-上游机构
+  int32 mechanism_type = 23;
 }
 
 message RevokeAuditRequest {
