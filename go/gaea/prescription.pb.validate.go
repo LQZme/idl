@@ -764,6 +764,8 @@ func (m *PrescriptionInfo) validate(all bool) error {
 
 	}
 
+	// no validation rules for MechanismType
+
 	if len(errors) > 0 {
 		return PrescriptionInfoMultiError(errors)
 	}

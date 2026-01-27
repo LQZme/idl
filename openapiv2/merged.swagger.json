@@ -40779,6 +40779,11 @@
 					"title": "机构code",
 					"type": "string"
 				},
+				"mechanism_type": {
+					"format": "int32",
+					"title": "机构类型：1-下游机构，2-上游机构",
+					"type": "integer"
+				},
 				"medical_record_id": {
 					"format": "int64",
 					"title": "病历id",
