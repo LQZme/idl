@@ -345,6 +345,11 @@
         "outpatientNo": {
           "type": "string",
           "title": "门诊流水号"
+        },
+        "mechanism_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "机构类型：1-下游机构，2-上游机构"
         }
       }
     },
