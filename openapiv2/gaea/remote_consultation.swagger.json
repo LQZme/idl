@@ -962,6 +962,10 @@
         },
         "status_name": {
           "type": "string"
+        },
+        "is_join": {
+          "type": "integer",
+          "format": "int32"
         }
       }
     },

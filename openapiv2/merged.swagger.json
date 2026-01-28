@@ -37442,6 +37442,10 @@
 				"im_group_id": {
 					"type": "string"
 				},
+				"is_join": {
+					"format": "int32",
+					"type": "integer"
+				},
 				"is_online": {
 					"type": "string"
 				},

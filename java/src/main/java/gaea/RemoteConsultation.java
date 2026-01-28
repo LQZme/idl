@@ -59116,6 +59116,12 @@ public final class RemoteConsultation {
      */
     com.google.protobuf.ByteString
         getStatusNameBytes();
+
+    /**
+     * <code>int32 is_join = 5;</code>
+     * @return The isJoin.
+     */
+    int getIsJoin();
   }
   /**
    * Protobuf type {@code gaea.CheckConsultationOnlineResponse}
@@ -59283,6 +59289,17 @@ public final class RemoteConsultation {
       }
     }
 
+    public static final int IS_JOIN_FIELD_NUMBER = 5;
+    private int isJoin_ = 0;
+    /**
+     * <code>int32 is_join = 5;</code>
+     * @return The isJoin.
+     */
+    @java.lang.Override
+    public int getIsJoin() {
+      return isJoin_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -59309,6 +59326,9 @@ public final class RemoteConsultation {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(statusName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, statusName_);
       }
+      if (isJoin_ != 0) {
+        output.writeInt32(5, isJoin_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -59330,6 +59350,10 @@ public final class RemoteConsultation {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(statusName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, statusName_);
+      }
+      if (isJoin_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, isJoin_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -59354,6 +59378,8 @@ public final class RemoteConsultation {
           .equals(other.getImGroupId())) return false;
       if (!getStatusName()
           .equals(other.getStatusName())) return false;
+      if (getIsJoin()
+          != other.getIsJoin()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -59373,6 +59399,8 @@ public final class RemoteConsultation {
       hash = (53 * hash) + getImGroupId().hashCode();
       hash = (37 * hash) + STATUS_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getStatusName().hashCode();
+      hash = (37 * hash) + IS_JOIN_FIELD_NUMBER;
+      hash = (53 * hash) + getIsJoin();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -59508,6 +59536,7 @@ public final class RemoteConsultation {
         status_ = 0;
         imGroupId_ = "";
         statusName_ = "";
+        isJoin_ = 0;
         return this;
       }
 
@@ -59552,6 +59581,9 @@ public final class RemoteConsultation {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.statusName_ = statusName_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.isJoin_ = isJoin_;
         }
       }
 
@@ -59617,6 +59649,9 @@ public final class RemoteConsultation {
           bitField0_ |= 0x00000008;
           onChanged();
         }
+        if (other.getIsJoin() != 0) {
+          setIsJoin(other.getIsJoin());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -59663,6 +59698,11 @@ public final class RemoteConsultation {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 40: {
+                isJoin_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -59924,6 +59964,38 @@ public final class RemoteConsultation {
         checkByteStringIsUtf8(value);
         statusName_ = value;
         bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private int isJoin_ ;
+      /**
+       * <code>int32 is_join = 5;</code>
+       * @return The isJoin.
+       */
+      @java.lang.Override
+      public int getIsJoin() {
+        return isJoin_;
+      }
+      /**
+       * <code>int32 is_join = 5;</code>
+       * @param value The isJoin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsJoin(int value) {
+
+        isJoin_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 is_join = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsJoin() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        isJoin_ = 0;
         onChanged();
         return this;
       }
@@ -60395,79 +60467,80 @@ public final class RemoteConsultation {
       "echanism_name\030\003 \001(\t\022,\n\017login_user_info\030\004" +
       " \001(\0132\023.gaea.LoginUserInfo\022\034\n\024apply_mecha" +
       "nism_code\030\005 \001(\t\022#\n\033consultation_mechanis" +
-      "m_code\030\006 \001(\t\"n\n\037CheckConsultationOnlineR" +
+      "m_code\030\006 \001(\t\"\177\n\037CheckConsultationOnlineR" +
       "esponse\022\021\n\tis_online\030\001 \001(\t\022\016\n\006status\030\002 \001" +
       "(\005\022\023\n\013im_group_id\030\003 \001(\t\022\023\n\013status_name\030\004" +
-      " \001(\t2\234\025\n\031RemoteConsultationService\022\217\001\n\027A" +
-      "pplyRemoteConsultation\022$.gaea.RemoteCons" +
-      "ultationApplyRequest\032%.gaea.RemoteConsul" +
-      "tationApplyResponse\"\'\202\323\344\223\002!\"\034/v1/remoteC" +
-      "onsultation/apply:\001*\022\246\001\n\031GetConsultation" +
-      "Mechanisms\022&.gaea.GetConsultationMechani" +
-      "smsRequest\032\'.gaea.RemoteConsultationOrgL" +
-      "istResponse\"8\202\323\344\223\0022\0220/v1/remoteConsultat" +
-      "ion/getConsultationMechanisms\022\212\001\n\022GetApp" +
-      "lyMechanisms\022\037.gaea.GetApplyMechanismsRe" +
-      "quest\032 .gaea.GetApplyMechanismsResponse\"" +
-      "1\202\323\344\223\002+\022)/v1/remoteConsultation/getApply" +
-      "Mechanisms\022\206\001\n\021GetMedicalRecords\022\036.gaea." +
-      "GetMedicalRecordsRequest\032\037.gaea.GetMedic" +
-      "alRecordsResponse\"0\202\323\344\223\002*\022(/v1/remoteCon" +
-      "sultation/getMedicalRecords\022\223\001\n\030RevokeRe" +
-      "moteConsultation\022%.gaea.RevokeRemoteCons" +
-      "ultationRequest\032&.gaea.RevokeRemoteConsu" +
-      "ltationResponse\"(\202\323\344\223\002\"\"\035/v1/remoteConsu" +
-      "ltation/revoke:\001*\022\251\001\n\026PageApplyConsultat" +
-      "ions\022-.gaea.ApplyRemoteConsultationPageQ" +
-      "ueryRequest\032).gaea.ApplyRemoteConsultati" +
-      "onPageResponse\"5\202\323\344\223\002/\022-/v1/remoteConsul" +
-      "tation/pageApplyConsultations\022\311\001\n\036PagePa" +
-      "rticipatingConsultations\0225.gaea.Particip" +
-      "atingRemoteConsultationPageQueryRequest\032" +
-      "1.gaea.ParticipatingRemoteConsultationPa" +
-      "geResponse\"=\202\323\344\223\0027\0225/v1/remoteConsultati" +
-      "on/pageParticipatingConsultations\022\263\001\n\027Sm" +
-      "sRemindApplyMechanism\022$.gaea.SmsRemindAp" +
-      "plyMechanismRequest\032%.gaea.SmsRemindAppl" +
-      "yMechanismResponse\"K\202\323\344\223\002E\"@/v1/remoteCo" +
-      "nsultation/smsRemindApplyMechanism/{cons" +
-      "ultation_id}:\001*\022\276\001\n\033ExistUnfinishedConsu" +
-      "ltation\022(.gaea.ExistUnfinishedConsultati" +
-      "onRequest\032).gaea.ExistUnfinishedConsulta" +
-      "tionResponse\"J\202\323\344\223\002D\022B/v1/remoteConsulta" +
-      "tion/existUnfinishedConsultation/{outpat" +
-      "ient_no}\022\270\001\n\031IsSentConsultationSummary\022&" +
-      ".gaea.IsSentConsultationSummaryRequest\032\'" +
-      ".gaea.IsSentConsultationSummaryResponse\"" +
-      "J\202\323\344\223\002D\022B/v1/remoteConsultation/isSentCo" +
-      "nsultationSummary/{consultation_id}\022~\n\017G" +
-      "etApplyDoctors\022\034.gaea.GetApplyDoctorsReq" +
-      "uest\032\035.gaea.GetApplyDoctorsResponse\".\202\323\344" +
-      "\223\002(\022&/v1/remoteConsultation/getApplyDoct" +
-      "ors\022\242\001\n\030GetConsultationBasicInfo\022%.gaea." +
-      "GetConsultationBasicInfoRequest\032&.gaea.G" +
-      "etConsultationBasicInfoResponse\"7\202\323\344\223\0021\022" +
-      "//v1/remoteConsultation/getConsultationB" +
-      "asicInfo\022\226\001\n\025GetConsultationDetail\022\".gae" +
-      "a.GetConsultationDetailRequest\032#.gaea.Ge" +
-      "tConsultationDetailResponse\"4\202\323\344\223\002.\022,/v1" +
-      "/remoteConsultation/getConsultationDetai" +
-      "l\022\326\001\n%GetConsultationInvitationNotificat" +
-      "ion\0222.gaea.GetConsultationInvitationNoti" +
-      "ficationRequest\0323.gaea.GetConsultationIn" +
-      "vitationNotificationResponse\"D\202\323\344\223\002>\022</v" +
-      "1/remoteConsultation/getConsultationInvi" +
-      "tationNotification\022\262\001\n\034GetConsultationRe" +
-      "cordsNumber\022).gaea.GetConsultationRecord" +
-      "sNumberRequest\032*.gaea.GetConsultationRec" +
-      "ordsNumberResponse\";\202\323\344\223\0025\0223/v1/remoteCo" +
-      "nsultation/getConsultationRecordsNumber\022" +
-      "\241\001\n\027CheckConsultationOnline\022$.gaea.Check" +
-      "ConsultationOnlineRequest\032%.gaea.CheckCo" +
-      "nsultationOnlineResponse\"9\202\323\344\223\0023\"./v1/re" +
-      "moteConsultation/checkConsultationOnline" +
-      ":\001*BB\n\004gaeaB\022RemoteConsultationZ&gitlab." +
-      "yzygs.com/physician/idl/go/gaeab\006proto3"
+      " \001(\t\022\017\n\007is_join\030\005 \001(\0052\234\025\n\031RemoteConsulta" +
+      "tionService\022\217\001\n\027ApplyRemoteConsultation\022" +
+      "$.gaea.RemoteConsultationApplyRequest\032%." +
+      "gaea.RemoteConsultationApplyResponse\"\'\202\323" +
+      "\344\223\002!\"\034/v1/remoteConsultation/apply:\001*\022\246\001" +
+      "\n\031GetConsultationMechanisms\022&.gaea.GetCo" +
+      "nsultationMechanismsRequest\032\'.gaea.Remot" +
+      "eConsultationOrgListResponse\"8\202\323\344\223\0022\0220/v" +
+      "1/remoteConsultation/getConsultationMech" +
+      "anisms\022\212\001\n\022GetApplyMechanisms\022\037.gaea.Get" +
+      "ApplyMechanismsRequest\032 .gaea.GetApplyMe" +
+      "chanismsResponse\"1\202\323\344\223\002+\022)/v1/remoteCons" +
+      "ultation/getApplyMechanisms\022\206\001\n\021GetMedic" +
+      "alRecords\022\036.gaea.GetMedicalRecordsReques" +
+      "t\032\037.gaea.GetMedicalRecordsResponse\"0\202\323\344\223" +
+      "\002*\022(/v1/remoteConsultation/getMedicalRec" +
+      "ords\022\223\001\n\030RevokeRemoteConsultation\022%.gaea" +
+      ".RevokeRemoteConsultationRequest\032&.gaea." +
+      "RevokeRemoteConsultationResponse\"(\202\323\344\223\002\"" +
+      "\"\035/v1/remoteConsultation/revoke:\001*\022\251\001\n\026P" +
+      "ageApplyConsultations\022-.gaea.ApplyRemote" +
+      "ConsultationPageQueryRequest\032).gaea.Appl" +
+      "yRemoteConsultationPageResponse\"5\202\323\344\223\002/\022" +
+      "-/v1/remoteConsultation/pageApplyConsult" +
+      "ations\022\311\001\n\036PageParticipatingConsultation" +
+      "s\0225.gaea.ParticipatingRemoteConsultation" +
+      "PageQueryRequest\0321.gaea.ParticipatingRem" +
+      "oteConsultationPageResponse\"=\202\323\344\223\0027\0225/v1" +
+      "/remoteConsultation/pageParticipatingCon" +
+      "sultations\022\263\001\n\027SmsRemindApplyMechanism\022$" +
+      ".gaea.SmsRemindApplyMechanismRequest\032%.g" +
+      "aea.SmsRemindApplyMechanismResponse\"K\202\323\344" +
+      "\223\002E\"@/v1/remoteConsultation/smsRemindApp" +
+      "lyMechanism/{consultation_id}:\001*\022\276\001\n\033Exi" +
+      "stUnfinishedConsultation\022(.gaea.ExistUnf" +
+      "inishedConsultationRequest\032).gaea.ExistU" +
+      "nfinishedConsultationResponse\"J\202\323\344\223\002D\022B/" +
+      "v1/remoteConsultation/existUnfinishedCon" +
+      "sultation/{outpatient_no}\022\270\001\n\031IsSentCons" +
+      "ultationSummary\022&.gaea.IsSentConsultatio" +
+      "nSummaryRequest\032\'.gaea.IsSentConsultatio" +
+      "nSummaryResponse\"J\202\323\344\223\002D\022B/v1/remoteCons" +
+      "ultation/isSentConsultationSummary/{cons" +
+      "ultation_id}\022~\n\017GetApplyDoctors\022\034.gaea.G" +
+      "etApplyDoctorsRequest\032\035.gaea.GetApplyDoc" +
+      "torsResponse\".\202\323\344\223\002(\022&/v1/remoteConsulta" +
+      "tion/getApplyDoctors\022\242\001\n\030GetConsultation" +
+      "BasicInfo\022%.gaea.GetConsultationBasicInf" +
+      "oRequest\032&.gaea.GetConsultationBasicInfo" +
+      "Response\"7\202\323\344\223\0021\022//v1/remoteConsultation" +
+      "/getConsultationBasicInfo\022\226\001\n\025GetConsult" +
+      "ationDetail\022\".gaea.GetConsultationDetail" +
+      "Request\032#.gaea.GetConsultationDetailResp" +
+      "onse\"4\202\323\344\223\002.\022,/v1/remoteConsultation/get" +
+      "ConsultationDetail\022\326\001\n%GetConsultationIn" +
+      "vitationNotification\0222.gaea.GetConsultat" +
+      "ionInvitationNotificationRequest\0323.gaea." +
+      "GetConsultationInvitationNotificationRes" +
+      "ponse\"D\202\323\344\223\002>\022</v1/remoteConsultation/ge" +
+      "tConsultationInvitationNotification\022\262\001\n\034" +
+      "GetConsultationRecordsNumber\022).gaea.GetC" +
+      "onsultationRecordsNumberRequest\032*.gaea.G" +
+      "etConsultationRecordsNumberResponse\";\202\323\344" +
+      "\223\0025\0223/v1/remoteConsultation/getConsultat" +
+      "ionRecordsNumber\022\241\001\n\027CheckConsultationOn" +
+      "line\022$.gaea.CheckConsultationOnlineReque" +
+      "st\032%.gaea.CheckConsultationOnlineRespons" +
+      "e\"9\202\323\344\223\0023\"./v1/remoteConsultation/checkC" +
+      "onsultationOnline:\001*BB\n\004gaeaB\022RemoteCons" +
+      "ultationZ&gitlab.yzygs.com/physician/idl" +
+      "/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -60726,7 +60799,7 @@ public final class RemoteConsultation {
     internal_static_gaea_CheckConsultationOnlineResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_CheckConsultationOnlineResponse_descriptor,
-        new java.lang.String[] { "IsOnline", "Status", "ImGroupId", "StatusName", });
+        new java.lang.String[] { "IsOnline", "Status", "ImGroupId", "StatusName", "IsJoin", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
