@@ -195,6 +195,7 @@ message SendConsultationSummaryResponse {
 message ConfirmConsultationSummaryRequest {
   ImLoginUserInfo im_login_user_info = 1;
   string consultation_id = 2;
+  string summary_id = 3;
 }
 
 // 确认会诊小结响应
