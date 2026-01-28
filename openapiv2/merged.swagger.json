@@ -36067,6 +36067,9 @@
 				},
 				"im_login_user_info": {
 					"$ref": "#/definitions/gaeaImLoginUserInfo"
+				},
+				"summary_id": {
+					"type": "string"
 				}
 			},
 			"title": "确认会诊小结请求",
