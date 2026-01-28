@@ -954,6 +954,8 @@ message GetConsultationInvitationNotificationResponse {
   string patient_id = 14;
 
   string medical_record_id = 15;
+
+  int32 urge_flag = 16;
 }
 
 message GetConsultationRecordsNumberRequest {
