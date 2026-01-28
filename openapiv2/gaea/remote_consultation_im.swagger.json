@@ -426,6 +426,9 @@
         },
         "consultation_id": {
           "type": "string"
+        },
+        "summary_id": {
+          "type": "string"
         }
       },
       "title": "确认会诊小结请求"

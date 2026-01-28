@@ -1847,6 +1847,8 @@ func (m *ConfirmConsultationSummaryRequest) validate(all bool) error {
 
 	// no validation rules for ConsultationId
 
+	// no validation rules for SummaryId
+
 	if len(errors) > 0 {
 		return ConfirmConsultationSummaryRequestMultiError(errors)
 	}
