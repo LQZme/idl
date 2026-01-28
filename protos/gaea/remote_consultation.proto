@@ -976,4 +976,5 @@ message CheckConsultationOnlineResponse {
   int32 status = 2;
   string im_group_id = 3;
   string status_name = 4;
+  int32 is_join = 5;
 }
