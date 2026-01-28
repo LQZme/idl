@@ -158,6 +158,8 @@ message GetSummaryConfirmStatusRequest {
    ImLoginUserInfo im_login_user_info = 1;
    // 会诊ID
   string consultation_id = 2;
+  // 会诊小结id
+  string summary_id = 3;
 }
 
 // 获取会诊小结确认状态响应
