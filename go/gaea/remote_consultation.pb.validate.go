@@ -5357,6 +5357,8 @@ func (m *CheckConsultationOnlineResponse) validate(all bool) error {
 
 	// no validation rules for StatusName
 
+	// no validation rules for IsJoin
+
 	if len(errors) > 0 {
 		return CheckConsultationOnlineResponseMultiError(errors)
 	}
