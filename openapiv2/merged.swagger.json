@@ -36867,6 +36867,10 @@
 				"patient_name": {
 					"title": "*\n患者姓名",
 					"type": "string"
+				},
+				"urge_flag": {
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"

@@ -4886,6 +4886,8 @@ func (m *GetConsultationInvitationNotificationResponse) validate(all bool) error
 
 	// no validation rules for MedicalRecordId
 
+	// no validation rules for UrgeFlag
+
 	if len(errors) > 0 {
 		return GetConsultationInvitationNotificationResponseMultiError(errors)
 	}

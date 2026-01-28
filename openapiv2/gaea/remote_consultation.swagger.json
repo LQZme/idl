@@ -1456,6 +1456,10 @@
         },
         "medical_record_id": {
           "type": "string"
+        },
+        "urge_flag": {
+          "type": "integer",
+          "format": "int32"
         }
       }
     },
