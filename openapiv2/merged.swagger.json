@@ -22756,6 +22756,13 @@
 						"name": "consultation_id",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "会诊小结id",
+						"in": "query",
+						"name": "summary_id",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
