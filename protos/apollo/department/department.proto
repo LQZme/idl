@@ -121,6 +121,7 @@ message AttributeData {
 message DepartmentItem {
   int64 id = 1;
   string mechanism_code = 2; // 机构code
+  string mechanism_name = 14; // 机构名称
   string department_code = 3; // 科室编码
   string department_name = 4; // 科室名称
   string img = 5; // 科室图片地址
@@ -143,6 +144,7 @@ message DepartmentListResponse {
 // 科室新增请求
 message DepartmentAddRequest {
   string mechanism_code = 1; // 机构code
+  string mechanism_name = 9; // 机构名称
   string department_code = 2; // 科室编码
   string department_name = 3; // 科室名称
   string img = 4; // 科室图片地址
