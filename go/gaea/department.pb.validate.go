@@ -303,6 +303,8 @@ func (m *PharmacyDepartment) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for MechanismName
+
 	// no validation rules for DepartmentCode
 
 	// no validation rules for DepartmentName

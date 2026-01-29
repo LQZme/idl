@@ -43,6 +43,14 @@ service MedicalRecordService {
     };
   };
 
+  // 结束问诊取消不需要收费的处方订单
+  rpc CancelPrescriptionCharge(CancelPrescriptionChargeRequest) returns(CancelPrescriptionChargeResponse) {
+    option (google.api.http) = {
+      post: "/v1/cancelPrescriptionCharge"
+      body: "*"
+    };
+  };
+
 }
 
 message SubmitReviewRequest {
@@ -166,5 +174,14 @@ message OperationUpstreamPrescriptionRequest {
 }
 
 message OperationUpstreamPrescriptionResponse {
+
+}
+
+message CancelPrescriptionChargeRequest {
+  // 病历ID
+  int64 medical_record_id = 1;
+}
+
+message CancelPrescriptionChargeResponse {
 
 }
