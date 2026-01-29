@@ -11217,6 +11217,900 @@ public final class MedicalRecord {
 
   }
 
+  public interface CancelPrescriptionChargeRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.CancelPrescriptionChargeRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 病历ID
+     * </pre>
+     *
+     * <code>int64 medical_record_id = 1;</code>
+     * @return The medicalRecordId.
+     */
+    long getMedicalRecordId();
+  }
+  /**
+   * Protobuf type {@code gaea.CancelPrescriptionChargeRequest}
+   */
+  public static final class CancelPrescriptionChargeRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.CancelPrescriptionChargeRequest)
+      CancelPrescriptionChargeRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CancelPrescriptionChargeRequest.newBuilder() to construct.
+    private CancelPrescriptionChargeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CancelPrescriptionChargeRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CancelPrescriptionChargeRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.MedicalRecord.internal_static_gaea_CancelPrescriptionChargeRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.MedicalRecord.internal_static_gaea_CancelPrescriptionChargeRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.MedicalRecord.CancelPrescriptionChargeRequest.class, gaea.MedicalRecord.CancelPrescriptionChargeRequest.Builder.class);
+    }
+
+    public static final int MEDICAL_RECORD_ID_FIELD_NUMBER = 1;
+    private long medicalRecordId_ = 0L;
+    /**
+     * <pre>
+     * 病历ID
+     * </pre>
+     *
+     * <code>int64 medical_record_id = 1;</code>
+     * @return The medicalRecordId.
+     */
+    @java.lang.Override
+    public long getMedicalRecordId() {
+      return medicalRecordId_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (medicalRecordId_ != 0L) {
+        output.writeInt64(1, medicalRecordId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (medicalRecordId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, medicalRecordId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.MedicalRecord.CancelPrescriptionChargeRequest)) {
+        return super.equals(obj);
+      }
+      gaea.MedicalRecord.CancelPrescriptionChargeRequest other = (gaea.MedicalRecord.CancelPrescriptionChargeRequest) obj;
+
+      if (getMedicalRecordId()
+          != other.getMedicalRecordId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MEDICAL_RECORD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getMedicalRecordId());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.MedicalRecord.CancelPrescriptionChargeRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.MedicalRecord.CancelPrescriptionChargeRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.MedicalRecord.CancelPrescriptionChargeRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.MedicalRecord.CancelPrescriptionChargeRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.CancelPrescriptionChargeRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.CancelPrescriptionChargeRequest)
+        gaea.MedicalRecord.CancelPrescriptionChargeRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.MedicalRecord.internal_static_gaea_CancelPrescriptionChargeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.MedicalRecord.internal_static_gaea_CancelPrescriptionChargeRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.MedicalRecord.CancelPrescriptionChargeRequest.class, gaea.MedicalRecord.CancelPrescriptionChargeRequest.Builder.class);
+      }
+
+      // Construct using gaea.MedicalRecord.CancelPrescriptionChargeRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        medicalRecordId_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.MedicalRecord.internal_static_gaea_CancelPrescriptionChargeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.MedicalRecord.CancelPrescriptionChargeRequest getDefaultInstanceForType() {
+        return gaea.MedicalRecord.CancelPrescriptionChargeRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.MedicalRecord.CancelPrescriptionChargeRequest build() {
+        gaea.MedicalRecord.CancelPrescriptionChargeRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.MedicalRecord.CancelPrescriptionChargeRequest buildPartial() {
+        gaea.MedicalRecord.CancelPrescriptionChargeRequest result = new gaea.MedicalRecord.CancelPrescriptionChargeRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.MedicalRecord.CancelPrescriptionChargeRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.medicalRecordId_ = medicalRecordId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.MedicalRecord.CancelPrescriptionChargeRequest) {
+          return mergeFrom((gaea.MedicalRecord.CancelPrescriptionChargeRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.MedicalRecord.CancelPrescriptionChargeRequest other) {
+        if (other == gaea.MedicalRecord.CancelPrescriptionChargeRequest.getDefaultInstance()) return this;
+        if (other.getMedicalRecordId() != 0L) {
+          setMedicalRecordId(other.getMedicalRecordId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                medicalRecordId_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long medicalRecordId_ ;
+      /**
+       * <pre>
+       * 病历ID
+       * </pre>
+       *
+       * <code>int64 medical_record_id = 1;</code>
+       * @return The medicalRecordId.
+       */
+      @java.lang.Override
+      public long getMedicalRecordId() {
+        return medicalRecordId_;
+      }
+      /**
+       * <pre>
+       * 病历ID
+       * </pre>
+       *
+       * <code>int64 medical_record_id = 1;</code>
+       * @param value The medicalRecordId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalRecordId(long value) {
+
+        medicalRecordId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 病历ID
+       * </pre>
+       *
+       * <code>int64 medical_record_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicalRecordId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        medicalRecordId_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.CancelPrescriptionChargeRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.CancelPrescriptionChargeRequest)
+    private static final gaea.MedicalRecord.CancelPrescriptionChargeRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.MedicalRecord.CancelPrescriptionChargeRequest();
+    }
+
+    public static gaea.MedicalRecord.CancelPrescriptionChargeRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CancelPrescriptionChargeRequest>
+        PARSER = new com.google.protobuf.AbstractParser<CancelPrescriptionChargeRequest>() {
+      @java.lang.Override
+      public CancelPrescriptionChargeRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CancelPrescriptionChargeRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CancelPrescriptionChargeRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.MedicalRecord.CancelPrescriptionChargeRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface CancelPrescriptionChargeResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.CancelPrescriptionChargeResponse)
+      com.google.protobuf.MessageOrBuilder {
+  }
+  /**
+   * Protobuf type {@code gaea.CancelPrescriptionChargeResponse}
+   */
+  public static final class CancelPrescriptionChargeResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.CancelPrescriptionChargeResponse)
+      CancelPrescriptionChargeResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CancelPrescriptionChargeResponse.newBuilder() to construct.
+    private CancelPrescriptionChargeResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CancelPrescriptionChargeResponse() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CancelPrescriptionChargeResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.MedicalRecord.internal_static_gaea_CancelPrescriptionChargeResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.MedicalRecord.internal_static_gaea_CancelPrescriptionChargeResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.MedicalRecord.CancelPrescriptionChargeResponse.class, gaea.MedicalRecord.CancelPrescriptionChargeResponse.Builder.class);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.MedicalRecord.CancelPrescriptionChargeResponse)) {
+        return super.equals(obj);
+      }
+      gaea.MedicalRecord.CancelPrescriptionChargeResponse other = (gaea.MedicalRecord.CancelPrescriptionChargeResponse) obj;
+
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.MedicalRecord.CancelPrescriptionChargeResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.MedicalRecord.CancelPrescriptionChargeResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.MedicalRecord.CancelPrescriptionChargeResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicalRecord.CancelPrescriptionChargeResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.MedicalRecord.CancelPrescriptionChargeResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.CancelPrescriptionChargeResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.CancelPrescriptionChargeResponse)
+        gaea.MedicalRecord.CancelPrescriptionChargeResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.MedicalRecord.internal_static_gaea_CancelPrescriptionChargeResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.MedicalRecord.internal_static_gaea_CancelPrescriptionChargeResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.MedicalRecord.CancelPrescriptionChargeResponse.class, gaea.MedicalRecord.CancelPrescriptionChargeResponse.Builder.class);
+      }
+
+      // Construct using gaea.MedicalRecord.CancelPrescriptionChargeResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.MedicalRecord.internal_static_gaea_CancelPrescriptionChargeResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.MedicalRecord.CancelPrescriptionChargeResponse getDefaultInstanceForType() {
+        return gaea.MedicalRecord.CancelPrescriptionChargeResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.MedicalRecord.CancelPrescriptionChargeResponse build() {
+        gaea.MedicalRecord.CancelPrescriptionChargeResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.MedicalRecord.CancelPrescriptionChargeResponse buildPartial() {
+        gaea.MedicalRecord.CancelPrescriptionChargeResponse result = new gaea.MedicalRecord.CancelPrescriptionChargeResponse(this);
+        onBuilt();
+        return result;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.MedicalRecord.CancelPrescriptionChargeResponse) {
+          return mergeFrom((gaea.MedicalRecord.CancelPrescriptionChargeResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.MedicalRecord.CancelPrescriptionChargeResponse other) {
+        if (other == gaea.MedicalRecord.CancelPrescriptionChargeResponse.getDefaultInstance()) return this;
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.CancelPrescriptionChargeResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.CancelPrescriptionChargeResponse)
+    private static final gaea.MedicalRecord.CancelPrescriptionChargeResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.MedicalRecord.CancelPrescriptionChargeResponse();
+    }
+
+    public static gaea.MedicalRecord.CancelPrescriptionChargeResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CancelPrescriptionChargeResponse>
+        PARSER = new com.google.protobuf.AbstractParser<CancelPrescriptionChargeResponse>() {
+      @java.lang.Override
+      public CancelPrescriptionChargeResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CancelPrescriptionChargeResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CancelPrescriptionChargeResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.MedicalRecord.CancelPrescriptionChargeResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_SubmitReviewRequest_descriptor;
   private static final 
@@ -11262,6 +12156,16 @@ public final class MedicalRecord {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_OperationUpstreamPrescriptionResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_CancelPrescriptionChargeRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_CancelPrescriptionChargeRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_CancelPrescriptionChargeResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_CancelPrescriptionChargeResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -11308,21 +12212,28 @@ public final class MedicalRecord {
       "RecordResponse\"J\n$OperationUpstreamPresc" +
       "riptionRequest\022\n\n\002id\030\001 \001(\003\022\026\n\016operation_" +
       "type\030\002 \001(\003\"\'\n%OperationUpstreamPrescript" +
-      "ionResponse2\377\003\n\024MedicalRecordService\022b\n\014" +
-      "SubmitReview\022\031.gaea.SubmitReviewRequest\032" +
-      "\032.gaea.SubmitReviewResponse\"\033\202\323\344\223\002\025\"\020/v1" +
-      "/submitReview:\001*\022^\n\013RevokeAudit\022\030.gaea.R" +
-      "evokeAuditRequest\032\031.gaea.RevokeAuditResp" +
-      "onse\"\032\202\323\344\223\002\024\"\017/v1/revokeAudit:\001*\022z\n\022Audi" +
-      "tMedicalRecord\022\037.gaea.AuditMedicalRecord" +
-      "Request\032 .gaea.AuditMedicalRecordRespons" +
-      "e\"!\202\323\344\223\002\033\"\026/v1/auditMedicalRecord:\001*\022\246\001\n" +
-      "\035operationUpstreamPrescription\022*.gaea.Op" +
-      "erationUpstreamPrescriptionRequest\032+.gae" +
-      "a.OperationUpstreamPrescriptionResponse\"" +
-      ",\202\323\344\223\002&\"!/v1/operationUpstreamPrescripti" +
-      "on:\001*B=\n\004gaeaB\rMedicalRecordZ&gitlab.yzy" +
-      "gs.com/physician/idl/go/gaeab\006proto3"
+      "ionResponse\"<\n\037CancelPrescriptionChargeR" +
+      "equest\022\031\n\021medical_record_id\030\001 \001(\003\"\"\n Can" +
+      "celPrescriptionChargeResponse2\224\005\n\024Medica" +
+      "lRecordService\022b\n\014SubmitReview\022\031.gaea.Su" +
+      "bmitReviewRequest\032\032.gaea.SubmitReviewRes" +
+      "ponse\"\033\202\323\344\223\002\025\"\020/v1/submitReview:\001*\022^\n\013Re" +
+      "vokeAudit\022\030.gaea.RevokeAuditRequest\032\031.ga" +
+      "ea.RevokeAuditResponse\"\032\202\323\344\223\002\024\"\017/v1/revo" +
+      "keAudit:\001*\022z\n\022AuditMedicalRecord\022\037.gaea." +
+      "AuditMedicalRecordRequest\032 .gaea.AuditMe" +
+      "dicalRecordResponse\"!\202\323\344\223\002\033\"\026/v1/auditMe" +
+      "dicalRecord:\001*\022\246\001\n\035operationUpstreamPres" +
+      "cription\022*.gaea.OperationUpstreamPrescri" +
+      "ptionRequest\032+.gaea.OperationUpstreamPre" +
+      "scriptionResponse\",\202\323\344\223\002&\"!/v1/operation" +
+      "UpstreamPrescription:\001*\022\222\001\n\030CancelPrescr" +
+      "iptionCharge\022%.gaea.CancelPrescriptionCh" +
+      "argeRequest\032&.gaea.CancelPrescriptionCha" +
+      "rgeResponse\"\'\202\323\344\223\002!\"\034/v1/cancelPrescript" +
+      "ionCharge:\001*B=\n\004gaeaB\rMedicalRecordZ&git" +
+      "lab.yzygs.com/physician/idl/go/gaeab\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11384,6 +12295,18 @@ public final class MedicalRecord {
     internal_static_gaea_OperationUpstreamPrescriptionResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_OperationUpstreamPrescriptionResponse_descriptor,
+        new java.lang.String[] { });
+    internal_static_gaea_CancelPrescriptionChargeRequest_descriptor =
+      getDescriptor().getMessageTypes().get(9);
+    internal_static_gaea_CancelPrescriptionChargeRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_CancelPrescriptionChargeRequest_descriptor,
+        new java.lang.String[] { "MedicalRecordId", });
+    internal_static_gaea_CancelPrescriptionChargeResponse_descriptor =
+      getDescriptor().getMessageTypes().get(10);
+    internal_static_gaea_CancelPrescriptionChargeResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_CancelPrescriptionChargeResponse_descriptor,
         new java.lang.String[] { });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();

@@ -139,6 +139,37 @@ public final class MedicalRecordServiceGrpc {
     return getOperationUpstreamPrescriptionMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<gaea.MedicalRecord.CancelPrescriptionChargeRequest,
+      gaea.MedicalRecord.CancelPrescriptionChargeResponse> getCancelPrescriptionChargeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CancelPrescriptionCharge",
+      requestType = gaea.MedicalRecord.CancelPrescriptionChargeRequest.class,
+      responseType = gaea.MedicalRecord.CancelPrescriptionChargeResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.MedicalRecord.CancelPrescriptionChargeRequest,
+      gaea.MedicalRecord.CancelPrescriptionChargeResponse> getCancelPrescriptionChargeMethod() {
+    io.grpc.MethodDescriptor<gaea.MedicalRecord.CancelPrescriptionChargeRequest, gaea.MedicalRecord.CancelPrescriptionChargeResponse> getCancelPrescriptionChargeMethod;
+    if ((getCancelPrescriptionChargeMethod = MedicalRecordServiceGrpc.getCancelPrescriptionChargeMethod) == null) {
+      synchronized (MedicalRecordServiceGrpc.class) {
+        if ((getCancelPrescriptionChargeMethod = MedicalRecordServiceGrpc.getCancelPrescriptionChargeMethod) == null) {
+          MedicalRecordServiceGrpc.getCancelPrescriptionChargeMethod = getCancelPrescriptionChargeMethod =
+              io.grpc.MethodDescriptor.<gaea.MedicalRecord.CancelPrescriptionChargeRequest, gaea.MedicalRecord.CancelPrescriptionChargeResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CancelPrescriptionCharge"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicalRecord.CancelPrescriptionChargeRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicalRecord.CancelPrescriptionChargeResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicalRecordServiceMethodDescriptorSupplier("CancelPrescriptionCharge"))
+              .build();
+        }
+      }
+    }
+    return getCancelPrescriptionChargeMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -227,6 +258,16 @@ public final class MedicalRecordServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOperationUpstreamPrescriptionMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 结束问诊取消不需要收费的处方订单
+     * </pre>
+     */
+    public void cancelPrescriptionCharge(gaea.MedicalRecord.CancelPrescriptionChargeRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicalRecord.CancelPrescriptionChargeResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCancelPrescriptionChargeMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -257,6 +298,13 @@ public final class MedicalRecordServiceGrpc {
                 gaea.MedicalRecord.OperationUpstreamPrescriptionRequest,
                 gaea.MedicalRecord.OperationUpstreamPrescriptionResponse>(
                   this, METHODID_OPERATION_UPSTREAM_PRESCRIPTION)))
+          .addMethod(
+            getCancelPrescriptionChargeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.MedicalRecord.CancelPrescriptionChargeRequest,
+                gaea.MedicalRecord.CancelPrescriptionChargeResponse>(
+                  this, METHODID_CANCEL_PRESCRIPTION_CHARGE)))
           .build();
     }
   }
@@ -318,6 +366,17 @@ public final class MedicalRecordServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getOperationUpstreamPrescriptionMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 结束问诊取消不需要收费的处方订单
+     * </pre>
+     */
+    public void cancelPrescriptionCharge(gaea.MedicalRecord.CancelPrescriptionChargeRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicalRecord.CancelPrescriptionChargeResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCancelPrescriptionChargeMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -372,6 +431,16 @@ public final class MedicalRecordServiceGrpc {
     public gaea.MedicalRecord.OperationUpstreamPrescriptionResponse operationUpstreamPrescription(gaea.MedicalRecord.OperationUpstreamPrescriptionRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getOperationUpstreamPrescriptionMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 结束问诊取消不需要收费的处方订单
+     * </pre>
+     */
+    public gaea.MedicalRecord.CancelPrescriptionChargeResponse cancelPrescriptionCharge(gaea.MedicalRecord.CancelPrescriptionChargeRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCancelPrescriptionChargeMethod(), getCallOptions(), request);
     }
   }
 
@@ -432,12 +501,24 @@ public final class MedicalRecordServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getOperationUpstreamPrescriptionMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 结束问诊取消不需要收费的处方订单
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.MedicalRecord.CancelPrescriptionChargeResponse> cancelPrescriptionCharge(
+        gaea.MedicalRecord.CancelPrescriptionChargeRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCancelPrescriptionChargeMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_SUBMIT_REVIEW = 0;
   private static final int METHODID_REVOKE_AUDIT = 1;
   private static final int METHODID_AUDIT_MEDICAL_RECORD = 2;
   private static final int METHODID_OPERATION_UPSTREAM_PRESCRIPTION = 3;
+  private static final int METHODID_CANCEL_PRESCRIPTION_CHARGE = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -471,6 +552,10 @@ public final class MedicalRecordServiceGrpc {
         case METHODID_OPERATION_UPSTREAM_PRESCRIPTION:
           serviceImpl.operationUpstreamPrescription((gaea.MedicalRecord.OperationUpstreamPrescriptionRequest) request,
               (io.grpc.stub.StreamObserver<gaea.MedicalRecord.OperationUpstreamPrescriptionResponse>) responseObserver);
+          break;
+        case METHODID_CANCEL_PRESCRIPTION_CHARGE:
+          serviceImpl.cancelPrescriptionCharge((gaea.MedicalRecord.CancelPrescriptionChargeRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.MedicalRecord.CancelPrescriptionChargeResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -537,6 +622,7 @@ public final class MedicalRecordServiceGrpc {
               .addMethod(getRevokeAuditMethod())
               .addMethod(getAuditMedicalRecordMethod())
               .addMethod(getOperationUpstreamPrescriptionMethod())
+              .addMethod(getCancelPrescriptionChargeMethod())
               .build();
         }
       }

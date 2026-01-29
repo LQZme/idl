@@ -7143,6 +7143,39 @@
 				]
 			}
 		},
+		"/v1/cancelPrescriptionCharge": {
+			"post": {
+				"operationId": "MedicalRecordService_CancelPrescriptionCharge",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaCancelPrescriptionChargeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaCancelPrescriptionChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "结束问诊取消不需要收费的处方订单",
+				"tags": [
+					"MedicalRecordService"
+				]
+			}
+		},
 		"/v1/charge": {
 			"get": {
 				"operationId": "ChargeService_GetTCharge",
@@ -34822,6 +34855,19 @@
 			},
 			"type": "object"
 		},
+		"gaeaCancelPrescriptionChargeRequest": {
+			"properties": {
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历ID",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaCancelPrescriptionChargeResponse": {
+			"type": "object"
+		},
 		"gaeaCheckStockItem": {
 			"properties": {
 				"availableQuantity": {
@@ -36554,6 +36600,10 @@
 				},
 				"mechanism_code": {
 					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
 					"type": "string"
 				},
 				"status": {

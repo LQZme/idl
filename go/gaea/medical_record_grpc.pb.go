@@ -30,6 +30,8 @@ type MedicalRecordServiceClient interface {
 	AuditMedicalRecord(ctx context.Context, in *AuditMedicalRecordRequest, opts ...grpc.CallOption) (*AuditMedicalRecordResponse, error)
 	// 操作上游机构处方
 	OperationUpstreamPrescription(ctx context.Context, in *OperationUpstreamPrescriptionRequest, opts ...grpc.CallOption) (*OperationUpstreamPrescriptionResponse, error)
+	// 结束问诊取消不需要收费的处方订单
+	CancelPrescriptionCharge(ctx context.Context, in *CancelPrescriptionChargeRequest, opts ...grpc.CallOption) (*CancelPrescriptionChargeResponse, error)
 }
 
 type medicalRecordServiceClient struct {
@@ -76,6 +78,15 @@ func (c *medicalRecordServiceClient) OperationUpstreamPrescription(ctx context.C
 	return out, nil
 }
 
+func (c *medicalRecordServiceClient) CancelPrescriptionCharge(ctx context.Context, in *CancelPrescriptionChargeRequest, opts ...grpc.CallOption) (*CancelPrescriptionChargeResponse, error) {
+	out := new(CancelPrescriptionChargeResponse)
+	err := c.cc.Invoke(ctx, "/gaea.MedicalRecordService/CancelPrescriptionCharge", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MedicalRecordServiceServer is the server API for MedicalRecordService service.
 // All implementations must embed UnimplementedMedicalRecordServiceServer
 // for forward compatibility
@@ -88,6 +99,8 @@ type MedicalRecordServiceServer interface {
 	AuditMedicalRecord(context.Context, *AuditMedicalRecordRequest) (*AuditMedicalRecordResponse, error)
 	// 操作上游机构处方
 	OperationUpstreamPrescription(context.Context, *OperationUpstreamPrescriptionRequest) (*OperationUpstreamPrescriptionResponse, error)
+	// 结束问诊取消不需要收费的处方订单
+	CancelPrescriptionCharge(context.Context, *CancelPrescriptionChargeRequest) (*CancelPrescriptionChargeResponse, error)
 	mustEmbedUnimplementedMedicalRecordServiceServer()
 }
 
@@ -106,6 +119,9 @@ func (UnimplementedMedicalRecordServiceServer) AuditMedicalRecord(context.Contex
 }
 func (UnimplementedMedicalRecordServiceServer) OperationUpstreamPrescription(context.Context, *OperationUpstreamPrescriptionRequest) (*OperationUpstreamPrescriptionResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method OperationUpstreamPrescription not implemented")
+}
+func (UnimplementedMedicalRecordServiceServer) CancelPrescriptionCharge(context.Context, *CancelPrescriptionChargeRequest) (*CancelPrescriptionChargeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CancelPrescriptionCharge not implemented")
 }
 func (UnimplementedMedicalRecordServiceServer) mustEmbedUnimplementedMedicalRecordServiceServer() {}
 
@@ -192,6 +208,24 @@ func _MedicalRecordService_OperationUpstreamPrescription_Handler(srv interface{}
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MedicalRecordService_CancelPrescriptionCharge_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CancelPrescriptionChargeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalRecordServiceServer).CancelPrescriptionCharge(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/gaea.MedicalRecordService/CancelPrescriptionCharge",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalRecordServiceServer).CancelPrescriptionCharge(ctx, req.(*CancelPrescriptionChargeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MedicalRecordService_ServiceDesc is the grpc.ServiceDesc for MedicalRecordService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -214,6 +248,10 @@ var MedicalRecordService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "operationUpstreamPrescription",
 			Handler:    _MedicalRecordService_OperationUpstreamPrescription_Handler,
+		},
+		{
+			MethodName: "CancelPrescriptionCharge",
+			Handler:    _MedicalRecordService_CancelPrescriptionCharge_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -1113,3 +1113,213 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = OperationUpstreamPrescriptionResponseValidationError{}
+
+// Validate checks the field values on CancelPrescriptionChargeRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CancelPrescriptionChargeRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CancelPrescriptionChargeRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// CancelPrescriptionChargeRequestMultiError, or nil if none found.
+func (m *CancelPrescriptionChargeRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CancelPrescriptionChargeRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MedicalRecordId
+
+	if len(errors) > 0 {
+		return CancelPrescriptionChargeRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CancelPrescriptionChargeRequestMultiError is an error wrapping multiple
+// validation errors returned by CancelPrescriptionChargeRequest.ValidateAll()
+// if the designated constraints aren't met.
+type CancelPrescriptionChargeRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CancelPrescriptionChargeRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CancelPrescriptionChargeRequestMultiError) AllErrors() []error { return m }
+
+// CancelPrescriptionChargeRequestValidationError is the validation error
+// returned by CancelPrescriptionChargeRequest.Validate if the designated
+// constraints aren't met.
+type CancelPrescriptionChargeRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CancelPrescriptionChargeRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CancelPrescriptionChargeRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CancelPrescriptionChargeRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CancelPrescriptionChargeRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CancelPrescriptionChargeRequestValidationError) ErrorName() string {
+	return "CancelPrescriptionChargeRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CancelPrescriptionChargeRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCancelPrescriptionChargeRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CancelPrescriptionChargeRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CancelPrescriptionChargeRequestValidationError{}
+
+// Validate checks the field values on CancelPrescriptionChargeResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *CancelPrescriptionChargeResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CancelPrescriptionChargeResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// CancelPrescriptionChargeResponseMultiError, or nil if none found.
+func (m *CancelPrescriptionChargeResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CancelPrescriptionChargeResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if len(errors) > 0 {
+		return CancelPrescriptionChargeResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// CancelPrescriptionChargeResponseMultiError is an error wrapping multiple
+// validation errors returned by
+// CancelPrescriptionChargeResponse.ValidateAll() if the designated
+// constraints aren't met.
+type CancelPrescriptionChargeResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CancelPrescriptionChargeResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CancelPrescriptionChargeResponseMultiError) AllErrors() []error { return m }
+
+// CancelPrescriptionChargeResponseValidationError is the validation error
+// returned by CancelPrescriptionChargeResponse.Validate if the designated
+// constraints aren't met.
+type CancelPrescriptionChargeResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CancelPrescriptionChargeResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CancelPrescriptionChargeResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CancelPrescriptionChargeResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CancelPrescriptionChargeResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CancelPrescriptionChargeResponseValidationError) ErrorName() string {
+	return "CancelPrescriptionChargeResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CancelPrescriptionChargeResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCancelPrescriptionChargeResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CancelPrescriptionChargeResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CancelPrescriptionChargeResponseValidationError{}
