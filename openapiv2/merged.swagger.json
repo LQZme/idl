@@ -32754,6 +32754,10 @@
 					"title": "机构code",
 					"type": "string"
 				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
 				"remark": {
 					"title": "描述",
 					"type": "string"
@@ -32851,6 +32855,10 @@
 				},
 				"mechanism_code": {
 					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
 					"type": "string"
 				},
 				"remark": {
