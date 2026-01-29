@@ -36,6 +36,8 @@ message PharmacyDepartment {
   int64 id = 1;
   // 机构code
   string mechanism_code = 2;
+  // 机构名称
+  string mechanism_name = 10;
   // 科室编码
   string department_code = 3;
   // 科室名称
