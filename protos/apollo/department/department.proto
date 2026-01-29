@@ -70,6 +70,7 @@ service DepartmentService {
 message Department {
   int64 id = 1;
   string mechanism_code = 2; // 机构code
+  string mechanism_name = 13; // 机构名称
   string department_code = 3; // 科室编码
   string department_name = 4; // 科室名称
   string img = 5; // 科室图片地址
