@@ -37454,6 +37454,19 @@
 			},
 			"type": "object"
 		},
+		"gaeaCancelPrescriptionChargeRequest": {
+			"properties": {
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历ID",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaCancelPrescriptionChargeResponse": {
+			"type": "object"
+		},
 		"gaeaCheckConsultationOnlineRequest": {
 			"properties": {
 				"apply_mechanism_code": {
@@ -37497,19 +37510,6 @@
 					"type": "string"
 				}
 			},
-			"type": "object"
-		},
-		"gaeaCancelPrescriptionChargeRequest": {
-			"properties": {
-				"medical_record_id": {
-					"format": "int64",
-					"title": "病历ID",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"gaeaCancelPrescriptionChargeResponse": {
 			"type": "object"
 		},
 		"gaeaCheckStockItem": {
