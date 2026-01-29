@@ -46,6 +46,26 @@ public final class DepartmentClass {
 
     /**
      * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 13;</code>
+     * @return The mechanismName.
+     */
+    java.lang.String getMechanismName();
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 13;</code>
+     * @return The bytes for mechanismName.
+     */
+    com.google.protobuf.ByteString
+        getMechanismNameBytes();
+
+    /**
+     * <pre>
      * 科室编码
      * </pre>
      *
@@ -242,6 +262,7 @@ public final class DepartmentClass {
     }
     private Department() {
       mechanismCode_ = "";
+      mechanismName_ = "";
       departmentCode_ = "";
       departmentName_ = "";
       img_ = "";
@@ -324,6 +345,53 @@ public final class DepartmentClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_NAME_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismName_ = "";
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 13;</code>
+     * @return The mechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismName() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 13;</code>
+     * @return The bytes for mechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismNameBytes() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -786,6 +854,9 @@ public final class DepartmentClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 12, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, mechanismName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -834,6 +905,9 @@ public final class DepartmentClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, mechanismName_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -853,6 +927,8 @@ public final class DepartmentClass {
           != other.getId()) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
+      if (!getMechanismName()
+          .equals(other.getMechanismName())) return false;
       if (!getDepartmentCode()
           .equals(other.getDepartmentCode())) return false;
       if (!getDepartmentName()
@@ -889,6 +965,8 @@ public final class DepartmentClass {
           getId());
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + MECHANISM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismName().hashCode();
       hash = (37 * hash) + DEPARTMENT_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getDepartmentCode().hashCode();
       hash = (37 * hash) + DEPARTMENT_NAME_FIELD_NUMBER;
@@ -1048,6 +1126,7 @@ public final class DepartmentClass {
         bitField0_ = 0;
         id_ = 0L;
         mechanismCode_ = "";
+        mechanismName_ = "";
         departmentCode_ = "";
         departmentName_ = "";
         img_ = "";
@@ -1098,33 +1177,36 @@ public final class DepartmentClass {
           result.mechanismCode_ = mechanismCode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.departmentCode_ = departmentCode_;
+          result.mechanismName_ = mechanismName_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.departmentName_ = departmentName_;
+          result.departmentCode_ = departmentCode_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.img_ = img_;
+          result.departmentName_ = departmentName_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.sort_ = sort_;
+          result.img_ = img_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.status_ = status_;
+          result.sort_ = sort_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.remark_ = remark_;
+          result.status_ = status_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.creator_ = creator_;
+          result.remark_ = remark_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.createTime_ = createTime_;
+          result.creator_ = creator_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.updater_ = updater_;
+          result.createTime_ = createTime_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.updater_ = updater_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
           result.updateTime_ = updateTime_;
         }
       }
@@ -1181,19 +1263,24 @@ public final class DepartmentClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getMechanismName().isEmpty()) {
+          mechanismName_ = other.mechanismName_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         if (!other.getDepartmentCode().isEmpty()) {
           departmentCode_ = other.departmentCode_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         if (!other.getDepartmentName().isEmpty()) {
           departmentName_ = other.departmentName_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (!other.getImg().isEmpty()) {
           img_ = other.img_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         if (other.getSort() != 0L) {
@@ -1204,27 +1291,27 @@ public final class DepartmentClass {
         }
         if (!other.getRemark().isEmpty()) {
           remark_ = other.remark_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getCreator().isEmpty()) {
           creator_ = other.creator_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         if (!other.getUpdater().isEmpty()) {
           updater_ = other.updater_;
-          bitField0_ |= 0x00000400;
+          bitField0_ |= 0x00000800;
           onChanged();
         }
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00000800;
+          bitField0_ |= 0x00001000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -1265,54 +1352,59 @@ public final class DepartmentClass {
               } // case 18
               case 26: {
                 departmentCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 26
               case 34: {
                 departmentName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 34
               case 42: {
                 img_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 42
               case 48: {
                 sort_ = input.readInt64();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 48
               case 56: {
                 status_ = input.readInt64();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 56
               case 66: {
                 remark_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 66
               case 74: {
                 creator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 74
               case 82: {
                 createTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 82
               case 90: {
                 updater_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 90
               case 98: {
                 updateTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 98
+              case 106: {
+                mechanismName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1454,6 +1546,98 @@ public final class DepartmentClass {
         return this;
       }
 
+      private java.lang.Object mechanismName_ = "";
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 13;</code>
+       * @return The mechanismName.
+       */
+      public java.lang.String getMechanismName() {
+        java.lang.Object ref = mechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 13;</code>
+       * @return The bytes for mechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismNameBytes() {
+        java.lang.Object ref = mechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 13;</code>
+       * @param value The mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismName() {
+        mechanismName_ = getDefaultInstance().getMechanismName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 13;</code>
+       * @param value The bytes for mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object departmentCode_ = "";
       /**
        * <pre>
@@ -1509,7 +1693,7 @@ public final class DepartmentClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         departmentCode_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1523,7 +1707,7 @@ public final class DepartmentClass {
        */
       public Builder clearDepartmentCode() {
         departmentCode_ = getDefaultInstance().getDepartmentCode();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -1541,7 +1725,7 @@ public final class DepartmentClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         departmentCode_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1601,7 +1785,7 @@ public final class DepartmentClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         departmentName_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1615,7 +1799,7 @@ public final class DepartmentClass {
        */
       public Builder clearDepartmentName() {
         departmentName_ = getDefaultInstance().getDepartmentName();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -1633,7 +1817,7 @@ public final class DepartmentClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         departmentName_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1693,7 +1877,7 @@ public final class DepartmentClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         img_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -1707,7 +1891,7 @@ public final class DepartmentClass {
        */
       public Builder clearImg() {
         img_ = getDefaultInstance().getImg();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -1725,7 +1909,7 @@ public final class DepartmentClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         img_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -1755,7 +1939,7 @@ public final class DepartmentClass {
       public Builder setSort(long value) {
 
         sort_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1768,7 +1952,7 @@ public final class DepartmentClass {
        * @return This builder for chaining.
        */
       public Builder clearSort() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         sort_ = 0L;
         onChanged();
         return this;
@@ -1799,7 +1983,7 @@ public final class DepartmentClass {
       public Builder setStatus(long value) {
 
         status_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1812,7 +1996,7 @@ public final class DepartmentClass {
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         status_ = 0L;
         onChanged();
         return this;
@@ -1873,7 +2057,7 @@ public final class DepartmentClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         remark_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1887,7 +2071,7 @@ public final class DepartmentClass {
        */
       public Builder clearRemark() {
         remark_ = getDefaultInstance().getRemark();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -1905,7 +2089,7 @@ public final class DepartmentClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         remark_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1965,7 +2149,7 @@ public final class DepartmentClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         creator_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1979,7 +2163,7 @@ public final class DepartmentClass {
        */
       public Builder clearCreator() {
         creator_ = getDefaultInstance().getCreator();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -1997,7 +2181,7 @@ public final class DepartmentClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         creator_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -2057,7 +2241,7 @@ public final class DepartmentClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -2071,7 +2255,7 @@ public final class DepartmentClass {
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -2089,7 +2273,7 @@ public final class DepartmentClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -2149,7 +2333,7 @@ public final class DepartmentClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updater_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -2163,7 +2347,7 @@ public final class DepartmentClass {
        */
       public Builder clearUpdater() {
         updater_ = getDefaultInstance().getUpdater();
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;
       }
@@ -2181,7 +2365,7 @@ public final class DepartmentClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updater_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -2241,7 +2425,7 @@ public final class DepartmentClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updateTime_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -2255,7 +2439,7 @@ public final class DepartmentClass {
        */
       public Builder clearUpdateTime() {
         updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00001000);
         onChanged();
         return this;
       }
@@ -2273,7 +2457,7 @@ public final class DepartmentClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updateTime_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -17657,76 +17841,77 @@ public final class DepartmentClass {
       "ollo.department\032\033google/protobuf/empty.p" +
       "roto\032\034google/protobuf/struct.proto\032\034goog" +
       "le/api/annotations.proto\032\027validate/valid" +
-      "ate.proto\"\351\001\n\nDepartment\022\n\n\002id\030\001 \001(\003\022\026\n\016" +
-      "mechanism_code\030\002 \001(\t\022\027\n\017department_code\030" +
-      "\003 \001(\t\022\027\n\017department_name\030\004 \001(\t\022\013\n\003img\030\005 " +
-      "\001(\t\022\014\n\004sort\030\006 \001(\003\022\016\n\006status\030\007 \001(\003\022\016\n\006rem" +
-      "ark\030\010 \001(\t\022\017\n\007creator\030\t \001(\t\022\023\n\013create_tim" +
-      "e\030\n \001(\t\022\017\n\007updater\030\013 \001(\t\022\023\n\013update_time\030" +
-      "\014 \001(\t\"\240\001\n\024DepartmentAttributes\022\n\n\002id\030\001 \001" +
-      "(\003\022\027\n\017attributes_code\030\003 \001(\t\022\027\n\017attribute" +
-      "s_name\030\004 \001(\t\022\017\n\007creator\030\005 \001(\t\022\023\n\013create_" +
-      "time\030\006 \001(\t\022\017\n\007updater\030\007 \001(\t\022\023\n\013update_ti" +
-      "me\030\010 \001(\t\"s\n\033DepartmentBindingAttributes\022" +
-      "\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_code\030\003 \001(\t\022\027\n\017d" +
-      "epartment_code\030\004 \001(\t\022\027\n\017attributes_code\030" +
-      "\005 \001(\t\"\253\001\n\025DepartmentListRequest\022\026\n\016mecha" +
-      "nism_code\030\001 \001(\t\022\027\n\017department_code\030\002 \001(\t" +
-      "\022\027\n\017department_name\030\003 \001(\t\022\016\n\006status\030\005 \001(" +
-      "\003\022\014\n\004page\030\006 \001(\003\022\021\n\tpage_size\030\007 \001(\003\022\027\n\017at" +
-      "tributes_code\030\010 \001(\t\"+\n\rAttributeData\022\014\n\004" +
-      "code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\"\273\002\n\016DepartmentI" +
-      "tem\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_code\030\002 \001(\t\022" +
-      "\026\n\016mechanism_name\030\016 \001(\t\022\027\n\017department_co" +
-      "de\030\003 \001(\t\022\027\n\017department_name\030\004 \001(\t\022\013\n\003img" +
-      "\030\005 \001(\t\022\014\n\004sort\030\006 \001(\003\022\016\n\006status\030\007 \001(\003\022\016\n\006" +
-      "remark\030\010 \001(\t\022\017\n\007creator\030\t \001(\t\022\023\n\013create_" +
-      "time\030\n \001(\t\022\017\n\007updater\030\013 \001(\t\022\023\n\013update_ti" +
-      "me\030\014 \001(\t\0224\n\nattributes\030\r \003(\0132 .apollo.de" +
-      "partment.AttributeData\"^\n\026DepartmentList" +
-      "Response\0225\n\ndepartment\030\001 \003(\0132!.apollo.de" +
-      "partment.DepartmentItem\022\r\n\005total\030\002 \001(\003\"\315" +
-      "\001\n\024DepartmentAddRequest\022\026\n\016mechanism_cod" +
-      "e\030\001 \001(\t\022\026\n\016mechanism_name\030\t \001(\t\022\027\n\017depar" +
-      "tment_code\030\002 \001(\t\022\027\n\017department_name\030\003 \001(" +
-      "\t\022\013\n\003img\030\004 \001(\t\022\017\n\007creator\030\005 \001(\t\022\014\n\004sort\030" +
-      "\006 \001(\003\022\016\n\006remark\030\007 \001(\t\022\027\n\017attributes_code" +
-      "\030\010 \003(\t\"\254\001\n\027DepartmentUpdateRequest\022\n\n\002id" +
-      "\030\001 \001(\003\022\027\n\017department_code\030\002 \001(\t\022\027\n\017depar" +
-      "tment_name\030\003 \001(\t\022\013\n\003img\030\004 \001(\t\022\014\n\004sort\030\006 " +
-      "\001(\003\022\016\n\006remark\030\007 \001(\t\022\027\n\017attributes_code\030\010" +
-      " \003(\t\022\017\n\007updater\030\t \001(\t\"%\n\027DepartmentDelet" +
-      "eRequest\022\n\n\002id\030\001 \001(\003\"j\n DepartmentAttrib" +
-      "utesListResponse\022F\n\025department_attribute" +
-      "s\030\001 \003(\0132\'.apollo.department.DepartmentAt" +
-      "tributes\"%\n\027DepartmentDetailRequest\022\n\n\002i" +
-      "d\030\001 \001(\003\"F\n\027DepartmentStatusRequest\022\n\n\002id" +
-      "\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t2" +
-      "\366\006\n\021DepartmentService\022}\n\016DepartmentList\022" +
-      "(.apollo.department.DepartmentListReques" +
-      "t\032).apollo.department.DepartmentListResp" +
-      "onse\"\026\202\323\344\223\002\020\022\016/v1/department\022k\n\rDepartme" +
-      "ntAdd\022\'.apollo.department.DepartmentAddR" +
-      "equest\032\026.google.protobuf.Empty\"\031\202\323\344\223\002\023\"\016" +
-      "/v1/department:\001*\022q\n\020DepartmentUpdate\022*." +
-      "apollo.department.DepartmentUpdateReques" +
-      "t\032\026.google.protobuf.Empty\"\031\202\323\344\223\002\023\032\016/v1/d" +
-      "epartment:\001*\022n\n\020DepartmentDelete\022*.apoll" +
-      "o.department.DepartmentDeleteRequest\032\026.g" +
-      "oogle.protobuf.Empty\"\026\202\323\344\223\002\020*\016/v1/depart" +
-      "ment\022\205\001\n\020DepartmentDetail\022*.apollo.depar" +
-      "tment.DepartmentDetailRequest\032!.apollo.d" +
-      "epartment.DepartmentItem\"\"\202\323\344\223\002\034\022\032/v1/de" +
-      "partment/detail/{id}\022}\n\020DepartmentStatus" +
-      "\022*.apollo.department.DepartmentStatusReq" +
-      "uest\032\026.google.protobuf.Empty\"%\202\323\344\223\002\037\032\032/v" +
-      "1/department_change/{id}:\001*\022\212\001\n\030Departme" +
-      "ntAttributesList\022\026.google.protobuf.Empty" +
-      "\0323.apollo.department.DepartmentAttribute" +
-      "sListResponse\"!\202\323\344\223\002\033\022\031/v1/department_at" +
-      "tributesBY\n\021apollo.departmentB\017Departmen" +
-      "tClassZ3gitlab.yzygs.com/physician/idl/g" +
-      "o/apollo/departmentb\006proto3"
+      "ate.proto\"\201\002\n\nDepartment\022\n\n\002id\030\001 \001(\003\022\026\n\016" +
+      "mechanism_code\030\002 \001(\t\022\026\n\016mechanism_name\030\r" +
+      " \001(\t\022\027\n\017department_code\030\003 \001(\t\022\027\n\017departm" +
+      "ent_name\030\004 \001(\t\022\013\n\003img\030\005 \001(\t\022\014\n\004sort\030\006 \001(" +
+      "\003\022\016\n\006status\030\007 \001(\003\022\016\n\006remark\030\010 \001(\t\022\017\n\007cre" +
+      "ator\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\017\n\007updat" +
+      "er\030\013 \001(\t\022\023\n\013update_time\030\014 \001(\t\"\240\001\n\024Depart" +
+      "mentAttributes\022\n\n\002id\030\001 \001(\003\022\027\n\017attributes" +
+      "_code\030\003 \001(\t\022\027\n\017attributes_name\030\004 \001(\t\022\017\n\007" +
+      "creator\030\005 \001(\t\022\023\n\013create_time\030\006 \001(\t\022\017\n\007up" +
+      "dater\030\007 \001(\t\022\023\n\013update_time\030\010 \001(\t\"s\n\033Depa" +
+      "rtmentBindingAttributes\022\n\n\002id\030\001 \001(\003\022\026\n\016m" +
+      "echanism_code\030\003 \001(\t\022\027\n\017department_code\030\004" +
+      " \001(\t\022\027\n\017attributes_code\030\005 \001(\t\"\253\001\n\025Depart" +
+      "mentListRequest\022\026\n\016mechanism_code\030\001 \001(\t\022" +
+      "\027\n\017department_code\030\002 \001(\t\022\027\n\017department_n" +
+      "ame\030\003 \001(\t\022\016\n\006status\030\005 \001(\003\022\014\n\004page\030\006 \001(\003\022" +
+      "\021\n\tpage_size\030\007 \001(\003\022\027\n\017attributes_code\030\010 " +
+      "\001(\t\"+\n\rAttributeData\022\014\n\004code\030\001 \001(\t\022\014\n\004na" +
+      "me\030\002 \001(\t\"\273\002\n\016DepartmentItem\022\n\n\002id\030\001 \001(\003\022" +
+      "\026\n\016mechanism_code\030\002 \001(\t\022\026\n\016mechanism_nam" +
+      "e\030\016 \001(\t\022\027\n\017department_code\030\003 \001(\t\022\027\n\017depa" +
+      "rtment_name\030\004 \001(\t\022\013\n\003img\030\005 \001(\t\022\014\n\004sort\030\006" +
+      " \001(\003\022\016\n\006status\030\007 \001(\003\022\016\n\006remark\030\010 \001(\t\022\017\n\007" +
+      "creator\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\017\n\007up" +
+      "dater\030\013 \001(\t\022\023\n\013update_time\030\014 \001(\t\0224\n\nattr" +
+      "ibutes\030\r \003(\0132 .apollo.department.Attribu" +
+      "teData\"^\n\026DepartmentListResponse\0225\n\ndepa" +
+      "rtment\030\001 \003(\0132!.apollo.department.Departm" +
+      "entItem\022\r\n\005total\030\002 \001(\003\"\315\001\n\024DepartmentAdd" +
+      "Request\022\026\n\016mechanism_code\030\001 \001(\t\022\026\n\016mecha" +
+      "nism_name\030\t \001(\t\022\027\n\017department_code\030\002 \001(\t" +
+      "\022\027\n\017department_name\030\003 \001(\t\022\013\n\003img\030\004 \001(\t\022\017" +
+      "\n\007creator\030\005 \001(\t\022\014\n\004sort\030\006 \001(\003\022\016\n\006remark\030" +
+      "\007 \001(\t\022\027\n\017attributes_code\030\010 \003(\t\"\254\001\n\027Depar" +
+      "tmentUpdateRequest\022\n\n\002id\030\001 \001(\003\022\027\n\017depart" +
+      "ment_code\030\002 \001(\t\022\027\n\017department_name\030\003 \001(\t" +
+      "\022\013\n\003img\030\004 \001(\t\022\014\n\004sort\030\006 \001(\003\022\016\n\006remark\030\007 " +
+      "\001(\t\022\027\n\017attributes_code\030\010 \003(\t\022\017\n\007updater\030" +
+      "\t \001(\t\"%\n\027DepartmentDeleteRequest\022\n\n\002id\030\001" +
+      " \001(\003\"j\n DepartmentAttributesListResponse" +
+      "\022F\n\025department_attributes\030\001 \003(\0132\'.apollo" +
+      ".department.DepartmentAttributes\"%\n\027Depa" +
+      "rtmentDetailRequest\022\n\n\002id\030\001 \001(\003\"F\n\027Depar" +
+      "tmentStatusRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006status" +
+      "\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t2\366\006\n\021DepartmentSe" +
+      "rvice\022}\n\016DepartmentList\022(.apollo.departm" +
+      "ent.DepartmentListRequest\032).apollo.depar" +
+      "tment.DepartmentListResponse\"\026\202\323\344\223\002\020\022\016/v" +
+      "1/department\022k\n\rDepartmentAdd\022\'.apollo.d" +
+      "epartment.DepartmentAddRequest\032\026.google." +
+      "protobuf.Empty\"\031\202\323\344\223\002\023\"\016/v1/department:\001" +
+      "*\022q\n\020DepartmentUpdate\022*.apollo.departmen" +
+      "t.DepartmentUpdateRequest\032\026.google.proto" +
+      "buf.Empty\"\031\202\323\344\223\002\023\032\016/v1/department:\001*\022n\n\020" +
+      "DepartmentDelete\022*.apollo.department.Dep" +
+      "artmentDeleteRequest\032\026.google.protobuf.E" +
+      "mpty\"\026\202\323\344\223\002\020*\016/v1/department\022\205\001\n\020Departm" +
+      "entDetail\022*.apollo.department.Department" +
+      "DetailRequest\032!.apollo.department.Depart" +
+      "mentItem\"\"\202\323\344\223\002\034\022\032/v1/department/detail/" +
+      "{id}\022}\n\020DepartmentStatus\022*.apollo.depart" +
+      "ment.DepartmentStatusRequest\032\026.google.pr" +
+      "otobuf.Empty\"%\202\323\344\223\002\037\032\032/v1/department_cha" +
+      "nge/{id}:\001*\022\212\001\n\030DepartmentAttributesList" +
+      "\022\026.google.protobuf.Empty\0323.apollo.depart" +
+      "ment.DepartmentAttributesListResponse\"!\202" +
+      "\323\344\223\002\033\022\031/v1/department_attributesBY\n\021apol" +
+      "lo.departmentB\017DepartmentClassZ3gitlab.y" +
+      "zygs.com/physician/idl/go/apollo/departm" +
+      "entb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17741,7 +17926,7 @@ public final class DepartmentClass {
     internal_static_apollo_department_Department_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_department_Department_descriptor,
-        new java.lang.String[] { "Id", "MechanismCode", "DepartmentCode", "DepartmentName", "Img", "Sort", "Status", "Remark", "Creator", "CreateTime", "Updater", "UpdateTime", });
+        new java.lang.String[] { "Id", "MechanismCode", "MechanismName", "DepartmentCode", "DepartmentName", "Img", "Sort", "Status", "Remark", "Creator", "CreateTime", "Updater", "UpdateTime", });
     internal_static_apollo_department_DepartmentAttributes_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_department_DepartmentAttributes_fieldAccessorTable = new
