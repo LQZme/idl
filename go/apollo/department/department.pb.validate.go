@@ -631,6 +631,8 @@ func (m *DepartmentItem) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for MechanismName
+
 	// no validation rules for DepartmentCode
 
 	// no validation rules for DepartmentName
@@ -924,6 +926,8 @@ func (m *DepartmentAddRequest) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
 
 	// no validation rules for DepartmentCode
 
