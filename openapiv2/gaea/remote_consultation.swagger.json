@@ -903,6 +903,11 @@
           "type": "integer",
           "format": "int32",
           "title": "当前医生加入状态（1:已加入,2:未加入)"
+        },
+        "is_initiator_doctor": {
+          "type": "integer",
+          "format": "int32",
+          "title": "当前医生是否是申请医生(1:是,2不是)"
         }
       },
       "title": "会诊发起端--会诊信息列表分页查询返回"

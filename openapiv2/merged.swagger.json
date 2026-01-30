@@ -37335,6 +37335,11 @@
 					"title": "会议房间号",
 					"type": "string"
 				},
+				"is_initiator_doctor": {
+					"format": "int32",
+					"title": "当前医生是否是申请医生(1:是,2不是)",
+					"type": "integer"
+				},
 				"join_status": {
 					"format": "int32",
 					"title": "当前医生加入状态（1:已加入,2:未加入)",

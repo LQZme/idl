@@ -2106,6 +2106,8 @@ func (m *ApplyRemoteConsultationPageResp) validate(all bool) error {
 
 	// no validation rules for JoinStatus
 
+	// no validation rules for IsInitiatorDoctor
+
 	if len(errors) > 0 {
 		return ApplyRemoteConsultationPageRespMultiError(errors)
 	}
