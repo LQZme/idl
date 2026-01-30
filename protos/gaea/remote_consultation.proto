@@ -297,6 +297,8 @@ message ApplyRemoteConsultationPageResp {
   string revoke_reason_concat = 17;
   // 当前医生加入状态（1:已加入,2:未加入)
   int32 join_status = 18;
+  // 当前医生是否是申请医生(1:是,2不是)
+  int32 is_initiator_doctor = 19;
 }
 
 // 会诊参与端--会诊信息列表分页查询请求
