@@ -7143,6 +7143,39 @@
 				]
 			}
 		},
+		"/v1/cancelPrescriptionCharge": {
+			"post": {
+				"operationId": "MedicalRecordService_CancelPrescriptionCharge",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaCancelPrescriptionChargeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaCancelPrescriptionChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "结束问诊取消不需要收费的处方订单",
+				"tags": [
+					"MedicalRecordService"
+				]
+			}
+		},
 		"/v1/charge": {
 			"get": {
 				"operationId": "ChargeService_GetTCharge",
@@ -23368,6 +23401,13 @@
 						"name": "consultation_id",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "会诊小结id",
+						"in": "query",
+						"name": "summary_id",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -32714,6 +32754,10 @@
 					"title": "机构code",
 					"type": "string"
 				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
 				"remark": {
 					"title": "描述",
 					"type": "string"
@@ -32811,6 +32855,10 @@
 				},
 				"mechanism_code": {
 					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
 					"type": "string"
 				},
 				"remark": {
@@ -37414,6 +37462,19 @@
 			},
 			"type": "object"
 		},
+		"gaeaCancelPrescriptionChargeRequest": {
+			"properties": {
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历ID",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaCancelPrescriptionChargeResponse": {
+			"type": "object"
+		},
 		"gaeaCheckConsultationOnlineRequest": {
 			"properties": {
 				"apply_mechanism_code": {
@@ -37665,6 +37726,9 @@
 				},
 				"im_login_user_info": {
 					"$ref": "#/definitions/gaeaImLoginUserInfo"
+				},
+				"summary_id": {
+					"type": "string"
 				}
 			},
 			"title": "确认会诊小结请求",
@@ -38465,6 +38529,10 @@
 				"patient_name": {
 					"title": "*\n患者姓名",
 					"type": "string"
+				},
+				"urge_flag": {
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -40053,6 +40121,10 @@
 				},
 				"mechanism_code": {
 					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
 					"type": "string"
 				},
 				"status": {

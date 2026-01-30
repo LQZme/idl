@@ -49,6 +49,39 @@
         ]
       }
     },
+    "/v1/cancelPrescriptionCharge": {
+      "post": {
+        "summary": "结束问诊取消不需要收费的处方订单",
+        "operationId": "MedicalRecordService_CancelPrescriptionCharge",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaCancelPrescriptionChargeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaCancelPrescriptionChargeRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordService"
+        ]
+      }
+    },
     "/v1/operationUpstreamPrescription": {
       "post": {
         "summary": "操作上游机构处方",
@@ -169,6 +202,19 @@
       }
     },
     "gaeaAuditMedicalRecordResponse": {
+      "type": "object"
+    },
+    "gaeaCancelPrescriptionChargeRequest": {
+      "type": "object",
+      "properties": {
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历ID"
+        }
+      }
+    },
+    "gaeaCancelPrescriptionChargeResponse": {
       "type": "object"
     },
     "gaeaDrugInfo": {

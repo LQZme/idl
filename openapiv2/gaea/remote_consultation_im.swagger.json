@@ -310,6 +310,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "summary_id",
+            "description": "会诊小结id",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -425,6 +432,9 @@
           "$ref": "#/definitions/gaeaImLoginUserInfo"
         },
         "consultation_id": {
+          "type": "string"
+        },
+        "summary_id": {
           "type": "string"
         }
       },
