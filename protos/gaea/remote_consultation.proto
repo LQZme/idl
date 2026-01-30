@@ -512,9 +512,14 @@ message GetConsultationBasicInfoResponse {
   int32 is_initiator = 17;
 
   /**
+   * 是否为发起方医生
+   */
+  int32 is_initiator_doctor = 18;
+
+  /**
    * 当前医生是否加入
    */
-  int32 is_join = 18;
+  int32 is_join = 19;
 }
 
 message GetConsultationDetailRequest {
