@@ -36540,6 +36540,11 @@
 					"title": "*\n是否为发起方机构",
 					"type": "integer"
 				},
+				"is_initiator_doctor": {
+					"format": "int32",
+					"title": "*\n是否为发起方医生",
+					"type": "integer"
+				},
 				"is_join": {
 					"format": "int32",
 					"title": "*\n当前医生是否加入",

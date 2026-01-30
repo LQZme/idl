@@ -1157,6 +1157,11 @@
           "format": "int32",
           "title": "*\n是否为发起方机构"
         },
+        "is_initiator_doctor": {
+          "type": "integer",
+          "format": "int32",
+          "title": "*\n是否为发起方医生"
+        },
         "is_join": {
           "type": "integer",
           "format": "int32",
