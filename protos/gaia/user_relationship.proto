@@ -1,0 +1,258 @@
+syntax = "proto3";
+
+package gaia;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaia";
+option java_package = "gaia";
+option java_outer_classname = "UserRelationship";
+import "google/protobuf/wrappers.proto";
+import "google/api/annotations.proto";
+import "gaia/group.proto";
+
+service UserRelationshipService {
+
+  // 同步医患关系
+  rpc SyncUserRelationship(UserRelationshipDTO) returns(UserRelationshipResDTO) {
+    option (google.api.http) = {
+      post: "/v1/user_relationship/syncUserRelationship"
+      body: "*"
+    };
+  };
+
+  // 根据 relationshipCode 或者 医患code  查询 医患关系、groupCode
+  rpc QueryRelationshipInfo(RelationshipQueryDTO) returns(RelationshipInfoResDTO) {
+    option (google.api.http) = {
+      get: "/v1/user_relationship/queryRelationshipInfo"
+    };
+  };
+
+  // 根据 群组人员信息 查询会话信息
+  rpc QuerySessionInfo(QuerySessionDTO) returns(SessionResDTO) {
+    option (google.api.http) = {
+      post: "/v1/user_relationship/querySessionInfo"
+      body: "*"
+    };
+  };
+
+  // 根据 用户和订单 查询会话信息
+  rpc QuerySessionListByOrderCode(SessionOrderCodeDTO) returns(QuerySessionListByOrderCodeResponse) {
+    option (google.api.http) = {
+      get: "/v1/user_relationship/querySessionListByOrderCode"
+    };
+  };
+
+  // 医生通讯录列表查询
+  rpc QueryDoctorAddressList(QueryDoctorAddressListRequest) returns(QueryDoctorAddressListResponse) {
+    option (google.api.http) = {
+      get: "/v1/user_relationship/queryDoctorAddressList"
+    };
+  };
+
+  // 医生通讯录总数查询
+  rpc CountDoctorAddress(CountDoctorAddressRequest) returns(google.protobuf.Int64Value) {
+    option (google.api.http) = {
+      get: "/v1/user_relationship/countDoctorAddress"
+    };
+  };
+
+  // 舌像嫉妒根据订单 查询会话信息
+  rpc QuerySessionInfoByOrderCodes(QuerySessionInfoByOrderCodesRequest) returns(QuerySessionInfoByOrderCodesResponse) {
+    option (google.api.http) = {
+      post: "/v1/user_relationship/querySessionInfoByOrderCodes"
+      body: "*"
+    };
+  };
+}
+
+message UserRelationshipDTO {
+  // 医生code
+  string doctorCode = 1;
+  // 患者code
+  string patientCode = 2;
+  // 用户code
+  string userCode = 3;
+  // 医患关系来源 0:系统自动创建  1：扫码  2：购买问诊   枚举：cn.ihawk.im.enums.PatientOriginEnum
+  // @see cn.ihawk.im.enums.PatientOriginEnum
+  int32 bizOrigin = 4;
+  // 订单号
+  string orderCode = 5;
+  // 订单支付时间
+  int64 orderPayTime = 6;
+  // 是否需要实名认证
+  bool realNameAuth = 7;
+  // 用户code name对象列表
+  repeated UserMemberDTO userMemberList = 8;
+}
+
+message UserMemberDTO{
+  // 用户code
+  string userCode = 1;
+  // 用户名称
+  string userName = 2;
+}
+
+message UserRelationshipResDTO {
+  // 群组ID
+  string groupCode = 1;
+  // 群组类型,0：单聊，1：群聊
+  int32 groupType = 2;
+  // 用户成员会话信息
+  repeated GroupSessionResDTO memberSessionList = 3;
+  // 医患关系code
+  string relationshipCode = 4;
+}
+
+message RelationshipQueryDTO {
+  // 医患关系 relationshipCode
+  string relationshipCode = 1;
+  // 医生code
+  string doctorCode = 2;
+  // 患者code
+  string patientCode = 3;
+  // 自营医生code
+  string selfDoctorCode = 4;
+  // 医患关系来源 0:系统自动创建  1：扫码  2：购买问诊   枚举：cn.ihawk.im.enums.PatientOriginEnum
+  // @see cn.ihawk.im.enums.PatientOriginEnum
+  int32 bizOrigin = 5;
+}
+
+message QuerySessionDTO {
+  // 会话所属人， 如果是患者需要传 用户code， 医生就传医生code
+  // @gotags: binding:"required"
+  string ownerCode = 1;
+  // 群组成员信息
+  // @gotags: binding:"required"
+  repeated GroupMemberDTO groupMemberList = 2;
+}
+
+message SessionResDTO {
+  // 会话code
+  string sessionCode = 1;
+  // 群组code
+  string groupCode = 2;
+  // 群组类型,0：单聊，1：群聊
+  int32 groupType = 3;
+  // 会话所属人code
+  string ownerCode = 4;
+  // 消息接收code；单聊：接收人Code；群聊：群组Code
+  string targetCode = 5;
+}
+
+message SessionOrderCodeDTO {
+  // 医生code  基层医生、入驻医生 code
+  string doctorCode = 1;
+  // 患者code
+  string patientCode = 2;
+  // 会话所属人， 如果是患者需要传 用户code， 医生就传医生code
+  // @gotags: binding:"required"
+  string ownerCode = 3;
+  // 订单code
+  // @gotags: binding:"required"
+  string orderCode = 4;
+  // 医患关系来源 0:系统自动创建  1：扫码  2：购买问诊   枚举：cn.ihawk.im.enums.PatientOriginEnum
+  // @see cn.ihawk.im.enums.PatientOriginEnum
+  int32 bizOrigin = 5;
+}
+
+message SessionInfoResDTO {
+  // 群组code
+  string groupCode = 1;
+  // 群组类型,0：单聊，1：群聊
+  int32 groupType = 2;
+  // 会话所属人code
+  string ownerCode = 3;
+  // 消息接收code；单聊：接收人Code；群聊：群组Code
+  string targetCode = 4;
+  // 患者code
+  string patientCode = 5;
+  // 0：不禁言，1：禁言
+  int32 silence = 6;
+  // 单聊对方tim用户ID
+  string privateTargetTimUserId = 7;
+  // 群组成员信息
+  repeated ListGroupMemberResDTO groupMemberList = 8;
+}
+
+message DoctorAddressResDTO {
+  // 医患关系code
+  string relationshipCode = 1;
+  // 医生code
+  string doctorCode = 2;
+  // 患者code
+  string patientCode = 3;
+  // 医患关系来源 0:系统自动创建  1：扫码  2：购买问诊   枚举：cn.ihawk.im.enums.PatientOriginEnum
+  // @see cn.ihawk.im.enums.PatientOriginEnum
+  int32 bizOrigin = 4;
+  // 用户code
+  string userCode = 5;
+  // 记录创建时间
+  int64 createTime = 6;
+}
+
+message OrderSessionInfoResDTO {
+  // 订单号
+  string consultationOrderCode = 1;
+  // 最后一条消息发送时间
+  int64 lastMsgTime = 2;
+  // 最后一条消息发送人
+  string lastMsgSenderCode = 3;
+}
+
+message RelationshipInfoResDTO {
+  // 群组code
+  string groupCode = 1;
+  // 群组类型,0：单聊，1：群聊
+  int32 groupType = 2;
+  // 医患关系code
+  string relationshipCode = 3;
+  // 医生code
+  string doctorCode = 4;
+  // 用户code
+  string userCode = 5;
+  // 患者code
+  string patientCode = 6;
+  // 自营医生code
+  string selfDoctorCode = 7;
+  // 医患关系来源 0:系统自动创建  1：扫码  2：购买问诊   枚举：cn.ihawk.im.enums.PatientOriginEnum
+  int32 bizOrigin = 8;
+  // 第一次创建关系的订单code
+  string firstOrderCode = 9;
+  // 最新的订单code
+  string latestOrderCode = 10;
+  // 最新订单的支付时间
+  int64 latestOrderPayTime = 11;
+  // 记录创建时间
+  int64 createTime = 12;
+}
+
+message QueryDoctorAddressListRequest {
+  // 医生Code
+  // @gotags: binding:"required"
+  string doctorCode = 1;
+}
+
+message CountDoctorAddressRequest {
+  // 医生Code
+  // @gotags: binding:"required"
+  string doctorCode = 1;
+}
+
+message QuerySessionInfoByOrderCodesRequest {
+  // 订单号
+  repeated string consultationOrderCodes = 1;
+}
+
+message QuerySessionListByOrderCodeResponse {
+  // 会话信息
+  repeated SessionInfoResDTO items = 1;
+}
+
+message QueryDoctorAddressListResponse {
+  // 医生通讯录信息
+  repeated DoctorAddressResDTO items = 1;
+}
+
+message QuerySessionInfoByOrderCodesResponse {
+  // 会话信息
+  repeated OrderSessionInfoResDTO items = 1;
+}

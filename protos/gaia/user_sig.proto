@@ -1,0 +1,36 @@
+syntax = "proto3";
+
+package gaia;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaia";
+option java_package = "gaia";
+option java_outer_classname = "UserSig";
+import "google/api/annotations.proto";
+
+service UserSigService {
+
+  // 生成秘钥
+  rpc GenerateUserSig(GenerateUserSigRequest) returns(UserSigResDTO) {
+    option (google.api.http) = {
+      post: "/v1/user_sig/generateUserSig"
+      body: "*"
+    };
+  };
+}
+
+message GenerateUserSigRequest {
+  // 用户Code
+  // @gotags: binding:"required"
+  string userCode = 1;
+  // 用户名称
+  string userName = 2;
+}
+
+message UserSigResDTO {
+  // tim的userId
+  string timUserId = 1;
+  // 秘钥
+  string userSig = 2;
+  // 腾讯sdkAppId
+  int64 sdkAppId = 3;
+}

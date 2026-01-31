@@ -1,0 +1,989 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "RemoteConsultation";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+
+service RemoteConsultationService {
+  // 申请会诊
+  rpc ApplyRemoteConsultation(RemoteConsultationApplyRequest) returns (RemoteConsultationApplyResponse) {
+    option (google.api.http) = {
+      post: "/v1/remoteConsultation/apply",
+      body: "*"
+    };
+  };
+
+  // 获取会诊机构列表
+  rpc GetConsultationMechanisms(GetConsultationMechanismsRequest) returns (RemoteConsultationOrgListResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/getConsultationMechanisms"
+    };
+  };
+
+  // 获取申请机构列表
+  rpc GetApplyMechanisms(GetApplyMechanismsRequest) returns (GetApplyMechanismsResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/getApplyMechanisms"
+    };
+  }
+
+  // 就诊记录列表
+  rpc GetMedicalRecords(GetMedicalRecordsRequest) returns (GetMedicalRecordsResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/getMedicalRecords"
+    };
+  };
+
+  // 撤销会诊
+  rpc RevokeRemoteConsultation(RevokeRemoteConsultationRequest) returns (RevokeRemoteConsultationResponse) {
+    option (google.api.http) = {
+      post: "/v1/remoteConsultation/revoke",
+      body: "*"
+    };
+  };
+
+  // 会诊发起端--会诊信息列表分页查询
+  rpc PageApplyConsultations(ApplyRemoteConsultationPageQueryRequest) returns (ApplyRemoteConsultationPageResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/pageApplyConsultations"
+    };
+  };
+
+  // 会诊参与端--会诊信息列表分页查询
+  rpc PageParticipatingConsultations(ParticipatingRemoteConsultationPageQueryRequest) returns (ParticipatingRemoteConsultationPageResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/pageParticipatingConsultations"
+    };
+  };
+
+  // 短信提醒申请机构
+  rpc SmsRemindApplyMechanism(SmsRemindApplyMechanismRequest) returns (SmsRemindApplyMechanismResponse) {
+    option (google.api.http) = {
+      post: "/v1/remoteConsultation/smsRemindApplyMechanism/{consultation_id}",
+      body: "*"
+    };
+  };
+
+  // 检查是否存在未完成的会诊
+  rpc ExistUnfinishedConsultation(ExistUnfinishedConsultationRequest) returns (ExistUnfinishedConsultationResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/existUnfinishedConsultation/{outpatient_no}"
+    };
+  }
+
+  // 检查是否已发送会诊小结
+  rpc IsSentConsultationSummary(IsSentConsultationSummaryRequest) returns (IsSentConsultationSummaryResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/isSentConsultationSummary/{consultation_id}"
+    };
+  }
+
+  // 申请医生列表
+  rpc GetApplyDoctors(GetApplyDoctorsRequest) returns (GetApplyDoctorsResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/getApplyDoctors"
+    };
+  }
+
+  // 会诊基本信息
+  rpc GetConsultationBasicInfo(GetConsultationBasicInfoRequest) returns (GetConsultationBasicInfoResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/getConsultationBasicInfo"
+    };
+  }
+  // 会诊明细详情
+  rpc GetConsultationDetail(GetConsultationDetailRequest) returns (GetConsultationDetailResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/getConsultationDetail"
+    };
+  }
+  // 会诊通知弹窗
+  rpc GetConsultationInvitationNotification(GetConsultationInvitationNotificationRequest) returns (GetConsultationInvitationNotificationResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/getConsultationInvitationNotification"
+    };
+  }
+
+  // 获取会诊数
+  rpc GetConsultationRecordsNumber(GetConsultationRecordsNumberRequest) returns (GetConsultationRecordsNumberResponse) {
+    option (google.api.http) = {
+      get: "/v1/remoteConsultation/getConsultationRecordsNumber"
+    };
+  }
+
+  // 校验是否在线
+  rpc CheckConsultationOnline(CheckConsultationOnlineRequest) returns (CheckConsultationOnlineResponse) {
+    option (google.api.http) = {
+      post: "/v1/remoteConsultation/checkConsultationOnline"
+      body: "*"
+    };
+  }
+
+
+}
+
+
+// 当前登录用户信息DTO
+message LoginUserInfo {
+  // 当前登录用户的医生ID（区别于前端传入的医生ID）
+  string login_doctor_id = 1;
+
+  // 当前登录用户的医生姓名
+  string login_doctor_name = 2;
+
+  // 当前登录用户所属机构代码
+  string login_mechanism_code = 3;
+
+  // 当前登录用户所属机构名称
+  string login_mechanism_name = 4;
+}
+
+// 申请会诊--请求dto
+message RemoteConsultationApplyRequest {
+  // 就诊号(诊中)
+  string outpatient_no = 1;
+  // 是否推送弹窗提醒，1:提醒，0:不提醒
+  int32 push_notice = 2;
+  // 备注
+  string content = 3;
+  // 会诊机构列表
+  repeated ConsultationMechanismReqDTO mechanisms = 4;
+  // 当前登录用户信息
+   LoginUserInfo  login_user_info = 5;
+}
+
+// 会诊机构请求DTO
+message ConsultationMechanismReqDTO {
+  // 机构code
+  string mechanism_code = 1;
+  // 机构名称
+  string mechanism_name = 2;
+}
+
+// 申请会诊--响应dto
+message RemoteConsultationApplyResponse {
+  string success = 1;
+  string message = 2;
+  string consultation_id = 3;
+}
+
+// 获取会诊机构列表--请求dto
+message GetConsultationMechanismsRequest {
+  // 当前登录用户信息
+   LoginUserInfo  login_user_info = 1;
+}
+
+// 机构列表--响应dto
+message RemoteConsultationOrgListResponse {
+  repeated ConsultationMechanismList items = 1;
+}
+
+message ConsultationMechanismList {
+  string mechanism_code = 1;
+  string mechanism_name = 2;
+}
+
+// 申请机构列表返回参数
+message ApplyMechanismRespVO {
+  // 机构code
+  string mechanism_code = 1;
+  // 机构名称
+  string mechanism_name = 2;
+}
+
+// 获取申请机构列表请求
+message GetApplyMechanismsRequest {
+  LoginUserInfo login_user_info = 1;
+}
+
+// 获取申请机构列表响应
+message GetApplyMechanismsResponse {
+  repeated ApplyMechanismRespVO items = 1;
+}
+
+// 就诊记录列表--请求dto
+message GetMedicalRecordsRequest {
+  // 当前登录用户信息
+   LoginUserInfo  login_user_info = 1;
+}
+
+// 就诊记录列表--响应dto
+message GetMedicalRecordsResponse {
+  repeated MedicalRecordRespVo items = 1;
+}
+
+// 就诊记录返回对象
+message MedicalRecordRespVo {
+  // 就诊号
+  string outpatient_no = 1;
+  // 就诊人id
+  string patient_id = 2;
+  // 就诊人名字
+  string name = 3;
+}
+
+// 撤销远程会诊请求参数
+message RevokeRemoteConsultationRequest {
+  // 撤销的远程会诊id
+  string consultation_id = 1;
+  // 撤销原因
+  string revoke_reason = 2;
+  // 当前登录用户信息
+   LoginUserInfo  login_user_info = 3;
+}
+
+// 撤销远程会诊响应
+message RevokeRemoteConsultationResponse {
+  string success = 1;
+  string message = 2;
+}
+
+// 会诊发起端--会诊信息列表分页查询请求
+message ApplyRemoteConsultationPageQueryRequest {
+  int32 page = 1;
+  int32 page_size = 2;
+  // 患者姓名
+  string patient_name = 3;
+  // 会诊id
+  string consultation_id = 4;
+  // 申请医生
+  string apply_doctor_id = 5;
+  // 会诊状态(1:未开始,2:进行中,3:已撤销,4:已结束)
+  int32 status = 6;
+  // 当前登录用户信息
+   LoginUserInfo  login_user_info = 7;
+}
+
+// 会诊发起端--会诊信息列表分页查询返回
+message ApplyRemoteConsultationPageResp {
+  // id
+  int32 id = 1;
+  // 会诊id
+  string consultation_id = 2;
+  // 会议房间号
+  string im_group_id = 3;
+  // 就诊号
+  string outpatient_no = 4;
+  // 患者id
+  string patient_id = 5;
+  // 就诊人名字
+  string name = 6;
+  // 主诉
+  string chief_complaint = 7;
+  // 申请机构code
+  string mechanism_code = 8;
+  // 申请机构名称
+  string mechanism_name = 9;
+  // 申请医生
+  string apply_doctor_id = 10;
+  // 申请医生名字
+  string apply_doctor_name = 11;
+  // 申请时间
+  int64 apply_time = 12;
+  // 会诊机构名字列表
+  repeated string mechanism_names = 13;
+  // 备注
+  string content = 14;
+  // 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
+  int32 status = 15;
+  // 当前状态描述
+  string status_desc = 16;
+  // 撤销原因拼接
+  string revoke_reason_concat = 17;
+  // 当前医生加入状态（1:已加入,2:未加入)
+  int32 join_status = 18;
+  // 当前医生是否是申请医生(1:是,2不是)
+  int32 is_initiator_doctor = 19;
+}
+
+// 会诊参与端--会诊信息列表分页查询请求
+message ParticipatingRemoteConsultationPageQueryRequest {
+  int32 page = 1;
+  int32 page_size = 2;
+  // 患者姓名
+  string patient_name = 3;
+  // 会诊id
+  string consultation_id = 4;
+  // 申请机构code
+  string mechanism_code = 5;
+  // 状态1:未开始,2:进行中,3:已撤销,4:已结束)
+  int32 status = 6;
+  // 当前登录用户信息
+   LoginUserInfo  login_user_info = 7;
+}
+
+// 会诊参与端--会诊信息列表分页查询返回
+message ParticipatingRemoteConsultationPageResp {
+  // id
+  int32 id = 1;
+  // 会诊id
+  string consultation_id = 2;
+  // 会议房间号
+  string im_group_id = 3;
+  // 就诊号
+  string outpatient_no = 4;
+  // 患者id
+  string patient_id = 5;
+  // 就诊人名字
+  string name = 6;
+  // 主诉
+  string chief_complaint = 7;
+  // 申请机构code
+  string mechanism_code = 8;
+  // 申请机构名称
+  string mechanism_name = 9;
+  // 申请医生
+  string apply_doctor_id = 10;
+  // 申请医生名称
+  string apply_doctor_name = 11;
+  // 申请时间
+  int64 apply_time = 12;
+  // 会诊机构名字列表
+  repeated string mechanism_names = 13;
+  // 备注
+  string content = 14;
+  // 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
+  int32 status = 15;
+  // 当前状态描述
+  string status_desc = 16;
+  // 撤销原因拼接
+  string revoke_reason_concat = 17;
+  // 当前医生加入状态（1:已加入,2:未加入)
+  int32 join_status = 18;
+}
+
+// 会诊发起端分页响应
+message ApplyRemoteConsultationPageResponse {
+  int64 total = 1;
+  repeated ApplyRemoteConsultationPageResp items = 2;
+}
+
+// 会诊参与端分页响应
+message ParticipatingRemoteConsultationPageResponse {
+  int64 total = 1;
+  repeated ParticipatingRemoteConsultationPageResp items = 2;
+}
+
+// 短信提醒申请机构请求
+message SmsRemindApplyMechanismRequest {
+  // 会诊id
+  string consultation_id = 1;
+}
+
+// 短信提醒申请机构响应
+message SmsRemindApplyMechanismResponse {
+  string success = 1;
+  string message = 2;
+}
+
+// 检查是否存在未完成的会诊请求
+message ExistUnfinishedConsultationRequest {
+  string outpatient_no = 1;  // 就诊号
+}
+
+// 检查是否存在未完成的会诊响应
+message ExistUnfinishedConsultationResponse {
+  string exists = 1;  // 是否存在未完成的会诊
+}
+
+// 检查是否已发送会诊小结请求
+message IsSentConsultationSummaryRequest {
+  string consultation_id = 1;  // 会诊ID
+}
+
+// 检查是否已发送会诊小结响应
+message IsSentConsultationSummaryResponse {
+  string sent = 1;  // 是否已发送会诊小结
+}
+
+// 申请医生列表响应消息
+message ApplyDoctorRespVO {
+  string doctor_id = 1;
+  string doctor_name = 2;
+}
+
+// 申请医生列表请求
+message GetApplyDoctorsRequest {
+   LoginUserInfo  login_user_info = 1;
+}
+
+// 申请医生列表响应
+message GetApplyDoctorsResponse {
+  repeated ApplyDoctorRespVO items = 1;
+}
+
+// 会诊基本信息请求
+message GetConsultationBasicInfoRequest {
+  string outpatient_no = 1;
+  string mechanism_code = 2;
+  string consultation_id = 3;
+  LoginUserInfo login_user_info = 4;
+}
+
+// 会诊基本信息相应
+message GetConsultationBasicInfoResponse {
+  /**
+ * id
+ */
+  int32 id = 1;
+
+  /**
+   * 会诊id
+   */
+  string consultation_id = 2;
+
+
+  /**
+   * 会议房间号
+   */
+  string im_group_id = 3;
+
+  /**
+   * 申请机构code
+   */
+  string apply_mechanism_code = 4;
+
+  /**
+   * 申请机构名称
+   */
+  string apply_mechanism_name = 5;
+
+  /**
+   * 会诊机构code
+   */
+  string consultation_mechanism_code = 6;
+
+  /**
+   * 会诊机构名称
+   */
+  string consultation_mechanism_names = 7;
+
+  /**
+   * 申请医生
+   */
+  string apply_doctor_id = 8;
+
+  /**
+   * 申请医生名称
+   */
+  string apply_doctor_name = 9;
+
+  /**
+   * 申请时间
+   */
+  string apply_time = 10;
+
+  /**
+   * 当前状态（1:未开始,2:进行中,3:已撤销,4:已结束）
+   */
+  int32 status = 11;
+
+  /**
+   * 当前状态名称
+   */
+  string status_name = 12;
+
+  /**
+   * 撤销医生
+   */
+  string revoke_doctor_id = 13;
+
+  /**
+   * 撤销医生名称
+   */
+  string revoke_doctor_name = 14;
+
+  /**
+   * 撤销原因
+   */
+  string revoke_reason = 15;
+
+  /**
+   * 撤销时间
+   */
+  string revoke_time = 16;
+
+  /**
+   * 是否为发起方机构
+   */
+  int32 is_initiator = 17;
+
+  /**
+   * 是否为发起方医生
+   */
+  int32 is_initiator_doctor = 18;
+
+  /**
+   * 当前医生是否加入
+   */
+  int32 is_join = 19;
+}
+
+message GetConsultationDetailRequest {
+  string consultation_id = 1;
+
+  string mechanism_code = 2;
+}
+
+
+message GetConsultationDetailResponse {
+  /**
+   * id
+   */
+  int32 id = 1;
+
+  /**
+   * 会诊id
+   */
+  string consultation_id = 2;
+
+  /**
+   * 会议房间号
+   */
+  string im_group_id = 3;
+
+  /**
+   * 名字
+   */
+  string name = 4;
+
+  /**
+   * 性别 1男 2女
+   */
+  int32 gender = 5;
+
+  /**
+   * 生日
+   */
+  string birthday = 6;
+
+  /**
+   * 年龄
+   */
+  int32 age = 7;
+
+  /**
+   * 身高(cm)
+   */
+  float height = 8;
+
+  /**
+   * 体重(kg)
+   */
+  float weight = 9;
+
+  /**
+   * 手机号
+   */
+  string phone = 10;
+
+  /**
+   * 体温(°C)
+   */
+  float temperature = 11;
+
+  /**
+   * 血糖(mmo/L)
+   */
+  float blood_sugar = 12;
+
+  /**
+   * 收缩压(mmHg)
+   */
+  int32 systolic_pressure = 13;
+
+  /**
+   * 舒张压(mmHg)
+   */
+  int32 diastolic_pressure = 14;
+
+  /**
+   * 呼吸(次)
+   */
+  int32 breath = 15;
+
+  /**
+   * 诊疗标识 1初诊 2复诊
+   */
+  int32 diagnosis_treatment_sign = 16;
+
+  /**
+   * 发病节气
+   */
+  string onset_solar_term = 17;
+
+  /**
+   * 治疗建议
+   */
+  string treatment_recommendations = 18;
+
+  /**
+   * 医生
+   */
+  string doctor = 19;
+
+  /**
+   * 主诉
+   */
+  string chief_complaint = 20;
+
+  /**
+   * 现病史
+   */
+  string current_medical_history = 21;
+
+  /**
+   * 既往史
+   */
+  string past_history = 22;
+
+  /**
+   * 脉象
+   */
+  string pulse_condition = 23;
+
+  /**
+   * 舌象
+   */
+  string tongue_image = 24;
+
+  /**
+   * 心率(次/分)
+   */
+  int32 heart_rate = 25;
+
+  /**
+   * 体格检查
+   */
+  string physical_examination = 26;
+
+  /**
+   * 西医诊断
+   */
+  string western_medicine_diagnosis = 27;
+
+  /**
+   * 中医诊断
+   */
+  string chinese_medicine_diagnosis = 28;
+
+  /**
+   * 中医主要诊断
+   */
+  string chinese_medicine_main_diagnosis = 29;
+
+  /**
+   * 西医主要诊断
+   */
+  string western_medicine_main_diagnosis = 30;
+
+  /**
+   * 辅助检查
+   */
+  string auxiliary_examination = 31;
+
+  /**
+   * 证型
+   */
+  string syndrome_type = 32;
+
+  /**
+   * 治法
+   */
+  string therapeutic_method = 33;
+
+  /**
+   * 就诊时间
+   */
+  string visit_time = 34;
+
+  /**
+   * 状态  1待诊 2接诊中 3已完成
+   */
+  int32 status = 35;
+
+  /**
+   * 创建时间
+   */
+  string create_time = 36;
+
+  /**
+   * 机构code
+   */
+  string mechanism_code = 37;
+
+  /**
+   * 更新时间
+   */
+  string update_time = 38;
+
+  /**
+   * 门诊ID
+   */
+  string outpatient_id = 39;
+
+  /**
+   * 住院ID
+   */
+  string inpatient_id = 40;
+
+  /**
+   * 门诊流水号
+   */
+  string outpatient_no = 41;
+
+  /**
+   * 病历ID
+   */
+  string medical_record_id = 42;
+
+  /**
+   * 机构名称
+   */
+  string mechanism_name = 43;
+
+  /**
+   * 接诊医生code
+   */
+  string doctor_code = 44;
+
+  /**
+   * 主述
+   */
+  string main_suit = 45;
+
+  /**
+   * 手术状态
+   */
+  string operation_status = 46;
+
+  /**
+   * 七博状态
+   */
+  string qibo_status = 47;
+
+  /**
+   * 科室ID
+   */
+  string dept_id = 48;
+
+  /**
+   * 科室名称
+   */
+  string dept_name = 49;
+
+  /**
+   * 科室
+   */
+  string department = 50;
+
+  /**
+   * 分词主诉
+   */
+  string chief_complaint_keyword = 51;
+
+  /**
+   * 处方列表
+   */
+  repeated PrescriptionDetail prescriptionList = 52;
+}
+
+message PrescriptionDetail {
+  int64 id = 1;
+  // 病历id
+  int64 medical_record_id = 2;
+  // 处方名称
+  string name = 3;
+  // 加工类型，中药服法id
+  string machining_type = 4;
+  // 总剂数
+  int64 dosage_total = 5;
+  // 每日剂数
+  int64 daily_dosage = 6;
+  // 分几次服用
+  int64 daily_frequency = 7;
+  // 处方说明
+  string desc = 8;
+  // 处方编号
+  string prescription_no = 9;
+  // 机构code
+  string mechanism_code = 10;
+  // 创建时间
+  string create_time = 11;
+  // 更新时间
+  string update_time = 12;
+  // 科室科室编码
+  string department_code = 13;
+  // 科室名称
+  string department_name = 14;
+  // 处方类型
+  int32 prescription_type = 15;
+  // 处方医生
+  string prescription_doctor = 16;
+  // 缴费时间
+  string payment_time = 17;
+  // 缴费状态
+  int32 payment_state = 18;
+  // 缴费单号
+  string payment_order_no = 19;
+  // 缴费信息
+  string payment_msg = 20;
+  // 处方状态
+  int32 prescription_state = 21;
+  // 是否代煎
+  int32 is_agent = 22;
+  // 驳回原因
+  string reject_reason = 23;
+  // 驳回时间
+  string reject_time = 24;
+  // 驳回人
+  string reject_user = 25;
+  // 费用类型
+  int32 cost_type = 26;
+  // 审核人
+  string audit_user = 27;
+  // 审核时间
+  string audit_time = 28;
+  // 调配人
+  string dispense_user = 29;
+  // 调配时间
+  string dispense_time = 30;
+  // 发药人
+  string deliver_user = 31;
+  // 发药时间
+  string deliver_time = 32;
+  // 总价
+  string total_price = 33;
+  // 药材信息列表
+  repeated DrugDetail drugs = 34;
+}
+
+message DrugDetail {
+  int64 id = 1;
+  // 处方id
+  int64 prescription_id = 2;
+  // 药材id(算法中台)
+  string center_drug_id = 3;
+  // 药材名称(算法中台)
+  string center_drug_name = 4;
+  // 单位
+  string unit = 5;
+  // 数量
+  int64 quantity = 6;
+  // 加工类型, 中药材煎法id
+  string machining_type = 7;
+  // 最高限制数量
+  int64 max_limit_quantity = 8;
+  // 毒性 0无 1无毒 2小毒 3大毒 4有毒
+  int64 toxicity = 9;
+  // 药材id(his)
+  string his_drug_id = 10;
+  // 药材名称(his)
+  string his_drug_name = 11;
+}
+
+
+
+message GetConsultationInvitationNotificationRequest {
+  string mechanism_code = 1;
+}
+message GetConsultationInvitationNotificationResponse {
+  /**
+   * id
+   */
+  int32 id = 1;
+
+  /**
+   * 会诊id
+   */
+  string consultation_id = 2;
+
+  /**
+   * 会议房间号
+   */
+  string im_group_id = 3;
+
+  /**
+   * 申请机构code
+   */
+  string apply_mechanism_code = 4;
+
+  /**
+   * 申请机构名称
+   */
+  string apply_mechanism_name = 5;
+
+  /**
+   * 患者姓名
+   */
+  string patient_name = 6;
+
+  /**
+   * 申请医生
+   */
+  string apply_doctor_id = 7;
+
+  /**
+   * 申请医生名称
+   */
+  string apply_doctor_name = 8;
+
+  /**
+   * 地址
+   */
+  string patient_address = 9;
+
+  /**
+   * 身份证号
+   */
+  string id_card = 10;
+
+  /**
+   * 主诉
+   */
+  string chief_complaint = 11;
+
+  /**
+   * 备注
+   */
+  string content = 12;
+
+  /**
+   * 就诊号
+   */
+  string outpatient_no = 13;
+
+  string patient_id = 14;
+
+  string medical_record_id = 15;
+
+  int32 urge_flag = 16;
+}
+
+message GetConsultationRecordsNumberRequest {
+  string mechanism_code = 1;
+}
+message GetConsultationRecordsNumberResponse {
+  int64 consultation_count = 1;
+}
+
+message CheckConsultationOnlineRequest {
+  string consultation_id = 1;
+  string mechanism_code = 2;
+  string mechanism_name = 3;
+  LoginUserInfo  login_user_info = 4;
+  string apply_mechanism_code = 5;
+  string consultation_mechanism_code = 6;
+}
+message CheckConsultationOnlineResponse {
+  string is_online = 1;
+  int32 status = 2;
+  string im_group_id = 3;
+  string status_name = 4;
+  int32 is_join = 5;
+}

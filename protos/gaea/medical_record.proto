@@ -1,0 +1,187 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "MedicalRecord";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "gaea/prescription.proto";
+
+service MedicalRecordService {
+
+  // 提交审核
+  rpc SubmitReview(SubmitReviewRequest) returns(SubmitReviewResponse) {
+    option (google.api.http) = {
+      post: "/v1/submitReview"
+      body: "*"
+    };
+  };
+
+  // 撤回审核
+  rpc RevokeAudit(RevokeAuditRequest) returns(RevokeAuditResponse) {
+    option (google.api.http) = {
+      post: "/v1/revokeAudit"
+      body: "*"
+    };
+  };
+
+  // 审核病历处方
+  rpc AuditMedicalRecord(AuditMedicalRecordRequest) returns(AuditMedicalRecordResponse) {
+    option (google.api.http) = {
+      post: "/v1/auditMedicalRecord"
+      body: "*"
+    };
+  };
+
+  // 操作上游机构处方
+  rpc operationUpstreamPrescription(OperationUpstreamPrescriptionRequest) returns(OperationUpstreamPrescriptionResponse) {
+    option (google.api.http) = {
+      post: "/v1/operationUpstreamPrescription"
+      body: "*"
+    };
+  };
+
+  // 结束问诊取消不需要收费的处方订单
+  rpc CancelPrescriptionCharge(CancelPrescriptionChargeRequest) returns(CancelPrescriptionChargeResponse) {
+    option (google.api.http) = {
+      post: "/v1/cancelPrescriptionCharge"
+      body: "*"
+    };
+  };
+
+}
+
+message SubmitReviewRequest {
+  // 病历ID
+  int64 id = 1;
+  // 主诉
+  string chief_complaint = 2;
+  // 现病史
+  string current_medical_history = 3;
+  // 既往史
+  string past_history = 4;
+  // 舌象
+  string tongue_image = 5;
+  // 脉象
+  string pulse_condition = 6;
+  // 中医四诊
+  string four_diagnosis = 7;
+  // 体格检查
+  string physical_examination = 8;
+  // 辅助检查
+  string auxiliary_examination = 9;
+  // 中医诊断
+  string chinese_medicine_diagnosis = 10;
+  // 证型
+  string syndrome_type = 11;
+  // 西医诊断
+  string western_medicine_diagnosis = 12;
+  // 治法
+  string therapeutic_method = 13;
+  // 审核机构code
+  string audit_mechanism_code = 14;
+  // 审核备注
+  string audit_remark = 15;
+  // 处方列表
+  repeated Prescription prescription_list = 16;
+  // 审核机构名称
+  string audit_mechanism_name = 17;
+  // 1-提交审核，2-重新提交审核
+  int32 operation_type = 18;
+}
+
+message SubmitReviewResponse {
+
+}
+
+message Prescription {
+  int64 id = 1;
+  // 病历id
+  int64 medical_record_id = 2;
+  // 处方名称
+  string name = 3;
+  // 加工类型，中药服法id
+  int32 machining_type = 4;
+  // 总剂数
+  int64 dosage_total = 5;
+  // 每日剂数
+  int64 daily_dosage = 6;
+  // 分几次服用
+  int64 daily_frequency = 7;
+  // 处方说明
+  string desc = 8;
+  // 科室编码
+  string department_code = 9;
+  // 科室名称
+  string department_name = 10;
+  // 处方类型
+  int32 prescription_type = 11;
+  // 处方医生
+  string prescription_doctor = 12;
+  // 处方状态
+  int32 prescription_state = 13;
+  // 是否代煎
+  int32 is_agent = 14;
+  // 机构代码
+  string mechanism_code = 15;
+  // 创建人
+  string creator = 16;
+  // 更新人
+  string updater = 17;
+  // 费用类型
+  int32 cost_type = 18;
+  // 药材信息列表
+  repeated gaea.DrugInfo drugs = 19;
+  // 是否结束问诊
+  bool is_end_consult = 20;
+  // 处方单号
+  string prescription_no = 21;
+  // 门诊流水号
+  string outpatientNo = 22;
+  // 机构类型：1-下游机构，2-上游机构
+  int32 mechanism_type = 23;
+}
+
+message RevokeAuditRequest {
+  // 病历ID
+  int64 id = 1;
+}
+
+message RevokeAuditResponse {
+
+}
+
+message AuditMedicalRecordRequest {
+  // 病历ID
+  int64 id = 1;
+  // 审核状态
+  string audit_status = 2;
+  // 失败理由
+  string audit_fail_reason = 3;
+}
+
+message AuditMedicalRecordResponse {
+
+}
+
+message OperationUpstreamPrescriptionRequest {
+  // 病历ID
+  int64 id = 1;
+  // 操作状态：1-创建处方，2-发送处方，3-引用处方
+  int64 operation_type = 2;
+}
+
+message OperationUpstreamPrescriptionResponse {
+
+}
+
+message CancelPrescriptionChargeRequest {
+  // 病历ID
+  int64 medical_record_id = 1;
+}
+
+message CancelPrescriptionChargeResponse {
+
+}

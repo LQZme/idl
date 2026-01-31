@@ -1,0 +1,157 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "gaea/department.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "DepartmentService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/getPharmacyDepartmentList": {
+      "post": {
+        "summary": "提交审核",
+        "operationId": "DepartmentService_GetPharmacyDepartmentList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaPharmacyDepartmentResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaPharmacyDepartmentRequest"
+            }
+          }
+        ],
+        "tags": [
+          "DepartmentService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "gaeaPharmacyDepartment": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "科室ID"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "department_code": {
+          "type": "string",
+          "title": "科室编码"
+        },
+        "department_name": {
+          "type": "string",
+          "title": "科室名称"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态， 1启用  -1停用"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updater": {
+          "type": "string",
+          "title": "修改人"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "修改时间"
+        }
+      }
+    },
+    "gaeaPharmacyDepartmentRequest": {
+      "type": "object",
+      "properties": {
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历ID"
+        },
+        "attributes_code": {
+          "type": "string",
+          "title": "科室属性code"
+        }
+      }
+    },
+    "gaeaPharmacyDepartmentResponse": {
+      "type": "object",
+      "properties": {
+        "departmentVOList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaPharmacyDepartment"
+          },
+          "title": "药房科室信息"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

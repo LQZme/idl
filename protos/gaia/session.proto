@@ -1,0 +1,323 @@
+syntax = "proto3";
+
+package gaia;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaia";
+option java_package = "gaia";
+option java_outer_classname = "Session";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "gaia/group.proto";
+
+service SessionService {
+
+  // 查询会话列表
+  // 按照最新消息时间排序
+  rpc List(SessionListDTO) returns(SessionListResponse) {
+    option (google.api.http) = {
+      get: "/v1/session/list"
+    };
+  };
+
+  // 开启会话
+  // 开启会话会将群组内所有人的会话修改为可见，并将问诊信息填写标记为已完成，同时对群组内部所有成员禁言解除
+  rpc OpenSession(SessionOpenDTO) returns(GroupResDTO) {
+    option (google.api.http) = {
+      post: "/v1/session/openSession"
+      body: "*"
+    };
+  };
+
+  // 结束会话
+  // 结束会话会将群组中的指定成员禁言，并将会话状态标记为已结束
+  rpc CloseSession(SessionCloseDTO) returns(GroupResDTO) {
+    option (google.api.http) = {
+      post: "/v1/session/closeSession"
+      body: "*"
+    };
+  };
+
+  // 标记已读时间
+  rpc MarkReadTime(SessionMarkReadDTO) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/session/markReadTime"
+      body: "*"
+    };
+  };
+
+  // 查询会话
+  rpc GetSession(SessionGetDTO) returns(SessionListResDTO) {
+    option (google.api.http) = {
+      get: "/v1/session/getSession"
+    };
+  };
+
+  // 查询基本会话信息
+  rpc GetSimpleSessionInfo(SessionGetDTO) returns(SessionSimpleResDTO) {
+    option (google.api.http) = {
+      get: "/v1/session/getSimpleSessionInfo"
+    };
+  };
+
+  // 群组查询会话列表
+  rpc ListSessionInfo(GroupSessionListDTO) returns(GroupSessionListResponse) {
+    option (google.api.http) = {
+      post: "/v1/session/listSessionInfo"
+      body: "*"
+    };
+  };
+
+  // 舌象深度解读-实名认证后创建AI大脑会话信息并创建会话
+  rpc CreateAiSession(RelationshipQueryAIDTO) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/session/createAiSession"
+      body: "*"
+    };
+  };
+}
+
+message SessionListDTO {
+  // 会话所属人code
+  // @gotags: binding:"required"
+  string ownerCode = 1;
+  // 会话结束状态，0：未结束，1：已结束
+  int32 sessionState = 2;
+  // 处方数量
+  int32 prescriptionCount = 3;
+  // 分配状态，0：未分配，1：已分配
+  // @see cn.ihawk.im.enums.IsTrueE
+  int32 allocationState = 4;
+  // 待回复，0：待回复，1：已回复
+  // @see cn.ihawk.im.enums.IsTrueE
+  int32 pendingReply = 5;
+  // 问诊信息填写，0：未填写，1：已填写
+  // @see cn.ihawk.im.enums.IsTrueE
+  int32 isConsultationInfoComplete = 6;
+  // 已开处方列表
+  // 当finishedPrescription=true时，查询基层医生列表的数据
+  bool finishedPrescription = 7;
+  // 过滤小鹰
+  // 默认过滤
+  bool noFilterEaglet = 8;
+}
+
+message SessionListResDTO {
+  // 会话code
+  string sessionCode = 1;
+  // 会话场景，0：图文问诊；1：快速问诊
+  int32 sessionScenario = 2;
+  // 群组code
+  string groupCode = 3;
+  // 群组类型,0：单聊，1：群聊
+  int32 groupType = 4;
+  // 会话所属人code
+  string ownerCode = 5;
+  // 消息接收code；单聊：接收人Code；群聊：群组Code
+  string targetCode = 6;
+  // 0：不置顶，1：置顶
+  // @see cn.ihawk.im.enums.IsTrueE
+  int32 operationType = 7;
+  // 会话名称
+  string sessionName = 8;
+  // 用户头像
+  string sessionAvatar = 9;
+  // 会话昵称
+  string sessionNickname = 10;
+  // 最新消息时间
+  int64 latestTime = 11;
+  // 最新消息Code
+  string latestMsgCode = 12;
+  // 最新读取消息时间
+  int64 latestReadTime = 13;
+  // 当前用户最新的发消息时间
+  int64 ownerLatestMsgTime = 14;
+  // 其他用户最新的发消息时间
+  int64 otherLatestMsgTime = 15;
+  // 最新一条消息的会话列表展示表述
+  string latestMsgDisplayContent = 16;
+  // 消息类型 0 ：文本 1：图片 2：视频3：文件 4：等
+  int32 latestMsgBizType = 17;
+  // 患者code
+  string patientCode = 18;
+  // 扩展字段
+  string extend = 19;
+  // 问诊信息填写 0：未完成，1：已完成
+  int32 isConsultationInfoComplete = 20;
+  // 0：不禁言，1：禁言
+  int32 silence = 21;
+  // 会话结束状态，0：未结束，1：已结束
+  int32 sessionState = 22;
+  // 处方数量
+  int32 prescriptionCount = 23;
+  // 分配状态，默认为已分配；0：未分配，1：已分配
+  // @see cn.ihawk.im.enums.IsTrueE
+  int32 allocationState = 24;
+  // 医生首次回复时间
+  int64 doctorFirstResponseTime = 25;
+  // 未读数量
+  int64 unreadCount = 26;
+  // 单聊对方tim用户ID
+  string privateTargetTimUserId = 27;
+  // 最新的订单code
+  string latestOrderCode = 28;
+  // 群组成员信息
+  repeated ListGroupMemberResDTO groupMemberList = 29;
+}
+
+message SessionOpenDTO {
+  // 会话群组Code
+  // 群组Code与医生Code&患者Code同时存在时使用groupCode
+  string groupCode = 1;
+  // 医生Code
+  // 用于与患者Code对应医患关系定位的群组
+  string doctorCode = 2;
+  // 患者Code
+  // 用于与医生Code对应医患关系定位的群组
+  string patientCode = 3;
+  // 自营医生Code
+  // 用于与医生Code对应医患关系定位的群组
+  string selfDoctorCode = 4;
+  // 基于群组成员查询医患关系对应的群组，数据至少为2个成员
+  repeated GroupMemberDTO groupMemberList = 5;
+  // 会话所有者,此用户Code必须在群组内，群组通过groupCode定位，或者通过指定医生患者Code医患关系对应的群组
+  // @gotags: binding:"required"
+  string ownerCode = 6;
+}
+
+message SessionCloseDTO {
+  // 会话群组Code
+  // 群组Code与医生Code&患者Code同时存在时使用groupCode
+  string groupCode = 1;
+  // 医生Code
+  // 用于与患者Code对应医患关系定位的群组
+  string doctorCode = 2;
+  // 患者Code
+  // 用于与医生Code对应医患关系定位的群组
+  string patientCode = 3;
+  // 自营医生Code
+  // 用于与医生Code对应医患关系定位的群组
+  string selfDoctorCode = 4;
+  // 基于群组成员查询医患关系对应的群组，数据至少为2个成员
+  repeated GroupMemberDTO groupMemberList = 5;
+  // 会话所有者
+  // @gotags: binding:"required"
+  string ownerCode = 6;
+  // 不可发言的成员Code
+  repeated string silenceMemberList = 7;
+}
+
+message SessionMarkReadDTO {
+  // 会话所有者
+  // @gotags: binding:"required"
+  string ownerCode = 1;
+  // 会话群组Code
+  // @gotags: binding:"required"
+  string groupCode = 2;
+  // 最新读取消息时间
+  // 若没有指定时间，默认取系统当前时间
+  int64 latestReadTime = 3;
+}
+
+message SessionGetDTO {
+  // 会话Code
+  // 会话Code与（群组Code和会话所属人code）必须存在其一，优先使用会话Code进行查询
+  string sessionCode = 1;
+  // 群组Code
+  // 会话Code与（群组Code和会话所属人code）必须存在其一，优先使用会话Code进行查询
+  string groupCode = 2;
+  // 会话所属人code
+  // 会话Code与（群组Code和会话所属人code）必须存在其一，优先使用会话Code进行查询
+  string ownerCode = 3;
+  // 单聊的对方code
+  string targetCode = 4;
+}
+
+message SessionSimpleResDTO {
+  // 会话code
+  string sessionCode = 1;
+  // 群组code
+  string groupCode = 2;
+  // 群组类型,0：单聊，1：群聊
+  int32 groupType = 3;
+  // 会话所属人code
+  string ownerCode = 4;
+  // 问诊信息填写 0：未完成，1：已完成
+  int32 isConsultationInfoComplete = 5;
+  // 0：不禁言，1：禁言
+  int32 silence = 6;
+  // 可见标识 0：不可见，1：可见
+  int32 visibility = 7;
+  // 会话结束状态，0：未结束，1：已结束
+  int32 sessionState = 8;
+}
+
+message GroupSessionListDTO {
+  // 会话所属人code
+  // @gotags: binding:"required"
+  string ownerCode = 1;
+  // 会话所属群组code列表
+  repeated string groupCodeList = 2;
+  // 单聊对方code列表
+  repeated string targetCodeList = 3;
+}
+
+message GroupSessionListResDTO {
+  // 会话场景，0：图文问诊；1：快速问诊
+  int32 sessionScenario = 1;
+  // 群组code
+  string groupCode = 2;
+  // 群组类型,0：单聊，1：群聊
+  int32 groupType = 3;
+  // 会话所属人code
+  string ownerCode = 4;
+  // 消息接收code；单聊：接收人Code；群聊：群组Code
+  string targetCode = 5;
+  // 患者code
+  string patientCode = 6;
+  // 扩展字段
+  string extend = 7;
+  // 问诊信息填写 0：未完成，1：已完成
+  int32 isConsultationInfoComplete = 8;
+  // 0：不禁言，1：禁言
+  int32 silence = 9;
+  // 会话结束状态，0：未结束，1：已结束
+  int32 sessionState = 10;
+  // 处方数量
+  int32 prescriptionCount = 11;
+  // 分配状态，默认为已分配；0：未分配，1：已分配
+  // @see cn.ihawk.im.enums.IsTrueE
+  int32 allocationState = 12;
+  // 医生首次回复时间
+  int64 doctorFirstResponseTime = 13;
+  // 单聊对方tim用户ID
+  string privateTargetTimUserId = 14;
+  // 最新的订单code
+  string latestOrderCode = 15;
+  // 最新消息时间 秒级时间戳
+  int64 latestTime = 16;
+  // 最新消息Code
+  string latestMsgCode = 17;
+  // 最新一条消息的会话列表展示表述
+  string latestMsgDisplayContent = 18;
+  // 群组成员信息
+  repeated ListGroupMemberResDTO groupMemberList = 19;
+}
+
+message RelationshipQueryAIDTO {
+  // 是否是新患者，true-新患者，false-老患者
+  bool newPatientFlag = 1;
+  // 患者code
+  string patientCode = 2;
+  // 最近订单号
+  string latestOrderCode = 3;
+}
+
+message SessionListResponse {
+  // 会话列表
+  repeated SessionListResDTO items = 1;
+}
+
+message GroupSessionListResponse {
+  // 会话列表
+  repeated GroupSessionListResDTO items = 1;
+}

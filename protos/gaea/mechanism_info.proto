@@ -1,0 +1,54 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "MechanismInfo";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service MechanismInfoService {
+
+  // 获取机构列表信息
+  rpc GetMechanismInfoList(GetMechanismInfoRequest) returns(GetMechanismInfoResponse) {
+    option (google.api.http) = {
+      get: "/v1/getMechanismInfoList"
+    };
+  };
+
+}
+
+message GetMechanismInfoRequest {
+  // 机构code
+  string mechanism_code = 1;
+}
+
+message GetMechanismInfoResponse {
+  // 机构列表信息
+  repeated MechanismExtInfo items = 1;
+}
+
+message MechanismExtInfo {
+  // 机构ID
+  int32 id = 1;
+  // 机构名称
+  string mechanism_name = 2;
+  // 机构code
+  string mechanism_code = 4;
+  // 机构类型
+  int32 mechanism_type = 7;
+  // 上级机构
+  string superior = 5;
+  // 创建人
+  string creator = 6;
+  // 开始时间
+  string create_time = 8;
+  // 更新人
+  string updater = 9;
+  /// 更新时间
+  string update_time = 10;
+  // 是否为当前机构的上级机构
+  int32 upstream_flag = 11;
+}
+

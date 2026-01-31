@@ -310,6 +310,32 @@
           "type": "string",
           "format": "int64",
           "title": "惠医保标识 -1为否 1为是  2-已投保但姓名不匹配"
+        },
+        "audit_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "审核状态：1-审核中，2-审核成功，3审核失败"
+        },
+        "audit_mechanism_code": {
+          "type": "string",
+          "title": "审核机构code"
+        },
+        "audit_mechanism_name": {
+          "type": "string",
+          "title": "审核机构名称"
+        },
+        "audit_remark": {
+          "type": "string",
+          "title": "审核备注"
+        },
+        "audit_fail_reason": {
+          "type": "string",
+          "title": "审核失败原因"
+        },
+        "audit_upstream_prescription_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "审核上游机构处方状态：1-创建处方，2-发送处方，3-引用处方"
         }
       },
       "title": "病历"

@@ -1,0 +1,731 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "gaia/user_relationship.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "UserRelationshipService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/user_relationship/countDoctorAddress": {
+      "get": {
+        "summary": "医生通讯录总数查询",
+        "operationId": "UserRelationshipService_CountDoctorAddress",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "string",
+              "format": "int64"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "doctorCode",
+            "description": "医生Code\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "UserRelationshipService"
+        ]
+      }
+    },
+    "/v1/user_relationship/queryDoctorAddressList": {
+      "get": {
+        "summary": "医生通讯录列表查询",
+        "operationId": "UserRelationshipService_QueryDoctorAddressList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaiaQueryDoctorAddressListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "doctorCode",
+            "description": "医生Code\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "UserRelationshipService"
+        ]
+      }
+    },
+    "/v1/user_relationship/queryRelationshipInfo": {
+      "get": {
+        "summary": "根据 relationshipCode 或者 医患code  查询 医患关系、groupCode",
+        "operationId": "UserRelationshipService_QueryRelationshipInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaiaRelationshipInfoResDTO"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "relationshipCode",
+            "description": "医患关系 relationshipCode",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "doctorCode",
+            "description": "医生code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patientCode",
+            "description": "患者code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "selfDoctorCode",
+            "description": "自营医生code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "bizOrigin",
+            "description": "医患关系来源 0:系统自动创建  1：扫码  2：购买问诊   枚举：cn.ihawk.im.enums.PatientOriginEnum\n@see cn.ihawk.im.enums.PatientOriginEnum",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "UserRelationshipService"
+        ]
+      }
+    },
+    "/v1/user_relationship/querySessionInfo": {
+      "post": {
+        "summary": "根据 群组人员信息 查询会话信息",
+        "operationId": "UserRelationshipService_QuerySessionInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaiaSessionResDTO"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaiaQuerySessionDTO"
+            }
+          }
+        ],
+        "tags": [
+          "UserRelationshipService"
+        ]
+      }
+    },
+    "/v1/user_relationship/querySessionInfoByOrderCodes": {
+      "post": {
+        "summary": "舌像嫉妒根据订单 查询会话信息",
+        "operationId": "UserRelationshipService_QuerySessionInfoByOrderCodes",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaiaQuerySessionInfoByOrderCodesResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaiaQuerySessionInfoByOrderCodesRequest"
+            }
+          }
+        ],
+        "tags": [
+          "UserRelationshipService"
+        ]
+      }
+    },
+    "/v1/user_relationship/querySessionListByOrderCode": {
+      "get": {
+        "summary": "根据 用户和订单 查询会话信息",
+        "operationId": "UserRelationshipService_QuerySessionListByOrderCode",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaiaQuerySessionListByOrderCodeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "doctorCode",
+            "description": "医生code  基层医生、入驻医生 code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patientCode",
+            "description": "患者code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "ownerCode",
+            "description": "会话所属人， 如果是患者需要传 用户code， 医生就传医生code\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "orderCode",
+            "description": "订单code\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "bizOrigin",
+            "description": "医患关系来源 0:系统自动创建  1：扫码  2：购买问诊   枚举：cn.ihawk.im.enums.PatientOriginEnum\n@see cn.ihawk.im.enums.PatientOriginEnum",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "UserRelationshipService"
+        ]
+      }
+    },
+    "/v1/user_relationship/syncUserRelationship": {
+      "post": {
+        "summary": "同步医患关系",
+        "operationId": "UserRelationshipService_SyncUserRelationship",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaiaUserRelationshipResDTO"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaiaUserRelationshipDTO"
+            }
+          }
+        ],
+        "tags": [
+          "UserRelationshipService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "gaiaDoctorAddressResDTO": {
+      "type": "object",
+      "properties": {
+        "relationshipCode": {
+          "type": "string",
+          "title": "医患关系code"
+        },
+        "doctorCode": {
+          "type": "string",
+          "title": "医生code"
+        },
+        "patientCode": {
+          "type": "string",
+          "title": "患者code"
+        },
+        "bizOrigin": {
+          "type": "integer",
+          "format": "int32",
+          "title": "医患关系来源 0:系统自动创建  1：扫码  2：购买问诊   枚举：cn.ihawk.im.enums.PatientOriginEnum\n@see cn.ihawk.im.enums.PatientOriginEnum"
+        },
+        "userCode": {
+          "type": "string",
+          "title": "用户code"
+        },
+        "createTime": {
+          "type": "string",
+          "format": "int64",
+          "title": "记录创建时间"
+        }
+      }
+    },
+    "gaiaGroupMemberDTO": {
+      "type": "object",
+      "properties": {
+        "memberCode": {
+          "type": "string",
+          "title": "群成员code, 如果是患者 需要传患者code， 如果是医生就传 医生code"
+        },
+        "memberType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "群成员类型\n@see cn.ihawk.im.enums.UserTypeE"
+        }
+      }
+    },
+    "gaiaGroupSessionResDTO": {
+      "type": "object",
+      "properties": {
+        "sessionCode": {
+          "type": "string",
+          "title": "会话code"
+        },
+        "groupCode": {
+          "type": "string",
+          "title": "群组code"
+        },
+        "groupType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "群组类型,0：单聊，1：群聊"
+        },
+        "ownerCode": {
+          "type": "string",
+          "title": "会话所属人code"
+        },
+        "targetCode": {
+          "type": "string",
+          "title": "消息接收code；单聊：接收人Code；群聊：群组Code"
+        },
+        "patientCode": {
+          "type": "string",
+          "title": "患者code"
+        }
+      }
+    },
+    "gaiaListGroupMemberResDTO": {
+      "type": "object",
+      "properties": {
+        "groupCode": {
+          "type": "string",
+          "title": "群组code"
+        },
+        "memberCode": {
+          "type": "string",
+          "title": "群成员code"
+        },
+        "memberType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "群成员类型\n@see cn.ihawk.im.enums.UserTypeE"
+        },
+        "patientCode": {
+          "type": "string",
+          "title": "患者Code"
+        },
+        "timUserId": {
+          "type": "string",
+          "title": "tim的userId"
+        }
+      }
+    },
+    "gaiaOrderSessionInfoResDTO": {
+      "type": "object",
+      "properties": {
+        "consultationOrderCode": {
+          "type": "string",
+          "title": "订单号"
+        },
+        "lastMsgTime": {
+          "type": "string",
+          "format": "int64",
+          "title": "最后一条消息发送时间"
+        },
+        "lastMsgSenderCode": {
+          "type": "string",
+          "title": "最后一条消息发送人"
+        }
+      }
+    },
+    "gaiaQueryDoctorAddressListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaiaDoctorAddressResDTO"
+          },
+          "title": "医生通讯录信息"
+        }
+      }
+    },
+    "gaiaQuerySessionDTO": {
+      "type": "object",
+      "properties": {
+        "ownerCode": {
+          "type": "string",
+          "title": "会话所属人， 如果是患者需要传 用户code， 医生就传医生code\n@gotags: binding:\"required\""
+        },
+        "groupMemberList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaiaGroupMemberDTO"
+          },
+          "title": "群组成员信息\n@gotags: binding:\"required\""
+        }
+      }
+    },
+    "gaiaQuerySessionInfoByOrderCodesRequest": {
+      "type": "object",
+      "properties": {
+        "consultationOrderCodes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "订单号"
+        }
+      }
+    },
+    "gaiaQuerySessionInfoByOrderCodesResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaiaOrderSessionInfoResDTO"
+          },
+          "title": "会话信息"
+        }
+      }
+    },
+    "gaiaQuerySessionListByOrderCodeResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaiaSessionInfoResDTO"
+          },
+          "title": "会话信息"
+        }
+      }
+    },
+    "gaiaRelationshipInfoResDTO": {
+      "type": "object",
+      "properties": {
+        "groupCode": {
+          "type": "string",
+          "title": "群组code"
+        },
+        "groupType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "群组类型,0：单聊，1：群聊"
+        },
+        "relationshipCode": {
+          "type": "string",
+          "title": "医患关系code"
+        },
+        "doctorCode": {
+          "type": "string",
+          "title": "医生code"
+        },
+        "userCode": {
+          "type": "string",
+          "title": "用户code"
+        },
+        "patientCode": {
+          "type": "string",
+          "title": "患者code"
+        },
+        "selfDoctorCode": {
+          "type": "string",
+          "title": "自营医生code"
+        },
+        "bizOrigin": {
+          "type": "integer",
+          "format": "int32",
+          "title": "医患关系来源 0:系统自动创建  1：扫码  2：购买问诊   枚举：cn.ihawk.im.enums.PatientOriginEnum"
+        },
+        "firstOrderCode": {
+          "type": "string",
+          "title": "第一次创建关系的订单code"
+        },
+        "latestOrderCode": {
+          "type": "string",
+          "title": "最新的订单code"
+        },
+        "latestOrderPayTime": {
+          "type": "string",
+          "format": "int64",
+          "title": "最新订单的支付时间"
+        },
+        "createTime": {
+          "type": "string",
+          "format": "int64",
+          "title": "记录创建时间"
+        }
+      }
+    },
+    "gaiaSessionInfoResDTO": {
+      "type": "object",
+      "properties": {
+        "groupCode": {
+          "type": "string",
+          "title": "群组code"
+        },
+        "groupType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "群组类型,0：单聊，1：群聊"
+        },
+        "ownerCode": {
+          "type": "string",
+          "title": "会话所属人code"
+        },
+        "targetCode": {
+          "type": "string",
+          "title": "消息接收code；单聊：接收人Code；群聊：群组Code"
+        },
+        "patientCode": {
+          "type": "string",
+          "title": "患者code"
+        },
+        "silence": {
+          "type": "integer",
+          "format": "int32",
+          "title": "0：不禁言，1：禁言"
+        },
+        "privateTargetTimUserId": {
+          "type": "string",
+          "title": "单聊对方tim用户ID"
+        },
+        "groupMemberList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaiaListGroupMemberResDTO"
+          },
+          "title": "群组成员信息"
+        }
+      }
+    },
+    "gaiaSessionResDTO": {
+      "type": "object",
+      "properties": {
+        "sessionCode": {
+          "type": "string",
+          "title": "会话code"
+        },
+        "groupCode": {
+          "type": "string",
+          "title": "群组code"
+        },
+        "groupType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "群组类型,0：单聊，1：群聊"
+        },
+        "ownerCode": {
+          "type": "string",
+          "title": "会话所属人code"
+        },
+        "targetCode": {
+          "type": "string",
+          "title": "消息接收code；单聊：接收人Code；群聊：群组Code"
+        }
+      }
+    },
+    "gaiaUserMemberDTO": {
+      "type": "object",
+      "properties": {
+        "userCode": {
+          "type": "string",
+          "title": "用户code"
+        },
+        "userName": {
+          "type": "string",
+          "title": "用户名称"
+        }
+      }
+    },
+    "gaiaUserRelationshipDTO": {
+      "type": "object",
+      "properties": {
+        "doctorCode": {
+          "type": "string",
+          "title": "医生code"
+        },
+        "patientCode": {
+          "type": "string",
+          "title": "患者code"
+        },
+        "userCode": {
+          "type": "string",
+          "title": "用户code"
+        },
+        "bizOrigin": {
+          "type": "integer",
+          "format": "int32",
+          "title": "医患关系来源 0:系统自动创建  1：扫码  2：购买问诊   枚举：cn.ihawk.im.enums.PatientOriginEnum\n@see cn.ihawk.im.enums.PatientOriginEnum"
+        },
+        "orderCode": {
+          "type": "string",
+          "title": "订单号"
+        },
+        "orderPayTime": {
+          "type": "string",
+          "format": "int64",
+          "title": "订单支付时间"
+        },
+        "realNameAuth": {
+          "type": "boolean",
+          "title": "是否需要实名认证"
+        },
+        "userMemberList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaiaUserMemberDTO"
+          },
+          "title": "用户code name对象列表"
+        }
+      }
+    },
+    "gaiaUserRelationshipResDTO": {
+      "type": "object",
+      "properties": {
+        "groupCode": {
+          "type": "string",
+          "title": "群组ID"
+        },
+        "groupType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "群组类型,0：单聊，1：群聊"
+        },
+        "memberSessionList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaiaGroupSessionResDTO"
+          },
+          "title": "用户成员会话信息"
+        },
+        "relationshipCode": {
+          "type": "string",
+          "title": "医患关系code"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "Department";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service DepartmentService {
+
+  // 提交审核
+  rpc GetPharmacyDepartmentList(PharmacyDepartmentRequest) returns(PharmacyDepartmentResponse) {
+    option (google.api.http) = {
+      post: "/v1/getPharmacyDepartmentList"
+      body: "*"
+    };
+  };
+}
+
+message PharmacyDepartmentRequest {
+  // 病历ID
+  int64 medical_record_id = 1;
+  // 科室属性code
+  string attributes_code = 2;
+}
+
+message PharmacyDepartmentResponse {
+  // 药房科室信息
+  repeated PharmacyDepartment departmentVOList = 1;
+}
+
+message PharmacyDepartment {
+  // 科室ID
+  int64 id = 1;
+  // 机构code
+  string mechanism_code = 2;
+  // 机构名称
+  string mechanism_name = 10;
+  // 科室编码
+  string department_code = 3;
+  // 科室名称
+  string department_name = 4;
+  // 状态， 1启用  -1停用
+  int32 status = 5;
+  // 创建人
+  string creator = 6;
+  // 创建时间
+  string create_time = 7;
+  // 修改人
+  string updater = 8;
+  // 修改时间
+  string update_time = 9;
+}
+

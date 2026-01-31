@@ -1,0 +1,101 @@
+syntax = "proto3";
+
+package gaia;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaia";
+option java_package = "gaia";
+option java_outer_classname = "WeChatSubscribeMsg";
+import "google/protobuf/struct.proto";
+import "google/protobuf/wrappers.proto";
+import "google/api/annotations.proto";
+
+service WeChatSubscribeMsgService {
+
+  // 发送服务消息
+  rpc SendMsg(WeChatSendMsgDTO) returns(google.protobuf.BoolValue) {
+    option (google.api.http) = {
+      post: "/v1/wechat_subscribe_msg/sendMsg"
+      body: "*"
+    };
+  };
+
+  // 发送服务消息(问诊提醒)
+  rpc SendInquiryReminderMsg(WeChatSendInquiryReminderMsgDTO) returns(google.protobuf.BoolValue) {
+    option (google.api.http) = {
+      post: "/v1/wechat_subscribe_msg/sendInquiryReminderMsg"
+      body: "*"
+    };
+  };
+
+  // 发送服务消息(处方生成提醒)
+  rpc SendPrescriptionReminderMsg(WeChatSendPrescriptionReminderMsgDTO) returns(google.protobuf.BoolValue) {
+    option (google.api.http) = {
+      post: "/v1/wechat_subscribe_msg/sendPrescriptionReminderMsg"
+      body: "*"
+    };
+  };
+}
+
+message WeChatTemplateData {
+  // 模板内容val
+  google.protobuf.Value value = 1;
+}
+
+message WeChatSendMsgDTO {
+  // 接收者（用户）的 openid
+  // @gotags: binding:"required"
+  string touser = 1;
+  // 所需下发的订阅模板id
+  // @gotags: binding:"required"
+  string templateId = 2;
+  // 点击模板卡片后的跳转页面，仅限本小程序内的页面。支持带参数,（示例index?foo=bar）。该字段不填则模板无跳转
+  string page = 3;
+  // 模板内容，格式形如 { "key1": { "value": any }, "key2": { "value": any } }的object
+  // @gotags: binding:"required"
+  map<string, WeChatTemplateData> data = 4;
+}
+
+message WeChatSendInquiryReminderMsgDTO {
+  // 接收者（用户）的 openid
+  // @gotags: binding:"required"
+  string touser = 1;
+  // 提醒内容
+  // @gotags: binding:"required"
+  string reminderContent = 2;
+  // 问诊医生
+  // @gotags: binding:"required"
+  string doctorName = 3;
+  // 提示说明
+  // @gotags: binding:"required"
+  string tipContent = 4;
+  // 患者Code
+  string patientCode = 5;
+  // 医生Code
+  string doctorCode = 6;
+  // 订单号
+  // @gotags: binding:"required"
+  string orderCode = 7;
+}
+
+message WeChatSendPrescriptionReminderMsgDTO {
+  // 接收者（用户）的 openid
+  // @gotags: binding:"required"
+  string touser = 1;
+  // 就诊人
+  // @gotags: binding:"required"
+  string patientName = 2;
+  // 开方医生
+  // @gotags: binding:"required"
+  string doctorName = 3;
+  // 处方类型
+  // @gotags: binding:"required"
+  string prescriptionType = 4;
+  // 处方Code
+  // @gotags: binding:"required"
+  string prescriptionCode = 5;
+  // 订单号
+  // @gotags: binding:"required"
+  string orderCode = 6;
+  // 处方购药订单
+  string prescriptionOrderCode = 7;
+}

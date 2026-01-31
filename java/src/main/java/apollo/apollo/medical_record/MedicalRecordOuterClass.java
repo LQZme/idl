@@ -6175,6 +6175,16 @@ public final class MedicalRecordOuterClass {
      */
     com.google.protobuf.ByteString
         getDeptIdBytes();
+
+    /**
+     * <pre>
+     * 审核状态
+     * </pre>
+     *
+     * <code>int64 audit_status = 11;</code>
+     * @return The auditStatus.
+     */
+    long getAuditStatus();
   }
   /**
    * Protobuf type {@code apollo.medical_record.GetMedicalRecordListRequest}
@@ -6536,6 +6546,21 @@ public final class MedicalRecordOuterClass {
       }
     }
 
+    public static final int AUDIT_STATUS_FIELD_NUMBER = 11;
+    private long auditStatus_ = 0L;
+    /**
+     * <pre>
+     * 审核状态
+     * </pre>
+     *
+     * <code>int64 audit_status = 11;</code>
+     * @return The auditStatus.
+     */
+    @java.lang.Override
+    public long getAuditStatus() {
+      return auditStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -6577,6 +6602,9 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, deptId_);
       }
+      if (auditStatus_ != 0L) {
+        output.writeInt64(11, auditStatus_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -6616,6 +6644,10 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, deptId_);
       }
+      if (auditStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(11, auditStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -6649,6 +6681,8 @@ public final class MedicalRecordOuterClass {
           .equals(other.getPatientId())) return false;
       if (!getDeptId()
           .equals(other.getDeptId())) return false;
+      if (getAuditStatus()
+          != other.getAuditStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6681,6 +6715,9 @@ public final class MedicalRecordOuterClass {
       hash = (53 * hash) + getPatientId().hashCode();
       hash = (37 * hash) + DEPT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getDeptId().hashCode();
+      hash = (37 * hash) + AUDIT_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAuditStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6821,6 +6858,7 @@ public final class MedicalRecordOuterClass {
         mechanismCode_ = "";
         patientId_ = "";
         deptId_ = "";
+        auditStatus_ = 0L;
         return this;
       }
 
@@ -6880,6 +6918,9 @@ public final class MedicalRecordOuterClass {
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.deptId_ = deptId_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.auditStatus_ = auditStatus_;
         }
       }
 
@@ -6966,6 +7007,9 @@ public final class MedicalRecordOuterClass {
           bitField0_ |= 0x00000100;
           onChanged();
         }
+        if (other.getAuditStatus() != 0L) {
+          setAuditStatus(other.getAuditStatus());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -7037,6 +7081,11 @@ public final class MedicalRecordOuterClass {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 82
+              case 88: {
+                auditStatus_ = input.readInt64();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7710,6 +7759,50 @@ public final class MedicalRecordOuterClass {
         checkByteStringIsUtf8(value);
         deptId_ = value;
         bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private long auditStatus_ ;
+      /**
+       * <pre>
+       * 审核状态
+       * </pre>
+       *
+       * <code>int64 audit_status = 11;</code>
+       * @return The auditStatus.
+       */
+      @java.lang.Override
+      public long getAuditStatus() {
+        return auditStatus_;
+      }
+      /**
+       * <pre>
+       * 审核状态
+       * </pre>
+       *
+       * <code>int64 audit_status = 11;</code>
+       * @param value The auditStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditStatus(long value) {
+
+        auditStatus_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 审核状态
+       * </pre>
+       *
+       * <code>int64 audit_status = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAuditStatus() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        auditStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -10232,6 +10325,106 @@ public final class MedicalRecordOuterClass {
      * @return The huiyiStatus.
      */
     long getHuiyiStatus();
+
+    /**
+     * <pre>
+     * 审核状态：1-审核中，2-审核成功，3审核失败
+     * </pre>
+     *
+     * <code>int64 audit_status = 59;</code>
+     * @return The auditStatus.
+     */
+    long getAuditStatus();
+
+    /**
+     * <pre>
+     * 审核机构code
+     * </pre>
+     *
+     * <code>string audit_mechanism_code = 60;</code>
+     * @return The auditMechanismCode.
+     */
+    java.lang.String getAuditMechanismCode();
+    /**
+     * <pre>
+     * 审核机构code
+     * </pre>
+     *
+     * <code>string audit_mechanism_code = 60;</code>
+     * @return The bytes for auditMechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getAuditMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 审核机构名称
+     * </pre>
+     *
+     * <code>string audit_mechanism_name = 61;</code>
+     * @return The auditMechanismName.
+     */
+    java.lang.String getAuditMechanismName();
+    /**
+     * <pre>
+     * 审核机构名称
+     * </pre>
+     *
+     * <code>string audit_mechanism_name = 61;</code>
+     * @return The bytes for auditMechanismName.
+     */
+    com.google.protobuf.ByteString
+        getAuditMechanismNameBytes();
+
+    /**
+     * <pre>
+     * 审核备注
+     * </pre>
+     *
+     * <code>string audit_remark = 62;</code>
+     * @return The auditRemark.
+     */
+    java.lang.String getAuditRemark();
+    /**
+     * <pre>
+     * 审核备注
+     * </pre>
+     *
+     * <code>string audit_remark = 62;</code>
+     * @return The bytes for auditRemark.
+     */
+    com.google.protobuf.ByteString
+        getAuditRemarkBytes();
+
+    /**
+     * <pre>
+     * 审核失败原因
+     * </pre>
+     *
+     * <code>string audit_fail_reason = 63;</code>
+     * @return The auditFailReason.
+     */
+    java.lang.String getAuditFailReason();
+    /**
+     * <pre>
+     * 审核失败原因
+     * </pre>
+     *
+     * <code>string audit_fail_reason = 63;</code>
+     * @return The bytes for auditFailReason.
+     */
+    com.google.protobuf.ByteString
+        getAuditFailReasonBytes();
+
+    /**
+     * <pre>
+     * 审核上游机构处方状态：1-创建处方，2-发送处方，3-引用处方
+     * </pre>
+     *
+     * <code>int64 audit_upstream_prescription_status = 64;</code>
+     * @return The auditUpstreamPrescriptionStatus.
+     */
+    long getAuditUpstreamPrescriptionStatus();
   }
   /**
    * <pre>
@@ -10293,6 +10486,10 @@ public final class MedicalRecordOuterClass {
       department_ = "";
       chiefComplaintKeyword_ = "";
       fourDiagnosis_ = "";
+      auditMechanismCode_ = "";
+      auditMechanismName_ = "";
+      auditRemark_ = "";
+      auditFailReason_ = "";
     }
 
     @java.lang.Override
@@ -12514,6 +12711,224 @@ public final class MedicalRecordOuterClass {
       return huiyiStatus_;
     }
 
+    public static final int AUDIT_STATUS_FIELD_NUMBER = 59;
+    private long auditStatus_ = 0L;
+    /**
+     * <pre>
+     * 审核状态：1-审核中，2-审核成功，3审核失败
+     * </pre>
+     *
+     * <code>int64 audit_status = 59;</code>
+     * @return The auditStatus.
+     */
+    @java.lang.Override
+    public long getAuditStatus() {
+      return auditStatus_;
+    }
+
+    public static final int AUDIT_MECHANISM_CODE_FIELD_NUMBER = 60;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object auditMechanismCode_ = "";
+    /**
+     * <pre>
+     * 审核机构code
+     * </pre>
+     *
+     * <code>string audit_mechanism_code = 60;</code>
+     * @return The auditMechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getAuditMechanismCode() {
+      java.lang.Object ref = auditMechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        auditMechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 审核机构code
+     * </pre>
+     *
+     * <code>string audit_mechanism_code = 60;</code>
+     * @return The bytes for auditMechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAuditMechanismCodeBytes() {
+      java.lang.Object ref = auditMechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        auditMechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int AUDIT_MECHANISM_NAME_FIELD_NUMBER = 61;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object auditMechanismName_ = "";
+    /**
+     * <pre>
+     * 审核机构名称
+     * </pre>
+     *
+     * <code>string audit_mechanism_name = 61;</code>
+     * @return The auditMechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getAuditMechanismName() {
+      java.lang.Object ref = auditMechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        auditMechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 审核机构名称
+     * </pre>
+     *
+     * <code>string audit_mechanism_name = 61;</code>
+     * @return The bytes for auditMechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAuditMechanismNameBytes() {
+      java.lang.Object ref = auditMechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        auditMechanismName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int AUDIT_REMARK_FIELD_NUMBER = 62;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object auditRemark_ = "";
+    /**
+     * <pre>
+     * 审核备注
+     * </pre>
+     *
+     * <code>string audit_remark = 62;</code>
+     * @return The auditRemark.
+     */
+    @java.lang.Override
+    public java.lang.String getAuditRemark() {
+      java.lang.Object ref = auditRemark_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        auditRemark_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 审核备注
+     * </pre>
+     *
+     * <code>string audit_remark = 62;</code>
+     * @return The bytes for auditRemark.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAuditRemarkBytes() {
+      java.lang.Object ref = auditRemark_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        auditRemark_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int AUDIT_FAIL_REASON_FIELD_NUMBER = 63;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object auditFailReason_ = "";
+    /**
+     * <pre>
+     * 审核失败原因
+     * </pre>
+     *
+     * <code>string audit_fail_reason = 63;</code>
+     * @return The auditFailReason.
+     */
+    @java.lang.Override
+    public java.lang.String getAuditFailReason() {
+      java.lang.Object ref = auditFailReason_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        auditFailReason_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 审核失败原因
+     * </pre>
+     *
+     * <code>string audit_fail_reason = 63;</code>
+     * @return The bytes for auditFailReason.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAuditFailReasonBytes() {
+      java.lang.Object ref = auditFailReason_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        auditFailReason_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int AUDIT_UPSTREAM_PRESCRIPTION_STATUS_FIELD_NUMBER = 64;
+    private long auditUpstreamPrescriptionStatus_ = 0L;
+    /**
+     * <pre>
+     * 审核上游机构处方状态：1-创建处方，2-发送处方，3-引用处方
+     * </pre>
+     *
+     * <code>int64 audit_upstream_prescription_status = 64;</code>
+     * @return The auditUpstreamPrescriptionStatus.
+     */
+    @java.lang.Override
+    public long getAuditUpstreamPrescriptionStatus() {
+      return auditUpstreamPrescriptionStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -12698,6 +13113,24 @@ public final class MedicalRecordOuterClass {
       }
       if (huiyiStatus_ != 0L) {
         output.writeInt64(58, huiyiStatus_);
+      }
+      if (auditStatus_ != 0L) {
+        output.writeInt64(59, auditStatus_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditMechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 60, auditMechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditMechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 61, auditMechanismName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditRemark_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 62, auditRemark_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditFailReason_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 63, auditFailReason_);
+      }
+      if (auditUpstreamPrescriptionStatus_ != 0L) {
+        output.writeInt64(64, auditUpstreamPrescriptionStatus_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -12893,6 +13326,26 @@ public final class MedicalRecordOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(58, huiyiStatus_);
       }
+      if (auditStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(59, auditStatus_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditMechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(60, auditMechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditMechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(61, auditMechanismName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditRemark_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(62, auditRemark_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditFailReason_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(63, auditFailReason_);
+      }
+      if (auditUpstreamPrescriptionStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(64, auditUpstreamPrescriptionStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -13026,6 +13479,18 @@ public final class MedicalRecordOuterClass {
           .equals(other.getFourDiagnosis())) return false;
       if (getHuiyiStatus()
           != other.getHuiyiStatus()) return false;
+      if (getAuditStatus()
+          != other.getAuditStatus()) return false;
+      if (!getAuditMechanismCode()
+          .equals(other.getAuditMechanismCode())) return false;
+      if (!getAuditMechanismName()
+          .equals(other.getAuditMechanismName())) return false;
+      if (!getAuditRemark()
+          .equals(other.getAuditRemark())) return false;
+      if (!getAuditFailReason()
+          .equals(other.getAuditFailReason())) return false;
+      if (getAuditUpstreamPrescriptionStatus()
+          != other.getAuditUpstreamPrescriptionStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13165,6 +13630,20 @@ public final class MedicalRecordOuterClass {
       hash = (37 * hash) + HUIYI_STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getHuiyiStatus());
+      hash = (37 * hash) + AUDIT_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAuditStatus());
+      hash = (37 * hash) + AUDIT_MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getAuditMechanismCode().hashCode();
+      hash = (37 * hash) + AUDIT_MECHANISM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getAuditMechanismName().hashCode();
+      hash = (37 * hash) + AUDIT_REMARK_FIELD_NUMBER;
+      hash = (53 * hash) + getAuditRemark().hashCode();
+      hash = (37 * hash) + AUDIT_FAIL_REASON_FIELD_NUMBER;
+      hash = (53 * hash) + getAuditFailReason().hashCode();
+      hash = (37 * hash) + AUDIT_UPSTREAM_PRESCRIPTION_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAuditUpstreamPrescriptionStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -13358,6 +13837,12 @@ public final class MedicalRecordOuterClass {
         chiefComplaintKeyword_ = "";
         fourDiagnosis_ = "";
         huiyiStatus_ = 0L;
+        auditStatus_ = 0L;
+        auditMechanismCode_ = "";
+        auditMechanismName_ = "";
+        auditRemark_ = "";
+        auditFailReason_ = "";
+        auditUpstreamPrescriptionStatus_ = 0L;
         return this;
       }
 
@@ -13566,6 +14051,24 @@ public final class MedicalRecordOuterClass {
         }
         if (((from_bitField1_ & 0x01000000) != 0)) {
           result.huiyiStatus_ = huiyiStatus_;
+        }
+        if (((from_bitField1_ & 0x02000000) != 0)) {
+          result.auditStatus_ = auditStatus_;
+        }
+        if (((from_bitField1_ & 0x04000000) != 0)) {
+          result.auditMechanismCode_ = auditMechanismCode_;
+        }
+        if (((from_bitField1_ & 0x08000000) != 0)) {
+          result.auditMechanismName_ = auditMechanismName_;
+        }
+        if (((from_bitField1_ & 0x10000000) != 0)) {
+          result.auditRemark_ = auditRemark_;
+        }
+        if (((from_bitField1_ & 0x20000000) != 0)) {
+          result.auditFailReason_ = auditFailReason_;
+        }
+        if (((from_bitField1_ & 0x40000000) != 0)) {
+          result.auditUpstreamPrescriptionStatus_ = auditUpstreamPrescriptionStatus_;
         }
       }
 
@@ -13869,6 +14372,32 @@ public final class MedicalRecordOuterClass {
         }
         if (other.getHuiyiStatus() != 0L) {
           setHuiyiStatus(other.getHuiyiStatus());
+        }
+        if (other.getAuditStatus() != 0L) {
+          setAuditStatus(other.getAuditStatus());
+        }
+        if (!other.getAuditMechanismCode().isEmpty()) {
+          auditMechanismCode_ = other.auditMechanismCode_;
+          bitField1_ |= 0x04000000;
+          onChanged();
+        }
+        if (!other.getAuditMechanismName().isEmpty()) {
+          auditMechanismName_ = other.auditMechanismName_;
+          bitField1_ |= 0x08000000;
+          onChanged();
+        }
+        if (!other.getAuditRemark().isEmpty()) {
+          auditRemark_ = other.auditRemark_;
+          bitField1_ |= 0x10000000;
+          onChanged();
+        }
+        if (!other.getAuditFailReason().isEmpty()) {
+          auditFailReason_ = other.auditFailReason_;
+          bitField1_ |= 0x20000000;
+          onChanged();
+        }
+        if (other.getAuditUpstreamPrescriptionStatus() != 0L) {
+          setAuditUpstreamPrescriptionStatus(other.getAuditUpstreamPrescriptionStatus());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -14181,6 +14710,36 @@ public final class MedicalRecordOuterClass {
                 bitField1_ |= 0x01000000;
                 break;
               } // case 464
+              case 472: {
+                auditStatus_ = input.readInt64();
+                bitField1_ |= 0x02000000;
+                break;
+              } // case 472
+              case 482: {
+                auditMechanismCode_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x04000000;
+                break;
+              } // case 482
+              case 490: {
+                auditMechanismName_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x08000000;
+                break;
+              } // case 490
+              case 498: {
+                auditRemark_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x10000000;
+                break;
+              } // case 498
+              case 506: {
+                auditFailReason_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x20000000;
+                break;
+              } // case 506
+              case 512: {
+                auditUpstreamPrescriptionStatus_ = input.readInt64();
+                bitField1_ |= 0x40000000;
+                break;
+              } // case 512
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -18690,6 +19249,462 @@ public final class MedicalRecordOuterClass {
         onChanged();
         return this;
       }
+
+      private long auditStatus_ ;
+      /**
+       * <pre>
+       * 审核状态：1-审核中，2-审核成功，3审核失败
+       * </pre>
+       *
+       * <code>int64 audit_status = 59;</code>
+       * @return The auditStatus.
+       */
+      @java.lang.Override
+      public long getAuditStatus() {
+        return auditStatus_;
+      }
+      /**
+       * <pre>
+       * 审核状态：1-审核中，2-审核成功，3审核失败
+       * </pre>
+       *
+       * <code>int64 audit_status = 59;</code>
+       * @param value The auditStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditStatus(long value) {
+
+        auditStatus_ = value;
+        bitField1_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 审核状态：1-审核中，2-审核成功，3审核失败
+       * </pre>
+       *
+       * <code>int64 audit_status = 59;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAuditStatus() {
+        bitField1_ = (bitField1_ & ~0x02000000);
+        auditStatus_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object auditMechanismCode_ = "";
+      /**
+       * <pre>
+       * 审核机构code
+       * </pre>
+       *
+       * <code>string audit_mechanism_code = 60;</code>
+       * @return The auditMechanismCode.
+       */
+      public java.lang.String getAuditMechanismCode() {
+        java.lang.Object ref = auditMechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          auditMechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 审核机构code
+       * </pre>
+       *
+       * <code>string audit_mechanism_code = 60;</code>
+       * @return The bytes for auditMechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getAuditMechanismCodeBytes() {
+        java.lang.Object ref = auditMechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          auditMechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 审核机构code
+       * </pre>
+       *
+       * <code>string audit_mechanism_code = 60;</code>
+       * @param value The auditMechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        auditMechanismCode_ = value;
+        bitField1_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 审核机构code
+       * </pre>
+       *
+       * <code>string audit_mechanism_code = 60;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAuditMechanismCode() {
+        auditMechanismCode_ = getDefaultInstance().getAuditMechanismCode();
+        bitField1_ = (bitField1_ & ~0x04000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 审核机构code
+       * </pre>
+       *
+       * <code>string audit_mechanism_code = 60;</code>
+       * @param value The bytes for auditMechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        auditMechanismCode_ = value;
+        bitField1_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object auditMechanismName_ = "";
+      /**
+       * <pre>
+       * 审核机构名称
+       * </pre>
+       *
+       * <code>string audit_mechanism_name = 61;</code>
+       * @return The auditMechanismName.
+       */
+      public java.lang.String getAuditMechanismName() {
+        java.lang.Object ref = auditMechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          auditMechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 审核机构名称
+       * </pre>
+       *
+       * <code>string audit_mechanism_name = 61;</code>
+       * @return The bytes for auditMechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getAuditMechanismNameBytes() {
+        java.lang.Object ref = auditMechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          auditMechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 审核机构名称
+       * </pre>
+       *
+       * <code>string audit_mechanism_name = 61;</code>
+       * @param value The auditMechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        auditMechanismName_ = value;
+        bitField1_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 审核机构名称
+       * </pre>
+       *
+       * <code>string audit_mechanism_name = 61;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAuditMechanismName() {
+        auditMechanismName_ = getDefaultInstance().getAuditMechanismName();
+        bitField1_ = (bitField1_ & ~0x08000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 审核机构名称
+       * </pre>
+       *
+       * <code>string audit_mechanism_name = 61;</code>
+       * @param value The bytes for auditMechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        auditMechanismName_ = value;
+        bitField1_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object auditRemark_ = "";
+      /**
+       * <pre>
+       * 审核备注
+       * </pre>
+       *
+       * <code>string audit_remark = 62;</code>
+       * @return The auditRemark.
+       */
+      public java.lang.String getAuditRemark() {
+        java.lang.Object ref = auditRemark_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          auditRemark_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 审核备注
+       * </pre>
+       *
+       * <code>string audit_remark = 62;</code>
+       * @return The bytes for auditRemark.
+       */
+      public com.google.protobuf.ByteString
+          getAuditRemarkBytes() {
+        java.lang.Object ref = auditRemark_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          auditRemark_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 审核备注
+       * </pre>
+       *
+       * <code>string audit_remark = 62;</code>
+       * @param value The auditRemark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditRemark(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        auditRemark_ = value;
+        bitField1_ |= 0x10000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 审核备注
+       * </pre>
+       *
+       * <code>string audit_remark = 62;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAuditRemark() {
+        auditRemark_ = getDefaultInstance().getAuditRemark();
+        bitField1_ = (bitField1_ & ~0x10000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 审核备注
+       * </pre>
+       *
+       * <code>string audit_remark = 62;</code>
+       * @param value The bytes for auditRemark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditRemarkBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        auditRemark_ = value;
+        bitField1_ |= 0x10000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object auditFailReason_ = "";
+      /**
+       * <pre>
+       * 审核失败原因
+       * </pre>
+       *
+       * <code>string audit_fail_reason = 63;</code>
+       * @return The auditFailReason.
+       */
+      public java.lang.String getAuditFailReason() {
+        java.lang.Object ref = auditFailReason_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          auditFailReason_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 审核失败原因
+       * </pre>
+       *
+       * <code>string audit_fail_reason = 63;</code>
+       * @return The bytes for auditFailReason.
+       */
+      public com.google.protobuf.ByteString
+          getAuditFailReasonBytes() {
+        java.lang.Object ref = auditFailReason_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          auditFailReason_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 审核失败原因
+       * </pre>
+       *
+       * <code>string audit_fail_reason = 63;</code>
+       * @param value The auditFailReason to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditFailReason(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        auditFailReason_ = value;
+        bitField1_ |= 0x20000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 审核失败原因
+       * </pre>
+       *
+       * <code>string audit_fail_reason = 63;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAuditFailReason() {
+        auditFailReason_ = getDefaultInstance().getAuditFailReason();
+        bitField1_ = (bitField1_ & ~0x20000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 审核失败原因
+       * </pre>
+       *
+       * <code>string audit_fail_reason = 63;</code>
+       * @param value The bytes for auditFailReason to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditFailReasonBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        auditFailReason_ = value;
+        bitField1_ |= 0x20000000;
+        onChanged();
+        return this;
+      }
+
+      private long auditUpstreamPrescriptionStatus_ ;
+      /**
+       * <pre>
+       * 审核上游机构处方状态：1-创建处方，2-发送处方，3-引用处方
+       * </pre>
+       *
+       * <code>int64 audit_upstream_prescription_status = 64;</code>
+       * @return The auditUpstreamPrescriptionStatus.
+       */
+      @java.lang.Override
+      public long getAuditUpstreamPrescriptionStatus() {
+        return auditUpstreamPrescriptionStatus_;
+      }
+      /**
+       * <pre>
+       * 审核上游机构处方状态：1-创建处方，2-发送处方，3-引用处方
+       * </pre>
+       *
+       * <code>int64 audit_upstream_prescription_status = 64;</code>
+       * @param value The auditUpstreamPrescriptionStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditUpstreamPrescriptionStatus(long value) {
+
+        auditUpstreamPrescriptionStatus_ = value;
+        bitField1_ |= 0x40000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 审核上游机构处方状态：1-创建处方，2-发送处方，3-引用处方
+       * </pre>
+       *
+       * <code>int64 audit_upstream_prescription_status = 64;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAuditUpstreamPrescriptionStatus() {
+        bitField1_ = (bitField1_ & ~0x40000000);
+        auditUpstreamPrescriptionStatus_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -19783,77 +20798,82 @@ public final class MedicalRecordOuterClass {
       "\022\"\n\032chinese_medicine_diagnosis\030\017 \001(\t\022\022\n\n" +
       "department\030\020 \001(\t\022\017\n\007dept_id\030\021 \001(\t\022\021\n\tdep" +
       "t_name\030\022 \001(\t\022 \n\030diagnosis_treatment_sign" +
-      "\030\026 \001(\003\022\024\n\014huiyi_status\030\027 \001(\003\"\301\001\n\033GetMedi" +
+      "\030\026 \001(\003\022\024\n\014huiyi_status\030\027 \001(\003\"\327\001\n\033GetMedi" +
       "calRecordListRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpa" +
       "ge_size\030\002 \001(\003\022\016\n\006filter\030\004 \001(\t\022\016\n\006status\030" +
       "\007 \001(\003\022\022\n\nstart_time\030\005 \001(\t\022\020\n\010end_time\030\006 " +
       "\001(\t\022\026\n\016mechanism_code\030\010 \001(\t\022\022\n\npatient_i" +
-      "d\030\t \001(\t\022\017\n\007dept_id\030\n \001(\t\"b\n\034GetMedicalRe" +
-      "cordListResponse\022\r\n\005total\030\001 \001(\003\0223\n\005items" +
-      "\030\002 \003(\0132$.apollo.medical_record.MedicalRe" +
-      "cord\"(\n\032DeleteMedicalRecordRequest\022\n\n\002id" +
-      "\030\001 \001(\003\"\316\n\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022\025\n\r" +
-      "outpatient_id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(" +
-      "\t\022\025\n\routpatient_no\030\030 \001(\t\022\031\n\021medical_reco" +
-      "rd_id\030\031 \001(\t\022\017\n\007dept_id\030\032 \001(\t\022\021\n\tdept_nam" +
-      "e\0304 \001(\t\022\022\n\npatient_id\030\002 \001(\t\022\014\n\004name\030\003 \001(" +
-      "\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006gender\030\005 \001(\003\022\020\n\010birt" +
-      "hday\030\006 \001(\t\022\016\n\006height\030\033 \001(\002\022\016\n\006weight\030\034 \001" +
-      "(\002\022\023\n\013temperature\030\035 \001(\002\022\023\n\013blood_sugar\030\036" +
-      " \001(\002\022\031\n\021systolic_pressure\030\037 \001(\003\022\032\n\022diast" +
-      "olic_pressure\030  \001(\003\022\016\n\006breath\030! \001(\003\022\026\n\016f" +
-      "amily_history\030\" \001(\t\022$\n\034marital_reproduct" +
-      "ive_history\030# \001(\t\022\027\n\017allergy_history\030$ \001" +
-      "(\t\022 \n\030diagnosis_treatment_sign\030% \001(\003\022\030\n\020" +
-      "onset_solar_term\030& \001(\t\022!\n\031treatment_reco" +
-      "mmendations\030\' \001(\t\022\016\n\006doctor\030\013 \001(\t\022\027\n\017chi" +
-      "ef_complaint\030\014 \001(\t\022\037\n\027current_medical_hi" +
-      "story\030\007 \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027\n\017pul" +
-      "se_condition\030\t \001(\t\022\024\n\014tongue_image\030\n \001(\t" +
-      "\022\022\n\nheart_rate\030\r \001(\003\022\034\n\024physical_examina" +
-      "tion\030\016 \001(\t\022\035\n\025auxiliary_examination\030( \001(" +
-      "\t\022\"\n\032western_medicine_diagnosis\030\017 \001(\t\022\'\n" +
-      "\037western_medicine_main_diagnosis\030) \001(\t\022\"" +
-      "\n\032chinese_medicine_diagnosis\030\020 \001(\t\022\'\n\037ch" +
-      "inese_medicine_main_diagnosis\030* \001(\t\022\025\n\rs" +
-      "yndrome_type\030\021 \001(\t\022\032\n\022therapeutic_method" +
-      "\030\022 \001(\t\022\022\n\nvisit_time\030\023 \001(\t\022\016\n\006status\030\024 \001" +
-      "(\003\022\013\n\003age\0302 \001(\003\022\023\n\013create_time\030+ \001(\t\022\026\n\016" +
-      "mechanism_code\030, \001(\t\022\023\n\013update_time\030- \001(" +
-      "\t\022\026\n\016mechanism_name\030. \001(\t\022\023\n\013doctor_code" +
-      "\030/ \001(\t\022\021\n\tmain_suit\0300 \001(\t\022\030\n\020operation_s" +
-      "tatus\0301 \001(\t\022\023\n\013qibo_status\0303 \001(\t\022\014\n\004ward" +
-      "\0306 \001(\t\022\024\n\014hospital_bed\0305 \001(\t\022\022\n\ndepartme" +
-      "nt\0307 \001(\t\022\037\n\027chief_complaint_keyword\0308 \001(" +
-      "\t\022\026\n\016four_diagnosis\0309 \001(\t\022\024\n\014huiyi_statu" +
-      "s\030: \001(\003\"7\n\nFieldLabel\022\014\n\004code\030\001 \001(\t\022\014\n\004n" +
-      "ame\030\002 \001(\t\022\r\n\005label\030\003 \001(\t2\214\007\n\024MedicalReco" +
-      "rdService\022p\n\023CreateMedicalRecord\0221.apoll" +
-      "o.medical_record.CreateMedicalRecordRequ" +
-      "est\032$.apollo.medical_record.MedicalRecor" +
-      "d\"\000\022\201\001\n\024GetMedicalRecordList\0222.apollo.me" +
-      "dical_record.GetMedicalRecordListRequest" +
-      "\0323.apollo.medical_record.GetMedicalRecor" +
-      "dListResponse\"\000\022c\n\023UpdateMedicalRecord\022$" +
-      ".apollo.medical_record.MedicalRecord\032$.a" +
-      "pollo.medical_record.MedicalRecord\"\000\022S\n\021" +
-      "DailyUpdateStatus\022$.apollo.medical_recor" +
-      "d.MedicalRecord\032\026.google.protobuf.Empty\"" +
-      "\000\022\201\001\n\023DeleteMedicalRecord\0221.apollo.medic" +
-      "al_record.DeleteMedicalRecordRequest\032\026.g" +
-      "oogle.protobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/medica" +
-      "l_record/{id}\022j\n\020GetMedicalRecord\022..apol" +
-      "lo.medical_record.GetMedicalRecordReques" +
-      "t\032$.apollo.medical_record.MedicalRecord\"" +
-      "\000\022l\n\021GetByOutpatientNo\022/.apollo.medical_" +
-      "record.GetByOutpatientNoRequest\032$.apollo" +
-      ".medical_record.MedicalRecord\"\000\022f\n\016GetBy" +
-      "PatientId\022,.apollo.medical_record.GetByP" +
-      "atientIdRequest\032$.apollo.medical_record." +
-      "MedicalRecord\"\000Bi\n\025apollo.medical_record" +
-      "B\027MedicalRecordOuterClassZ7gitlab.yzygs." +
-      "com/physician/idl/go/apollo/medical_reco" +
-      "rdb\006proto3"
+      "d\030\t \001(\t\022\017\n\007dept_id\030\n \001(\t\022\024\n\014audit_status" +
+      "\030\013 \001(\003\"b\n\034GetMedicalRecordListResponse\022\r" +
+      "\n\005total\030\001 \001(\003\0223\n\005items\030\002 \003(\0132$.apollo.me" +
+      "dical_record.MedicalRecord\"(\n\032DeleteMedi" +
+      "calRecordRequest\022\n\n\002id\030\001 \001(\003\"\375\013\n\rMedical" +
+      "Record\022\n\n\002id\030\025 \001(\003\022\025\n\routpatient_id\030\026 \001(" +
+      "\t\022\024\n\014inpatient_id\030\027 \001(\t\022\025\n\routpatient_no" +
+      "\030\030 \001(\t\022\031\n\021medical_record_id\030\031 \001(\t\022\017\n\007dep" +
+      "t_id\030\032 \001(\t\022\021\n\tdept_name\0304 \001(\t\022\022\n\npatient" +
+      "_id\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016" +
+      "\n\006gender\030\005 \001(\003\022\020\n\010birthday\030\006 \001(\t\022\016\n\006heig" +
+      "ht\030\033 \001(\002\022\016\n\006weight\030\034 \001(\002\022\023\n\013temperature\030" +
+      "\035 \001(\002\022\023\n\013blood_sugar\030\036 \001(\002\022\031\n\021systolic_p" +
+      "ressure\030\037 \001(\003\022\032\n\022diastolic_pressure\030  \001(" +
+      "\003\022\016\n\006breath\030! \001(\003\022\026\n\016family_history\030\" \001(" +
+      "\t\022$\n\034marital_reproductive_history\030# \001(\t\022" +
+      "\027\n\017allergy_history\030$ \001(\t\022 \n\030diagnosis_tr" +
+      "eatment_sign\030% \001(\003\022\030\n\020onset_solar_term\030&" +
+      " \001(\t\022!\n\031treatment_recommendations\030\' \001(\t\022" +
+      "\016\n\006doctor\030\013 \001(\t\022\027\n\017chief_complaint\030\014 \001(\t" +
+      "\022\037\n\027current_medical_history\030\007 \001(\t\022\024\n\014pas" +
+      "t_history\030\010 \001(\t\022\027\n\017pulse_condition\030\t \001(\t" +
+      "\022\024\n\014tongue_image\030\n \001(\t\022\022\n\nheart_rate\030\r \001" +
+      "(\003\022\034\n\024physical_examination\030\016 \001(\t\022\035\n\025auxi" +
+      "liary_examination\030( \001(\t\022\"\n\032western_medic" +
+      "ine_diagnosis\030\017 \001(\t\022\'\n\037western_medicine_" +
+      "main_diagnosis\030) \001(\t\022\"\n\032chinese_medicine" +
+      "_diagnosis\030\020 \001(\t\022\'\n\037chinese_medicine_mai" +
+      "n_diagnosis\030* \001(\t\022\025\n\rsyndrome_type\030\021 \001(\t" +
+      "\022\032\n\022therapeutic_method\030\022 \001(\t\022\022\n\nvisit_ti" +
+      "me\030\023 \001(\t\022\016\n\006status\030\024 \001(\003\022\013\n\003age\0302 \001(\003\022\023\n" +
+      "\013create_time\030+ \001(\t\022\026\n\016mechanism_code\030, \001" +
+      "(\t\022\023\n\013update_time\030- \001(\t\022\026\n\016mechanism_nam" +
+      "e\030. \001(\t\022\023\n\013doctor_code\030/ \001(\t\022\021\n\tmain_sui" +
+      "t\0300 \001(\t\022\030\n\020operation_status\0301 \001(\t\022\023\n\013qib" +
+      "o_status\0303 \001(\t\022\014\n\004ward\0306 \001(\t\022\024\n\014hospital" +
+      "_bed\0305 \001(\t\022\022\n\ndepartment\0307 \001(\t\022\037\n\027chief_" +
+      "complaint_keyword\0308 \001(\t\022\026\n\016four_diagnosi" +
+      "s\0309 \001(\t\022\024\n\014huiyi_status\030: \001(\003\022\024\n\014audit_s" +
+      "tatus\030; \001(\003\022\034\n\024audit_mechanism_code\030< \001(" +
+      "\t\022\034\n\024audit_mechanism_name\030= \001(\t\022\024\n\014audit" +
+      "_remark\030> \001(\t\022\031\n\021audit_fail_reason\030? \001(\t" +
+      "\022*\n\"audit_upstream_prescription_status\030@" +
+      " \001(\003\"7\n\nFieldLabel\022\014\n\004code\030\001 \001(\t\022\014\n\004name" +
+      "\030\002 \001(\t\022\r\n\005label\030\003 \001(\t2\214\007\n\024MedicalRecordS" +
+      "ervice\022p\n\023CreateMedicalRecord\0221.apollo.m" +
+      "edical_record.CreateMedicalRecordRequest" +
+      "\032$.apollo.medical_record.MedicalRecord\"\000" +
+      "\022\201\001\n\024GetMedicalRecordList\0222.apollo.medic" +
+      "al_record.GetMedicalRecordListRequest\0323." +
+      "apollo.medical_record.GetMedicalRecordLi" +
+      "stResponse\"\000\022c\n\023UpdateMedicalRecord\022$.ap" +
+      "ollo.medical_record.MedicalRecord\032$.apol" +
+      "lo.medical_record.MedicalRecord\"\000\022S\n\021Dai" +
+      "lyUpdateStatus\022$.apollo.medical_record.M" +
+      "edicalRecord\032\026.google.protobuf.Empty\"\000\022\201" +
+      "\001\n\023DeleteMedicalRecord\0221.apollo.medical_" +
+      "record.DeleteMedicalRecordRequest\032\026.goog" +
+      "le.protobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/medical_r" +
+      "ecord/{id}\022j\n\020GetMedicalRecord\022..apollo." +
+      "medical_record.GetMedicalRecordRequest\032$" +
+      ".apollo.medical_record.MedicalRecord\"\000\022l" +
+      "\n\021GetByOutpatientNo\022/.apollo.medical_rec" +
+      "ord.GetByOutpatientNoRequest\032$.apollo.me" +
+      "dical_record.MedicalRecord\"\000\022f\n\016GetByPat" +
+      "ientId\022,.apollo.medical_record.GetByPati" +
+      "entIdRequest\032$.apollo.medical_record.Med" +
+      "icalRecord\"\000Bi\n\025apollo.medical_recordB\027M" +
+      "edicalRecordOuterClassZ7gitlab.yzygs.com" +
+      "/physician/idl/go/apollo/medical_recordb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -19890,7 +20910,7 @@ public final class MedicalRecordOuterClass {
     internal_static_apollo_medical_record_GetMedicalRecordListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medical_record_GetMedicalRecordListRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "Filter", "Status", "StartTime", "EndTime", "MechanismCode", "PatientId", "DeptId", });
+        new java.lang.String[] { "Page", "PageSize", "Filter", "Status", "StartTime", "EndTime", "MechanismCode", "PatientId", "DeptId", "AuditStatus", });
     internal_static_apollo_medical_record_GetMedicalRecordListResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_medical_record_GetMedicalRecordListResponse_fieldAccessorTable = new
@@ -19908,7 +20928,7 @@ public final class MedicalRecordOuterClass {
     internal_static_apollo_medical_record_MedicalRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medical_record_MedicalRecord_descriptor,
-        new java.lang.String[] { "Id", "OutpatientId", "InpatientId", "OutpatientNo", "MedicalRecordId", "DeptId", "DeptName", "PatientId", "Name", "Phone", "Gender", "Birthday", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", "CreateTime", "MechanismCode", "UpdateTime", "MechanismName", "DoctorCode", "MainSuit", "OperationStatus", "QiboStatus", "Ward", "HospitalBed", "Department", "ChiefComplaintKeyword", "FourDiagnosis", "HuiyiStatus", });
+        new java.lang.String[] { "Id", "OutpatientId", "InpatientId", "OutpatientNo", "MedicalRecordId", "DeptId", "DeptName", "PatientId", "Name", "Phone", "Gender", "Birthday", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", "CreateTime", "MechanismCode", "UpdateTime", "MechanismName", "DoctorCode", "MainSuit", "OperationStatus", "QiboStatus", "Ward", "HospitalBed", "Department", "ChiefComplaintKeyword", "FourDiagnosis", "HuiyiStatus", "AuditStatus", "AuditMechanismCode", "AuditMechanismName", "AuditRemark", "AuditFailReason", "AuditUpstreamPrescriptionStatus", });
     internal_static_apollo_medical_record_FieldLabel_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_medical_record_FieldLabel_fieldAccessorTable = new
