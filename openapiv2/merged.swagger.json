@@ -20258,6 +20258,39 @@
 				]
 			}
 		},
+		"/v1/operation_log": {
+			"post": {
+				"operationId": "OperationLogService_CreateOperationLog",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/operation_logOperationLog"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"OperationLogService"
+				]
+			}
+		},
 		"/v1/outpatient/medical_record/{patient_id}": {
 			"get": {
 				"operationId": "PatientService_OutpatientMedicalRecordList",
@@ -58837,6 +58870,31 @@
 				}
 			},
 			"title": "问答消息体",
+			"type": "object"
+		},
+		"operation_logOperationLog": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"method": {
+					"title": "请求方法",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "操作时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"url": {
+					"title": "请求url",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"patientAddInfo": {
