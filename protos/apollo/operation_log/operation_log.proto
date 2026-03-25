@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package apollo.operation_log;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/operation_log";
+option java_package = "apollo.operation_log";
+option java_outer_classname = "OperationLogClass";
+import "google/protobuf/empty.proto";
+import "google/protobuf/struct.proto";
+import "google/api/annotations.proto";
+import "validate/validate.proto";
+
+service OperationLogService {
+  rpc CreateOperationLog(OperationLog) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/operation_log"
+      body: "*"
+    };
+  }
+}
+
+message OperationLog {
+  int64 id = 1;
+  string method = 2; // 请求方法
+  string url = 3; // 请求url
+  string operator = 4; // 操作人
+  string operation_time = 5; // 操作时间
+}
