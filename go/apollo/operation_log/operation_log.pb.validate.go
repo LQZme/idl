@@ -63,6 +63,8 @@ func (m *OperationLog) validate(all bool) error {
 
 	// no validation rules for Url
 
+	// no validation rules for Platform
+
 	// no validation rules for Operator
 
 	// no validation rules for OperationTime

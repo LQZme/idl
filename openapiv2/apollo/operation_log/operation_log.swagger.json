@@ -66,6 +66,10 @@
           "type": "string",
           "title": "请求url"
         },
+        "platform": {
+          "type": "string",
+          "title": "平台"
+        },
         "operator": {
           "type": "string",
           "title": "操作人"
