@@ -23,6 +23,7 @@ message OperationLog {
   int64 id = 1;
   string method = 2; // 请求方法
   string url = 3; // 请求url
+  string platform = 6; // 平台
   string operator = 4; // 操作人
   string operation_time = 5; // 操作时间
 }

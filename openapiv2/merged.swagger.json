@@ -58890,6 +58890,10 @@
 					"title": "操作人",
 					"type": "string"
 				},
+				"platform": {
+					"title": "平台",
+					"type": "string"
+				},
 				"url": {
 					"title": "请求url",
 					"type": "string"

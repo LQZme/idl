@@ -66,6 +66,26 @@ public final class OperationLogClass {
 
     /**
      * <pre>
+     * 平台
+     * </pre>
+     *
+     * <code>string platform = 6;</code>
+     * @return The platform.
+     */
+    java.lang.String getPlatform();
+    /**
+     * <pre>
+     * 平台
+     * </pre>
+     *
+     * <code>string platform = 6;</code>
+     * @return The bytes for platform.
+     */
+    com.google.protobuf.ByteString
+        getPlatformBytes();
+
+    /**
+     * <pre>
      * 操作人
      * </pre>
      *
@@ -119,6 +139,7 @@ public final class OperationLogClass {
     private OperationLog() {
       method_ = "";
       url_ = "";
+      platform_ = "";
       operator_ = "";
       operationTime_ = "";
     }
@@ -248,6 +269,53 @@ public final class OperationLogClass {
       }
     }
 
+    public static final int PLATFORM_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object platform_ = "";
+    /**
+     * <pre>
+     * 平台
+     * </pre>
+     *
+     * <code>string platform = 6;</code>
+     * @return The platform.
+     */
+    @java.lang.Override
+    public java.lang.String getPlatform() {
+      java.lang.Object ref = platform_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        platform_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 平台
+     * </pre>
+     *
+     * <code>string platform = 6;</code>
+     * @return The bytes for platform.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPlatformBytes() {
+      java.lang.Object ref = platform_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        platform_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     public static final int OPERATOR_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object operator_ = "";
@@ -371,6 +439,9 @@ public final class OperationLogClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, operationTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(platform_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, platform_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -396,6 +467,9 @@ public final class OperationLogClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, operationTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(platform_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, platform_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -417,6 +491,8 @@ public final class OperationLogClass {
           .equals(other.getMethod())) return false;
       if (!getUrl()
           .equals(other.getUrl())) return false;
+      if (!getPlatform()
+          .equals(other.getPlatform())) return false;
       if (!getOperator()
           .equals(other.getOperator())) return false;
       if (!getOperationTime()
@@ -439,6 +515,8 @@ public final class OperationLogClass {
       hash = (53 * hash) + getMethod().hashCode();
       hash = (37 * hash) + URL_FIELD_NUMBER;
       hash = (53 * hash) + getUrl().hashCode();
+      hash = (37 * hash) + PLATFORM_FIELD_NUMBER;
+      hash = (53 * hash) + getPlatform().hashCode();
       hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
       hash = (53 * hash) + getOperator().hashCode();
       hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
@@ -577,6 +655,7 @@ public final class OperationLogClass {
         id_ = 0L;
         method_ = "";
         url_ = "";
+        platform_ = "";
         operator_ = "";
         operationTime_ = "";
         return this;
@@ -622,9 +701,12 @@ public final class OperationLogClass {
           result.url_ = url_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.operator_ = operator_;
+          result.platform_ = platform_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.operator_ = operator_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.operationTime_ = operationTime_;
         }
       }
@@ -686,14 +768,19 @@ public final class OperationLogClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (!other.getPlatform().isEmpty()) {
+          platform_ = other.platform_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         if (!other.getOperator().isEmpty()) {
           operator_ = other.operator_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (!other.getOperationTime().isEmpty()) {
           operationTime_ = other.operationTime_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -739,14 +826,19 @@ public final class OperationLogClass {
               } // case 26
               case 34: {
                 operator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 34
               case 42: {
                 operationTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 42
+              case 50: {
+                platform_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -980,6 +1072,98 @@ public final class OperationLogClass {
         return this;
       }
 
+      private java.lang.Object platform_ = "";
+      /**
+       * <pre>
+       * 平台
+       * </pre>
+       *
+       * <code>string platform = 6;</code>
+       * @return The platform.
+       */
+      public java.lang.String getPlatform() {
+        java.lang.Object ref = platform_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          platform_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 平台
+       * </pre>
+       *
+       * <code>string platform = 6;</code>
+       * @return The bytes for platform.
+       */
+      public com.google.protobuf.ByteString
+          getPlatformBytes() {
+        java.lang.Object ref = platform_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          platform_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 平台
+       * </pre>
+       *
+       * <code>string platform = 6;</code>
+       * @param value The platform to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlatform(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        platform_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 平台
+       * </pre>
+       *
+       * <code>string platform = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlatform() {
+        platform_ = getDefaultInstance().getPlatform();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 平台
+       * </pre>
+       *
+       * <code>string platform = 6;</code>
+       * @param value The bytes for platform to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlatformBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        platform_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object operator_ = "";
       /**
        * <pre>
@@ -1035,7 +1219,7 @@ public final class OperationLogClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         operator_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1049,7 +1233,7 @@ public final class OperationLogClass {
        */
       public Builder clearOperator() {
         operator_ = getDefaultInstance().getOperator();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -1067,7 +1251,7 @@ public final class OperationLogClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         operator_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1127,7 +1311,7 @@ public final class OperationLogClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         operationTime_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -1141,7 +1325,7 @@ public final class OperationLogClass {
        */
       public Builder clearOperationTime() {
         operationTime_ = getDefaultInstance().getOperationTime();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -1159,7 +1343,7 @@ public final class OperationLogClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         operationTime_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -1245,15 +1429,16 @@ public final class OperationLogClass {
       "to\022\024apollo.operation_log\032\033google/protobu" +
       "f/empty.proto\032\034google/protobuf/struct.pr" +
       "oto\032\034google/api/annotations.proto\032\027valid" +
-      "ate/validate.proto\"a\n\014OperationLog\022\n\n\002id" +
-      "\030\001 \001(\003\022\016\n\006method\030\002 \001(\t\022\013\n\003url\030\003 \001(\t\022\020\n\010o" +
-      "perator\030\004 \001(\t\022\026\n\016operation_time\030\005 \001(\t2\205\001" +
-      "\n\023OperationLogService\022n\n\022CreateOperation" +
-      "Log\022\".apollo.operation_log.OperationLog\032" +
-      "\026.google.protobuf.Empty\"\034\202\323\344\223\002\026\"\021/v1/ope" +
-      "ration_log:\001*Ba\n\024apollo.operation_logB\021O" +
-      "perationLogClassZ6gitlab.yzygs.com/physi" +
-      "cian/idl/go/apollo/operation_logb\006proto3"
+      "ate/validate.proto\"s\n\014OperationLog\022\n\n\002id" +
+      "\030\001 \001(\003\022\016\n\006method\030\002 \001(\t\022\013\n\003url\030\003 \001(\t\022\020\n\010p" +
+      "latform\030\006 \001(\t\022\020\n\010operator\030\004 \001(\t\022\026\n\016opera" +
+      "tion_time\030\005 \001(\t2\205\001\n\023OperationLogService\022" +
+      "n\n\022CreateOperationLog\022\".apollo.operation" +
+      "_log.OperationLog\032\026.google.protobuf.Empt" +
+      "y\"\034\202\323\344\223\002\026\"\021/v1/operation_log:\001*Ba\n\024apoll" +
+      "o.operation_logB\021OperationLogClassZ6gitl" +
+      "ab.yzygs.com/physician/idl/go/apollo/ope" +
+      "ration_logb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1268,7 +1453,7 @@ public final class OperationLogClass {
     internal_static_apollo_operation_log_OperationLog_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_operation_log_OperationLog_descriptor,
-        new java.lang.String[] { "Id", "Method", "Url", "Operator", "OperationTime", });
+        new java.lang.String[] { "Id", "Method", "Url", "Platform", "Operator", "OperationTime", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
